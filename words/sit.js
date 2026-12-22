@@ -698,6 +698,11 @@ WORDS.sit = {
     ets: "plain",
     sc: "sed",
     sco: "sed",
+    dru: "plain",
+    pwn: "plain",
+    dtp_kzj: "plain",
+    jiu: "plain",
+    cng: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1367,5 +1372,10 @@ WORDS.sit = {
     ets: ["gheto", "ɣeto"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "Gheto /ɣeto/ v Sit" https://cloud-api.webonary.org/v1/search/entry/etsako?text=sit; IPA: Dictionary IPA
     sc: ["sèdere", "ˈsedere"],  // Mario Puddu, Ditzionàriu de sa limba e de sa cultura sarda (online) "sèdere, vrb: sèere, sèi, sèiri, sere Definition pònnere o istare cun is nàdigas postas (in terra, in cadira ...) ... Translations French s'asseoir English to sit" https://ditzionariu.nor-web.eu/en/faeddu/s%C3%A8dere; IPA: Stress on the accented è; the row writes no vowel openness (bènnere /ˈbennere/, nèula /ˈneula/); -ere infinitive like the row
     sco: ["sit", "sɪt"],  // Dictionary of the Scots Language (SND), entry SIT "SIT, verb; noun. Also sitt ... Scots forms and usages: I. v. A. Forms. Pr.t. sit, neg. -na. Pa.t., strong sat ... Pa.p. sitten, sutten" https://dsl.ac.uk/entry/snd/sit; IPA: Row orthography: i = ɪ as in the row's drink /drɪŋk/
+    dru: ["wanene", "wanənə"],  // 原住民族語言線上詞典 (ILRDF), 霧台魯凱語 "wanene [霧台魯凱語] = 坐著 (root nene = 坐); wa- realis form like the row's wakaane 'eat', waongolo 'drink'" https://e-dictionary.ilrdf.org.tw; IPA: Row rule e→ə
+    pwn: ["qemiladj", "qəmiɭaɟ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "qemiladj [北排灣語] = 坐下；座在… (-em- actor-focus form like the row's keman 'eat', temekel 'drink')" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: e→ə, l→ɭ, dj→ɟ (qudjalj→quɟaʎ)
+    dtp_kzj: ["miikau", "miikau"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "iikau sit duduk … miniikau sat; 'Mimang no kozo anḏang do miikau. Sit down properly.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    jiu: ["ni35ɣɯ33", "ni˧˥ɣɯ˧˧"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 574_sit: ni³⁵ɣɯ³³" https://github.com/lexibank/suntb; IPA: Source IPA; row's eat tsɔ33 equals Sun's tsɔ³³
+    cng: ["dzu", "dzu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Mawo Qiang) "MawoQiang 574_sit: dzu" https://github.com/lexibank/suntb; IPA: Source IPA
   }
 };

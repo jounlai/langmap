@@ -722,6 +722,10 @@ WORDS.see = {
     nan_pn: "plain",
     grt: "plain",
     btx: "plain",
+    ctu: "il",
+    ote: "plain",
+    pwn: "plain",
+    tay: "kita",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1423,5 +1427,9 @@ WORDS.see = {
     nan_pn: ["看", "kʰuã˨˩"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com) "see: (verb) hien3tiok1 [hiɛn-tiok], khnua3 [khuã]; look: (verb) khnua3" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: bracketed [khuã] + Taiji tone 3 = row ˨˩
     grt: ["nika", "nika"],  // Burling 2003 Garo dictionary (via STEDT); Matisoff 1985 GSTC / Benedict 1972 "nik-a | appear; dream about; look like; see | Garo (Bangladesh) | Burling 03 Garo; ni | look, see | Garo | Matisoff 85 GSTC" https://stedt.berkeley.edu/; IPA: Garo orthography, -a citation form as row's verbs (kinaa, ringa)
     btx: ["idah", "idah"],  // Woollams 1996 A Grammar of Karo Batak (cited at Wiktionary 'idah'); ABVD Karo Batak id 661 "idah: (transitive) to see; ABVD 46_tosee (ng)idah" https://en.wiktionary.org/wiki/idah; IPA: regular Karo orthography (no e)
+    ctu: ["ilañ", "ilaɲ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source (github ianvcaldas/chol-dictionary, chol_to_sp.txt) "\lx *ilañ \hm 1 \cg vt \ac 1 \tl ver \oi Tsa kilajosé tyi tyejklum. \to Vi a José en el pueblo (asterisk = bound root, takes person prefix)" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography rule ñ=ɲ; transitive root like row kʼux
+    ote: ["nu", "nu"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 15-51 'to see' "Otomi | to see | nu (1) | segments n u (also k’äts’i)" https://wold.clld.org/vocabulary/35; IPA: WOLD segments n u; plain letters as row
+    pwn: ["pacun", "patsun"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "pacun | 北排灣語 | 看見 (also 看); cun 看；看到；看見" https://e-dictionary.ilrdf.org.tw/; IPA: row rule c=ts (row macai /matsai/)
+    tay: ["mitaʼ", "mitaʔ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mitaʼ | root kitaʼ | 賽考利克泰雅語 | 看 (also kitaʼ, mnitaʼ 看)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ=ʔ; m- actor form like row maniq 'eat'
   }
 };

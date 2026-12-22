@@ -581,6 +581,10 @@ WORDS.lie = {
     xqa: "yat",
     osp: "iacere",
     din: "plain",
+    pwn: "plain",
+    trv: "plain",
+    tvl: "takoto",
+    esu: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1131,5 +1135,9 @@ WORDS.lie = {
     xqa: ["yat-", "jat"],  // English Wiktionary Module:Swadesh/data/xqa, no. 123 'lie (as in a bed)' "m[123] = {{term = "يَتْماقْ", tr = "yatmāq"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Stem without the infinitive -māq, as the row does with olturmāq → oltur-; y = j as in the row (yi- /ji)
     osp: ["yazer", "jaˈdzeɾ"],  // English Wiktionary 'yacer' and 'iaceo' (Old Spanish yazer); es.wikisource: Siete Partidas II.3 (13th c.) 'ninguno non deve yazer con ella'; Cantar de Roncesvalles 'Vido yazer su fijo entre las mortaldades' "yacer: inherited from Old Spanish yazer, from Latin iacēre ... # to lie; to recline. Laberinto: 'la mucha constançia de quien los más ama yaze en teniebras'; Montería: 'que yaze cabo vega de Gordon'" https://en.wiktionary.org/wiki/yacer; IPA: z = /dz/ as in the row's ceniza tseˈnidza, initial y = j, final stress on the infinitive as in the row's morir moˈɾiɾ. Caveat: these attestations are 14th–15th c. and partly mean 'to be located'; the verifier should check DME/Corominas for an early yazer 'lie down' [verifier: The word is confirmed with earlier, clearer attestations: 13th-century Siete Partidas and Roncesvalles 'saw his son lying among the dead'. These replace the lat]
     din: ["toc", "totʃ"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen 2005 draft Dinka-English dictionary), entry 'lie down' "toc SWr v. lie down, go to sleep" (OCR prints c as e; the same glossary's toc 'plain with short grass' is given as toc by en.wiktionary citing the 2005 dictionary) https://archive.org/details/englishdinkadictionary; IPA: row rule c = /tʃ/ (mac /matʃ/)
+    pwn: ["kitjelangalj", "kitʲəɭaŋaʎ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 排灣語 北排灣語, kitjelangalj 躺；仰臥 "kitjelangalj (root langalj2) 躺；仰臥" https://e-dictionary.ilrdf.org.tw/; IPA: row's Paiwan orthography rules: tj=c, e=ə, l=ɭ, ng=ŋ, lj=ʎ [verifier: ILRDF confirms kitjelangalj (root langalj2) 躺；仰臥. The row writes tj as tʲ, not c (vitjuqan /vitʲuqan/, qatjuvi /qatʲuvi/, tjelu /tʲəɭu/), so the IPA is correcte]
+    trv: ["mksaraw", "mksaɾaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "mksaraw (root saraw) 躺下; saraw 躺臥" https://e-dictionary.ilrdf.org.tw/; IPA: row's Truku orthography r=ɾ (cf. bgurah /bɡuɾah/)
+    tvl: ["takato", "takato"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "lie down — takato (distinct from 'lie' loi / opelo = tell a lie)" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
+    esu: ["inangqauq", "inaŋqauq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "inar- lying down (root: postural) x inangqauq he is lying down; inartuq he lay down" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography ng=ŋ; 3sg form like the row's verbs
   }
 };

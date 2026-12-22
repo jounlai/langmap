@@ -624,6 +624,8 @@ WORDS.dig = {
     mdh: "plain",
     mnw: "plain",
     ach: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1216,5 +1218,7 @@ WORDS.dig = {
     mdh: ["kalut", "ˈkalut"],  // SEAlang Library Maguindanao dictionary; ABVD Maguindanaon id 685 "kalut verb 'to dig hole; to bore'; ABVD 90_todig kálut" http://sealang.net/maguindanao/dictionary.htm; IPA: stress from ABVD kálut
     mnw: ["ခဲါ", "kʰai"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon); ABVD Mon id 683 "ခဲါ khai verb To dig (up, out). ခဲါ မြံၚ် to dig a channel; ABVD 90_todig khai" http://sealang.net/mon/dictionary.htm; IPA: Shorto khai with aspiration written ʰ as in row (ဆု cʰuʔ)
     ach: ["pur", "pur"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "pur [pùr] verb (to) dig, cultivate" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation (tones not written in row)
+    gwc: ["کھٞنوگ", "kʰanoːɡ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کھٞنوگ LH vt کھودنا to dig" https://cloud-api.webonary.org/v1/search/entry/gawri?text=dig; IPA: کھ = /kʰ/, ٞ = /a/, plain و = /oː/ (the dictionary does not write ُو here, unlike بٞچُوگ /batɕuːɡ/), گ = /ɡ/.
+    dtp_kzj: ["mogukad", "moɡukad"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "ukad (to) dig ... mogukad (to) dig membuat lubang dalam tanah; mongukad (to) dig out" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=ukad; IPA: Actor-focus verb form like the row's monginum and mangakan; transparent orthography.
   }
 };

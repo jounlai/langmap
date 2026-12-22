@@ -760,6 +760,7 @@ WORDS.wednesday = {
     zdj: "count",
     tlh: "unknown",
     gsw_als: "middle",
+    bnn: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1458,5 +1459,6 @@ WORDS.wednesday = {
     zdj: ["mfumtsanu", "mfumtsanu"],  // French Wiktionary, entry 'mfumtsanu', section shingazidja (variant 'mfu mtsanu') "mfumtsanu — Nom commun: # Mercredi. Variantes orthographiques: mfu mtsanu" https://fr.wiktionary.org/wiki/mfumtsanu; IPA: Shingazidja orthography is phonemic; row's letter-for-letter rule
     tlh: ["ghItlhjaj", "ɣɪtɬdʒɑdʒ"],  // boQwI' data (Saarbrücken qepHom'a' 2013) "ghItlhjaj | n | Wednesday" https://github.com/De7vID/klingon-assistant-data; IPA: row rule; parallels row monday DaSjaj /ɖɑʂdʒɑdʒ/
     gsw_als: ["Mittwuch", "metvʊx"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB) II 784b, entry Mittwuch(e), via Trier Wörterbuchnetz open API (lemid W00128) "Mittwuch(e) [Metwùχ fast allg.; ‘Mittwuche’ Mü. Mat. 5, 52] m." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=W00128; IPA: ElsWB notation, given as 'fast allg.' (almost everywhere). ù = lax /ʊ/ as in the row's Hùnd /hʊnt/. χ = x. w is written v, as the row does (Wàsser /vɒsər/, zwei /tsvei/).
+    bnn: ["asitau", "asitau"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "asitau | 郡群布農語 | 星期三" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row asitasa
   },
 };

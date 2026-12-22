@@ -621,6 +621,11 @@ WORDS.sing = {
     mui: "plain",
     nxq: "plain",
     ets: "plain",
+    rar: "plain",
+    bnn: "plain",
+    tay: "plain",
+    trv: "plain",
+    esu: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1203,5 +1208,10 @@ WORDS.sing = {
     mui: ["nyanyi", "ɲaɲi"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "NYANYI nyanyi" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography; row verbs bare (makan, minum); ny = ɲ
     nxq: ["zzer", "dzɚ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "zzer 1 dzɚ³³ COM ndzɚ³³ OLD 动 vt 唱（歌） to sing (a song)" https://cloud-api.webonary.org/v1/search/entry/naxi?text=sing; IPA: Dictionary IPA (common form), tone 33 → ˧
     ets: ["piokha", "pioxa"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "piokha [pioxa] v Sing" https://cloud-api.webonary.org/v1/search/entry/etsako?text=sing; IPA: Dictionary IPA
+    rar: ["ʻīmene", "ʔiːmene"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) entry ‘īmene "‘īmene — Rarotonga(n) 1. (-a, -‘ia). Sing (a song). 'Auraka e āva 'ua mē 'īmene. Don't shout when singing" https://www.cookislandsdictionary.com/search?keywords=sing&dictionary=Action; IPA: regular Rarotongan orthography as in row (ʻ = ʔ, macron = long vowel; cf. aʻi /aʔi, māmā /maːmaː)
+    bnn: ["kahuzas", "kahuðas"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 布農語 郡群布農語 "kahuzas 唱歌; pakahuzasun 請唱歌; sinkahuzas 歌；歌聲" https://e-dictionary.ilrdf.org.tw/; IPA: row's Bunun rule z=ð
+    tay: ["mqwas", "mqwas"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 泰雅語 賽考利克泰雅語 "mqwas (root pqwas) 唱歌、讀書; mquwas/mqwas 讀書 唱" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as in row
+    trv: ["muuyas", "muujas"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "muuyas (root uyas) 唱歌; uyas 唱（唱歌）、音樂" https://e-dictionary.ilrdf.org.tw/; IPA: row's Truku orthography y=j (cf. qsiya /qsija/)
+    esu: ["aturtuq", "atuʁtuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "atuq useful thing and atur- to use; to wear; to sing … aturtuq he is using something; he is singing" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography r=ʁ; 3sg intransitive like qavartuq /qavaʁtuq/ (homonym of 'use/wear')
   }
 };

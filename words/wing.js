@@ -693,6 +693,7 @@ WORDS.wing = {
     yao: "plain",
     tyz: "piik",
     lhu: "plain",
+    rar: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1356,5 +1357,6 @@ WORDS.wing = {
     yao: ["lipapiko", "lipapiko"],  // Alexander Hetherwick, A Handbook of the Yao Language (1902) "LIPAPIKO, a wing of a bird. (also CHIPAPIKO, a wing of a bird)" https://archive.org/details/ahandbookyaolan00hethgoog; IPA: orthographic, row style (litoga /litoɡa/)
     tyz: ["píc", "pik̚˧˥"],  // Lương Bèn, Từ điển Tày–Việt (2011); ABVD Tày (Cao Bằng) id 689 "Píc1 cánh. ~ cáy: cánh gà.; ABVD 100_wing pik3" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography + acute = ˧˥ (Wikipedia Tày tone table); row writes final stops with ̚
     lhu: ["tō-làʼ-qú", "tȍlàʔqú"],  // Matisoff 88 Dictionary of Lahu #640 via STEDT; Sun Hongkai 1991 "tō-làʔ-qú ~ tɔ̄-làʔ-qú | wing | Lahu (Black) | Matisoff 88 DL; tɔ³¹lᴀ³¹ku³⁵ | wing | Sun H 91" https://stedt.berkeley.edu/; IPA: row converts macron → ̏ and ʼ→ʔ (làʼ-ma-pə̄ /làʔmapə̏/)
+    rar: ["pēʻau", "peːʔau"],  // Cook Islands Māori Dictionary (Buse & Taringa), cookislandsdictionary.com, Rarotonga "pē‘au Rarotonga(n) 1. (n.) Wing. Kua kapakapa te manu i tōna pē'au ē kua rere. The bird flapped its wings and flew" https://cookislandsdictionary.com/search?keywords=wing&dictionary=Action; IPA: ē=/eː/, ʻ=/ʔ/ as in row ʻētū /ʔeːtuː/
   }
 };

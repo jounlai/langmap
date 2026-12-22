@@ -729,6 +729,8 @@ WORDS.root = {
     xqa: "kok",
     ar_gulf: "plain",
     pis: "wrehds",
+    gwc: "plain",
+    dtp_kzj: "ramec",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1428,5 +1430,7 @@ WORDS.root = {
     xqa: ["kök", "køk"],  // English Wiktionary Module:Swadesh/data/xqa, no. 57 'root' "m[57] = {{term = "كُكْ", tr = "kök"}, {term = "تُوبْ", tr = "tǖp"}, {term = "يِلْدِزْ", tr = "yïldïz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Row reading ö = ø. HOMONYM: identical to the row's blue kök /køk, so it needs a homonym lock (blue/root). Alternative: tǖp
     ar_gulf: ["عرق", "ʕirɡ"],  // Feghali, Gulf Arabic (Dunwoody Press 2008), Lexicon "Sirj n. (pl. Sruug; Sruuj) vein; root (var. Sirg)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription ʕirg (S = ʕ); ق read ɡ as in the row's قلب /ɡalb/. Main headword is the variant ʕirj
     pis: ["rut", "rut"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""rut Variant: rutu. n. root; racine."" https://archive.org/details/pijindictionary; IPA: letters = IPA
+    gwc: ["نر / نیر", "nɑr / neːr"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "نر H nfem جڑ root; نیر 1 HL nfem جڑ root" https://cloud-api.webonary.org/v1/search/entry/gawri?text=root; IPA: Unmarked short vowel = /ɑ/ (دن /dɑn/, کن /kɑn/); ی = /eː/ (دید /deːd/).
+    dtp_kzj: ["gamut", "ɡamut"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "gamut root akar ... momugamut rooting" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=root; IPA: Transparent orthography (g = /ɡ/).
   }
 };

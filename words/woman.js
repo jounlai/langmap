@@ -868,6 +868,9 @@ WORDS.woman = {
     mui: "plain",
     krj: "bahi",
     tyz: "nyin",
+    ote: "plain",
+    gwc: "plain",
+    trv: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1711,5 +1714,8 @@ WORDS.woman = {
     mui: ["betino", "bətino"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BETINO perempuan, wanita" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: row writes pepet ə where Indonesian cognate has it (betina /bətina/; row bəras, bəsi)
     krj: ["bayi", "baji"],  // ABVD Kinaray-a (id 657) + English Wikipedia 'Karay-a language' vocabulary table "ABVD 55_womanfemale: bayi; Wikipedia: woman | bayi, bahi | 'female, woman'" https://abvd.clld.org/languages/657; IPA: regular Philippine orthography as in row (y=/j/)
     tyz: ["me nhình", "mɛ˧˧ ɲïŋ˧˨"],  // Lương Bèn, Từ điển Tày–Việt (2011); ABVD Tày (Cao Bằng) id 689 "Me nhình đàn bà, phụ nữ.; ABVD 55_womanfemale mɛ3 ɲiŋ5" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography; nhình as row's lục nhình /lʊwk͡p̚˧˨ʔ ɲïŋ˧˨/
+    ote: ["ʼbɛhñä", "ʔbɛhɲã"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 2-22 'the woman' "Otomi | the woman | 'be̲hñä | segments ˀb æ h ɲ ɐ | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/35; IPA: same word and same spelling/IPA as the row's existing wife cell ʼbɛhñä /ʔbɛhɲã/ (woman=wife word)
+    gwc: ["اِس", "is"],  // SIL Webonary Gawri dictionary (slug gawri), entry اِس "اِس HL nfem عورت woman (plural اِسپوجا 'woman/women')" https://www.webonary.org/gawri/; IPA: same word and IPA as the row's wife cell اِس /is/ (woman=wife word)
+    trv: ["kuyuh", "kujuh"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "kuyuh | 女性；女人；女生；太太；婦女" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y=j (cf. row qsiya /qsija/)
   }
 };

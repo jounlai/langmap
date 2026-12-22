@@ -703,6 +703,9 @@ WORDS.long = {
     tzo: "plain",
     kmb: "plain",
     cbk: "largus",
+    dru: "plain",
+    tay: "plain",
+    esu: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1380,5 +1383,8 @@ WORDS.long = {
     tzo: ["nat", "nat"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed.) ""nat, adj. alto (el cerro, la persona), largo (el lazo, el pelo, las piernas)"" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a2.pdf; IPA: row orthography phonemic; adjective stem as the row's good=lek, white=sak
     kmb: ["kuleba", "kuleba"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Comprido, a, (ser, estar, ficar), v. q. -leba; -lebela"; "Comprimento, s., kuleba"" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: stative verb in ku- form as the row's black kuxikela; letters = IPA
     cbk: ["largo", "ˈlaɾɡo"],  // Riego de Rios, A Composite Dictionary of Philippine Creole Spanish (Studies in Philippine Linguistics 7:2, 1989) ""largo /lArgoh/ adj (Sp) Long. CV do TR do ZM do" (ZM = Zamboanga)" https://archive.org/details/ERIC_ED335965; IPA: source phonemic transcription, capital = stressed vowel; r as ɾ per row style
+    dru: ["malragi", "maɭaɡi"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 魯凱語 霧台魯凱語 "malragi (root lragi) 長; kalragi 長的; lragiane 長度; malraylragi 較長或高" https://e-dictionary.ilrdf.org.tw/; IPA: row's Rukai rule lr=ɭ (cf. lre /ɭə/, alrima /aˈɭima/); ma- adjective like mathariri good
+    tay: ["qruyux", "qrujux"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 泰雅語 賽考利克泰雅語 "kinqruyux (root qruyux) 長的程度" https://e-dictionary.ilrdf.org.tw/; IPA: row's orthography y=j (cf. qsyaʼ /qsjaʔ/); bare adjective like blaq good
+    esu: ["takʼuq", "takːuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "take- to be long x tak'uq it is long / taktauq uutun it is as long as this one" https://archive.org/details/micro_IA41153349_0993; IPA: apostrophe marks gemination as in row's nerʼuq /nəʁːuq/; 3sg like assirtuq good
   }
 };

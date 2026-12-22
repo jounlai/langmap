@@ -714,6 +714,10 @@ WORDS.come = {
     din: "plain",
     sus: "plain",
     pis: "gwem",
+    ctu: "plain",
+    toj: "plain",
+    huv: "plain",
+    kgp: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1402,5 +1406,9 @@ WORDS.come = {
     din: ["ba", "ba"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "come — ba SWr v. 1) come, cf: ben; ben. 2) Come!." https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly; verb stem form like row's cam 'eat', dek 'drink'
     sus: ["fa", "fa"],  // Raimbault, Dictionnaire français-soso et soso-français (1923) ""Venir, fa. Fa n fokhira, viens avec moi"" https://archive.org/details/dictionnairefran00raim; IPA: bare verb as the row's eat don / sleep xi; letters = IPA
     pis: ["kam", "kam"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""kam act. vi. From: Eng. come. 1) come; venir."" https://archive.org/details/pijindictionary; IPA: letters = IPA
+    ctu: ["tilel", "tilel"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), archive.org choldiccionarioed3 "tilel vi venir: Mi caj i tilel lac maestro. Viene nuestro maestro" https://archive.org/details/choldiccionarioed3; IPA: row orthography read regularly; -el intransitive form like the row's chämel 'die'
+    toj: ["jaki", "haki"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "venir. 1 - jaki, juli. — Vino de Tuxtla, juli ja b'a tustala" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (j=h)
+    huv: ["iün", "iɨn"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "venir: viene vi 1. iün: Ajiür xeyay cua marang aniüng nej; áag ngo ndom miün … (p. 280)" https://archive.org/details/huavesanmateodiccionario; IPA: read from the page image; ü=ɨ as in the row (iüt /iɨt/); 3sg form like the row's atsaj
+    kgp: ["kãtĩg", "kãtĩŋ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "katĩg v.i.sg. chegar, vir. Inh vẽ jé katĩg' hem nĩ! Venha sempre me visitar!" https://archive.org/details/kaingangdicionario; IPA: final g=ŋ like the row's star krĩg /kɾĩŋ/; the OCR's T read as ĩ, the same mapping checked against page images for nĩ [verifier: The p.44 page image shows the headword as kãtĩg v.i.sg. chegar, vir (tilde on the a too; also kãtĩg in examples on pp.62 and 68), not katĩg. IPA follows the row]
   }
 };

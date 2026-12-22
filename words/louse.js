@@ -821,6 +821,7 @@ WORDS.louse = {
     din: "plain",
     dzg: "plain",
     dag: "plain",
+    esu: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1604,5 +1605,6 @@ WORDS.louse = {
     din: ["nyok", "ɲok"],  // Brisco 2006, English to Dinka Glossary (derived from SIL/Duerksen 2005 draft Dinka-English dictionary), archive.org englishdinkadictionary "louse — nyok PI: nyak~nyook. n. louse." https://archive.org/details/englishdinkadictionary; IPA: Row rules: ny = /ɲ/ (nyin /ɲin/); plain vowels
     dzg: ["masku", "màskʊ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "masku màskʊ́ n. pou (m) louse Ali, dahu duro maska dîi. Ali a des poux de tête." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=louse; IPA: Dictionary transcription (synonyms ŋîŋirši, tirkafu also glossed louse)
     dag: ["jabɔbigu", "dʒabɔbiɡu"],  // Dagbani dictionary (Naden), SIL Webonary "jabɔbigu louse; jɛbɔbigu pl. jɛbɔbiri n body-louse; kpibiga 2 pl. kpibi n a head-louse" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=louse; IPA: Row orthography: j = dʒ (jaŋa /dʒaŋa/), g = ɡ
+    esu: ["kumak", "kumak"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "kumak § louse * kumiit lice" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography
   },
 };

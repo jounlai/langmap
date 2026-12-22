@@ -811,6 +811,9 @@ WORDS.elephant = {
     vec: "elephas",
     arq: "pil",
     bfa: "plain",
+    trv: "plain",
+    pwn: "xiang",
+    dru: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1569,5 +1572,8 @@ WORDS.elephant = {
     vec: ["lionfante", "lioŋˈfaŋte"],  // vec.wiktionary 'lionfante' (also given as the Venetian for Italian elefante) "lionfante ... el pì gran mamìfaro che vive so ƚa tèra (Elephantidae); IPA /lioŋ'faŋte/" https://vec.wiktionary.org/wiki/lionfante; IPA: source IPA
     arq: ["فيل", "fiːl"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Éléphant, فيل fil, pl. efial" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration; long ī from ي
     bfa: ["tome", "tome"],  // Owen, Bari Grammar and Vocabulary (1908, archive.org barigrammarvocab00owenrich) "elephant, tome, m.pl. tomya. elephant's trunk, lonin-lo-tome" https://archive.org/details/barigrammarvocab00owenrich; IPA: Spelling has no letters that the old and modern orthographies write differently; read as written
+    trv: ["kacing wiwil muhing", "katsiŋ wiwil muhiŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Truku (太魯閣語) "kacing wiwil muhing — 大象 (lit. cattle with a tail on the nose; muhing is the row's word for nose)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: c=ts, ng=ŋ (the row has muhing /muhiŋ/)
+    pwn: ["zau", "zau"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Paiwan (北排灣語) "zau — 大象 (variant zu; loan from Japanese 象 zō)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: z=z (zaljum /zaʎum/)
+    dru: ["zu", "zu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "zu — 大象 (loan from Japanese 象 zō)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly
   },
 };

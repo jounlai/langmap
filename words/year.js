@@ -790,6 +790,9 @@ WORDS.year = {
     ibb: "plain",
     lhu: "plain",
     ach: "jaka",
+    pwn: "plain",
+    tsj: "sning",
+    pon: "plain",
   },
   family2: {
     arq: "sanat",
@@ -1561,5 +1564,8 @@ WORDS.year = {
     ibb: ["isua", "isua"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ísúâ n year; ùkàpà ìsùà Christmas-New Year's season" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
     lhu: ["qhɔ̀ʼ", "qʰɔ̀ʔ"],  // Matisoff 72 LTSR #151 via STEDT; Sun Hongkai 1991 ZMYY #63 "nɛ́-qhɔ̀ʔ | next year | Matisoff 72 LTSR; qhɔ²¹ | year | Lahu (Black) | Sun H 91" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (qh→qʰ)
     ach: ["mwaka", "mwaka"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "mwaka [mwaka] noun 1 year 2 age; year noun mwaka; New Year mwaka nanyéén" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [mwaka]
+    pwn: ["cavilj", "tsaviʎ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "cavilj [北排灣語] = 年" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: c→ts, lj→ʎ
+    tsj: ["ȵiŋ", "ɲiŋ"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 63_year: ȵiŋ" https://github.com/lexibank/suntb; IPA: Source IPA; ȵ written ɲ in IPA as in row (laɲiŋam)
+    pon: ["sounpar", "sounpar"],  // Rehg, Sohl & Andreas, New Pohnpeian-English Online Dictionary (pnp-s page, Wayback 2024) "sounpar 1. n. year. 2. n. (3sg. sounpere) age." https://web.archive.org/web/2024/https://www2.hawaii.edu/~rehg/pnp-s.htm; IPA: Row writes ou as ou (toutou→toutou, kopou→kopou), other letters as is
   }
 };

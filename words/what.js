@@ -736,6 +736,10 @@ WORDS.what = {
     lua: "plain",
     mrw: "plain",
     efi: "plain",
+    ho: "plain",
+    esu: "plain",
+    toj: "plain",
+    ctu: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1437,5 +1441,9 @@ WORDS.what = {
     lua: ["cinyi", "tʃiɲi"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Cinyi, interrog. pro., what? ; What, interrog. pro., cinganyi?" https://archive.org/details/grammardictionar00morr; IPA: Ciluba c = tʃ (row cinu /tʃinu/), ny = ɲ
     mrw: ["antonaʼa", "antonaʔa"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450) "ANTONAQA I ANGIN KA SA KIASONG KA SIQI. WHAT IS YOUR [reason for coming here]; ANTONAQA INI. GUESS WHAT THIS IS" https://archive.org/details/ERIC_ED013450; IPA: dictionary Q = glottal stop, written ʼ in the row (inaʼ /inaʔ/)
     efi: ["nso", "n̩so"],  // Efik Language (Efik course book), Interrogative Pronouns "6. Interrogative Pronouns: nso — what; anie — who ... Nso idi emi? = What is this?" https://archive.org/details/efiklanguage00unafrich; IPA: syllabic n before a consonant as in the row (nsen /n̩sen/)
+    ho: ["dahaka", "dahaka"],  // A Dictionary of Police Motu (SIL 1961), archive.org police-motu "What?: Dahaka? ... Inai dahaka?: What is this?" https://archive.org/details/police-motu; IPA: row orthography = IPA (daika /daika/ for who)
+    esu: ["ca", "tʃa"],  // Jacobson, Yup'ik Eskimo Dictionary, 2nd ed. (ANLC 2012), archive.org yupikeskimodictionaryvol1 "ca in interrogative contexts: what?, in non-interrogative contexts: something ... 'what is approaching?'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rule c = tʃ (ciku /tʃiku/)
+    toj: ["jas", "has"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "¿qué?, jas, jask'a junk'a, jasjunk'a ... - ¿Qué color? jas yelaw." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule j = h (jaʼ /haʔ/)
+    ctu: ["chuki", "tʃuki"],  // Aulie & Aulie, Diccionario ch'ol 3rd ed. "chuqui part 1. lo que ... 2. ¿qué? ¿Chuqui tsa' mele sajmʌl? ¿Qué hiciste hoy?" https://archive.org/details/choldiccionarioed3; IPA: old qu respelled k as in row's majki (who); ch = tʃ
   }
 };

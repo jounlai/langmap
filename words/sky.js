@@ -774,6 +774,7 @@ WORDS.sky = {
     krj: "langic",
     lhu: "plain",
     nan_pn: "tian",
+    gwc: "hacma",
   },
   family2: {
     hi: "akasa",
@@ -1521,5 +1522,6 @@ WORDS.sky = {
     krj: ["langit", "laŋit"],  // Limpiada, A. (2015) The Phonology of Kinaray-a as Spoken in Antique, MA thesis, Philippine Normal University "[la.ŋɪt] 'sky' ... /la.ŋit/ 'sky'" https://www.slideshare.net/slideshow/thephonologyofkinarayaasspokenindocx/265823485; IPA: phonemic transcription in source (ABVD gives derived kalangitan 'heavens')
     lhu: ["mû", "mû"],  // Matisoff 74 TJLB #232 via STEDT; Matisoff 85 GSTC (mû-phe) "mû | sky | Lahu (Black) | Matisoff 74 TJLB; mû-phe | sky ('sky-spread'?) | Matisoff 85 GSTC" https://stedt.berkeley.edu/; IPA: Matisoff romanization, as row's mû-ni /mûni/ 'sun'
     nan_pn: ["天", "tʰĩ˧˧"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com, Taiji romanisation) "sky: (noun) thni1 [thĩ]" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Taiji tone 1 = yinping, row ˧˧ (沙/sua1 pattern); nasalised as stated [thĩ]
+    gwc: ["اٞسمان", "asmɑːn"],  // SIL Webonary Gawri dictionary, entry اٞسمان "اٞسمان H(L) nmasc آسمان sky" https://www.webonary.org/gawri/; IPA: row rules ٞ=a (row یٞسُون /jasun/), ا=ɑː (row نام /nɑːm/)
   }
 };

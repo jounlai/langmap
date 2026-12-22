@@ -593,6 +593,11 @@ WORDS.ice = {
     ts: "isa",
     ach: "plain",
     tzo: "plain",
+    pau: "isa",
+    rar: "isa",
+    gwc: "plain",
+    dtp_kzj: "isa",
+    tkr: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1156,5 +1161,10 @@ WORDS.ice = {
     ts: ["ayisi", "ajisi"],  // ICULD-0022 Xitsonga: Words from Cuenod (2021) "TSON-1567 ayisi 9 LLL 3 ice" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: orthographic (y = j)
     ach: ["pee", "peː"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "pee [pee] … ice, hailstone, snow … (English–Acholi) ice noun pee" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [pee]; the same word as the row's snow cell pee /peː/ (the source gives one word for ice/hail/snow, so lock it as a homonym)
     tzo: ["bot / taiv", "ɓot / taiv"],  // WOLD, Zinacantán Tzotzil, 'the ice' (lexibank/wold CLDF) "ZinacantanTzotzil | the ice | bot | ɓ o tʰ … | the ice | taiv | t a i v — both 'no evidence for borrowing'" https://wold.clld.org/language/33; IPA: WOLD segments; written in the row's style (b written /b/ as in vaknabal /vaknabal/, no final aspiration). taiv is also the row's snow cell, so lock it as a homonym [verifier: Both forms are confirmed in WOLD forms.csv: bot [ɓ o tʰ] and taiv [t a i v]. The draft's claim that the row writes b as /b/ is wrong: the row consistently write]
+    pau: ["chais", "ʔais"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "chais — ice (frozen water); ice cube. n. E [English loan]" https://tekinged.com/?lookup=ice&direction=ep; IPA: Row orthography: ch = /ʔ/ (chab /ʔab/, chim /ʔim/).
+    rar: ["ʻāiti", "ʔaːiti"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotongan entry "‘āiti — Rarotonga(n) 1. Ice. Tēia te potonga 'āiti 'ei 'akaanu i tō vai 'ānani. 'Here is a lump of ice to cool your orange juice.' [Eng. Ice.]" https://www.cookislandsdictionary.com/search?keywords=ice&dictionary=english; IPA: Row convention: ʻ = /ʔ/, macron = long vowel (ʻā /ʔaː/).
+    gwc: ["اوش", "oːɕ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "اوش H(L) nfem برف ice" https://cloud-api.webonary.org/v1/search/entry/gawri?text=ice; IPA: Plain و = /oː/ (چور /tɕoːr/, گھور /ɡoːr/); ش = /ɕ/ (شمہ /ɕɑmɑ/).
+    dtp_kzj: ["ais", "ais"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "ais English ice air batu (also: vaig pinokodou ice air batu)" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=ais; IPA: Transparent orthography. The source marks it as an English loan.
+    tkr: ["мык", "mɨk"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "mık isim IV (-bı) Az buz лёд Eng ice" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=ice; IPA: The source writes Azerbaijani-based Latin. ı = /ɨ/ = Cyrillic ы, as in the row's гыргын /ɡɨrɡɨn/. Surface transliterated letter for letter into the row's Cyrillic.
   }
 };

@@ -767,6 +767,8 @@ WORDS.cloud = {
     ach: "plain",
     kha: "plain",
     urh: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1516,5 +1518,7 @@ WORDS.cloud = {
     ach: ["pol", "poːl"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "pol [pool] noun clouds … (English–Acholi) cloud noun pool" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [pool]; the homograph pol [pool] adj. 'many' is a different word
     kha: ["lyoh", "lʲoʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "L'oh, ka, n. cloud, mist. Same as lyoh." https://archive.org/details/khasienglishdict00singrich; IPA: follows the row's spelling rules: ly = /lʲ/ (lyer /lʲer/), final h = /ʔ/ (kpoh /kpoʔ/, doh /doʔ/)
     urh: ["ikoro", "ikoɾo"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005) "ikoro 1 (idadeghe) n. cloud" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography; r = /ɾ/ as in the row
+    gwc: ["بُروݭ", "buroːʂ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "بُروݭ n بادل cloud (also آگہ 'cloud', and ماگشوُر 'cloud, fog')" https://cloud-api.webonary.org/v1/search/entry/gawri?text=cloud; IPA: ُ = /u/, plain و = /oː/, ݭ = /ʂ/ (کِݭٞن /kiʂan/).
+    dtp_kzj: ["gavun", "ɡavun"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "gavun mist, fog, (white) cloud awan, kabus" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=gavun; IPA: Same form as the row's fog cell gavun /ɡavun/. Homonym of fog; the source glosses both.
   }
 };

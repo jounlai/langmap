@@ -671,6 +671,9 @@ WORDS.river = {
     ar_sd: "plain",
     ibb: "plain",
     hac: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    tkr: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1311,5 +1314,8 @@ WORDS.river = {
     ar_sd: ["بحر", "ˈbaħar"],  // Amery 1905, Sudan English-Arabic vocabulary "River. Bahr. — bank. Geif, Girf, Shati" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery's Bahr; vowel written like the row's own sea بحر /ˈbaħar/ (same word)
     ibb: ["inyañ", "iɲaŋ"],  // Kaufman, Ibibio Dictionary (1972, ERIC ED067960), page image checked "ìñàŋ n river; ákpá íñàŋ river, sea, ocean lit expanse of river" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (ñ = ɲ, ŋ); same word as the row's sea akpainyañ /akpaiɲaŋ/
     hac: ["řoxane", "roːxaːna"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 107 "ṙoxān'a, n. m. river. [= Sin., Sul. ṙubār]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ṙ is trilled /r/. MacKenzie's o is the half-close vowel. ā = /aː/. Final -a is written -e, as in the row's kewe /kawa/ and pêşe /peːʃa/. [verifier: Confirmed: 'ṙoxān'a, n. m. river'. Trilled ṙ is written ř as in the row's řojyar. MacKenzie's plain o is the half-close long vowel (§h), and the row writes it /]
+    gwc: ["نٞن", "nan"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "نٞن Hy nfem دریا river" https://cloud-api.webonary.org/v1/search/entry/gawri?text=river; IPA: ٞ = /a/ (row نٞم /nam/).
+    dtp_kzj: ["bavang", "bavaŋ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "bavang 1 river sungai" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=river; IPA: Row orthography: v = /v/, ng = /ŋ/ (bouvang /bouvaŋ/). bavang 2 'onion' is a separate entry.
+    tkr: ["дама", "dama"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "dama isim III (-bı) Az çay река Eng river" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=river; IPA: Plain letters, transliterated directly from Latin dama to Cyrillic.
   }
 };

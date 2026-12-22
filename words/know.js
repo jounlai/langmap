@@ -709,6 +709,11 @@ WORDS.know = {
     ach: "plain",
     dag: "plain",
     kmb: "plain",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    trv: "plain",
+    rar: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1395,5 +1400,10 @@ WORDS.know = {
     ach: ["nge", "ŋeː"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "nge [ngéé] verb (to) know … (English–Acholi) know verb nges / ngeyo [ngéyyó] verb having knowledge of; knowing" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed form [ngéé]; ng = /ŋ/; long vowel marked like the row's nen /neːn/
     dag: ["mi", "mi"],  // Dagbani Dictionary (CD edition), archive.org "mi V. to know; negative is … to not know s.t." https://archive.org/details/dagbanidictionarycd; IPA: read from the regular orthography; a bare verb like the row's di 'eat', nyu 'drink'
     kmb: ["kuijia", "kuiʒia"],  // Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Saber, v. KIMB.: -Ijia, -tena, -tongolola" https://archive.org/details/portugues-kimbundu-kikongo; IPA: infinitive with ku-, like the row's kudya, kuiza; j = /ʒ/ as in the row (dijina /diʒina/)
+    pwn: ["kemljang", "kəmʎaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Paiwan, 北排灣語 entry "kemljang [北排灣語] = 知道 (root keljang: 具有「知識、知道、了解」之意)" https://e-dictionary.ilrdf.org.tw/; IPA: lj=/ʎ/, e=/ə/ as in row zaljum /zaʎum/, keman /kəman/; -em- actor-focus verb like row keman, temekel
+    dru: ["thingale", "θiŋalə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Rukai, 霧台魯凱語 entry: thingale = 知道 "wathingale [霧台魯凱語] = 知道 ; thingale = 知道" https://e-dictionary.ilrdf.org.tw/; IPA: th=/θ/, ng=/ŋ/, e=/ə/ as in row mathariri /maθaɾiɾi/; wa- verb form like row wakaane, wadavacə [verifier: ILRDF glosses wathingale as 會（做某事） ('be able to'), not 'know'. The entry thingale [霧台魯凱語] = 知道 is the 'know' word.]
+    bnn: ["haiap", "haiap"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "haiap [郡群布農語] = 知道 (also ha-iap, mahansiap = 知道)" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values (row maun /maun/)
+    trv: ["mkla", "mkla"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Truku entry: Mkla = 知道 (root kla) "Kla = 知道 ; klaan = 知道 ; Mkla = 知道 ; pgklaaw = 讓…知道" https://e-dictionary.ilrdf.org.tw/; IPA: Plain Truku orthography, letters = IPA values [verifier: ILRDF glosses Kla as 原來 ('so it turns out') and klaan as 認識. The entry for 知道 is Mkla (root kla). The m- form matches the row's verbs (mtaqi, mimah).]
+    rar: ["kite", "kite"],  // Cook Islands Māori Dictionary (Buse & Taringa), cookislandsdictionary.com, Rarotonga "kite Rarotonga(n) 1. See, observe ... 3. Find, discover ... 4. Know, understand, feel; knowledge, clever, skilful" https://cookislandsdictionary.com/search?keywords=know&dictionary=Action; IPA: Plain orthography; note: same word as the row's 'see' cell kite (one verb, dictionary sense 4)
   }
 };

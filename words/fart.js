@@ -413,6 +413,7 @@ WORDS.fart = {
     acn: "plain",
     twm: "plain",
     tsu: "plain",
+    toj: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -774,5 +775,6 @@ WORDS.fart = {
     acn: ["tɕʰi31", "tɕʰi˧˩"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Achang (Longchuan) "Achang 284_fart 屁 tɕhi³¹" https://github.com/lexibank/suntb; IPA: Sun tone 31 = ˧˩ as row poi31; aspiration written ʰ as row tɕʰɔ31 (salt, Sun tɕhɔ³¹)
     twm: ["phɛʔ53", "pʰɛʔ˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Tshona (Mama) = the row's list "MamaTshona 284_fart 屁 phɛʔ⁵³" https://github.com/lexibank/suntb; IPA: row water tshi53 = Sun tshi⁵³; tone 53 ˥˧, ph→pʰ as row
     tsu: ["beʉbcʉ", "beɨbtsɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "beʉbcʉ | root beʉbcʉ | 屁" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography as the row reads it (ʉ = ɨ, c = ts, as acʉhʉ /atsɨhɨ/, bʉyo /bɨjo/)
+    toj: ["tsis", "tsis"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "pedo. 1 - tsis, tsisal. — Los pedos le dan vergüenza, wa xk'ixwi yuj ja stsisi" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row orthography read regularly
   },
 };

@@ -538,6 +538,8 @@ WORDS.spit = {
     ar_tn: "plain",
     kaa: "tupkur",
     ngl: "plain",
+    ctu: "plain",
+    kfa: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1039,5 +1041,7 @@ WORDS.spit = {
     ar_tn: ["يبسق", "jibsiq"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "SPIT (to) v. (ibsiq) (bseq) (saliva); SPIT n. (besqa) ... (bsaq)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The imperative ibsiq and the perfect bseq are stated; the 3sg imperfect jibsiq is formed from the imperative stem. Plain s is the dictionary's own letter (emphatics are capitals)
     kaa: ["túkiriw", "tykiˈriw"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak column from Baskakov 1958 Karakalpak–Russian dictionary "KaraKalpak | 195_spitv | tükir | tykir (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA of the stem tykir; the row's -iw infinitive (ishiw iˈʃiw, óliw øˈliw) added, Latin ú = /y/ as in súyek syˈjek; final stress like the row
     ngl: ["ocapha / otapha", "otʃapʰa / otapʰa"],  // Lomwe–English dictionary, SIL Webonary "ocapha v spit synonym otapha 2.2.3 Spit, saliva; otapha v spit synonym ocapha" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=spit; IPA: Row rules: c = tʃ (ecuurwa /etʃuːɾwa/), ph = pʰ (ephome /epʰome/), o- infinitive like olya /oʎa/
+    ctu: ["tyujbañ", "tʲuhɓaɲ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá, Chiapas (ILV, 1978/1998), modern-orthography edition by I. Caldas (github ianvcaldas/chol-dictionary, source_updated/chol_to_sp.txt) "\lx tyujbañ \cg vt \tl escupir \oi Woli ityujbañ iyijts'iñ. \to Está escupiendo a su hermanito. (Spanish index: \lxi escupir \tli tyujbañ)" https://github.com/ianvcaldas/chol-dictionary; IPA: Ch'ol orthography as the row uses it: ty=/tʲ/ (row jatyet hatʲet), j=/h/, b=/ɓ/ (row bäkʼ ɓɨkʼ), ñ=/ɲ/. The transitive stem is given as the headword, like the row's eat kʼux.
+    kfa: ["ತುಪ್ಪ್", "tuppɨ"],  // Burrow & Emeneau, DED 3323, p.290 (DSAL) "3323 Ta. tuppu (tuppi-) to spit ... Koḍ. tupp- (tuppi-) to spit." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=290; IPA: DED stem tupp- is written as a consonant-final verb, like the row's ತಿನ್ನ್ tinnɨ.
   }
 };

@@ -673,6 +673,9 @@ WORDS.feather = {
     kjg: "plain",
     srr: "plain",
     mfe: "pluma",
+    ami: "plain",
+    co: "pluma",
+    rar: "bulu",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1318,5 +1321,8 @@ WORDS.feather = {
     kjg: ["kʰuːl", "kʰuːl"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "feather: khu:l ... hair: khu:l" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list; kh written kʰ as the row writes pʰrɨə. One word covers feather and hair (brief: counts)
     srr: ["pax", "pax"],  // Rosetta Project, Serer-Sine Swadesh List "feather: pax" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; x as row fax/ɓox
     mfe: ["plim", "plim"],  // Rosetta Project, Mauritian Creole Swadesh List "feather: plim" https://archive.org/download/rosettaproject_mfe_swadesh-1/mfe.txt; IPA: Phonemic spelling
+    ami: ["opih", "opih"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Amis, 秀姑巒阿美語 entry "opih [秀姑巒阿美語] = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values (row falah /falah/)
+    co: ["piuma", "ˈpjuma"],  // INFCOR – Banca di dati di a lingua corsa (ADECEC) "piuma, n.f. — FRANCESE: plume; INGLESE: feather, pen; PRUNUNCIA: piu.ma — Ogni organu ... chì veste, copre, ricopre l'ocelli" https://adecec.net/infcor/; IPA: INFCOR stress mark on u; Italian-type reading like row cells
+    rar: ["ʻuruʻuru", "ʔuɾuʔuɾu"],  // Cook Islands Māori Dictionary (Buse & Taringa), cookislandsdictionary.com, Rarotonga "‘uru‘uru Rarotonga(n) 1. Body hair, fur, fleece, feathers. The long feathers on the wild fowl's wings were cut off" https://cookislandsdictionary.com/search?keywords=feather&dictionary=Action; IPA: ʻ=/ʔ/, r=/ɾ/ as in row rauru /ɾauɾu/
   }
 };

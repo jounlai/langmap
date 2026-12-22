@@ -768,6 +768,8 @@ WORDS.who = {
     mdh: "plain",
     tem: "plain",
     ses: "plain",
+    bnn: "ima",
+    esu: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1502,5 +1504,7 @@ WORDS.who = {
     mdh: ["entayn", "ʔənˈtajn"],  // ABVD Maguindanaon (language 685) via lexibank abvd "who: entáyn" https://abvd.eva.mpg.de/austronesian/language.php?id=685; IPA: ABVD stress on final syllable; e = ə as the row (maitem maˈʔitəm, bedung bəˈduŋ); initial ʔ as row
     tem: ["kanɛ", "kanɛ"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1); Temne Language Manual (ERIC ED290325) "who: kanɛ; manual question drill 'Kane ba anseth-a?'" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: Rosetta transcription; ɛ kept as the row writes open vowels (ɔwan ubɛra)
     ses: ["may", "maj"],  // Rosetta Project, Koyraboro Senni Swadesh List "who: may" https://archive.org/download/rosettaproject_ses_swadesh-1/ses.txt; IPA: List form; y = j
+    bnn: ["sima", "sima"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 布農語 郡群布農語 "issima (root sima) 誰的" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography, letters read as in row
+    esu: ["kina", "kina"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "kina who (interrogative pronoun) … kina taiga? who is coming?" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography
   }
 };

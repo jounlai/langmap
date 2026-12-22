@@ -672,6 +672,9 @@ WORDS.hear = {
     ach: "plain",
     tzo: "plain",
     tly: "plain",
+    ctu: "plain",
+    wls: "deger",
+    tay: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1314,5 +1317,8 @@ WORDS.hear = {
     ach: ["winy", "wiːɲ"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "winy [wiiny] verb 1 hear 2 listen … (English–Acholi) hear verb wiiny" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed phonetic form [wiiny]; ny = /ɲ/; a bare verb root, like the row's cam/mat/nen
     tzo: ["aʼi", "ʔaʔi"],  // WOLD, Zinacantán Tzotzil vocabulary, meaning 'to hear' (lexibank/wold CLDF) "ZinacantanTzotzil | to hear | 7a7i | ʔ a ʔ i | 5. no evidence for borrowing" https://wold.clld.org/language/33; IPA: WOLD segments; WOLD's 7 is written with the row's ʼ (voʼ /voʔ/); a bare root like the row's uchʼ, il
     tly: ["məse", "məse"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entry мәсе "мәсе (глагол) — слышать" IPA: Cyrillic transliterated one-to-one (ә = ə); the infinitive ends in -e like the row's vinde 'see', hıte 'sleep'
+    ctu: ["ubiñ", "uɓiɲ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source in modern orthography (github ianvcaldas/chol-dictionary, chol_to_sp.txt) "\lx ubiñ \cg vt \ac 1 \tl escuchar ... \ac 2 \tl sentir 'Ma'añik k'ux mi iyubiñ' (No siente si le duele); its derivative \lx ubiñtyel \cg vi \tl oír" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography rules: b=ɓ, ñ=ɲ (cf. row bäkʼ /ɓɨkʼ/, ñichim /ɲitʃim/); transitive root like row kʼux 'eat'
+    wls: ["logo", "loŋo"],  // Pollex-Online, East Uvea reflex of AN *roŋo, from Rensch (Rch) Tikisionalio Fakauvea-Fakafalani "East Uvea | Logo | To hear | (Rch)" https://pollex.org.nz/entry/rogo.1a/; IPA: row orthography rule g=ŋ (cf. row lagi /laŋi/, matagi /mataŋi/)
+    tay: ["mung", "muŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mung | root pung | 賽考利克泰雅語 | 聽 (also mnung, pongan 聽)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ (row yulung /juluŋ/); m- actor form of root pung
   }
 };

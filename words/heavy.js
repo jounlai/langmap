@@ -662,6 +662,13 @@ WORDS.heavy = {
     egy_dem: "plain",
     xqa: "agir",
     dag: "plain",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    tay: "plain",
+    ami: "plain",
+    vro: "plain",
+    co: "pensare",
   },
   family2: {
     zh_xa: "zhong",
@@ -1299,5 +1306,12 @@ WORDS.heavy = {
     egy_dem: ["ḥrš", "hroʃ"],  // Coptic Dictionary Online (TLA) C6828 ϩⲣⲟϣ, etymology field (TLA Demotic lemma d4240) "ϩⲣⲟϣ V 'be heavy, slow, difficult'; etym: demo_lemma 'ḥrš' d4240, english '[to be heavy]', german 'schwer sein'" https://coptic-dictionary.org/details/C6828.json; IPA: Coptic reflex ϩⲣⲟϣ, written as the cop row's heavy cell hroʃ
     xqa: ["aɣïr", "aɣɯr"],  // English Wiktionary Module:Swadesh/data/xqa, no. 31 'heavy' "m[31] = {{term = "اَغِرْ", tr = "aɣïr"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ï = ɯ as in the row's cloud bulït /bulɯt
     dag: ["tibisa", "tibisa"],  // Dagbani–English Dictionary (Blench ed., circulation draft): 'tibsa v. 1. to be heavy 2. to be important (also timsa)'; modern spelling tibisa as used on Dagbani Wikipedia "tibisa 1 v to be heavy 2 to be important" https://www.webonary.org/dagbani/; IPA: row orthography rule [verifier: Meaning confirmed in the Blench draft (spelled tibsa there). The modern orthography tibisa is attested in running Dagbani Wikipedia text and matches the draft's]
+    pwn: ["sadjelung", "saɟəɭuŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Paiwan, 北排灣語 entry "sadjelung [北排灣語] = 重" https://e-dictionary.ilrdf.org.tw/; IPA: Paiwan orthography as the row uses it: dj=/ɟ/, e=/ə/, l=/ɭ/, ng=/ŋ/ (row: djamuq /ɟamuq/, lima /ɭima/)
+    dru: ["matelrege", "matəɭəɡə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Rukai, 霧台魯凱語 entry "matelrege [霧台魯凱語] = 重 ; katelrege = 重；很重；負重" https://e-dictionary.ilrdf.org.tw/; IPA: Budai Rukai orthography as in row: lr=/ɭ/, e=/ə/, g=/ɡ/ (row lregelrege /ɭəɡəɭəɡə/)
+    bnn: ["mahusbu", "mahusbu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "mahusbu [郡群布農語] = 重 ; husbu = 重" https://e-dictionary.ilrdf.org.tw/; IPA: Plain Bunun orthography, letters = IPA values; ma- adjective like row madaing
+    tay: ["kʼusuw", "kʔusuw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Atayal, 賽考利克泰雅語 entry "kʼusuw [賽考利克泰雅語] = 重 (root of ʼusuw, minʼusuw = 重)" https://e-dictionary.ilrdf.org.tw/; IPA: ʼ=/ʔ/ as in row kʼaba /kʔaba/; root form like row adjectives krahuʼ, blaq
+    ami: ["kareteng", "karətəŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Amis, 秀姑巒阿美語 entry "kareteng [秀姑巒阿美語] = 重" https://e-dictionary.ilrdf.org.tw/; IPA: e=/ə/, ng=/ŋ/ as in row kakeleng /kakələŋ/
+    vro: ["rassõ", "ˈrɑsːɤ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.) "raske → rassõ (Rõugõ, Harglõ); väga raske väega palľo rassõ; raske kott kaalsa kotť" https://synaq.org/dict/index.php?vaade=raamat&syna=raske&suund=ev; IPA: Võro orthography: õ=/ɤ/, ss=/sː/, a=/ɑ/ as in row taivas /ˈtɑivɑs/
+    co: ["pisiu", "piˈziu"],  // INFCOR – Banca di dati di a lingua corsa (ADECEC) "pisiu pisivu pesiu, a. — FRANCESE: pesant, lourd; INGLESE: heavy; PRUNUNCIA: pisi.u — Chì pesa assai, chì hè difficile à move, à purtà" https://adecec.net/infcor/; IPA: INFCOR stress mark (pisì.u); intervocalic s=/z/ as in row nasu /ˈnazu/
   }
 };

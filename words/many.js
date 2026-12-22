@@ -625,6 +625,10 @@ WORDS.many = {
     grt: "plain",
     sus: "plain",
     tem: "plain",
+    lep: "plain",
+    iu: "plain",
+    esu: "plain",
+    meu: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1223,5 +1227,9 @@ WORDS.many = {
     grt: ["bang·a", "baŋʔa"],  // English-Garo Dictionary (1905); The School Dictionary Garo to English (7th ed. 1978) "Many (men'y), a. Bang·a. / 1978: Bang-a ... ; Bangka, adj. Many; much; several" https://archive.org/details/englishgarodicti00amerrich; IPA: raka (·) = glottal stop as in the row (chi· /tʃiʔ/)
     sus: ["wuyaxi", "wujaxi"],  // Susu Basic Course (FSI/Peace Corps, 1968), Lesson 45 "wuyaxi / mixi wuyaxi — many, several (many people); Mixi wuyaxi nu na na. — there were many people there." https://archive.org/details/susu-basic-course; IPA: Susu orthography as in the row (x = /x/, y = /j/); row writes no tone
     tem: ["lai", "lai"],  // Thomas, Anthropological Report on Sierra Leone, Part II: Timne-English Dictionary (1916) "lai, many. / la', lai, be many, full" https://archive.org/details/bwb_Y0-ABI-649; IPA: regular orthography as in the row
+    lep: ["ᰣᰦᰃᰤᰦᰱ", "ʔaɡjap"],  // French Wiktionary, Lepcha entry ᰣᰦᰃᰤᰦᰱ (adjectif), kaikki.org frwiktionary extract "ᰣᰦᰃᰤᰦᰱ — Adjectif — Beaucoup, très. \ʔa.ɡjap\ (bare form ᰃᰤᰦᰱ \ɡjap\ same gloss)" https://fr.wiktionary.org/wiki/ᰣᰦᰃᰤᰦᰱ; IPA: Wiktionary IPA \ʔa.ɡjap\ with the syllable dot removed. The ʔa- adjective form matches the row's big ᰣᰦᰊᰧᰮᰶ ʔatim.
+    iu: ["ᐅᓄᖅᑐᑦ", "unuqtut"],  // French Wiktionary, Inuktitut entry unuqtut / ᐅᓄᖅᑐᑦ, kaikki.org frwiktionary extract "unuqtut (syllabics ᐅᓄᖅᑐᑦ) — Nombreux, beaucoup de, maint. From ᐅᓄᖅ unuq- « être nombreux » + -ᔪᑦ. Ex.: ᓄᓇᕗᒥ ᐅᓄᖅᑐᑦ ... Nunavumi unuqtut ... \unʊqtut\" https://fr.wiktionary.org/wiki/unuqtut; IPA: Syllabic spelling and transcription are as the source gives them. The IPA is written with plain u, as in the row (ᐃᒪᖅ imaq; qt is not a geminate).
+    esu: ["amllertut", "amɬəʁtut"],  // French Wiktionary, Central Yupik entry amller-, with a cited example from Frank Andrew Sr., Paitarkiutenka — My legacy to you (Univ. of Washington Press 2005, p.22) "amller- (verbe) Être nombreux, être beaucoup. « Makliit makut amllertut. » Ces phoques barbus sont nombreux." https://fr.wiktionary.org/wiki/amller-; IPA: Yup'ik orthography following the row's own pairs: ll=/ɬ/ (row qamlleq qamɬəq), e=/ə/, r=/ʁ/ (row mertuq məʁtuq). The form is inflected like the row's good assirtuq; it is 3rd person plural, as attested in the example.
+    meu: ["momo", "momo"],  // W. G. Lawes, Grammar and vocabulary of language spoken by Motu tribe (New Guinea), 1896 (archive.org grammarvocabular00laweuoft) "English–Motu: "Many, Huti.ma. Diagau. Momo."; grammar: "nadi momo, many stones ; manu momo, many birds"" https://archive.org/details/grammarvocabular00laweuoft; IPA: The Motu spelling is phonemic and the row writes IPA identical to the spelling (aniani, bada, namo).
   }
 };

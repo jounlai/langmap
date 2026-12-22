@@ -766,6 +766,11 @@ WORDS.man = {
     ar_tn: "rajul",
     sg: "plain",
     dag: "plain",
+    pwn: "plain",
+    bnn: "plain",
+    dru: "plain",
+    tvl: "plain",
+    wls: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1507,5 +1512,10 @@ WORDS.man = {
     ar_tn: ["راجل", "ˈɾaːʒəl"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), ERIC ED183017 "(ra:jil) man, husband; MAN n.m. ... pl. (rja:l)" https://archive.org/details/ERIC_ED183017; IPA: source transcription; Tunisian j = ʒ as in row (θəlʒ) [verifier: Confirmed: 'a man (ra:jil)', with the MAN entry pl. (rjaːl). The row already has this exact word for husband as /ˈɾaːʒəl/, so the IPA is aligned to that cell to]
     sg: ["kôlï", "koli"],  // Charles R. Taber, A Dictionary of Sango (Hartford Seminary Foundation 1965); fr.wiktionary kôlï "Taber English index: man N 1. generic term, human being : zo N; 2. male : kôli N - also means husband. fr.wiktionary kôlï: 1. Homme 2. Mari, époux 3. Masculin, mâle" https://archive.org/details/DictionaryOfSango; IPA: identical to the row's husband cell kôlï /koli/
     dag: ["doo", "doː"],  // Dagbani–English Dictionary (Blench ed., circulation draft): 'doo pl. dabba n. 1. man, the human male as distinguished from woman' "doo 1 pl. daba ... 1 n man 2 a man as husband" https://www.webonary.org/dagbani/; IPA: row orthography rule (doubled vowel = long) [verifier: Confirmed. Long vowel follows the row rule.]
+    pwn: ["uʼaljay", "uʔaʎaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 排灣語 北排灣語 "uʼaljay — 男性; tjavulung a uʼaljay 兄長 (cf. vavayan for woman in the row)" https://e-dictionary.ilrdf.org.tw/; IPA: row's Paiwan orthography: ʼ=ʔ, lj=ʎ, y=j (cf. vavayan /vavajan)
+    bnn: ["mabananaz", "mabananað"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 布農語 郡群布農語 "bananaz / mabananaz (root nanaz) 男人；丈夫; mabananaz 男性" https://e-dictionary.ilrdf.org.tw/; IPA: row's Bunun rule z=ð (cf. mabananaz husband /mabananað/, sapuz /sapuð/); same form as the row's husband cell — man/husband homonym (source glosses both)
+    dru: ["sawvalay", "sawvalai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 魯凱語 霧台魯凱語 "sawvalay 男生；男性; pasawvaladhane 有男性個性" https://e-dictionary.ilrdf.org.tw/; IPA: row's Rukai convention final -ay = /ai/ (cf. ababay /ababai/, apoy /aˈpoi/)
+    tvl: ["tagata", "taŋata"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "man — tagata" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: Tuvaluan g = /ŋ/ as in row (avaga /avaŋa/)
+    wls: ["tagata", "taŋata"],  // fr.wiktionary 'tagata' (wallisien), citing the Wallisian Swadesh list "tagata (nom, wls) — Homme. Du proto-polynésien *taŋata." https://fr.wiktionary.org/wiki/tagata; IPA: Wallisian g = /ŋ/ (regular orthography)
   }
 };

@@ -655,6 +655,16 @@ WORDS.horn = {
     dag: "plain",
     ets: "plain",
     ngl: "plain",
+    ami: "plain",
+    tay: "plain",
+    trv: "plain",
+    bnn: "plain",
+    pwn: "plain",
+    dru: "plain",
+    nhx: "plain",
+    toj: "plain",
+    huv: "plain",
+    kgp: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1287,5 +1297,15 @@ WORDS.horn = {
     dag: ["yiligu", "jiliɡu"],  // Dagbani dictionary (Naden), SIL Webonary "yiligu horn" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=horn; IPA: Row orthography: y = j (yiɣirigu /jiɣiriɡu/), g = ɡ
     ets: ["ukpha", "ukpʰa"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "ukpha 1 [uk͡pʰa] n Horn (ukpha 2 = Horn (musical))" https://cloud-api.webonary.org/v1/search/entry/etsako?text=horn; IPA: Dictionary IPA [uk͡pʰa], tie bar dropped as in the row's ukpẹko /ukpɛko/
     ngl: ["nipeca / nipenka", "nipetʃa / nipenka"],  // Lomwe–English dictionary, SIL Webonary "nipeca n horn synonym nipenka; nipenka n horn synonym nipeca" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=horn; IPA: Row rules: c = tʃ, nasal clusters written as spelled (nintulu /nintulu/)
+    ami: ["pohong", "pohoŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Amis (秀姑巒阿美語) "pohong — （動物的）角 [also waaʼ 角]" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (ʼ=ʔ, e=ə, c=ts, ng=ŋ, y=j)
+    tay: ["qihuy", "qihuj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Atayal (賽考利克泰雅語 Squliq) "qihuy — （動物的）角" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (y=j)
+    trv: ["urung", "uɾuŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Truku (太魯閣語) "urung — 角" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: r=ɾ (rnabaw /ɾnabaw/), ng=ŋ
+    bnn: ["vaha", "vaha"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Bunun (郡群布農語 Isbukun) "vaha — 角" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly
+    pwn: ["tequng", "təquŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Paiwan (北排灣語) "tequng — 角 (also teʼung （動物的）角, a glottal variant)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: e=ə, q=q, ng=ŋ (qetjutj /qətʲutʲ/)
+    dru: ["lawngu", "lawŋu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "lawngu — 角" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ng=ŋ
+    nhx: ["cua̱cua", "kʷaːkʷa"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "cua̱cua s. cuerno; cua̱cuayoj adj. cornudo (p. 31)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long); vowel length read from the page image
+    toj: ["xulubʼ", "ʃuluɓ"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "cuerno, xulub', kacho. — Su cuerno mide dos cuartas, jun wakan ja sxulub'i" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (x=ʃ, bʼ=ɓ as in the row's bʼak /ɓak/)
+    huv: ["weak", "weak"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "weac s mi-A el cuerno, el cacho: Aaga toro quiaj najaljal miweac nej. Ese toro tiene los cuernos muy largos (p. 178)" https://archive.org/details/huavesanmateodiccionario; IPA: dictionary c respelled k as the row does (kiek ← quiec, ndek ← ndec); read from the page image
+    kgp: ["nĩka", "nĩka"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "nĩka sub.dep. chifre. Monh ẽn nĩka tóg, runrur pẽ nĩ. Os chifres daquele boi são bem curtos (p. 66)" https://archive.org/details/kaingangdicionario; IPA: tilde read from the page image; like the row's nose nĩjẽ
   }
 };

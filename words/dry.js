@@ -674,6 +674,10 @@ WORDS.dry = {
     hil: "plain",
     kha: "plain",
     kmb: "plain",
+    enq: "plain",
+    gwc: "suskas",
+    pwn: "plain",
+    tay: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1317,5 +1321,9 @@ WORDS.dry = {
     hil: ["uga", "ʔuˈɡa"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934) "ugá, Dry, dried, exsiccated; seasoned (of timber) ... Nagaugá na ang maís. The corn is getting dry now." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent (final stress); initial glottal stop as in the row's ʔiˈtom
     kha: ["rkhiang", "rkʰiaŋ"],  // U Nissor Singh, Khasi-English Dictionary (1906) "Bykhiang, a. dry (same as rkhiang). … Byngkhiang, a. dry, parched." https://archive.org/details/khasienglishdict00singrich; IPA: follows the row's spelling rules: rkh as in rkhie /rkʰie/; ng = /ŋ/; a bare adjective like the row's rit, khraw
     kmb: ["kiakukuta", "kiakukuta"],  // Maia, Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Seco, adj. KIMB.: Kiakukuta, hata, kikangu, mukangu, kiléua …" https://archive.org/details/portugues-kimbundu-kikongo; IPA: read from the regular orthography; the same ki-a- adjective pattern as the row's good kiambote /kiambote/
+    enq: ["sapu", "sapu"],  // SIL Enga Dictionary (Webonary), entry sapu; also Lang 1973 Enga Dictionary (PL C-20) "sapu sápu adj dry; Lang 1973: 'sapu adj dry (of inanimates)'" https://cloud-api.webonary.org/v1/search/entry/enga?text=dry; IPA: row writes the dictionary's forms without accents (row comment: nengé → nenge); surface = IPA
+    gwc: ["شوک", "ɕoːk"],  // SIL Webonary Gawri dictionary, entry شوک 2 "شوک 2 adj خشک dry (feminine شِیک adj 'dry (fem.)')" https://www.webonary.org/gawri/; IPA: row rules ش=ɕ (row مِیش /miːɕ/), unmarked و=oː (row گھور /ɡoːr/)
+    pwn: ["metad", "mətad"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "metad | 北排灣語 | 乾燥；乾 (causative papetad 使..乾)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə (row temekel /təməkəɭ/)
+    tay: ["mkzyay", "mkzjaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mkzyay | 賽考利克泰雅語 | 乾 (root kzyay 乾; also mkizyay)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y=j; m- stative like row mtalah red, mqalux black
   }
 };

@@ -498,6 +498,7 @@ WORDS.turkey = {
     rtm: "local",
     es_sgl: "pavo",
     ets: "local",
+    bxr: "india",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -942,5 +943,6 @@ WORDS.turkey = {
     rtm: ["perehū", "perehuː"],  // Churchward 1940, English–Rotuman wordlist (rotuma.net) "turkey perehu perehū" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: Row orthography macron = length (hanē /haneː/)
     es_sgl: ["gallipavo", "ɡaʎiˈpaβo"],  // Cervantes, Don Quijote I.11 (1605), Project Gutenberg #2000 "aunque sea pan y cebolla, que los gallipavos de otras mesas donde me sea forzoso mascar despacio" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Row-regular: ll = ʎ (cabello /kaˈβeʎo/), intervocalic v = β (beuer /beˈβeɾ/)
     ets: ["ototolo", "ototolo"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "ototolo [ototolo] n Turkey" https://cloud-api.webonary.org/v1/search/entry/etsako?text=turkey; IPA: Dictionary IPA
+    bxr: ["энэдхэг галуун", "enedxeɡ ɡaluːŋ"],  // burlang.ru Russian–Buryat dictionary "индейка → энэдхэг галуун" IPA: row's Buryat reading: г=ɡ, final (cf. эхэнэр /exener/, гал /ɡal/)
   },
 };

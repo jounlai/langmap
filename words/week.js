@@ -850,6 +850,7 @@ WORDS.week = {
     kxc: "seven",
     tsu: "plain",
     szy: "other",
+    bnn: "plain",
   },
   family2: {
     yue: "libai",
@@ -1650,5 +1651,6 @@ WORDS.week = {
     kxc: ["torpaa", "torpaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso "torpaa ‘week’ ... A week is tappaa or torpaa from tappa ‘seven’ or torbaa ‘seven’." https://archive.org/details/357-konso; IPA: row rule doubled vowel = length
     tsu: ["maikayo", "maikajo"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "maikayo | root maikayo | 週" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography (y = j, as the row's yuso /juso/)
     szy: ["lipay", "lipaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 撒奇萊雅語 "lipay 星期；週" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography, y=j
+    bnn: ["islunghuan", "isluŋhuan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "islunghuan [郡群布農語] = 星期 ; islunghu = 休息；星期" https://e-dictionary.ilrdf.org.tw/; IPA: ng=/ŋ/ as in row tangia /taŋia/; other letters plain
   },
 };

@@ -724,6 +724,11 @@ WORDS.ash = {
     ptai: "daw",
     p_hmx: "plain",
     urh: "plain",
+    nhx: "plain",
+    ctu: "plain",
+    toj: "plain",
+    huv: "plain",
+    kgp: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1423,5 +1428,10 @@ WORDS.ash = {
     ptai: ["*daw", "daw"],  // Pittayaporn 2009, The Phonology of Proto-Tai (Cornell PhD), Appendix B #214 and Appendix C "Gloss … 213 leaf ashes 214 ashes (wood) … PT … *brawB *dawB; also p.? 'B2 = dɤw4 ‘ashes’ < *dawB'" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped as in the row's other Pittayaporn cells (*kɯɲ, *ʰlaŋ)
     p_hmx: ["*tshju̯əiˣ", "tsʰju̯əi"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), onset 3.17 PHM *tshj- "3.17 *tshj- PHM *tshj- 1. hungry *tshje 2. new *tshji̯əŋ 3. ashes *tshju̯əiX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Row convention for Ratliff: tone X written ˣ and dropped in IPA, aspiration h → ʰ (row new *tshji̯əŋ /tsʰji̯əŋ, same onset set)
     urh: ["iwurhie", "iwuɾie"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005: 'iwurhie n. ash' "íwurhie 1 n ash" https://www.webonary.org/urhobo/; IPA: row orthography rule (rh = ɾ, tone accents dropped, as urhie /uɾie/) [verifier: Confirmed in Ukere's dictionary (local text copy). rh = ɾ as in the row (erhanre /eɾanɾe/). Source changed to the copy reopened.]
+    nhx: ["nexti", "neʃti"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "nexti s. 1. cal … 2. ceniza: Choca choochi̱n iga cala' íyixco nexti. Llora el niño porque le entró ceniza en el ojo (p. 102); Spanish index: ceniza f. nexti, cuanex" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (x=ʃ; no underlined vowels in the entry)
+    ctu: ["tänäl kʼajk", "tɨnɨl kʼahk"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), archive.org choldiccionarioed3 "tAnAl c'ajc ceniza (Ch'ol–Español); Español–Ch'ol: ceniza / tAnAl c'ajc, i tAnil c'ajc" https://archive.org/details/choldiccionarioed3; IPA: Aulie spelling mapped to the row's modern spelling (c'=kʼ, A=ä=ɨ, j=h), as in the row's kʼajk /kʼahk/ and tänäm /tɨnɨm/
+    toj: ["taʼan", "taʔan"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "ceniza, ta'an. — Sacó la ceniza, slub'u ja ta'ani" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (’=ʼ=ʔ)
+    huv: ["ngwiat", "ŋʷiat"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "ngwiat s la ceniza: Iwün a ngwiat ticamüy. Saca la ceniza del fogón (p. 146)" https://archive.org/details/huavesanmateodiccionario; IPA: read from the page image; like the row's ngwiats /ŋʷiats/ 'night'
+    kgp: ["mrẽj", "mɾẽj"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "mrẽj sub. cinza. Mrẽj ki ẽg tóg … Assamos o pão de milho na cinza; Mrẽj nũkãn ẽg tĩ … Tiramos a cinza (quente) (p. 68)" https://archive.org/details/kaingangdicionario; IPA: Wiesemann orthography as the row uses it (r=ɾ, tilde = nasal); tilde read from the page image
   }
 };

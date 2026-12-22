@@ -594,6 +594,8 @@ WORDS.all = {
     ar_gulf: "kull",
     arq: "kull",
     dag: "plain",
+    pau: "plain",
+    gwc: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1148,5 +1150,7 @@ WORDS.all = {
     ar_gulf: ["كل", "kill"],  // Feghali 2008, Gulf Arabic lexicon "kill كل n. each (one); every; all" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription
     arq: ["كل", "kull"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Tout, كل koull. Tout mon argent, دراهمي الكل drahami elkoull" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration koull
     dag: ["zaa", "zaː"],  // Dagbani–English Dictionary (Blench ed., circulation draft, with Naden et al.): 'zaa a. 1. all; zaa kahikahi completely' "zaa 1 ... qnt all" https://www.webonary.org/dagbani/; IPA: row orthography rule (doubled vowel = long, as saa /saː/) [verifier: Confirmed. The row rule writes a doubled vowel as long (sabilifaa /sabilifaː/). Source changed to the copy that was reopened.]
+    pau: ["rokui", "ɾokui"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "rokui — all of them. pro. (also rokir — all of it)" https://tekinged.com/?lookup=all&direction=ep; IPA: Row: r = /ɾ/ (rasech /ɾaˈsəʔ/, rois /ɾois/).
+    gwc: ["ہاٞرہ", "haːrɑ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "ہاٞرہ HL det تمام all" https://cloud-api.webonary.org/v1/search/entry/gawri?text=all; IPA: اٞ = /aː/; final ہ = /ɑ/ (جُمہ /dʑumɑ/, شمہ /ɕɑmɑ/).
   }
 };

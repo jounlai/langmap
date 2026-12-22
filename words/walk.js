@@ -627,6 +627,9 @@ WORDS.walk = {
     mfe: "plain",
     nus: "plain",
     akl: "plain",
+    ctu: "plain",
+    to: "plain",
+    ote: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1224,5 +1227,8 @@ WORDS.walk = {
     mfe: ["marse", "maʁse"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "walk: marse" https://archive.org/download/rosettaproject_mfe_swadesh-1/mfe.txt; IPA: Mauritian orthography; r = ʁ as row bwar bwaʁ
     nus: ["jal", "ɟal"],  // Rosetta Project, Nuer Swadesh List "walk: jal; walk: wirr" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: j = ɟ as the row (jɔk ɟɔk)
     akl: ["baktas", "ˈbaktas"],  // de la Cruz & Zorc, A Study of the Aklanon Dialect, Vol. 2: Dictionary (1969, ERIC ED145704) "báktas (RV1) to hike, walk, go on foot. Baktas halin diya hasta sa Tigayon. / Walk from here to Tigayon." https://archive.org/details/ERIC_ED145704; IPA: Dictionary accent on first syllable; root form as the row (kaon, inom)
+    ctu: ["xäñ", "ʃɨɲ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF chol_to_sp.txt: "\lx xäñ \cg vi \tl andar" (also xäñtyesañ vt 'hacer caminar'); https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt "\lx xämbal \cg s \tl paseo \su cha'leñ xämbal \ts andar" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography rules x=ʃ, ä=ɨ, b=ɓ (cf. row xajlel /ʃahlel/, bäkʼ /ɓɨkʼ/) [verifier: The drafted xämbal is a noun in the dictionary (\cg s \tl paseo); only the phrase cha'leñ xämbal means 'andar'. The dictionary's verb headword for 'andar' is xä]
+    to: ["lue", "lue"],  // NSW Department of Education and Training (2001), Bilingual Dictionary for ESL Beginners English/Tongan (Tikisinale Faka-Pālangi mo Faka-Tonga) "walk — lue (v); walkway — lue'anga" https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-tongan.pdf; IPA: regular Tongan orthography, surface = IPA as in row (inu /inu/, kai /kai/)
+    ote: ["ʼyo", "ʔjo"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 10-45 'to walk' "Otomi | to walk | 'yo (2) | segments ˀj o (also ‘yowa, ne’ñu); homonym number (2) separates it from 'yo 'dog'" https://wold.clld.org/vocabulary/35; IPA: WOLD segments ˀj o; row writes ʼy as /ʔj/ (row dog ʼyo /ʔjo/ — homonym lock needed: walk/dog)
   }
 };

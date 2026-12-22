@@ -713,6 +713,8 @@ WORDS.small = {
     ar_gulf: "saghir",
     arq: "saghir",
     kek: "plain",
+    koi: "plain",
+    jiu: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1398,5 +1400,7 @@ WORDS.small = {
     ar_gulf: ["زغير", "zɣiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon "zɣiir زغير adj. (pl. zɣaar) small; little" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's IPA-based transcription (OCR renders ɣ as y; the Arabic spelling زغير confirms ɣ)
     arq: ["صغير", "sˤəɣiːr"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Petit, صغير çer'ir, f. a, pl. çer'ar" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration (ç = ṣ, r' = ɣ); long ī from ي
     kek: ["kachʼin", "katʃʼin"],  // WOLD, Q'eqchi' vocabulary, meaning 'small' (lexibank/wold CLDF) "Qeqchi | small | kach'in | k a tʃʼ i n | 5. no evidence for borrowing (also listed: ch'in, kok', b'ab'ay, mitz)" https://wold.clld.org/language/34; IPA: WOLD segments; apostrophe written ʼ as in the row (haʼ, saqʼe)
+    koi: ["учӧт", "utʃɘt"],  // Russian Wiktionary, Komi-Permyak entry учӧт (kaikki.org ruwiktionary Коми-пермяцкий extract) "учӧт — прилагательное — маленький, малый" IPA: Komi-Permyak Cyrillic: ӧ=/ɘ/ as in the row (тӧв tɘv, тӧлісь tɘˈliɕ). Stress is left unmarked, as in several row cells.
+    jiu: ["a33ne55", "a˧˧ne˥˥"],  // STEDT lexicon: Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui (ZMYY), Jinuo "Jinuo | a³³ne⁵⁵ | small | Sun H 91 ZMYY (also Huang & Dai 92: a⁴⁴ni⁵⁵; Gai 86 Youle mi⁴²~ɑ³³ni⁵⁵)" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=small&lg=Jinuo; IPA: Sun 1991's IPA with tone numbers. Surface and tone letters follow the row's convention (ji31tʃho55, la33xɯ33 / la˧˧xɯ˧˧). Sun 1991 is the row's own source.
   }
 };

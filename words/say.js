@@ -689,6 +689,7 @@ WORDS.say = {
     p_sit: "plain",
     hac: "plain",
     gsw_als: "sekw",
+    esu: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1356,5 +1357,6 @@ WORDS.say = {
     p_sit: ["*b-tsyat", "b-tsjat"],  // STEDT etymon #1755 (Matisoff) "1755 PTB *b-tsyat SPEAK, SAY (67 records; Sinitic, Tsangla, Tibetan)" https://stedtdb.johnblowe.com/etymon/1755; IPA: Row's STEDT notation, y → j (*dzya → dzja). Note: Hill 2019 *ŋaq 'to speak' is an alternative reconstruction
     hac: ["watey", "waːtaj"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 112 (page scan checked) "wāt'ay, wāč-, v. t. (pres. māč-). say. [Kd. wutɪn. Sin. ež-, bež-, Sul. -le-]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ā = /aː/ (row 'a'); the -ay infinitive is written -ey /aj/ as in the row's ward̂ey.
     gsw_als: ["sawe", "savə"],  // Martin & Lienhart, ElsWB, entry sagen, via Trier Wörterbuchnetz API (lemid S00342) "sagen [sâkə S. bis sü. von Co.; ... sâjə Dü. Schlettst. Bf.; ... sáwə Str. Kindw.; syjə K. Z.; ...]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S00342; IPA: Strasbourg form sáwə: á = clear a; w is written v as in the row (zwei /tsvei/); ə = schwa.
+    esu: ["qanertuq", "qanəʁtuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "qaneq mouth (anatomical) and qaner- to speak, to utter * qanertuq he is speaking" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography e=ə, r=ʁ (cf. qaneryaraq /qanəʁjaʁaq/)
   }
 };

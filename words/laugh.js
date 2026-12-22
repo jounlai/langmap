@@ -715,6 +715,10 @@ WORDS.laugh = {
     tyz: "plain",
     mdh: "cawa",
     lhu: "plain",
+    pwn: "plain",
+    nhx: "plain",
+    toj: "plain",
+    kgp: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1393,5 +1397,9 @@ WORDS.laugh = {
     tyz: ["khua", "kʰuə˧˧"],  // Lương Bèn, Từ điển Tày–Việt (Đại học Thái Nguyên, 2011); ABVD Tày (Cao Bằng) id 689 "Khua 1. cười. Đây ~: buồn cười. 2. chê cười.; ABVD 33_tolaugh khuo1" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography as in row (hua /huə˧˧/; unmarked open syllable ˧˧)
     mdh: ["tatawa", "taˈtawa"],  // SEAlang Library Maguindanao dictionary; ABVD Maguindanaon id 685 "edtatawa verb laugh (root tatawa 1); ABVD 33_tolaugh edtatáwa" http://sealang.net/maguindanao/dictionary.htm; IPA: root form as row's verbs (inum, tulug); stress from ABVD edtatáwa
     lhu: ["g̈ɨ̀", "ɣɯ̀"],  // Matisoff 85 GSTC #001 via STEDT; Sun Hongkai 1991 ZMYY "g̈ɨ̀ | laugh | Lahu (Black) | Matisoff 85 GSTC; ɣə³¹ | laugh | Sun H 91" https://stedt.berkeley.edu/; IPA: row converts g̈→ɣ, ɨ→ɯ (mɛ̂ʼ-g̈ə̀ /mɛ̂ʔɣə̀/, khɨ-šɛ /kʰɯʃɛ/)
+    pwn: ["djemeli", "ɟəməɭi"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Paiwan (北排灣語) "djemeli — 笑 (root djeli 笑；笑聲)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: dj=ɟ (ngudjus /ŋuɟus/), e=ə, l=ɭ (temekel /təməkəɭ/)
+    nhx: ["huetzca", "wetska"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "huetzca v. i. reír (p. 47)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, ꞌ = ʔ, hu=w, cu=kʷ, x=ʃ, j=h); vowel length read from the page image
+    toj: ["tseʼni", "tseʔni"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "reír, tse'ni. — Está riendo, wan tse'nel" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (’=ʼ=ʔ)
+    kgp: ["ny", "nɨ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "ny v.i. rir. Ã mỹ ny vãnh nĩ? Você não gosta de rir? v3: nyg (p. 68)" https://archive.org/details/kaingangdicionario; IPA: Wiesemann orthography as the row uses it (y=ɨ, as in the row's kuty /kutɨ/); no tilde, checked on the page image
   }
 };

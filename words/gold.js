@@ -989,6 +989,9 @@ WORDS.gold = {
     ers: "plain",
     qxs: "plain",
     szy: "jin",
+    pau: "yellow",
+    gwc: "yellow",
+    crk: "yellow",
   },
   routes: {
     yellow: {"color":"#ca8a04","emoji":"💛","en":"from a \"yellow\" word (gold, золото, zar, vàng)","ja":"「黄色」の語から (gold, золото, zar, vàng)","ko":"'노랑'의 말에서 (gold, золото, zar, vàng)","zh":"来自表示“黄”的词 (gold, золото, zar, vàng)","yue":"嚟自解「黃」嘅詞 (gold, золото, zar, vàng)","vi":"từ một từ chỉ \"màu vàng\" (gold, золото, zar, vàng)","th":"จากคำว่า \"เหลือง\" (gold, золото, zar, vàng)","id":"dari kata \"kuning\" (gold, золото, zar, vàng)","hi":"\"पीले\" के शब्द से (gold, золото, zar, vàng)","de":"von einem Wort für „gelb“ (gold, золото, zar, vàng)","fr":"d'un mot pour « jaune » (gold, золото, zar, vàng)","it":"da una parola per «giallo» (gold, золото, zar, vàng)","es":"de una palabra para «amarillo» (gold, золото, zar, vàng)","pt":"de uma palavra para «amarelo» (gold, золото, zar, vàng)","ru":"от слова «жёлтый» (gold, золото, zar, vàng)","uk":"від слова «жовтий» (gold, золото, zar, vàng)","ar":"من كلمة «أصفر» (gold, золото, zar, vàng)","he":"ממילה ל\"צהוב\" (gold, золото, zar, vàng)","sw":"kutoka neno la \"manjano\" (gold, золото, zar, vàng)"},
@@ -1929,5 +1932,8 @@ WORDS.gold = {
     ers: ["ȵi", "ɲi˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb), Ersu "35_gold 金子: ȵi⁵⁵"; IPA: source transcription; NOTE homonym with row's red ȵi/ɲi˥˥ (lock gold/red)
     qxs: ["χqɑ", "χqɑ˧˧"],  // Sun Hongkai et al. 1991 (lexibank suntb), Qiang (Taoping) "35_gold 金子: χqɑ³³"; IPA: source transcription
     szy: ["ʼkim", "ʔkim"],  // 原住民族語言線上詞典, 撒奇萊雅語 "ʼkim | root ʼkim | 金"; IPA: orthography ʼ=ʔ (row baʼtu/baʔtu)
+    pau: ["kolt", "kolt"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "kolt — gold. n. E [English loan]" https://tekinged.com/?lookup=gold&direction=ep; IPA: Transparent orthography.
+    gwc: ["زٞر", "zar"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "زٞر H(L) nmasc سونا gold" https://cloud-api.webonary.org/v1/search/entry/gawri?text=gold; IPA: Row orthography: ٞ = /a/ (نٞم /nam/, مٞکِر /makir/).
+    crk: ["ᐅᓵᐏᓲᓂᔮᐤ", "osaːwisoːnijaːw"],  // itwêwina Plains Cree dictionary (ALTLab), from Wolvengrey, Cree: Words (2001) and the Alberta Elders' Cree Dictionary (2002) "osâwi-sôniyâw NA-2 — gold nugget (CW); Gold or gold nugget (AECD); WordNet category gold#3, RapidWords Metal" https://itwewina.altlab.app/search?q=osâwi-sôniyâw; IPA: SRO osâwi-sôniyâw ('yellow money') converted to the row's syllabics. IPA follows the row (â = aː, ô = oː, y = j; misaːw, pijeːsiːs).
   },
 };

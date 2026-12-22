@@ -639,6 +639,10 @@ WORDS.bite = {
     lhu: "plain",
     nan_pn: "plain",
     ach: "plain",
+    esu: "plain",
+    toj: "plain",
+    cab: "plain",
+    ctu: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1235,5 +1239,9 @@ WORDS.bite = {
     lhu: ["chèʼ", "tsʰèʔ"],  // Matisoff (Black Lahu) via STEDT: Matisoff 72 LTSR #24, Matisoff 85 GSTC #025, Matisoff 78 MLBM #33 "chèʔ | bite into | Lahu (Black) | Matisoff 72 LTSR; cʰèʔ | bite | Matisoff 78 MLBM" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (ch→tsʰ, ʼ→ʔ)
     nan_pn: ["咬", "ka˨˩"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com) "bite: (verb) ka3 [dog], teng3 [insect]" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Taiji tone 3 = qu tone, row ˨˩ (row 樹 tsʰiu˨˩)
     ach: ["kaa", "kaː"],  // Blackings, Mairi John (2009) Acholi–English / English–Acholi Dictionary "kaa [kaa] verb (to) bite; kaac biting; bite verb kaa" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: double vowel = long as row (pii /piː/)
+    esu: ["keggʼuq", "kəxːuq"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "kegge- to bite # including the bite of a mosquito ... kegg'uq 'it bit'; keggaa 'it bit him'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row verbs in 3sg intransitive (nerʼuq); e = ə, gg = x (teggalquq /təxalquq/), apostrophe = gemination
+    toj: ["kʼuxu", "kʼuʃu"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "morder. 1 - k'uxu, kena, k'omo, nesa, wolo. - Me mordió el perro, sk'uxuwon ja ts'i'i." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules kʼ, x = ʃ; verb root form like row's drink ukʼ
+    cab: ["ágúra", "aɡuɾa"],  // Garüdia: Garifuna Trilingual Dictionary, 2012 "bite, tr.v. ágúra (á-gú-ra), tr.v. picar, v." https://archive.org/details/garudia; IPA: row rules g = ɡ, r = ɾ; accents left unmarked in IPA as in row's éiga /eiɡa/
+    ctu: ["kʼux", "kʼuʃ"],  // Aulie & Aulie, Diccionario ch'ol (SIL, Vocabularios indígenas 121, 3rd ed.), archive.org choldiccionarioed3 "c'ux vt 1. comer (tortillas, frijol, carne) 2. morder Mi caj i c'uxet jini ts'i'. El perro te va a morder. / morder vt c'ux" https://archive.org/details/choldiccionarioed3; IPA: old c' respelled kʼ as in row; x = ʃ; same form as row's eat kʼux (source lists both senses; homonym lock)
   }
 };

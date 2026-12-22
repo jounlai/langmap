@@ -748,6 +748,10 @@ WORDS.belly = {
     ar_sd: "batn",
     ibb: "plain",
     tly: "plain",
+    dru: "plain",
+    pwn: "tian",
+    enq: "plain",
+    dtp_kzj: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1484,5 +1488,9 @@ WORDS.belly = {
     ar_sd: ["بطن / كرش", "batˤn / karʃ"],  // Amery 1905, Sudan English-Arabic vocabulary "Belly. Batn. Karsh" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration
     ibb: ["idip", "idip"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ìdíp n belly; ńnám útóm ńnò ìdíp údíá 'I work for a living' lit I work for belly of food" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
     tly: ["lüz / ləvə", "lyz / ləvə"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entries лүз and ләвә "лүз (сущ.) — живот; ләвә (сущ.) — живот" IPA: Cyrillic transliterated one-to-one into the row's Latin alphabet (ү = ü /y/, ә = ə)
+    dru: ["barange", "baɾaŋə"],  // 原住民族語言線上詞典 (ILRDF), 霧台魯凱語 "barange [霧台魯凱語] = 肚子" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: r→ɾ, ng→ŋ, e→ə (cf. drelreke→ɖəɭəkə)
+    pwn: ["tialj", "tiaʎ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "tialj [北排灣語] = 腹部；肚子 (also tjialj = 肚子)" https://e-dictionary.ilrdf.org.tw; IPA: Row rule lj→ʎ (palalj→paɭaʎ)
+    enq: ["tomba", "tomba"],  // SIL Enga Dictionary (Webonary, enga) "tomba tǒmba n 1 abdomen 2 stomach" https://www.webonary.org/enga/; IPA: Row drops the dictionary's tone accents (cf. other Enga cells); plain letters
+    dtp_kzj: ["tizan", "tizan"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "tizan abdomen, belly perut" https://www.webonary.org/kadazan/; IPA: Row keeps z as z (kazu→kazu, tagazo→taɡazo)
   }
 };

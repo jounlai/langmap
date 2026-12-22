@@ -796,6 +796,11 @@ WORDS.meat = {
     dag: "plain",
     kmb: "plain",
     urh: "plain",
+    ho: "plain",
+    toj: "plain",
+    cab: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   family2: {
     tl: "caro",
@@ -1572,5 +1577,10 @@ WORDS.meat = {
     dag: ["nimdi", "nimdi"],  // Dagbani Dictionary (CD edition), archive.org "nimdi n. 1. meat 2. (dead) flesh." https://archive.org/details/dagbanidictionarycd; IPA: read from the row's regular orthography, no tones
     kmb: ["xitu", "ʃitu"],  // P.e António da Silva Maia, Dicionário Complementar Português–Kimbundu–Kikongo (Cucujães 1961), archive.org "Carne, s. f. KIMB.: Xitu, nhama, luítu, mukutu. … Carne morta, Kimb.: Kisasu, xitu" https://archive.org/details/portugues-kimbundu-kikongo; IPA: x = /ʃ/ as in the row (muxi /muʃi/, dixi /diʃi/)
     urh: ["eravwe", "eɾaβwe"],  // Anthony Obakponovwe Ukere, Urhobo–English Dictionary (Benin City, c.1986; circulation version ed. Roger Blench, 2005), archive.org "eravwe n. animal, meat" https://archive.org/details/urhobodictionaryweb; IPA: the editor states the orthography is phonemic; the row writes r = /ɾ/ and vw = /βw/ (emeranvwe /emeɾanβwe/)
+    ho: ["vamu", "vamu"],  // A Dictionary of Police Motu (SIL 1961), archive.org police-motu "meat: vamu ... vamu: meat; vamu utua tauna: butcher" https://archive.org/details/police-motu; IPA: row orthography = IPA
+    toj: ["bʼakʼet", "ɓakʼet"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "carne. 1 - b'ak'et, ti'oj, wa'el. - Carne de puerco, b'ak'et chitam." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule bʼ = ɓ (bʼak /ɓak/)
+    cab: ["uwi", "uwi"],  // Garüdia: Garifuna Trilingual Dictionary (Garifuna–English–Spanish), 2012, archive.org garudia "meat, n. uwi (u-wi), n. carne, n." https://archive.org/details/garudia; IPA: row orthography = IPA for plain letters (watu /watu/)
+    ctu: ["weʼel", "weʔel"],  // Aulie & Aulie, Diccionario ch'ol 3rd ed. "*we'el s carne, alimento ... we'elʌl s carne, alimento (asterisk = root cited without possessive prefix)" https://archive.org/details/choldiccionarioed3; IPA: row rule ʼ = ʔ
+    tsz: ["kʼuiripita", "kʰʷiɾipita"],  // Lathrop, Vocabulario del idioma purépecha, 2nd electronic ed. (ILV 2007), archive.org purepechadiccionario "k'uiripita carne ... carne k'uiripita" https://archive.org/details/purepechadiccionario; IPA: row rules kʼ = kʰ (kʼéri /ˈkʰeɾi/), ui = w + i (uíchu /ˈwitʃu/), r = ɾ; same source as row's hair jauiri [verifier: Lathrop: 'k'uiripita carne' (OCR 'came') and 'carne k'uiripita'. The word is confirmed. The row writes k(ʼ)u + vowel as labialized: kʼuetsapiti /kʰʷetsapiti/, k]
   }
 };

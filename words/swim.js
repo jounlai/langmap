@@ -582,6 +582,9 @@ WORDS.swim = {
     gor: "plain",
     bbc: "plain",
     srr: "plain",
+    ctu: "plain",
+    lep: "plain",
+    kfa: "nintu",
   },
   family2: {
     wuu_jh: "you",
@@ -1129,5 +1132,8 @@ WORDS.swim = {
     gor: ["mololangi", "moloˈlaŋi"],  // ABVD Gorontalo (language 12) via lexibank abvd "to swim: mo-lolaŋi" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: ABVD form with mo- verb prefix as the row's verbs (monga ˈmoŋa, mongilu moˈŋilu); penultimate stress
     bbc: ["marlange", "marlaŋe"],  // ABVD Toba Batak (language 188); Rosetta Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "ABVD to swim: marlaŋe; Rosetta swim: lange" https://abvd.eva.mpg.de/austronesian/language.php?id=188; IPA: ABVD phonemic form (mar- verb prefix like row mangan/minum); unstressed style as the row
     srr: ["wey", "wej"],  // Rosetta Project, Serer-Sine Swadesh List "swim: wey" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; y = j as row yer jeɾ
+    ctu: ["ñuxijel", "ɲuʃihel"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 1978/1998), modern-orthography edition (github ianvcaldas/chol-dictionary, source_updated/chol_to_sp.txt) "\lx ñuxijel \cg vi \tl nadar; \lx ñuxukña \tl nadando \oi Ñuxukña mi imajlel tyi ja' jiñi chäy." https://github.com/ianvcaldas/chol-dictionary; IPA: Orthography: ñ=/ɲ/, x=/ʃ/, j=/h/. The intransitive -el form matches the row's die chämel and sleep wäyel.
+    lep: ["ᰑᰦ", "fa"],  // French Wiktionary, Lepcha entry ᰑᰦ (verbe), via kaikki.org frwiktionary Lepcha extract "ᰑᰦ — Verbe — Nager. Prononciation \fɑ\" https://fr.wiktionary.org/wiki/ᰑᰦ; IPA: Wiktionary gives \fɑ\. The vowel sign ᰦ is written /a/ in this row (ᰑᰦᰳ fat, ᰣᰦᰕᰫ ʔamu), so this cell writes /fa/.
+    kfa: ["ಮೀಂದ್", "miːndɨ"],  // Burrow & Emeneau, DED 3687, p.328 (DSAL) "3687 Ta. nīntu (nīnti-) to swim ... Koḍ. mi·nd- (mi·ndi-) to swim." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=328; IPA: DED's · marks vowel length, so mi·nd- is /miːnd-/ (ಮೀ). The stem is written with a final virama and /ɨ/, like the row's tinnɨ. [verifier: DSAL page checked: 'Koḍ. mi·nd- (mi·ndi-) to swim.' DED writes plain nd (dental), not ṇḍ, and the IPA /miːndɨ/ is dental. The draft's surface ಮೀಂಡ್ uses retrofl]
   }
 };

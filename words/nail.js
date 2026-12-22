@@ -667,6 +667,10 @@ WORDS.nail = {
     mdh: "kuskus",
     pis: "plain",
     mnw: "plain",
+    rar: "plain",
+    tvl: "plain",
+    bxr: "kimusun",
+    esu: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1303,5 +1307,9 @@ WORDS.nail = {
     mdh: ["kanuku", "kanuku"],  // Juanmartí, Diccionario moro-maguindanao-español (1892), Spanish-Maguindanao part ""UÑA —Canucu"" https://archive.org/details/diccionariomoro00juangoog; IPA: Spanish c = /k/, written k as in the row; stress not stated, left unmarked like row kuda /kuda/
     pis: ["fingganel", "fiŋɡanel"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""fingganel n. fingernail; ongle. From: Eng. fingernail."" https://archive.org/details/pijindictionary; IPA: ngg = /ŋɡ/, other letters = IPA
     mnw: ["သၞေံ", "hənem"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online ""သၞေံ hənem noun Nail, claw. ... ရေက် သၞေံ တဲ to pare one's finger-nails"" http://sealang.net/mon/dictionary.htm; IPA: Shorto's phonetic transcription (the row's IPA follows Shorto, e.g. pròa, həmɛ̀aŋ)
+    rar: ["maikuku", "maikuku"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) entry maikuku "maikuku — Rarotonga(n) 1. Nail, claw, hoof. Maikuku rima, fingernail. … Maikuku vaevae, toenail." https://www.cookislandsdictionary.com/search?keywords=fingernail&dictionary=Action; IPA: regular Rarotongan orthography as in row
+    tvl: ["mania", "mania"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "claw — mania; fingernails — mania lima; toenails — mania vae" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
+    bxr: ["хюмһан", "xʲumhaŋ"],  // burlang.ru Buryat–Russian / Russian–Buryat dictionary (Бурятский язык онлайн) "ноготь → хюмһан; хюмһан: 1) ноготь; коготь; 2) перен. накипь (в котле)" IPA: row's Buryat reading: final (cf. үһэн /yheŋ/, хүн /xyŋ/)
+    esu: ["cetuk", "tʃətuk"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984), archive.org micro_IA41153349_0993 "cetuk (also cituk) fingernail, toenail, claw" https://archive.org/details/micro_IA41153349_0993; IPA: row's Yup'ik orthography c=tʃ, e=ə (cf. ciku /tʃiku/, keneq /kənəq/)
   }
 };

@@ -766,6 +766,7 @@ WORDS.hair = {
     kmb: "plain",
     sm: "plain",
     pis: "hera",
+    toj: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1516,5 +1517,6 @@ WORDS.hair = {
     kmb: ["lundemba", "lundemba"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Cabello, s., lundemba, VI (pl. jindemba); mbeta, IX."" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: row orthography phonemic, letters = IPA
     sm: ["lauulu", "lauulu"],  // G. Pratt, A Grammar and Dictionary of the Samoan Language (1893 ed.) ""Lauulu, s. the hair of the head."" https://archive.org/details/agrammaranddict00pratgoog; IPA: row orthography phonemic, toneless, letters = IPA (as ulu /ulu/)
     pis: ["hea", "hea"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""hea n. hair; cheveux. Hea blong hem blak." (gras 'hair' marked archaic, older speakers)" https://archive.org/details/pijindictionary; IPA: letters = IPA, as row bea /bea/
+    toj: ["tsoʼots", "tsoʔots"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "pelo. 1 - tso'ots. - Pelo axilar, stso'otsil jtumistik. - Tengo pelo crespo. tsunkul jtso'otsil." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule ts = ts, ʼ = ʔ (note: the same source gives 'olom for 'cabello', which is the row's head word; tsoʼots covers head and body hair)
   }
 };

@@ -652,6 +652,7 @@ WORDS.fruit = {
     gor: "plain",
     mdh: "plain",
     akl: "buna",
+    vro: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1271,5 +1272,6 @@ WORDS.fruit = {
     gor: ["hungo", "ˈhuŋo"],  // ABVD Gorontalo (language 12); Rosetta Gorontalo Swadesh List (archive.org rosettaproject_gor_swadesh-1) "ABVD fruit: huŋo; Rosetta fruit: huŋo" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: Two sources agree on huŋo; penultimate stress as the row (ˈtulu, ˈbuku)
     mdh: ["unga", "ˈʔuŋa"],  // ABVD Maguindanaon (language 685) via lexibank abvd "fruit: únga" https://abvd.eva.mpg.de/austronesian/language.php?id=685; IPA: ABVD marks stress on the first syllable; initial ʔ as row ina ˈʔina, apuy ˈʔapuj
     akl: ["bunga", "ˈbuŋa"],  // ABVD Aklanon (language 43); de la Cruz & Zorc 1969 Aklanon dictionary (ERIC ED145704) "ABVD fruit: bú:ŋah; dictionary búnga(h) (n) fruit; magbúnga to bear fruit" https://abvd.eva.mpg.de/austronesian/language.php?id=43; IPA: Stress on first syllable per ABVD/dictionary; optional final h left out with the surface
+    vro: ["puuvili", "ˈpuːvili"],  // Võro–Estonian dictionary synaq.org "puuvili → puu|vili -vi(l)lä (Rõugõ)" https://synaq.org/dict/index.php?vaade=raamat&syna=puuvili&suund=ev; IPA: uu=/uː/, initial stress as in row
   }
 };

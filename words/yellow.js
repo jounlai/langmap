@@ -988,6 +988,8 @@ WORDS.yellow = {
     ar_gulf: "asfar",
     afb: "asfar",
     ar_sy: "asfar",
+    enq: "plain",
+    bnn: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1930,5 +1932,7 @@ WORDS.yellow = {
     ar_gulf: ["أصفر", "ˈʔasˤfar"],  // Holes, Colloquial Arabic of the Gulf (Routledge 2010), Unit 4 vocabulary; also Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008) "Holes: áSfar/Süfur yellow. Feghali: ?asfar yellow" https://archive.org/details/colloquial-clive-holes-colloquial-arabic-of-the-gulf-the-complete-course-for-beg; IPA: Holes' transcription áSfar (S = ṣ, initial stress). Written like the row's red /ˈʔaħmar/.
     afb: ["أصفر", "ˈʔasˤfar"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), grammar (adjectives of colour) "?axzar green; ?asfar yellow; ?ahmar red" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source ?asfar (? = ʔ). Written like the row's red /ˈʔaħmar/. The source covers Qatari among the Gulf dialects.
     ar_sy: ["أصفر", "ˈʔasˤfar"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (colours lesson); Cowell, A Reference Grammar of Syrian Arabic "Lennane: asfar, safra, sefr yellow اصفر. Cowell: ʔaṣfar 'yellow' … ṣfarr 'to become yellow'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Cowell's phonemic ʔaṣfar. Written like the row's red /ˈʔaħmar/.
+    enq: ["salyepae", "saʎepae"],  // Lang, Adrianne (1973) Enga Dictionary with English Index, Pacific Linguistics C-20, ANU "salyepae (M) at yellow; satenge, talyepae (T). [M = Mai (Mae) dialect]; English index: yellow; salyepae" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: row rule ly=ʎ (row kambilyo /kambiʎo/, lyaa /ʎaː/); -pae adjective like row green sakapae
+    bnn: ["madiav", "madiav"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "madiav | 郡群布農語 | 黃色" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; ma- colour adjective like row madanghas red
   },
 };

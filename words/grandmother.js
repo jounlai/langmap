@@ -880,6 +880,8 @@ WORDS.grandmother = {
     arq: "one",
     urh: "unknown",
     tly: "unknown",
+    pau: "one",
+    dtp_kzj: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1704,5 +1706,7 @@ WORDS.grandmother = {
     arq: ["جدة", "ˈʒadda"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Grand'mère, جدة jadda. (A Alger, on dit : يمّا الكبيرة iemma elkbira.)" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration; ج = /ʒ/ as in the row's ʒməl
     urh: ["inenode", "inenode"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005) "inenode n. grandmother" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography
     tly: ["cicə", "dʒidʒə"],  // Russian Wiktionary (kaikki.org ru-edition extract), Talysh entry ҹиҹә "ҹиҹә (сущ.) — бабушка" IPA: Cyrillic ҹ written as Latin c = /dʒ/ (the Azerbaijani-style Latin the row uses); ә = ə
+    pau: ["mamang", "mamaŋ"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "mamang — grandmother or great-aunt. n." https://tekinged.com/?lookup=grandmother&direction=ep; IPA: Row: ng = /ŋ/; no ambiguous vowel.
+    dtp_kzj: ["oduʼ", "oduʔ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "odu' grandmother nenek; koodu' (can call someone as) grandmother" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=grandmother; IPA: Apostrophe = /ʔ/, written ʼ in this row (zaaʼ /zaaʔ/).
   },
 };

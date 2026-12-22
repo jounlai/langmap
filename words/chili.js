@@ -622,6 +622,8 @@ WORDS.chili = {
     abs: "chilli",
     pmi: "plain",
     sn: "pepper",
+    toj: "iihk",
+    huv: "plain",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1184,5 +1186,7 @@ WORDS.chili = {
     abs: ["cili", "tʃili"],  // D. Takaria & C. Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia (Pusat Pembinaan dan Pengembangan Bahasa), p. 35 "cili lombok: ale lupa bali -- di pasar engkau lupa membeli lombok di pasar; -- padi lombok kecil" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule c→tʃ (row writes j as dʒ: ujang /udʒaŋ/); page image checked
     pmi: ["ko35tso35", "ko˧˥tso˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi 212 'pepper, hot / chili': ko³⁵tso³⁵" https://github.com/lexibank/suntb; IPA: Sun's IPA
     sn: ["mhiripiri", "mʱiripiri"],  // Shona Wikipedia article 'Mhiripiri' (also in Hannan's Standard Shona Dictionary headword list) "'''Mhiripiri''' kana chitoronga (Chillies) idzinde rinobereka muchero unovava unoshandiswa kurunga usavi. Mhiripiri inoita ruvara rwutsvuku kana ichinge yaibva." https://sn.wikipedia.org/wiki/Mhiripiri; IPA: Row rule mh = mʱ (mhoro /mʱoro/); look-alike of the piripiri/pilipili route
+    toj: ["ʼich", "ʔitʃ"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "chile, 'ich. — Chile amarillo, k'anal 'ich. — Chile rojo, chakal 'ich" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography; initial ' written ʼ like the row's ʼolom; ch=tʃ
+    huv: ["kants", "kants"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "cants s 1. el chile (planta y su fruta) 2. la salsa picante" https://archive.org/details/huavesanmateodiccionario; IPA: dictionary c respelled k as the row does; like the row's nakants 'red'
   },
 };

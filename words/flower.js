@@ -747,6 +747,8 @@ WORDS.flower = {
     rw: "plain",
     hac: "gul",
     gsw_als: "blomo",
+    esu: "plain",
+    toj: "plain",
   },
   family2: {
     ku: "gul",
@@ -1464,5 +1466,7 @@ WORDS.flower = {
     rw: ["ururabyo", "uɾuɾabjo"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006), English-Kinyarwanda part "flower ururabyo; ikimuri;" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular Kinyarwanda orthography as the row uses it: r = /ɾ/ (umweru /umweɾu/), by = /bj/ (byiza /bjiza/). No length marked; the source gives none.
     hac: ["wilî", "wɪliː"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 111 (page scan checked) "w'ɪli, n. f. rose, flower. [Kd. gul]" https://archive.org/details/The_Dialect_of_Awroman; IPA: Same pattern as the row's winî /wɪniː/ (MacKenzie w'ɪni 'blood', on the same page): ɪ = short i, i = î /iː/.
     gsw_als: ["Blüm", "blyːm"],  // Martin & Lienhart, ElsWB II 156b, entry Bluem(e), Blum (Plŷm Str.), via Wörterbuchnetz API (lemid P03179) "Bluem(e), Blum [Plùamə Roppenzw. Hi.; ... Plyùm M.; Plŷm Str.; Plûm Betschd. Obröd. Lobs. Bühl W.; Pl. –ə ...] f." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=P03179; IPA: Strasbourg form Plŷm: ŷ = long ü. ElsWB P is the lenis, which the row writes b (Blüet /blyət/). [verifier: ElsWB confirms 'Plŷm Str.' The draft surface 'Bluem' is the Upper Alsatian lemma, and in this row 'ue/üe' reads as a diphthong (Blüet /blyət/), which clashes wi]
+    esu: ["naucetaaq", "nautʃətaːq"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "naucetaaq blossom; flower; plant # naucetaaq uituq 'the flower is blooming'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rules c = tʃ, e = ə, aa = aː
+    toj: ["nichim", "nitʃim"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "flor, nich, nichim. ... Muchas flores, jel ja nichimi." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule ch = tʃ
   }
 };

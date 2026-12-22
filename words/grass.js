@@ -730,6 +730,13 @@ WORDS.grass = {
     xqa: "ot",
     seh: "plain",
     ksb: "plain",
+    dru: "plain",
+    pwn: "plain",
+    bnn: "plain",
+    tay: "plain",
+    trv: "plain",
+    dtp_kzj: "plain",
+    jiu: "plain",
   },
   family2: {
     pt: "plain",
@@ -1430,5 +1437,12 @@ WORDS.grass = {
     xqa: ["ot", "ot"],  // English Wiktionary Module:Swadesh/data/xqa no. 60 (grass). Homonym of the row's fire 'ot' (Kashgari has both) "m[60] = {{term = "اُتْ", tr = "ot"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Regular transliteration, as fire ot /ot/
     seh: ["udzu", "udzu"],  // An Introductory Grammar of the Sena Language (1897), vocabulary "udzu, grass" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: regular orthography as in the row (dzuwa /dzuwa/)
     ksb: ["fovo", "fovo"],  // Steere, Collections for a Handbook of the Shambala Language (1867), vocabulary "Grass, fovo. Leaf, lufovo" https://archive.org/details/collectionsfora00steegoog; IPA: regular orthography as in the row
+    dru: ["ubulu", "ubulu"],  // 原住民族語言線上詞典 (ILRDF), 霧台魯凱語 "ubulu [霧台魯凱語] = 草" https://e-dictionary.ilrdf.org.tw; IPA: Regular orthography; same letters as the row's other cells
+    pwn: ["cemel", "tsəməɭ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "cemel [北排灣語] = 草" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: c→ts, e→ə, l→ɭ (kalevelevan→kaɭəvəɭəvan)
+    bnn: ["ismut", "ismut"],  // 原住民族語言線上詞典 (ILRDF), 郡群布農語 "ismut [郡群布農語] = 草 (also ismuut)" https://e-dictionary.ilrdf.org.tw; IPA: Regular orthography
+    tay: ["kʼman", "kʔman"],  // 原住民族語言線上詞典 (ILRDF), 賽考利克泰雅語 "kʼman [賽考利克泰雅語] = 草" https://e-dictionary.ilrdf.org.tw; IPA: Row rule ʼ→ʔ (gʼnux→ɡʔnux)
+    trv: ["spriq", "spɾiq"],  // 原住民族語言線上詞典 (ILRDF), 太魯閣語 (Truku) "spriq = 草" https://e-dictionary.ilrdf.org.tw; IPA: Row rule r→ɾ
+    dtp_kzj: ["sakot", "sakot"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "sakot grass, weeds rumput; sakot-sakot all sorts of grass; 'Ihikon no o sakot diho'. Please cut the grass.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    jiu: ["a33nɛ44", "a˧˧nɛ˦˦"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 218_grass: a³³nɛ⁴⁴" https://github.com/lexibank/suntb; IPA: Source IPA with tone letters
   }
 };

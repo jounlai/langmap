@@ -1128,6 +1128,7 @@ WORDS.snake = {
     ame: "plain",
     zh_han: "paimpi",
     ar_gulf: "plain",
+    kfa: "pampu",
   },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
@@ -2215,5 +2216,6 @@ WORDS.snake = {
     ame: ["shechep̃", "ʃetʃepʲ"],  // Peña 2024 Yanesha wordlist via lexibank northperulex "Yanesha' snake: ʃet͡ʃepʲ" https://github.com/lexibank/northperulex; IPA: IPA from Peña 2024; spelled in the row's Yanesha orthography (sh=ʃ, ch=tʃ, p̃=pʲ as in p̃a /pʲa/)
     zh_han: ["蛇", "źä"],  // StarLing database bigchina, character 蛇 "Character: 蛇 ... Western Han Chinese: liaj; Eastern Han Chinese: źä ... English meaning: snake" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=蛇; IPA: StarLing Eastern Han reading (row field)
     ar_gulf: ["ثعبان", "θuʕbaːn"],  // Feghali, Gulf Arabic (Dunwoody Press 2008), Lexicon (θ section) "θuʕbaan m. (pl. θaʕaabiin) snake" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription θuʕbaan (doubled vowel = long)
+    kfa: ["ಪಾಂಬ್", "paːmbɨ"],  // Burrow & Emeneau, DED 4085, p.362 (DSAL) "4085 Ta. pāmpu snake ... Ka. pāvu id. Koḍ. pa·mbï id." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=362; IPA: DED pa·mbï has a long a (·) and final ï=/ɨ/, written with a virama like the row's ನೀರ್ niːrɨ and ಕಾಲ್ kaːl.
   },
 };

@@ -784,6 +784,7 @@ WORDS.road = {
     ar_sd: "tariq",
     hac: "hratha",
     gsw_als: "strata",
+    dtp_kzj: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1555,5 +1556,6 @@ WORDS.road = {
     ar_sd: ["طريق", "tˤariːɡ"],  // Amery 1905, Sudan English-Arabic vocabulary "Road. Tarig. Sikka. Darib" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery Tarig (q > g as in the row's ˈɡahwa); long ī from the ي of طريق
     hac: ["řa", "raː"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 106 "ṙā, n. f. road; '~na, on the road; (see also luāy). [Kd. ṙe]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ṙ is MacKenzie's trilled r, so it is written /r/ here and not the flap ɾ. ā = /aː/. [verifier: Confirmed: 'ṙā, n. f. road; ~na, on the road'. The row writes MacKenzie's trilled ṙ as ř (řas /raːs/, řojyar /roːʒjaːɾ/), so the surface is changed from 'ra' to]
     gsw_als: ["Strass", "ʃtroːs"],  // Martin & Lienhart, ElsWB, entry Strass, via Trier Wörterbuchnetz API (lemid S05840) "Strass [ʿStrôs Liebsd. Bf. Str.; ʿStrós Steinbr. Ensish. Su. Co.; ʿStrûs Logelnh. Dü. Rapp. Ndhsn. ...] f. Strasse." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S05840; IPA: Strasbourg form ʿStrôs. ElsWB S = ʃ, as in the row's Schokela cell. ô = long o.
+    dtp_kzj: ["lahan", "lahan"],  // SIL Webonary Kadazan dictionary (slug kadazan), entry lahan 1 "lahan 1 road, way, path, route, footpath jalan, lorong ... Minompus isido diho' lahan do minamanau. He walked along the road." https://www.webonary.org/kadazan/; IPA: regular orthography, as row (tuhun /tuhun/)
   }
 };

@@ -429,6 +429,10 @@ WORDS.bicycle = {
     st: "two",
     ts: "plain",
     mui: "swift",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    trv: "plain",
   },
   family2: {
     ts: "two",
@@ -811,6 +815,10 @@ WORDS.bicycle = {
         st: "loan",
         ts: "plain",
         mui: "loan",
+        pwn: "plain",
+        dru: "plain",
+        bnn: "plain",
+        trv: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1182,6 +1190,10 @@ WORDS.bicycle = {
         st: "bicycle",
         ts: "plain",
         mui: "velociped",
+        pwn: "plain",
+        dru: "plain",
+        bnn: "plain",
+        trv: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1562,5 +1574,9 @@ WORDS.bicycle = {
     st: ["baesekele", "baesekele"],  // Nussbaum & Lijane, An Introduction to Spoken Sesotho (Peace Corps / Center for Applied Linguistics), ERIC ED048592 on archive.org "Ba tsamaea ka-baesekele — by bicycle; glossary: bicycle — baesekele" https://archive.org/details/ERIC_ED048592; IPA: regular orthography (identical in Lesotho and SA spelling) as in row
     ts: ["xikanyakanya / bayisikiri", "ʃikaɲakaɲa / bajisikiri"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod, archive.org "xikanyakanya — bicycle; bayisikiri — bicycle (loan)" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: regular orthography as in row (x = ʃ, ny = ɲ, y = j)
     mui: ["sepeda / kereto angin", "səpeda / kəreto aŋin"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "SEPEDA sepeda, kereta angin; KERETO ANGIN sepeda" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: row orthography with ə where Indonesian has pepet (row: bəras, səratus, kərtas); ng = ŋ
+    pwn: ["tulay", "tuɭaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Paiwan, 北排灣語 entry: tulay = 腳踏車 "tulay [北排灣語] = 腳踏車 ; tjukutjuku [北排灣語] = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: Row convention: l=/ɭ/, tj=/tʲ/, y=/j/ (row vitjuqan /vitʲuqan/, qayaqayam /qajaqajam/) [verifier: ILRDF: tulay [北排灣語] = 腳踏車 is confirmed. tjukutjuku is glossed 輪胎 (tyre), not bicycle, so it is removed.]
+    dru: ["lrikili", "ɭikili"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Rukai, 霧台魯凱語 entry "lrikili [霧台魯凱語] = 腳踏車 ; lrilrikili = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: lr=/ɭ/ as in row lrima /ɭima/
+    bnn: ["tanpu", "tanpu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "tanpu [郡群布農語] = 腳踏車 ; tampu = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values
+    trv: ["tdruy gakat", "tdɾuj ɡakat"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Truku entry "tdruy gakat = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: r=/ɾ/, y=/j/, g=/ɡ/ as in row bruwa /bɾuwa/, kumay /kumaj/
   }
 };

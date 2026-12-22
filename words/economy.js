@@ -335,6 +335,7 @@ WORDS.economy = {
     ext: "household",
     mai: "wealth",
     ar_gulf: "moderation",
+    ami: "order_people",
   },
   family2: {
     cs: "master",
@@ -622,6 +623,7 @@ WORDS.economy = {
         ext: "loan",
         mai: "learned",
         ar_gulf: "loan",
+        ami: "loan",
       },
       family2: {
         cs: "own",
@@ -906,6 +908,7 @@ WORDS.economy = {
         ext: "econ",
         mai: "artha",
         ar_gulf: "qtisad",
+        ami: "keizai",
       },
       family2: {
         cs: "gospod",
@@ -1191,5 +1194,6 @@ WORDS.economy = {
     ext: ["conomía", "konoˈmia"],  // es.wiktionary, entry 'conomía' (Extremeño) "conomía — sustantivo femenino (ext), variante economía: 1 (Ciencia) economía. Pron. /ko.noˈmi.a/" https://es.wiktionary.org/wiki/conom%C3%ADa; IPA: stated IPA in source
     mai: ["अर्थव्यवस्था", "ərtʰəʋjəʋəstʰaː"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "अर्थव्यवस्था [arthavyavastha] ना: अर्थव्यवस्था n. economy" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Devanagari reading per row convention (स्वतन्त्रता /sʋətəntrətaː/)
     ar_gulf: ["اقتصاد", "ʔiɣtisˤaːd"],  // Feghali, Gulf Arabic (Dunwoody 2008), p. 26 "MSA ʔiqtiṣaad → Gulf ʔiɣtiṣaad economy (example of q → ɣ)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription; OCR renders ɣ as y and loses the dot on ṣ — verifier should check page [verifier: Confirmed as the book's example of q → ɣ ('as غ') in Gulf dialects: MSA ʔiqtiṣaad → ʔiɣtiṣaad 'economy' (OCR shows ɣ as y). The glottal stop is restored, as in ]
+    ami: ["kicay", "kitsaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Amis (秀姑巒阿美語) "kicay — 經濟 (Japanese 経済 keizai loan)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (c=ts, y=j)
   }
 };

@@ -765,6 +765,8 @@ WORDS.leaf = {
     dzg: "plain",
     maw: "plain",
     ets: "plain",
+    lep: "plain",
+    kfa: "elay",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1502,5 +1504,7 @@ WORDS.leaf = {
     dzg: ["kôlu", "kòlú"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "kôlu kòlú n. 1 feuille verte green leaf 2 sauce sauce" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=leaf; IPA: Dictionary transcription; also means 'sauce' (homonym)
     maw: ["voo", "voː"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "voo Unit bɔndiri n 1 a leaf ... (pl. vaari: 'the groundnuts proliferate with leaves')" https://cloud-api.webonary.org/v1/search/entry/mampruli?text=leaf; IPA: Row rule: double vowel = ː
     ets: ["umhabe", "um̤abe"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "umhabe [um̤abe] n Leaf" https://cloud-api.webonary.org/v1/search/entry/etsako?text=leaf; IPA: Dictionary IPA
+    lep: ["ᰇᰨᰜᰬᰱ", "cʰolep"],  // French Wiktionary, Lepcha entry ᰇᰨᰜᰬᰱ (nom commun), kaikki.org frwiktionary extract "ᰇᰨᰜᰬᰱ — Nom commun — Feuille. \cʰo.lep\" https://fr.wiktionary.org/wiki/ᰇᰨᰜᰬᰱ; IPA: Wiktionary IPA \cʰo.lep\ with the dot removed. The row writes ᰇ as cʰ (ᰇᰨ cʰo 'book', ᰇᰨᰀᰨ cʰoko 'paper').
+    kfa: ["ಎಲಕಂಡ", "elakaɳɖa"],  // Burrow & Emeneau, DED 497, p.48 (DSAL) "497 Ta. ilai leaf, petal ... Ka. ele, ela id. Koḍ. elakaṇḍa id." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=48; IPA: DED ṇḍ = /ɳɖ/, written as in the row's ಮಂಡೆ maɳɖe.
   }
 };

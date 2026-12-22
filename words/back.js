@@ -690,6 +690,8 @@ WORDS.back = {
     lus: "plain",
     iba: "plain",
     fan: "plain",
+    dtp_kzj: "plain",
+    tsj: "plain",
   },
   family2: {
     it_dan: "skina",
@@ -1353,5 +1355,7 @@ WORDS.back = {
     lus: ["hnungzang", "n̥uŋzaŋ"],  // English-Mizo Dictionary (1997); Lorrain & Savidge, Grammar and Dictionary of the Lushai Language (1898) "back (bak; n) hnungzang / 1898: Hnung-zang, (s.) the back." https://archive.org/details/dli.language.0175; IPA: hn = /n̥/ as in the row (hnah /n̥aʔ/)
     iba: ["belakang", "bəlakaŋ"],  // Richards, An Iban-English Dictionary (1981) "belakang. (M.) Back, rear, behind ... b. ia pedis, his back hurts" https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban orthography as in the row (benih /bənih/)
     fan: ["mvus", "mvus"],  // Largeau, Encyclopédie pahouine (1901), French-Pahouin dictionary "Dos (partie postérieure de la poitrine), Mvous : dans le dos, e mvuus" https://archive.org/details/encyclopdiepaho00larggoog; IPA: French spelling ou = /u/, written u in the row's modern orthography
+    dtp_kzj: ["hikud", "hikud"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "hikud (the) back belakang; 'Au' po kadansaan zosido do miikau tu' oluahan do hikud dau. She couldn't sit comfortably yet because her back hurts.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    tsj: ["tshiŋ", "tsʰiŋ"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 258_backofbody: tshiŋ" https://github.com/lexibank/suntb; IPA: Source IPA; h→ʰ like row's phom→pʰom
   }
 };

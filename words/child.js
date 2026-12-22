@@ -741,6 +741,9 @@ WORDS.child = {
     mui: "plain",
     tyz: "plain",
     lhu: "plain",
+    pau: "plain",
+    gwc: "bacce",
+    tkr: "bala",
   },
   family2: {
     krc: "bala",
@@ -1461,5 +1464,8 @@ WORDS.child = {
     mui: ["budak", "budak"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BUDAK anak, remaja; BUDAK KECIK anak kecil" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row (final k written /k/ as in telok, palak)
     tyz: ["đếch", "ɗəjk̟̚˧˥"],  // Lương Bèn, Từ điển Tày–Việt (2011) "Đếch trẻ con. Ngòi ~: trông [trẻ]; Đếch tò ~: trẻ con đánh nhau." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography following row's lếch /ləjk̟̚˧˥/ (iron)
     lhu: ["ɔ̀-yâ", "ɔ̀jâ"],  // Matisoff 78 MLBM #27 via STEDT; Matisoff 74 TJLB (yâ child/son) "ɔ̀-yâ | child | Lahu (Black) | Matisoff 78 MLBM; yâ | child / son | Matisoff 74 TJLB" https://stedt.berkeley.edu/; IPA: row converts y→j, hyphen dropped
+    pau: ["ngalek", "ˈŋalək"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "ngalek — child; baby; anyone younger than speaker; sweetheart; fiance(e); pinkie; small finger. n." https://tekinged.com/?lookup=child&direction=ep; IPA: Identical to the row's littlefinger cell ngalek /ˈŋalək/. The same entry glosses both 'child' and 'pinkie'.
+    gwc: ["بٞچئی", "batɕɑj"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "بٞچئی LH nmasc بچہ child" https://cloud-api.webonary.org/v1/search/entry/gawri?text=child; IPA: ٞ = /a/; چئی as in the row's tea چئی /tɕɑj/.
+    tkr: ["бала", "bala"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "bala isim I, II (-bı) 1 I, II Az bala ребёнок Eng child 2 III ... young animal (synonyms listed: çoçğa, t`ı`ğa, uşax)" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=child; IPA: Plain letters, transliterated directly from Latin bala to Cyrillic.
   }
 };

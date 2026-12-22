@@ -580,6 +580,7 @@ WORDS.japan = {
     gsw: "europe",
     ar_ma: "europe",
     th_isan: "hokkien",
+    dtp_kzj: "hokkien",
   },
   routes: {
     nihon: {"color":"#dc2626","emoji":"☀️","en":"reads 日本 itself","ja":"漢字 日本 を自分で読む","ko":"한자 日本을 직접 읽음","zh":"自己读汉字\"日本\"","yue":"自己讀漢字「日本」","vi":"tự đọc chữ 日本","th":"อ่านอักษร 日本 เอง","id":"membaca aksara 日本 sendiri","hi":"日本 को ख़ुद पढ़ना","de":"liest 日本 selbst","fr":"lit 日本 lui-même","it":"legge 日本 da sé","es":"lee 日本 por sí mismo","pt":"lê 日本 por si","ru":"своё чтение 日本","uk":"власне читання 日本","ar":"يقرأ 日本 بنفسه","he":"קורא את 日本 בעצמו","sw":"husoma 日本 yenyewe"},
@@ -1102,5 +1103,6 @@ WORDS.japan = {
     gsw: ["Japan", "ˈjaːpan"],  // Unicode CLDR locale data, Swiss German (gsw) territory names, key JP ""JP": "Japan"" https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/gsw/territories.json; IPA: German-type spelling read the same way as the row's korea=Korea /koˈreːa/ (j = /j/, stressed long a); stress mark kept to match the row
     ar_ma: ["يابان", "jaːbaːn"],  // Harrell et al., A Dictionary of Moroccan Arabic ""yaban Japan"; "yabani pl. -yen Japanese"; English part: "Japan - yaban."" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell yaban; full vowels a written long as in row (ljuːnaːn)
     th_isan: ["ญี่ปุ่น", "jiː˧˥˨pun˦"],  // esan108.com พจนานุกรมภาษาอีสาน (คำพูน บุญทวี) + Typhoon Isan phonetic dictionary "ญี่ปุ่น [ยี่-ปุ่น] แปลว่า ชื่อชาติหนึ่งอยู่ทางตะวันออกของจีน; Typhoon: ญี่ปุ่น j iː ˧˥˨ . p u n ˦" https://esan108.com/dict/view/ญี่ปุ่น; IPA: Typhoon Isan dictionary IPA
+    dtp_kzj: ["Jipun", "dʒipun"],  // SIL Webonary Kadazan dictionary, example under angkat 1 / magangkat "Magangkat iho' kapal do tumau kumaa id pogun Jipun. The ship is transporting the oil to Japan. Kapal itu mengangkut minyak ke Jepun." https://www.webonary.org/kadazan/; IPA: row rule j=dʒ (row lajaʼ /ladʒaʔ/)
   },
 };

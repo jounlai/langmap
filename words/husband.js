@@ -1028,6 +1028,8 @@ WORDS.husband = {
     auj: "man",
     ruq: "man",
     zh_han: "wopito",
+    dru: "own",
+    nhx: "own",
   },
   family2: {
     no: "man",
@@ -2023,5 +2025,7 @@ WORDS.husband = {
     auj: ["amə̀dən", "aˈmədən"],  // English Wiktionary, Appendix:Awjila Swadesh list "41 | husband | amə̀dən"; IPA: Row grave-accent stress convention; homonym lock man/husband
     ruq: ["bărbat", "bərˈbat"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "husband = bărbat (man = bărbat, mascur)"; IPA: Same word and IPA as the row's man bărbat /bərˈbat (homonym lock man/husband)
     zh_han: ["夫", "pwa"],  // StarLing database bigchina, character 夫 "Character: 夫 ... Western Han Chinese: pa; Eastern Han Chinese: pwa ... English meaning: man, husband; suffix for men in various occupations" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=夫; IPA: StarLing Eastern Han reading (row field)
+    dru: ["tawane", "tawanə"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "tawane — 丈夫" https://e-dictionary.ilrdf.org.tw/; IPA: the row writes Budai e as ə (lridame /ɭidamə/)
+    nhx: ["ihue̱huej", "iweːweh"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "ihue̱huej, ihué̱j s. pos. esposo, marido (su) Véase: hue̱huej (p. 55); Spanish index: esposo m. ihuehuej, itahuícal" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, hu=w, j=h); possessed citation form, as the dictionary lists it
   },
 };

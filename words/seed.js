@@ -634,6 +634,9 @@ WORDS.seed = {
     fj: "plain",
     cbk: "plain",
     pis: "plain",
+    esu: "plain",
+    toj: "plain",
+    rar: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1235,5 +1238,8 @@ WORDS.seed = {
     fj: ["sore", "sore"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872/1890) ""Sore,-na, n. the seed of plants."; English part: "Seed, of plants, sore,-na"" https://archive.org/details/fijianenglishand00hazl; IPA: row orthography; s, o, r, e = IPA
     cbk: ["pipita", "piˈpitaʔ"],  // Riego de Rios, A Composite Dictionary of Philippine Creole Spanish (1989) ""pipita /pipItaq/ n (Sp) Seed. CV do TR do ZM do"" https://archive.org/details/ERIC_ED335965; IPA: source phonemic transcription; capital = stress, q = glottal stop
     pis: ["sid", "sid"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""sid n. seed; graine. Samfala sid ia mifala peem kam long Dodo Krik."" https://archive.org/details/pijindictionary; IPA: letters = IPA
+    esu: ["iiqupak", "iːqupak"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "iiqupak seed; by extension single fish egg; single bead; any other seed-like thing" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rule ii = iː, q = q
+    toj: ["ʼinat", "ʔinat"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "semilla. 1 - 'inat, 'intilal, b'ak'. - No hay semilla, mey 'inat." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row writes initial glottal stop ʼ = ʔ (ʼolom /ʔolom/)
+    rar: ["ʻua", "ʔua"],  // Buse & Taringa, Cook Islands Maori Dictionary 1995 (s.v. nga'a) "Germinate, sprout (of seeds). Kua nga'a taku 'ua kapati. My cabbage seeds have germinated; 'E 'ua tōmati nga'a meitaki ta kōtou. Your tomato seeds have sprouted nicely" https://archive.org/details/20240614_20240614_1606; IPA: row rule ʻ = ʔ; same form as row's fruit/egg ʻua (homonym lock)
   }
 };

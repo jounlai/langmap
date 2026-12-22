@@ -715,6 +715,7 @@ WORDS.soap = {
     twm: "plain",
     djr: "sabun",
     osx: "wash",
+    tvl: "sapo",
   },
   family2: {
     zh_jn: "other",
@@ -1439,5 +1440,6 @@ WORDS.soap = {
     twm: ["jik13tsi53", "jik˩˧tsi˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 462_soap: jik¹³tsi⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA
     djr: ["djäbu", "ɟaːbu"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "djäbu soap (Etymology: Mkr, Bug saäbuŋ, Mal sabun)" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
     osx: ["lothar", "ˈlɔθar"],  // en.wiktionary lothar (Old Saxon) "lothar, noun (neuter): nitre used as soap, soap; foam, lather. From Proto-West Germanic *lauþr, from Proto-Germanic *lauþrą ('that which is used for washing, lye soap'). /ˈlɔ.θar/" https://en.wiktionary.org/wiki/lothar; IPA: Wiktionary /ˈlɔ.θar/ written in the row's style (short o as o, th = θ as in ertha /ˈerθa/) [verifier: Wiktionary confirms '# nitre used as soap, soap' with IPA /ˈlɔ.θar/. The source's ɔ should be kept, as the row keeps ɔ in hōrian /ˈhɔːrjan/, so the IPA becomes ]
+    tvl: ["sopu", "sopu"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "soap — sopu" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
   },
 };

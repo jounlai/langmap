@@ -671,6 +671,12 @@ WORDS.fly = {
     ar_gulf: "tara",
     kaa: "uc",
     ngl: "plain",
+    tay: "plain",
+    ctu: "plain",
+    toj: "plain",
+    huv: "plain",
+    kgp: "plain",
+    tsz: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1310,5 +1316,11 @@ WORDS.fly = {
     ar_gulf: ["يطير", "jtˤiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), verbal nouns of hollow verbs "taar/ytiir tayaraan flying" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source imperfect ytiir, in the row's imperfect 3sg form (eat ياكل /jaːkil/). Emphatic from the spelling طار/يطير.
     kaa: ["ushıw", "uˈʃɯw"],  // Savelyev & Robbeets, Turkic Basic Vocabulary (lexibank savelyevturkic), Karakalpak from Baskakov 1958 "KaraKalpak | 78_flyv | uš | uʃ (baskakov1958;baskakov1967)" https://github.com/lexibank/savelyevturkic; IPA: Source IPA of the stem uʃ; -ıw infinitive as in the row's janıw; sh = /ʃ/ as in pıshıq pɯˈʃɯq
     ngl: ["ovava", "ovava"],  // Lomwe–English dictionary, SIL Webonary "ovava v fly (ekulihi n fly = the insect)" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=fly; IPA: Row rule: letters = phonemes; o- infinitive
+    tay: ["mlakaʼ", "mlakaʔ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Atayal (賽考利克泰雅語 Squliq) "mlakaʼ — 飛 (root lakaʼ; actor-focus form, like the row's msyaq laugh and maniq eat)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (ʼ=ʔ)
+    ctu: ["wejlel", "wehlel"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), archive.org choldiccionarioed3 "wejlel vi volar: Mach mejlix ti wejlel jini mut come tsa' xujli i wich'. El pájaro ya no puede volar porque se le quebró el ala" https://archive.org/details/choldiccionarioed3; IPA: Aulie spelling as the row's (j=h); -el intransitive form like the row's chämel 'die'
+    toj: ["jujpi", "huhpi"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "volar. 1 - jujpi, lujpi, lupupi, 'ajni, b'ojti. — El zopilote vuela, wa xjujpi ja 'useji" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (j=h)
+    huv: ["ajlüel", "ahlɨel"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "volar: vuela vi ajlüel; vuela lentamente andapndapüy (p. 281)" https://archive.org/details/huavesanmateodiccionario; IPA: read from the page image; ü=ɨ, j=h as in the row; 3sg verb form like the row's atsaj 'eat'
+    kgp: ["tẽ", "tẽ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "tẽ v.i.sg. voar. Jógóg vỹ, kynhmỹ tẽ tĩ. O gavião voa lá no alto (p. 85); pl. tẽgtẽ" https://archive.org/details/kaingangdicionario; IPA: tilde = nasal, read from the page image
+    tsz: ["karani", "kaɾani"],  // Diccionario purépecha–español / español–purépecha (ILV), archive.org purepechadiccionario "karani volar (Purépecha–Español; also a homonym karani escribir); Español–Purépecha: volar karani" https://archive.org/details/purepechadiccionario; IPA: Purépecha practical orthography as the row uses it (r=ɾ); stress left unmarked like the row's uarhini /waɽini/
   }
 };

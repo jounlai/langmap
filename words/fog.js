@@ -633,6 +633,9 @@ WORDS.fog = {
     mui: "kabut",
     gsw_als: "nebhos",
     tzo: "plain",
+    nhx: "plain",
+    toj: "plain",
+    tsz: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1231,5 +1234,8 @@ WORDS.fog = {
     mui: ["kabut", "kabut"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "KABUT kabut, embun" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row
     gsw_als: ["Nëbel", "nævl"],  // Martin & Lienhart, ElsWB I 749b, entry Nëbel, via Trier Wörterbuchnetz API (lemid N00031) "Nëbel [Nápl S.; Náwl Su. Ensish. ...; Nawl M. K. Z. Han. Wörth Betschd.; Næwl Str. Sufflenh. Ndrröd. Selz W.; ...] m. 1. Nebel." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=N00031; IPA: Strasbourg form Næwl. The ElsWB lemma is kept as the surface, as in the row's Schokela cell; w is written v as the row does.
     tzo: ["lumal tok", "lumal tok"],  // Laughlin 1975, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (Smithsonian Contributions to Anthropology 19), archive.org micro_IA41153030_0583 "lumal tok, nphr(natt & n)5. fog, mist." https://archive.org/details/micro_IA41153030_0583; IPA: Plain Tzotzil orthography; it matches the row's tok /tok/ 'cloud' and lum /lum/ 'earth'.
+    nhx: ["a̱po̱ꞌ", "aːpoːʔ"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "po̱cti s. humo … a̱po̱' s. neblina; taa̱po̱ctaj adj. haber neblina (p. 111)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, ꞌ = ʔ); the row has po̱cti /poːkti/ for smoke
+    toj: ["ʼason", "ʔason"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "neblina, ‘ason. — Entramos en la neblina, ‘ochtik ti b'a ‘ason; niebla, ‘ason" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography; initial ‘ written ʼ like the row's ʼolom /ʔolom/
+    tsz: ["xumu", "ʃumu"],  // Diccionario purépecha–español / español–purépecha (ILV), archive.org purepechadiccionario "xumu [sumu] neblina (Purépecha–Español); Español–Purépecha: neblina xumu [sumu]" https://archive.org/details/purepechadiccionario; IPA: Purépecha practical orthography (x=ʃ); stress left unmarked like the row's uarhini
   }
 };

@@ -624,6 +624,8 @@ WORDS.cheese = {
     gez: "jubn",
     kmb: "caseus",
     mnw: "plain",
+    crk: "other",
+    koi: "syr",
   },
   routes: {
     caseus: {"color":"#d97706","emoji":"🧀","en":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","ja":"ラテン語 cāseus（Käse, cheese, queso, keju, チーズ）","ko":"라틴어 cāseus (Käse, cheese, queso, keju, チーズ)","zh":"拉丁语 cāseus（Käse、cheese、queso、keju、チーズ）","yue":"拉丁文 cāseus（Käse、cheese、queso、keju、チーズ）","vi":"tiếng Latin cāseus (Käse, cheese, queso, keju, チーズ)","th":"ละติน cāseus (Käse, cheese, queso, keju, チーズ)","id":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","hi":"लैटिन cāseus (Käse, cheese, queso, keju, チーズ)","de":"lateinisch cāseus (Käse, cheese, queso, keju, チーズ)","fr":"le latin cāseus (Käse, cheese, queso, keju, チーズ)","it":"il latino cāseus (Käse, cheese, queso, keju, チーズ)","es":"el latín cāseus (Käse, cheese, queso, keju, チーズ)","pt":"o latim cāseus (Käse, cheese, queso, keju, チーズ)","ru":"латинское cāseus (Käse, cheese, queso, keju, チーズ)","uk":"латинське cāseus (Käse, cheese, queso, keju, チーズ)","ar":"اللاتينية cāseus (Käse, cheese, queso, keju, チーズ)","he":"הלטינית cāseus (Käse, cheese, queso, keju, チーズ)","sw":"Kilatini cāseus (Käse, cheese, queso, keju, チーズ)"},
@@ -1190,5 +1192,7 @@ WORDS.cheese = {
     gez: ["ግብነት", "ɡəbnat"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. gəbnat (English index: cheese gəbnat) "gəbnat, gʷəbnat ... 'cheese, coagulated milk'; gabana 'make cheese' (denominative); from Ar. ǧubn 'cheese'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration, as the row; loan from Arabic is stated
     kmb: ["heju", "heʒu"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Queijo, s., heju, IX (aport.)."" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: row rule j = /ʒ/ (mbeji /mbeʒi/, hoji /hoʒi/)
     mnw: ["ဍာ်တှ်ကၠောံ", "ɗaik tɔh kəlɒʔ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online ""ဍာ် တှ် ကၠောံ daik tɔh kəlɒˀ noun cheese"" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription; daik written ɗaik as in the row's water/ice cells
+    crk: ["ᒫᑿᐦᐃᑲᐣ", "maːkwahikan"],  // itwêwina Plains Cree dictionary (ALTLab), citing Maskwacîs Dictionary 1998 and Alberta Elders' Cree Dictionary "mâkwahikan — Cheese. MD Maskwacîs Dictionary; mâkwahikan NI — Cheese AECD; WordNet (n) cheese#1" https://itwewina.altlab.app/search?q=cheese; IPA: SRO mâkwahikan: â=/aː/; written in syllabics like the row (ᑲᐢᑲᐘᐣ)
+    koi: ["сыр", "sɨr"],  // Перем коми кывкуд (Komi-Permyak–Russian dictionary) on dict.fu-lab.ru "сыр [сыр] I сыр II бахрома" IPA: ы=/ɨ/ as in row кымӧр /kɨmər/
   },
 };

@@ -877,6 +877,8 @@ WORDS.window = {
     szy: "plain",
     zh_han: "chuang",
     tn: "fenestra",
+    gwc: "khidki",
+    dtp_kzj: "plain",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1707,5 +1709,7 @@ WORDS.window = {
     szy: ["sasingalan", "sasiŋalan"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "sasingalan 窗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
     zh_han: ["窗", "ṣhōŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 窗 (same character as the zh_tang cell) "Character: 窗 ... Eastern Han Chinese: ṣhōŋ ... Middle Chinese: c̣hạuŋ ... English meaning: window" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=窗; IPA: Starostin's Eastern Han reading as given
     tn: ["fensetere", "fensetere"],  // Matumo, Setswana-English-Setswana Dictionary (1993) (same in Brown 1895) "window N., seipone; seboni; fensetere [For]; _ in a hut, without glass, letshofa" https://archive.org/details/setswana-en; IPA: regular Setswana orthography; e written /e/ as in the row's metsi /metsi, molelo /molelo. seipone (listed first) is also 'mirror', so the loanword fensetere was chosen
+    gwc: ["کِڑکٞئی", "kiɽkaj"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کِڑکٞئی nfem کھڑکی window (also چوئی دٞریٹ H nfem window)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=window; IPA: -کٞئی = /kaj/, as in the row's chili مٞرچکٞئی /martɕakaj/; ڑ = /ɽ/ (ہڈ /hɑɽ/).
+    dtp_kzj: ["titihion", "titihion"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "titihion tihiu (a) window, dormer; (an) opening tingkap, ruang terbuka" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=titihion; IPA: Transparent orthography.
   },
 };

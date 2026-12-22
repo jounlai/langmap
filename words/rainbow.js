@@ -971,6 +971,7 @@ WORDS.rainbow = {
     yux: "plain",
     nha: "plain",
     ers: "plain",
+    dtp_kzj: "plain",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1894,5 +1895,6 @@ WORDS.rainbow = {
     yux: ["кужууд-оҥораа / кужуун-шөрильэ", "kuʒuːdoŋorɑː / kuʒuːnʃøriʎə"],  // NorthEuraLex 0.9 (Lexibank northeuralex), language Southern Yukaghir (= Kolyma Yukaghir, yux), Dellert et al. 2020 "Southern Yukaghir | rainbow | kužūd-oŋorā [kuʒuːdoŋorɑː]; kužūn-šöriľə [kuʒuːnʃœriʎə]" https://github.com/lexibank/northeuralex; IPA: The IPA comes from the NorthEuraLex segments, with œ changed to ø to match the row (пукөльэ /pukøʎə). The Cyrillic was built with the row's own spelling rules: (compare оожии /oːʒiː, аҥа /aŋa, пукөльэ /pukøʎə). NorthEuraLex lists both words for rainbow, so both are given.
     nha: ["minara", "minaɹa"],  // Lexibank bowernpny (Bowern 2012 Pama-Nyungan / Chirila database), doculect Nhanta, citing Bowern2012 "Nhanta-234_rainbow-1 | rainbow | <min-a-ra> | segments m i n + a + ɹ a" https://github.com/lexibank/bowernpny; IPA: The IPA is the dataset's segments (m i n a ɹ a). The source marks morpheme breaks with hyphens and angle brackets; these are left out of the surface form. The row also writes r for an approximant (nhuntira /n̪untiɹa).
     ers: ["mɛkʰuaʴ", "mɛ˥˥kʰuaʴ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "16_rainbow 虹: mɛ⁵⁵khuaʴ⁵⁵"; IPA: source transcription
+    dtp_kzj: ["bohuntung", "bohuntuŋ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "bohuntung rainbow pelangi" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=rainbow; IPA: Transparent orthography (ng = /ŋ/).
   },
 };

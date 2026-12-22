@@ -759,6 +759,8 @@ WORDS.tuesday = {
     xkz: "plain",
     rut: "plain",
     tlh: "unknown",
+    enq: "unknown",
+    bnn: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1457,5 +1459,7 @@ WORDS.tuesday = {
     xkz: ["lhakpa", "l̥akpa"],  // English Wiktionary ལྷག་པ (Kurtöp), kaikki.org Kurtöp dump "ལྷག་པ (lhakpa) noun "Tuesday" [l̥ɐ́k.pɐ]; Related to Dzongkha ལྷག་པ (lhag pa, “Tuesday”)" https://en.wiktionary.org/wiki/ལྷག་པ; IPA: Wiktionary [l̥ɐ́k.pɐ]; tone dropped, ɐ written a as row karma/karma
     rut: ["гьаӏрба", "haˤrba"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry; dialects саласат) "Rutul 14-640 Tuesday гьаІрба (haˤrba)" https://ids.clld.org/; IPA: IDS transliteration; гь = h as row гьутхьун /hutxun
     tlh: ["povjaj", "pʰovdʒɑdʒ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-11-p), Saarbrücken qepHom'a' 2013 "povjaj | n | Tuesday | [1] {Saarbrücken qepHom'a' 2013:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography as in the row (p = pʰ, j = dʒ as qIj /qʰɪdʒ/, a = ɑ) [verifier: Entry confirmed: 'povjaj | n | Tuesday'. The row writes final j as dʒ too (monday DaSjaj /ɖɑʂdʒɑdʒ/, sunday jaj wa' /dʒɑdʒ wɑʔ/), so the IPA is pʰovdʒɑdʒ and no]
+    enq: ["Tunde", "tunde"],  // SIL Enga Dictionary (Webonary), entry Tunde "Tunde* n Tuesday" https://cloud-api.webonary.org/v1/search/entry/enga?text=Tuesday; IPA: row rule surface = IPA (nd as in row andu /andu/)
+    bnn: ["asidusa", "asidusa"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "asidusa | 郡群布農語 | 星期二" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; same build as row monday asitasa
   },
 };

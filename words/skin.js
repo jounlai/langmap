@@ -692,6 +692,8 @@ WORDS.skin = {
     kjg: "plain",
     gor: "plain",
     srr: "plain",
+    tvl: "plain",
+    esu: "plain",
   },
   family2: {
     tr: "teri",
@@ -1352,5 +1354,7 @@ WORDS.skin = {
     kjg: ["həmpuːr", "həmpuːr"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) "skin: hǝmpu:r; skin: mh pu:r" https://archive.org/download/rosettaproject_kjg_swadesh-1/kjg.txt; IPA: Phonetic transcription in the list (first source; second is the same root with reduced prefix)
     gor: ["alipo", "ʔaˈlipo"],  // ABVD Gorontalo (language 12); Rosetta Gorontalo Swadesh List "ABVD skin: ʔalipo; Rosetta skin: ʔalipo" https://abvd.eva.mpg.de/austronesian/language.php?id=12; IPA: Both give ʔalipo; initial ʔ and penultimate stress as row apula ʔaˈpula, alinguwa ʔaliˈŋuwa
     srr: ["ɗol", "ɗol"],  // Rosetta Project, Serer-Sine Swadesh List "skin: ɗol" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; ɗ as row ɓaal/fiɗel
+    tvl: ["pakili", "pakili"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "skin — pakili; skin (verb) — fole te pakili" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
+    esu: ["amiq", "amiq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "amiq pelt, skin * tertulit amiit maqarcet'lartut lynx skins feel soft and warm" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography
   }
 };

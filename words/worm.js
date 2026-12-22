@@ -625,6 +625,15 @@ WORDS.worm = {
     tzo: "plain",
     pis: "wrmis",
     mnw: "plain",
+    dru: "plain",
+    pwn: "plain",
+    bnn: "plain",
+    tay: "plain",
+    trv: "plain",
+    acn: "plain",
+    jiu: "plain",
+    cng: "plain",
+    tsj: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1220,5 +1229,14 @@ WORDS.worm = {
     tzo: ["lukum", "lukum"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed.) ""lukum, s. la lombriz, la tenia solitaria"; Spanish index: "lombriz; lukum"" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a2.pdf; IPA: row orthography phonemic, letters = IPA
     pis: ["wom", "wom"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""wom n. worm, earthworm; vers, vers de terre. Olketa wom ia mifala save fising long olketa." (OCR 'worn'; alphabetised between wolston and wonim)" https://archive.org/details/pijindictionary; IPA: letters = IPA
     mnw: ["ကြုတ်တိ", "krɔt tɔeʔ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online ""ကြုတ် တိ krɔt¹ tɔeˀ noun earthworm" (syn. ပကောတ် တိ pəkot tɔeˀ)" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription; tɔeʔ as the row's earth တိ /tɔeʔ/
+    dru: ["katudray", "katuɖai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 (Budai Rukai) "katudray [霧台魯凱語] = 蚯蚓" https://e-dictionary.ilrdf.org.tw; IPA: Row orthography rules: dr→ɖ, word-final ay written ai as in acilay→aˈtsilai, apoy→aˈpoi
+    pwn: ["qatjurai", "qatʲuɾai"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "qatjurai [北排灣語] = 蚯蚓 (variant ʼatjudray in ʼ-dialects; row is a q-dialect: qadaw, qudjalj)" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: tj→tʲ (vitjuqan→vitʲuqan), r→ɾ
+    bnn: ["takiluhaz", "takiluhað"],  // 原住民族語言線上詞典 (ILRDF), 郡群布農語 "takiluhaz [郡群布農語] = 蚯蚓" https://e-dictionary.ilrdf.org.tw; IPA: Row rule z→ð (sapuz→sapuð)
+    tay: ["bisu", "bisu"],  // 原住民族語言線上詞典 (ILRDF), 賽考利克泰雅語 (Squliq Atayal) "bisu [賽考利克泰雅語] = 蚯蚓" https://e-dictionary.ilrdf.org.tw; IPA: Regular orthography
+    trv: ["bisur", "bisuɾ"],  // 原住民族語言線上詞典 (ILRDF), 太魯閣語 (Truku) "bisur = 蚯蚓" https://e-dictionary.ilrdf.org.tw; IPA: Row rule r→ɾ (karat→kaɾat)
+    acn: ["ta55", "ta˥˥"],  // Sun Hongkai et al. 1991 藏缅语语音和词汇, via lexibank suntb (Achang) "Achang 166_earthworm: ta⁵⁵ (insect-worm 169: pau³¹)" https://github.com/lexibank/suntb; IPA: Source IPA with Chao tone numbers, converted exactly as the row's other Sun-derived cells (ti55 /ti˥˥)
+    jiu: ["pu33tɯ33", "pu˧˧tɯ˧˧"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 166_earthworm: pu³³tɯ³³" https://github.com/lexibank/suntb; IPA: Source IPA; tone numbers to letters as in row (mi33 /mi˧˧)
+    cng: ["qhsɑ bu lu", "qʰsɑ bu lu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Mawo Qiang = Northern Qiang) "MawoQiang 166_earthworm: qhsɑ bu lu (insect-worm 169: bu lu)" https://github.com/lexibank/suntb; IPA: Source IPA; row surfaces equal Sun's Mawo forms (water tsə, eat dzə, grass dʐu), h→ʰ in IPA as in row khuə→kʰuə
+    tsj: ["jiŋbu", "jiŋbu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo/Medog Tsangla) "MotuoTsangla 166_earthworm: jiŋbu (insect-worm 169: bu)" https://github.com/lexibank/suntb; IPA: Source IPA; row already matches Sun's Motuo forms (sky ŋam, water ri, fire mi) and has IPA-form surfaces (pʰabaŋ, roŋɕambu)
   }
 };

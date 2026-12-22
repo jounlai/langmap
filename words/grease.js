@@ -619,6 +619,8 @@ WORDS.grease = {
     kab: "plain",
     kln: "plain",
     lhu: "plain",
+    toj: "plain",
+    rar: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1212,5 +1214,7 @@ WORDS.grease = {
     kab: ["tassemt", "tasːəmt"],  // Dallet, Dictionnaire français-kabyle (1985), archive.org dallet-partie-1; Freelang Kabyle dictionary "Dallet: "Graisse : ddhen DHN 135. lidam LDM 444, tasemt, tassemt, SM 778." | Freelang: "grease | tassemt"" https://archive.org/details/dallet-partie-1; IPA: regular Kabyle orthography: double letter = long consonant, e = ə (row yemma /jəmːa)
     kln: ["mwaita", "mwaita"],  // Freelang Kipsigis-English online dictionary "fat (2 results) | Oil; Fat | Mwaita | Fat, big in size | Nerat" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter
     lhu: ["ɔ̀-chu", "ɔ̀tsʰu"],  // Matisoff 78 MLBM #31 and Matisoff 74 TJLB #83 via STEDT; Sun 1991 "ɔ̀-cʰu (n.) | fat | Lahu (Black) | Matisoff 78 MLBM; chu | fat | Matisoff 74 TJLB; tshu³³ | fat (meat) | Sun H 91" https://stedt.berkeley.edu/; IPA: row converts ch→tsʰ
+    toj: ["yetsel", "jetsel"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. (2010), archive.org "grasa, yetsel. ... manteca, yetsel, manteka. grasiento,-a. 'ay yetsel." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules y = j (yajkʼachil /jahkʼatʃil/)
+    rar: ["ʻinu", "ʔinu"],  // Buse & Taringa, Cook Islands Maori Dictionary with English Finderlist (Pacific Linguistics C-123, 1995/1996), archive.org "'inu, n. Oil, dripping, fat. ... You cut the fish up while I melt the dripping ... 'Inu puaka [pork fat]" https://archive.org/details/20240614_20240614_1606; IPA: row rule ʻ = ʔ (aʻi /aʔi/)
   }
 };

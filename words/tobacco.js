@@ -728,6 +728,10 @@ WORDS.tobacco = {
     ar_jo: "smoke",
     ar_ma: "smoke",
     gsw_als: "tabaco",
+    olo: "tabaco",
+    koi: "tabaco",
+    mrj: "tabaco",
+    sa: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1431,5 +1435,9 @@ WORDS.tobacco = {
     ar_jo: ["تتن", "ˈtitin"],  // Herin & Al-Wer, A Grammar of Jordanian Arabic (Cambridge Semitic Languages and Cultures, OBP 2025), ex. (113) "zaman abtišrab titin — 'Have you been smoking for a long time?' (glossed: time drink.1pFv.2mMs tobacco)" https://archive.org/details/27ac3599-1831-47b3-a897-3857d93c82b1; IPA: Phonemic transcription titin in the grammar. Initial stress, like the row's /ˈħabil/.
     ar_ma: ["دخان", "doxxaːn"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic, English-Moroccan part "tobacco – doxxan. (also: dexxen v.i. to smoke (tobacco); taba tobacco (e.g. for a pipe))" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription doxxan, with a written aː as in the row.
     gsw_als: ["Düwack", "dyvɒk"],  // Martin & Lienhart, ElsWB, entry Tubak, via Trier Wörterbuchnetz API (lemid T00120) "Tubak [Typàk Liebsd. Hi. Banzenh.; Tùwàk Urbis Hüss.; Tywàk Heidw. Lutterb. O. Bf. Ndhsn. Illk. Str. Brum. Hf. Rauw. ...]; Rda. ‘Der isch kein Prys Düwack wert’ Str." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=T00120; IPA: Strasbourg form Tywàk. The spelling Düwack is quoted from the Str. citation. T is the lenis, written d (Dunner /dunər/); y = ü; à = ɒ; w is written v.
+    olo: ["dabakku", "ˈdabakːu"],  // VepKar Open corpus/dictionary of Vepsian and Karelian (Karelian Research Centre RAS) "dabakku — карельский: ливвиковское наречие, существительное — табак (with examples)" IPA: Livvi orthography; kk=/kː/, initial stress as in row linnunrada /ˈlinːunrada/
+    koi: ["табак", "tabak"],  // Перем коми кывкуд (Komi-Permyak–Russian dictionary) on dict.fu-lab.ru "крепыт табак крепкий табак; куритны табак курить табак" IPA: Plain Cyrillic reading, unstressed like row туман /tuman/
+    mrj: ["табак", "taˈbak"],  // Горномарийско-русский словарь (Hill Mari–Russian dictionary) on dict.fu-lab.ru "табак таба́к табак; табачный; табак шыпшаш курить (variant тавак)" IPA: Stress as marked in the dictionary (таба́к)
+    sa: ["ताम्रकूट", "taːmɾɐkuːʈɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne Digital Sanskrit Dictionaries), p. 443 "tāmra-kūṭa m. or n. N. of a shrub (tobacco, W.), Kulārṇ." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAmrakUwa; IPA: Devanagari read like row cells: a=/ɐ/, ā=/aː/, r=/ɾ/, ṭ=/ʈ/ (row आलुक /aːlukɐ/); m./n. stem cited bare like row उरङ्ग
   },
 };

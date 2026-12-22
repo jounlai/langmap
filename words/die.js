@@ -721,6 +721,8 @@ WORDS.die = {
     ses: "plain",
     snk: "plain",
     nus: "plain",
+    pau: "plain",
+    gwc: "mer",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1414,5 +1416,7 @@ WORDS.die = {
     ses: ["bu", "bu"],  // Rosetta Project, Koyraboro Senni Swadesh List (archive.org rosettaproject_ses_swadesh-1) "die: bu; die: bu; die: buna ..." https://archive.org/download/rosettaproject_ses_swadesh-1/ses.txt; IPA: List form, given twice; plain as the row (haŋ, ŋaa)
     snk: ["kara", "kara"],  // Rosetta Project, Soninke Swadesh List (archive.org rosettaproject_snk_swadesh-1) "die: ˗kára" https://archive.org/download/rosettaproject_snk_swadesh-1/snk.txt; IPA: List form without tone, as the row writes verbs bare (mini drink)
     nus: ["lia", "lia"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "die: lia; die: liyah" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: List form; toneless like the row (cam, math)
+    pau: ["mad", "mað"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "mad — die; (electricity, etc.) go out; go numb. v.i." https://tekinged.com/?lookup=die&direction=ep; IPA: Same form and IPA as the row's eye cell mad /mað/ (d = /ð/). Homonym of eye.
+    gwc: ["مٞروگ", "maroːɡ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "مٞروگ H v مرنا to die (variant مٞرٞوگ H vi)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=die; IPA: ٞ = /a/; plain و = /oː/; infinitive in -گ like the row's پُوگ and کھاگ.
   }
 };

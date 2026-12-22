@@ -550,6 +550,12 @@ WORDS.bark = {
     rw: "plain",
     dag: "plain",
     mrw: "plain",
+    tay: "plain",
+    dru: "plain",
+    nhx: "plain",
+    ctu: "plain",
+    toj: "plain",
+    huv: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1059,5 +1065,11 @@ WORDS.bark = {
     rw: ["igishishwa", "iɡiʃiʃwa"],  // Habumuremyi & Uwamahoro, Iriza-Starter 2006 Kinyarwanda-English and English-Kinyarwanda Dictionary (Rwanda Community Net), archive.org "bark ... bark of tree igishishwa." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular Kinyarwanda orthography as in row (g=ɡ, sh=ʃ); identical to the Kirundi row's bark igishishwa /iɡiʃiʃwa/
     dag: ["tipɔɣu", "tipɔɣu"],  // Dagbani–English Dictionary (Blench ed., circulation draft, with Naden et al.): 'tipɔɣu (OCR tipoyu) pl. tipori n. bark' "tipɔɣu pl. tipaɣiri ... n tree-bark" https://www.webonary.org/dagbani/; IPA: row orthography rule (Dagbani spelling = IPA, as vɔɣu /vɔɣu/) [verifier: Confirmed in the Blench/Naden Dagbani dictionary draft: tipɔɣu 'bark'. IPA follows the row rule. Source changed to the copy that was actually reopened.]
     mrw: ["opis", "opis"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450): 'OPIS — bark, peeling, skin; Tiagoq ian so manga opis a orak a manok ko basoraq. He placed the shell of the chicken eggs in the garbage.' "opis 1 n bark; peeling; skin Tiyago' iyan so manga opis a orak a manok ko basora'." https://www.webonary.org/maranao/; IPA: row orthography rule [verifier: Confirmed in the 1967 print edition. IPA follows the row rule. Source changed to the copy reopened.]
+    tay: ["yulaq", "julaq"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Atayal (賽考利克泰雅語 Squliq) "yulaq — 樹皮、果皮" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (y=j)
+    dru: ["bakuru", "bakuɾu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "bakuru — 樹皮" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly [verifier: ILRDF confirms bakuru 樹皮; the Budai row writes r as ɾ (ababiraw /ababiɾaw/, rigi /ɾiɡi/, viri /viɾi/), so IPA bakuɾu]
+    nhx: ["cuacajlo̱ꞌ", "kʷakahloːʔ"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "cuacajlo̱' s. corteza (de árbol) Véase: -cua-, cajlo̱' (p. 31)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, ' written ꞌ = ʔ, j=h); vowel length read from the page image
+    ctu: ["i pat teʼ", "i pat teʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), archive.org choldiccionarioed3 "• i pat te' cáscara, corteza; Español–Ch'ol: corteza / i pat te'" https://archive.org/details/choldiccionarioed3; IPA: row orthography read regularly (ʼ=ʔ)
+    toj: ["pat", "pat"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "corteza, pat. — Corteza del árbol, pat te'" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row orthography read regularly
+    huv: ["mipang xiül", "mipaŋ ʃiɨl"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "corteza f mipang xiül, opang (Español–huave); opang s mi-A la cáscara, la corteza" https://archive.org/details/huavesanmateodiccionario; IPA: xiül = the row's tree /ʃiɨl/; ng=ŋ
   }
 };

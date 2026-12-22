@@ -996,6 +996,7 @@ WORDS.left = {
     zh_han: "pintari",
     sog: "plain",
     arq: "compass",
+    crk: "plain",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1947,5 +1948,6 @@ WORDS.left = {
     zh_han: ["左", "cǟ́"],  // StarLing database bigchina (S. Starostin), character 左 "Eastern Han Chinese: cǟ́ ... English meaning: be left (side), be to the left" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&table=0&text_character=左; IPA: StarLing Eastern Han reading, the field the row uses (水 ćwǝ́j)
     sog: ["sʾpt", "saːpt"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'left' "sāpt | saːpt | sʾpt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     arq: ["شمال", "ʃəmaːl"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Gauche (subst.), شمال chemal, — يسار isar. A gauche, على الشمال âla echchemal" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration chemal; long ā from the alif
+    crk: ["ᓇᒪᐦᒌᕽ", "namahtʃiːhk"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey Cree: Words 2001 "namahcîhk IPC — left (RapidWords: Right, left 8.5.2.3); also namahtinihk 'the left side (of the body)' MD" https://itwewina.altlab.app/search?q=left; IPA: SRO c=/tʃ/, î=/iː/; locative -hk written ᕽ like row right ᑭᐦᒋᓂᐢᑫᕽ /kihtʃiniskeːhk/
   },
 };

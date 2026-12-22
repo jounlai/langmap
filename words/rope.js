@@ -654,6 +654,7 @@ WORDS.rope = {
     mnw: "plain",
     lhu: "plain",
     ach: "plain",
+    tsj: "plain",
   },
   family2: {
     tl: "calis",
@@ -1280,5 +1281,6 @@ WORDS.rope = {
     mnw: ["ဇုက်", "cɜ̀k"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon); ABVD Mon id 683 "ဇုက် cɜ̀k noun String, cord, rope, lashing, creeper.; ABVD 65_rope cɜ̀k" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription, same system as row (ဍာ် ɗaik, ဗြဲ pròa)
     lhu: ["câʼ", "tsâʔ"],  // Matisoff 72 LTSR via STEDT; Sun Hongkai 1991 ZMYY (Lahu Black) "câʔ | rope / string | Lahu (Black) | Matisoff 72 LTSR | 58; ᴀ³⁵khɛ³³tsᴀ⁵⁴ | rope | Sun H 91" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (c→ts)
     ach: ["tol", "toːl"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "tol [tóól] noun string, rope" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [tóól] (long vowel; tones not written in row)
+    tsj: ["do", "do"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 422_rope: do" https://github.com/lexibank/suntb; IPA: Source IPA
   }
 };

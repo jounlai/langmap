@@ -763,6 +763,7 @@ WORDS.cloud = {
     vi_mid: "rmil",
     sog: "plain",
     p_ryu: "kumo",
+    ak: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1508,5 +1509,6 @@ WORDS.cloud = {
     vi_mid: ["mây", "məj˧"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR of facsimile) "[mây]: nuvem: nubes; đám mây: nubis pars; mây phủ: protegit nubes" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: â = ə, y = j (row mầy məj˨˩, cây kəj˧), level tone ˧
     sog: ["pryby", "pariːβeː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'cloud' "parīβē | pariːβeː | pryby | < *pari-abr- (?)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; surface is IE-CoR's script transliteration as the row's big mzyx from the same source
     p_ryu: ["*kumo", "kumo"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/kumo, citing Thorpe 1983 pp. 272–273 "*kumo noun: cloud. From Proto-Japonic *kumo … Miyako, Yaeyama fumu, Yonaguni nmu … Thorpe, Maner Lawton (1983), Ryūkyūan Language History, pages 272-273" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kumo; IPA: Reconstruction letters as IPA, as the row's *midu /midu
+    ak: ["omununkum", "omununkum"],  // Christaller, Dictionary of the Asante and Fante Language (1881); Boston University 200-word Akan-Twi list (Nature) "Christaller: "o-mununkum, pl. a-, 1. fog, mist ... 2. cloud, cf. osu, suwisiw" | BU Nature: "Mmununkum (Clouds)"" https://archive.org/details/dictionaryofasan00chriuoft; IPA: regular Twi orthography letter for letter
   }
 };

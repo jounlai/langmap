@@ -822,6 +822,7 @@ WORDS.camel = {
     ar_lb: "gamal",
     crk: "plain",
     peo: "plain",
+    ar_iq: "gamal",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1588,5 +1589,6 @@ WORDS.camel = {
     ar_lb: ["جمل", "ʒamal"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "jamal ‘camel’ (m.) S jamal D jamalen" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani transcription jamal; the Lebanese row writes ج as ʒ (جبنة ˈʒibne)
     crk: ["ᐱᐢᒁᐏᑲᓀᐘᑎᒼ", "piskwaːwikaneːwatim"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "piskwâwikanêwatim … WordNet category: (n) camel#1 NA-3 … piskwâwikanêwatimw- camel CW Cree: Words" https://itwewina.altlab.app/search?q=camel; IPA: SRO→IPA as in the row (â = aː, ê = eː). The same dictionary also lists piskwâwikanêwi-pisiskiw 'camel'. I chose the single-word form.
     peo: ["𐎢𐏁", "uʃa"],  // English Wiktionary 'camel' translation table, Old Persian; Kent, Old Persian (1953) glossary uša- in ušabāri- 'camel-borne' (DB I 86) "Old Persian: {{tt|peo|𐎢𐏁𐎰𐎼|ts=ušθra}}, {{tt|peo|𐎢𐏁|ts=uša}}" https://en.wiktionary.org/wiki/camel; IPA: Transliteration uša; š = ʃ as in the row's 𐎢𐏁𐎣 uʃka. Note: attested as the first member of uša-bāri- 'camel-mounted' (Behistun); ušθra is not used as it is the reconstructed/Avestan-like form
+    ar_iq: ["جمل", "dʒamal"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, pronunciation section (short vowels) "a … jamal (camel)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription jamal; Iraqi j = /dʒ/ as in the row's /ˈdʒabal/.
   },
 };

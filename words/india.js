@@ -667,6 +667,7 @@ WORDS.india = {
     mdf: "greek",
     myv: "greek",
     rup: "greek",
+    ar_ma: "persian",
   },
   routes: {
     greek: {"color":"#2563eb","emoji":"🏛️","en":"through Greek Ἰνδία, Latin India (India, Inde, Индия)","ja":"ギリシャ語 Ἰνδία、ラテン語 India 経由（India, Inde, Индия）","ko":"그리스어 Ἰνδία, 라틴어 India를 거쳐 (India, Inde, Индия)","zh":"经希腊语 Ἰνδία、拉丁语 India（India、Inde、Индия）","yue":"經希臘文 Ἰνδία、拉丁文 India（India、Inde、Индия）","vi":"qua tiếng Hy Lạp Ἰνδία, Latin India (India, Inde, Индия)","th":"ผ่านกรีก Ἰνδία ละติน India (India, Inde, Индия)","id":"lewat Yunani Ἰνδία, Latin India (India, Inde, Индия)","hi":"यूनानी Ἰνδία, लैटिन India से होकर (India, Inde, Индия)","de":"über griechisch Ἰνδία, lateinisch India (India, Inde, Индия)","fr":"par le grec Ἰνδία, le latin India (India, Inde, Индия)","it":"attraverso il greco Ἰνδία, il latino India (India, Inde, Индия)","es":"por el griego Ἰνδία, el latín India (India, Inde, Индия)","pt":"pelo grego Ἰνδία, o latim India (India, Inde, Индия)","ru":"через греческое Ἰνδία, латинское India (India, Inde, Индия)","uk":"через грецьке Ἰνδία, латинське India (India, Inde, Индия)","ar":"عبر اليونانية Ἰνδία واللاتينية India (India, Inde, Индия)","he":"דרך היוונית Ἰνδία והלטינית India (India, Inde, Индия)","sw":"kupitia Kigiriki Ἰνδία, Kilatini India (India, Inde, Индия)"},
@@ -1275,5 +1276,6 @@ WORDS.india = {
     mdf: ["Индия", "ˈindʲija"],  // Moksha Wikipedia article 'Индия'; fr.wiktionary Inde translations (mdf: Индия) "'''Индия''' ... — Азиять ... ащи масторсь" IPA: row rule, palatalisation marked as in row (ведь /vʲedʲ, тядя /ˈtʲadʲa)
     myv: ["Индия", "ˈindʲija"],  // Erzya Wikipedia article 'Индия Мастор' (infobox: Эрзянь лем = Индия) "|Эрзянь лем = Индия" IPA: row rule as Греция /ˈɡretsija, Корея /koˈreja (no palatal mark before e/i) [verifier: The word is confirmed: the infobox has 'Эрзянь лем = Индия' (genitive Индиянь). The draft's IPA rule is wrong, though: the myv row does mark palatalisation befo]
     rup: ["India", "ˈindia"],  // Aromanian Wikipedia article 'India' (roa-rup.wikipedia.org); fr.wiktionary Inde translations (rup: India) "Inde → {{trad|rup|India}}; article title India" https://roa-rup.wikipedia.org/wiki/India; IPA: Aromanian orthography read by row rule
+    ar_ma: ["الهند", "lhənd"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic "India – hend, blad l-hend; (blad) l-hend India" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription l-hend (Harrell's e = ə), with the article, like the ar_tn cell /lhind/.
   },
 };

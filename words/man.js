@@ -761,6 +761,10 @@ WORDS.man = {
     egy_dem: "plain",
     kaw: "plain",
     vi_nom: "plain",
+    mai: "plain",
+    bho: "mard",
+    ar_tn: "rajul",
+    sg: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1497,5 +1501,9 @@ WORDS.man = {
     egy_dem: ["ḥwṱ", "hou̯t"],  // Coptic Dictionary Online, entry C6994 ϩⲟⲟⲩⲧ, etymology field (TLA Demotic lemma d4012) "C6994 ϩⲟⲟⲩⲧ N 'male, husband'; 'wild, savage man'; etym: Demotic ḥwṱ d4012 'male'" https://coptic-dictionary.org/entry.cgi?tla=C6994; IPA: Coptic reflex ϩⲟⲟⲩⲧ as in the cop row man cell (/hou̯t/)
     kaw: ["ꦗꦭꦸ", "dʒalu"],  // Zoetmulder, Old Javanese–English Dictionary, via SEAlang OJED, entry 720:17; ABVD Old Javanese (290) manmale jalu "jalu, jalu-jalu 720:17 male; man, husband" http://sealang.net/ojed/; IPA: Same spelling/IPA as the row's husband cell ꦗꦭꦸ /dʒalu/; man/husband homonym lock needed (same word, both senses in Zoetmulder)
     vi_nom: ["弹翁", "ɗaːn˨˩ əwŋ˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net), s.v. 翁 ông sense 3 and 弹 đàn sense 2 "翁 ông: 3. Đàn ông: những người đã trưởng thành thuộc nam giới. ◇ …弹𱙘吏𥙩弹翁舌之 Đàn bà lại lấy đàn ông thiệt gì (Quốc phong thi tập); 弹 đàn 2: ◇ 默襖弹翁 mặc áo đàn ông" https://hvdic.thivien.net/nom/ông; IPA: IPA as the vi row's đàn ông /ɗaːn˨˩ əwŋ˧/
+    mai: ["आदमी", "aːdmiː"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "आदमी [adami] ना. मानिस, मान्छे n. man, person, guy; glossary: man आदमी [adami], मर्द [mard]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Devanagari reading per row convention (same as anp row person आदमी /aːdmiː/)
+    bho: ["मरद", "məɾəd"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh "मरद पु० मर्द, बहादुर। उदा० 'मरद का आ बरध का पानी...'" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Devanagari reading; row writes र as ɾ (बरफ /bəɾəf/, सुरुज /suɾudʒ/)
+    ar_tn: ["راجل", "ˈɾaːʒəl"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), ERIC ED183017 "(ra:jil) man, husband; MAN n.m. ... pl. (rja:l)" https://archive.org/details/ERIC_ED183017; IPA: source transcription; Tunisian j = ʒ as in row (θəlʒ) [verifier: Confirmed: 'a man (ra:jil)', with the MAN entry pl. (rjaːl). The row already has this exact word for husband as /ˈɾaːʒəl/, so the IPA is aligned to that cell to]
+    sg: ["kôlï", "koli"],  // Charles R. Taber, A Dictionary of Sango (Hartford Seminary Foundation 1965); fr.wiktionary kôlï "Taber English index: man N 1. generic term, human being : zo N; 2. male : kôli N - also means husband. fr.wiktionary kôlï: 1. Homme 2. Mari, époux 3. Masculin, mâle" https://archive.org/details/DictionaryOfSango; IPA: identical to the row's husband cell kôlï /koli/
   }
 };

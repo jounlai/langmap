@@ -621,6 +621,7 @@ WORDS.worm = {
     vi_nom: "plain",
     egy: "plain",
     osp: "wrmis",
+    din: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1212,5 +1213,6 @@ WORDS.worm = {
     vi_nom: ["𧉙", "zun˧"],  // English Wiktionary, Vietnamese giun, headword chữ Nôm list "{{vi-noun|cls=con|𧉙, 𧑒}} # worm (animal)" https://en.wiktionary.org/wiki/giun; IPA: same IPA as the vi row's giun /zun˧/; first-listed Nôm
     egy: ["𓆑𓈖𓍿𓆙", "fenetʃ"],  // English Wiktionary Egyptian fnṯ (kaikki extract); Coptic Dictionary Online ϥⲛⲧ C6276 etymology (TLA lemma 63890) "fnṯ noun (head f:n:T-I14) :: worm; Descendants Coptic ϥⲛⲧ ; CDO: egy_lemma fnṯ, 'snake; worm; maggot'" https://coptic-dictionary.org/entry/C6276; IPA: row's conventional Egyptological reading with inserted e, ṯ = tʃ as in zbṯ zebetʃ
     osp: ["vierven", "ˈβjeɾβen"],  // English Wiktionary Old Spanish vierven (kaikki extract) "vierven noun :: worm (masc.; alt. viermen, bierven); from Proto-Romance *verminem, Latin vermis; /m/ > /β/ ... assimilation to the word-initial /β/" https://en.wiktionary.org/wiki/vierven; IPA: Wiktionary etymology states initial /β/ and /m/>/β/; single r = ɾ as the row's madre ˈmaðɾe
+    din: ["liokliok", "liokliok"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "worm — liokliok SWr n. earthworm, bait for fish" https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly
   }
 };

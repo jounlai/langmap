@@ -638,6 +638,8 @@ WORDS.cold = {
     tue: "plain",
     blc: "plain",
     bzg: "plain",
+    ar_iq: "barid",
+    wo: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1236,5 +1238,7 @@ WORDS.cold = {
     tue: ["yʉsʉa", "jɨsɨˈa"],  // IDS Tuyuca (Janet Barnes), lexibank ids 15-860 'cold' yɨsɨ'a "tue | 15-860 cold | yɨsɨ'a | *TUC-BRS-TYC form is *yɨsɨa-." https://github.com/lexibank/ids; IPA: IDS phonemic; ' marks stress, written ˈ in IPA and dropped in surface, y = j, as the row (o'ko → oko /oˈko) [verifier: IDS Tuyuca 15-860 yɨsɨ'a is confirmed. Most surfaces in this row write the vowel ʉ (39 cells, e.g. bʉpo, tʉo), so the surface becomes yʉsʉa; the IPA stays jɨsɨˈ]
     blc: ["skʼl", "skʼl"],  // IDS Bella Coola (Mary Ritchie Key), lexibank ids 15-860 'cold' "blc | 15-860 cold | s-kˀl-∅" https://github.com/lexibank/ids; IPA: IDS phonemic, kˀ written kʼ and morpheme boundaries dropped as the row (bite kˀm-is → kʼm)
     bzg: ["masumak", "masumak"],  // ABVD Favorlang F69 (257), Babuza Ts82 (635), Favorlang OL03 (831) "Favorlang F69 | 139_cold | masumak (also maaru); Babuza Ts82 | 139_cold | masumak (7); Favorlang OL03 | 139_cold | masumak / ma-a-sumak" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Letters with their face value, as the row (matadach /matadatʃ)
+    ar_iq: ["بارد", "baːrid"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, vocabulary list "haarr hot; baarid cold" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription baarid.
+    wo: ["sedd", "sɛdː"],  // fr.wiktionary 'sedd' (Wolof section, with audio Wo-sedd.ogg) "sedd — adjectif (wo): Froid." https://fr.wiktionary.org/wiki/sedd; IPA: Regular Wolof orthography: e = /ɛ/ (row bees /bɛːs/), dd = /dː/ (row gudd /ɡudː/).
   }
 };

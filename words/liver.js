@@ -733,6 +733,9 @@ WORDS.liver = {
     ave: "jigar",
     vi_mid: "gan",
     ptai: "tap",
+    ar_tn: "kabid",
+    ar_gulf: "kabid",
+    sg: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1440,5 +1443,8 @@ WORDS.liver = {
     ave: ["𐬪𐬁𐬐𐬀𐬭", "jaːkar"],  // IE-CoR, lexibank/iecor CLDF forms.csv, Avestan: Younger 'liver' (128-96-1) "liver | ave | yākar | phonemic i̯aːkar | native 𐬪𐬁𐬐𐬀𐬭 | Var. lectio yakarə (cf. F III 189a)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic i̯aːkar, initial glide written j
     vi_mid: ["gan", "ɣaːn˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (1991 Vietnamese translation) "GAN: Lá gan. Cả gan - Đại lượng." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: g = ɣ (gấu /ɣəw˧˥/), a = aː (cam /kaːm˧/), ngang tone ˧
     ptai: ["*tap", "tap"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd, language 698, source 280) "698-17_liver: *tap D" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: Tone letter dropped as in the row's other ABVD-derived cells (*kɯɲ A → *kɯɲ)
+    ar_tn: ["كبدة", "kibda"],  // Peace Corps English-Tunisian Arabic Dictionary (Naouar et al. 1977), ERIC ED183017 "LIVER (3) n.f. (kibda)" https://archive.org/details/ERIC_ED183017; IPA: source transcription (kibda)
+    ar_gulf: ["چبد", "tʃabd"],  // Feghali, Gulf Arabic (Dunwoody 2008), p. 27 "The CA //k// is also realized as //č// ... kabd čabd liver" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription čabd; Arabic script etymological like the row's قلب /ɡalb/ [verifier: Confirmed: 'The CA //k// is also realized as //č// ... kabd čabd liver'. The row writes č with چ (چلب dog, باچر tomorrow, سمچة fish), so the surface is changed ]
+    sg: ["bê", "bɛ"],  // Charles R. Taber, A Dictionary of Sango (1965) "bê N : 1. the liver, human or animal 2. in folk psychology the seat of the human spirit; English index: liver N, both anatomically and as seat of the personality : bê N" https://archive.org/details/DictionaryOfSango; IPA: identical to the row's heart cell bê /bɛ/
   }
 };

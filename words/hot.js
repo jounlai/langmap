@@ -579,6 +579,9 @@ WORDS.hot = {
     kho: "garmah",
     p_sit: "plain",
     vi_nom: "plain",
+    ar_iq: "plain",
+    ar_lb: "plain",
+    nds: "haitaz",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1125,5 +1128,8 @@ WORDS.hot = {
     kho: ["𑀕𑁆𑀭𑀸𑀫", "ɡraːmə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'hot' "Khotanese | hot | grāmä | phonemic ɡraːmə | "hot, warm"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic ɡraːmə; final -ä unwritten in Brahmi as the row's 𑀩𑀺𑀲𑁆𑀢 bistə
     p_sit: ["*tsə", "tsə"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/tsə (lists PTB *tsa-t Matisoff 2003; STEDT etymon 1844) "Verb: to be hot. Proto-Tibeto-Burman: *tsa (Benedict, 1972); *tsa-t (Matisoff, 2003); *tsa-t ⪤ *dza-t (STEDT). Descendants: Tibetan ཚ, ཚ་པོ; Proto-Kuki-Chin *saa 'to be hot'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/tsə; IPA: Reconstruction as written; row writes reconstructions as IPA directly (cold *g-raŋ /ɡ-raŋ)
     vi_nom: ["燶", "nɔŋ˧˥"],  // English Wiktionary nóng (Vietnamese) "{{vi-adj|[[燶]], [[𤎏]]}} # hot (temperature) — Hôm nay trời nóng nhỉ? 'It's really hot today, isn't it?'" https://en.wiktionary.org/wiki/nóng; IPA: Same IPA as the vi row's hot cell nóng /nɔŋ˧˥/; first Nôm form listed, as the row's long 曳
+    ar_iq: ["حار", "ħaːrr"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, vocabulary list (mayy 'water', haarr 'hot', baarid 'cold') "mayy / haarr / baarid … water / hot / cold; 'There is hot and cold water in the bathroom.'" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription haarr (Baghdadi). Matches the ar_gulf hot cell /ħaːrr/.
+    ar_lb: ["سخن", "suxn"],  // Maksoud N. Feghali, Spoken Lebanese (Parkway 1998), vocabulary notes: 'suxni: hot, suxn (masc.)'; https://archive.org/details/SpokenLebanese "suxni: hot, suxn (masc.)" https://archive.org/details/spoken-lebanese; IPA: Source transcription suxn (masculine). [verifier: The word is confirmed: 'suxni: hot, suxn (masc.)'. The URL is fixed to the real archive.org item SpokenLebanese.]
+    nds: ["hitt", "hɪt"],  // nds.wiktionary 'hitt' (Low German adjective) "hitt (Oldenburgisch, Ostfriesisch, Ostnordseeplattdüütsch), adjective, forms hitt, hitte, hitten: fairly warm; having a high temperature; translations heiß, heet, hot" https://nds.wiktionary.org/wiki/hitt; IPA: No IPA on the page. Regular Low German spelling: a short vowel before a doubled consonant, exactly as in the row's witt /vɪt/.
   }
 };

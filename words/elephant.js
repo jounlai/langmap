@@ -808,6 +808,8 @@ WORDS.elephant = {
     gcf: "elephas",
     ers: "plain",
     zh_han: "xiang",
+    vec: "elephas",
+    arq: "pil",
   },
   family2: {
     fi: "elephas",
@@ -1563,5 +1565,7 @@ WORDS.elephant = {
     gcf: ["léfan", "lefã"],  // French Wiktionary léfan (créole guadeloupéen) "léfan \le.fɑ̃\ — Éléphant. Du français éléphant. Synonyme: éléfan" https://fr.wiktionary.org/wiki/léfan; IPA: source IPA, nasal written ã as in the row's manman mãmã, vant vãt
     ers: ["rɑnbotsʰi", "rɑ˧˧nbo˧˧tsʰi˥˥"],  // Sun 1991 via lexibank suntb, Ersu "123_elephant 象(大象): rɑ³³nbo³³tshi⁵⁵"; IPA: source transcription with tone numbers converted
     zh_han: ["象", "zháŋ"],  // StarLing Chinese characters database (Starostin), Eastern Han Chinese reading "Character: 象 ... Eastern Han Chinese: zháŋ ... English meaning: elephant, ivory" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E8%B1%A1; IPA: Starostin Eastern Han reading as the row
+    vec: ["lionfante", "lioŋˈfaŋte"],  // vec.wiktionary 'lionfante' (also given as the Venetian for Italian elefante) "lionfante ... el pì gran mamìfaro che vive so ƚa tèra (Elephantidae); IPA /lioŋ'faŋte/" https://vec.wiktionary.org/wiki/lionfante; IPA: source IPA
+    arq: ["فيل", "fiːl"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Éléphant, فيل fil, pl. efial" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration; long ī from ي
   },
 };

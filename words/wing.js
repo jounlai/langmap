@@ -687,6 +687,10 @@ WORDS.wing = {
     egy_dem: "plain",
     osx: "plain",
     bzg: "plain",
+    mai: "paksa",
+    bho: "paksa",
+    ak: "plain",
+    yao: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1344,5 +1348,9 @@ WORDS.wing = {
     egy_dem: ["ḏnḥ", "tənh"],  // Coptic Dictionary Online, entry C4378 ⲧⲛϩ, etymology field (TLA Demotic lemma d7767) "C4378 ⲧⲛϩ N 'wing'; etym: Demotic ḏnḥ d7767 'wing', Egyptian ḏnḥ (en.wiktionary ḏnḥ lists the Demotic descendant as tnḥ)" https://coptic-dictionary.org/entry.cgi?tla=C4378; IPA: Coptic reflex ⲧⲛϩ as in the cop row (/tənh/)
     osx: ["fetherak", "ˈfeðerak"],  // Köbler, Altsächsisches Wörterbuch (koeblergerhard.de/as/as_f.html), s.v. fetherak* "fetherak* 1, as., st. M. (a): nhd. Fittich; ne. wing (N.); ÜG.: lat. ascella GlTr; Q.: GlTr (Anfang 11. Jh.); E.: germ. *feþarak-, Sb., Flügel, Fittich; B.: GlTr Nom. Pl. uederaxa ascelle" https://www.koeblergerhard.de/as/as_f.html; IPA: Regular Old Saxon spelling as the row (fethera /ˈfeðera/: medial th = ð); attested once, in a gloss, like the row's fletharmūs
     bzg: ["chaar", "tʃaːr"],  // Happart, Dictionary of the Favorlang Dialect (1650), tr. Medhurst 1840, archive.org dictionaryfavor00happgoog (OCR); ABVD Favorlang F69/OL03 and Babuza Ts82 100_wing chaar "Chaar, a feather, a wing, the arm of a mill" https://archive.org/details/dictionaryfavor00happgoog; IPA: Same spelling/IPA as the row's feather cell chaar /tʃaːr/; feather/wing homonym lock needed (one word in Happart)
+    mai: ["पाँखि", "pãːkʰi"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "पाँखि [pamkhi] ना. पखेटा n. wing, feather, plume" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Devanagari reading per row convention (आँखि /ãːkʰi/ in the row)
+    bho: ["पाँख", "pãːkʰ"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh "पाँख पु० पंख, पर; कन्धा।" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Devanagari reading per row convention
+    ak: ["ntaban", "ntaban"],  // Evans, English-Tshi (Asante) dictionary (1909); Christaller, Dictionary of the Asante and Fante language (1881) "Evans: wing, n. ntaban; Christaller: ntaban, wing, pinion of a bird, wing of an insect" https://archive.org/details/englishtshiasant00evaniala; IPA: plain orthographic reading, row style without tones (ntakra /ntakra/)
+    yao: ["lipapiko", "lipapiko"],  // Alexander Hetherwick, A Handbook of the Yao Language (1902) "LIPAPIKO, a wing of a bird. (also CHIPAPIKO, a wing of a bird)" https://archive.org/details/ahandbookyaolan00hethgoog; IPA: orthographic, row style (litoga /litoɡa/)
   }
 };

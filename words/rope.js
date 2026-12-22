@@ -649,6 +649,7 @@ WORDS.rope = {
     zh_yuan: "sheng",
     juc: "plain",
     chb: "plain",
+    ar_iq: "habl",
   },
   family2: {
     tl: "calis",
@@ -1270,5 +1271,6 @@ WORDS.rope = {
     zh_yuan: ["繩", "ʂiəŋ"],  // MCPDict 汉字音典, 中原音韻 table "繩 ʃiəŋ2/ʂiəŋ2/ʂjeŋ2/ʂjɨŋ2/ʂiŋ2" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 without tone digit, as the row does (誰 ʂui2 → ʂui, 水 ʂui3 → ʂui)
     juc: ["futa", "futa"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen) "Jurchen | 91_ropen | futa | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: Letters at face value, as the row
     chb: ["chihize", "tʃihize"],  // IDS Muisca (María Stella González de Pérez), lexibank ids 9-190 'rope, cord' "chb | 9-190 rope, cord | chihize | Translated as 'cabuya'. Also 'cabuya de paja' ... | alt. ṣihic̷̣e" https://github.com/lexibank/ids; IPA: Row-regular Muisca reading: ch = tʃ (chuta /tʃuta), z = z (zemonsuca /zemonsuka)
+    ar_iq: ["حبل", "ħabil"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary for the folk tale reading (idh-dhiib mit9allig bil-habil) "habil / hbaal (S/P) rope/s" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription habil. Alkalesi writes ħ as h; the Arabic spelling is حبل.
   }
 };

@@ -738,6 +738,7 @@ WORDS.child = {
     pzh: "plain",
     egy_dem: "plain",
     tpn: "plain",
+    mui: "plain",
   },
   family2: {
     krc: "bala",
@@ -1455,5 +1456,6 @@ WORDS.child = {
     pzh: ["rakihan", "ɾakihan"],  // lexibank ABVD Pazih F69 (Ferrell 1969, language 266); Pazih LTs (Li & Tsuchida, language 760) has the stem kihan- "pzh F69 56_child rakihán / rakihal / rakehal / laqihán ; pzh LTs 56_child kihan-" https://abvd.eva.mpg.de/austronesian/language.php?id=266; IPA: row reads r as ɾ (sangira saŋiɾa); accent mark of F69 dropped as in the row's ABVD cells
     egy_dem: ["šr", "ʃeːre"],  // Coptic Dictionary Online C6032 ϣⲏⲣⲉ, etymology field (TLA Demotic lemma d6091) "ϣⲏⲣⲉ; egy_lemma šrj, demo_lemma 'šr' d6091, english 'child; son; lad'" https://coptic-dictionary.org/entry/C6032; IPA: Coptic reflex ϣⲏⲣⲉ, written /ʃeːre/ in the cop row child cell
     tpn: ["pitanga", "piˈtãŋa"],  // English Wiktionary Old Tupi pitanga (kaikki extract) "pitanga noun :: child | baby; fetus; inherited from Proto-Tupi-Guarani *pitaŋ" https://en.wiktionary.org/wiki/pitanga; IPA: regular orthography: nasal vowel before ng as the row's ybytinga ɨβɨˈtĩŋa, penultimate stress
+    mui: ["budak", "budak"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BUDAK anak, remaja; BUDAK KECIK anak kecil" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row (final k written /k/ as in telok, palak)
   }
 };

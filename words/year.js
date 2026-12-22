@@ -784,8 +784,13 @@ WORDS.year = {
     ptai: "pi",
     egy_dem: "plain",
     zh_yuan: "nian",
+    ar_gulf: "am",
+    ar_sd: "sanat",
+    arq: "am",
+    ibb: "plain",
   },
   family2: {
+    arq: "sanat",
     yuy: "yil",
     dta: "yil",
     ar_qur: "am",
@@ -1548,5 +1553,9 @@ WORDS.year = {
     ptai: ["*piː", "piː"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (language 698) "Proto-Tai | year | *pi: A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation, tone letter dropped as in the row
     egy_dem: ["rnp.t", "rompe"],  // Coptic Dictionary Online (TLA) C3109 ⲣⲟⲙⲡⲉ, etymology field (TLA Demotic lemma d3519) "ⲣⲟⲙⲡⲉ N 'year'; etym: egy_lemma 'rnp.t', demo_num 'd3519', demo_lemma 'rnp.t', english 'year'" https://coptic-dictionary.org/details/C3109.json; IPA: Vowels from the Coptic reflex ⲣⲟⲙⲡⲉ, written the way the row derives IPA from Coptic (mwt → mu, rt → rat)
     zh_yuan: ["年", "niɛn"],  // 中原音韻 (1324) table, 寧繼福 reconstruction column (MCPDict/ytenx) "小韻 年 | 字 年 | 聲母 泥 | 韻母 先天齊 | 聲調 陽 | 楊耐思 niɛn | 寧繼福 niɛn" https://ytenx.org/trngyan/dzih/年; IPA: 寧繼福 column, as in the row
+    ar_gulf: ["عام", "ʕaːm"],  // Feghali 2008, Gulf Arabic lexicon "ʕaam عام n. (pl. ʔaʕwaam) year; last year (with def.art.)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription
+    ar_sd: ["سنة", "sana"],  // Amery 1905, Sudan English-Arabic vocabulary "Year. Sana. 'Am. Hol" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration (first and commonest form)
+    arq: ["عام / سنة", "ʕaːm / sna"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (1910) "Année, عام âm, pl. âouam, — سنة sna" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration (â = ʕ+a)
+    ibb: ["isua", "isua"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ísúâ n year; ùkàpà ìsùà Christmas-New Year's season" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
   }
 };

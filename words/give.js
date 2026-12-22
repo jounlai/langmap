@@ -676,6 +676,8 @@ WORDS.give = {
     de_lut: "geb",
     kaw: "plain",
     egy_dem: "plain",
+    ar_iq: "plain",
+    ar_gulf: "ata2",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1325,5 +1327,7 @@ WORDS.give = {
     de_lut: ["geben", "ˈɡeːbən"],  // Luther Bible 1545 (letzte Hand), Matthew 7:6–7 "Jr solt das Heiligthum nicht den Hunden geben / vnd ewre Perlen solt jr nicht fur die Sew werffen ... Bittet / so wird euch gegeben" https://www.bibel-online.net/buch/luther_1545_letzte_hand/matthaeus/7/; IPA: Regular reading of the row (essen ˈɛsːən, sterben ˈʃtɛrbən); long e in the open syllable
     kaw: ["ꦄꦮꦺꦃ", "aweh"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEALang OJED, weh I 2251:19 "weh I 2251:19 (m)aweh 2251:19.1 to give; to cause; to allow ... makaweh to bestow a gift" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=weh; IPA: The a- verb form as in the row's aminum / aŋadəɡ; e (é) written with taling ꦺ as in ꦏꦧꦺꦃ kabeh
     egy_dem: ["dj", "ti"],  // Coptic Dictionary Online (TLA) C4020 ϯ, etymology field (TLA Demotic lemma d7055) "ϯ V 'give, pay, sell'; etym: egy_lemma 'rḏi̯', demo_lemma 'dj' d7055, english 'give; arrange'" https://coptic-dictionary.org/details/C4020.json; IPA: Coptic reflex ϯ /ti/, as in the cop row's give cell
+    ar_iq: ["ينطي", "jintˤi"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary and lesson examples "nita, yinti — to give (WV); yintiini fluus 'He gives me money.'" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source imperfect yinti, in the row's imperfect verb form. Emphatic ṭ from the Iraqi spelling ينطي.
+    ar_gulf: ["يعطي", "jaʕtˤiː"],  // Feghali, Gulf Arabic (Dunwoody 2008), lexicon; Holes, Colloquial Arabic of the Gulf: 9aTa 'to give' "Feghali: Sata … imperf. yaStii v.t. to give. Holes: The commonest of these … is 9aTa 'to give'" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's imperfect yaStii (S = ʕ), in the row's imperfect form.
   }
 };

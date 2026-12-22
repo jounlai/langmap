@@ -916,6 +916,7 @@ WORDS.bread = {
     dtp_kzj: "roti",
     tao: "mianbao",
     xct: "plain",
+    ar_gulf: "khubz",
   },
   family2: {
     maw: "braud",
@@ -1782,5 +1783,6 @@ WORDS.bread = {
     dtp_kzj: ["louti", "louti"],  // SIL Webonary Kadazan dictionary "louti Malay bread, cake, pastry roti" https://www.webonary.org/kadazan/; IPA: Regular orthography
     tao: ["mianpaw", "mianpaw"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mianpaw 麵包" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
     xct: ["བག་ལེབ", "baɡleb"],  // lexibank marrisonnaga, Written Tibetan (Marrison 1967) "WrittenTibetan 92_bread bagleb (b a g l e b) Marrison1967" https://github.com/lexibank/marrisonnaga; IPA: letter-for-letter reading of the Wylie, row style; g = ɡ [verifier: marrisonnaga WrittenTibetan 92_bread bagleb is confirmed. The row writes polysyllables as one IPA string with no space (mtsʰanmo, ɡaŋba, pʰruɡu), so 'baɡ leb' b]
+    ar_gulf: ["خبز", "xubiz"],  // Feghali, Gulf Arabic (Dunwoody 2008), lexicon and texts "xub(i)z Iiraanii phr. Iranian bread; xub(i)z rgaag n phr. thin, flat bread" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription xub(i)z (epenthetic i optional, omitted) [verifier: Confirmed: 'xub(i)z rgaag n phr. thin, flat bread', 'xub(i)z ?iiranii Iranian bread', and in the texts 'xubzak ... your bread' and '-lxubiz'. The row writes the]
   },
 };

@@ -714,6 +714,9 @@ WORDS.kill = {
     de_lut: "daudijan",
     xqa: "oltur",
     kho: "plain",
+    ar_gulf: "plain",
+    ar_ma: "qatal",
+    ar_tn: "qatal",
   },
   family2: {
     enm: "kill",
@@ -1407,5 +1410,8 @@ WORDS.kill = {
     de_lut: ["tödten", "ˈtøːtən"],  // Luther Bible 1545 (Biblia Deudsch, letzte Hand), 2. Mose 20:13, via bibel-online.net "13 DV solt nicht tödten." https://www.bibel-online.net/buch/luther_1545_letzte_hand/2_mose/20/; IPA: Row-regular ENHG reading: dt = /t/, ö long before single consonant, -en = /ən/ (cf. row's sterben /ˈʃtɛrbən)
     xqa: ["öldür-", "øldyr"],  // Clauson 1972, s.v. öldür-/öltür- "öldür-/öltür- Caus. f. of öl- ... 'to kill'. Xak. xı ol oğrunu: öldürdi: qatala'l-sāriq ... 'he killed the thief' Kaş. I 224" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ö → ø, ü → y, stem hyphen as the row's öl- /øl
     kho: ["𑀚𑁆𑀲𑀻𑀦𑁆𑀤", "dziːnda"],  // IE-CoR (lexibank iecor), Khotanese 'kill' "Khotanese | kill | jsīndä | phon_form dziːndə | comment: "kill, slay, strike", Stem jsan-; past jsata-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: js = dz per IE-CoR; final ä read a as in the row's eat
+    ar_gulf: ["يذبح", "jiðbaħ"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman — Grammar, Dialogues, and Lexicon (Dunwoody Press 2008), Lexicon "ðabah ... imperf. yiðbah v. to kill s.o.; to murder; to massacre; to slaughter; to butcher" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's transcription of the imperfect yiðbah (ð = ذ); 3sg imperfect like the row's ياكل/يشرب
+    ar_ma: ["يقتل", "jiqtəl"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Georgetown), Moroccan–English part "qtel v.t. (v.n. qtil) 1. to kill 2. to murder; example: 'bga iqtel' (he wanted to kill)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell's imperfect iqtel; written ji- + CCəC like the row's يشرب /jiʃrəb/
+    ar_tn: ["يقتل", "juqtul"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "KILL (to) v. (uqtul) (qtal)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The dictionary gives the imperative uqtul and the perfect qtal. The 3sg imperfect juqtul is the imperative stem with y-, as the row's other verbs are 3sg imperfect. The file is bundled in the archive.org item at the URL
   }
 };

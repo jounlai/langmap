@@ -770,6 +770,7 @@ WORDS.sky = {
     p_aav: "plain",
     p_hmx: "plain",
     blc: "plain",
+    ts: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1513,5 +1514,6 @@ WORDS.sky = {
     p_aav: ["*pleːŋ", "pleːŋ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/pleːŋ (Sidwell 2024, #AA191) "Proto-Austroasiatic: *pleːŋ (Sidwell, 2024, #AA191). Noun: sky" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/ple%CB%90%C5%8B; IPA: Reconstruction notation is already IPA-style, as the row (*ɗaːkʔ)
     p_hmx: ["*ɴɢɛuŋ", "ɴɢɛuŋ"],  // English Wiktionary Reconstruction:Proto-Hmong-Mien/ɴɢɛuŋ (Ratliff 2010; Chen 2013) "*ɴɢɛuŋ noun: sky, heaven. Compare 天 *l̥ˤi[n]. Alternatives *wɛŋ, *ndɛuŋ; Ostapirat (2016) *ŋ.lˠ-" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/%C9%B4%C9%A2%C9%9Bu%C5%8B; IPA: Reconstruction notation as the row
     blc: ["sunxʷ", "sunxʷ"],  // English Wiktionary suncw (Nuxalk), via kaikki.org dump "suncw noun: universe; world; sky; weather; day — /sunxʷ/" https://en.wiktionary.org/wiki/suncw; IPA: Wiktionary phonemic IPA; practical cw written in the row's Americanist letters (skʼx, ƛ̓a)
+    ts: ["tilo", "tilo"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod (ICU Working Papers in Linguistics 13), archive.org "TSON-0789 tilo 5 LL 2 sky, heaven" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: regular Tsonga orthography as in row
   }
 };

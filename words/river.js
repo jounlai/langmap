@@ -668,6 +668,8 @@ WORDS.river = {
     egy_dem: "plain",
     xqa: "ogur",
     zh_yuan: "plain",
+    ar_sd: "plain",
+    ibb: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1305,5 +1307,7 @@ WORDS.river = {
     egy_dem: ["jr-ꜥꜣ", "jero"],  // Coptic Dictionary Online (TLA) C950 ⲉⲓⲉⲣⲟ, etymology field (TLA Demotic lemma dm5022) "ⲉⲓⲉⲣⲟ N 'river ("great canal"), stream, Nile'; etym: egy_lemma 'jtr.w-ꜥꜣ', demo_lemma 'jr-ꜥꜣ' dm5022, english 'Great-river (the Nile, main arm of the Nile, temple canal)'" https://coptic-dictionary.org/details/C950.json; IPA: Coptic reflex ⲉⲓⲉⲣⲟ, written as the cop row's river cell jero
     xqa: ["ögüz", "øɡyz"],  // English Wiktionary Module:Swadesh/data/xqa, no. 152 'river' "m[152] = {{term = "اُكُزْ", tr = "ögüz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: ö = ø, ü = y as in the row's süŋük /syŋyk
     zh_yuan: ["河", "xɔ"],  // 中原音韻 (1324) table (Zhou Deqing), 寧繼福 reconstruction column, as used by MCPDict/ytenx "小韻 何 | 字 河 | 聲母 曉 | 韻母 歌戈開 | 聲調 陽 | 楊耐思 xo | 寧繼福 xɔ" https://ytenx.org/trngyan/dzih/河; IPA: 寧繼福 column, the one the row uses (水 ʂui, 湖 xu)
+    ar_sd: ["بحر", "ˈbaħar"],  // Amery 1905, Sudan English-Arabic vocabulary "River. Bahr. — bank. Geif, Girf, Shati" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery's Bahr; vowel written like the row's own sea بحر /ˈbaħar/ (same word)
+    ibb: ["inyañ", "iɲaŋ"],  // Kaufman, Ibibio Dictionary (1972, ERIC ED067960), page image checked "ìñàŋ n river; ákpá íñàŋ river, sea, ocean lit expanse of river" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (ñ = ɲ, ŋ); same word as the row's sea akpainyañ /akpaiɲaŋ/
   }
 };

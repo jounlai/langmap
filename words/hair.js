@@ -761,6 +761,7 @@ WORDS.hair = {
     p_hmx: "plain",
     pkar: "plain",
     p_ryu: "plain",
+    bew: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1506,5 +1507,6 @@ WORDS.hair = {
     p_hmx: ["*pljei", "pljei"],  // English Wiktionary Reconstruction:Proto-Hmong-Mien/pljei (Ratliff 2010; Chen 2013) "*pljei noun: hair (of head). Ostapirat (2016) reconstructs *plˠ- as the initial" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/pljei; IPA: Reconstruction notation as the row (*hljo hljo)
     pkar: ["*tom-", "tom"],  // English Wiktionary Reconstruction:Proto-Kartvelian/tom- (Fähnrich–Sarjveladze p. 239; Klimov p. 73) "*tom- noun (Fähnrich–Sarǯvelaʒe): hair. Alternative reconstruction: *tma- (Klimov)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/tom-; IPA: Reconstruction notation, stem hyphen dropped as the row (*deda- deda)
     p_ryu: ["*ke", "ke"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/ke, Etymology 1 (Thorpe 1983 p. 293) "Etymology 1: From Proto-Japonic *kai 'hair, fur'. Tone class A. Noun: hair, fur" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ke; IPA: Reconstruction notation as the row (*midu, *pi). Homonym of *ke 'tree' (tone class B) — lock
+    bew: ["rambut", "rambut"],  // Betawi Wikipedia article 'Rambut', citing Grijns, C.D. (1991) Jakarta Malay, vol. 2, KITLV Press, p. 107 "'''Rambut''' (hurup Arab Gundul: رمبوة) atawa '''buuk''' —kalo di kepala— atawa '''bulu''' —kalo di laèn-laèn bagèan awak atawa kalo di binatang" https://bew.wikipedia.org/wiki/Rambut; IPA: Regular Betawi spelling (as row burung buruŋ, tulang); buuk is a second head-hair word not recorded here (no IPA)
   }
 };

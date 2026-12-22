@@ -738,6 +738,7 @@ WORDS.sand = {
     p_viet: "skac",
     it_dan: "harena",
     ptai: "zwuej",
+    din: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1449,5 +1450,6 @@ WORDS.sand = {
     p_viet: ["*t-kaːc", "t-kaːc"],  // English Wiktionary Reconstruction:Proto-Vietic/t-kaːc (also cited in Vietnamese cát) "From Proto-Mon-Khmer *ksac ~ *ksaac. Noun: # sand. Descendants: Arem təkaːc ..." https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/t-ka%CB%90c; IPA: Reconstruction letters with presyllable hyphen, as the row (*k-ləːŋʔ)
     it_dan: ["rena", "ˈrena"],  // Dante, Divina Commedia, Inferno XIV.13 (Project Gutenberg #1000); en.wiktionary rena (Italian) ""Lo spazzo era una rena arida e spessa" (Inf. XIV); also "Più non si vanti Libia con sua rena" (Inf. XXIV). Wiktionary: rena {{it-pr|réna}} (literary, Tuscany) sand" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Wiktionary pronunciation réna (closed e); row's Tuscan IPA style (pane ˈpane)
     ptai: ["*zwɯəj", "zwɯəj"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Appendix B #222 (with note 222) "Gloss 221 earth 222 sand 223 stone … PT *ɗin *zwɯəjA *tri:lA …; note 222: 'This is most likely a relative early Chinese loan from before the Later Han period, cf. 沙 shā ‘sand’'" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped; row's earth *ɗin and stone *triːl come from the same line. Marked by the author as a probable early Chinese loan
+    din: ["lieet", "lieːt"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "sand — lieet SWr SCa PI: lit. n. sand, dust, cf: duon, tor." https://archive.org/details/englishdinkadictionary; IPA: Row rule: doubled vowel = long (pɛɛi /pɛːi/)
   }
 };

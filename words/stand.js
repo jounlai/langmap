@@ -654,6 +654,11 @@ WORDS.stand = {
     syc: "plain",
     vi_nom: "plain",
     p_hmx: "plain",
+    mai: "plain",
+    wo: "plain",
+    ny: "plain",
+    tn: "plain",
+    ts: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1265,5 +1270,10 @@ WORDS.stand = {
     syc: ["ܩܡ", "qaːm"],  // Comprehensive Aramaic Lexicon (CAL), lemma qwm (a/u) vb. "qwm (a/u) vb. to rise; to stand; to last … 2 to stand, to be raised up … P 2K13:21 ܘܩܡ ܥܠ ܪ̈ܓܠܘܗܝ … In Biblical Hebrew קום is "to arise, stand up" while "to stand, stop" is עמד. In Aramaic קום is used for both of these s" https://cal.huc.edu/oneentry.php?lemma=qwm%20V&cits=all; IPA: Pe'al 3ms perfect qām, cited like the row's other verbs (ܫܡܥ /ʃmaʕ, ܝܬܒ /ʔiθeβ); long ā written aː
     vi_nom: ["𥪸", "ɗɨŋ˧˥"],  // English Wiktionary đứng (Vietnamese), headword chữ Nôm list "đứng (𥪸, 𨅸, 等, 頂) … to stand; IPA (Hà Nội) ʔɗɨŋ˧˦" https://en.wiktionary.org/wiki/đứng; IPA: First-listed Nôm as the row does (𦝄 lưng); IPA as the row writes sắc tone ˧˥ and ɗ (渃 nɨək˧˥)
     p_hmx: ["*sjouˣ", "sjou"],  // Ratliff 2010, Hmong-Mien Language History, onset 2.28 PHM *sj- "2.28 *sj- PHM *sj- 1. light(weight) *-sji̯eu 2. to stand/get up *sjouX 3. 暑 warm *sji̯ouX" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Tone X → ˣ, dropped in IPA as the row's *douˣ /dou
+    mai: ["ठाढ़ होएब", "ʈʰaːɽʱ ɦoeb"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "ठाढ़ होएब [tharh ho'eb] अ. क्रि; उभिनु vi. to stand, stand up, be erect" https://archive.org/details/maithili-nepali-english-dictionary; IPA: source transliteration; row verb form -ब (खाएब /kʰaːeb/), ढ़ = ɽʱ, ह = ɦ as in row
+    wo: ["taxaw", "taxaw"],  // fr.wiktionary taxaw (Wolof) "taxaw — Verbe — 1. Arrêter. 2. Se tenir debout." https://fr.wiktionary.org/wiki/taxaw; IPA: Wolof orthography regular (x = /x/, a = /a/), as row ndox /ndɔx/
+    ny: ["kuima", "kuima"],  // Laws, An English-Nyanja Dictionary of the Nyanja Language Spoken in British Central Africa (1894) "Stand, v. i. Ku ima. Stand thou, Ima. Stand ye, Imani." https://archive.org/details/anenglishnyanja00lawsgoog; IPA: orthographic; row joins ku- (kudya /kudja/)
+    tn: ["go ema", "χo ema"],  // John Brown, Secwana Dictionary (1895) "Stand, to. Ema. To cause to stand, emisa; he has stood, o eme" https://archive.org/details/secwanadictiona00browgoog; IPA: row infinitive go /χo/ + orthographic ema
+    ts: ["ku yima", "ku jima"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod (Cuenod 1967 words checked by a native speaker) "TSOV-0312 yima Verb H 2 to stand up, halt" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: orthographic; row infinitive ku (ku dya /ku dʲa/)
   }
 };

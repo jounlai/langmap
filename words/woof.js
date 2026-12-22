@@ -314,5 +314,6 @@ WORDS.woof = {
     ja_kanbun: ["狺狺", "ɡiŋɡiɴ"],
     liv: ["auh-auh", "ɑuh ɑuh"],
     csb: ["hau", "xaw"],  // pl.wiktionary entry 'hau' (język kaszubski, wykrzyknik = hau) "hau ({{język kaszubski}}) ... wykrzyknik : (1.1) hau" https://pl.wiktionary.org/wiki/hau; IPA: Kashubian h=x (as ch: chléb /xlep), u after vowel = w
+    so: ["wahwah", "wahwah"],  // Zorc & Osman, Somali-English Dictionary, 2nd revised and expanded edition (1991) "wahwah (-da) n-f bark of a dog" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography (h = /h/, w = /w/), as the row writes biyo /bijo/. Note: the dictionary lists it as an onomatopoeic noun 'bark of a dog'.
   },
 };

@@ -788,6 +788,7 @@ WORDS.friday = {
     tlh: "unknown",
     yrl: "fast",
     el_grc: "preparation",
+    ar_iq: "assembly",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1515,5 +1516,6 @@ WORDS.friday = {
     tlh: ["buqjaj", "buqʰdʒɑdʒ"],  // boQwI' data (klingon-assistant-data mem-01-b.xml), Saarbrücken qepHom'a' 2013 "buqjaj | n | Friday" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping q→qʰ, j→dʒ, a→ɑ (qIj /qʰɪdʒ, paq /pʰɑqʰ)
     yrl: ["yukwakú", "jukʷaˈku"],  // English Wiktionary (Nheengatu) via kaikki.org "yukwakú | noun | Friday | [ju.kʷaˈku]" https://kaikki.org/dictionary/Nheengatu/; IPA: stated IPA
     el_grc: ["παρασκευή", "paraskeu̯ɛ̌ː"],  // Logeion: Abbott-Smith NT lexicon + LSJ s.v. παρασκευή "3. In Jewish usage, the day of preparation for a Sabbath or a feast (= προσάββατον): Mt 27:62, Mk 15:42, Lk 23:54, Jo 19:31 … (it is the name for Friday in MGr.)" https://logeion.uchicago.edu/%CF%80%CE%B1%CF%81%CE%B1%CF%83%CE%BA%CE%B5%CF%85%CE%AE; IPA: Row's Attic reconstruction (φλοιός pʰloi̯ós, γαστήρ ɡastɛ̌ːr): ευ = eu̯, final oxytone η = ɛ̌ː. Koine (NT) word; the row has no Attic weekday names
+    ar_iq: ["الجمعة", "idʒˈdʒumʕa"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, days of the week "yoom ij-jum9a Friday; Note: Except for Friday (ij-jum9a) and Saturday (is-sabit)…" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transcription ij-jum9a (9 = ʕ), with the article assimilated.
   },
 };

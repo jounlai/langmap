@@ -333,6 +333,8 @@ WORDS.economy = {
     om: "plain",
     rn: "plain",
     ext: "household",
+    mai: "wealth",
+    ar_gulf: "moderation",
   },
   family2: {
     cs: "master",
@@ -618,6 +620,8 @@ WORDS.economy = {
         om: "plain",
         rn: "plain",
         ext: "loan",
+        mai: "learned",
+        ar_gulf: "loan",
       },
       family2: {
         cs: "own",
@@ -900,6 +904,8 @@ WORDS.economy = {
         om: "plain",
         rn: "plain",
         ext: "econ",
+        mai: "artha",
+        ar_gulf: "qtisad",
       },
       family2: {
         cs: "gospod",
@@ -1183,5 +1189,7 @@ WORDS.economy = {
     om: ["diinagdee", "diːnaɡdeː"],  // Comprehensive Oromo-English Dictionary (2004); Oromo-English/English-Oromo Dictionary & Phrasebook (2017) "diinagdee n economy | phrasebook: economy diinagdee" https://archive.org/details/oromoo-coed; IPA: Regular Oromo orthography (doubled vowel = long)
     rn: ["ubutunzi", "ubutuːnzi"],  // matana.de Kirundi Study & Dictionary "economy ▶ ubutunzi | ubu tūnzi 8 class 8 ▶ (no pl.) 1. wealth, possessions, riches, 2. economy, 3. treasure" https://www.matana.de/index1.php?deep&q=economy; IPA: Macron = length as row
     ext: ["conomía", "konoˈmia"],  // es.wiktionary, entry 'conomía' (Extremeño) "conomía — sustantivo femenino (ext), variante economía: 1 (Ciencia) economía. Pron. /ko.noˈmi.a/" https://es.wiktionary.org/wiki/conom%C3%ADa; IPA: stated IPA in source
+    mai: ["अर्थव्यवस्था", "ərtʰəʋjəʋəstʰaː"],  // Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy 2017) "अर्थव्यवस्था [arthavyavastha] ना: अर्थव्यवस्था n. economy" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Devanagari reading per row convention (स्वतन्त्रता /sʋətəntrətaː/)
+    ar_gulf: ["اقتصاد", "ʔiɣtisˤaːd"],  // Feghali, Gulf Arabic (Dunwoody 2008), p. 26 "MSA ʔiqtiṣaad → Gulf ʔiɣtiṣaad economy (example of q → ɣ)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription; OCR renders ɣ as y and loses the dot on ṣ — verifier should check page [verifier: Confirmed as the book's example of q → ɣ ('as غ') in Gulf dialects: MSA ʔiqtiṣaad → ʔiɣtiṣaad 'economy' (OCR shows ɣ as y). The glottal stop is restored, as in ]
   }
 };

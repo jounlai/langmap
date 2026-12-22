@@ -750,6 +750,8 @@ WORDS.earthquake = {
     tao: "plain",
     zh_han: "earth",
     gez: "shake",
+    tn: "earth",
+    st: "earth",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1448,5 +1450,7 @@ WORDS.earthquake = {
     tao: ["kanini", "kanini"],  // 原住民族語言線上詞典, 雅美語 "kanini | root kanini | 地震"; IPA: regular orthography
     zh_han: ["地震", "lheh ćǝnh"],  // StarLing Chinese characters database (Starostin), Eastern Han readings of 地 and 震; 地震 is the term used in Han historiography (漢書·五行志) "地 Eastern Han Chinese: lheh, English meaning: earth; 震 Eastern Han Chinese: ćǝnh, English meaning: to shake; Russian meaning 2) землетрясение" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E9%9C%87; IPA: Starostin Eastern Han readings joined with a space like the row's compounds
     gez: ["ድልቅልቅ", "dələqləq"],  // Leslau, Comparative Dictionary of Geʿez (1987), root dlqlq "dələqləq 'shaking (n), violent agitation, rattling, trembling, quaking, tumult, uproar, commotion, tempest, earthquake'; Te. dolaglaq 'earthquake', Tna. dalaglaq 'earthquake'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel (6th order = ə, q as in the row's ምሥራቅ məsraːq). Note that the noun also covers general 'shaking, tumult'
+    tn: ["thoromo ya lefatshe", "tʰoromo ja lefatsʰe"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "earthquake N., thoromo ya lefatshe." https://archive.org/details/setswana-en; IPA: regular Setswana orthography: th = tʰ, tsh = tsʰ (row: ntsho /ntsʰɔ, mmamathwane /mːamatʰwane), y = j
+    st: ["tshisinyeho ya lefatshe", "tsʰisiɲeho ja lefatsʰe"],  // Freelang English-Sesotho online dictionary "earthquake (1 results) | earthquake | tshisinyeho ya lefatshe" https://www.freelang.net/online/sesotho.php; IPA: regular Sesotho orthography: tsh = tsʰ (row ntsho /ntsʰɔ), ny = ɲ, y = j
   },
 };

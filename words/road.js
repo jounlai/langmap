@@ -781,6 +781,7 @@ WORDS.road = {
     pmng: "plain",
     p_aav: "plain",
     xqa: "yol",
+    ar_sd: "tariq",
   },
   family2: {
     it_dan: "camminus",
@@ -1549,5 +1550,6 @@ WORDS.road = {
     pmng: ["*mör", "mør"],  // StarLing monget (EDAL) "Proto-Mongolian: *mör Meaning: road, track Russian meaning: дорога, след Written Mongolian: mör (L 548) Middle Mongolian: mor (HY 4, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=road&method_meaning=substring; IPA: ö → ø as in the row (*köke /køke)
     p_aav: ["*kraʔ", "kraʔ"],  // en.wiktionary Reconstruction:Proto-Austroasiatic/kraʔ, citing Sidwell 2024 #AA073 and Shorto 2006 #162 "Proto-Austroasiatic: *kraʔ (Sidwell, 2024, #AA073); Proto-Mon-Khmer: *kraʔ (Shorto, 2006, #162). Noun # road, way; syn. *glɔːŋ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/kraʔ; IPA: Reconstruction letters as IPA
     xqa: ["yol", "jol"],  // Clauson 1972, s.v. yo:l "Xak. xı yo:l al-ṭarīq 'road', and a journey (al-safar) is also called yo:l ... Kaş. III 144 ... and about 30 o.o." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: y → j as in the row (yi- /ji); Clauson's length mark not written, like the row's other cells
+    ar_sd: ["طريق", "tˤariːɡ"],  // Amery 1905, Sudan English-Arabic vocabulary "Road. Tarig. Sikka. Darib" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery Tarig (q > g as in the row's ˈɡahwa); long ī from the ي of طريق
   }
 };

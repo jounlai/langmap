@@ -984,6 +984,10 @@ WORDS.yellow = {
     kaw: "turmeric",
     pzh: "plain",
     hit: "plain",
+    ar_iq: "asfar",
+    ar_gulf: "asfar",
+    afb: "asfar",
+    ar_sy: "asfar",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1025,7 +1029,7 @@ WORDS.yellow = {
     af: ["geel", "χɪə̯l"],
     sq: ["verdhë", "ˈveɾðə"],  // From Latin viridis 'green'.
     am: ["ቢጫ", "ˈbitʃʼa"],
-    ar: ["أصفر", "ʔasˤfar"],
+    ar: ["أصفر", "ˈʔasˤfar"],
     an: ["amariello", "amaˈɾjeʎo"],
     hy: ["դեղին", "deˈʁin"],
     ast: ["mariellu", "maˈɾjeʎu"],
@@ -1922,5 +1926,9 @@ WORDS.yellow = {
     kaw: ["ꦏꦸꦤꦶꦁ", "kuniŋ"],  // ABVD Old Javanese (language 290) 150_yellow; ACD Old Javanese (a)-kuniŋ, zoetmulder1982 "kaw 150_yellow kuniŋ ; ACD: (a)-kuniŋ | pale yellow, ivory-colored; copper (adj.) | zoetmulder1982" https://acd.clld.org/; IPA: regular spelling, ṅ = ŋ as the row's ꦭꦔꦶꦠ꧀ laŋit
     pzh: ["tabarak", "tabaɾak"],  // lexibank ABVD Pazih F69 (Ferrell 1969, language 266); Pazih LTs (Li & Tsuchida) stem barak- "pzh F69 150_yellow taba:rák / tabarâk ; pzh LTs 150_yellow barak-" https://abvd.eva.mpg.de/austronesian/language.php?id=266; IPA: plain orthography, r = ɾ per row
     hit: ["𒄩𒄴𒇷𒌋𒉿𒀭𒍝", "xaxliwants"],  // lexibank IE-CoR, Hittite, meaning YELLOW, citing HW² Ḫ 12 "hit yellow ḫaḫliu̯ant- | native ḫa-aḫ-li-u-u̯a-an-za | Cf. HW² Ḫ 12 s.v. ḫaḫli(u)u̯ant- 'gelb (grün)'" https://iecor.clld.org/; IPA: same spelling and reading as the row's green cell (one word for yellow-green)
+    ar_iq: ["أصفر", "ˈʔasˤfar"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown UP), lesson drills (archive.org modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi) "laa ahmar wala asfar wala aswad — not red, yellow, or black" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Phonemic transcription asfar in the source; the emphatic ṣ is from the Arabic spelling. Stress and ʔ written like the row's red /ˈʔaħmar/.
+    ar_gulf: ["أصفر", "ˈʔasˤfar"],  // Holes, Colloquial Arabic of the Gulf (Routledge 2010), Unit 4 vocabulary; also Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008) "Holes: áSfar/Süfur yellow. Feghali: ?asfar yellow" https://archive.org/details/colloquial-clive-holes-colloquial-arabic-of-the-gulf-the-complete-course-for-beg; IPA: Holes' transcription áSfar (S = ṣ, initial stress). Written like the row's red /ˈʔaħmar/.
+    afb: ["أصفر", "ˈʔasˤfar"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), grammar (adjectives of colour) "?axzar green; ?asfar yellow; ?ahmar red" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source ?asfar (? = ʔ). Written like the row's red /ˈʔaħmar/. The source covers Qatari among the Gulf dialects.
+    ar_sy: ["أصفر", "ˈʔasˤfar"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (colours lesson); Cowell, A Reference Grammar of Syrian Arabic "Lennane: asfar, safra, sefr yellow اصفر. Cowell: ʔaṣfar 'yellow' … ṣfarr 'to become yellow'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Cowell's phonemic ʔaṣfar. Written like the row's red /ˈʔaħmar/.
   },
 };

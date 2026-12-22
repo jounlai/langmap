@@ -646,6 +646,9 @@ WORDS.fruit = {
     txb: "plain",
     pban: "plain",
     xqa: "yemis",
+    tn: "plain",
+    ts: "plain",
+    mui: "buaq",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1259,5 +1262,8 @@ WORDS.fruit = {
     txb: ["𑀑𑀓𑁄", "oko"],  // IE-CoR (lexibank/iecor), Tocharian B, meaning 'fruit', lexeme 82-61-1 "82-61-1 | oko | phonemic oko" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Brahmi spelling as in the row (𑀑𑀗𑁆𑀓𑁄𑀮𑁆𑀫𑁄)
     pban: ["*-bùmá", "-bùmá"],  // Bastin, Coupez, Mumba & Schadeberg, Bantu Lexical Reconstructions 3 (Tervuren), no. 374 "MAIN | 374 | b`um&a (bùmá) | LH | N 7/8 | fruit | A B C D H L" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR3 reconstruction with tones, written stem-only with asterisk as the row (*-nyìná)
     xqa: ["yemiš", "jemiʃ"],  // English Wiktionary Module:Swadesh/data/xqa no. 54 "m[54] = {{term = "يَمِشْ", tr = "yémiš"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: y = j, š = ʃ as the row's taš /taʃ/
+    tn: ["leungô", "leuŋo"],  // Matumo, Setswana-English-Setswana Dictionary (1993), archive.org setswana-en "maungo N.CL.6 ma-, PL. OF leungô, DER F. ungwa ... / fruit n., leungô; maungô" https://archive.org/details/setswana-en; IPA: regular orthography; ng = ŋ as in row ngwana /ŋwana/; row writes without the dictionary's tone/quality diacritics (e.g. molôra/molora only on surface) [verifier: Confirmed: 'fruit n., leungô; maungô' (OCR reads it as /oungd). The drafter said the row drops the circumflex from surfaces, but the row keeps it (molôra /molor]
+    ts: ["muhandzu", "muhandzu"],  // Ouwehand, Everyday Tsonga (1966), archive.org "mihandzu — fruit ... muhandzu leyi ya tsokombela — this fruit is sweet" https://archive.org/details/m-ouwehand-everyday-tsonga; IPA: regular Tsonga orthography as in row (dz = dz)
+    mui: ["bua", "bua"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BUA buah" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row
   }
 };

@@ -716,6 +716,8 @@ WORDS.see = {
     zh_yuan: "ken",
     p_sit: "ken",
     egy_dem: "plain",
+    bho: "drksati",
+    yao: "bona",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1411,5 +1413,7 @@ WORDS.see = {
     zh_yuan: ["見", "kiɛn"],  // 韻典網 ytenx 中原音韻 (1324) 小韻 #885, 擬音 寧繼福 "見 中原音韻第八百八十五小韻 聲母 見 韻母 先天齊 聲調 去聲 擬音 寧繼福 kiɛn 字 見 建 健 絹 件" https://ytenx.org/trngyan/sieux/885/; IPA: Ning Jifu value as the row's other cells (背 pui, 冷 ləŋ); 見 is the see word of the row's och/zh_tang neighbours
     p_sit: ["*ken", "ken"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/ken, citing Coblin 1986 and Matisoff STEDT "Proto-Sino-Tibetan: *ken ⪤ mkyen (Coblin, 1986); Proto-Tibeto-Burman: *ken ⪤ *m-kyen (Matisoff, STEDT) # to see # to know; Old Chinese 見 *kˁen-s" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/ken; IPA: reconstruction notation as the row's other cells
     egy_dem: ["nw", "nau"],  // Coptic Dictionary Online C2578 ⲛⲁⲩ, etymology field (TLA Demotic lemma d3081) "ⲛⲁⲩ; egy_lemma nwꜣ, demo_lemma 'nw(e)' d3081, english 'to see; to look; to watch'" https://coptic-dictionary.org/entry/C2578; IPA: Coptic reflex ⲛⲁⲩ, written /nau/ in the cop row see cell
+    bho: ["देखल", "deːkʰəl"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh (archive.org bhojpuri-hindi-shabdkosh) "देखल अक० देखना। मुहा० 'देखल दूध बिलाई छोड़ी'" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: row verb form -ल (खाइल, सुनल /sunəl/) + Devanagari reading
+    yao: ["kuwona", "kuwona"],  // Alexander Hetherwick, A Handbook of the Yao Language (1902) "SEE, lola, wona; ... mbonì, testimony, from kuwona, to see" https://archive.org/details/ahandbookyaolan00hethgoog; IPA: orthographic; row infinitive ku- (kugona /kuɡona/)
   }
 };

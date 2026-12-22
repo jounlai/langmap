@@ -598,6 +598,9 @@ WORDS.wash = {
     zh_yuan: "xi",
     egy_dem: "plain",
     tpn: "plain",
+    ar_ma: "ghasala",
+    ar_tn: "ghasala",
+    vec: "lewh",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1164,5 +1167,8 @@ WORDS.wash = {
     zh_yuan: ["洗", "si"],  // 韻典網 ytenx 中原音韻 (1324) 小韻 #282, 擬音 寧繼福 "洗 中原音韻第二百八十二小韻 聲母 心 韻母 齊微齊 聲調 上聲 擬音 寧繼福 si 字 洗 璽 枲 徙 屣" https://ytenx.org/trngyan/sieux/282/; IPA: Ning Jifu value; same character as och/zh_tang wash cells
     egy_dem: ["jꜥ", "ejoː"],  // Coptic Dictionary Online C871 ⲉⲓⲱ, etymology field (TLA Demotic lemma d749) "ⲉⲓⲱ V 'wash'; egy_lemma jꜥi̯, demo_lemma 'jꜥ' d749, english 'to wash'" https://coptic-dictionary.org/entry/C871; IPA: row method: Coptic reflex ⲉⲓⲱ, written /ejoː/ in the cop row wash cell
     tpn: ["eî", "ɛj"],  // English Wiktionary Old Tupi eî (kaikki extract), quoting Anchieta c. 1585 (Navarro ed. 2006) "eî verb :: to wash (to clean with water) [ˈɛj]; inherited from Proto-Tupi-Guarani *ej; Anchieta: 'He, my lord Jesus, with his blood washed me.'" https://en.wiktionary.org/wiki/e%C3%AE; IPA: Wiktionary [ˈɛj]; monosyllable without stress mark as the row's ʼu /ʔu
+    ar_ma: ["يغسل", "jiɣsəl"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (English-Moroccan part) "to wash - 1. ṣebben. I didn't have time to wash my socks ... 2. ɣsel. She hasn't washed the floor yet. ma-zala ma-ɣeslet l-erḍ. — I'd like to wash (up) before supper. ma-ḍ-ḍ biya neɣsel qbel le-ɛša." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's ɣsel / neɣsel put in the row's 3sg imperfect form (يشرب /jiʃrəb); ṣebben is the laundry/soap word, so ɣsel was chosen
+    ar_tn: ["يغسل", "jaɣsil"],  // Ben Abdelkader, Ayed & Naouar, Peace Corps English-Tunisian Arabic Dictionary (1977) "WASH (to) 1 v. (aghsil) (linen, body...) ex: I wash up once a week. (naghsil marra fijjim3a)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: the dictionary's transcription aghsil / naghsil (gh = ɣ) in the row's 3sg imperfect form
+    vec: ["lavar", "laˈvar"],  // Nazari, Dizionario veneziano-italiano (1876) "Lavar, lavare, (la biancheria) imbucare, (i piatti) rigovernare." https://archive.org/details/NazariDizionarioVenezianoItaliano; IPA: Venetian infinitive stressed on the final syllable, written with a grave accent as in the row's magnàr /maˈɲar [verifier: Nazari l.10092: 'Lavar, lavare, (la biancheria) ...'. Confirmed. The source has no accent, and most of the row's infinitives are written without one (dormir, ca]
   }
 };

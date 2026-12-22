@@ -449,6 +449,8 @@ WORDS.newspaper = {
     niv: "coin",
     sel: "coin",
     ykg: "coin",
+    arq: "palm",
+    hil: "report",
   },
   family2: {
     ar: "leaf",
@@ -861,6 +863,8 @@ WORDS.newspaper = {
         niv: "loan",
         sel: "loan",
         ykg: "loan",
+        arq: "shift",
+        hil: "own",
       },
       family2: {
         gu: "loan",
@@ -1261,6 +1265,8 @@ WORDS.newspaper = {
         niv: "gazeta",
         sel: "gazeta",
         ykg: "gazeta",
+        arq: "jarida",
+        hil: "plain",
       },
       family2: {
         ar: "plain",
@@ -1675,5 +1681,7 @@ WORDS.newspaper = {
     niv: ["газета", "ɡæzɪetæ"],  // NorthEuraLex (Dellert 2020) Nivkh "410_newspaper: газета /ɡæzɪetæ/"; IPA: NorthEuraLex IPA; Russian loan
     sel: ["газета", "ɡazʲeta"],  // NorthEuraLex (Dellert 2020) Selkup "410_newspaper: газета /ɡazʲeta/"; IPA: NorthEuraLex IPA; Russian loan
     ykg: ["газета", "ɡazjeta"],  // NorthEuraLex (Dellert 2020) Tundra Yukaghir "410_newspaper: газета /ɡazjeta/"; IPA: NorthEuraLex IPA; Russian loan
+    arq: ["جريدة", "ʒəriːda"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Journal, جريدة jerida, — جرنال journal, — قازيطة gazit'a" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration jerida; ج = /ʒ/
+    hil: ["pamantalaan", "pamantaˈlaʔan"],  // Kaufmann, Visayan-English Dictionary 1934 "pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent on the first listed form [verifier: Kaufmann: 'pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette.' The word is confirmed, but the row puts a glottal stop between two like vowels (]
   }
 };

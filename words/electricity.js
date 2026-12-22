@@ -464,6 +464,7 @@ WORDS.electricity = {
     vo: "amber",
     tlh: "plain",
     el_kath: "amber",
+    kln: "steam",
   },
   family2: {
     am: "flow",
@@ -898,6 +899,7 @@ WORDS.electricity = {
         vo: "loan",
         tlh: "plain",
         el_kath: "loan",
+        kln: "loan",
       },
       family2: {
         de: "shift",
@@ -1328,6 +1330,7 @@ WORDS.electricity = {
         vo: "elektr",
         tlh: "plain",
         el_kath: "elektr",
+        kln: "plain",
       },
       family2: {
         am: "korent",
@@ -1762,5 +1765,6 @@ WORDS.electricity = {
     vo: ["lektin", "lekˈtin"],  // Wood, Dictionary of Volapük (1889), Volapük–English part; vo.wiktionary lektin (translation: en electricity) "Lektin : electricity. / English–Volapük part: Electricity: lektin; leflum." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük regular orthography with final-syllable stress, as in the row's valik /vaˈlik/
     tlh: ["'ul", "ʔul"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-25-u), source KGT "'ul | n | electricity | [1] {KGT:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography (' = ʔ as in the row's 'Iw /ʔɪw/)
     el_kath: ["ἠλεκτρισμός", "ilektriˈzmos"],  // Greek Wiktionary ηλεκτρισμός (etymology after Λεξικό της Κοινής Νεοελληνικής) "ηλεκτρισμός < λόγιο δάνειο < γαλλ. électricité ή αγγλ. electricity < λατ. electricitas < electrum < ἤλεκτρον + -ισμός; ΔΦΑ i.lek.tɾiˈzmos" https://el.wiktionary.org/wiki/%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CF%83%CE%BC%CF%8C%CF%82; IPA: Wiktionary IPA i.lek.tɾiˈzmos, written with r and the stress mark as the row does (kaˈpnos, ʝeˈomilon); a learned (Katharevousa-register) coinage, polytonic spelling
+    kln: ["sitimet", "sitimet"],  // Freelang Kipsigis-English online dictionary "electricity (1 results) | Electricity | Sitimet" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; from Swahili stima
   }
 };

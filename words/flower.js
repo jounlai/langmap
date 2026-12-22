@@ -742,6 +742,9 @@ WORDS.flower = {
     got: "blomo",
     kho: "plain",
     juc: "plain",
+    ar_ma: "plain",
+    vec: "flos",
+    rw: "plain",
   },
   family2: {
     ku: "gul",
@@ -1454,5 +1457,8 @@ WORDS.flower = {
     got: ["𐌱𐌻𐍉𐌼𐌰", "ˈbloːma"],  // IE-CoR (lexibank iecor), Gothic 'flower' "Gothic | flower | bloma | phonemic ˈbloːma" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form; Gothic letters for the row's script
     kho: ["𑀲𑁆𑀧𑀢𑁃", "spəðai"],  // IE-CoR (lexibank iecor), Khotanese 'flower' "Khotanese | flower | spätai* | phon_form spəðɐi | Phonemic spəðai̯ | comment: Acc. spätau, pl. späte, later spye" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; inner ä = ə and t = ð as in the row (həðənai)
     juc: ["ilha", "ilxa"],  // Kane 1989 via lexibank oskolskayatungusic (Jurchen) "Jurchen | 208_flowern | il[x]a | Kane1989;Oskolskaya2021" https://github.com/lexibank/oskolskayatungusic; IPA: Row writes x as h in surface and x in IPA (sahalian /saxalian, apuha /apuxa); Kane's bracketed [x] kept
+    ar_ma: ["نوارة", "nuwwaːra"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic (Georgetown), Moroccan-English and English-Moroccan parts "nuwwar n.u. -a pl. -t, nwawer (dim. nwiwra) flower; flower – nuwwara pl. -t, nwawer coll." https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription nuwwara. Full vowel a written aː like the row's /mzjaːn/ and /ʕaːmər/.
+    vec: ["fior", "fjor"],  // Boerio, Dizionario del dialetto veneziano (1867 ed., archive.org dizionariodeldi00boergoog) "FIOR, s. m. Fiore." https://archive.org/details/dizionariodeldi00boergoog; IPA: Monosyllable with no vowel-quality ambiguity (the Italian cognate fiore has closed o). Rendered like the row's sol /sol/ and mar /mar/.
+    rw: ["ururabyo", "uɾuɾabjo"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006), English-Kinyarwanda part "flower ururabyo; ikimuri;" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular Kinyarwanda orthography as the row uses it: r = /ɾ/ (umweru /umweɾu/), by = /bj/ (byiza /bjiza/). No length marked; the source gives none.
   }
 };

@@ -629,6 +629,8 @@ WORDS.seed = {
     nci: "plain",
     vi_nom: "plain",
     uby: "plain",
+    ts: "mbegu",
+    mui: "bija",
   },
   family2: {
     fr_class: "sehmn",
@@ -1225,5 +1227,7 @@ WORDS.seed = {
     nci: ["xināchtli", "ʃiˈnaːtʃtɬi"],  // Online Nahuatl Dictionary (Wired Humanities): Molina 1571, Karttunen 1992, Lockhart 2001 "xinachtli: seed (Lockhart); plant seed (see Molina) … Molina: xinachtli. semilla de ortaliza … Karttunen: XINĀCH-TLI seed / semilla de hortaliza; IPAspelling: ʃinɑːtʃtɬi" https://nahuatl.wired-humanities.org/content/xinachtli; IPA: Dictionary IPA ʃinaːtʃtɬi plus the row's penultimate stress mark (ˈmotʃi, kʷitɬaˈpantɬi)
     vi_nom: ["曷", "haːt˧˨ʔ"],  // English Wiktionary hạt (Vietnamese) "hạt • (曷, 涸, 籺, 紇) a small hard piece; a seed, a grain, a nut … hạt giống ― a seed; Hà Nội [haːt̚˧˨ʔ]" https://en.wiktionary.org/wiki/h%E1%BA%A1t; IPA: Nôm character listed first, as the row does; IPA as the vi row's hạt haːt˧˨ʔ
     uby: ["džəj", "dʒəjə"],  // English Wiktionary џьыи (Ubykh), via kaikki.org dump "џьыи • (džəj) noun: seed; IPA [dʒəjə]; џьыиԥха 'to sow seed'" https://en.wiktionary.org/wiki/%D1%9F%D1%8C%D1%8B%D0%B8; IPA: Wiktionary IPA; surface in the Latin romanization the row uses (čəkʷ)
+    ts: ["mbewu", "mbewu"],  // Ouwehand, Everyday Tsonga (1966), archive.org; also ICULD-0022 (Cuenod list) "mbewu (9) — seed" https://archive.org/details/m-ouwehand-everyday-tsonga; IPA: regular Tsonga orthography as in row (mbyana /mbʲana/)
+    mui: ["biji", "bidʒi"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "BIJI biji" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography as in row (j = dʒ, e.g. jagung /dʒaɡuŋ/)
   }
 };

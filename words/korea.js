@@ -526,6 +526,13 @@ WORDS.korea = {
     ku: "goryeo",
     la: "goryeo",
     tlh: "joseon",
+    tn: "goryeo",
+    gn: "goryeo",
+    kg: "hanguk",
+    zgh: "goryeo",
+    shi: "goryeo",
+    mai: "goryeo",
+    awa: "goryeo",
   },
   family2: {
     tlh: "hanguk",
@@ -994,5 +1001,12 @@ WORDS.korea = {
     ku: ["Kore", "koːˈɾɛ"],  // en.Wiktionary Korea translations (Northern Kurdish: Kore, Korea, Qore); IPA per row
     la: ["Corēa", "koˈreːa"],  // Wiktionary Latin Corea (New Latin); Vicipaedia 'Corea' (citing Hofmann, Lexicon universale) "Wiktionary: {{la-IPA|Corēa}} # (New Latin) two countries of East Asia, North Korea and South Korea; the peninsula containing these two countries / Vicipaedia: 'Corea est paeninsula ...'" https://en.wiktionary.org/wiki/Corea#Latin; IPA: Wiktionary la-IPA template for Corēa; Classical-reading style of row (Germānia ɡerˈmaːnia)
     tlh: ["choSan / Hanghuq", "tʃoʂɑn / xɑŋxuqʰ"],  // boQwI' data (qep'a' 28, 2021) "choSan | n:place,terran | Korea — 'Both this term and {Hanghuq} are used.'; Hanghuq | Korea" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (ch→tʃ, S→ʂ, H→x, q→qʰ)
+    tn: ["Korea", "korea"],  // Setswana Wikipedia article 'Korea' "'''Korea''' (kwa South Korea, kgotsa kwa North Korea) ke kgaolo e e mo Legareng la Asia ..." https://tn.wikipedia.org/wiki/Korea; IPA: Regular Tswana spelling, as the neighbouring st row writes Korea /korea/; goryeo route by look-alike
+    gn: ["Korea", "koɾea"],  // Guaraní Wikipedia article 'Korea' "'''Korea''' (koreañe'ẽme: 한국 - hanguk térã 조선 - joseon) he'ise umi tapicha aty oikovéva Korea yvyapýpe ...; South Korea Yvykorea, North Korea Yvatekorea" https://gn.wikipedia.org/wiki/Korea; IPA: Regular Guaraní orthography (r = ɾ); goryeo route by look-alike
+    kg: ["Hangu", "haŋɡu"],  // Kikongo Wikipedia article 'Hangu ya Sudi' "'''Hangu ya Sudi''' to '''Korea ya Sudi''' (kihangu: 대한민국 Daehan Minguk) kele yinsi na Azia. Bayinsi ya pembeni kele Hangu ya Node." https://kg.wikipedia.org/wiki/Hangu_ya_Sudi; IPA: Regular Kikongo spelling, ng = ŋɡ; Hangu reads 韓國 (hanguk route); Korea ya Sudi given as alternative
+    zgh: ["ⴽⵓⵔⵢⴰ", "kurja"],  // Standard Moroccan Tamazight Wikipedia article 'ⴽⵓⵔⵢⴰ ⵏ ⵉⴼⴼⵓⵙ' (South Korea), title glossed via IRCAM lexicon reference "'''ⴽⵓⵔⵢⴰ ⵏ ⵉⴼⴼⵓⵙ''' (ⵙ ⵜⴽⵓⵔⵉⵜ: 대한민국) ... ⵜⴰⴳⴷⵓⴷⴰ ⵏ ⴽⵓⵔⵢⴰ" https://zgh.wikipedia.org/wiki/ⴽⵓⵔⵢⴰ_ⵏ_ⵢⵉⴼⴼⵓⵙ; IPA: Tifinagh is one-letter-per-phoneme (ⴽ k, ⵓ u, ⵔ r, ⵢ j, ⴰ a); same form as kab Kurya /kurja/
+    shi: ["ⴽⵓⵔⵢⴰ", "kurja"],  // Tashelhit Wikipedia article 'Kurya n iffus' (Latin-script), written in Tifinagh as the row does "'''Kurya n Iffus''', s ma igan amaddud: '''Tagduda n Kurya''' ... tdra iwtta nns d Kurya n iẓẓlmḍ" https://shi.wikipedia.org/wiki/Kurya_n_iffus; IPA: Latin Kurya → Tifinagh ⴽⵓⵔⵢⴰ letter for letter (identical to the zgh Wikipedia spelling); IPA from the one-to-one script
+    mai: ["कोरिया", "koːrijaː"],  // Maithili Wikipedia article 'दक्षिण कोरिया' "दक्षिण कोरिया एकटा एसियाली देश अछि ।" https://mai.wikipedia.org/wiki/दक्षिण_कोरिया; IPA: Devanagari read as the row does (करिया kərijaː, रोटी roːʈiː); same as hi कोरिया
+    awa: ["कोरिया", "koːrijaː"],  // Awadhi Wikipedia article 'उत्तर कोरिया' "common_name = उत्तर कोरिया ... गहिरा हरेर रंग से उत्तर कोरिया शासित इलाका" https://awa.wikipedia.org/wiki/उत्तर_कोरिया; IPA: Devanagari read as the row does (करिया kərijaː); same as hi कोरिया
   },
 };

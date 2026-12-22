@@ -623,5 +623,6 @@ WORDS.cockcrow = {
     liv: ["kikrikik", "ˈkikrikik"],
     rm: ["chicherichi", "kikeriˈki"],
     kn: ["ಕೊಕ್ಕೊಕ್ಕೋ", "kokːokːoː"],  // Wiktionary cock-a-doodle-doo (imitating the cry of the rooster) trans ಕೊಕ್ಕೊಕ್ಕೋ. IPA from spelling; the word has no routes block
+    vec: ["cucurucù", "kukuruˈku"],  // Giuseppe Boerio, Dizionario del dialetto veneziano (1867), s.v. CUCURUCÙ "CUCURUCÙ, Cuccurucù e Chicchirichì, Voce che manda fuori il gallo quando canta." https://archive.org/details/dizionariodeldi00boergoog; IPA: Regular Venetian spelling; the final accent marks the stress, as in the row's cucù /kuˈku/
   },
 };

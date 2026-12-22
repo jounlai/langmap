@@ -710,6 +710,8 @@ WORDS.die = {
     pmng: "plain",
     p_tun: "plain",
     zh_yuan: "sij",
+    mui: "acay",
+    ace: "acay",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1392,5 +1394,7 @@ WORDS.die = {
     pmng: ["*ükü-", "yky"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget), citing KW 456, MGCD 698 "Proto-Mongolian: *ükü- Meaning: to die. Written Mongolian: ügü- (L 1003: ükü-); Middle Mongolian: ugu- (HY), uku- (SH); Khalkha: üxe-; Kalmuck: ükǝ-; Mogol: ükü-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=to%20die&method_meaning=substring; IPA: ü = y as the row (*üǰe- /ydʒe 'see', *nidün /nidyn); verb stem hyphen dropped in IPA as *ire- /ire
     p_tun: ["*bu(r)-", "bu(r)"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 1, 98-99 "Proto-Tungus-Manchu: *bu(r)- Meaning: to die. Evenki: bu-. Comments: ТМС 1, 98-99." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=to%20die&method_meaning=substring; IPA: Reconstruction as written; verb hyphen dropped in IPA as the row (*ʒegdegi- /dʒeɡdeɡi, *xel- /xel); optional segment kept in parentheses as other proto rows do (p_sit water ti(j))
     zh_yuan: ["死", "sɿ"],  // MCPDict database (osfans/MCPDict), 中原音韻 column "死 中原音韻: sɿ3/sɿ3/sɨ3/sɨ3/sɨ3" https://github.com/osfans/MCPDict; IPA: Second reconstruction column without the tone number, which is the column this row uses (水 ʂui from ʃuei3/ʂui3/…)
+    mui: ["mati / matek", "mati / matek"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "MATEK mati, meninggal; MATI mati" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography; -ek written e as in row ayek /ajek/, telok /telok/
+    ace: ["maté", "mate"],  // M. Hasan Basry, Kamus Umum Indonesia–Aceh (Yayasan Cakra Daru 1994), archive.org KamusIndonesiaAceh "mati 1. maté; 2. hana meunyawong ..." https://archive.org/details/KamusIndonesiaAceh; IPA: row orthography: é = e (até /ate/, gèt /ɡɛt/ for è); row verbs bare (pajôh, jep)
   }
 };

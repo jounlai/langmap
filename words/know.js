@@ -703,6 +703,9 @@ WORDS.know = {
     blc: "plain",
     bzg: "plain",
     kky: "plain",
+    ee: "plain",
+    ar_tn: "arafa",
+    kln: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1383,5 +1386,8 @@ WORDS.know = {
     blc: ["ʔałnap", "ʔaɬnap"],  // IDS Bella Coola, lexibank ids 17-170 'know' "blc | 17-170 know | ʔałnap-is" https://github.com/lexibank/ids; IPA: Root without the -is suffix, as the row (kˀm-is → kʼm); ł = ɬ as in ʔałps /ʔaɬps
     bzg: ["maba", "maba"],  // ABVD Favorlang F69, Babuza Ts82, Favorlang OL03 "Favorlang F69 | 20_toknowbeknowledgeable | maba; Babuza Ts82 | maba (7); Favorlang OL03 | maba" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Letters with their face value, as the row
     kky: ["binaal", "binaːl"],  // lexibank bowernpny (Bowern 2012 Pama-Nyungan database), Guugu Yimidhirr "GuuguYimidhirr | know/be knowledgeable | bina:l | Bowern2012" https://github.com/lexibank/bowernpny; IPA: ':' = long vowel, written as a doubled vowel in the row's orthography (buurraay /buːraːj)
+    ee: ["nya", "ɲa"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930), archive.org gbeselayeyeengli0000dwes "know vt nyá nu, dze si; knowledge n. ninya; known a. nyanye" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: regular Ewe orthography ny = ɲ; tone left unmarked as in the row (tsi, dzo, dada)
+    ar_tn: ["يعرف", "jaʕrif"],  // Ben Abdelkader, Ayed & Naouar, Peace Corps English-Tunisian Arabic Dictionary (1977) "KNOW (to) v. (a3rif) ... ex: I don't know them very well. (ma na3rifhumš bilgdā)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: the dictionary's transcription a3rif / na3rif (3 = ʕ) put in the row's 3sg imperfect form (ياكل /jeːkəl, يشرب /joʃrəb)
+    kln: ["nai", "nai"],  // Freelang Kipsigis-English online dictionary "know (2 results) | I don't know | Mongen | Know | Nai" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; bare verb stem as in the row's am 'eat', ee 'drink'
   }
 };

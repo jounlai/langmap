@@ -181,6 +181,7 @@ WORDS.durian = {
     gl: "english",
     min: "duri",
     bjn: "duri",
+    hil: "duri",
   },
   family2: {
     su: "duri",
@@ -308,5 +309,6 @@ WORDS.durian = {
     gl: ["durián", "duˈɾjaŋ"],  // en.wiktionary durián (Galician) "Galician — From English durian, from Malay durian … Noun: durián m (plural duriáns) — durian" https://en.wiktionary.org/wiki/durián; IPA: regular Galician orthography: stressed á, word-final n = ŋ as row writes (avión /aˈβjoŋ/, can /kaŋ/)
     min: ["durian", "durian"],  // min.wiktionary durian (Indonesian entry glossed with Minangkabau durian) "durian: {{bahasa|id}} {{-n-|id}} # {{l|min|durian}}" https://min.wiktionary.org/wiki/durian; IPA: Regular Minangkabau spelling
     bjn: ["durian", "durian"],  // bjn.wiktionary durian (Banjar) "=={{bahasa|bjn}}== durian {{-n-|bjn}} # Durian # buah nang baduri kulitnya" https://bjn.wiktionary.org/wiki/durian; IPA: Regular Banjar spelling (row: banyu /baɲu, api /api)
+    hil: ["durian", "duɾiˈan"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934; 2009 reprint) "durián, A tropical tree and its fruit, which is very enticing to eat, but has an offensive smell." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent marks final stress; r = /ɾ/ as in the row's libɾo
   },
 };

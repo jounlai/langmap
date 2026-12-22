@@ -535,6 +535,7 @@ WORDS.spit = {
     qwc: "plain",
     vi_nom: "plain",
     bzg: "plain",
+    ar_tn: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1033,5 +1034,6 @@ WORDS.spit = {
     qwc: ["thuqay", "tʰuqaj"],  // González Holguín 1608, Spanish–Quechua book (archive.org vocabulariodelal01gonz OCR) "Escupir. Ttoccani / Escupetina saliva. Ttoccay / Escupir a otro. Ttoccaycuni / Escupir hazia arriba. Vichayttocacuni" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín Tt-/cc normalised to the modern Cusco form as the row does (Ppuyu → phuyu); modern qu row thuqay /ˈtʰuqaj/. Caveat: Holguín's doubled tt can also mark the ejective
     vi_nom: ["𭉷", "ɲo˧˩˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net); en.Wiktionary nhổ, Etymology 1 'to spit' lists only 𭉷 "𭉷 nhổ: 1. Phun, nhả nước bọt, tỏ vẻ khinh bỉ. ◇ 係𠊛無道世𠱋𭉷屍 Hễ người vô đạo thế dầu nhổ thây (Thiên Nam ngữ lục)" https://hvdic.thivien.net/nom/nhổ; IPA: IPA as the vi row's nhổ /ɲo˧˩˧/
     bzg: ["petummo", "petumːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog OCR); ABVD Favorlang OL03 36_tospit petummo "Petummo, pinetummo, papetummo, … to spit upon. / Rummopa … to spit anything out of the mouth, but not spittle, for that is petummo" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rules (doubled m = mː as in mammali /mamːali/); headword form as the row's verbs (mopa, mai)
+    ar_tn: ["يبسق", "jibsiq"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC) "SPIT (to) v. (ibsiq) (bseq) (saliva); SPIT n. (besqa) ... (bsaq)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: The imperative ibsiq and the perfect bseq are stated; the 3sg imperfect jibsiq is formed from the imperative stem. Plain s is the dictionary's own letter (emphatics are capitals)
   }
 };

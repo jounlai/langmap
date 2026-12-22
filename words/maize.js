@@ -748,6 +748,7 @@ WORDS.maize = {
     arq: "grain",
     dje: "plain",
     ers: "plain",
+    ar_sy: "grain",
   },
   family2: {
     it: "mahiz",
@@ -1474,5 +1475,6 @@ WORDS.maize = {
     arq: ["درة", "dra"],  // Paulmier, Dictionnaire français-arabe (idiome parlé en Algérie), 1872, p.528 "Maïs, blé de Turquie, ذرة dra, s. f." https://archive.org/details/AAlexandrina-144580; IPA: source transcription dra [verifier: Page scan shows 'MAÏS, blé de Turquie, درة, dra, s. f.' The source spells it with dal (درة), not dhal (ذرة), so the surface is corrected.]
     dje: ["kolkoti", "kolkoti"],  // FSI Djerma Basic Course (1966) "kolkoti maize (indef. sg.) ... Hayni nda damsi nda kolkoti no ay ga duma — I sow millet, peanuts, and maize." https://archive.org/details/micro_IA41153361_0401; IPA: One-to-one orthography stated in the course
     ers: ["zɿmi", "zɿ˥˥mi˥˥"],  // Sun Hongkai et al. 1991 via lexibank suntb: Ersu "Ersu | maize | zɿ⁵⁵mi⁵⁵" https://github.com/lexibank/suntb; IPA: stated transcription
+    ar_sy: ["درة", "ˈdura"],  // Crow 1901, Syrian dialect vocabulary "maize, n. dara (dura)" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's spelling dura
   },
 };

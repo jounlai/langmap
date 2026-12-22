@@ -876,6 +876,7 @@ WORDS.window = {
     stq: "fenestra",
     szy: "plain",
     zh_han: "chuang",
+    tn: "fenestra",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1705,5 +1706,6 @@ WORDS.window = {
     stq: ["Finster", "ˈfɪnstər"],  // en.wiktionary 'window' translation table (Saterland Frisian) "*: Saterland Frisian: {{t+|stq|Finster}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: i = ɪ (Fisk /fɪsk), -er = ər (Woater /ˈvɔːtər), initial stress
     szy: ["sasingalan", "sasiŋalan"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "sasingalan 窗" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule (ng=ŋ)
     zh_han: ["窗", "ṣhōŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 窗 (same character as the zh_tang cell) "Character: 窗 ... Eastern Han Chinese: ṣhōŋ ... Middle Chinese: c̣hạuŋ ... English meaning: window" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=窗; IPA: Starostin's Eastern Han reading as given
+    tn: ["fensetere", "fensetere"],  // Matumo, Setswana-English-Setswana Dictionary (1993) (same in Brown 1895) "window N., seipone; seboni; fensetere [For]; _ in a hut, without glass, letshofa" https://archive.org/details/setswana-en; IPA: regular Setswana orthography; e written /e/ as in the row's metsi /metsi, molelo /molelo. seipone (listed first) is also 'mirror', so the loanword fensetere was chosen
   },
 };

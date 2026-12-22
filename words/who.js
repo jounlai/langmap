@@ -758,6 +758,11 @@ WORDS.who = {
     kaw: "plain",
     pmng: "ken",
     p_kor: "nugu",
+    tn: "plain",
+    st: "plain",
+    ts: "plain",
+    so: "plain",
+    kln: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1482,5 +1487,10 @@ WORDS.who = {
     kaw: ["ꦱꦾꦥ", "sjapa"],  // lexibank ABVD Old Javanese (language 290), form 290-189_who-1 "Old Javanese | 189_who | syapa" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Regular transliteration (y=j); Javanese script is a transliteration (sa + pengkal + pa)
     pmng: ["*ken", "ken"],  // StarLing Mongolian etymology (monget, EDAL), citing L 453 "Proto-Mongolian: *ken, *ka- Meaning: who Russian meaning: кто Written Mongolian: ken (L 453) Middle Mongolian: ken (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=who&method_meaning=substring; IPA: Reconstruction letters as IPA
     p_kor: ["*nu-", "nu"],  // StarLing Korean etymology (koret, EDAL), citing Nam 114, KED 356 "Proto-Korean: *nú- Meaning: who Russian meaning: кто Modern Korean: nu-gu Middle Korean: nú-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=who&method_meaning=substring; IPA: Accent dropped as in the row; stem hyphen kept in surface as the row's *mek- /mek
+    tn: ["mang", "maŋ"],  // Matumo, Setswana-English-Setswana Dictionary (1993), archive.org/details/setswana-en; Brown, Secwana Dictionary (1895) "mang INTER. AND N.CL.1a, SING. OF bomang, who; | Brown: "Who? inter. pron., Man̄? ... Who are you? U man̄? or ke man̄?"" https://archive.org/details/setswana-en; IPA: regular Setswana orthography ng = ŋ, as in the nso row's mang /maŋ/
+    st: ["mang", "maŋ"],  // Casalis, English-Sotho Vocabulary (1905); Freelang English-Sesotho online dictionary "Casalis: "Who? int. pron. mang? ofe? bafe?" | Freelang: "who? | mang?"; "Who is this? | Ke mang?"" https://archive.org/details/englishsothovoca00casauoft; IPA: regular Sesotho orthography ng = ŋ (row ngwana /ŋwana)
+    ts: ["mani", "mani"],  // Hlungwani et al., Xitsonga (TUFS grammar sketch), tufs.repo.nii.ac.jp record 11858 "xana mufana u rhandza mani? XANA boy SM1 love who 'Whom does the boy love?' ... i mani a dy-aka vuswa? COP who SM1 eat-REL porridge 'Who is eating the porridge?'" https://tufs.repo.nii.ac.jp/record/11858/files/Hlungwani%20et%20al_Xitsonga.pdf; IPA: regular Xitsonga orthography, letter for letter (row mati /mati)
+    so: ["yaa / ayo", "jaː / ajo"],  // Zorc & Osman, Somali-English Dictionary (revised ed.), archive.org somali-english-dictionary-revised; Freelang Somali dictionary "Zorc & Osman: "ya' qw-name who?, whom? Ex: Yaa hadlaya? 'Who is speaking?'"; "ayo' qw who? Ex: Waa ayo? 'Who is it?'" | Freelang: "who | yaa"" https://archive.org/details/somali-english-dictionary-revised; IPA: regular Somali orthography: y = j, aa = aː (row hooyo /hoːjo)
+    kln: ["ngo", "ŋo"],  // Freelang Kipsigis-English online dictionary "who (4 results) | ... | Who is, which is, What? | Ne | Who | Ngo" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin ng = ŋ in this word (standard spelling ng'o); Freelang writes Ngo without the apostrophe. Kipsigis variety [verifier: Freelang gives 'Who | Ngo' with no apostrophe. The drafter's ng'o spelling has no source I could open, so the surface follows the source. The row already reads ]
   }
 };

@@ -849,6 +849,7 @@ WORDS.island = {
     abs: "pulaw",
     moh: "plain",
     p_kor: "syem",
+    din: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1656,5 +1657,6 @@ WORDS.island = {
     abs: ["pulu", "pulu"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "pulu 1 pulau: -- Pombo seng ada ..." https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
     moh: ["kawè:noʼ", "kawèːnoʔ"],  // English Wiktionary (Mohawk entries, via kaikki.org Mohawk dump) "kawè꞉noʼ [noun] island" https://kaikki.org/dictionary/Mohawk/; IPA: row's regular rule (: = ː, ʼ = ʔ, as ò:niareʼ /òːnjareʔ/)
     p_kor: ["*syəm", "sjəm"],  // StarLing koret (EDAL), citing Nam 305, KED 953 "Proto-Korean: *sjǝ̄m Meaning: island Russian meaning: остров Modern Korean: sǝm Middle Korean: sjǝ̄m" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=island&method_meaning=substring; IPA: Row writes the glide as y in surface and j in IPA (*spyə /spjə, *hyəl /hjəl); length/accent dropped
+    din: ["thuooc", "t̪uoːtʃ"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "island — thuooc SWr n. island, cf: rel." https://archive.org/details/englishdinkadictionary; IPA: Row rules: th = /t̪/ (thok /t̪ɔk/), doubled vowel = long (yuɔɔm /juɔːm/), c = /tʃ/
   },
 };

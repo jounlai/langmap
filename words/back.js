@@ -681,6 +681,10 @@ WORDS.back = {
     hy_grab: "plain",
     kaw: "plain",
     xqa: "arka",
+    vec: "skina",
+    ar_gulf: "zahr",
+    ar_sd: "zahr",
+    arq: "zahr",
   },
   family2: {
     it_dan: "skina",
@@ -1335,5 +1339,9 @@ WORDS.back = {
     hy_grab: ["կռթունք", "kɾtʰunkʰ"],  // Lexibank IE-CoR, Classical Armenian 'back'; English Wiktionary (Old Armenian) կռթունք "IE-CoR: Armenian: Classical | back | kṙtʿunkʿ | կռթունք | Traditionally pronounced [kərtʰuŋkʰ]; cf. կուռն kowṙ-n 'back; pelvis; arm'. Wiktionary (kaikki): կռթունք (kṙtʻunkʻ) 'back (of the body)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Letter-by-letter Classical Armenian reading as the row writes it, with no epenthetic schwa (cf. ոսկր oskɾ, ճպուռն tʃpuɾn) and ռ written ɾ as in մեռանիմ meɾanim
     kaw: ["ꦒꦶꦒꦶꦂ", "ɡiɡir"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEALang OJED, gigir I 524:1 "gigir I 524:1 back" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=gigir; IPA: Old Javanese transliteration read as the row does; final r written with layar ꦂ as in ꦧꦂꦮꦁ barwaŋ
     xqa: ["arqā", "arqaː"],  // English Wiktionary Module:Swadesh/data/xqa, no. 88 'back' "m[88] = {{term = "اَرْقا", tr = "arqā"}, {term = "اُجا", tr = "učā"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Macron = length as in the row; q kept as in qara /qara. The first-listed form is used
+    vec: ["schena", "ˈskena"],  // vec.wiktionary 'schena' "el tòch de drìo de'l còrpo che sta fra el còl e el cul; IPA /ˈske.na/" https://vec.wiktionary.org/wiki/schena; IPA: source IPA
+    ar_gulf: ["ظهر", "ðˤahr"],  // Feghali 2008, Gulf Arabic lexicon "ẓahr ظهر n. back" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription; ظ = /ðˤ/ as in the row's ˈʕaðˤma
+    ar_sd: ["ضهر", "dˤahr"],  // Amery 1905, Sudan English-Arabic vocabulary "Back ... Dahr. Gafa" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration Dahr
+    arq: ["ظهر", "ˈdˤahər"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Dos, ظهر d'aher, pl. dohour" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration d'aher (d' = emphatic); row writes ظ as dˤ (ˈʕadˤma)
   }
 };

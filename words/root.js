@@ -727,6 +727,7 @@ WORDS.root = {
     vi_nom: "rieh",
     egy_dem: "plain",
     xqa: "kok",
+    ar_gulf: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1424,5 +1425,6 @@ WORDS.root = {
     vi_nom: ["𣠲", "ze˧ˀ˥"],  // English Wiktionary 'rễ' (Vietnamese), headword chữ Nôm list "{{vi-noun|cls=bộ, cái, chiếc|𣠲, 𣑶, 𦮲, 𬓓}} # root" https://en.wiktionary.org/wiki/rễ; IPA: Mirrors the vi row's rễ ze˧ˀ˥ and the row's ngã convention (𣳪 sɨə˧ˀ˥). First-listed Nôm
     egy_dem: ["nn.t", "nune"],  // Coptic Dictionary Online (TLA) C2502 ⲛⲟⲩⲛⲉ, etymology field (TLA Demotic lemma dm4361) "ⲛⲟⲩⲛⲉ N f. 'root'; etym: egy_lemma 'mny.t', demo_lemma 'nn.t' dm4361, english 'root (med.)', german 'Wurzel'" https://coptic-dictionary.org/details/C2502.json; IPA: Coptic reflex ⲛⲟⲩⲛⲉ, written as the cop row's root cell nune
     xqa: ["kök", "køk"],  // English Wiktionary Module:Swadesh/data/xqa, no. 57 'root' "m[57] = {{term = "كُكْ", tr = "kök"}, {term = "تُوبْ", tr = "tǖp"}, {term = "يِلْدِزْ", tr = "yïldïz"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Row reading ö = ø. HOMONYM: identical to the row's blue kök /køk, so it needs a homonym lock (blue/root). Alternative: tǖp
+    ar_gulf: ["عرق", "ʕirɡ"],  // Feghali, Gulf Arabic (Dunwoody Press 2008), Lexicon "Sirj n. (pl. Sruug; Sruuj) vein; root (var. Sirg)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription ʕirg (S = ʕ); ق read ɡ as in the row's قلب /ɡalb/. Main headword is the variant ʕirj
   }
 };

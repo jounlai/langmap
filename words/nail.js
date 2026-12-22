@@ -658,6 +658,11 @@ WORDS.nail = {
     p_jpn: "plain",
     vi_nom: "plain",
     egy_dem: "plain",
+    vec: "unguis",
+    ar_sd: "tupr",
+    arq: "tupr",
+    ar_tn: "tupr",
+    hil: "kuskus",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1285,5 +1290,10 @@ WORDS.nail = {
     p_jpn: ["*tumai", "tumai"],  // English Wiktionary Reconstruction:Proto-Japonic/tumai (redirected from tumay) "# nail, claw — Descendants: Old Japanese 爪 tume₂, tuma-; Japanese 爪 tsume; Proto-Ryukyuan *tume. Accent class 2.1" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/tumai; IPA: Reconstruction notation as in the row's other Wiktionary-sourced cells. Caveat: the page names no author; *-ai → OJ e₂ is the standard Frellesvig–Whitman/Vovin pattern, but the verifier should check against Vovin or Frellesvig & Whitman
     vi_nom: ["𤔻", "mɔŋ˧˥"],  // English Wiktionary 'móng' (Vietnamese), chữ Nôm list 夢, 𤔻, 𲄌, 朦 "{{vi-noun|cls=cái, chiếc|夢, 𤔻, 𲄌, 朦}} # (anatomy, of a primate) nail # (of a non-primate animal) claw, talon or hoof" https://en.wiktionary.org/wiki/móng; IPA: Mirrors the vi row's móng mɔŋ˧˥. 𤔻 (claw radical 爪) is chosen over the first-listed 夢 'dream', following the row's dig precedent [verifier: The Nôm character and meaning are confirmed. IPA kept identical to the vi cell móng mɔŋ˧˥ (vi_nom spells the vi word; cf. 燶 nóng nɔŋ˧˥).]
     egy_dem: ["jb", "iːb"],  // Coptic Dictionary Online (TLA) C882 ⲉⲓⲃ, etymology field (TLA Demotic lemma d765) "ⲉⲓⲃ N 'hoof; claw; sting'; etym: egy_lemma 'ꜣb', demo_lemma 'jb' d765, english 'fingernail', german 'Fingernagel'" https://coptic-dictionary.org/details/C882.json; IPA: Coptic reflex ⲉⲓⲃ. Stressed ⲉⲓ before a consonant is read iː; the row reads ⲉⲓ before a vowel as j (jebt). The verifier should confirm the vowel length
+    vec: ["ongia", "ˈoŋdʒa"],  // vec.wiktionary 'ongia' (refs: Pajello, Dizionario vicentino-italiano p.163; Tissot, Dizionario primierotto p.174) "ongia ... parte del còrpo che protexe la parte finale de i dei; IPA /ˈoŋdʒa/" https://vec.wiktionary.org/wiki/ongia; IPA: source IPA
+    ar_sd: ["ضفر", "dˤufur"],  // Amery, English-Arabic Vocabulary for the use of officials in the Anglo-Egyptian Sudan (1905) "Nail (finger). Dufur — (iron). Mismar" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery's transliteration Dufur; ض = /dˤ/ as in the row's ʔadˤaːn
+    arq: ["ظفر", "ˈdˤəfər"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Ongle, ظفر d'efer, pl. ed'far" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration d'efer
+    ar_tn: ["ظفر", "dˤfar"],  // Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC ED183017) "NAIL ... 2 n.m. (dhfar) (on fingers and toes) pl. (dhwaafir)" https://archive.org/details/ERIC_ED183017; IPA: Peace Corps transcription dhfar; row writes ظ as dˤ (ˈʕadˤma)
+    hil: ["kuko", "kuˈko"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934) "kokó, Nail, hoof, claw, talon. (also: 'clean the finger-nails (cf. kokó)')" https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent (final stress); old o-spelling of /u/, modern spelling kuko
   }
 };

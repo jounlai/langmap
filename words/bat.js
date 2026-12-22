@@ -860,6 +860,7 @@ WORDS.bat = {
     min: "plain",
     rom: "liliak",
     zdj: "plain",
+    ar_sy: "plain",
   },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
@@ -1683,5 +1684,6 @@ WORDS.bat = {
     min: ["kalalawa", "kalalawa"],  // van der Toorn 1891, Minangkabausch-Maleisch-Nederlandsch woordenboek "kalalawa een kleine vledermuis; ... djangè' kalalawa zoo als de huid van een vleermuis" https://archive.org/details/minangkabauschm00toorgoog; IPA: Regular Minangkabau orthography (surface = IPA)
     rom: ["lilijako", "lilijako"],  // ROMLEX lexical database (Univ. Graz), Lovara Romani (rmyl) "lilijako n m -ura/-os- bat (Kalderaš liliako / liľako 'bat')" http://romani.uni-graz.at/romlex/; IPA: ROMLEX phonemic spelling, letter for letter (j = /j/)
     zdj: ["nɗema", "nɗema"],  // French Wiktionary, entry 'nɗema', section shingazidja "nɗema — Nom commun: # Chauve-souris." https://fr.wiktionary.org/wiki/nɗema; IPA: Shingazidja orthography is phonemic (ɗ = implosive /ɗ/); row writes madji /madʒi/, mro /mro/ letter for letter
+    ar_sy: ["وطواط", "wutˤwaːtˤ"],  // Crow 1901, Syrian dialect vocabulary "bat, n. wutwat p. watawit" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's spelling wutwat; ط = /tˤ/
   },
 };

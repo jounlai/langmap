@@ -591,6 +591,8 @@ WORDS.all = {
     cop: "plain",
     gez: "kull",
     xct: "plain",
+    ar_gulf: "kull",
+    arq: "kull",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1142,5 +1144,7 @@ WORDS.all = {
     cop: ["ⲛⲓⲙ", "nim"],  // Coptic Dictionary Online, entry C2475 ⲛⲓⲙ (Sahidic; Bohairic ⲛⲓⲃⲉⲛ) "C2475 ⲛⲓⲙ N 'every' (de 'jeder, alle', fr 'chaque, tout'); from Egyptian nb 'every; all'" https://coptic-dictionary.org/entry.cgi?tla=C2475; IPA: Sahidic spelling read by the row's letter values (ⲛ n, ⲓ i, ⲙ m). Homonym of interrogative ⲛⲓⲙ 'who' (CDO C2473, a different word); lock needed if who=ⲛⲓⲙ
     gez: ["ኵሉ", "kʷəllu"],  // Leslau, Comparative Dictionary of Geʿez (1987), p.281, s.v. kʷəll- (archive.org leslau-comparative-dictionary-of-geez-1987) "kʷəll- 'all, every, each'; kʷəllu (acc. kʷəllo) is used in the sense of 'everything, everybody, anything, all' … kʷəllu bəʔəsi 'every man, all men'; SEMITIC: Ar. kull 'all'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau's transliteration; doubled consonant written as in the row's ስን /sənn/; same Semitic *kull as the akk/arc/syc cells
     xct: ["ཀུན", "kun"],  // English Wiktionary ཀུན (Tibetan); cited in the p_sit all cell as the Tibetan reflex of PTB *m-kul (STEDT) "ཀུན determiner: # all, every, each" https://en.wiktionary.org/wiki/ཀུན; IPA: Row's written-form IPA (ཤེས → ɕes); ཀུན → kun
+    ar_gulf: ["كل", "kill"],  // Feghali 2008, Gulf Arabic lexicon "kill كل n. each (one); every; all" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription
+    arq: ["كل", "kull"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Tout, كل koull. Tout mon argent, دراهمي الكل drahami elkoull" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration koull
   }
 };

@@ -745,6 +745,8 @@ WORDS.belly = {
     tpn: "barriga",
     xct: "plain",
     p_aav: "plain",
+    ar_sd: "batn",
+    ibb: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1478,5 +1480,7 @@ WORDS.belly = {
     tpn: ["marika", "maˈɾika"],  // English Wiktionary marika (Old Tupi), via kaikki.org dump "marika noun: belly. Borrowed from Portuguese barriga. IPA /maˈɾika/" https://en.wiktionary.org/wiki/marika; IPA: Wiktionary IPA, same style as the row (ɔˈpa)
     xct: ["ཁོག་པ", "kʰokpa"],  // English Wiktionary ཁོག་པ (khog pa), via kaikki.org Tibetan dump "ཁོག་པ noun: belly; abdomen; bowel. Old Tibetan /*kʰok.pa/. From Proto-Sino-Tibetan *kwak ('body, trunk')" https://en.wiktionary.org/wiki/%E0%BD%81%E0%BD%BC%E0%BD%82%E0%BC%8B%E0%BD%94; IPA: Old Tibetan reading given by the source, written as the row does (སྒལ་པ zɡalpa, སྨུག་པ zmukpa)
     p_aav: ["*kluːŋ", "kluːŋ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kluːŋ (Sidwell 2024 #AA106; Shorto 2006 #735) "Proto-Austroasiatic: *kluːŋ ~ *kluəŋ (Sidwell, 2024, #AA106); Proto-Mon-Khmer: *kluuŋ ~ *[k]luəŋ (Shorto, 2006, #735). Noun: 1. inside, middle 2. belly" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/klu%CB%90%C5%8B; IPA: Reconstruction notation as the row
+    ar_sd: ["بطن / كرش", "batˤn / karʃ"],  // Amery 1905, Sudan English-Arabic vocabulary "Belly. Batn. Karsh" https://archive.org/details/englisharabicvoc00ameriala; IPA: Amery transliteration
+    ibb: ["idip", "idip"],  // Kaufman, Ibibio Dictionary (1972), page image checked "ìdíp n belly; ńnám útóm ńnò ìdíp údíá 'I work for a living' lit I work for belly of food" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling (tones dropped as in most of the row)
   }
 };

@@ -688,6 +688,7 @@ WORDS.skin = {
     kho: "carma",
     prg: "kewhtis",
     egy_dem: "plain",
+    din: "plain",
   },
   family2: {
     tr: "teri",
@@ -1344,5 +1345,6 @@ WORDS.skin = {
     kho: ["𑀢𑁆𑀘𑀸𑀭𑁆𑀫", "tsaːrma"],  // lexibank IE-CoR, Khotanese, meaning SKIN "kho skin tcārma | phonemic t͜saːrma | Stem tcārman-" https://iecor.clld.org/; IPA: IE-CoR phonemic; tc = 𑀢𑁆𑀘 ts as the row's 𑀊𑀢𑁆𑀘 uːtsa
     prg: ["keuto", "ˈkeuto"],  // lexibank IE-CoR, Old Prussian (language 108, data T. Pronk), meaning SKIN (Elbing Vocabulary) "prg skin keuto" https://iecor.clld.org/; IPA: plain reading of the Elbing spelling with initial stress, as the row's paute ˈpaute
     egy_dem: ["ꜣnm", "anom"],  // Coptic Dictionary Online C138 ⲁⲛⲟⲙ (CD 12a; KoptHWb 8), etymology field (TLA Demotic lemma d124) "ⲁⲛⲟⲙ (B) N 'skin'; egy_lemma jnm, demo_lemma 'ꜣnm(m)' d124, english 'skin (of a man); hide (of an animal); skin color'" https://coptic-dictionary.org/entry/C138; IPA: Coptic reflex ⲁⲛⲟⲙ read by the cop row's letter rules (ⲁ a, ⲟ o)
+    din: ["del", "del"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "skin — del NEd SWr SCa SEb PI: del. n. 1) skin (of men). 2) strips of hide" https://archive.org/details/englishdinkadictionary; IPA: Row orthography read directly
   }
 };

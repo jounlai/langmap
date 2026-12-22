@@ -613,6 +613,11 @@ WORDS.grease = {
     zh_tang: "plain",
     zh_yuan: "plain",
     ykg: "plain",
+    tn: "makuta",
+    ar_ma: "sahm",
+    ar_tn: "sahm",
+    kab: "plain",
+    kln: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1200,5 +1205,10 @@ WORDS.grease = {
     zh_tang: ["脂", "ci"],  // en.wiktionary 脂, Middle Chinese reconstructions table (Baxter tsyij; Pulleyblank) "Middle Chinese: tsyij ... Edwin Pulleyblank /ci/; Baxter–Sagart: Middle Chinese ‹tsyij›, Old Chinese /*kij/, English 'fat, grease'" https://en.wiktionary.org/wiki/脂; IPA: Pulleyblank's value, as the row follows
     zh_yuan: ["脂", "tʂʅ"],  // MCPDict 汉字音典, 中原音韻 table; meaning 'fat, grease' per Baxter–Sagart gloss of 脂 (en.wiktionary) "脂 tʃʅ1/tʂʅ1/tʂɨ1/tʂɨ1/tʂɨ1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中原音韻.tsv; IPA: Column 2 without tone digit, as the row
     ykg: ["чоӈдьэ / ньаньир", "tʃoŋdʲe / nʲanʲir"],  // NorthEuraLex (Dellert et al. 2020), Northern Yukaghir, concept 355 'fat' (noun) "ykg-355_fat-1 чоӈдьэ t͡ʃoŋdʲe; ykg-355_fat-2 ньаньир nʲanʲir (Dellert2020)" https://github.com/lexibank/northeuralex; IPA: NELex IPA, tie bar dropped as the row (лачил /latʃil)
+    tn: ["mafura", "mafura"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "grease N, fat, mafura; _, or oil, leokwane, or lookwane." https://archive.org/details/setswana-en; IPA: regular Setswana orthography, letter for letter
+    ar_ma: ["شحم", "ʃħəm"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic: Moroccan-English & English-Moroccan (1963/66) "fat - 1. šḥem pl. šḥumat. This meat has too much fat. had l-lḥem fih šḥem bezzaf. | grease - idam pl. idumat ...; šḥem, šeḥma" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription šḥem (e = ə)
+    ar_tn: ["شحم", "ʃħam"],  // Ben Abdelkader, Ayed & Naouar, Peace Corps English-Tunisian Arabic Dictionary (1977) "GREASE n.m.coll. (šḥam) [OCR: shRam]" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: the dictionary's transcription šḥam
+    kab: ["tassemt", "tasːəmt"],  // Dallet, Dictionnaire français-kabyle (1985), archive.org dallet-partie-1; Freelang Kabyle dictionary "Dallet: "Graisse : ddhen DHN 135. lidam LDM 444, tasemt, tassemt, SM 778." | Freelang: "grease | tassemt"" https://archive.org/details/dallet-partie-1; IPA: regular Kabyle orthography: double letter = long consonant, e = ə (row yemma /jəmːa)
+    kln: ["mwaita", "mwaita"],  // Freelang Kipsigis-English online dictionary "fat (2 results) | Oil; Fat | Mwaita | Fat, big in size | Nerat" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter
   }
 };

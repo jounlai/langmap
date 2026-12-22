@@ -746,6 +746,7 @@ WORDS.neck = {
     sog: "plain",
     p_tun: "plain",
     p_aav: "koo",
+    bew: "liqer",
   },
   family2: {
     zh_jiao: "keng",
@@ -1472,5 +1473,6 @@ WORDS.neck = {
     sog: ["γrdʾ", "ɣardaː"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'neck' "γardā | ɣardaː | γrdʾ | ... better attested is M γrδʾ, S γrδʾkh" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     p_tun: ["*moŋgan", "moŋɡan"],  // English Wiktionary Reconstruction:Proto-Tungusic/moŋgan (Benzing 1955 p. 23; TMS 1:546; EWD p. 553) "*moŋgan noun: neck. Alternative reconstructions: *mońgan (per EDAL), *moŋan (per Benzing)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/mo%C5%8Bgan; IPA: Reconstruction notation, g = ɡ as the row
     p_aav: ["*kɔːʔ", "kɔːʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/kɔːʔ (Sidwell 2024 #AA284; Shorto 2006) "Proto-Austroasiatic: *kɔːʔ (Sidwell, 2024, #AA284); Proto-Mon-Khmer: *kɔʔ (Shorto, 2006). Noun: neck" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/k%C9%94%CB%90%CA%94; IPA: Reconstruction notation as the row
+    bew: ["lèèr", "lɛɛr"],  // Betawi Wikipedia article 'Lèèr' "'''Lèèr''' (hurup Arab Gundul: لئر) atawa '''lèhèr''' (ليهر) entu bagèan nyang ngubungin pala ama batang awak" https://bew.wikipedia.org/wiki/Lèèr; IPA: Row spelling rule è = ɛ (aèr aɛr, durèn durɛn); lèèr is the h-less form of lèhèr
   }
 };

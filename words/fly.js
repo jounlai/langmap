@@ -667,6 +667,8 @@ WORDS.fly = {
     egy_dem: "plain",
     qwc: "plain",
     vi_nom: "par",
+    ar_iq: "tara",
+    ar_gulf: "tara",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1302,5 +1304,7 @@ WORDS.fly = {
     egy_dem: ["ḥl", "hoːl"],  // English Wiktionary ϩⲱⲗ (Coptic), Etymology 2, refs Crum 665, Černý 278; also ϩⲁⲗⲏⲧ etymology (Černý 280, Crum 671–672, Vycichl 296) "ϩⲱⲗ: From Demotic ḥl 'to fly', from Egyptian ḥrj 'to be(come) far, to fly off'. Pronunciation /hoːl/. # (intransitive, Sahidic…) to fly" https://en.wiktionary.org/wiki/ϩⲱⲗ; IPA: Coptic reflex ϩⲱⲗ /hoːl/ as in the cop row fly cell, the row's convention
     qwc: ["phaway", "pʰawaj"],  // González Holguín, Vocabulario de la lengua general de todo el Perú (1608), Spanish–Quechua book, archive.org vocabulariodelal01gonz (OCR) "Volar o bolar. Ppahuani, / Volar acá abaxo. Ppahuaycumuni (OCR 'Volar joBolar. Ppahuaai')" https://archive.org/details/vocabulariodelal01gonz; IPA: Holguín Pp- normalised to modern ph- as the row does (Ppuru → phuru /pʰuɾu/); modern qu row phaway /ˈpʰawaj/; -y infinitive as the row's verbs
     vi_nom: ["𢒎", "ɓaj˧"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (via hvdic.thivien.net Nôm lookup) "𢒎 bay: 1. Di chuyển trong không trung. ◇ 梭鐄𥿠𢳝烣錢絏𢒎 Thoi vàng vó rắc, tro tiền giấy bay. (Đoạn trường tân thanh); other spellings (𠖤, 𩙻, 𱝨 …) are glossed 'Như 𢒎 bay'" https://hvdic.thivien.net/nom/bay; IPA: IPA as the vi row's bay /ɓaj˧/
+    ar_iq: ["يطير", "jtˤiːr"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary "taar, ytiir (HV) — to fly (see lesson 8)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source imperfect ytiir, in the row's imperfect 3sg verb form (eat ياكل /jaːkul/). Emphatic ṭ from the spelling (the source does not mark emphatics, e.g. mataar مطار).
+    ar_gulf: ["يطير", "jtˤiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), verbal nouns of hollow verbs "taar/ytiir tayaraan flying" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source imperfect ytiir, in the row's imperfect 3sg form (eat ياكل /jaːkil/). Emphatic from the spelling طار/يطير.
   }
 };

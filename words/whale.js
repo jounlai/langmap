@@ -595,6 +595,7 @@ WORDS.whale = {
     wuu_jh: "fish",
     pi_edu: "fish",
     umb: "plain",
+    ar_ma: "balaena",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1147,5 +1148,6 @@ WORDS.whale = {
     wuu_jh: ["鲸鱼", "dʑiŋ˧˩˧ ȵy˧˩˧"],  // MCPDict 金華 (《吴语婺州方言研究》) "金華 鯨 dʑiŋ (313); 魚 ȵy (313)"; IPA: Per-character readings; 陽平 313 matches the row's 黄 uɑŋ˧˩˧
     pi_edu: ["timi", "timi"],  // PTS Pali-English Dictionary (DSAL), p. 303 "Timi [Sk. timi] a large fish, a leviathan; a fabulous fish of enormous size" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=timi&searchhws=yes&matchtype=exact; IPA: Same as pi row तिमि timi
     umb: ["evambi", "evambi"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), glossaries both ways "balêa, s. evambi. / evambi, s. baleia." https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule
+    ar_ma: ["بلّينة", "bəllina"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Moroccan-English part) "bellina pl. -t whale" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription bellina (e = ə); from Spanish/French ballena/baleine
   },
 };

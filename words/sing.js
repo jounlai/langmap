@@ -617,6 +617,8 @@ WORDS.sing = {
     ofs: "singwanan",
     ja_edo: "plain",
     kaw: "plain",
+    ts: "jimba",
+    mui: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1195,5 +1197,7 @@ WORDS.sing = {
     ofs: ["siunga", "ˈsjuŋɡa"],  // Köbler, Altfriesisches Wörterbuch, s.v. siunga "siunga 6, sionga, singa, afries., st. V. (3a): nhd. singen; ne. sing; ... L.: Hh 94b, Rh 1016a" https://www.koeblergerhard.de/afries/afries_s.html; IPA: iu = ju as in the row (fiūr fjuːr), ng = ŋɡ; infinitive as the row (eta)
     ja_edo: ["歌う", "utaɯ"],  // 精選版 日本国語大辞典 (kotobank) うた・う【歌・謡・唄・謳】 "〘他動詞 ワ行五（ハ四）〙① 声に節を付けて歌詞を唱える … (古事記, 源氏物語, 平家物語 …); [2]①(ロ) 「もし金がなけりゃ引摺って行てうたはすのぢゃ」(歌舞伎・花雪恋手鑑（1833）)" https://kotobank.jp/word/%E6%AD%8C%E3%81%86; IPA: Kana reading うたう, read as the row's 笑う waɾaɯ (word-final ɯ)
     kaw: ["ꦄꦔꦶꦢꦸꦁ", "aŋiduŋ"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 864:5 kiduṅ "kiduṅ 864:5 1. song … aṅiduṅ, aṅidu-ṅiduṅ, paṅiduṅ 864:5.4 (avs) to sing" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=ki%E1%B8%8Du%E1%B9%85; IPA: ṅ = ŋ; actor-voice verb form cited as the row does for verbs (ꦒꦸꦩꦸꦪꦸ ɡumuju, ꦭꦸꦩꦏꦸ lumaku)
+    ts: ["ku yimbelela", "ku jimbelela"],  // Lee et al. 2021, ICULD-0022 Xitsonga: Words from Cuenod, archive.org "yimbelela — to sing (verb list, aligned with 'to sing')" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: regular orthography; row verbs in ku- infinitive (ku dya, ku nwa); y = j
+    mui: ["nyanyi", "ɲaɲi"],  // Zulkifly, Kamus Sederhana Bahasa Palembang (2007), archive.org "NYANYI nyanyi" https://archive.org/details/kamus-sederhana-bahasa-palembang; IPA: regular orthography; row verbs bare (makan, minum); ny = ɲ
   }
 };

@@ -818,6 +818,7 @@ WORDS.louse = {
     p_sit: "srik",
     ptai: "plain",
     vi_nom: "cii",
+    din: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1598,5 +1599,6 @@ WORDS.louse = {
     p_sit: ["*s-r(y)ik", "s-r(j)ik"],  // STEDT etymon #2609 (Matisoff); en.Wiktionary Reconstruction:Proto-Sino-Tibetan/srik "STEDT 2609 PTB *s-r(y)ik LOUSE (cf. STC#439); Wiktionary: Proto-Tibeto-Burman *s-r(y)ik (Matisoff, STEDT); descendants Chinese 蝨, Mizo hrik" https://stedtdb.johnblowe.com/etymon/2609; IPA: Row's STEDT notation, y written j in the IPA slot (*s(y)awk → s(j)awk)
     ptai: ["*traw", "traw"],  // Pittayaporn 2009 via ABVD Proto-Tai (lexibank abvd, language 698) "698-108_louse: *traw A (comment 'head louse'); also *m.lel A 'body louse'" https://abvd.eva.mpg.de/austronesian/language.php?id=698; IPA: Tone letter dropped as in the row
     vi_nom: ["蛭", "tɕəj˧˥"],  // Nguyễn Quang Hồng, Tự điển chữ Nôm dẫn giải (hvdic.thivien.net) "蛭 chấy: 1. Loài bọ nhỏ, ký sinh trên đầu tóc. ◇ 吏𬼀[𧋻]蛭店亏庄南 Lại nhiều rận chấy, đêm khuya chẳng nằm (Phật thuyết đại báo phụ mẫu ân trọng kinh); 𧋺 glossed 'Như 蛭 chấy'" https://hvdic.thivien.net/nom/chấy; IPA: IPA as the vi row's chấy /tɕəj˧˥/
+    din: ["nyok", "ɲok"],  // Brisco 2006, English to Dinka Glossary (derived from SIL/Duerksen 2005 draft Dinka-English dictionary), archive.org englishdinkadictionary "louse — nyok PI: nyak~nyook. n. louse." https://archive.org/details/englishdinkadictionary; IPA: Row rules: ny = /ɲ/ (nyin /ɲin/); plain vowels
   },
 };

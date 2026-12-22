@@ -683,6 +683,11 @@ WORDS.lake = {
     kaw: "plain",
     xqa: "kol",
     egy: "plain",
+    ak: "plain",
+    wo: "plain",
+    yo: "plain",
+    kab: "plain",
+    kln: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1332,5 +1337,10 @@ WORDS.lake = {
     kaw: ["ꦫꦤꦸ", "ranu"],  // Zoetmulder, Old Javanese-English Dictionary (SEAlang OJED) 1504:7 "ranu 1504:7 lake, pond; aranu 1504:7.2 with a lake" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=ranu; IPA: Regular Old Javanese spelling read as the row does; Javanese script is a transliteration
     xqa: ["kȫl", "køːl"],  // English Wiktionary Module:Swadesh/data/xqa no. 153 'lake' "m[153] = {{term = "كُولْ", tr = "kȫl"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Source transliteration; ȫ = øː, vowel length kept as the row keeps bēr- beːr
     egy: ["𓈙𓈇𓏤", "ʃe"],  // English Wiktionary š (Egyptian), via kaikki.org dump "š (head S:N23*Z1) m — lake; garden with a pool; modern Egyptological /ʃɛ/; dual šwj, plural šw" https://en.wiktionary.org/wiki/%C5%A1; IPA: Modern Egyptological pronunciation, ɛ written e as the row does (kem, xet, pesedʒ)
+    ak: ["ɔtadeɛ", "ɔtadeɛ"],  // Boston University 200-word Akan-Twi list (Places); Christaller, Dictionary of the Asante and Fante Language (1881) "BU Places: "Ɔtadeɛ (Lake)" | Christaller: "o-tare, lake, pond, of sweet water"" https://www.bu.edu/200word/akan-twi/places; IPA: modern Twi orthography letter for letter (row ɛna /ɛna); Christaller's tare is the older spelling of the same word
+    wo: ["déeg", "deːɡ"],  // MSU Wolof Vocabulary (alma.matrix.msu.edu WolofVocabulary.pdf); Dictionnaires français-wolof et wolof-français (1855) "MSU: "Déeg b- lake" | 1855: "Lac, sm. dég g."" https://alma.matrix.msu.edu/assets/uploads/2014/07/WolofVocabulary.pdf; IPA: regular Wolof orthography: ée = eː, g = ɡ (row yaay /jaːj)
+    yo: ["adágún", "adáɡṹ"],  // Bowen, Grammar and Dictionary of the Yoruba Language (1858); Freelang Yoruba dictionary (with tones) "Bowen: "a-da-gun, n. a lake, a pond"; English side "lake, n. adagun" | Freelang: "lake | adágún"" https://archive.org/details/grammardictionar00bowerich; IPA: tones as written; final -un nasal vowel written ũ as in the row's sùn /sũ̀
+    kab: ["agelmim", "aɡəlmim"],  // Freelang Kabyle-English online dictionary "lake (3 results) | lake | agelmim | basin, pond, lake | amdun | pond, lake, pool | tamda" https://www.freelang.net/online/kabyle.php; IPA: regular Kabyle orthography, e = ə (row times /timəs)
+    kln: ["araraita", "araraita"],  // Freelang Kipsigis-English online dictionary "lake (1 results) | Lake | Araraita" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter (single vowels short, as in the row's kamet /kamet)
   }
 };

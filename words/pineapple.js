@@ -550,6 +550,8 @@ WORDS.pineapple = {
     ff: "other",
     ngl: "other",
     dtp_kzj: "other",
+    st: "pine",
+    ar_ma: "nanas",
   },
   family2: {
     tpi: "nanas",
@@ -1083,5 +1085,7 @@ WORDS.pineapple = {
     ff: ["fuuñeere", "fuːɲeːɾe"],  // Bettison, Pular-English Dictionary (2005) "fuuñeere n. pineapple. Class: nden. Pl: fuuñeeje" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography; r=ɾ as in the row's hoodere /hoːdeɾe/
     ngl: ["ekolosi", "ekolosi"],  // Lomwe–English dictionary, SIL Webonary "ekolosi n pineapple" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=pineapple; IPA: orthography read letter for letter
     dtp_kzj: ["tintingabai", "tintiŋabai"],  // SIL Webonary Kadazan dictionary, entry tintingabai "tintingabai pineapple nenas" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=pineapple; IPA: row rule ng→ŋ
+    st: ["peneapole", "peneapole"],  // Freelang English-Sesotho online dictionary "pineapple (5 results) | pineapple | dipeineapole | pineapple | dipeneapole | pineapple juice | lero la peneapole | pineapple | peineapole | pineapple | peneapole" https://www.freelang.net/online/sesotho.php; IPA: regular Sesotho orthography, letter for letter (singular; di- is the plural)
+    ar_ma: ["أنانا", "anana"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (English-Moroccan part) "pineapple - anana pl. -t. (not used with art.)" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription anana; Arabic-script spelling follows it
   },
 };

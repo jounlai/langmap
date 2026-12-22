@@ -709,6 +709,9 @@ WORDS.small = {
     sog: "plain",
     kho: "plain",
     ptai: "plain",
+    vec: "plain",
+    ar_gulf: "saghir",
+    arq: "saghir",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1390,5 +1393,8 @@ WORDS.small = {
     sog: ["šnʾq", "ʃnaːk"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'small' "šnāk | ʃnaːk | šnʾq | reconstructed from M/S šnʾk" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     kho: ["𑀚𑁆𑀲𑁂𑀇𑀡", "dzeiɳa"],  // Lexibank IE-CoR, Khotanese, meaning 'small' "Khotanese | small | jseiʾṇa | segments dzɛiɳɐ, phonemic d͜zei̯ɳa | comment: "small, short, fine"; Tumšuq Saka tsänakai" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form. -eiṇa is written 𑁂𑀇𑀡 as in the row's blue 𑀆𑀱𑁆𑀱𑁂𑀇𑀡 aːʂeiɳa, and js = dz as in the row's five 𑀧𑀁𑀚𑁆𑀲 pandza. Note that the gloss also covers 'short, fine'
     ptai: ["*noːj", "noːj"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (language 698) "Proto-Tai | small | *no:j C" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation, tone letter dropped as in the row. Note: the Thai reflex น้อย leans toward 'little in amount'
+    vec: ["picinin", "pitʃiˈniŋ"],  // vec.wiktionary 'picinin' (variant picenin; vec.wiktionary 'small' glosses picinin, picenin) "picinin adj m sing ... IPA /pici'niŋ/; small: # picinin, picenin" https://vec.wiktionary.org/wiki/picinin; IPA: source IPA, with Venetian c before i = /tʃ/ as in the row's ocio /ˈɔtʃo/
+    ar_gulf: ["زغير", "zɣiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon "zɣiir زغير adj. (pl. zɣaar) small; little" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's IPA-based transcription (OCR renders ɣ as y; the Arabic spelling زغير confirms ɣ)
+    arq: ["صغير", "sˤəɣiːr"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Petit, صغير çer'ir, f. a, pl. çer'ar" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration (ç = ṣ, r' = ɣ); long ī from ي
   }
 };

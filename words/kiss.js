@@ -669,6 +669,7 @@ WORDS.kiss = {
     cmg: "plain",
     pi: "sound",
     ja_chu: "suck",
+    kab: "plain",
   },
 
   routes: {
@@ -1270,6 +1271,7 @@ WORDS.kiss = {
         cmg: "plain",
         pi: "cumb",
         ja_chu: "plain",
+        kab: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1878,5 +1880,6 @@ WORDS.kiss = {
     cmg: ["ᠦᠨᠦᠰ-", "ynys-"],  // English Wiktionary үнсэх (Mongolian), script form ᠦᠨᠦᠰᠬᠦ "{{mn-verb|ᠦᠨᠦᠰᠬᠦ}} # to kiss" IPA: Script form ünüskü less the infinitive -kü, stem with a hyphen as the row cites verbs; ü written y
     pi: ["चुम्बति", "tʃumbati"],  // PTS Pali-English Dictionary p.270 (via DSAL) "Cumbati [Sk. cumbati. Dhtp 197 defines as "vadana-saŋyoge"] to kiss J ii. 193; v. 328; vi. 291, 344; VvA 260." https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=cumbati&searchhws=yes; IPA: Regular Pali spelling; c = tʃ as in the row (तच tatʃa); 3sg present as the row cites verbs (खादति)
     ja_chu: ["口吸", "kutɕisui"],  // 精選版 日本国語大辞典 (kotobank) くち‐すい【口吸】 "くち‐すい‥すひ【口吸】〘名詞〙他人の口を吸うこと。口づけ。接吻。キス。〔コリャード羅西日辞書（1632）〕" https://kotobank.jp/word/口吸; IPA: Kana くちすい (historical くちすひ); row's 口 kutɕi; same word as ja_edo 口吸 /kɯtɕisɯi. Earliest record is Collado's Kirishitan dictionary (1632), which records late-Muromachi/Kirishitan Japanese like the row's other 1590s–1600s sources
+    kab: ["ssuden", "sːudən"],  // Dallet, Dictionnaire français-kabyle (1985); Freelang Kabyle dictionary "Dallet: "Baiser, embrasser (verb.) : ... ssuden SDN 751. se - (récipr.) : ... msudan SDN 757." | Freelang: "to kiss | ssuden"" https://archive.org/details/dallet-partie-1; IPA: regular Kabyle orthography; imperative citation like the row's ečč /ətʃː
   },
 };

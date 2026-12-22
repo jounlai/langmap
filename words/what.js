@@ -732,6 +732,8 @@ WORDS.what = {
     ja_chu: "nani",
     gez: "plain",
     xqa: "ne",
+    mai: "plain",
+    lua: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1429,5 +1431,7 @@ WORDS.what = {
     ja_chu: ["何", "nani"],  // 精選版 日本国語大辞典 (kotobank) なに【何】, https://kotobank.jp/word/何 "なに【何】[1]〘代名詞〙① 特定の事物を、実体や内容の不明な…疑問表現に用い… [初出の実例]「家に行きて奈爾(ナニ)を語らむ」(万葉集) …「何おもひでの有べき」(車屋本謡曲・鉢木（1545頃）); 「何、ゆかぬ」(虎寛本狂言・法師が母（室町末‐近世初）)" https://kotobank.jp/word/何-110131; IPA: Kana reading なに in the headword; same word and IPA as the neighbouring ja_heian and ja_edo cells (何 /nani) [verifier: The word is confirmed: 日国 なに【何】 is a pronoun attested continuously from the Man'yōshū on, with Muromachi-era examples (鉢木 1545頃, 狂言 法師が母). The given URL (何-1101]
     gez: ["ምንት", "mənt"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. mənt (archive.org djvu text) "mənt (acc. mənta) ምንት 'what?'; mənta-nu 'what?, why?'; English index: what? mənt, mənta-nu, mi, ʾay" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Leslau transliteration, ə as in the row (እሳት /ʔəsaːt)
     xqa: ["ne", "ne"],  // Clauson 1972, s.v. ne: "Xak. xı ne: a Particle (ḥarf) meaning mā ḏā 'what?'; hence one says ne: te:rsen 'what do you say?' ... Kaş. III 214; and about 20 o.o. as either an Interrog. Pron. or Adj." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Letters at face value as the row (kim /kim)
+    mai: ["कथि", "kətʰi"],  // Yogendra Prasad Yadava, Prajna Maithili-Nepali-English Dictionary (Nepal Academy, 2017), archive.org maithili-nepali-english-dictionary "कथि [kathi] सर्व के pro. what; English-Maithili glossary: what कथि [kathi], कि [ki]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: source transliteration [kathi] + row's Devanagari convention (short a = ə, aspirates ʰ)
+    lua: ["cinyi", "tʃiɲi"],  // Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Cinyi, interrog. pro., what? ; What, interrog. pro., cinganyi?" https://archive.org/details/grammardictionar00morr; IPA: Ciluba c = tʃ (row cinu /tʃinu/), ny = ɲ
   }
 };

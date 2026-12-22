@@ -995,6 +995,7 @@ WORDS.poop = {
     yug: "plain",
     shx: "plain",
     nog: "bok",
+    ts: "plain",
   },
   routes: {
     caqi: {"color":"#2563eb","emoji":"🌴","en":"Proto-Austronesian *Caqi (tahi, tae, tai)","ja":"オーストロネシア祖語 *Caqi (tahi, tae, tai)","ko":"오스트로네시아 조어 *Caqi (tahi, tae, tai)","zh":"原始南岛语 *Caqi (tahi, tae, tai)","yue":"原始南島語 *Caqi (tahi, tae, tai)","vi":"tiếng Nam Đảo nguyên thủy *Caqi (tahi, tae, tai)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *Caqi (tahi, tae, tai)","id":"Proto-Austronesia *Caqi (tahi, tae, tai)","hi":"आदि-ऑस्ट्रोनेशियाई *Caqi (tahi, tae, tai)","de":"uraustronesisch *Caqi (tahi, tae, tai)","fr":"le proto-austronésien *Caqi (tahi, tae, tai)","it":"il protoaustronesiano *Caqi (tahi, tae, tai)","es":"el protoaustronesio *Caqi (tahi, tae, tai)","pt":"o proto-austronésio *Caqi (tahi, tae, tai)","ru":"праавстронезийское *Caqi (tahi, tae, tai)","uk":"праавстронезійське *Caqi (tahi, tae, tai)","ar":"الأسترونيزية الأم *Caqi (tahi، tae، tai)","he":"הפרוטו-אוסטרונזית *Caqi (tahi, tae, tai)","sw":"Kiaustronesia asilia *Caqi (tahi, tae, tai)"},
@@ -1986,5 +1987,6 @@ WORDS.poop = {
     yug: ["фоʼх", "fɔʔx"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *poʔq "Proto-Yenisseian: *poʔq Meaning: excrements Ket: hɔʔq Yug: fɔʔx / fɔʔq; fɔgej 5,6 "to defecate" ... Werner 1, 327" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fyenisey%2fyenet&table=0&text_meaning=excrement&method_meaning=substring&single=1; IPA: IPA taken from the database's transcription fɔʔx, the first variant. Cyrillic follows the row's rules: ɔ → о and ʔ → ʼ (боʼк /bɔʔk/), x → х (хус /xus/). Note for the verifier: this is the only Yugh word for excrement found; no separate childish word is recorded.
     shx: ["ka55", "ka˥˥"],  // Lexibank chenhmongmien (Chen Qiguang 2012), She of Xiashui (Ho Ne); also in lexibank seabor "She excrement: ka⁵⁵ [k a ⁵⁵]" https://github.com/lexibank/chenhmongmien; IPA: dataset segments k a ⁵⁵ → tone letters per row style
     nog: ["бок", "boq"],  // ru.wiktionary Ногайский 'бок' "бок (сущ.) – кал, экскременты, навоз, помёт" IPA: Regular Nogai Cyrillic, к after back vowel =/q/
+    ts: ["mababa", "mababa"],  // ICULD-0022 Xitsonga: Words from Cuenod (2021) "TSON-0912 mababa 6 LLH 3 faeces (children's term)" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: orthographic
   },
 };

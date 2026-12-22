@@ -739,6 +739,11 @@ WORDS.who = {
     ctu: "plain",
     njo: "plain",
     dtp_kzj: "plain",
+    mh: "plain",
+    cng: "su",
+    ja_rys: "ta",
+    ja_mvi: "ta",
+    rbb: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1444,5 +1449,10 @@ WORDS.who = {
     ctu: ["majki", "mahki"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section "\lxi quién \cgi pron \aci 1 \tli ¿majki? \aci 2 \tli ¿majchki? \cai Tila" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_updated/sp_to_chol.txt; IPA: Row rule j=h (Tumbalá form; majchki is Tila)
     njo: ["shiba", "ʃiba"],  // English Wiktionary, Chungli Ao entry shiba "shiba (pronoun) 'who?'" https://en.wiktionary.org/wiki/shiba; IPA: Row orthography rule sh=ʃ (shirem /ʃiɹem, shiti /ʃiti)
     dtp_kzj: ["iisai", "iisai"],  // SIL Webonary Kadazan dictionary "iisai who siapa; iisai-sai anybody, whosoever" https://www.webonary.org/kadazan/; IPA: Regular orthography like the row (kusai /kusai)
+    mh: ["wōn", "wʌnʲ"],  // English Wiktionary, Marshallese wōn (pron.), via kaikki.org Marshallese dump "wōn pron: who; whoever; whom — [wʌnʲ] /wɛnʲ/" https://en.wiktionary.org/wiki/w%C5%8Dn; IPA: Phonetic IPA stated in the entry; row uses phonetic transcription (dān /rʲænʲ)
+    cng: ["sə", "sə"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | who | sə" https://github.com/lexibank/suntb; IPA: Source phonetic transcription, toneless as in the row
+    ja_rys: ["たる", "taɾu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | who? | taru (Hatoma: taa)" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; r → ɾ as in row (鳥 tuɾɨ); kana as row uses
+    ja_mvi: ["たる", "taɾu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | who? | taru" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription, r → ɾ
+    rbb: ["ʨhim̥əː", "tɕʰim̥əː"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | who? | ʨhim̥əː (Guang Ka siː, Mang Bang si dəh)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription; ʨh → tɕʰ
   }
 };

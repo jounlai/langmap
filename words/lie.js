@@ -561,6 +561,9 @@ WORDS.lie = {
     ksh: "legh",
     lzz: "plain",
     njo: "plain",
+    rar: "takoto",
+    bnn: "plain",
+    tay: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1091,5 +1094,8 @@ WORDS.lie = {
     ksh: ["lijje", "ˈlijə"],  // en.wiktionary 'lijje' (Central Franconian), via kaikki.org wiktextract "lijje (third-person singular present litt or lich, past tense looch, past participle jeläje) — (Ripuarian) to lie (be in a horizontal position); IPA /ˈlijə/" https://en.wiktionary.org/wiki/lijje; IPA: Stated by the source as /ˈlijə/. Labelled Ripuarian, the dialect group that Kölsch belongs to. The infinitive in -e matches the row (esse, drinke, schlofe).
     lzz: ["ონჯირუ", "ondʒiru"],  // en.wiktionary 'ინჯირს' (Laz), via kaikki.org "ინჯირს • (incirs) (Latin spelling incirs, verbal noun ონჯირუ) — (dialectal, Vitse–Arkabi, Khopa–Batumi, Chkhala) to lie down, to go to bed, to go to sleep, to lie; (dialectal) to sleep" https://en.wiktionary.org/wiki/ინჯირს; IPA: Georgian-script Laz is read by a regular rule (ჯ = dʒ). This is the same verbal noun and IPA the row already uses for 'sleep' (ონჯირუ /ondʒiru/), so it is a lie/sleep homonym lock. The row cites verbs in the verbal-noun (masdar) form.
     njo: ["mejang", "mətʃaŋ"],  // en.wiktionary 'mejang' (Chungli Ao), via kaikki.org "mejang — verb: to lie down. IPA /mɯ˥.tʃaŋ˥/, phonetic [mə˥.tʃaŋ˥]" https://en.wiktionary.org/wiki/mejang; IPA: Stated by the source. Tones are dropped and ɯ is written ə, as in the row (tejang /tətʃaŋ/).
+    rar: ["takoto", "takoto"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "takoto — Rarotonga(n) 1. Lie or rest ... 'Aere mai ki runga i te moenga takoto ei. Come and lie down on the mat. [Pn.*takoto.]" https://rarotonga.cookislandsdictionary.com/search?keywords=takoto; IPA: regular orthography, letters read as written
+    bnn: ["matakzang", "matakðaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "matakzang | 郡群布農語 | root takzang | 躺 (patakzang 使…躺)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules z→ð (row sapuz /sapuð), ng→ŋ
+    tay: ["mtgayaw", "mtɡajaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mtgayaw | 賽考利克泰雅語 | root tgayaw | 躺" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j (row yayaʼ /jajaʔ)
   }
 };

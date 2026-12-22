@@ -600,6 +600,11 @@ WORDS.sing = {
     pnt: "plain",
     njo: "plain",
     mdr: "plain",
+    crk: "plain",
+    cr: "plain",
+    acn: "plain",
+    cng: "plain",
+    pmi: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1161,5 +1166,10 @@ WORDS.sing = {
     pnt: ["τραγωδώ", "traɣoˈðo"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 6548 "τραγωδώ [Ρήμα] Προφορά: τραγωδώ — τραγουδώ ... Τραγωδώ τραγωδία με το ποίο καρδία." https://linguapontica.gr/word/?id=6548; IPA: orthography; γ = ɣ, δ = ð as in the row's θεγατέρα, οστούδιν
     njo: ["aten", "atən"],  // English Wiktionary, Chungli Ao entry aten "aten (verb) 'to sing', IPA /a˧.tɯn˧/" https://en.wiktionary.org/wiki/aten; IPA: Stated IPA, tones dropped, ɯ→ə as in the row
     mdr: ["maqelong", "maʔelɔŋ"],  // English Wiktionary, Mandar entry maqelong (ref. Sagitta, p. 17) "maqelong /maʔelɔŋ/: to sing" https://en.wiktionary.org/wiki/maqelong; IPA: Stated IPA
+    crk: ["ᓂᑲᒧᐤ", "nikamow"],  // itwêwina Plains Cree dictionary, search 'nikamow' "nikamow ... RapidWords category: Sing (4.2.3.3) ... WordNet category: (v) sing#1 VAI-1 ... nikamo- s/he sings CW Cree: Words" https://itwewina.altlab.app/search?q=nikamow; IPA: Regular SRO; 3sg VAI citation like the row's sleep ᓂᐹᐤ /nipaːw
+    cr: ["ᓂᑲᒧᐤ", "nikamow"],  // itwêwina Plains Cree dictionary, search 'nikamow' (also AECD and Maskwacîs Dictionary) "nikamo- s/he sings CW Cree: Words ... AECD Alberta Elders' Cree Dictionary ... MD Maskwacîs Dictionary" https://itwewina.altlab.app/search?q=nikamow; IPA: Regular SRO; 3sg VAI citation as row (ᓂᐹᐤ nipaːw)
+    acn: ["siaŋ35nai35", "siaŋ˧˥nai˧˥"],  // Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui, via lexibank suntb (Achang, Longchuan) "Achang | sing | siaŋ³⁵nai³⁵ (Sun1991)" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; Chao numerals → tone letters as in row (ti55 /ti˥˥)
+    cng: ["ʐɑʴ mɑ tʃə", "ʐɑ˞ mɑ tʃə"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | sing | ʐɑʴ mɑ tʃə" https://github.com/lexibank/suntb; IPA: Source phonetic transcription, toneless like the row (tsə, mə); ʴ rendered as IPA rhoticity ˞. Note: tʃə is also the row's kill
+    pmi: ["le35pu̵53", "le˧˥pʉ˥˧"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | sing | le³⁵pu̵⁵³" https://github.com/lexibank/suntb; IPA: Source transcription; u̵ → ʉ and tone letters as in the row's husband pu̵35tshɛ35 /pʉ˧˥tsʰɛ˧˥
   }
 };

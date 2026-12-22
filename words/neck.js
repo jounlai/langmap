@@ -711,6 +711,14 @@ WORDS.neck = {
     pdt: "halsaz",
     krc: "boyin",
     ctu: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    twm: "plain",
+    gum: "plain",
+    pbb: "plain",
+    agr: "plain",
+    shp: "plain",
+    dta: "kujuxun",
   },
   family2: {
     zh_jiao: "keng",
@@ -1402,5 +1410,13 @@ WORDS.neck = {
     pdt: ["Hauls", "haʊls"],  // English Wiktionary Hauls (Plautdietsch), via kaikki.org "Hauls m (plural Halsa) — neck. From Middle Low German hals" https://en.wiktionary.org/wiki/Hauls; IPA: the row's own reading of Hauls in Haulsaupel ˈhaʊlzaʊpəl
     krc: ["боюн", "boˈjun"],  // French Wiktionary боюн (karatchaï-balkar) "боюн \bojun\ — (Anatomie) Cou." IPA: source pronunciation, with the final stress the row marks (айыу aˈjɯw)
     ctu: ["bikʼ", "ɓikʼ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section (original spelling bicꞌ) "\lxi cuello \cgi m \tli bicꞌ" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_original/sp_to_chol.txt; IPA: Row rules b=ɓ, kʼ ejective; modern spelling c→k as the repository's conversion rules give
+    jiu: ["lɯ33tshɯ55", "lɯ˧˧tsʰɯ˥˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo 248_neck: lɯ³³tshɯ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun's IPA; tsh→tsʰ and tone letters as in the row (e.g. water ji31tʃho55 /ji˧˩tʃʰo˥˥)
+    pmi: ["kɛ̃53", "kɛ̃˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi 248_neck: kɛ̃⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    twm: ["tᴀk55pᴀ53", "tᴀk˥˥pᴀ˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 248_neck: tᴀk⁵⁵pᴀ⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    gum: ["nashig", "naʃik"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Guambiano "Guambiano NECK: naʃik" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; row writes ʃ as sh (mishi /miʃi) and final k as g (nag /nak)
+    pbb: ["txhikh", "tʲʰikʰ"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Páez "Paez NECK: tʲhikh" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; row marks palatalisation with x (ipx /ipʲ, kxthũus /kʲtʰũːs) and aspiration with h
+    agr: ["suwe", "suwɨ"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex); also Amazonian Voices (awajun suwɨ) "Aguaruna 103_neck: suwɨ" https://github.com/lexibank/northperulex; IPA: Dataset IPA; row writes ɨ as e (dase /dasɨ)
+    shp: ["texo", "tɨʂo"],  // Amazonian Voices (lexibank/amazonianvoices), Shipibo-Konibo "shipibokonibo NECK: tɨʂo" https://github.com/lexibank/amazonianvoices; IPA: Dataset IPA; row writes ɨ as e and ʂ as x (oxe /oʂɨ)
+    dta: ["xuǯu", "xudʒu"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur NECK: xuǰu" https://github.com/lexibank/robbeetstriangulation; IPA: Row is from the same dataset (tree mo:də, stone čolō); ǰ/ǯ → dʒ as in row ǯagusa /dʒaɡusa [verifier: Source 23_neckn xuǰu (segments ǰ/dʒ) confirmed; the row writes this affricate as ǯ throughout (gaǯiri, ǯagusa, ǯurəgə, ǯun), so surface xuǯu for row consistency]
   }
 };

@@ -775,6 +775,7 @@ WORDS.saturday = {
     ho: "plain",
     ext: "sabbath",
     xsr: "saturn",
+    bnn: "plain",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1492,5 +1493,6 @@ WORDS.saturday = {
     ho: ["Sadade", "sadade"],  // A Dictionary of Police Motu (SIL 1961) "Saturday: sadade ... Sadade: Saturday" https://archive.org/details/police-motu; IPA: phonemic orthography; capitalised like row's Mandei/Paraide
     ext: ["sábau", "ˈsaβaw"],  // es.wiktionary, entry 'sábau' (Extremeño), category EXT:Días de la semana "sábau — sustantivo masculino (ext): 1 sábado. Pron. /ˈsa.baw/" https://es.wiktionary.org/wiki/s%C3%A1bau; IPA: stated phonemic IPA; intervocalic b written β per row style (nuvi /ˈnuβi)
     xsr: ["གཟའ་སྤེན་པ", "za penpa"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.199 "Saturday གཟའ་སྤེན་པ། za pēnpa" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription; same pattern as row's monday གཟའ་ཟླ་བ /za dawa
+    bnn: ["asinuum", "asinuum"],  // 原住民族語言線上詞典 (郡群布農語) "asinuum=星期六"; IPA: row orthography rule; same pattern as row's monday asitasa
   },
 };

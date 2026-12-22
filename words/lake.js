@@ -652,6 +652,11 @@ WORDS.lake = {
     dtp_kzj: "plain",
     ctu: "plain",
     tsz: "plain",
+    pmi: "plain",
+    twm: "mtsho",
+    gum: "plain",
+    nzm: "plain",
+    gun: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1270,5 +1275,10 @@ WORDS.lake = {
     dtp_kzj: ["botung tagazo", "botuŋ taɡazo"],  // SIL Webonary Kadazan dictionary, entry botung "botung pond kolam, lopak ... botung tagazo lake tasik" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=lake; IPA: row rule ng→ŋ, g→ɡ, z kept
     ctu: ["aban", "aɓan"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009), p. image checked "aban s laguna Sab.: petem • colem aban s mar; (Español–Ch'ol) laguna f 1. aban, arayojil" https://archive.org/details/choldiccionarioed3; IPA: row rule b→ɓ (row tsijib /tsihiɓ/)
     tsz: ["japonda", "xaponda"],  // Maxwell Lathrop, Vocabulario del idioma purépecha (ILV, 2nd electronic ed. 2007) "japonda laguna, lago ... (Español–Purépecha) lago japonda" https://archive.org/details/purepechadiccionario; IPA: row rule j→x (row japunta /xapunta/, jurhiata /xuɽˈjata/)
+    pmi: ["xuɐ53", "xuɐ˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi 20_lake: xuɐ⁵³ (19_sea is also xuɐ⁵³, same as the row's sea cell)" https://github.com/lexibank/suntb; IPA: Sun's IPA; one word for sea/lake (homonym lock with sea)
+    twm: ["tsho53", "tsʰo˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 20_lake: tsho⁵³ (sea cᴀ¹³tsho⁵³ = the row's sea cell)" https://github.com/lexibank/suntb; IPA: Sun's IPA; tsh→tsʰ
+    gum: ["pisu", "pisu"],  // Huber & Reed 1992 (lexibank/hubercolumbian; also chaconcolumbian), Guambiano "Guambiano LAKE: pisu" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA, identical in row spelling
+    nzm: ["hezai", "hezai"],  // Marrison 1967, The classification of the Naga languages (lexibank/marrisonnaga), Zeme "Zeme LAKE: hezai; hezaikung" https://github.com/lexibank/marrisonnaga; IPA: Row uses Marrison's romanisation as both (monkey hezua /hezua)
+    gun: ["upa", "uˈpa"],  // TuLeD (lexibank/tuled), Mbyá (Dietrich 1994; Dooley 1998) "Mbya LAKE: upa" https://github.com/lexibank/tuled; IPA: Source ɨ written y in row (y /ɨ, ypaʼũ /ɨpaˈʔũ); final stress as in row [verifier: TuLeD Mbya 211 LAKE gives upa with u. TuLeD writes ɨ wherever Mbyá has it (water ɨ, earth ɨβɨ, river ɨakã), so the draft's change to ypa /ɨˈpa has no source. Co]
   }
 };

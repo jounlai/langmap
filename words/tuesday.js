@@ -756,6 +756,8 @@ WORDS.tuesday = {
     ksh: "god",
     dje: "count",
     mrw: "count",
+    xkz: "plain",
+    rut: "plain",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1451,5 +1453,7 @@ WORDS.tuesday = {
     ksh: ["Dingsdaach", "ˈdiŋsˌdaːx"],  // koelsch-woerterbuch.de 'Dingsdaach'; en.wiktionary Dingsdaach (Central Franconian, tagged Kölsch) "Kölsch Wörterbuch: "Dingsdaach Kölsch – Dienstag Hochdeutsch"; en.wikt: Dingsdaach /ˈdiŋsˌdaːx/ 'Tuesday' (Kölsch, dated)" https://www.koelsch-woerterbuch.de/; IPA: en.wiktionary pronunciation; matches row's Mondaach /ˈmɔːndaːx/
     dje: ["Atalaata", "atalaːta"],  // French Wiktionary, atalaata (Zarma), via kaikki.org frwiktionary ""atalaata (nom): Mardi. Étymologie: Mot arabe."" https://fr.wiktionary.org/wiki/atalaata; IPA: Row rule: doubled vowel = long (beeri beːri, Atinni atinːi); capitalised as the row's Atinni
     mrw: ["Salasa", "salasa"],  // SIL Webonary Maranao dictionary "Salasa n Tuesday" https://cloud-api.webonary.org/v1/search/entry/maranao?text=Tuesday; IPA: Row rule: letters = phonemes; capitalised like Isnin 'Monday'
+    xkz: ["lhakpa", "l̥akpa"],  // English Wiktionary ལྷག་པ (Kurtöp), kaikki.org Kurtöp dump "ལྷག་པ (lhakpa) noun "Tuesday" [l̥ɐ́k.pɐ]; Related to Dzongkha ལྷག་པ (lhag pa, “Tuesday”)" https://en.wiktionary.org/wiki/ལྷག་པ; IPA: Wiktionary [l̥ɐ́k.pɐ]; tone dropped, ɐ written a as row karma/karma
+    rut: ["гьаӏрба", "haˤrba"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry; dialects саласат) "Rutul 14-640 Tuesday гьаІрба (haˤrba)" https://ids.clld.org/; IPA: IDS transliteration; гь = h as row гьутхьун /hutxun
   },
 };

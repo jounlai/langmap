@@ -692,6 +692,9 @@ WORDS.laugh = {
     gcf: "ridere",
     ses: "plain",
     mdr: "plain",
+    agx: "plain",
+    rut: "plain",
+    tkr: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1347,5 +1350,8 @@ WORDS.laugh = {
     gcf: ["ri", "ʁi"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen ri "ri (verb) \ʀi\ — Rire." https://fr.wiktionary.org/wiki/ri; IPA: source IPA; row writes r as ʁ (dragon dʁaɡɔ̃)
     ses: ["haaru", "haːru"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni haaru "haaru (verb) — Rire." https://fr.wiktionary.org/wiki/haaru; IPA: row rule: doubled vowel = long (buuru buːru)
     mdr: ["mecawa", "metʃawa"],  // Wiktionary Appendix:Mandar Swadesh list (item 100 'to laugh', with pronunciation column) "wrd100 = mecawa, pho100 = /met͡ʃawa/" https://en.wiktionary.org/wiki/Appendix:Mandar_Swadesh_list; IPA: stated IPA in source; row writes tʃ without tie bar (ceraq /tʃɛraʔ)
+    agx: ["элхъӏанас", "elqˤanas"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul "Aghul 16-250 laugh элхъІанас (elqˤanas)" https://ids.clld.org/; IPA: IDS transliteration; хъ = q as row цӏабрахъил /tsʼabraqil; -as infinitive as row
+    rut: ["йахъ гьыъын", "jaq hɨʔɨn"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry) "Rutul 16-250 laugh йахъ гьыъын (yaq hɨʔɨn)" https://ids.clld.org/; IPA: IDS transliteration; light-verb phrase like row сыс кывъын /sɨs kɨwʔɨn
+    tkr: ["аӏхъа нагьаъа", "aˤqa nahaʔa"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Tsakhur (main entry) "Tsakhur 16-250 laugh аІхъа нагьаъа (aˤqa nahaʔa)" https://ids.clld.org/; IPA: IDS transliteration; aˤ as row аӏбын /aˤbɨn, ъ = ʔ as row аьцайаънас
   }
 };

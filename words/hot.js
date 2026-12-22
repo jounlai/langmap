@@ -548,6 +548,14 @@ WORDS.hot = {
     tly: "plain",
     pdt: "haitaz",
     ami: "plain",
+    nrf: "calidus",
+    crk: "plain",
+    cr: "plain",
+    acn: "plain",
+    sa_edu: "plain",
+    gun: "plain",
+    dta: "plain",
+    hch: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1063,5 +1071,13 @@ WORDS.hot = {
     tly: ["tat", "tat"],  // Russian Wiktionary (kaikki ru extract), Talysh тат "тат (adj) — горячий" https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82; IPA: Cyrillic тат = Latin tat; regular
     pdt: ["heet", "heːt"],  // English Wiktionary (kaikki), Plautdietsch heet "heet (adjective) — hot; ant. kolt" https://en.wiktionary.org/wiki/heet; IPA: row rule ee→eː (Kjees ceːs, jreen jɾeːn)
     ami: ["fa^detay", "faʔðətaj"],  // English Wiktionary, Amis entry fa^detay (via kaikki.org Amis extract) "fa^detay (adj) — hot" https://en.wiktionary.org/wiki/fa%5Edetay; IPA: row rule: ^=ʔ (soleda^ /soləðaʔ/), d=ð, e=ə, y=j (tomay /tomaj/)
+    nrf: ["caûd", "ko"],  // fr.wiktionary 'caûd' (normand, Jersiais; ref. Vocabulaire Jersiais-Anglais) "'''caûd''' {{pron|ˈko|normand}} {{m}} # {{jersiais}} Chaud." https://fr.wiktionary.org/wiki/ca%C3%BBd; IPA: pronunciation stated on fr.wiktionary (ˈko); row omits stress on monosyllables
+    crk: ["ᑭᓯᑌᐤ", "kisiteːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001; Maskwacîs Dictionary) "kisitêw VII-2v — it is hot (CW, MD); RapidWords: Hot (8.3.4)" https://itwewina.altlab.app/search?q=kisit%C3%AAw; IPA: regular SRO→IPA; VII form like the row's cold ᑕᐦᑳᐤ
+    cr: ["ᑭᓯᑌᐤ", "kisiteːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001) "kisitêw — it is hot" https://itwewina.altlab.app/search?q=kisit%C3%AAw; IPA: regular SRO→IPA as in the row
+    acn: ["pu55", "pu˥˥"],  // Sun Hongkai et al. 1991 (lexibank suntb, Longchuan Achang, concept 883 热); Huang Bufan 1992 via lexibank sagartst (HOT pu⁵⁵) "883_hot 热(水) — Achang pu⁵⁵; sagartst HOT / hot — pu⁵⁵ (Huang1992)" https://github.com/lexibank/suntb; IPA: source transcription, tone letters as row (water ti55 /ti˥˥)
+    sa_edu: ["उष्णः", "uʂɳɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), uṣṇa "uṣṇa mf(ā)n. hot, warm" https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=uzRa&input=slp1&output=iast; IPA: sa row has उष्ण /uʂɳɐ/; sa_edu writes adjectives in nom. masc. with visarga (full पूर्णः /puːɾɳɐh/)
+    gun: ["aku", "aˈku"],  // Dooley, Léxico Guarani, dialeto Mbyá (via lexibank gerarditupi / TuLeD); en.wiktionary Mbyá aku "HOT — a k u (dooley2006lexico); aku adj — hot" https://github.com/lexibank/tuled; IPA: source phonemic /aku/; final stress mark as the row (tata /taˈta/)
+    dta: ["xalun", "xalun"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "hot — Dagur xalun" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription, row style
+    hch: ["xɨka", "rɨka"],  // Pharao Hansen 2020 (lexibank pharaocoracholaztecan); Wheeler 2014 (wheelerutoaztecan), Huichol "HOT — ʂɨka (Pharao2020); ʂɯ́kɑ̄́ (Wheeler2014)" https://github.com/lexibank/pharaocoracholaztecan; IPA: row writes the retroflex as x in surface and /r/ in IPA (hɨxi /hɨri/, xuriya /ruɾija/)
   }
 };

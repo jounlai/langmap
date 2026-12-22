@@ -473,6 +473,12 @@ WORDS.airplane = {
     urh: "plain",
     inh: "ship",
     ab: "flat",
+    crk: "plain",
+    cr: "plain",
+    acn: "plain",
+    jiu: "machine",
+    cng: "machine",
+    pmi: "machine",
   },
   family2: {
     ch: "flat",
@@ -903,6 +909,12 @@ WORDS.airplane = {
         urh: "plain",
         inh: "plain",
         ab: "loan",
+        crk: "own",
+        cr: "own",
+        acn: "own",
+        jiu: "loan",
+        cng: "loan",
+        pmi: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1321,6 +1333,12 @@ WORDS.airplane = {
         urh: "plain",
         inh: "plain",
         ab: "aeroplan",
+        crk: "plain",
+        cr: "plain",
+        acn: "plain",
+        jiu: "feiji",
+        cng: "feiji",
+        pmi: "feiji",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1748,5 +1766,11 @@ WORDS.airplane = {
     urh: ["okọrenu", "okɔɾenu"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "okọrénu (ẹrupleni) n. aeroplane" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ọ → ɔ, r → ɾ; tone accent dropped
     inh: ["кема", "ˈkiːe̯ma"],  // English Wiktionary 'кема' (Ingush), citing Nichols, Ingush-English and English-Ingush Dictionary, p.85b "Ingush … Pronunciation: IPA /ˈkiːe̯ma/ … Noun: ке̄ма # vessel # ship # airplane" IPA: IPA stated in the source
     ab: ["аҳаирплан", "aħajrpʼlan"],  // en.wiktionary 'аҳаирплан' (Abkhaz), via kaikki.org "а-ҳаирпла́н • (a-ḥajrpʼlán) (pl аҳаирпланқәа́) — aircraft. Аҳаирплан иҧыруеит. 'The aircraft flies.'" IPA: Built from the source's romanization a-ḥajrpʼlán: ḥ = ħ (as in the row's ацҳара /atsʰħara/), п = pʼ. Stress is dropped because the row writes no stress. The only source is English Wiktionary, so the verifier should look for a second one.
+    crk: ["ᐱᒥᐦᐋᑲᐣ", "pimihaːkan"],  // itwêwina Plains Cree dictionary, search 'airplane' "pimihâkan ... pimihâkan is in the WordNet category: (n) airplane#1 NI-1 ... Alternatives pimihýâkan pimiýâkan" https://itwewina.altlab.app/search?q=airplane; IPA: Regular SRO orthography (â=aː), syllabics transliterated as the row does (ᓂᐱᕀ nipij)
+    cr: ["ᐱᒥᐦᐋᑲᐣ", "pimihaːkan"],  // itwêwina Plains Cree dictionary, search 'airplane' (cr row uses the same Plains Cree forms as crk, e.g. computer, king, red) "pimihâkan ... WordNet category: (n) airplane#1 NI-1" https://itwewina.altlab.app/search?q=airplane; IPA: Regular SRO orthography (â=aː) as in the row
+    acn: ["lă31tha55min31", "lă˧˩tʰa˥˥min˧˩"],  // Sun 1991 via lexibank suntb (Achang) "Achang | airplane | lă³¹tha⁵⁵min³¹ (Sun1991)" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; tone letters as in row
+    jiu: ["fi33tɕi33", "fi˧˧tɕi˧˧"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo | airplane | fi³³tɕi³³ (Sun1991)" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; tone letters as in row (mi33 /mi˧˧). Loan from Chinese 飞机
+    cng: ["ɸei tɕi", "ɸei tɕi"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | airplane | ɸei tɕi" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; loan from Chinese 飞机
+    pmi: ["fi55tɕi55", "fi˥˥tɕi˥˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | airplane | fi⁵⁵tɕi⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone letters as in row. Loan from Chinese 飞机
   }
 };

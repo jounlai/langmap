@@ -516,6 +516,9 @@ WORDS.round = {
     swi: "plain",
     enq: "plain",
     ctu: "plain",
+    rar: "plain",
+    bnn: "plain",
+    tay: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -991,5 +994,8 @@ WORDS.round = {
     swi: ["qom6 lom6", "qom˨˦ lom˨˦"],  // IDS Sui 'round' ""round: qom.6 lom.6"" https://ids.clld.org/; IPA: Row's tone mapping (tone 6 = ˨˦, as mom6 /mom˨˦/)
     enq: ["momanga", "momaŋɡa"],  // SIL Webonary Enga dictionary (slug 'enga'), entry momanga "momanga momǎnga n circle; adj circular; n sphere; adj spherical; adj round" https://cloud-api.webonary.org/v1/search/entry/enga?text=round; IPA: row rule ng→ŋɡ (cf. row lenge /leŋɡe/, etenge /eteŋɡe/); tone mark omitted as in row headwords
     ctu: ["selel", "selel"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009) "selel adj redondo Selel tsi mele i semejt. ... (Español–Ch'ol) redondo adj 1. selel (piedra)" https://archive.org/details/choldiccionarioed3; IPA: row rule (surface = IPA)
+    rar: ["punupunu", "punupunu"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "punupunu — Rarotonga(n) 1. Round. Ko te mea punupunu taku mea manea. I prefer the round one." https://rarotonga.cookislandsdictionary.com/search?keywords=round; IPA: regular Rarotongan orthography, letters read as written (row vai /vai)
+    bnn: ["matauntaun", "matauntaun"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "matauntaun | 郡群布農語 | root tauntaun | 圓形" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written; ma- adjective like row masial 'good'
+    tay: ["mtumaw", "mtumaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mtumaw | 賽考利克泰雅語 | root tumaw | 圓形" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography, letters read as written
   }
 };

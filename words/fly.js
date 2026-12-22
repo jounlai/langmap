@@ -644,6 +644,12 @@ WORDS.fly = {
     pis: "fleugana",
     bzj: "fleugana",
     acf: "volare",
+    crk: "plain",
+    cr: "plain",
+    cng: "plain",
+    gun: "plain",
+    hch: "plain",
+    cag: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1256,5 +1262,11 @@ WORDS.fly = {
     pis: ["flae", "flae"],  // Jourdan & Maebiru, Pijin: A Trilingual Cultural Dictionary (PL 526), PDF p.75 "flae2 act. vi. fly; voler. Kokorako blong mifala no save flae. Our chickens cannot fly." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: phonemic spelling, IPA = spelling as in row (faea /faea)
     bzj: ["flai", "flai"],  // Di Nyoo Testiment eena Bileez Kriol, Revelation 14:6 "Den Ah si wahn nada aynjel di flai eena di skai" https://ebible.org/bzj/REV14.htm; IPA: row rule ai=ai (botaflai /botaflai, nait /nait)
     acf: ["volé", "vole"],  // Tèstèman nèf-la (Saint Lucian Creole NT), Revelation 14:6 and 12:14 "Mwen wè an lòt nanj ki té ka volé byen ho an syèl-la; Rev 12:14 I volé alé an plas-la" https://ebible.org/acfNT/REV14.htm; IPA: row rule é=e, o=o (difé /dife)
+    crk: ["ᐱᒥᐦᐋᐤ", "pimihaːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001; Maskwacîs Dictionary; AECD) "pimihâw VAI-1 — s/he flies, s/he flies along (CW); He flies (MD); WordNet fly#1" https://itwewina.altlab.app/search?q=pimih%C3%A2w; IPA: regular SRO→IPA; VAI 3sg like the row's ᓂᐹᐤ nipâw
+    cr: ["ᐱᒥᐦᐋᐤ", "pimihaːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001) "pimihâw — s/he flies, s/he flies along" https://itwewina.altlab.app/search?q=pimih%C3%A2w; IPA: regular SRO→IPA as in the row
+    cng: ["gzi", "ɡzi"],  // Sun Hongkai et al. 1991 (lexibank suntb, Mawo Qiang, concept 782 飞); also Peiros 2004 Nqiang gzi "782_fly 飞 — MawoQiang gzi; peirosst Nqiang 'fly v.' gzi" https://github.com/lexibank/suntb; IPA: source phonetic transcription; row is Mawo Qiang without tones (water tsə)
+    gun: ["veve", "veˈve"],  // Dooley, Léxico Guarani Mbyá (TuLeD/gerarditupi); Cadogan 1992 Diccionario mbya-guaraní–castellano (lexibank chacolanguages) "FLY (MOVE THROUGH AIR) — βeβe (Dooley); fly (vb) — veve (Cadogan 1992)" https://github.com/lexibank/tuled; IPA: row writes v as /v/ (yvyra /ɨvɨˈɾa/) with final stress
+    hch: ["wie", "wie"],  // Miller 1984 (lexibank utoaztecan); Pharao Hansen 2020 (pharaocoracholaztecan), Huichol "FLY (MOVE THROUGH AIR) — Huichol wie (Miller1984); wiya 'Fly (v)' (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: practical orthography read as the row
+    cag: ["fɔʔjɔ", "fɔʔjɔ"],  // Seelwische 1980 Diccionario nivaclé (lexibank chacolanguages) "FLY (MOVE THROUGH AIR) / fly (vb) — fô'yô (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: row converts Seelwische orthography to phonemic form in both fields (inôʼt → inɔʔt): ô=ɔ, '=ʔ, y=j
   }
 };

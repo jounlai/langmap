@@ -624,6 +624,11 @@ WORDS.nail = {
     mdr: "kuskus",
     frp: "unguis",
     enq: "plain",
+    jiu: "plain",
+    cng: "plain",
+    kl: "plain",
+    vro: "kunce",
+    frr: "naglaz",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1217,5 +1222,10 @@ WORDS.nail = {
     mdr: ["kanuku", "kanuku"],  // English Wiktionary, Mandar entry kanuku (ref. Sagitta, p. 16) "kanuku /kanuku/: fingernail, toenail" https://en.wiktionary.org/wiki/kanuku; IPA: Stated IPA
     frp: ["ongla", "ˈoŋɡla"],  // French Wiktionary, francoprovençal entry ongla (Valdôtain of Valtournenche; ref. Glossaire du valdôtain) "ongla \ˈoŋɡ.la\ f. (anatomie) Ongle. Forme du valdôtain de la commune de Valtournenche." https://fr.wiktionary.org/wiki/ongla; IPA: Stated IPA, written without the stress mark and syllable dot like the row (eɡwɔ, fwɛ) [verifier: Confirmed 'ongla {{pron|ˈoŋɡ.la|frp}} f. (anatomie) Ongle'. Most polysyllabic cells in the row carry the stress mark (ˈlevro, ˈfeʎe, ˈsabla), so the source's st]
     enq: ["kindupa", "kindupa"],  // SIL Webonary Enga dictionary (Lang 1973 lineage) "kindupa kindúpa n 1 fingernail 2 claw" https://www.webonary.org/enga/; IPA: Regular orthography as in the row (andake /andake)
+    jiu: ["la33sɯ33", "la˧˧sɯ˧˧"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo 256_fingernail 指甲: la³³sɯ³³"; IPA: source transcription
+    cng: ["ɣdʒə si", "ɣdʒə si"],  // Sun 1991 via lexibank suntb (MawoQiang) "MawoQiang 256_fingernail 指甲: ɣdʒə si"; IPA: source transcription
+    kl: ["kukik", "kukik"],  // Ordbogen Dansk-Grønlandsk (2003) and Dansk-Grønlandsk Ordbog (1960), Oqaasileriffik dictionaries "negl sb ... en e negle kukik"; IPA: regular Greenlandic orthography, row style
+    vro: ["küüdś", "kyːdsʲ"],  // Wiktionary Võro entry küüdś "küüdś (küüdse, küüst): nail (on finger or toe); claw; from Proto-Finnic *künci"; IPA: row orthography rule (üü = yː, ś = sʲ, cf. Śaksamaa /sʲɑksɑmɑː/, udsu /udsu/)
+    frr: ["näägel", "ˈnɛːɡəl"],  // Wiktionary North Frisian entry näägel "(Mooring) fingernail, toenail; plural näägle"; IPA: row's Mooring rule (ää = ɛː as in ääse /ˈɛːzə/, cf. föögel /ˈføːɡəl/)
   }
 };

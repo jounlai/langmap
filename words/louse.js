@@ -809,6 +809,8 @@ WORDS.louse = {
     gcf: "pediculus",
     tji: "plain",
     ctu: "plain",
+    xkz: "srik",
+    mlm: "plain",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1580,5 +1582,7 @@ WORDS.louse = {
     gcf: ["pou", "pu"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen pou "pou (noun) \pu\ — Pou." https://fr.wiktionary.org/wiki/pou; IPA: source IPA
     tji: ["sitsit", "sɿ˦˦sɿ˦˦"],  // French Wiktionary (kaikki fr extract), tujia sitsit "sitsit (noun) \sɿ⁴⁴sɿ⁴⁴\ — Pou." https://fr.wiktionary.org/wiki/sitsit; IPA: source IPA, tone 44 written as tone letters
     ctu: ["uchʼ", "utʃʼ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx uch' \cg s \tl piojo \ca insecto" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row rule: chʼ=tʃʼ (cf. chʼichʼ /tʃʼitʃʼ/)
+    xkz: ["sê", "seː"],  // English Wiktionary སཱེ (Kurtöp), kaikki.org Kurtöp dump "སཱེ (sê) noun "louse" [séː]; From Proto-Bodish *sik" https://en.wiktionary.org/wiki/སཱེ; IPA: Wiktionary [séː]; tone dropped and romanization used as the row does (kê /keː back)
+    mlm: ["sat7", "sat˥˥"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Mulam (the row's list) "Mulam 3-811 louse sat.7; sat.7" https://ids.clld.org/; IPA: short checked tone 7 = ˥˥ as row tat7 / tat˥˥
   },
 };

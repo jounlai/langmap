@@ -829,6 +829,15 @@ WORDS.woman = {
     mhy: "plain",
     vai: "plain",
     byn: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    twm: "plain",
+    gum: "plain",
+    pbb: "plain",
+    shp: "plain",
+    cuk: "plain",
+    yan: "plain",
+    rbb: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1633,5 +1642,14 @@ WORDS.woman = {
     mhy: ["babei", "babei"],  // Carle, Rainer 1982, Gavaʻ: Studies in Austronesian Languages and Cultures, via en.wiktionary 'babei' (Ma'anyan) "babei — Noun: woman" https://en.wiktionary.org/wiki/babei; IPA: regular orthography as row (ineh /ineh)
     vai: ["ꖷꖬ", "musu"],  // en.wiktionary ꖷꖬ (Vai) "ꖷꖬ tr. mùsù — Noun: woman" https://en.wiktionary.org/wiki/ꖷꖬ; IPA: romanization stated; matches row daughter ꔔꘋ ꖷꖬꕮ /deŋ musuma (tones unmarked there)
     byn: ["እዂና", "ʔɨxʷina"],  // Reinisch 1887, Wörterbuch der Bilin-Sprache p.18, via en.wiktionary 'ékhwina' (Blin) "ékhwina (Ge'ez እዂና) — /ʔɨxʷina/; Noun: woman; < Proto-Agaw *ʔəxwin- 'woman, wife'" https://en.wiktionary.org/wiki/ékhwina; IPA: IPA and Ethiopic spelling stated
+    jiu: ["khɔ33mɔ44", "kʰɔ˧˧mɔ˦˦"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo 291_woman: khɔ³³mɔ⁴⁴" https://github.com/lexibank/suntb; IPA: Sun's IPA; kh→kʰ, tone letters
+    pmi: ["m̥ø̃35ba35", "m̥ø̃˧˥ba˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi 291_woman: m̥ø̃³⁵ba³⁵" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    twm: ["pom13", "pom˩˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 291_woman: pom¹³" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    gum: ["ishug", "iʃuk"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Guambiano "Guambiano WOMAN: iʃuk" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; sh/final g per row
+    pbb: ["uʼy", "uʔj"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Páez "Paez WOMAN: uʔj" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; row writes ʔ as ʼ and j as y (yuʼ /juʔ)
+    shp: ["ainbo", "ainbo"],  // Amazonian Voices (lexibank/amazonianvoices), Shipibo-Konibo "shipibokonibo WOMAN: ainbu" https://github.com/lexibank/amazonianvoices; IPA: Dataset IPA ainbu; Shipibo /o/ written o in the row (mapo /mapo)
+    cuk: ["ome", "ome"],  // Constenla 2005 (lexibank/constenlachibchan), San Blas Kuna "SanBlasKuna WOMAN: ome" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA, same in spelling
+    yan: ["yal", "jal"],  // Constenla 2005 (lexibank/constenlachibchan), Mayangna "Mayangna WOMAN: jal (same dataset gives neck dimak, ash wan, sand kauhmak = row cells)" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA; row writes /j/ as y (yala /jala)
+    rbb: ["i pan", "i pan"],  // Peiros 2004 Austroasiatic database (lexibank/peirosaustroasiatic), Rumai; LSI (Grierson) Palaung ī-pạ̄n "Rumai WOMAN: i.55 pan.51" https://github.com/lexibank/peirosaustroasiatic; IPA: Row writes no tones and already has daughter kɔn i pan ('child woman'); tones dropped per row
   }
 };

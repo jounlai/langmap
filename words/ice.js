@@ -578,8 +578,11 @@ WORDS.ice = {
     bjn: "isa",
     doi: "barf",
     rue: "ledus",
+    gum: "plain",
+    dta: "zuke",
   },
   family2: {
+    dta: "molsun",
     zh_wh: "bing",
     vi_s: "bing",
     vi_c: "bing",
@@ -1125,5 +1128,7 @@ WORDS.ice = {
     bjn: ["is", "is"],  // SIL Webonary Banjar dictionary "is: es | ice; confection or drink with ice (also listed: es: es | ice)" https://cloud-api.webonary.org/v1/search/entry/banjar?text=es; IPA: Plain orthography. I chose the Banjar form is (Banjar has the three vowels a/i/u) over the Indonesian-shaped es.
     doi: ["बरफ", "bərəf"],  // हिन्दी-डोगरी डिक्शनरी (2009) "बर्फ--स्त्री० + वि० बरफ।" https://archive.org/details/dli.language.2363; IPA: identical to row's snow बरफ /bərəf (same word)
     rue: ["лед", "led"],  // Kerča, Словник русинсько-руськый (2007) "лед т БГ БС ЕБ ЛД ЛЧ ЯГ ЯЯ =лёд; *(град) =град; *—ы ся крянули =лёд тронулся" https://archive.org/details/rsyn-1; IPA: Cyrillic reading; one syllable, so no stress mark (like the row's зуб /zub/)
+    gum: ["sresrug", "ʂeʂuk"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Guambiano "Guambiano ICE: ɕeɕuk" https://github.com/lexibank/hubercolumbian; IPA: Huber ɕ = row sr /ʂ/; final k = g
+    dta: ["ǯuku / meis", "dʒuku / meis"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur ICE: ǯuku; meis" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention (ǯ → dʒ); source gives two words
   }
 };

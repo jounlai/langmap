@@ -644,6 +644,11 @@ WORDS.feather = {
     lua: "plain",
     ssw: "plain",
     cab: "plain",
+    pmi: "plain",
+    jiu: "plain",
+    twm: "plain",
+    xkz: "plain",
+    gun: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1260,5 +1265,10 @@ WORDS.feather = {
     lua: ["disala", "disala"],  // English Wiktionary, disala (Luba-Kasai); feather translation table ""disala — noun: feather"" https://en.wiktionary.org/wiki/disala; IPA: Regular Cilubà spelling, tones not written as the row (difu, dibele)
     ssw: ["lusiba", "lusiɓa"],  // English Wiktionary, Swazi entry lusiba (class 11/10, pl. tinsiba) "lúsîba (11/10, tínsîba): plume, long feather; pen. From Proto-Nguni *úlusíbá" https://en.wiktionary.org/wiki/lusiba; IPA: Regular siSwati spelling, tones dropped; b is implosive as in the row's bani /ɓani/
     cab: ["iyu", "iju"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "iyu (i-yu), n. | feather, n. | pluma, n.; iyu (i-yu), n. | hair, n. | pelo, n." https://archive.org/details/garudia; IPA: phonemic orthography; y → j as in row (weyu /weju)
+    pmi: ["ru35m̥ã53", "ru˧˥m̥ã˥˧"],  // Sun Hongkai 1991 Zangmianyu yuyin he cihui, via lexibank suntb (TaobaPumi) "TaobaPumi 173_feather 羽毛: ru³⁵m̥ã⁵³"; IPA: source phonetic transcription with tone numbers, converted to tone letters as in the row
+    jiu: ["mɯ33tʃhɑ33", "mɯ˧˧tʃʰɑ˧˧"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo 173_feather 羽毛: mɯ³³tʃhɑ³³"; IPA: source transcription; h = aspiration as in row
+    twm: ["krɔ13", "krɔ˩˧"],  // Sun 1991 via lexibank suntb (MamaTshona = Dakpa Monpa of Mama, Cuona) "MamaTshona 173_feather 羽毛: krɔ¹³"; IPA: source transcription
+    xkz: ["dro", "ɖò"],  // Wiktionary Kurtöp entry དྲོ (kaikki extract) "དྲོ noun: feather, IPA [ɖ(r)ò]; from Proto-Sino-Tibetan *s-graw"; IPA: stated IPA, in row's tone-mark style (cf. dragon druk /ɖùk/); note homonym དྲོ 'six'
+    gun: ["ague", "aɡʷe"],  // Wiktionary Mbyá Guaraní entry ague (kaikki extract); also en.wiktionary 'feather' translation table "ague noun | feather"; IPA: row's regular orthography rule (gu = ɡʷ, cf. ogue /oɡʷe/)
   }
 };

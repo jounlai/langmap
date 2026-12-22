@@ -576,6 +576,15 @@ WORDS.burn = {
     pcd: "ardeo",
     ctu: "plain",
     njo: "plain",
+    crk: "plain",
+    cr: "plain",
+    kl: "plain",
+    acn: "plain",
+    tok: "plain",
+    gun: "plain",
+    dta: "plain",
+    hch: "plain",
+    nzm: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1118,5 +1127,14 @@ WORDS.burn = {
     pcd: ["ardre", "aʁdʁ"],  // French Wiktionary (kaikki fr extract), picard ardre "ardre (verb) \aʁdʁ\ — Brûler." https://fr.wiktionary.org/wiki/ardre; IPA: source IPA
     ctu: ["pul", "pul"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx pul \cg vt \tl quemar \oi Mach mi lakpul jiñi cholel ... (Spanish side: quemarse \tli pulel)" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography phonemic; row cites verb roots (eat kʼux)
     njo: ["arong", "aɾuŋ"],  // English Wiktionary, Chungli Ao entry arong (via kaikki.org) "arong (verb) /a˧.ɾuŋ˧/ — to burn. From Proto-Central Naga *ruŋ." https://en.wiktionary.org/wiki/arong; IPA: stated phonemic IPA, tones dropped like the row (cf. naro /naɾu/)
+    crk: ["ᒁᐦᑯᑌᐤ", "kwaːhkoteːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001; Maskwacîs Dictionary 1998) "kwâhkotêw VII-2v — it catches fire, it burns, it blazes, it is in flames (CW); It is in flames (MD)" https://itwewina.altlab.app/search?q=kw%C3%A2hkot%C3%AAw; IPA: regular SRO→IPA (â→aː, ê→eː) as in the row
+    cr: ["ᒁᐦᑯᑌᐤ", "kwaːhkoteːw"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001) "kwâhkotêw — it catches fire, it burns, it blazes, it is in flames" https://itwewina.altlab.app/search?q=kw%C3%A2hkot%C3%AAw; IPA: regular SRO→IPA as in the row
+    kl: ["ikumavoq", "ikumavoq"],  // Oqaasileriffik ordbog.gl: Greenlandic-English Dictionary (2018); Ordbogi (1977); Oqaatsit (1997) "ikumavoq oqaluut susaatsoq — is burning, has been ignited (2018); ikumavoq o — brænder, er tændt (1977)" https://ordbog.gl/; IPA: regular orthography as the row uses for -voq verbs (nerivoq /neʁivoq/); no r/q-uvular adjustments needed
+    acn: ["nʲe35", "nʲe˧˥"],  // Huang Bufan 1992 Zangmianzu yuyan cihui via lexibank sagartst (Achang) "BURNING / to burn [intransitive] — nʲe³⁵ (Huang1992; Hill2017)" https://github.com/lexibank/sagartst; IPA: source transcription; tone letters as row
+    tok: ["seli", "ˈseli"],  // lipu Linku / ku (Lang 2021 Toki Pona Dictionary) data for seli "seli — ADJECTIVE fire; cooking element, chemical reaction, heat source; ku data: burn 70" https://api.linku.la/v1/words/seli; IPA: same word and IPA as row's fire/hot cells; homonym fire/hot/burn
+    gun: ["kai", "kaj"],  // Dooley, Léxico Guarani Mbyá (lexibank TuLeD, gerarditupi) "BURNING / BURN_intr — kaj (dooley); BURN (SOMETHING) — apɨ" https://github.com/lexibank/tuled; IPA: source phonemic /kaj/; orthographic i for /j/ as in mboi
+    dta: ["xita-", "xita"],  // Robbeets et al. 2021 Transeurasian dataset (lexibank robbeetstriangulation), Dagur "burn (intr.) (v.) — Dagur xita" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription; same romanization as the row (fog manen matches); verbs with hyphen as row (idə-)
+    hch: ["tai", "tai"],  // Miller 1984 (lexibank utoaztecan); Pharao Hansen 2020 (pharaocoracholaztecan), Huichol "BURN — Huichol ta, tai (Miller1984); tai-riya (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: row orthography; same form as the row's fire tai (homonym fire/burn)
+    nzm: ["tei", "tei"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (peirosst) "BURN / to burn — tei ; ru (Marrison1967; Peiros 'burn tr.' ru, tei)" https://github.com/lexibank/marrisonnaga; IPA: regular spelling, row style
   }
 };

@@ -742,6 +742,9 @@ WORDS.sky = {
     mdr: "langic",
     ext: "caelum",
     dtp_kzj: "plain",
+    ch: "langic",
+    pwn: "plain",
+    dru: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1457,5 +1460,8 @@ WORDS.sky = {
     mdr: ["langiq", "laŋiʔ"],  // English Wiktionary, Mandar entry langiq (ref. Sagitta, p. 16) "langiq /laŋiʔ/: sky" https://en.wiktionary.org/wiki/langiq; IPA: Stated IPA
     ext: ["cielu", "ˈθjelu"],  // Extremaduran Wikipedia (ext.wikipedia.org) article Cielu "El cielu se defini cumu el espaciu nel que se muevin los astrus i pol efetu visual pareci rodeal la Tierra." https://ext.wikipedia.org/wiki/Cielu; IPA: Row rules: c before e = θ (cien /θjen), ie = je, penultimate stress
     dtp_kzj: ["tavan", "tavan"],  // SIL Webonary Kadazan dictionary (cloud-api.webonary.org/v1/search/entry/kadazan) "tavan sky langit" https://www.webonary.org/kadazan/; IPA: Regular orthography like the row (tavu /tavu)
+    ch: ["långit", "ˈlɑŋit"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter L "långit n. heaven, sky, outer space. ... gi papa' i langit. The earth is below the sky." https://natibunmarianas.org/l/; IPA: å→ɑ, ng→ŋ as in row (måta /ˈmɑta); penultimate stress
+    pwn: ["kalevelevan", "kaɭəvəɭəvan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "kalevelevan | 北排灣語 | 天空" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ (row calinga /tsaɭiŋa), e→ə
+    dru: ["subelebelenge", "subələbələŋə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "subelebelenge | 霧台魯凱語 | 天空 (cf. belenge 上；上面；天空)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, ng→ŋ (row pange /paŋə)
   }
 };

@@ -603,6 +603,9 @@ WORDS.dig = {
     cab: "plain",
     tsz: "plain",
     ctu: "plain",
+    mmd: "plain",
+    rut: "plain",
+    shp: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1174,5 +1177,8 @@ WORDS.dig = {
     cab: ["achiga", "atʃiɡa"],  // Ramos (coord.) 2014, Diccionario de las lenguas de Honduras, EXCAVAR 'G. achiga'; Reyes & Martínez 2012, Garüdia Garifuna Trilingual Dictionary: achiga (a-chi-ga) tr.v. 'excavate / delve / cavar' "CAVAR Escarbar. Ch. pajnir. G. ahiga. I. dig." https://archive.org/details/diccionario-de-las-lenguas-de-honduras; IPA: regular Garifuna orthography as row (verbs in a-: eiga /eiɡa, ata) [verifier: The same dictionary's EXCAVAR entry gives 'achiga', and Garüdia gives achiga for excavate and delve (cavar). The CAVAR entry's 'ahiga' is a misprint for achiga.]
     tsz: ["jarhakuni", "xaɽakuni"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "excavar jarhakuni [jalakuni] / jarhakuni excavar" https://archive.org/details/purepechadiccionario; IPA: row rules j = x, rh = ɽ
     ctu: ["pik", "pik"],  // Aulie, H. W. & E. W. de Aulie 1978 (3rd ed. 2009), Diccionario ch'ol de Tumbalá, Chiapas, ILV "pic vt cavar — Mi caj i pic jini lum cha'an... / cavar vt pic" https://archive.org/details/choldiccionarioed3; IPA: Aulie c = k; respelled in row's modern orthography; verbs as roots like kʼux, uchʼ
+    mmd: ["ʔwa:i1", "ʔwaːi˦˨"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan (the row's list) "Maonan 8-220 dig ʔwa:i.1" https://ids.clld.org/; IPA: tone 1 = ˦˨ as row vi1; : = ː as row la:u4
+    rut: ["бер йыхыӏн", "ber jɨχɨˤn"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry; Shinaz the same) "Rutul 8-220 dig бер йыхыІн (ber yɨxɨˤn)" https://ids.clld.org/; IPA: IDS transliteration; х = χ as row мыхыр /mɨχɨr, й = j
+    shp: ["mikati", "mikati"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 8-220 dig mikati" https://ids.clld.org/; IPA: -ti verb citation form as row piti / xeati
   }
 };

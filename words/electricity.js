@@ -459,6 +459,7 @@ WORDS.electricity = {
     ar_sy: "amber",
     sc: "amber",
     cbk: "flow",
+    sa_edu: "lightning",
   },
   family2: {
     am: "flow",
@@ -888,6 +889,7 @@ WORDS.electricity = {
         ar_sy: "loan",
         sc: "loan",
         cbk: "loan",
+        sa_edu: "shift",
       },
       family2: {
         de: "shift",
@@ -1313,6 +1315,7 @@ WORDS.electricity = {
         ar_sy: "elektr",
         sc: "elektr",
         cbk: "korent",
+        sa_edu: "vidyut",
       },
       family2: {
         am: "korent",
@@ -1742,5 +1745,6 @@ WORDS.electricity = {
     ar_sy: ["كهرباء", "kahraba"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (archive.org) "ما كان في كهرباء maa kaan fii kahraba 'there was no electricity'; 'nqataʕet él-kahraba mbaareh? انقطعت الكهرباء مبارح؟'" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Course transliteration kahraba (final hamza not pronounced)
     sc: ["elétricu", "eˈletriku"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry elétricu "elétricu, nm, agt Definition una de is 'formas' de s'energia ... s'abba currente e s'elétricu bi sunt in totu sas domos ... Translations French électricité ... English electricity electric" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/elettricit%C3%A0; IPA: Stress from Puddu's accent (elétricu); regular Sardinian spelling; accent kept in the surface as in the row's nèula
     cbk: ["koryente", "koɾˈjente"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "koryente /koryEnteh/ n (Sp) Current, referring to electric and water current. CV do TR koryenti ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /koryEnteh/ (capital E = stress)
+    sa_edu: ["विद्युत्", "ʋidjut"],  // Monier-Williams (Cologne) p. 966 vidyut + English Wiktionary 'electricity' translation table (Sanskrit विद्युत) "MW: 'vidyut f. lightning (rarely n.), a flashing thunderbolt … RV. &c.'; en.wiktionary electricity: '* Sanskrit: {{t+|sa|विद्युत}}'" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vidyut&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari→IPA as in the row. The consonant-stem nominative singular has no visarga. MW gives only the classical sense 'lightning'; the modern sense 'electricity' rests on the Wiktionary translation table.
   }
 };

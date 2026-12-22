@@ -559,6 +559,10 @@ WORDS.swim = {
     yua: "plain",
     pdt: "swimman",
     njo: "plain",
+    ch: "plain",
+    pwn: "naguy",
+    dru: "plain",
+    tay: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1083,5 +1087,9 @@ WORDS.swim = {
     yua: ["báab", "ɓaːɓ"],  // English Wiktionary, Yucatec Maya entry 'báab' (ref. Montgomery 2004:50); French Wiktionary 'baab' "báab — Verb (intransitive): to swim; fr.wikt baab — Nager." https://en.wiktionary.org/wiki/báab; IPA: Read from the row's spelling: b → ɓ (boox ɓoːʃ, maʼalob maʔaloɓ), double vowel → long, tone not written in the IPA (kʼáakʼ kʼaːkʼ).
     pdt: ["schwamen", "ˈʃvamən"],  // English Wiktionary, Plautdietsch entry 'schwamen' "schwamen (past schwomm, ptcp jeschwommen) — to swim; from Middle Low German schwemmen" https://en.wiktionary.org/wiki/schwamen; IPA: Read from the spelling the way the row does: sch ʃ, w v, -en ən (äten ˈɛːtən, drinken ˈdɾɪŋkən, Fada ˈfada). It is an infinitive, like the row's eat and drink cells.
     njo: ["awa", "awaʔ"],  // en.wiktionary 'awa' (Chungli Ao), via kaikki.org "awa — verb: to swim. From Proto-Central Naga *ɣaʔ. IPA /a˥.waʔ˩/" https://en.wiktionary.org/wiki/awa; IPA: Stated by the source. Tones are dropped; the final ʔ is kept, as the row does (dog azü /azəʔ/).
+    ch: ["nangu", "ˈnaŋu"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter N "nangu vi. swim. ... mannangu i hakmang kulålis gi papa' tåsi" https://natibunmarianas.org/n/; IPA: regular orthography ng→ŋ; default penultimate stress as in row (lima /ˈlima)
+    pwn: ["ljemangui", "ʎəmaŋui"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "ljemangui | 北排灣語 | 詞根 ljangui- | 游泳 (ljangui- 具有｢游泳、戲水、游泳池（地方）｣之意)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lj→ʎ, e→ə, ng→ŋ; -em- actor form like row temekel 'drink'
+    dru: ["walrededepe", "waɭədədəpə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "walrededepe | 霧台魯凱語 | 游泳 (also lrededepe 游泳, root lredepe)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, e→ə (row drelreke /ɖəɭəkə); wa- form like row wakaacə 'bite', waongolo 'drink'
+    tay: ["lmngyaq", "lmŋjaq"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "lmngyaq | 賽考利克泰雅語 | root lngyaq | 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row rules ng→ŋ, y→j; -m- actor form like row maniq, kmat
   }
 };

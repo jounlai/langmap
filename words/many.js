@@ -596,6 +596,11 @@ WORDS.many = {
     sce: "plain",
     hns: "plain",
     hui: "plain",
+    jiu: "plain",
+    cng: "plain",
+    dta: "plain",
+    rbb: "plain",
+    pbb: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1165,5 +1170,10 @@ WORDS.many = {
     sce: ["olon", "oˈlon"],  // Hudani Kielien (Dongxiang NT), Matthew 22:14 and 7:22 "Urusan kun olon wo, sunghusan kun choghon wo (many are called, few are chosen); Mt 7:22 olon kunla" https://ebible.org/sce/MAT22.htm; IPA: row rule, final stress (osun /oˈsuŋ)
     hns: ["dher", "ɖʱeːr"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT), Matthew 7:22, 20:28, 22:14 "tab dher log hamse boliega (many will say to me); Mt 22:14 Dher manai bolaawal gail (many are called)" https://ebible.org/hnsNT/MAT07.htm; IPA: row rule e=eː, retroflex d as in row (gor /ɡoːɽ); Bhojpuri ḍher
     hui: ["dewa", "dewa"],  // Habo nalolene bi gahenge lo winigo ogo (Huli Bible, ebible.org/hui), Matthew 7:13, 7:22, 22:14 "Mt 7:22 wali agali dewalime lalu (many people will say); Mt 7:13 wali agali dewaoreme; Mt 22:14 Dewa labe nahe" https://ebible.org/hui/MAT07.htm; IPA: plain letters as in the row (wane /wane)
+    jiu: ["a33to44", "a˧˧to˦˦"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo | many / much | a³³to⁴⁴" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; tone letters as in row (a33mɔ44 /a˧˧mɔ˦˦)
+    cng: ["quə ɣli", "quə ɣli"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | many / much | quə ɣli" https://github.com/lexibank/suntb; IPA: Source phonetic transcription, toneless as in the row
+    dta: ["bara:n", "baraːn"],  // Robbeets et al. 2021 Transeurasian triangulation dataset (lexibank robbeetstriangulation), Dagur "Dagur | many | bara:n ; many | walan" https://github.com/lexibank/robbeetstriangulation; IPA: Same transcription the row uses (ewe: /eweː, ke:li /keːli), colon = length
+    rbb: ["kɨn", "kɨn"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | many | kɨn (Guang Ka, Mang Bang: ɡɨn)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription; row uses the same Nan Sang list, toneless
+    pbb: ["kuh", "kuh"],  // Huber & Reed 1992 Vocabulario comparativo (lexibank hubercolumbian), Páez "Paez | many | kuh" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; same h-final notation as row (yuh /juh)
   }
 };

@@ -761,6 +761,9 @@ WORDS.meat = {
     ach: "plain",
     sus: "plain",
     njo: "sjan",
+    jiu: "plain",
+    pmi: "plain",
+    frr: "flaiski",
   },
   family2: {
     tl: "caro",
@@ -1502,5 +1505,8 @@ WORDS.meat = {
     ach: ["ringo", "riŋo"],  // Mairi John Blackings, Acholi–English / English–Acholi Dictionary (LINCOM 2009) "ringo [ringó] noun meat (English–Acholi: meat noun ring…)"; IPA: dictionary's bracketed pronunciation; ng = ŋ as in the row
     sus: ["sube", "sube"],  // Peace Corps, Susu Basic Course (1968), lesson vocabulary (archive.org susu-basic-course) "sube … meat; 'Will we eat meat tomorrow?' (sube in the dialogue)"; IPA: regular orthography as in the row
     njo: ["shi", "ʃiʔ"],  // en.wiktionary 'shi' (Chungli Ao), via kaikki.org "shi — noun: meat, flesh. From Proto-Central Naga *a-ʃaʔ, from Proto-Sino-Tibetan *sja-n. IPA /siʔ˩/, [ʃiʔ˩]" https://en.wiktionary.org/wiki/shi; IPA: From the source's phonetic form [ʃiʔ˩] with the tone dropped. The row writes sh as ʃ (shirem /ʃiɹem/, shiti /ʃiti/) and keeps the final ʔ. The homograph shi 'yam' has a different tone (/si˧/).
+    jiu: ["ke35", "ke˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 399_meatflesh 'meat / flesh' (肉): ke³⁵"; IPA: source transcription, row tone letters
+    pmi: ["ʂə53", "ʂə˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi, 399_meatflesh 'meat / flesh' (肉): ʂə⁵³"; IPA: source transcription, row tone letters
+    frr: ["flååsch", "flɔːʃ"],  // English Wiktionary, entry flååsch (North Frisian, Mooring) "flååsch n — (Mooring) flesh, meat"; IPA: row rule åå = ɔː (wååder ˈvɔːdɐ), sch = ʃ (wålfasch ˈvɔlfaʃ)
   }
 };

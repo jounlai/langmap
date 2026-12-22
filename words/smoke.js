@@ -722,6 +722,10 @@ WORDS.smoke = {
     tll: "plain",
     ho: "plain",
     cab: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    dta: "hutuga",
+    nog: "tutun",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1411,5 +1415,9 @@ WORDS.smoke = {
     tll: ["udinga", "udiŋɡa"],  // Otetela and English Dictionary (1925) "udinga, n. 2, smoke" https://archive.org/details/20240917_20240917_0151; IPA: Regular orthography; ng = /ŋɡ/ as in the row's nyango /ɲaŋɡo/
     ho: ["kwalahu", "kwalahu"],  // A Dictionary of Police Motu (SIL 1961) "smoke: (1) to smoke: kuku ania (2) the smoke: kwalahu ... kwalahu: smoke, haze, steam, vapour" https://archive.org/details/police-motu; IPA: phonemic orthography, row rule
     cab: ["gumuleli", "ɡumuleli"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "gumuleli (gu-mu-le-li), n. smoke, n. humo, n." https://archive.org/details/garudia; IPA: phonemic orthography, row rule
+    jiu: ["mi33tɕhø33", "mi˧˧tɕʰø˧˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 46_smoke 'smoke' (烟(烟子)): mi³³tɕhø³³"; IPA: source transcription; row writes aspiration h in surface, ʰ in IPA (tʃho55 → tʃʰo˥˥)
+    pmi: ["xio35", "xio˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) doculect, the one the row already uses (water tɕɨ⁵³, fire mɐ³⁵, wing diã³⁵ka⁵⁵) "TaobaPumi, 46_smoke 'smoke' (烟(烟子)): xio³⁵"; IPA: source transcription, row tone letters
+    dta: ["utā", "utaː"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur, 49_smoken 'smoke (n.)': utā"; IPA: row rule: macron → length (čolō → tʃoloː)
+    nog: ["туьтин", "tyˈtin"],  // Savelyev & Robbeets, Turkic basic vocabulary (lexibank/savelyevturkic), Nogai; Robbeets et al. 2021 (lexibank/robbeetstriangulation), Nogai "savelyevturkic Nogai 187_smoken: tütin [t y t i n]; robbeetstriangulation Nogai 49_smoken: tütin"; IPA: segments from the source; the row writes ü after a consonant as уь (horn муьйиз /myˈjiz/) and marks final stress on polysyllables
   }
 };

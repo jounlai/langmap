@@ -715,6 +715,7 @@ WORDS.child = {
     ctu: "plain",
     njo: "plain",
     dtp_kzj: "anak",
+    lld: "plain",
   },
   family2: {
     krc: "bala",
@@ -1409,5 +1410,6 @@ WORDS.child = {
     ctu: ["alob", "aloɓ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section "\lxi niño \cgi m \aci 1 \tli alob, alp'eñel" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_updated/sp_to_chol.txt; IPA: Row rule: b=ɓ (row: bij /ɓih, bäk /ɓɨk)
     njo: ["tanur", "tanuɹ"],  // English Wiktionary, Chungli Ao entry tanur (via kaikki.org extract) "tanur (noun) 'child (immature person)', IPA /ta˧.nuɾ˥/" https://en.wiktionary.org/wiki/tanur; IPA: Stated IPA, tones dropped and r written ɹ to match the row (shirem /ʃiɹem)
     dtp_kzj: ["tanak", "tanak"],  // SIL Webonary Kadazan dictionary, under *anak "tanak *anak 1 child, seedling, offspring anak; dazanak children, young people" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    lld: ["mut", "mut"],  // English Wiktionary (kaikki.org Ladin dump), mut tagged Gherdëina "mut — noun, masculine (Gherdëina): boy, child; feminine muta 'girl'; plural mutons" https://en.wiktionary.org/wiki/mut; IPA: Row orthography read letter for letter (dut /dut/, sut /sut/)
   }
 };

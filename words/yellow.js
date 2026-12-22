@@ -977,6 +977,8 @@ WORDS.yellow = {
     mos: "plain",
     pt_gw: "bitter",
     ses: "plain",
+    crk: "wesawi",
+    ja_mvi: "plain",
   },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
@@ -1908,5 +1910,7 @@ WORDS.yellow = {
     mos: ["kõodre", "kõːdre"],  // SIL Webonary Mooré dictionary "kõodre 3: jaune | yellow (kõodre 2: fièvre jaune | yellow fever)" https://cloud-api.webonary.org/v1/search/entry/moore?text=yellow; IPA: Row orthography rule: the nasal vowel is kept and õo = õː.
     pt_gw: ["amarelu", "amaˈrɛlu"],  // English Wiktionary, Guinea-Bissau Creole entry 'amarelu' (also lists tcau 'yellow', of African origin) "Guinea-Bissau Creole amarelu — inherited from Portuguese amarelo. Adjective: yellow" https://en.wiktionary.org/wiki/amarelu; IPA: row's rule: penultimate stress, e quality from Portuguese amarelo (ɛ) as in strela /ˈstrɛla/
     ses: ["woole", "woːle"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni woole "woole (adj) — Jaune." https://fr.wiktionary.org/wiki/woole; IPA: row rule: doubled vowel = long
+    crk: ["ᐅᓵᐚᐤ", "osaːwaːw"],  // itwêwina Plains Cree dictionary, search 'yellow' "osâwâw ... VII-2v ... osâwâ- it is yellow CW Cree: Words ... MD Maskwacîs Dictionary ... it is yellow or orange AECD" https://itwewina.altlab.app/search?q=yellow; IPA: Regular SRO (â=aː); identical to cr row's yellow ᐅᓵᐚᐤ /osaːwaːw
+    ja_mvi: ["きーるかむ", "kiːɾukam"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | yellow | kiirukam" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; ii = iː, r → ɾ
   },
 };

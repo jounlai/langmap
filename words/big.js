@@ -769,6 +769,11 @@ WORDS.big = {
     ami: "plain",
     nch: "plain",
     ext: "grandis",
+    bnn: "plain",
+    tay: "plain",
+    gun: "plain",
+    frr: "grautaz",
+    chk: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1515,5 +1520,10 @@ WORDS.big = {
     ami: ["tataʼang", "tataʔaŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 阿美語 秀姑巒阿美語, entry tataʼang "tataʼang [秀姑巒阿美語] = 大的" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ʼ→ʔ, ng→ŋ (cf. row faʼinayan /faʔinajan/, mamangay /mamaŋaj/)
     nch: ["ueyi", "ˈweji"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central), entry ueyi "ueyi (adj.) Grande. /ˈwe.ji/" https://es.wiktionary.org/wiki/ueyi; IPA: stated IPA
     ext: ["grandi", "ˈɡɾandi"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Extremeño), entry grandi "grandi (adj.) Grande. /ˈgɾan.di/" https://es.wiktionary.org/wiki/grandi; IPA: stated IPA
+    bnn: ["madaing", "madaiŋ"],  // 原住民族語言線上詞典 (郡群布農語) "daing=大 ; madaing=大"; IPA: row orthography rule; ma- stative like masial good
+    tay: ["krahuʼ", "krahuʔ"],  // 原住民族語言線上詞典 (賽考利克泰雅語) "krahuʼ=大 ; kkrahuʼ=大"; IPA: row orthography rule
+    gun: ["guaxu", "ɡʷaʃu"],  // Wiktionary Mbyá Guaraní entry guaxu "guaxu adj | big; [ɡʷaˈt͡ʃu]; from Proto-Tupi-Guarani *wat͡su"; IPA: row's own transcription of guaxu in thumb kuã guaxu /kuã ɡwaʃu/ (x = ʃ)
+    frr: ["grut", "ɡrʊt"],  // Wiktionary North Frisian entry grut "grut adj: big, large (Mooring); alt. grat (Föhr-Amrum), gurt (Sylt)"; IPA: row's Mooring rule: single u short = ʊ (cf. hunert /ˈhʊnɐt/)
+    chk: ["watte", "watːe"],  // Wiktionary Chuukese entry watte "watte adj | big, large"; IPA: row rule: doubled consonant = long (cf. kattu /katːu/)
   }
 };

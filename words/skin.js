@@ -661,6 +661,8 @@ WORDS.skin = {
     bho: "carma",
     ve: "plain",
     nbl: "plain",
+    pmi: "plain",
+    twm: "plain",
   },
   family2: {
     tr: "teri",
@@ -1290,5 +1292,7 @@ WORDS.skin = {
     bho: ["चमड़ा", "tʃəmɽaː"],  // en.wiktionary 'skin' translation table (outer protective layer of the body of a person or animal), Bhojpuri "Bhojpuri: {{t|bho|चमड़ा}}" https://en.wiktionary.org/wiki/skin; IPA: Regular Devanagari reading; ड़ = ɽ
     ve: ["lukanda", "lukanda"],  // DBE Natural Sciences and Technology terminology, English–Tshivenḓa–Xitsonga (SADiLaR) "294. skin lukanda nhlonghe" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_Tshivenda_and_Xitsonga_DBE.pdf; IPA: Regular Tshivenḓa spelling
     nbl: ["isikhumba", "isikʰumba"],  // DBE Natural Sciences and Technology terminology (Grade 4 CAPS), English–isiNdebele (SADiLaR Lwimi Links) "291. skin isikhumba" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_and_isiNdebele_DBE.pdf; IPA: Regular isiNdebele spelling (kh = kʰ)
+    pmi: ["rə53", "rə˥˧"],  // Sun 1991 via lexibank suntb (TaobaPumi) "TaobaPumi 266_skin 皮肤: rə⁵³"; IPA: source transcription
+    twm: ["phe55khu53", "pʰe˥˥kʰu˥˧"],  // Sun 1991 via lexibank suntb (MamaTshona) "MamaTshona 266_skin 皮肤: phe⁵⁵khu⁵³"; IPA: source transcription
   }
 };

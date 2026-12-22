@@ -533,6 +533,12 @@ WORDS.bark = {
     lus: "plain",
     krc: "kapik",
     kxc: "plain",
+    gun: "plain",
+    dta: "plain",
+    kjh: "plain",
+    tar: "plain",
+    crn: "plain",
+    nzm: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1025,5 +1031,11 @@ WORDS.bark = {
     lus: ["thing kawr", "tʰiŋ kɔr"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "bark (bak;n) thing kawr, pil; (vt) thing pil/kawr kheh" https://archive.org/details/dli.language.0175; IPA: orthography as in the row (th = tʰ, aw = ɔ: vawt vɔt, zawng zɔŋ); Lorrain & Savidge 1898 have the older word 'Hawng, (s.) bark, shell'
     krc: ["къабукъ", "qaˈbuq"],  // French Wiktionary 'écorce' translation table and entry къабукъ (karatchaï-balkar) "écorce: karatchaï-balkar къабукъ; entry къабукъ — Pelure, peau." IPA: orthography as in the row (къ = q: къара qaˈra), final stress; cognate of the kaa row's qabıq qaˈbɯq
     kxc: ["qolfaa", "ʛolfaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (metathesis examples and noun list) "ʛolfaa ~ ʛoflaa ‘bark (of tree)’ ... ʛolfaa (P) ʛolfallaa ‘pod, bark (of tree)’" https://archive.org/details/357-konso; IPA: source gives ʛ; row writes ʛ as q in the surface (row tree qoyra /ʛojra/, thunder qaqawwa /ʛaʛawːa/)
+    gun: ["pekue", "peˈkʷe"],  // Cadogan 1992 Diccionario mbya-guaraní–castellano (lexibank chacolanguages); en.wiktionary Mbyá pekue "bark — yvyra pekue, pe, pire (cadogan1992); pekue noun — shell, scale; husk; bark" https://github.com/lexibank/chacolanguages; IPA: row maps ku/gu+V to labialized kʷ/ɡʷ (kuaray /kʷaɾaˈɨ/, ogue /oɡʷe/) with final stress
+    dta: ["hails", "hails"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "bark (n.) — Dagur hails ; arse" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription, row style
+    kjh: ["хахпас", "xaxˈpas"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Khakas "bark (n.) — Khakas χaχpas" https://github.com/lexibank/robbeetstriangulation; IPA: Cyrillic х = /x/ as in the row (харах /xaˈrax/); final stress
+    tar: ["ególi", "eɡoli"],  // Miller 1984 Uto-Aztecan cognate sets (lexibank utoaztecan) and Wheeler 2014 (lexibank wheelerutoaztecan), Tarahumara "BARK / bark — Tarahumara ególi (Miller1984); Raramuri ego̱li (Miller1967; Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row's orthography with accent, IPA without stress (rité /ɾite/)
+    crn: ["cútzapeʼe", "ˈkutsapeʔe"],  // Miller 1984 (lexibank utoaztecan); Wheeler 2014 (lexibank wheelerutoaztecan), Cora "BARK / bark — Cora kúcapeʔe (Miller1984, c = ts); ku̱tˢɑpe̓ (Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row's Cora orthography c=/k/, tz=/ts/, ʼ=/ʔ/ with stress mark (átziʼi /ˈatsiʔi/)
+    nzm: ["chinggei", "tʃiŋɡei"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (lexibank peirosst) (chiŋ=)gei "BARK / Bark (of tree) — ching◦gei (Marrison1967)" https://github.com/lexibank/marrisonnaga; IPA: ng = /ŋ/, ch = /tʃ/, g = /ɡ/ as in the row (migei /miɡei/)
   }
 };

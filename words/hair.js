@@ -732,6 +732,10 @@ WORDS.hair = {
     njo: "plain",
     frp: "pilus",
     dtp_kzj: "bukes",
+    fit: "plain",
+    tvl: "plain",
+    gun: "plain",
+    xkz: "skra",
   },
   family2: {
     fi: "hibus",
@@ -1448,5 +1452,9 @@ WORDS.hair = {
     njo: ["ku", "ku"],  // English Wiktionary, Chungli Ao entry ku (etymology 2) "ku (noun) 'hair (on top on a person's head)'" https://en.wiktionary.org/wiki/ku; IPA: Same spelling as etymology 1 ku 'basket' with stated /ku˧/; tone dropped per row
     frp: ["pél", "pel"],  // French Wiktionary, francoprovençal entry pél (Novalesa, Val Cenischia); frp.wikipedia article 'Pêl' for the same word "pél \pel\ m. (anatomie) Cheveu. Forme du francoprovençal de Novalesa dans le Val Cenischia, Piémont." https://fr.wiktionary.org/wiki/p%C3%A9l; IPA: Stated IPA (local form; the ORB spelling on frp.wikipedia is Pêl)
     dtp_kzj: ["tobuk", "tobuk"],  // SIL Webonary Kadazan dictionary "tobuk 1 hair (of the head) rambut (kepala)" https://www.webonary.org/kadazan/; IPA: Regular orthography
+    fit: ["tukka", "ˈtukːɑ"],  // Swedish–Meänkieli dictionary (Giellatekno / Nettidigisanat), lookup hår "hår (N) 1. (N) tukka — åka och klippa håret käyä leikkaamassa tukan 2. (N) hius, (N) hiuskarva 3. (N) karva" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=h%C3%A5r; IPA: Row orthography: kk = kː, a = ɑ. tukka is the first sense and means head hair (the haircut example).
+    tvl: ["lauulu", "lauulu"],  // POLLEX-Online, set PN.LAU-QULU, Tuvalu reflex (source Rby = Ranby 1980) "Tuvalu | Lauulu | Hair of head | (Rby)" https://pollex.eva.mpg.de/entry/lau-qulu/; IPA: Regular orthography, letters read as written (row vai /vai)
+    gun: ["ʼa", "ʔa"],  // English Wiktionary (kaikki.org Mbya Guarani dump), 'a "'a — noun: fruit; 'a — noun: hair (separate entries)" https://en.wiktionary.org/wiki/%27a; IPA: Row writes the glottal stop as ʼ → ʔ. The row's fruit cell ʼa /ʔa/ already notes that a separate noun 'a means 'hair' (homonym lock with fruit).
+    xkz: ["’ra", "rá"],  // English Wiktionary (kaikki.org Kurtöp dump), ར́ (romanization 'ra) "ར́ ('ra) [rɐ́] — noun: hair. From Proto-Bodish *(s)kra; cognates Dzongkha སྐྱ, Tibetan སྐྲ (skra)." https://en.wiktionary.org/wiki/%E0%BD%A2%CC%81; IPA: Row convention for apostrophe (high-tone) words: ’ kept in the surface and the acute kept in the IPA (’neng /néŋ/, ’lâ /láː/). The apostrophe keeps it apart from ra 'come' /ra/.
   }
 };

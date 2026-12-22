@@ -720,6 +720,15 @@ WORDS.belly = {
     naq: "plain",
     ctu: "plain",
     xsr: "plain",
+    tok: "plain",
+    apw: "plain",
+    rbb: "plain",
+    crn: "plain",
+    hch: "plain",
+    jiv: "plain",
+    cuk: "plain",
+    nzm: "plain",
+    dbq: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1428,5 +1437,14 @@ WORDS.belly = {
     naq: ["ǃnāb", "ǃnaːb"],  // Wiktionary Appendix:Khoekhoe Swadesh list (item 85 belly; standard Khoekhoe orthography with orthography-to-IPA notes) "wrd085 = ǃnāb (ǃnā.b)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: orthography rule stated on the page (macron = long vowel); row writes masc. -b forms like hāb /haːb
     ctu: ["joʼnal", "hoʔnal"],  // Aulie & Aulie (SIL), Diccionario ch'ol de Tumbalá, 3rd ed. "jo'nal s 1. interior del cuerpo, estomago, abdomen 2. interior de un arbol" https://archive.org/details/choldiccionarioed3; IPA: row rule j → h, ʼ → ʔ
     xsr: ["ཁོག་པ", "kʰokpa"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.203 (belly: See stomach) "belly (See: stomach); stomach ཁོག་པ། khōkpa, གསུབ། sūp" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription kh = kʰ; tone dropped
+    tok: ["insa", "ˈinsa"],  // Lang 2014 Toki Pona: The Language of Good (pu) via lipu Linku; ku (Toki Pona Dictionary 2021) data "insa — NOUN centre, content, inside, between; internal organ, stomach (pu); ku: belly 54, stomach 41, guts 71" https://api.linku.la/v1/words/insa; IPA: regular Toki Pona orthography, initial stress as the row (telo /ˈtelo/)
+    apw: ["bibid", "bibid"],  // en.wiktionary Western Apache bibid and -bid (via kaikki) "bibid noun — stomach; -bid (inalienable) — belly, stomach, abdomen /pɪ̀t/" https://en.wiktionary.org/wiki/-bid; IPA: row writes possessed body parts with bi- and orthographic IPA (bizig /biziɡ/, bigan /biɡan/)
+    rbb: ["vat", "vat"],  // Deepadung et al. 2015 Palaung dialects (lexibank deepadungpalaung), Nan Sang Rumai "BELLY / abdomen — NanSang vat (Deepadung2015)" https://github.com/lexibank/deepadungpalaung; IPA: source phonetic transcription; row is Nan Sang (Deepadung) without tones
+    crn: ["hucá", "huˈka"],  // Miller 1984 (lexibank utoaztecan); Wheeler 2014 (lexibank wheelerutoaztecan), Cora "BELLY / belly — Cora huká (Miller1984); hukɑ̱ (Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row orthography c=/k/; stress as written (tunú /tuˈnu/)
+    hch: ["huka", "huka"],  // Pharao Hansen 2020 Corachol-Aztecan (lexibank pharaocoracholaztecan); Miller 1984; Wheeler 2014, Huichol "BELLY — huka/(huriepa Grimes) (Pharao2020); huká (Miller1984); hūkɑ́ (Wheeler)" https://github.com/lexibank/pharaocoracholaztecan; IPA: Wixárika practical orthography read as in the row (naka /naka/)
+    jiv: ["wake", "wakɨ"],  // Pellizzaro 2005 Shuar dictionary via lexibank northperulex "BELLY / belly — wake ('Belly') (Pellizzaro2005); also tantán" https://github.com/lexibank/northperulex; IPA: Shuar orthography e = /ɨ/ as in the row (tema /tɨma/)
+    cuk: ["sapana", "sapana"],  // Constenla Umaña 2005 Chibchan comparative lexicon (lexibank constenlachibchan), San Blas Kuna "STOMACH / stomach — SanBlasKuna sapana (Constenla2005)" https://github.com/lexibank/constenlachibchan; IPA: regular Kuna orthography, row style (asu /asu/); source glosses stomach (one word for belly/stomach)
+    nzm: ["mibungpui", "mibuŋpui"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (peirosst) mibuŋ=pui "BELLY / belly — mi◦bung◦pui ; mi◦gu (Marrison1967)" https://github.com/lexibank/marrisonnaga; IPA: row spelling rules (ng = /ŋ/)
+    dbq: ["lìɓi", "lìɓi"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "STOMACH / stomach — lìɓi (Kraft1981)" https://github.com/lexibank/kraftchadic; IPA: source transcription; row keeps low-tone grave and ɓ/ɗ in both fields (wìɗeŋ)
   }
 };

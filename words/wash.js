@@ -568,6 +568,14 @@ WORDS.wash = {
     ctu: "plain",
     cab: "plain",
     xsr: "kraw",
+    pmi: "plain",
+    twm: "kraw",
+    kjh: "yu",
+    gun: "plain",
+    mmd: "plain",
+    agx: "plain",
+    shp: "plain",
+    dbq: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1104,5 +1112,13 @@ WORDS.wash = {
     ctu: ["pok", "pok"],  // Aulie & Aulie (SIL), Diccionario ch'ol de Tumbalá, Chiapas, 3rd ed. (archive.org choldiccionarioed3) "poc vt lavar (manos, cara, trastos) La' i poc i c'Ab jini ch'iton. Que el joven se lave las manos. / lavar vt ... 2. poc (manos, cara, trastos)" https://archive.org/details/choldiccionarioed3; IPA: old orthography c → modern k (row uses k/kʼ); Chol orthography phonemic
     cab: ["achiba", "atʃiba"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "achiba (a-chi-ba), tr.v. | wash, tr.v. | lavar, v. (also achibagua 'wash, scrub')" https://archive.org/details/garudia; IPA: phonemic orthography; ch → tʃ; a- infinitive like row's ata, éiga
     xsr: ["ཀྲུད", "ʈʂu"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.208 "wash, to ཀྲུད། trū(t)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source tr = retroflex affricate as row's ཁྲག /ʈʂʰaʔ; optional final (t) omitted
+    pmi: ["thə35tse53", "tʰə˧˥tse˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Taoba Pumi "TaobaPumi 648_washhand 洗(手) thə³⁵tse⁵³ (649 洗(衣服) same form)" https://github.com/lexibank/suntb; IPA: Sun tones as row (35 ˧˥, 53 ˥˧); th→tʰ as row khɯ35→kʰɯ; Taoba is the row's list (water tɕɨ⁵³, fire mɐ³⁵, mother ma⁵⁵ match)
+    twm: ["khruʔ53", "kʰruʔ˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Tshona (Mama) "MamaTshona 648_washhand 洗(手) khruʔ⁵³; 649 洗(衣服) khruʔ⁵³" https://github.com/lexibank/suntb; IPA: tone 53 ˥˧; kh→kʰ as row khᴀ55ru53
+    kjh: ["чуурға", "tʃuːrˈɣa"],  // English Wiktionary чуурға (Khakas) via kaikki.org Khakas dump; Robbeets et al. 2021 triangulation (lexibank robbeetstriangulation) Khakas čuɣ 'wash (v.)' "чуурға (çuurğa) verb "wash"; From Proto-Turkic *yu- (“to wash”); IPA [tʃuːrʁɑ]" IPA: Wiktionary IPA [tʃuːrʁɑ], written in the row's style: ғ = ɣ and final stress on the -рға infinitive as row учуғарға utʃuɣarˈɣa
+    gun: ["joi", "ʒoˈi"],  // TuLeD (lexibank tuled), Mbyá: Dietrich 1994; Dooley 1998 "Mbya WASH joi" https://github.com/lexibank/tuled; IPA: j = ʒ as row jagua /ʒaɡuˈa; final stress as row
+    mmd: ["zaʔ7", "zaʔ˥˥"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan "Maonan 9-360 wash zaʔ.7" https://ids.clld.org/; IPA: short checked tone 7 = ˥˥ as row ɕut7 / ɕut˥˥
+    agx: ["ъӏуччанас", "ʔˤutʃːanas"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul "Aghul 9-360 wash ъІуччанас (ʔˤuč̄anas)" https://ids.clld.org/; IPA: IDS transliteration, č̄ = geminate tʃː
+    shp: ["chokiti", "tʃokiti"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 9-360 wash čoki-ti; pac̷a-ti" https://ids.clld.org/; IPA: č written ch as row yochi /jotʃi; -ti form as row piti
+    dbq: ["cə̀kəp", "tʃə̀kəp"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "Daba wash cə̀kəp" https://github.com/lexibank/kraftchadic; IPA: c = tʃ as row hìlèci /hìlètʃi; tones kept as row
   }
 };

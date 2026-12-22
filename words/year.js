@@ -749,8 +749,15 @@ WORDS.year = {
     mdr: "taqun",
     dtp_kzj: "taqun",
     enq: "plain",
+    pmi: "plain",
+    twm: "sning",
+    dta: "plain",
+    mmd: "plain",
+    ddo: "plain",
+    shp: "plain",
   },
   family2: {
+    dta: "yil",
     ar_qur: "am",
     ar: "am",
   },
@@ -1476,5 +1483,11 @@ WORDS.year = {
     mdr: ["taung", "tauŋ"],  // English Wiktionary, Mandar entry taung (ref. Sagitta, p. 24) "taung /tauŋ/: year" https://en.wiktionary.org/wiki/taung; IPA: Stated IPA
     dtp_kzj: ["toun", "toun"],  // SIL Webonary Kadazan dictionary "toun year tahun; tikid toun annual, yearly" https://www.webonary.org/kadazan/; IPA: Regular orthography (row: loun /loun)
     enq: ["ee kana", "eː kana"],  // SIL Webonary Enga dictionary "ee kana n year | lit. garden moon" https://www.webonary.org/enga/; IPA: Row rule: doubled vowel = long (dii /diː, yuu /juː)
+    pmi: ["ko35", "ko˧˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Taoba Pumi "TaobaPumi 63_year 年 ko³⁵" https://github.com/lexibank/suntb; IPA: Sun tone 35 = ˧˥ as row mɐ35/mɐ˧˥
+    twm: ["niŋ55", "niŋ˥˥"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Tshona (Mama) "MamaTshona 63_year 年 niŋ⁵⁵ (64 岁 also niŋ⁵⁵)" https://github.com/lexibank/suntb; IPA: tone 55 ˥˥
+    dta: ["o:n / ǯil", "oːn / dʒil"],  // Robbeets et al. 2021 triangulation dataset (lexibank robbeetstriangulation), Dagur "Dagur "year (n.)" two forms: o:n ; ǯil" https://github.com/lexibank/robbeetstriangulation; IPA: : = ː and ǯ = dʒ as row gaǯiri /ɡadʒiri; both forms listed by the source for the concept
+    mmd: ["mɛ1", "mɛ˦˨"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan "Maonan 14-730 year mɛ.1" https://ids.clld.org/; IPA: tone 1 ˦˨ as row lɛ1 / lɛ˦˨
+    ddo: ["лӏеӏб", "tɬeˤb"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Tsez (Sagada and Mokok) "Tsez 14-730 year лІеІб (ƛeˤb), both dialects" https://ids.clld.org/; IPA: ƛ written tɬ as row лӏуза /tɬuza; pharyngealization ˤ on the onset as row беӏже /bˤeʒe [verifier: IDS Tsez 'year' gives лІеІб (ƛeˤb) in both dialects. The row already writes this same form for leaf as лӏеӏб /tɬeˤb, with ˤ after the vowel. The IPA is changed ]
+    shp: ["baritia", "baɻitia"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 14-730 year βari-tia" https://ids.clld.org/; IPA: β written b as row pabíki /pabiki; r = ɻ as row kirika /kiɻika
   }
 };

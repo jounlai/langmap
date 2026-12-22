@@ -730,6 +730,7 @@ WORDS.computer = {
     rsk: "english",
     aiw: "english",
     bru: "plain",
+    crk: "plain",
   },
   family2: {
     sr: "english",
@@ -1437,5 +1438,6 @@ WORDS.computer = {
     rsk: ["компютер", "kɔmˈpjutɛr"],
     aiw: ["kompter", "kompter"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     bru: ["máiq saráq", "majʔ saːraʔ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "máiq saráq ໄມອ໌ ຊາຣະ majʔ saːraʔ NP typewriter, computer máy chữ, máy tinh" https://www.webonary.work/bru/?s=computer; IPA: the dictionary's own phonemic transcription
+    crk: ["ᒋᑳᐢᑌᐸᔨᐦᒋᑲᐣ", "tʃikaːsteːpajihtʃikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words, 2001), search 'computer' "cikâstêpaýihcikan- television, TV ... computer, computer screen CW Cree: Words, by Wolvengrey" https://itwewina.altlab.app/search?q=computer; IPA: Regular SRO→IPA mapping (â=aː, ê=eː, c=tʃ, y=j) as in the row; same word and spelling as the cr row's computer ᒋᑳᐢᑌᐸᔨᐦᒋᑲᐣ
   },
 };

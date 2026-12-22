@@ -721,6 +721,9 @@ WORDS.tobacco = {
     nxq: "plain",
     cab: "plain",
     ext: "tabaco",
+    ch: "plain",
+    bnn: "tabaco",
+    dru: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1417,5 +1420,8 @@ WORDS.tobacco = {
     nxq: ["ye", "ʑə˧"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | tobacco | ʑə³³" https://github.com/lexibank/suntb; IPA: Source IPA with mid tone 33 → ˧. Spelling derived (y = ʑ, e = ə as in eqmo ə˨˩mo˧; mid tone unmarked).
     cab: ["iyuri", "ijuɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 272 "tobacco, n. — iyuri (i-yu-ri), n. — tabaco, n." https://archive.org/details/garudia; IPA: y = j, r = ɾ as in the row. Read from the page image
     ext: ["tabacu", "taˈβaku"],  // es.wiktionary Extremeño 'tabacu' (sustantivo masculino: tabaco; ref. Carmona García 2017; pron-graf /taˈba.ku/) "tabacu, sustantivo: Tabaco. /taˈba.ku/" https://kaikki.org/eswiktionary/Extreme%C3%B1o/index.html; IPA: source IPA, syllable dot dropped (as for earlier cells from this source, e.g. miércolis) [verifier: The word is confirmed. The row writes intervocalic b as β throughout (caballu /kaˈβaʎu, nuvi /ˈnuβi, cabeça /kaˈβeθa, arroba /aˈroβa), so the IPA is changed to ]
+    ch: ["chupa", "ˈtʃupa"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter CH "chupa n. 1) type of plant: tobacco. Nicotiana tabacum. ... 2) tobacco, cigarette." https://natibunmarianas.org/ch/; IPA: ch→tʃ as in row (chukulåti /tʃukuˈlɑti); penultimate stress
+    bnn: ["tamaku", "tamaku"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "tamaku | 郡群布農語 | 菸；香菸；菸草" https://e-dictionary.ilrdf.org.tw/; IPA: letters read as written
+    dru: ["tamaku", "tamaku"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "tamaku | 霧台魯凱語 | 菸草 (also 香菸)" https://e-dictionary.ilrdf.org.tw/; IPA: letters read as written
   },
 };

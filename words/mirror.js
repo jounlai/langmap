@@ -870,6 +870,9 @@ WORDS.mirror = {
     ar_lb: "look",
     teo: "plain",
     mev: "plain",
+    dru: "plain",
+    bnn: "plain",
+    trv: "plain",
   },
   family2: {
     my: "glass",
@@ -1688,5 +1691,8 @@ WORDS.mirror = {
     ar_lb: ["مراية", "ˈmɾaːje"],  // M. Feghali, Le parler de Kfar ʿAbîda (Liban-Syrie), 1919 ""dans mrâyê « miroir », cf. cl. mirʾâ"" https://archive.org/details/leparlerdekfra00fegh; IPA: Feghali's transcription mrâyê; final -ê written -e as the row's feminine ending (ˈʔahwe) [verifier: Feghali confirms 'dans mrâyê « miroir », cf. cl. mirʾâ'. The row writes r as ɾ, so the IPA becomes ˈmɾaːje.]
     teo: ["aroyet", "arojet"],  // Kitching, A Handbook of the Ateso Language (1915) "mirror, aroyet" https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography, y = j
     mev: ["gààzù", "ɡàːzù"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.71 "gààzù n miroir" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: same-tone double vowel as length; g → ɡ as row foot gà̰ /ɡã˩
+    dru: ["kaylungane", "kailuŋanə"],  // 原住民族語言線上詞典 (霧台魯凱語) "kaylungane=鏡子"; IPA: row rule ng→ŋ, e→ə, ay→ai
+    bnn: ["cidanuman", "tsidanuman"],  // 原住民族語言線上詞典 (郡群布農語) "cidanuman=鏡子 (also ispacidadanum, cidanumanan)"; IPA: row rule c→ts
+    trv: ["lihaw", "lihaw"],  // 原住民族語言線上詞典 (太魯閣語) "lihaw=鏡子"; IPA: row orthography rule
   },
 };

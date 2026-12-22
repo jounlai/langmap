@@ -729,6 +729,11 @@ WORDS.man = {
     ho: "plain",
     ctu: "plain",
     cab: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    dta: "plain",
+    ja_rys: "plain",
+    ja_mvi: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1433,5 +1438,10 @@ WORDS.man = {
     ho: ["tau", "tau"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "man: tau / tau: man" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row
     ctu: ["winik", "winik"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "winic s 1. hombre 2. empleado; (index) hombre m winic" https://archive.org/details/choldiccionarioed3; IPA: dictionary c = k; phonemic orthography as in the row
     cab: ["eyeri", "ejeɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "eyeri (e-ye-ri), n. — man, n. — hombre, n.; eyeri — male, n. — varón, n." https://archive.org/details/garudia; IPA: y = j, r = ɾ, as in the row (caméyu /kaˈmeju)
+    jiu: ["khɔ33phɔ33", "kʰɔ˧˧pʰɔ˧˧"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo | man (male person) | khɔ³³phɔ³³ (husband is khɔ⁴⁴phɔ³³)" https://github.com/lexibank/suntb; IPA: Source transcription; kh/ph → kʰ/pʰ as in the row's husband cell
+    pmi: ["pu̵35tshɛ35", "pʉ˧˥tsʰɛ˧˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | man (male person) | pu̵³⁵tshɛ³⁵ (also husband)" https://github.com/lexibank/suntb; IPA: Same transcription as the row's husband cell. Homonym lock man/husband
+    dta: ["er", "er"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "Dagur | man (n.) | er, ərgun kū" https://github.com/lexibank/robbeetstriangulation; IPA: Row's Robbeets transcription, read as IPA
+    ja_rys: ["びぎどぅん", "biɡiduɴ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | man (n.) | bigiduɴ (Hatoma: bigidumu)" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription (ɴ as in row あうさーん /ausaːɴ)
+    ja_mvi: ["びきどぅむ", "bikidum"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | man (n.) | bikidum" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; final syllabic m as in row むた /mta
   }
 };

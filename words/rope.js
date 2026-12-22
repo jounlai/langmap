@@ -619,6 +619,10 @@ WORDS.rope = {
     ctu: "plain",
     tsz: "plain",
     cab: "plain",
+    pmi: "plain",
+    twm: "thagpa",
+    kl: "plain",
+    gun: "plain",
   },
   family2: {
     tl: "calis",
@@ -1210,5 +1214,9 @@ WORDS.rope = {
     ctu: ["chʼajan", "tʃʼahan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "com'esan vt 1. acortar Yom laj com'esan jini ch'ajan. Debemos acortar el mecate. / Mi lac jich' lampara ti ch'ajan. Colgamos la lampara con mecate." https://archive.org/details/choldiccionarioed3; IPA: j = h, ch' = tʃʼ as in the row (head jol /hol). Headword ch'ajan is also glossed 'capulin cimarron (arbol que se usa para amarrar)'; the examples use it for mecate
     tsz: ["sïndari", "sɨndaɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL, 2nd e-ed. 2007), archive.org purepechadiccionario, p. 29 "lazo sïndari [sÄndari]" https://archive.org/details/purepechadiccionario; IPA: ï = ɨ, r = ɾ as in the row (water itsï /iˈtsɨ). Checked on the page image, not only the OCR
     cab: ["gurudu", "ɡuɾudu"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 253 (English–Garifuna–Spanish) "rope, n. — gurudu (gu-ru-du), n. — cuerda, n." https://archive.org/details/garudia; IPA: g = ɡ, r = ɾ as in the row. Read from the page image
+    pmi: ["bʐẽ35", "bʐẽ˧˥"],  // Sun 1991 via lexibank suntb (TaobaPumi) "TaobaPumi 422_rope 绳子: bʐẽ³⁵"; IPA: source transcription
+    twm: ["thek55pᴀ53", "tʰek˥˥pᴀ˥˧"],  // Sun 1991 via lexibank suntb (MamaTshona) "MamaTshona 422_rope 绳子: thek⁵⁵pᴀ⁵³"; IPA: source transcription
+    kl: ["allunaasaq", "aɬːunaːsaq"],  // Ordbogen Dansk-Grønlandsk (2003), Oqaasileriffik "reb sb ... et ene tyndere allunaasaq tykkere pituutaq"; IPA: regular orthography; ll = ɬː and aa = aː as in row (nillertoq /niɬːeχtoq/)
+    gun: ["xã", "ʃã"],  // Wiktionary Mbyá Guaraní entry xã; en.wiktionary 'rope' translations "xã noun | rope, string"; IPA: row rule x = ʃ
   }
 };

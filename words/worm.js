@@ -586,6 +586,10 @@ WORDS.worm = {
     dtp_kzj: "plain",
     csb: "plain",
     kxc: "plain",
+    tvl: "plain",
+    nrf: "wrmis",
+    vro: "plain",
+    gun: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1142,5 +1146,9 @@ WORDS.worm = {
     dtp_kzj: ["tonggohivang", "toŋɡohivaŋ"],  // SIL Webonary Kadazan dictionary, entry tonggohivang "tonggohivang worms cacing; (under gizom) Gumizom iho' tonggohivang. That worm is crawling. Cacing itu merayap." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=cacing; IPA: row rule ngg→ŋɡ, ng→ŋ (cf. row tusing /tusiŋ/)
     csb: ["robôk", "ˈrɔbɞk"],  // Polish Wiktionary (via kaikki.org plwiktionary, język kaszubski) entry robôk = robak; English Wiktionary robôk 'bug, worm' as second source "pl.wiktionary: robôk — robak, wymowa ˈɾɔbɘ̟k; en.wiktionary: robôk noun — bug, worm /ˈrɔ.bɞk/" https://pl.wiktionary.org/wiki/robôk; IPA: stated IPA (en.wiktionary /ˈrɔ.bɞk/, matching row's ô→ɞ convention)
     kxc: ["muutiya", "muːtija"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso, /y/ table and noun list "muutiya ‘worm’ ... muutiya (M) muutiyaɗɗaa" https://archive.org/details/357-konso; IPA: row rule: doubled vowel = length, y→j (cf. row aayyaa /aːjːaː/)
+    tvl: ["kelemutu", "kelemutu"],  // POLLEX-Online, set PN.KELE-MUTU, Tuvalu reflex (source Rby = Ranby 1980, A Nanumea Lexicon) "Tuvalu | Kelemutu | Earthworm | (Rby)" https://pollex.eva.mpg.de/entry/kele-mutu/; IPA: Regular Tuvaluan orthography, read letter for letter as in the row (vai /vai). The same source (Rby) is already used for the row's stand cell.
+    nrf: ["vèr", "vɛr"],  // English Wiktionary, Norman vèr (Jersey) + 'worm' translation table "vèr — (Jersey) worm; derived: vèr dé tèrre 'earthworm', vèr à souaie 'silkworm'" https://en.wiktionary.org/wiki/v%C3%A8r; IPA: Row rule è = ɛ with final r sounded (vèrt /vɛr/, tèrre /tɛr/)
+    vro: ["husś", "husʲː"],  // English Wiktionary (kaikki.org Võro dump), husś "husś /ˈ(h)usʲː/ — noun: 1. worm 2. snake. Possibly onomatopoeic. See Estonian uss." https://en.wiktionary.org/wiki/hus%C5%9B; IPA: IPA stated in the source, written like the row's snake cell husś /husʲː/. One word covers worm and snake (homonym lock with snake).
+    gun: ["evoʼi", "evoˈʔi"],  // English Wiktionary (kaikki.org Mbya Guarani dump), evo'i "evo'i — noun: worm; earthworm. Inherited from Proto-Tupi-Guarani *t͡seβoʔi ('worm')." https://en.wiktionary.org/wiki/evo%27i; IPA: Row rules: ʼ = ʔ with final stress, as in xiviʼi /ʃiviˈʔi/
   }
 };

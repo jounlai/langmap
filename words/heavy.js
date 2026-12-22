@@ -646,6 +646,10 @@ WORDS.heavy = {
     sda: "plain",
     akb: "bereqat",
     kaa: "agir",
+    ja_rys: "onpo",
+    ja_mvi: "plain",
+    pbb: "plain",
+    gum: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1267,5 +1271,9 @@ WORDS.heavy = {
     sda: ["magasa", "maɡasa"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""heavy: ma-gasa"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form
     akb: ["borat", "borat"],  // ABVD Angkola (language 863, source 8); Mandailing also borat ""heavy: borat" (also dokdok)" https://abvd.eva.mpg.de/austronesian/language.php?id=863; IPA: ABVD form
     kaa: ["awır", "awɯr"],  // Karakalpak Wikipedia, articles 'Awır atletika', 'Aviaciya' ""Awır atletika sport túrleriniń biri."; "hawadan awır ushıw apparatlarında" ('heavier-than-air flying machines')" https://kaa.wikipedia.org/wiki/Awır_atletika; IPA: Regular Karakalpak Latin orthography (ı=ɯ)
+    ja_rys: ["んぶさーん", "ɴbusaːɴ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | heavy | ɴbusaaɴ ; issaaɴ (Hatoma: ɴbooɴ)" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; aa = aː; adjective -saːɴ shape as in row っふさーん /ɸɸusaːɴ
+    ja_mvi: ["っゔかむ", "vvkam"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | heavy | vvkam" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; geminate vv spelled っゔ as in row あっゔぁ /avva
+    pbb: ["duh", "duh"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez "Paez | heavy | duh" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; as row (yuh /juh)
+    gum: ["kwatsig", "kwatsik"],  // Huber & Reed 1992 (lexibank hubercolumbian), Guambiano: heavy kwatsik "Guambiano | heavy | kwatsik" https://github.com/lexibank/hubercolumbian; IPA: Source transcription used as surface, as the row does for other Huber words (kalus, pur) [verifier: hubercolumbian, Guambiano: heavy = kwatsik, confirmed. The Misak row spells final /k/ as g in every case (nag /nak, tasig /tasik, kimtsig /kimtsik, misag, tabig]
   }
 };

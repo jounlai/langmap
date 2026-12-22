@@ -663,6 +663,8 @@ WORDS.say = {
     mam: "plain",
     ctu: "plain",
     njo: "plain",
+    rar: "plain",
+    bnn: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1304,5 +1306,7 @@ WORDS.say = {
     mam: ["chi", "tʃi"],  // Vocabulario del idioma maya Mam (ALMG 2003) "Chi. Decir. Ku kytzaja quk'ala chi nan ... Vengan con nosotros nos dijo doña Fabiana." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; ch = tʃ
     ctu: ["al", "al"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx al \hm 2 \cg vi \tl decir \oi Mi käl jiñi wolibä kña'tyañ. \to Digo lo que estoy pensando." https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography phonemic; root form like the row's other verbs. Note: homonym al 1 'pesado' (heavy)
     njo: ["ashi", "aʃi"],  // English Wiktionary, Chungli Ao entry ashi (via kaikki.org Chungli Ao extract) "ashi (verb) /a˧.si˧/ [a˧.ʃi˧] — to say" https://en.wiktionary.org/wiki/ashi; IPA: stated pronunciation [aʃi]; tones dropped as the row writes none; row writes sh as ʃ (shiti /ʃiti/)
+    rar: ["karanga", "kaɾaŋa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "karanga — Rarotonga(n) 1. Say, tell, remark, state. ... Kua karanga 'aia ki te 'akavā ... He told the policeman ..." https://rarotonga.cookislandsdictionary.com/search?keywords=say; IPA: row rules r→ɾ, ng→ŋ (row n99 ngaʻuru /ŋaʔuɾu)
+    bnn: ["tupa", "tupa"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "tupa | 郡群布農語 | 說" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
   }
 };

@@ -580,6 +580,9 @@ WORDS.grease = {
     hif: "carb",
     ctu: "plain",
     lzz: "plain",
+    gun: "plain",
+    rbb: "plain",
+    shp: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1134,5 +1137,8 @@ WORDS.grease = {
     hif: ["charbii", "tʃərbiː"],  // Fiji Hindi – English Dictionary "charbii n. fat [from Hindi]" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: ch = tʃ, a = ə, ii = long i
     ctu: ["lew", "lew"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx lew \cg s \tl manteca (Spanish→Ch'ol side: \lxi manteca \tli lew)" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography is phonemic (cf. yujkel /juhkel/)
     lzz: ["ალიმა", "alima"],  // English Wiktionary, Laz entry ალიმა (Latin spelling alima), via kaikki.org Laz extract "ალიმა • (alima) (Vitse–Arkabi, Khopa–Batumi, Chkhala) — grease, suet; lard" https://en.wiktionary.org/wiki/ალიმა; IPA: regular Georgian-script reading as the row uses (cf. ალი /ali/)
+    gun: ["kyra", "kɨˈɾa"],  // TuLeD (lexibank tuled), Mbyá: Dietrich 1994; Dooley 1998 Léxico "Mbya FAT (ORGANIC SUBSTANCE) kɨra (sources dietrich1994mbya; dooley1998lexico)" https://github.com/lexibank/tuled; IPA: Mbyá orthography y = ɨ (row yvy /ɨˈvɨ), r = ɾ; final stress as row kupe /kuˈpe (also from TuLeD)
+    rbb: ["pjoŋ", "pjoŋ"],  // Deepadung et al. 2015 Palaung survey (lexibank deepadungpalaung), Nan Sang (the row's list) "NanSang fat pjoŋ (Guang Ka, Mang Bang pjoŋ too)" https://github.com/lexibank/deepadungpalaung; IPA: IPA transcription from the dataset; no tones as row
+    shp: ["xeni", "ʂɨni"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 5-791 grease, fat ṣ̌ɨni" https://ids.clld.org/; IPA: ṣ̌ = ʂ written x (row xao /ʂao), ɨ written e (row xeati /ʂɨati)
   }
 };

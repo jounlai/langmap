@@ -623,6 +623,9 @@ WORDS.horn = {
     xmf: "plain",
     hif: "kerh",
     mam: "plain",
+    acn: "plain",
+    dta: "plain",
+    kjh: "bunur",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1223,5 +1226,8 @@ WORDS.horn = {
     xmf: ["ქა", "kʰa"],  // Kajaia, Megrelian-Georgian Dictionary "ქა (ქას; მრ. რიცხვ.: ქალ-ეფ-ი, ქალ-ემ-ს) რქა. / რქა (რქას) იხ. ქა." https://archive.org/details/kajaia; IPA: Georgian-script reading with aspiration marked, as in the row's ქობალი /kʰobali/
     hif: ["sing", "siŋɡ"],  // Fiji Hindi – English Dictionary "sing n. horn [from Hindi]" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key letters; n before g assimilates to ŋ
     mam: ["kach", "katʃ"],  // Vocabulario del idioma maya Mam (ALMG 2003) "Kach, uk'a. Cuerno, cacho. Tkach wakx qchuna. Nuestra cometa es cuerno de buey." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; the first form listed
+    acn: ["kʰʐau55", "kʰʐau˥˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Achang (Longchuan) "Achang, 176_horn 'horn' (角(牛角)): khʐau⁵⁵"; IPA: source transcription; this row writes aspiration as ʰ in the surface too (tɕʰo31, tsʰen55)
+    dta: ["ourə", "ourə"],  // Robbeets et al. 2021, Triangulation supports agricultural spread of the Transeurasian languages (lexibank/robbeetstriangulation), Dagur doculect — the row's stated source "Dagur, 38_hornn 'horn (n.)': ourə"; IPA: row coverage note: surface keeps the source spelling, IPA maps č→tʃ, macrons→ː; nothing to convert here
+    kjh: ["мӱӱс", "myːs"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Khakas; also Savelyev & Robbeets Turkic list (lexibank/savelyevturkic), Khakas "Khakas, 38_hornn 'horn (n.)': müüs; savelyevturkic Khakas 104_hornn: müüs [m y y s]"; IPA: segments given by savelyevturkic (m y y s); Cyrillic ӱ = ü per standard Khakas orthography; monosyllable, no stress mark as in the row (ot, tas)
   }
 };

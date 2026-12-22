@@ -606,6 +606,12 @@ WORDS.fog = {
     jra: "plain",
     nij: "plain",
     kaa: "tuman",
+    crk: "plain",
+    cr: "plain",
+    oj: "plain",
+    kl: "plain",
+    sa_edu: "plain",
+    kjh: "tuman",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1177,5 +1183,11 @@ WORDS.fog = {
     jra: ["gơ̆thul", "ɡətʰul"],  // ABVD Jarai (language 744, source 279) ""fog: gơ̆thul" (same form given for 'cloud')" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Same word and IPA as the row's existing cloud cell; cloud/fog homonym
     nij: ["ambun", "ambun"],  // ABVD Dayak Ngaju (language 154) ""fog: ambun" (also ba ambun, hasep)" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form, read like the row's other ABVD cells
     kaa: ["tuman", "tuman"],  // Karakalpak Wikipedia, articles 'Niderlandiya', 'Daniya' ""Jıllıq jawın 650-750 mm. Tez-tez tuman túsedi." ('fog often falls')" https://kaa.wikipedia.org/wiki/Niderlandiya; IPA: Regular Karakalpak Latin orthography
+    crk: ["ᑲᐢᑲᐘᐣ", "kaskawan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Alberta Elders' Cree Dictionary) "kaskawan VII-2n — it is foggy, there is fog (CW); there is a fog (AECD)" https://itwewina.altlab.app/search?q=kaskawan; IPA: regular SRO→IPA rule the row uses (as in ᑕᐦᑳᐤ tahkâw /tahkaːw/); syllabics transliterated from SRO
+    cr: ["ᑲᐢᑲᐘᐣ", "kaskawan"],  // itwêwina Plains Cree dictionary (Wolvengrey 2001; AECD) "kaskawan VII-2n — it is foggy, there is fog" https://itwewina.altlab.app/search?q=kaskawan; IPA: same Plains Cree forms as the crk row (cr row mirrors it); SRO→IPA regular
+    oj: ["awan", "awan"],  // Ojibwe People's Dictionary, entry awan vii "awan vii — it is foggy, there is fog. Awan. Gaawiin waasa gidebaabisii. 'It's foggy. You can't see very far.'" https://ojibwe.lib.umn.edu/main-entry/awan-vii; IPA: regular double-vowel orthography → IPA as in the row (gimiwan /ɡimiwan/)
+    kl: ["pujoq", "pujoq"],  // Oqaasileriffik ordbog.gl: Greenlandic-English Dictionary (2018); Oqaatsit (1997); Ordbogi (1977) "pujoq taggit — smoke, fog, fumes (2018); pujoq t — tåge n, røg en (1977/1997)" https://ordbog.gl/; IPA: same word and IPA as the row's smoke cell (pujoq /pujoq/); homonym smoke/fog
+    sa_edu: ["नीहारः", "niːɦaːɾɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), nīhāra "nī-hāra m. (once n.) mist, fog, hoar-frost, heavy dew, RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=nIhAra&input=slp1&output=iast; IPA: same word and IPA as the sa row's fog cell; nominative with visarga as sa_edu writes nouns
+    kjh: ["тубан", "tuˈban"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Khakas "fog (n.) — Khakas tuban" https://github.com/lexibank/robbeetstriangulation; IPA: phonemic Khakas Cyrillic; final stress as the row (пулут /puˈlut/)
   }
 };

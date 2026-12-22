@@ -604,6 +604,9 @@ WORDS.bite = {
     nch: "plain",
     abs: "plain",
     tsz: "plain",
+    crk: "plain",
+    cr: "plain",
+    rar: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1165,5 +1168,8 @@ WORDS.bite = {
     nch: ["tekua", "ˈtekwa"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry tekua "tekua (verbo) Morder. /ˈtek.wa/" https://es.wiktionary.org/wiki/tekua; IPA: stated IPA
     abs: ["gigi", "ɡiɡi"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "gigi 1 gigi ... 2 gigit: makang palang-palang fang sampe -- lida makan perlahan-lahan jangan sampai menggigit lidah" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule g→ɡ
     tsz: ["katsárhini", "kaˈtsaɽini"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "katsarhini [katsaɽini] morder ... (Español–Purépecha) morder katsárhini" https://archive.org/details/purepechadiccionario; IPA: source bracket phonemic form; row rule rh→ɽ, accent→stress; -ni infinitive like row tʼireni
+    crk: ["ᒫᑿᒣᐤ", "maːkwameːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "mâkwamêw VTA-1 — mâkwam- s/he bites s.o., s/he chews on s.o., s/he seizes s.o. hard with teeth or by mouth (CW)" https://itwewina.altlab.app/search?q=bite; IPA: SRO: â=aː, ê=eː, kw=kw; syllabics mâ=ᒫ kwa=ᑿ mê=ᒣ w=ᐤ; same 3sg VTA shape as the row's kiss ᐅᒉᒣᐤ otʃeːmeːw
+    cr: ["ᒫᑿᒣᐤ", "maːkwameːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); cr row follows crk forms "mâkwamêw — s/he bites s.o. (CW)" https://itwewina.altlab.app/search?q=bite; IPA: SRO to IPA as in the row
+    rar: ["kakati", "kakati"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "kakati — Rarotonga(n) 1. Bite, nip. Kua kakati te puakāoa i te tamaiti. The dog bit the child" https://rarotonga.cookislandsdictionary.com/search?keywords=bite; IPA: regular orthography, letters read as written
   }
 };

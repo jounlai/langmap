@@ -712,6 +712,13 @@ WORDS.sand = {
     tll: "plain",
     ctu: "plain",
     njo: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    twm: "plain",
+    gum: "plain",
+    agr: "plain",
+    dta: "elesun",
+    gun: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1397,5 +1404,12 @@ WORDS.sand = {
     tll: ["lokongo", "lokoŋɡo"],  // Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais "lokongo, kongo, n, 4, sand, sandbank" https://archive.org/details/20240917_20240917_0156; IPA: ng → ŋɡ as row usanga /usanɡa, Ngirika /ŋɡirika
     ctu: ["jiʼ", "hiʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV 1978/1998), MDF source in modern orthography (github.com/ianvcaldas/chol-dictionary, source_updated/chol_to_sp.txt) "\lx ji' \cg s \tl arena" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography rule: j=h, '=ʔ (cf. jaʼ /haʔ/)
     njo: ["lisem", "lisem"],  // English Wiktionary, Chungli Ao entry lisem (via kaikki.org); etymology cites E. W. Clark "lisem (noun) — sand. From ali (“earth”). E. W. Clark has claimed that the second element is from Mongsen *tasem." https://en.wiktionary.org/wiki/lisem; IPA: row orthography rule (l-i-s-e-m all plain letters; cf. tenem /tenem/)
+    jiu: ["mɯ42ɕi33", "mɯ˦˨ɕi˧˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo 43_sand: mɯ⁴²ɕi³³" https://github.com/lexibank/suntb; IPA: Sun's IPA; 42→˦˨ as in the row's stone lo42 /lo˦˨
+    pmi: ["bi35pɐ55", "bi˧˥pɐ˥˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi 43_sand: bi³⁵pɐ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    twm: ["tɕe13mᴀ53", "tɕe˩˧mᴀ˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Mama Tshona "MamaTshona 43_sand: tɕe¹³mᴀ⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA
+    gum: ["pisrum", "piʂum"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Guambiano "Guambiano SAND: piɕum" https://github.com/lexibank/hubercolumbian; IPA: Huber ɕ = row sr /ʂ/
+    agr: ["kaamatak", "kaːmatak"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 126_sand: kaamatak (segments k aː m a t a k)" https://github.com/lexibank/northperulex; IPA: Dataset segments; double vowel = long as in row (jii /hiː)
+    dta: ["eler", "eler"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur SAND: eler" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention, same source
+    gun: ["itakuʼi", "itakuˈʔi"],  // TuLeD Tupian lexical database (lexibank/tuled), Mbyá, from Dietrich 1994 / Dooley 1998 Léxico Guarani dialeto Mbyá; also Gerardi Tupí (itakuʔi) "Mbya SAND: itakuʔi" https://github.com/lexibank/tuled; IPA: Source IPA; row writes ʔ as ʼ with final stress (tapiʼi /tapiˈʔi)
   }
 };

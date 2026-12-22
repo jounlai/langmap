@@ -669,6 +669,11 @@ WORDS.long = {
     ho: "plain",
     tsz: "plain",
     ctu: "plain",
+    jiu: "plain",
+    cng: "plain",
+    gun: "plain",
+    tar: "plain",
+    cag: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1312,5 +1317,10 @@ WORDS.long = {
     ho: ["lata", "lata"],  // Brett et al. 1962, A Dictionary of Police Motu "long: lata" https://archive.org/details/police-motu; IPA: regular orthography as row
     tsz: ["iosti", "josti"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "largo iosti / iosti largo" https://archive.org/details/purepechadiccionario; IPA: row rule initial i+vowel = j (iorhekua /joɽekʷa)
     ctu: ["jältäl", "hɨltɨl"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "jäłtäl 1. adv así de largo 2. adj largo — Che' to jältäl jini te' tsa' bä c seq'ue. Es bien largo el palo que tumbé." https://archive.org/details/choldiccionarioed3; IPA: dictionary notes: j = light h, ä = ɨ as row (chäy /tʃɨj)
+    jiu: ["la33ɕɯ55", "la˧˧ɕɯ˥˥"],  // Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui (lexibank suntb, Jinuo, concept 809 长) "809_long 长 — Jinuo la³³ɕɯ⁵⁵" https://github.com/lexibank/suntb; IPA: source phonetic transcription; tone digits → tone letters as the row (Sun 1991 is the row's source: fog mɹø33tɕhy33 matches)
+    cng: ["dʐi", "dʐi"],  // Sun Hongkai et al. 1991 (lexibank suntb, Mawo Qiang, concept 809 长); Peiros 2004 Nqiang ʒ̣i "809_long 长 — MawoQiang dʐi" https://github.com/lexibank/suntb; IPA: source phonetic transcription
+    gun: ["poku", "poˈku"],  // Dooley, Léxico Guarani Mbyá (lexibank TuLeD and gerarditupi) "LONG — poku (575915; dietrich1994mbya; dooley1998lexico); Cadogan 1992 gives puku" https://github.com/lexibank/tuled; IPA: source phonemic form; final stress as the row
+    tar: ["wiʼlí", "wiʔli"],  // Miller 1984 (lexibank utoaztecan); Wheeler 2014 (lexibank wheelerutoaztecan), Tarahumara "LONG / long — wiʔlí (Miller1984); wiʔli̱ (Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row writes glottal stop ʼ and IPA ʔ (baʼwí /baʔwi/)
+    cag: ["pitex", "pitex"],  // Seelwische 1980 (lexibank chacolanguages) "LONG / long — pitej (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: Seelwische j = /x/ as the row writes it (itôj → itɔx)
   }
 };

@@ -605,6 +605,12 @@ WORDS.seed = {
     ho: "plain",
     ctu: "plain",
     cab: "plain",
+    jiu: "plain",
+    gum: "plain",
+    pbb: "plain",
+    agr: "plain",
+    tar: "plain",
+    hch: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1177,5 +1183,11 @@ WORDS.seed = {
     ho: ["uhena", "uhena"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "seed: uhena, au huahua nadinadi / uhena: seed, pip" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row
     ctu: ["bäkʼ", "ɓɨkʼ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL, Vocabularios Indígenas 121, ed. 3), archive.org choldiccionarioed3 "bAc' s 1. semilla An i bAc'jini ch'ujm. La calabaza tiene semilla. 2. pupila; (index) semilla 1. a bAc', pac'" https://archive.org/details/choldiccionarioed3; IPA: dictionary A = ä = ɨ, c' = kʼ, b = ɓ, as in the row's other Aulie cells (horn xulub /ʃuluɓ)
     cab: ["ilaü", "ilaɨ"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 103 "ilaü (i-laü), n. — seed, n. — semilla, n. (the same headword is also given for grain and nut)" https://archive.org/details/garudia; IPA: ü = ɨ as in the row (hitaü /ˈhitaɨ). The page image shows ü; the OCR gives ú
+    jiu: ["a33tsi44", "a˧˧tsi˦˦"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo 220_seed: a³³tsi⁴⁴" https://github.com/lexibank/suntb; IPA: Sun's IPA with tone letters
+    gum: ["yell", "jeʎ"],  // Huber & Reed 1992 (lexibank/hubercolumbian; also lexibank/chaconcolumbian), Guambiano "Guambiano SEED: jelʲ" https://github.com/lexibank/hubercolumbian; IPA: Huber lʲ = row ll /ʎ/ (kaulli /kawʎi), j = row y
+    pbb: ["fiw", "ɸiw"],  // Huber & Reed 1992 (lexibank/hubercolumbian; also chaconcolumbian), Páez "Paez SEED: ɸiw" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; row writes ɸ as f (fxtũu /ɸʲtũː)
+    agr: ["ajake", "ahakɨ"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 131_seed: ahakɨ" https://github.com/lexibank/northperulex; IPA: Dataset IPA; row writes h as j and ɨ as e (ujúk /uhúk, úje /úhɨ)
+    tar: ["talí", "tali"],  // Miller 1984 Uto-Aztecan cognate sets (lexibank/utoaztecan); Wheeler 2014 (lexibank/wheelerutoaztecan) tɑli̱ | rɑkɑ̱ "Tarahumara SEED: talí (Miller1984)" https://github.com/lexibank/utoaztecan; IPA: Same source as row's neck kutá, sand saté, ash napisó; row IPA drops the accent
+    hch: ["hatsí", "haˈtsi"],  // Miller 1984 (lexibank/utoaztecan) hací; Pharao Hansen 2020 (lexibank/pharaocoracholaztecan) ha¢i; Wheeler 2014 hɑtˢí "Huichol SEED: hací (Miller1984); ha¢i (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: Three sources agree; c/¢ = ts; accent → ˈ as in row ash naxí /naˈri
   }
 };

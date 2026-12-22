@@ -439,6 +439,8 @@ WORDS.newspaper = {
     ho: "newssheet",
     cab: "plain",
     xsr: "plain",
+    rar: "newssheet",
+    ch: "coin",
   },
   family2: {
     ar: "leaf",
@@ -841,6 +843,8 @@ WORDS.newspaper = {
         ho: "loan",
         cab: "plain",
         xsr: "plain",
+        rar: "loan",
+        ch: "loan",
       },
       family2: {
         gu: "loan",
@@ -1231,6 +1235,8 @@ WORDS.newspaper = {
         ho: "newspaper",
         cab: "plain",
         xsr: "plain",
+        rar: "newspaper",
+        ch: "gazeta",
       },
       family2: {
         ar: "plain",
@@ -1635,5 +1641,7 @@ WORDS.newspaper = {
     ho: ["nius pepa", "nius pepa"],  // A Dictionary of Police Motu (SIL 1961) "nius pepa: newspaper" https://archive.org/details/police-motu; IPA: phonemic orthography, row rule
     cab: ["gasibu", "ɡasibu"],  // Ruben Reyes, Garüdia: Garifuna Trilingual Dictionary (Garifuna–English–Spanish) (archive.org garudia) "journal, n. gasibu (ga-si-bu), n. periódico, n.; Garifuna column gasibu (ga-si-bu), n. = newspaper, n. = diario, n." https://archive.org/details/garudia; IPA: Garifuna orthography phonemic; no accent written so no stress mark, as row
     xsr: ["ཚག་པར", "tsʰakpar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.192 "newspaper ཚག་པར། tshākpar" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription tsh = tsʰ; tone dropped
+    rar: ["nūtipēpa", "nuːtipeːpa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "nūtipēpa — Rarotonga(n) 1. (n.) Newspaper. ... [Eng. newspaper.]" https://rarotonga.cookislandsdictionary.com/search?keywords=newspaper; IPA: macron = long vowel as in row (mā /maː)
+    ch: ["gaseta", "ɡaˈseta"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter G "gaseta n. newspaper, journal, periodical, gazette, publication. ... From: Sp. gaceta." https://natibunmarianas.org/g/; IPA: regular orthography; penultimate stress as in row (paluma /paˈluma)
   }
 };

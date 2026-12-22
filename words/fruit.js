@@ -623,6 +623,11 @@ WORDS.fruit = {
     ctu: "plain",
     bsk: "mewag",
     cja: "buaq",
+    pwn: "plain",
+    dru: "plain",
+    bnn: "plain",
+    tay: "plain",
+    nrf: "fructus",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1213,5 +1218,10 @@ WORDS.fruit = {
     ctu: ["yäkʼbal", "jɨkʼɓal"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "yäc'bal s 1. fruta 2. obra / fruta f *wut, yäc'bal" https://archive.org/details/choldiccionarioed3; IPA: ä = ɨ, c' = kʼ; row writes b as ɓ (chab /tʃaɓ)
     bsk: ["miiwa", "miːwa"],  // Bechtholdt (R:bsk:Bechtholdt 'miiwa'), via en.wiktionary میوݳ (Burushaski); borrowed from Persian میوه mēwa "میوݳ tr. miiwa — [miːwa]; Noun: fruit" https://en.wiktionary.org/wiki/میوݳ; IPA: IPA stated
     cja: ["بوه", "bɔh"],  // en.wiktionary 'boh' (Western Cham), < Proto-Chamic *bɔh, PMP *buaq; ACD 'buaq' "boh — Pronunciation /bɔh/; Noun: fruit (part of plant); classifier" https://en.wiktionary.org/wiki/boh; IPA: IPA stated; Jawi spelling بوه as the row's egg cell (same word boh)
+    pwn: ["vangalj", "vaŋaʎ"],  // 原住民族語言線上詞典 (北排灣語) "vangalj=水果; vangalj=果實"; IPA: row orthography rule (lj→ʎ, ng→ŋ)
+    dru: ["madru", "maɖu"],  // 原住民族語言線上詞典 (霧台魯凱語) "madru=果實；果子"; IPA: row rule dr→ɖ
+    bnn: ["laas", "laas"],  // 原住民族語言線上詞典 (郡群布農語) "laas=（植物的）果實"; IPA: row orthography rule
+    tay: ["bway", "bwaj"],  // 原住民族語言線上詞典 (賽考利克泰雅語) "bway=水果 ; bway=果實"; IPA: row orthography rule
+    nrf: ["frit", "fri"],  // Wiktionary Norman entry frit (Jersey) "frit noun | fruit | Jersey masculine"; IPA: row's Jèrriais rule: final t silent (cf. cat /ka/)
   }
 };

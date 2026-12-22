@@ -711,6 +711,10 @@ WORDS.liver = {
     cja: "qacay",
     rad: "plain",
     xsr: "msin",
+    fax: "ficatum",
+    cag: "plain",
+    agx: "plain",
+    mbc: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1396,5 +1400,9 @@ WORDS.liver = {
     cja: ["هتاي", "hatai"],  // en.wiktionary 'hatai' (Western Cham), < Proto-Chamic *hatay, PMP *qaCay 'liver' "hatai — Cham Jawi spelling هتاي; Noun: liver" https://en.wiktionary.org/wiki/hatai; IPA: Jawi spelling given; IPA as the row's heart هتاي /hatai (same word, liver/heart lock)
     rad: ["tiê", "tie"],  // Tharp, James A. & Y-Bhăm Ƀuôn-yă 1980, A Rhade-English Dictionary (Pacific Linguistics C-58) p.119, via en.wiktionary 'tiê' "tiê — Noun: liver; classifier boh; syn. atiê" https://en.wiktionary.org/wiki/tiê; IPA: row rule iê = ie (miêô /mieo, hruê /hrue)
     xsr: ["མཆིན་པ", "tɕʰinba"],  // en.wiktionary མཆིན་པ (Sherpa), tr. chhīnpa, < Proto-Sino-Tibetan *m-sin "མཆིན་པ tr. chhīnpa — Noun: liver" https://en.wiktionary.org/wiki/མཆིན་པ; IPA: romanization chh = tɕʰ (row ཆུ /tɕʰu), ī = iː [verifier: Entry confirms 'liver' but has no IPA. The macron in the Wiktionary Sherpa romanization is not vowel length: the row turns kārma into /karma, and writes length ]
+    fax: ["fígadu", "ˈfiɡadu"],  // English Wiktionary fígadu (Fala), kaikki.org Fala dump "fígadu noun masculine "liver" /ˈfiɡadu/; from Late Latin fīcātum" https://en.wiktionary.org/wiki/fígadu; IPA: IPA stated in Wiktionary
+    cag: ["akɔxɬɔk", "akɔxɬɔk"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Nivaclé "Nivaclé 4-450 liver -akɔxɬɔk" https://ids.clld.org/; IPA: bound-stem hyphen dropped as row back ɔjiʔʃ (IDS -ɔyiʔš)
+    agx: ["лиъӏ", "liʔˤ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul "Aghul 4-450 liver лиъІ (liʔˤ)" https://ids.clld.org/; IPA: IDS transliteration
+    mbc: ["yere", "jere"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Macushi (the row's list) "Macushi 4-450 liver yere (u-yere my liver, a-yere your liver)" https://ids.clld.org/; IPA: y = j as row yeʔpɨ /jeʔpɨ
   }
 };

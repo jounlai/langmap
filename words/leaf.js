@@ -738,6 +738,10 @@ WORDS.leaf = {
     bsk: "plain",
     abs: "dahun",
     ctu: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    ja_mvi: "pa",
+    pbb: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1448,5 +1452,9 @@ WORDS.leaf = {
     bsk: ["tap", "tap"],  // Yoshioka Noboru 2012, A Reference Grammar of Eastern Burushaski (TUFS doctoral thesis), glossary "tap Y PL -ŋ leaf, petal, sepal || AA.#124 B.420 (1tap)" https://archive.org/details/a-reference-grammar-of-eastern-burushaski-by-yoshioka-noboru; IPA: source transcription is phonemic; plain letters
     abs: ["daong", "daoŋ"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia, p. 38 "daong daun: kalu potong pisang buang akang pung -- kalau menebang pisang buang daunnya" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule ng→ŋ (bulang /bulaŋ/)
     ctu: ["yopol", "jopol"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009) "yopol s hoja ... (Español–Ch'ol) hoja f 1. yopol 2. yopmal (Sab.)" https://archive.org/details/choldiccionarioed3; IPA: row rule y→j
+    jiu: ["a33pha33", "a˧˧pʰa˧˧"],  // Sun 1991 via lexibank suntb (Jinuo) "Jinuo | leaf | a³³pha³³" https://github.com/lexibank/suntb; IPA: Source transcription; tone letters and aspiration as in row
+    pmi: ["pa35", "pa˧˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | leaf | pa³⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone letters as in row
+    ja_mvi: ["葉", "paː"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | leaf (n.) | paa (Yaeyama Ishigaki, Hatoma: paa)" https://github.com/lexibank/robbeetstriangulation; IPA: aa = aː; written 葉 like the ja_rys row's leaf 葉 /paː
+    pbb: ["ets", "ets"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez: leaf ets "Paez | leaf | ets (Chacon: leaf ets)" https://github.com/lexibank/hubercolumbian; IPA: Row spells /ts/ as ç (çẽy /tsẽj); row's paper comment records the same word written eç [verifier: hubercolumbian, Paez: leaf = ets, confirmed. The claim that the row's paper comment spells it eç is wrong: words/paper.js has pbb ['ets','ets'] with the comment]
   }
 };

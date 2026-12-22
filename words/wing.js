@@ -668,6 +668,10 @@ WORDS.wing = {
     ctu: "plain",
     sce: "plain",
     hns: "paksa",
+    crk: "plain",
+    cr: "plain",
+    mh: "plain",
+    yai: "bal",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1306,5 +1310,9 @@ WORDS.wing = {
     ctu: ["wichʼ", "witʃʼ"],  // I T'an Dios (Chol NT), Revelation 4:8 and 12:14 "Tsa' aq'uenti jini x'ixic cha'q'uejl i wich' che' bajche' i wich' colem xiye' (the woman was given two wings like the wings of a great eagle); Rev 4:8 an wʌwʌq'uejl i wich' (six wings)" https://ebible.org/ctuBl/REV12.htm; IPA: row rule chʼ=tʃʼ (chʼichʼ /tʃʼitʃʼ)
     sce: ["siban", "siˈpɑn"],  // Hudani Kielien (Dongxiang NT, ebible.org/sce), Matthew 23:37, Revelation 4:8 and 12:14 "Rev 4:8 Jieran amitu ojiende niede zhighon siban wo (each of the four living creatures has six wings); Mt 23:37 siban doura (under its wings); Rev 12:14 inni ghua sibanni" https://ebible.org/sce/REV04.htm; IPA: row rule b=p, a=ɑ, final stress (bunzhu /punˈtʂu, antan /ɑnˈtʰɑn)
     hns: ["pakhna", "pəkʰnaː"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT), Matthew 23:37 "djaise ek moergie aapan battja ke aapan pakhna ke nietje bator lewe hai (as a hen gathers her chicks under her wings)" https://ebible.org/hnsNT/MAT23.htm; IPA: row rule short a=ə, final a=aː, kh=kʰ (karia /kəriaː, khun /kʰuːn)
+    crk: ["ᒥᑕᐦᑕᐦᑿᐣ", "mitahtahkwan"],  // itwêwina Plains Cree dictionary (ALTLab), entry mitahtahkwan; Wolvengrey, Cree: Words (2001); Maskwacîs Dictionary (1998) "mitahtahkwan — NDI-1 — '-tahtahkwan- wing' (CW); 'Wings of a bird.' (MD); RapidWords: Parts of a bird"; IPA: SRO is phonemic; row rule SRO → IPA (â/ê/î/ô → aː/eː/iː/oː, hk = hk); syllabics by standard mapping, dependent noun given with mi- like the row's mihtawakay, miskîsik
+    cr: ["ᒥᑕᐦᑕᐦᑿᐣ", "mitahtahkwan"],  // itwêwina Plains Cree dictionary, entry mitahtahkwan (Wolvengrey 2001; Maskwacîs Dictionary 1998) "mitahtahkwan — '-tahtahkwan- wing' (CW); 'Wings of a bird.' (MD)"; IPA: the cr row uses the same Plains forms (sunday ᐊᔭᒥᐦᐁᐏ ᑮᓯᑳᐤ, nose ᒥᐢᑭᐘᐣ); SRO phonemic
+    mh: ["pā", "pʲæj"],  // English Wiktionary, entry pā (Marshallese; Abo, Bender et al. Marshallese-English Dictionary) "pā — noun — arm; hand; wing; fin. IPA /pʲæj/, [pʲæ]"; IPA: phonemic IPA stated in the source; identical to the row's hand cell pā /pʲæj/ (same word: homonym lock hand/wing)
+    yai: ["bol", "bol"],  // English Wiktionary, entry бол (Yaghnobi), citing Andreev & Peshchereva, Yagnobskie teksty (1957) "бол (bol) — borrowed from Tajik бол — noun: 1. wing 2. feather; alt. form бал (Kashi)"; IPA: row writes Yaghnobi in the Latin transliteration with IPA = phonemic reading; monosyllables unstressed (sank, xur)
   }
 };

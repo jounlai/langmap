@@ -566,6 +566,10 @@ WORDS.full = {
     rgn: "plain",
     krc: "tolu",
     dtp_kzj: "penuq",
+    gun: "plain",
+    dta: "plain",
+    cag: "plain",
+    mbc: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1089,5 +1093,9 @@ WORDS.full = {
     rgn: ["pi", "pi"],  // English Wiktionary (via kaikki.org), Romagnol entry 'pi' (fem. pina) "Romagnol pi — adjective: full; pina — feminine singular of pi ('full')" https://en.wiktionary.org/wiki/pi; IPA: monosyllable read by the row's orthography rule (i = /i/)
     krc: ["толу", "toˈlu"],  // fr.wiktionary 'толу' (karatchaï-balkar) "толу (krc) # Plein." https://fr.wiktionary.org/wiki/%D1%82%D0%BE%D0%BB%D1%83; IPA: Regular Karachay-Balkar Cyrillic, final stress as in row (иги /iˈɡi)
     dtp_kzj: ["ponuʼ", "ponuʔ"],  // SIL Webonary Kadazan dictionary "ponu' Malay (to) fill; (to be) full penuh; modtigkoponu' (almost) full" https://www.webonary.org/kadazan/; IPA: Row rule: final ʼ = ʔ (tuvaʼ /tuvaʔ)
+    gun: ["tynyhẽ", "tɨnɨˈhẽ"],  // TuLeD (lexibank tuled), Mbyá: Dietrich 1994; Dooley 1998 "Mbya FULL tɨnɨhẽ" https://github.com/lexibank/tuled; IPA: ɨ written y in the row's orthography; final stress as row
+    dta: ["dure:n", "dureːn"],  // Robbeets et al. 2021 triangulation dataset (lexibank robbeetstriangulation), Dagur "Dagur "full" dure:n" https://github.com/lexibank/robbeetstriangulation; IPA: row keeps the source colon in the surface and writes ː in IPA (ke:li /keːli)
+    cag: ["tapoʔx", "tapoʔx"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Nivaclé "Nivaclé 13-210 full tapoʔx" https://ids.clld.org/; IPA: IDS phonemic form, as the row (ɔjiʔʃ, inɔʔt)
+    mbc: ["intapɨkɨrɨ", "intapɨkɨrɨ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Macushi (the row's list) "Macushi 13-210 full intapɨkɨrɨ" https://ids.clld.org/; IPA: IDS phonemic form as row tamɨʔnawɨrɨ
   }
 };

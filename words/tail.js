@@ -680,6 +680,10 @@ WORDS.tail = {
     abs: "ikur",
     ctu: "plain",
     tsz: "plain",
+    fit: "hanta",
+    rar: "siku",
+    gun: "plain",
+    xkz: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1339,5 +1343,9 @@ WORDS.tail = {
     abs: ["ekor", "ekor"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia, p. 42 "ekor ekor: anjing tu mati karna orang potong akang pung --" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
     ctu: ["ñej", "ɲeh"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá, Chiapas (ILV, 3rd electronic ed. 2009) "ñej s cola ... (Español–Ch'ol) cola f ñej (de aves y animales)" https://archive.org/details/choldiccionarioed3; IPA: row rule ñ→ɲ, j→h (row ñaʼ /ɲaʔ/, jaʼ /haʔ/)
     tsz: ["chʼéti", "ˈtʃʰeti"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "ch’éti cola ... (Español–Purépecha) cola ch’éti" https://archive.org/details/purepechadiccionario; IPA: row rule ch→tʃ, ʼ→aspiration ʰ, accent→stress (row kʼéri /ˈkʰeɾi/, chpíri /ˈtʃpʰiɾi/)
+    fit: ["häntä", "ˈhæntæ"],  // Swedish–Meänkieli dictionary (Giellatekno / Nettidigisanat), lookup svans "svans (N) (N) häntä — med nedhängande svans luikkuhäntänen" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=svans; IPA: Row orthography (ä=æ, initial stress)
+    rar: ["ʻiku", "ʔiku"],  // POLLEX-Online, set PN.SIKU.B, Rarotongan reflex (source Sve = Savage 1962, Dictionary of the Maori Language of Rarotonga) "Rarotongan | ʔIku | Tail of animal, fish, bird [Problematic] | (Sve)" https://pollex.eva.mpg.de/entry/siku.b/; IPA: Row writes the glottal stop as ʻ → ʔ (noʻo /noʔo/). POLLEX's 'Problematic' flag is about the reconstruction, not the Rarotongan word.
+    gun: ["tuguai", "tuɡuˈai"],  // English Wiktionary, Mbya Guarani uguai (non-possessed form tuguai) "uguai — noun: tail" https://en.wiktionary.org/wiki/uguai; IPA: Row rules: g = ɡ with final stress (jagua /ʒaɡuˈa/) [verifier: Confirmed: uguai 'tail', with '(non-possessed form tuguai)'. The row cites possessable nouns in their non-possessed t-form (blood tuguy, tooth taĩ), so this bec]
+    xkz: ["mipang", "mipaŋ"],  // English Wiktionary (kaikki.org Kurtöp dump), མི་པང (romanization mipang) "མི་པང (mipang) [mì.pɐŋ] — noun: tail. Partly from Proto-Sino-Tibetan *lməj; cognate Tibetan རྨེད (rmed)." https://en.wiktionary.org/wiki/%E0%BD%98%E0%BD%B2%E0%BC%8B%E0%BD%94%E0%BD%84; IPA: Source IPA in the row's style: Latin romanization as surface, low tone dropped, ɐ written a (as joma /ɟʑoma/ from [ɟ͡ʑò.mɐ])
   }
 };

@@ -706,6 +706,9 @@ WORDS.root = {
     luo: "plain",
     nus: "plain",
     hif: "plain",
+    alt: "tamir",
+    dta: "plain",
+    rbb: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1382,5 +1385,8 @@ WORDS.root = {
     luo: ["tiend yien", "tiend jien"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "root (n) tiend yien." https://archive.org/details/eng-dho; IPA: Row orthography rule (y = j)
     nus: ["mieth", "miet̪"],  // Kiggen 1948, Nuer-English Dictionary, p. 201, via the Global Lexicostatistical Database, West Nilotic group "root — Nuer : mie-t̪ — Kiggen 1948: 201. Plural: mit̪. Polysemy: 'roots of plant / feelers of fish'." https://starling.rinet.ru/cgi-bin/response.cgi?root=new100&morpho=0&basename=new100\esu\wnl&limit=-1; IPA: GLD transcription; the dental t̪ is spelt th in Nuer orthography
     hif: ["jarr", "dʒəɽ"],  // Fiji Hindi – English Dictionary "jarr ... root (headword list jao / jaraa / jarao / jarr matches glosses go / burnt / burn / root)" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: a 'as in ago' = ə, rr = retroflex flap ɽ, j = dʒ
+    alt: ["тамыр", "taˈmɯr"],  // en.wiktionary Southern Altai тамыр (via kaikki); Robbeets et al. 2021 (lexibank robbeetstriangulation) has the synonym tazïl "тамыр (tamïr) noun — root. From Proto-Turkic *tamur" https://en.wiktionary.org/wiki/%D1%82%D0%B0%D0%BC%D1%8B%D1%80; IPA: regular Cyrillic → IPA with final stress as the row (јаҥмыр /dʲaŋˈmɯr/)
+    dta: ["undəsa", "undəsa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "root (n.) — Dagur undəsa ; hoǯore" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription, row style
+    rbb: ["rəhhɔj", "rəhhɔj"],  // Deepadung et al. 2015 (lexibank deepadungpalaung), Nan Sang "ROOT / root — NanSang rəhhɔj (Deepadung2015)" https://github.com/lexibank/deepadungpalaung; IPA: source transcription (cf. row tree taŋhɔj)
   }
 };

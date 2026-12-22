@@ -650,6 +650,7 @@ WORDS.dry = {
     tsz: "plain",
     ctu: "plain",
     bsk: "plain",
+    pbb: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1269,5 +1270,6 @@ WORDS.dry = {
     tsz: ["kʼarhiri", "kʰaɽiɾi"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "seco k'arhiri [k'aliri]; secarse k'arhmitani" https://archive.org/details/purepechadiccionario; IPA: row rules kʼ = kʰ (kʼeri /kʰeɾi), rh = ɽ, r = ɾ
     ctu: ["tikin", "tikin"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "tiquin adj seco (camino, madera, café, arroyo) / seco adj 2. tiquin" https://archive.org/details/choldiccionarioed3; IPA: Aulie qu = k; respelled as row
     bsk: ["yuuỵum", "juːɻum"],  // Bechtholdt, via en.wiktionary یوݷم (Burushaski), tr. yuuẏum "یوݷم tr. yuuẏum — Pronunciation [juːɻum]; Adjective: dry" https://en.wiktionary.org/wiki/یوݷم; IPA: IPA stated; Latin romanization given (row Latin; Bechtholdt ẏ = Berger ỵ) [verifier: Entry confirms 'dry' with IPA [juːɻum]. The row uses Berger's ỵ for the retroflex approximant (doỵ /dɔɻ, -uỵ /oɻ), so Bechtholdt's ẏ is respelled ỵ.]
+    pbb: ["uhdx", "uhdʲ"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez "Paez | dry | uhdʲ" https://github.com/lexibank/hubercolumbian; IPA: Row spells dʲ as dx (tudx /tudʲ drink)
   }
 };

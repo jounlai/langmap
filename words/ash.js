@@ -685,6 +685,14 @@ WORDS.ash = {
     jra: "plain",
     enq: "plain",
     nch: "plain",
+    jiu: "plain",
+    pmi: "plain",
+    twm: "plain",
+    gum: "plain",
+    pbb: "plain",
+    agr: "plain",
+    cuk: "plain",
+    dta: "hunesu",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1345,5 +1353,13 @@ WORDS.ash = {
     jra: ["hơ̆bao", "həbaːw"],  // ABVD Jarai (language 744, source 279): ashes hơ̆bao ""ashes: hơ̆bao"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Row's reading of Jarai orthography (ơ̆=ə as in gơ̆thul /ɡətʰul/, final o=w as in djai /ɟaj/ pattern) [verifier: ABVD Jarai 146_ashes is hơ̆bao, so the word is confirmed. The row writes plain 'ao' as aːw (pơtao /pətaːw/, plao /plaːw/) and 'ăo' as aw (trăo /tɾaw/), so the I]
     enq: ["kenai", "kenai"],  // SIL Webonary Enga dictionary, entry kenai "kenai kenai n ash" https://cloud-api.webonary.org/v1/search/entry/enga?text=ash; IPA: row rule (surface = IPA)
     nch: ["koajnextli", "koahˈneʃtɬi"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry koajnextli "koajnextli (sust.) Ceniza. /ko.ahˈneʃ.t͡ɬi/" https://es.wiktionary.org/wiki/koajnextli; IPA: stated IPA (plain nextli 'ceniza' also listed but flagged cita requerida, so the unflagged entry is used)
+    jiu: ["a33mɐ33", "a˧˧mɐ˧˧"],  // Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui (via lexibank/suntb), Jinuo "Jinuo 472_ashes: a³³mɐ³³" https://github.com/lexibank/suntb; IPA: Sun's IPA; tone numbers to Chao letters as in the row (33→˧˧)
+    pmi: ["lyɛ53", "lyɛ˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) — the row's variety (row ice bu35bõ35 = Sun Taoba bu³⁵bõ³⁵) "TaobaPumi 472_ashes: lyɛ⁵³" https://github.com/lexibank/suntb; IPA: Sun's IPA; 53→˥˧
+    twm: ["plᴀ13", "plᴀ˩˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Tshona (Mama) Monpa — the row's variety (row ice chen53, seed tɕu13, cat ʑin13po53 all = Sun MamaTshona) "MamaTshona 472_ashes: plᴀ¹³" https://github.com/lexibank/suntb; IPA: Sun's IPA; 13→˩˧ as in the row
+    gum: ["usrø", "uʂə"],  // Huber & Reed 1992, Vocabulario comparativo: palabras selectas de lenguas indígenas de Colombia (lexibank/hubercolumbian), Guambiano "Guambiano ASH: uɕi̵" https://github.com/lexibank/hubercolumbian; IPA: Huber ɕ = row's sr /ʂ/ (stone ɕuk = row srug /ʂuk), Huber ɨ = row's ø /ə/ (sun pɨtɕ = row pørr /pəʈʂ)
+    pbb: ["khuuç", "kʰuːts"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Páez "Paez ASH: khuuts" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA; row writes /ts/ as ç (ĩç /ĩts), long vowel as double (kiwe, ũus /ũːs), kh = kʰ
+    agr: ["yuku", "juku"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 4_ashes: juku; comment under 'dust' jukuukuntu: "yuku 'ash' kuntu ..."" https://github.com/lexibank/northperulex; IPA: Dataset IPA j=/j/ (water jumi = row yumi /jumi); spelling yuku given in the source comment
+    cuk: ["buru", "puɾu"],  // Constenla 2005 (lexibank/constenlachibchan), San Blas Kuna "SanBlasKuna ASH: puɾu" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA; row writes /p/ as b (burwa /puɾwa)
+    dta: ["unsə", "unsə"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur ASH: unsə" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention, same source
   }
 };

@@ -641,6 +641,8 @@ WORDS.river = {
     njo: "plain",
     ami: "plain",
     tab: "plain",
+    fit: "plain",
+    cho: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1251,5 +1253,7 @@ WORDS.river = {
     njo: ["ayong", "ajuŋ"],  // English Wiktionary, Chungli Ao entry ayong (noun) (via kaikki.org) "ayong (noun) /a˩.juŋ˧/ — river, stream. From Proto-Central Naga *a-juŋ." https://en.wiktionary.org/wiki/ayong; IPA: stated phonemic IPA, tones dropped like the row
     ami: ["tarawadaw", "tarawaðaw"],  // English Wiktionary, Amis entry tarawadaw (via kaikki.org) "tarawadaw (noun) — river" https://en.wiktionary.org/wiki/tarawadaw; IPA: row rule: d=ð (folad /folað/), others plain
     tab: ["нир", "nir"],  // Russian Wiktionary, Tabasaran entry нир (via kaikki.org ruwiktionary Табасаранский extract) "нир (сущ., табасаранский) — река; категория IPA: regular Cyrillic reading as the row uses (cf. ниц͡ц /nitsː/, тум /tum/)
+    fit: ["väylä", "ˈʋæylæ"],  // Swedish–Meänkieli dictionary (Giellatekno / Nettidigisanat), lookup älv "älv (N) (N) eno Je,Kie, (N) enu Je, (N) väyla Je, (N) väylä Je,Kie,To … De här älvarna kommer från stora sjöar. Tulhan nämät väylat isusta järvistä." https://sanat.gtdict-02.uit.no/swe/fit/?lookup=%C3%A4lv; IPA: Row's regular Finnic spelling (ä=æ, v=ʋ as in vesi /ˈʋesi/, initial stress). I chose väylä because it is the form marked for all three dialect areas and the word for a large river (älv). The smaller å is given as joki.
+    cho: ["bok", "bok"],  // Byington, A Dictionary of the Choctaw Language (1915), archive.org choctawlanguag00byinrich + en.wiktionary Choctaw bok "bok, n., a brook; a creek; a natural stream of water less than a river; a river, as Bok Humma, Red river; Mississippi Bok, Mississippi river. (Wiktionary: bok — creek, stream; river)" https://archive.org/details/choctawlanguag00byinrich; IPA: Row orthography, read letter for letter
   }
 };

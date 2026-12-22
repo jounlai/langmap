@@ -1014,6 +1014,7 @@ WORDS.twenty = {
     kpe: "tens",
     fia: "plain",
     ho: "tens",
+    twm: "plain",
   },
   family2: {
     ho: "fused",
@@ -1970,5 +1971,6 @@ WORDS.twenty = {
     kpe: ["buu feerɛ", "buː feːrɛ"],  // Chan, Numeral Systems — Kpelle-Liberia page (Dunne Sannah via Donald Slager, UBS 2008) "20. buu feerɛ" https://lingweb.eva.mpg.de/channumerals/Kpelle-Liberia.htm; IPA: Row rule doubled vowel = long (two = feerɛ /feːrɛ)
     fia: ["áróo", "áróː"],  // Chan, Numeral Systems — Nobiin page (Roland Werner 1994; Hans-Christian Knöppler 2010: a˥roː˥) "20. áróo" https://lingweb.eva.mpg.de/channumerals/Nobiin.htm; IPA: Source; doubled vowel = long as in row (wèèr /wèːr)
     ho: ["rua ahui / tuenti", "rua ahui / tuenti"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "twenty: rua ahui (Cent.), tuenti / rua ahui: twenty (Cent.) / tuenti: twenty" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row. rua ahui = 'two tens' (rua two; forty hari-ahui, fifty imahui in the same dictionary); tuenti is the English loan
+    twm: ["khᴀ55li53", "kʰᴀ˥˥li˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Tshona (Mama) "MamaTshona 930_twenty 二十 khᴀ⁵⁵li⁵³" https://github.com/lexibank/suntb; IPA: tones 55 ˥˥, 53 ˥˧; kh→kʰ
   },
 };

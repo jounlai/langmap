@@ -670,6 +670,7 @@ WORDS.sit = {
     xmf: "plain",
     cbk: "sed",
     njo: "plain",
+    sa_edu: "upavis",
   },
   family2: {
     acw: "qaad",
@@ -1311,5 +1312,6 @@ WORDS.sit = {
     xmf: ["დოხუნა", "doxuna"],  // Kajaia, Megrelian-Georgian Dictionary "დოხუნა (დოხუნას) სახელი დაახუნუანს, დოხოდუ(ნ) ზმნათა -- დაჯდომა." https://archive.org/details/kajaia; IPA: Script reading; ხ = x as in the row's დაჩხირი /datʃxiri/
     cbk: ["senta", "senˈta"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "senta /sentAh/ v (Sp) To sit down. Var of sinta. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: The dictionary's phonemic form /sentAh/ (capital = stress); stress written like the row's koˈme
     njo: ["amen", "amən"],  // en.wiktionary 'amen' (Chungli Ao), via kaikki.org "amen — verb: to sit. IPA /a˥.mɯn˩/ (homograph amen 'to be ripe' /a˧.mɯn˧/)" https://en.wiktionary.org/wiki/amen; IPA: Stated by the source. Tones are dropped, and ɯ is written ə following the row's verifier rule (ü/e → ə, e.g. asü /asə/, tejang /tətʃaŋ/).
+    sa_edu: ["उपविशति", "upɐʋiɕɐti"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne digital edition), p. 207 "upa- √viś P. -viśati, to go or come near, approach, RV. viii, 96, 6; to sit down, take a seat (as men), lie down (as animals), AitBr.; ŚBr.; MBh.; Śak.; Hit. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=upaviS&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari→IPA in the row's style (3sg present like खादति kʰaːdɐti; व = ʋ as in the row's वृक्षः /ʋr̩kʂɐh/). This is the everyday spoken-Sanskrit verb for 'sit down'. The sa row's सीदति is the Vedic one.
   }
 };

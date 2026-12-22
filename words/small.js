@@ -688,6 +688,11 @@ WORDS.small = {
     gym: "plain",
     ctu: "plain",
     naq: "plain",
+    tay: "plain",
+    trv: "plain",
+    gun: "plain",
+    nrf: "pittus",
+    cho: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1348,5 +1353,10 @@ WORDS.small = {
     gym: ["kiakia", "kiakia"],  // Kukwe kuin ngöbökwe (Ngäbere NT), Matthew 13:32 and 10:29 "mostasa nurai ye abko bäri kiakia (the mustard seed is the smallest); Mt 10:29 nukwä kiakia (small birds)" https://ebible.org/gymNT/MAT13.htm; IPA: plain letters read by the row's orthography
     ctu: ["bikʼit", "ɓikʼit"],  // I T'an Dios (Chol NT), Matthew 13:32 (written biq'uit in this edition's older spelling) "Ma'anic yambʌ pac' ñumen biq'uit bʌ bajche' jini (no other seed is smaller than it)" https://ebible.org/ctuBl/MAT13.htm; IPA: respelled in the row's alphabet (q'u→kʼ); row rule b=ɓ
     naq: ["ǂkhari", "ǂkʰari"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 32 'small' "|wrd032={{l|naq|ǂkhari}} (no. 32 = small)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: appendix orthography notes; row style ǂkh=ǂkʰ (ǂkhōb /ǂkʰoːb)
+    tay: ["cikuy", "tsikuj"],  // 原住民族語言線上詞典 (賽考利克泰雅語) "cikuy=小 (also tekuy, kcikuy)"; IPA: row rule c→ts, y→j
+    trv: ["bilaq", "bilaq"],  // 原住民族語言線上詞典 (太魯閣語) "bilaq=小 ; tgbilaq=小"; IPA: row orthography rule
+    gun: ["kyrĩ", "kɨɾĩ"],  // Wiktionary Mbyá Guaraní entry kyrĩ "kyrĩ adj | small, little"; IPA: row orthography rule (y = ɨ, r = ɾ)
+    nrf: ["p'tit", "pti"],  // Wiktionary Norman entry p'tit (Guernsey, Jersey); en.wiktionary 'small' translations "p'tit adj | small | Guernsey Jersey"; IPA: row rule, final t silent
+    cho: ["chipo̱ta", "tʃipõta"],  // Wiktionary Choctaw entry chipo̱ta "chipo̱ta adj | small"; IPA: row rule ch = tʃ, underlined vowel = nasal (cf. mo̱ma /mõma/)
   }
 };

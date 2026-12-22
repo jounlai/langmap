@@ -691,6 +691,13 @@ WORDS.see = {
     hif: "drksati",
     cbk: "plain",
     njo: "plain",
+    fit: "nake",
+    cho: "plain",
+    nrf: "weyd",
+    frr: "sekw",
+    lld: "weyd",
+    chk: "plain",
+    gun: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1361,5 +1368,12 @@ WORDS.see = {
     hif: ["dekho", "dekʰo"],  // Fiji Hindi – English Dictionary (archive.org; refs Siegel) "dekho v, see, dekhao - show, dekh bhaal - look after, care for" https://archive.org/details/fiji-hindi-english-dictionary; IPA: The dictionary's pronunciation key (kh aspirated); -o form like the row's khao / pio
     cbk: ["mira", "miˈɾa"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "mira /mirAh/ v (Sp) To look; to see. ... Ya mira ele komigo. 'He saw me.' CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /mirAh/; r = ɾ as in the row's doɾˈmi
     njo: ["aji / angu", "atʃi / aŋu"],  // en.wiktionary 'aji' and 'angu' (Chungli Ao), via kaikki.org "aji — verb: to see, look, behold, IPA /a˧.tʃi˧/; angu — verb: 1. to see 2. to find, get, IPA /a˥.ŋu˩/" https://en.wiktionary.org/wiki/angu; IPA: Both forms are stated by the source; tones are dropped. Without tones, aji /atʃi/ is identical to the row's eat achi /atʃi/ (the tones are not given here). If the verifier wants a single word, keep angu.
+    fit: ["nähhä", "ˈnæhːæ"],  // Meänkieli–Swedish dictionary (Giellatekno / Nettidigisanat), lookup nähä "nähhä Je,Kie,To (V) (V) se — Kyllä me näemä. Vi får nog se. Saama nähhä. Vi får se." https://sanat.gtdict-02.uit.no/fit/swe/?lookup=n%C3%A4h%C3%A4; IPA: Row orthography: a doubled consonant is long (kläppi /ˈklæpːi/). nähhä is the form marked for all three dialect areas; nähä is marked Kie,To only.
+    cho: ["pisa", "pisa"],  // Byington, A Dictionary of the Choctaw Language (1915) + en.wiktionary Choctaw pisa "pisa, v. t., v. a. i., to see; to find … (Wiktionary: pisa, inherited from Proto-Muskogean *pi¢a 'to see')" https://archive.org/details/choctawlanguag00byinrich; IPA: Row orthography, read letter for letter
+    nrf: ["vaie", "vɛ"],  // English Wiktionary, Norman vaie (Jersey) "vaie — (Jersey) to see. Alternative forms: veî (France), veir (Guernsey)" https://en.wiktionary.org/wiki/vaie; IPA: Row's Jèrriais rule aie = ɛ (souaie /swɛ/, rouai /rwɛ/)
+    frr: ["siinj", "siːnʲ"],  // English Wiktionary (kaikki.org North Frisian dump), siinj tagged Mooring "siinj (Mooring) to see; IPA [siːnʲ]; from Old Frisian siā, from Proto-West Germanic *sehwan" https://en.wiktionary.org/wiki/siinj; IPA: IPA stated in the entry for Mooring, the row's variety (palatal written like iilj /iːlʲ/). The same spelling also means 'to sow' (a separate entry).
+    lld: ["udëi", "uˈdəi"],  // English Wiktionary, Ladin udëi (Gherdëina) "udëi — (Gherdëina) to see. From Latin vidēre … (gerund udan)" https://en.wiktionary.org/wiki/ud%C3%ABi; IPA: Row rules (Gherdëina-based row: maië /maˈjə/, pët /pət/, freit /frejt/): ë = ə, final i in a diphthong = j, stress on the infinitive ending. The source gives no IPA, so the verifier should check this. [verifier: Word confirmed: '(Gherdëina) to see'. The row writes ëi as əi, not əj (trëi /ˈtrəi/, nëif /nəif/, stëila /ˈʃtəila/), so the IPA changes from uˈdəj to uˈdəi.]
+    chk: ["kuna", "kuna"],  // English Wiktionary (kaikki.org Chuukese dump), kuna "Chuukese — kuna: verb: to see" https://en.wiktionary.org/wiki/kuna; IPA: Chuukese spelling read the way the row reads it (plain u = u; no ú/ó diacritics). This is the same kaikki source as the row's come feito and stand uta cells.
+    gun: ["exa", "eˈʃa"],  // English Wiktionary (kaikki.org Mbya Guarani dump), exa "exa — verb: to see. Cognate with Paraguayan Guarani hecha." https://en.wiktionary.org/wiki/exa; IPA: Row rules: x = ʃ (xy /ʃɨ/), final stress marked (jagua /ʒaɡuˈa/, tata /taˈta/)
   }
 };

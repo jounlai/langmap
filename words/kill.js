@@ -677,6 +677,14 @@ WORDS.kill = {
     ctu: "plain",
     tsz: "plain",
     njo: "plain",
+    cr: "plain",
+    oj: "plain",
+    acn: "plain",
+    ja_rys: "plain",
+    ja_mvi: "plain",
+    rbb: "plain",
+    dbq: "plain",
+    emp: "plain",
   },
   family2: {
     enm: "kill",
@@ -1333,5 +1341,13 @@ WORDS.kill = {
     ctu: ["tsänsan", "tsɨnsan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "tsAnsan vt matar Seb to tsa' ch'ojyi i tsAnsan i chitam. Se levanto temprano para matar su puerco.; (index) matar 1. vt jisan, tsAnsan" https://archive.org/details/choldiccionarioed3; IPA: dictionary A = ä = ɨ as in the row (die chämel /tʃɨmel)
     tsz: ["uándikuni", "ˈwandikuni"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007), archive.org purepechadiccionario, p. 31 "matar uándikuni; matador uándikuri, uandikuti; homicida uándikpiti" https://archive.org/details/purepechadiccionario; IPA: u before a vowel = w; acute = stress, as the row's chpíri /ˈtʃpʰiɾi; -ni infinitive like the row's eat tʼireni. Read from the page image
     njo: ["tepset", "tepset"],  // en.wiktionary Chungli Ao entry tepset (via the kaikki.org Chungli Ao dump) "tepset verb: to kill; /tɯp˥.sɯt˩/ [təp˥.sɯt˩]; from atep ('to strike, hit') + -set ('to kill'). Also lepset 'to kill by cutting'" https://en.wiktionary.org/wiki/tepset; IPA: the row writes orthographic e as e with no tones (bone teret /teɹet where Wiktionary has /tɯ˥.ɾɯt˥/; belly tepok /tepok)
+    cr: ["ᓂᐸᐦᐁᐤ", "nipaheːw"],  // itwêwina Plains Cree dictionary, search 'nipahêw' "nipahêw ... RapidWords category: Kill (2.6.6.1) ... WordNet (v) kill#1 VTA-1 ... nipah- s/he kills s.o., s/he murders s.o. CW Cree: Words ... He kills him. MD" https://itwewina.altlab.app/search?q=nipah%C3%AAw; IPA: Regular SRO (ê=eː); same form as the crk row's kill ᓂᐸᐦᐁᐤ /nipaheːw
+    oj: ["nishi", "niʃi"],  // Ojibwe People's Dictionary, English search 'kill' "kill nishi vta kill h/; get or catch it (animate; an animal, fish, bird) for use Paired with: nitoon vti2" https://ojibwe.lib.umn.edu/search?q=kill&type=english; IPA: Regular double-vowel orthography as in row (sh = ʃ; ishkode /iʃkode)
+    acn: ["pat55", "pat˥˥"],  // Sun 1991 via lexibank suntb (Achang) "Achang | kill | pat⁵⁵ (Sun1991)" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; tone letters as in row
+    ja_rys: ["くらすぃん", "kuɾasɨɴ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | kill (v.) | kurasïɴ (Hatoma: kurasuɴ)" https://github.com/lexibank/robbeetstriangulation; IPA: Source ï = ɨ as in row (水 midzɨ), r → ɾ
+    ja_mvi: ["くらす", "kuɾasɨ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | kill (v.) | kurasï" https://github.com/lexibank/robbeetstriangulation; IPA: ï = ɨ as in row (水 midzɨ), r → ɾ
+    rbb: ["ŋai", "ŋai"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | kill | ŋai (fire ŋaiɁ)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription as the row uses it
+    dbq: ["mùc", "mùtʃ"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "Daba | kill | ti mùc (drink: ti sù — row writes su without the ti particle)" https://github.com/lexibank/kraftchadic; IPA: Kraft c = tʃ as in row (hìlèci /hìlètʃi); verbal particle ti dropped as the row's drink su
+    emp: ["pea", "pea"],  // Huber & Reed 1992 (lexibank hubercolumbian), Embera Darién (glottocode nort2972 = Northern Emberá) "EmberaDarien | kill | pea (Chamí, Tadó: bea)" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; same shape as the row's die peu (Huber)
   }
 };

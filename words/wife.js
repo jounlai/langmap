@@ -1029,6 +1029,7 @@ WORDS.wife = {
     ar_gulf: "zawja",
     ngl: "own",
     pnt: "other",
+    cng: "own",
   },
   family2: {
     ht: "own",
@@ -2023,5 +2024,6 @@ WORDS.wife = {
     ar_gulf: ["زوجة", "zawdʒa"],  // Qafisheh, Basic Gulf Arabic (Abu Dhabi), 1970, ERIC ED070357 — glossary 'zawja wife (f.)', 'ahibb zawijti kaθiir' "zawijtii my wife / zawja wife (f.); 'ahibb zawijti kaθiir' 'I love my wife a lot.'" https://archive.org/details/micro_IA41153126_0326; IPA: Source transcription zawja [verifier: The word is confirmed. Qafisheh writes /dʒ/ as j, since he uses y for /j/ (il-yoom). The row writes ج as dʒ (جبن dʒɪbɪn, طريج tˤiriːdʒ), so zawja becomes zawdʒa]
     ngl: ["mwaara", "mwaːɾa"],  // SIL Webonary Lomwe dictionary "mwaara n wife synonym nwara" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=wife; IPA: Row rule: aa→aː, r→ɾ
     pnt: ["γαρή", "ɣaˈri"],  // Greek Wiktionary (kaikki el extract), Ποντιακά γαρή "γαρή (noun) — η γυναίκα, η σύζυγος" https://el.wiktionary.org/wiki/%CE%B3%CE%B1%CF%81%CE%AE; IPA: regular Greek orthography, accent marks stress (row νερόν neˈron)
+    cng: ["tsɑŋ guaʴ", "tsɑŋ ɡua˞"],  // Sun Hongkai et al. 1991 (lexibank suntb, Mawo Qiang, concept 338 妻子) "338_wife 妻子 — MawoQiang tsɑŋ guaʴ" https://github.com/lexibank/suntb; IPA: source transcription; row writes rhotic ʴ in surface and ˞ in IPA (full khɑʴp /kʰɑ˞p/) and keeps syllable spaces
   },
 };

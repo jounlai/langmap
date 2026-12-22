@@ -718,6 +718,8 @@ WORDS.what = {
     swi: "plain",
     bzj: "kwid",
     naq: "plain",
+    jiu: "plain",
+    cng: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1401,5 +1403,7 @@ WORDS.what = {
     swi: ["ni4 maaŋ2", "ni˥˩ maːŋ˧˩"],  // Castro & Pan, Sui dialect survey, via lexibank castrosui (Shuigen, Zhonghe) "ShuigenCentralSandong | what | ni⁴ maːŋ²" https://github.com/lexibank/castrosui; IPA: Tones 4 → ˥˩ and 2 → ˧˩ as in the row. aa = aː as in laai1 laːi˩˩. [verifier: castrosui gives ni⁴ maːŋ², which is confirmed. The row writes ŋ in surfaces (tsaaŋ4, loŋ2, kaŋ1), so the surface takes ŋ, not ng.]
     bzj: ["weh", "we"],  // Di Nyoo Testiment eena Bileez Kriol, Acts 2:12 and Mark 10:51 "Dehn aks wan anada, "Da weh dis meen now?" (What does this mean?); Mark 10:51 "Da weh Ah ku du fi yu?"" https://ebible.org/bzj/ACT02.htm; IPA: row rule eh=e (Fraideh /fraide, Mondeh /monde)
     naq: ["tare", "tare"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 12 'what' "|wrd012={{l|naq|mâ}}, {{l|naq|tare|ta(r)e}} (no. 12 = what)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: plain letters as in row
+    jiu: ["khuɛ33", "kʰuɛ˧˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 986_what 'what' (什么): khuɛ³³"; IPA: source transcription, row rule h→ʰ and tone letters
+    cng: ["ȵi ka", "ɲi ka"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Qiang (Mawo) "MawoQiang, 986_what 'what' (什么): ȵi_ka"; IPA: source transcription; Sinological ȵ = IPA ɲ (as the sister pmi row does: ȵɛ53 → ɲɛ˥˧)
   }
 };

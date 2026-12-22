@@ -647,6 +647,7 @@ WORDS.breast = {
     mfe: "plain",
     ses: "plain",
     ctu: "plain",
+    pmi: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1268,5 +1269,6 @@ WORDS.breast = {
     mfe: ["tete", "tete"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "breast: tete" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Source transcription; transparent orthography
     ses: ["fafe", "fafe"],  // French Wiktionary, entry 'fafe', section songhaï koyraboro senni "fafe — {{lexique|anatomie|ses}} Sein." https://fr.wiktionary.org/wiki/fafe; IPA: Row's regular Latin orthography (letters map one-to-one, cf. hari /hari/)
     ctu: ["chuʼ", "tʃuʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx chu' \cg s \ac 1 \tl pecho \ac 2 \tl ubre, teta ... \su cha'leñ chu' \ts mamar" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row rule: ch=tʃ, '=ʔ (cf. chuʼchuʼ /tʃuʔtʃuʔ/)
+    pmi: ["ȵõ35", "ɲõ˧˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | breast | ȵõ³⁵" https://github.com/lexibank/suntb; IPA: Source transcription; ȵ → ɲ as in the row's black ȵɛ35mə53 /ɲɛ˧˥mə˥˧
   }
 };

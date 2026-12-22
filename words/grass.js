@@ -715,6 +715,11 @@ WORDS.grass = {
     ctu: "plain",
     ngu: "zacatl",
     hns: "ghasa",
+    gun: "plain",
+    mmd: "plain",
+    cag: "plain",
+    agx: "plain",
+    mbc: "plain",
   },
   family2: {
     pt: "plain",
@@ -1400,5 +1405,10 @@ WORDS.grass = {
     ctu: ["jam", "ham"],  // I T'an Dios (Chol NT, ebible.org/ctuBl), Mark 6:39, John 6:10, Revelation 9:4 "buchtʌl ... ti yʌjyʌx bʌ jam (sit down on the green grass); John 6:10 Ya'an jam (there was grass there); Rev 9:4 mi' c'ux jam mi pimel" https://ebible.org/ctuBl/MRK06.htm; IPA: row rule j=h (juñ /huɲ)
     ngu: ["sacatl", "sakatɬ"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT, ebible.org/nguNT), Mark 6:39 and John 6:10 "Ne campa nemiyaj oncatca miyec sacatl (there was much grass in that place); Mark 6:39 ma notlajtlalican ipan on sacatl" https://ebible.org/nguNT/JHN06.htm; IPA: row rule tl=tɬ, c=k (atl /atɬ); this NT also writes fire tlitl as the row
     hns: ["ghaas", "ɡʱaːs"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT, ebible.org/hnsNT), Matthew 6:30, John 6:10, Revelation 8:7 "Djab Parmeswar ghaas ke etana soendar se banaawe hai; John 6:10 Oe djagaha par dher ghaas raha; Rev 8:7 sab ghaas djar gail" https://ebible.org/hnsNT/MAT06.htm; IPA: row rule gh=ɡʱ, aa=aː (ghora /ɡʱoːɽaː, kaan /kaːn)
+    gun: ["kaʼapi", "kaʔaˈpi"],  // TuLeD (lexibank tuled), Mbyá: Dietrich 1994; Dooley 1998 "Mbya GRASS kaʔapi" https://github.com/lexibank/tuled; IPA: glottal stop written ʼ as row yʼu /ɨʔu; final stress as row
+    mmd: ["tɕaŋ1", "tɕaŋ˦˨"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan "Maonan 8-510 grass ćaŋ.1" https://ids.clld.org/; IPA: IDS ć written tɕ as row snow tɕu5 (IDS ću.5); tone 1 ˦˨
+    cag: ["tʼaklɔʔk / itxatax", "tʼaklɔʔk / itxatax"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Nivaclé "Nivaclé 8-510 grass tˀaklɔʔk; itxatax" https://ids.clld.org/; IPA: ejective written ʼ as row watkʼisxajanatʃ; both forms given by IDS
+    agx: ["ъӏукӏ", "ʔˤukʼ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul (main entry, the row's list) "Aghul 8-510 grass ъІукІ (ʔˤukʼ)" https://ids.clld.org/; IPA: IDS transliteration; palochka ӏ as row хӏаф
+    mbc: ["wanaʔ / parɨʔ", "wanaʔ / parɨʔ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Macushi (the row's list) "Macushi 8-510 grass wanaʔ; parɨʔ" https://ids.clld.org/; IPA: IDS phonemic form as row; both forms from IDS
   }
 };

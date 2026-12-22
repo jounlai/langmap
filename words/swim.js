@@ -563,6 +563,10 @@ WORDS.swim = {
     pwn: "naguy",
     dru: "plain",
     tay: "plain",
+    dng: "plain",
+    mch: "plain",
+    mns: "uje",
+    dak: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1091,5 +1095,9 @@ WORDS.swim = {
     pwn: ["ljemangui", "ʎəmaŋui"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "ljemangui | 北排灣語 | 詞根 ljangui- | 游泳 (ljangui- 具有｢游泳、戲水、游泳池（地方）｣之意)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lj→ʎ, e→ə, ng→ŋ; -em- actor form like row temekel 'drink'
     dru: ["walrededepe", "waɭədədəpə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "walrededepe | 霧台魯凱語 | 游泳 (also lrededepe 游泳, root lredepe)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules lr→ɭ, e→ə (row drelreke /ɖəɭəkə); wa- form like row wakaacə 'bite', waongolo 'drink'
     tay: ["lmngyaq", "lmŋjaq"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "lmngyaq | 賽考利克泰雅語 | root lngyaq | 游泳" https://e-dictionary.ilrdf.org.tw/; IPA: row rules ng→ŋ, y→j; -m- actor form like row maniq, kmat
+    dng: ["фу фи", "fu˨˦ fi˥˩"],  // en.wiktionary 浮水 (zh-pron Dungan field) "浮水 фи2 ... # to float on water # to swim" https://en.wiktionary.org/wiki/浮水; IPA: tones 1 = ˨˦, 2 = ˥˩; фи = row water фи /fi˥˩
+    mch: ["jönümü", "hʷənɨːmɨ"],  // en.wiktionary jönümü (Ye'kwana) via kaikki.org "jönümü (verb) :: to swim (intransitive) ; [hʷənɨːmɨ]" https://en.wiktionary.org/wiki/jönümü; IPA: pronunciation stated; same style as row jüü /hʷɨː
+    mns: ["уйгалаӈкве", "ˈujɣalaŋkʷe"],  // en.wiktionary уйгалаӈкве (Northern Mansi) via kaikki.org "уйгалаӈкве (verb) :: to swim ; [ujɣalaŋkʷe]" IPA: pronunciation stated; initial stress as row аюӈкве /ˈajuŋkʷe
+    dak: ["nuŋwáŋ", "nũwã́"],  // en.wiktionary nųwą́ (Dakota) via kaikki.org "nųwą́ (verb) :: swim | bathe, take a bath" https://en.wiktionary.org/wiki/nųwą́; IPA: Wiktionary's ų/ą written with the row's nasal ŋ (row šúŋka /ʃṹka, čháŋ /tʃʰã́); vowels nasal, stress on 2nd syllable
   }
 };

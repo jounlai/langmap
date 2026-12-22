@@ -726,6 +726,11 @@ WORDS.smoke = {
     pmi: "plain",
     dta: "hutuga",
     nog: "tutun",
+    jya: "plain",
+    duu: "plain",
+    wrh: "plain",
+    wbt: "plain",
+    pjt: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1419,5 +1424,10 @@ WORDS.smoke = {
     pmi: ["xio35", "xio˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) doculect, the one the row already uses (water tɕɨ⁵³, fire mɐ³⁵, wing diã³⁵ka⁵⁵) "TaobaPumi, 46_smoke 'smoke' (烟(烟子)): xio³⁵"; IPA: source transcription, row tone letters
     dta: ["utā", "utaː"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur, 49_smoken 'smoke (n.)': utā"; IPA: row rule: macron → length (čolō → tʃoloː)
     nog: ["туьтин", "tyˈtin"],  // Savelyev & Robbeets, Turkic basic vocabulary (lexibank/savelyevturkic), Nogai; Robbeets et al. 2021 (lexibank/robbeetstriangulation), Nogai "savelyevturkic Nogai 187_smoken: tütin [t y t i n]; robbeetstriangulation Nogai 49_smoken: tütin"; IPA: segments from the source; the row writes ü after a consonant as уь (horn муьйиз /myˈjiz/) and marks final stress on polysyllables
+    jya: ["tɐ-khə", "tɐkʰə"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | smoke | tɐ khə" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; kh = kʰ as in row (book tə tha /tətʰa/)
+    duu: ["mɯɯ", "mɯɯ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | smoke | mɯ³¹ɯ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991; tones dropped
+    wrh: ["buundhuu", "ˈbuːnd̪uː"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | smoke | buundhuu | segments b uː n d̪ uː" https://github.com/lexibank/bowernpny; IPA: stated segments; dh=/d̪/ as row
+    wbt: ["puyu", "puju"],  // Bowern 2012 via lexibank/bowernpny, Warnman "Warnman | smoke | puyu | segments p u j u" https://github.com/lexibank/bowernpny; IPA: stated segments; row style no stress
+    pjt: ["puyu", "ˈpuju"],  // en.wiktionary 'puyu' (Pitjantjatjara); en.wiktionary 'smoke' translations: Pitjantjatjara puyu "Pronunciation [ˈpʊjʊ]; Noun: smoke" https://en.wiktionary.org/wiki/puyu; IPA: stated phonetic [ˈpʊjʊ], given phonemically like the row (/ˈkapi/)
   }
 };

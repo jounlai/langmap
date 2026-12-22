@@ -585,6 +585,17 @@ WORDS.burn = {
     dta: "plain",
     hch: "plain",
     nzm: "plain",
+    vep: "pala",
+    rap: "plain",
+    ie: "ardeo",
+    vo: "plain",
+    kgg: "plain",
+    hts: "plain",
+    huz: "plain",
+    blc: "plain",
+    kpj: "plain",
+    moc: "plain",
+    plg: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1136,5 +1147,16 @@ WORDS.burn = {
     dta: ["xita-", "xita"],  // Robbeets et al. 2021 Transeurasian dataset (lexibank robbeetstriangulation), Dagur "burn (intr.) (v.) — Dagur xita" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription; same romanization as the row (fog manen matches); verbs with hyphen as row (idə-)
     hch: ["tai", "tai"],  // Miller 1984 (lexibank utoaztecan); Pharao Hansen 2020 (pharaocoracholaztecan), Huichol "BURN — Huichol ta, tai (Miller1984); tai-riya (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: row orthography; same form as the row's fire tai (homonym fire/burn)
     nzm: ["tei", "tei"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (peirosst) "BURN / to burn — tei ; ru (Marrison1967; Peiros 'burn tr.' ru, tei)" https://github.com/lexibank/marrisonnaga; IPA: regular spelling, row style
+    vep: ["palada", "ˈpalada"],  // English Wiktionary Veps entry palada (via kaikki.org Veps dump) "palada [verb] :: to burn | to glow" https://en.wiktionary.org/wiki/palada; IPA: Regular Veps orthography, stress on first syllable as row (söda ˈsøda, kolda ˈkolda)
+    rap: ["vera", "veɾa"],  // IDS Rapa Nui 'burn (vb intrans)' (lexibank ids); POLLEX OC.WELA.A (Fuentes) "IDS 1-852 burn (intrans): vera; hū. POLLEX: Vera | Conflagration, fire; to burn, fire, ignite, kindle, scorch | (Fts)" https://pollex.org.nz/language/easter-island/; IPA: Transparent orthography; r = ɾ as row taringa taɾiŋa
+    ie: ["arder", "arˈder"],  // en.wiktionary Appendix:Interlingue Swadesh list; Kemp & Pope, English-Interlingue Dictionary (1958) "Swadesh: to burn (intransitive) | arder. Kemp & Pope: BURN v.intr. arder, flagrar, combuster; v.tr. brular, incendiar" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Interlingue stress rule (vowel before final consonant), as row trincar trinˈkar
+    vo: ["filön", "fiˈløn"],  // en.wiktionary Appendix:Volapük Swadesh list "169 to burn: filön" https://en.wiktionary.org/wiki/Appendix:Volap%C3%BCk_Swadesh_list; IPA: Volapük final-syllable stress, ö = ø as row fidön fiˈdøn
+    kgg: ["huɴ", "huɴ"],  // en.wiktionary Appendix:Kusunda word list (Aaley & Bodt 2019); Watters 2006 dza hõː- 'burn fire' "21 | to burn [intransitive] | huɴ" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Source IPA
+    hts: ["tlhoshô", "cʎ̥˔ʰoʃoː"],  // English Wiktionary Hadza entry tlhoshô "tlhoshô :: to burn, to roast; {{IPA|hts|/c͜ʎ̥˔ʰoʃoː/}}" https://en.wiktionary.org/wiki/tlhosh%C3%B4; IPA: Wiktionary IPA (tie bar dropped as row midla micʎʼa)
+    huz: ["бәкӏа", "bəkʼa"],  // IDS Hunzib 'burn (vb intrans)' (lexibank ids) "1-852 burn (vb intrans): бəкІа, лъегъа (bəkʼa)" https://github.com/lexibank/ids; IPA: IDS phonemic transliteration; palochka and ә as row (цӏә)
+    blc: ["ʔiiχʷ", "ʔiːχʷ"],  // IDS Bella Coola 'burn (vb trans)' (lexibank ids) "1-851 burn (vb trans): ʔīχʷ-∅; ḳˀm-∅; sxʷm-∅" https://github.com/lexibank/ids; IPA: IDS phonemic; long vowel doubled in surface as row niiχʷ
+    kpj: ["so", "so"],  // IDS Karajá 'burn' (lexibank ids) "1-851 burn (vb trans): so" https://github.com/lexibank/ids; IPA: IDS phonemic, row surface = IPA
+    moc: ["jawik", "jawik"],  // IDS Mocoví 'burn (vb intrans)' (lexibank ids) "1-852 burn (vb intrans): y-awik — Lit. '3p actor-burn'" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
+    plg: ["jawik", "jawik"],  // IDS Pilagá 'burn (vb intrans)' (lexibank ids) "1-852 burn (vb intrans): y-awik — Lit. '3pa-burn (intrans.)'" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
   }
 };

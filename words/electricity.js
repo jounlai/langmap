@@ -460,6 +460,9 @@ WORDS.electricity = {
     sc: "amber",
     cbk: "flow",
     sa_edu: "lightning",
+    ie: "amber",
+    vo: "amber",
+    tlh: "plain",
   },
   family2: {
     am: "flow",
@@ -890,6 +893,9 @@ WORDS.electricity = {
         sc: "loan",
         cbk: "loan",
         sa_edu: "shift",
+        ie: "loan",
+        vo: "loan",
+        tlh: "plain",
       },
       family2: {
         de: "shift",
@@ -1316,6 +1322,9 @@ WORDS.electricity = {
         sc: "elektr",
         cbk: "korent",
         sa_edu: "vidyut",
+        ie: "elektr",
+        vo: "elektr",
+        tlh: "plain",
       },
       family2: {
         am: "korent",
@@ -1746,5 +1755,8 @@ WORDS.electricity = {
     sc: ["elétricu", "eˈletriku"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry elétricu "elétricu, nm, agt Definition una de is 'formas' de s'energia ... s'abba currente e s'elétricu bi sunt in totu sas domos ... Translations French électricité ... English electricity electric" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/elettricit%C3%A0; IPA: Stress from Puddu's accent (elétricu); regular Sardinian spelling; accent kept in the surface as in the row's nèula
     cbk: ["koryente", "koɾˈjente"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "koryente /koryEnteh/ n (Sp) Current, referring to electric and water current. CV do TR koryenti ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /koryEnteh/ (capital E = stress)
     sa_edu: ["विद्युत्", "ʋidjut"],  // Monier-Williams (Cologne) p. 966 vidyut + English Wiktionary 'electricity' translation table (Sanskrit विद्युत) "MW: 'vidyut f. lightning (rarely n.), a flashing thunderbolt … RV. &c.'; en.wiktionary electricity: '* Sanskrit: {{t+|sa|विद्युत}}'" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=vidyut&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari→IPA as in the row. The consonant-stem nominative singular has no visarga. MW gives only the classical sense 'lightning'; the modern sense 'electricity' rests on the Wiktionary translation table.
+    ie: ["electricitá", "elektritsiˈta"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue e) "ELECTRIC(AL) -- electric (-itá) [i.e. electricitá]" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_e; IPA: regular orthography; c before i = ts as in the row's cortice /korˈtitse/; written accent á marks final stress
+    vo: ["lektin", "lekˈtin"],  // Wood, Dictionary of Volapük (1889), Volapük–English part; vo.wiktionary lektin (translation: en electricity) "Lektin : electricity. / English–Volapük part: Electricity: lektin; leflum." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük regular orthography with final-syllable stress, as in the row's valik /vaˈlik/
+    tlh: ["'ul", "ʔul"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-25-u), source KGT "'ul | n | electricity | [1] {KGT:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography (' = ʔ as in the row's 'Iw /ʔɪw/)
   }
 };

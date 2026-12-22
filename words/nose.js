@@ -1201,6 +1201,7 @@ WORDS.nose = {
     yle: "plain",
     kho: "plain",
     elx: "plain",
+    ude: "plain",
   },
   routes: {
     nehs: {"color":"#2563eb","emoji":"👃","en":"Proto-Indo-European *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ja":"印欧祖語 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ko":"인도유럽 조어 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","zh":"原始印欧语 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","yue":"原始印歐語 *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","vi":"tiếng Ấn-Âu nguyên thủy *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","id":"Proto-Indo-Eropa *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","hi":"आदि-भारोपीय *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","de":"urindogermanisch *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","fr":"le proto-indo-européen *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","it":"il protoindoeuropeo *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","es":"el protoindoeuropeo *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","pt":"o proto-indo-europeu *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ru":"праиндоевропейское *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","uk":"праіндоєвропейське *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","ar":"الهندو-أوروبية الأم *néh₂s (nosis، नासा، 𐎴𐎠𐏃𐎶)","he":"הפרוטו-הודו-אירופית *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)","sw":"Kihindi-Kiulaya asilia *néh₂s (nosis, नासा, 𐎴𐎠𐏃𐎶)"},
@@ -2425,5 +2426,6 @@ WORDS.nose = {
     yle: ["nyuu", "ɲuː"],  // Lexibank johanssonsoundsymbolic, underlying source Henderson 1987 (Yele dictionary) "Yele | NOSE | ɲuu | ɲ uː | henderson1987a" https://raw.githubusercontent.com/lexibank/johanssonsoundsymbolic/master/cldf/forms.csv; IPA: dataset segments. Row spells ɲ as ny (nyóó /ɲoː, nyi /ɲi)
     kho: ["𑀳𑀬𑁆𑀲𑁆𑀕𑁂", "hazɡe"],  // Lexibank IE-CoR (Indo-European Cognate Relationships), Khotanese "Khotanese | nose | haysge | segments h ɐ z ɡ ɛ | comment: "nose, sg. nostril", Pl., stem haysgā-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR segments (Khotanese ys = /z/). Brahmi spelling made from the transliteration, as the row does (𑀦𑀽𑀯𑀭 nuːwara). Plural form meaning 'nose'
     elx: ["𒅆𒌝𒈨", "ʃime"],  // Lexibank IDS, Elamite (Achaemenid), underlying source Hinz & Koch 1987 Elamisches Wörterbuch (EW 1171) "Elamite | 4-230 nose | AchE ši-um-me = šim.e; Source: EW 1171 | hinz1987;grillot1987" https://raw.githubusercontent.com/lexibank/ids/master/cldf/forms.csv; IPA: Hinz–Koch normalisation šim.e, with š → ʃ as in the row (𒄭𒅖 hiʃ). Cuneiform signs ši-um-me = 𒅆𒌝𒈨
+    ude: ["ӈио", "ŋio"],  // Wiktionary Appendix:Tungusic Swadesh lists (Udege column) "nose — Udege ӈио (ŋio)" https://en.wiktionary.org/wiki/Appendix:Tungusic_Swadesh_lists; IPA: stated transliteration ŋio; row Cyrillic rule
   },
 };

@@ -736,6 +736,8 @@ WORDS.hair = {
     tvl: "plain",
     gun: "plain",
     xkz: "skra",
+    rap: "plain",
+    jya: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1456,5 +1458,7 @@ WORDS.hair = {
     tvl: ["lauulu", "lauulu"],  // POLLEX-Online, set PN.LAU-QULU, Tuvalu reflex (source Rby = Ranby 1980) "Tuvalu | Lauulu | Hair of head | (Rby)" https://pollex.eva.mpg.de/entry/lau-qulu/; IPA: Regular orthography, letters read as written (row vai /vai)
     gun: ["ʼa", "ʔa"],  // English Wiktionary (kaikki.org Mbya Guarani dump), 'a "'a — noun: fruit; 'a — noun: hair (separate entries)" https://en.wiktionary.org/wiki/%27a; IPA: Row writes the glottal stop as ʼ → ʔ. The row's fruit cell ʼa /ʔa/ already notes that a separate noun 'a means 'hair' (homonym lock with fruit).
     xkz: ["’ra", "rá"],  // English Wiktionary (kaikki.org Kurtöp dump), ར́ (romanization 'ra) "ར́ ('ra) [rɐ́] — noun: hair. From Proto-Bodish *(s)kra; cognates Dzongkha སྐྱ, Tibetan སྐྲ (skra)." https://en.wiktionary.org/wiki/%E0%BD%A2%CC%81; IPA: Row convention for apostrophe (high-tone) words: ’ kept in the surface and the acute kept in the IPA (’neng /néŋ/, ’lâ /láː/). The apostrophe keeps it apart from ra 'come' /ra/.
+    rap: ["rauʻoho", "ɾauʔoho"],  // Weber via Pollex-Online (Rauʔoho puʔoko); en.wiktionary hair translations ('mass of such filaments on the human head': Rapa Nui rau'oho) "PN.LAU-QULU | Rauʔoho puʔoko | Single hair (of head) | (Wbr); Wiktionary: * Rapa Nui: {{t|rap|rau'oho}}" https://pollex.org.nz/language/easter-island/?page=11; IPA: row's rules r→ɾ, ʻ→ʔ (puʻoko /puʔoko)
+    jya: ["ta ko rȵᴇ", "takorȵᴇ"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "MaerkangrGyalrong hair of head | ta ko rȵᴇ (hair / fur: ta rȵᴇ)" https://github.com/lexibank/suntb; IPA: source form, syllables spaced in surface and joined in IPA like the row (sa-zdᴇm /sazdᴇm, head tako)
   }
 };

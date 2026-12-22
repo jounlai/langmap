@@ -671,6 +671,9 @@ WORDS.sit = {
     cbk: "sed",
     njo: "plain",
     sa_edu: "upavis",
+    ie: "sed",
+    duu: "plain",
+    jya: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1313,5 +1316,8 @@ WORDS.sit = {
     cbk: ["senta", "senˈta"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "senta /sentAh/ v (Sp) To sit down. Var of sinta. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: The dictionary's phonemic form /sentAh/ (capital = stress); stress written like the row's koˈme
     njo: ["amen", "amən"],  // en.wiktionary 'amen' (Chungli Ao), via kaikki.org "amen — verb: to sit. IPA /a˥.mɯn˩/ (homograph amen 'to be ripe' /a˧.mɯn˧/)" https://en.wiktionary.org/wiki/amen; IPA: Stated by the source. Tones are dropped, and ɯ is written ə following the row's verifier rule (ü/e → ə, e.g. asü /asə/, tejang /tətʃaŋ/).
     sa_edu: ["उपविशति", "upɐʋiɕɐti"],  // Monier-Williams, Sanskrit-English Dictionary (Cologne digital edition), p. 207 "upa- √viś P. -viśati, to go or come near, approach, RV. viii, 96, 6; to sit down, take a seat (as men), lie down (as animals), AitBr.; ŚBr.; MBh.; Śak.; Hit. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=upaviS&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari→IPA in the row's style (3sg present like खादति kʰaːdɐti; व = ʋ as in the row's वृक्षः /ʋr̩kʂɐh/). This is the everyday spoken-Sanskrit verb for 'sit down'. The sa row's सीदति is the Vedic one.
+    ie: ["seder", "seˈder"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue s) "SIT -- seder. TO ~ DOWN: sedentar se; (of hens) covar" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: regular orthography; infinitive stressed on -er like the row's morder /morˈder/, morir /moˈrir/
+    duu: ["ɹɔŋ", "ɹɔŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | sit | ɹɔŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
+    jya: ["ka-ȵi", "kaȵi"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | sit | ka ȵi" https://github.com/lexibank/suntb; IPA: source transcription; verb form like the row's ka-za
   }
 };

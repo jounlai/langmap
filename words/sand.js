@@ -719,6 +719,13 @@ WORDS.sand = {
     agr: "plain",
     dta: "elesun",
     gun: "plain",
+    blc: "plain",
+    cic: "plain",
+    jya: "plain",
+    duu: "plain",
+    mzh: "harena",
+    jup: "plain",
+    wrh: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1411,5 +1418,12 @@ WORDS.sand = {
     agr: ["kaamatak", "kaːmatak"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 126_sand: kaamatak (segments k aː m a t a k)" https://github.com/lexibank/northperulex; IPA: Dataset segments; double vowel = long as in row (jii /hiː)
     dta: ["eler", "eler"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur SAND: eler" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention, same source
     gun: ["itakuʼi", "itakuˈʔi"],  // TuLeD Tupian lexical database (lexibank/tuled), Mbyá, from Dietrich 1994 / Dooley 1998 Léxico Guarani dialeto Mbyá; also Gerardi Tupí (itakuʔi) "Mbya SAND: itakuʔi" https://github.com/lexibank/tuled; IPA: Source IPA; row writes ʔ as ʼ with final stress (tapiʼi /tapiˈʔi)
+    blc: ["sqtsʼ", "sqtsʼ"],  // en.wiktionary (kaikki.org Nuxalk) 'sqts’' "sqts’ [noun] /sqt͡sʼ/ — sand" https://kaikki.org/dictionary/Nuxalk/; IPA: stated IPA (row writes ts without tie bar, ʼ for ejectives)
+    cic: ["shinok", "ʃinok"],  // en.wiktionary (kaikki.org Chickasaw) 'shinok' "shinok [noun] — sand" https://kaikki.org/dictionary/Chickasaw/; IPA: regular orthography sh=/ʃ/ as in row (ishkiʼ /iʃkiʔ/)
+    jya: ["kə-wᴇk", "kəwᴇk"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | sand | kə wᴇk" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription
+    duu: ["tsɯwɑʔ", "tsɯwɑʔ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | sand | tsɯ³¹wɑ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991; tones and short-vowel breve dropped as in most row cells (language kɑt < kɑ̆t⁵⁵, mirror mɑɹɟɑŋ)
+    mzh: ["alena", "alena"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | the sand | alena | segments a l e n a | 1. clearly borrowed (from Spanish arena)" https://wold.clld.org/; IPA: WOLD segments
+    jup: ["wæg yɔ̌h", "wæɡ jɔ̌h"],  // WOLD Hup vocabulary via lexibank/wold "Hup | the sand | wæg yɔ̌h | segments w æ g + j ɔ̌ h" https://wold.clld.org/; IPA: WOLD segments; row y=/j/ (heavy yiwík /jiwík/)
+    wrh: ["garraay", "ˈɡaraːj"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | sand | garraay | segments g a r aː j" https://github.com/lexibank/bowernpny; IPA: stated segments; rr=/r/ as in row (mirri /ˈmiri/)
   }
 };

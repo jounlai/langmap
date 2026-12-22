@@ -838,6 +838,16 @@ WORDS.woman = {
     cuk: "plain",
     yan: "plain",
     rbb: "plain",
+    tlh: "plain",
+    mns: "plain",
+    gld: "plain",
+    kry: "plain",
+    rap: "plain",
+    kpj: "plain",
+    moc: "plain",
+    plg: "plain",
+    duu: "plain",
+    jya: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1651,5 +1661,15 @@ WORDS.woman = {
     cuk: ["ome", "ome"],  // Constenla 2005 (lexibank/constenlachibchan), San Blas Kuna "SanBlasKuna WOMAN: ome" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA, same in spelling
     yan: ["yal", "jal"],  // Constenla 2005 (lexibank/constenlachibchan), Mayangna "Mayangna WOMAN: jal (same dataset gives neck dimak, ash wan, sand kauhmak = row cells)" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA; row writes /j/ as y (yala /jala)
     rbb: ["i pan", "i pan"],  // Peiros 2004 Austroasiatic database (lexibank/peirosaustroasiatic), Rumai; LSI (Grierson) Palaung ī-pạ̄n "Rumai WOMAN: i.55 pan.51" https://github.com/lexibank/peirosaustroasiatic; IPA: Row writes no tones and already has daughter kɔn i pan ('child woman'); tones dropped per row
+    tlh: ["be'", "bɛʔ"],  // Okrand, The Klingon Dictionary (TKD), via boQwI' data (github.com/De7vID/klingon-assistant-data mem-01-b.xml) "be' | n:being | female, woman | [1] {TKD}" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon romanization in the row's style (e→ɛ, '→ʔ as in qa'mel /qʰɑʔmɛl)
+    mns: ["нэ̄", "neː"],  // English Wiktionary (Northern Mansi) via kaikki.org; also IDS Mansi (Lyskova) 'ne; ekwa' "нэ̄ | noun | woman | [neː]" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated IPA [neː]
+    gld: ["эктэни", "əktəni"],  // English Wiktionary (Nanai) via kaikki.org "эктэни | noun | woman" https://kaikki.org/dictionary/Nanai/; IPA: row's Nanai orthography rule э→ə (энин /ənin)
+    kry: ["xınıb", "xɨnɨb"],  // IDS Kryz via lexibank/ids "woman | хыныб | xɨnɨb" https://github.com/lexibank/ids; IPA: IDS phonemic; surface transliterated to the row's Latin orthography (ı=ɨ)
+    rap: ["viʻe", "viʔe"],  // IDS Rapa Nui (Weber) via lexibank/ids "woman | viʔe; Englert vîʔe" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes glottal stop ʻ
+    kpj: ["hãwɨɨ", "hãwɨɨ"],  // IDS Karajá (Key) via lexibank/ids "woman | hãwɨɨ" https://github.com/lexibank/ids; IPA: IDS phonemic; row surface = phonemic
+    moc: ["ʔaalo", "ʔaalo"],  // IDS Mocoví (Buckwalter & Ruiz) via lexibank/ids "woman | ʔaalo" https://github.com/lexibank/ids; IPA: IDS phonemic; row surface = phonemic
+    plg: ["jawo", "jawo"],  // IDS Pilagá (Buckwalter & Suárez) via lexibank/ids "woman | yawo" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes y as j (nijom)
+    duu: ["pɯmɑ", "pɯmɑ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung woman 女人: pɯ³¹mɑ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row
+    jya: ["tə-mi", "təmi"],  // Sun 1991 (Maerkang rGyalrong, a Situ variety) via lexibank/suntb "MaerkangrGyalrong woman 女人: tə mi" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes the tə- prefix hyphenated (tə-mor /təmor)
   }
 };

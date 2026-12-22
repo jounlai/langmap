@@ -611,6 +611,10 @@ WORDS.seed = {
     agr: "plain",
     tar: "plain",
     hch: "plain",
+    vep: "sehmn",
+    frr_amr: "sediz",
+    ie: "sehmn",
+    hai: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1189,5 +1193,9 @@ WORDS.seed = {
     agr: ["ajake", "ahakɨ"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 131_seed: ahakɨ" https://github.com/lexibank/northperulex; IPA: Dataset IPA; row writes h as j and ɨ as e (ujúk /uhúk, úje /úhɨ)
     tar: ["talí", "tali"],  // Miller 1984 Uto-Aztecan cognate sets (lexibank/utoaztecan); Wheeler 2014 (lexibank/wheelerutoaztecan) tɑli̱ | rɑkɑ̱ "Tarahumara SEED: talí (Miller1984)" https://github.com/lexibank/utoaztecan; IPA: Same source as row's neck kutá, sand saté, ash napisó; row IPA drops the accent
     hch: ["hatsí", "haˈtsi"],  // Miller 1984 (lexibank/utoaztecan) hací; Pharao Hansen 2020 (lexibank/pharaocoracholaztecan) ha¢i; Wheeler 2014 hɑtˢí "Huichol SEED: hací (Miller1984); ha¢i (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: Three sources agree; c/¢ = ts; accent → ˈ as in row ash naxí /naˈri
+    vep: ["semen", "ˈsemen"],  // English Wiktionary, Veps semen (kaikki.org Veps dump) "semen noun: seed. From Proto-Finnic *seemen"; IPA: Row's regular Veps orthography with initial stress (meri /ˈmeri)
+    frr_amr: ["siad", "siɐ̯d"],  // English Wiktionary, North Frisian siad, labelled Föhr-Amrum (kaikki.org dump) "siad (Föhr-Amrum) noun: seed"; IPA: Row's regular rule ia = iɐ̯ (stian /stiɐ̯n, sia /siɐ̯), final d kept as in eerd /eːrd
+    ie: ["seme", "ˈseme"],  // English Wiktionary, Appendix:Interlingue Swadesh list "55 | seed | seme"; IPA: Row's regular rule (nube /ˈnube, sole /ˈsole)
+    hai: ["máahl", "mɑ́ːɬ"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "seed = máahl"; IPA: Row rules: áa = ɑ́ː, hl = ɬ (níihl /níːɬ)
   }
 };

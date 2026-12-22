@@ -745,6 +745,13 @@ WORDS.sky = {
     ch: "langic",
     pwn: "plain",
     dru: "plain",
+    stq: "himil",
+    yrl: "plain",
+    ie: "caelum",
+    jya: "gnam",
+    mic: "plain",
+    ude: "plain",
+    khv: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1463,5 +1470,12 @@ WORDS.sky = {
     ch: ["långit", "ˈlɑŋit"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter L "långit n. heaven, sky, outer space. ... gi papa' i langit. The earth is below the sky." https://natibunmarianas.org/l/; IPA: å→ɑ, ng→ŋ as in row (måta /ˈmɑta); penultimate stress
     pwn: ["kalevelevan", "kaɭəvəɭəvan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "kalevelevan | 北排灣語 | 天空" https://e-dictionary.ilrdf.org.tw/; IPA: row rules l→ɭ (row calinga /tsaɭiŋa), e→ə
     dru: ["subelebelenge", "subələbələŋə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "subelebelenge | 霧台魯凱語 | 天空 (cf. belenge 上；上面；天空)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, ng→ŋ (row pange /paŋə)
+    stq: ["Heemel", "ˈheːməl"],  // English Wiktionary Saterland Frisian entry Heemel (kaikki.org dump) "Heemel [noun] :: heaven; sky" https://en.wiktionary.org/wiki/Heemel; IPA: Row orthography: ee = eː (sweer sveːr), unstressed e = ə (Fugel ˈfuːɣəl)
+    yrl: ["iwaka", "iwaka"],  // English Wiktionary Nheengatu entry iwaka "iwaka [noun] :: sky | heaven; IPA [i.wa.ka]" https://en.wiktionary.org/wiki/iwaka; IPA: Wiktionary IPA; unaccented word takes penultimate stress, written in the row's stressed style (manha ˈmaɲa) [verifier: Confirmed as 'sky; heaven'. Wiktionary gives [i.wa.ka] with no stress, and the row leaves unaccented words unmarked (kurasi kuɾasi, amana amana), so the added s]
+    ie: ["ciel", "tsiˈel"],  // en.wiktionary Appendix:Interlingue Swadesh list; Kemp & Pope 1958 "Swadesh: sky | ciel. Kemp & Pope: SKY n. ciel, firmament" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: c before i = ts; stress as row miel miˈel
+    jya: ["nɐm kʰɐ", "nɐmkʰɐ"],  // lexibank suntb (Sun 1991), rGyalrong (Maerkang) "MaerkangrGyalrong | sky | nɐm khɐ" https://github.com/lexibank/suntb; IPA: Source transcription; kh written kʰ as row (kʰai pa lolo); spacing as row mən tok / məntok
+    mic: ["musigisg", "musiɡisk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry musigisg "musigisg Translation: Sky Part of Speech: noun inanimate ... Pronunciation Guide: mu·si·gisk" https://www.mikmaqonline.org/entries/m/musigisg/musigisg.html; IPA: Dictionary pronunciation guide
+    ude: ["њаӈња", "ɲaŋɲa"],  // English Wiktionary Udihe entry њаӈња (Perekhvalskaya 2018 textbook) "њаӈња (ńaŋńa) Noun: sky; From Proto-Tungusic *ńaŋńa 'clear sky'" https://en.wiktionary.org/wiki/%D1%9A%D0%B0%D3%88%D1%9A%D0%B0; IPA: Regular Udihe Cyrillic orthography (њ = ɲ, ӈ = ŋ)
+    khv: ["гъвада", "ʁʷada"],  // IDS Khwarshi (Khwarshi dialect) 'sky' (lexibank ids) "1-510 sky: гъвада (ɣʷada)" https://github.com/lexibank/ids; IPA: IDS transliteration; гъ written ʁ as row (гъелӏу ʁetɬu)
   }
 };

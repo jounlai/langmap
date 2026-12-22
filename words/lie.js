@@ -564,6 +564,8 @@ WORDS.lie = {
     rar: "takoto",
     bnn: "plain",
     tay: "plain",
+    vo: "plain",
+    stq: "legh",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1097,5 +1099,7 @@ WORDS.lie = {
     rar: ["takoto", "takoto"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "takoto — Rarotonga(n) 1. Lie or rest ... 'Aere mai ki runga i te moenga takoto ei. Come and lie down on the mat. [Pn.*takoto.]" https://rarotonga.cookislandsdictionary.com/search?keywords=takoto; IPA: regular orthography, letters read as written
     bnn: ["matakzang", "matakðaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "matakzang | 郡群布農語 | root takzang | 躺 (patakzang 使…躺)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules z→ð (row sapuz /sapuð), ng→ŋ
     tay: ["mtgayaw", "mtɡajaw"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mtgayaw | 賽考利克泰雅語 | root tgayaw | 躺" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y→j (row yayaʼ /jajaʔ)
+    vo: ["seistön", "seiˈstøn"],  // Wood, Dictionary of Volapük (1889) "'Seistön: to lie; to be lying; to be situated at.' / 'Lying, to be : seistön'" https://archive.org/download/dictionaryofvola00woodiala; IPA: regular Volapük orthography, -ön verb with final stress as row seadön /seaˈdøn
+    stq: ["lääse", "ˈlɛːzə"],  // en.wiktionary lääse (via kaikki.org Saterland Frisian extract) "lääse (verb) :: to lie; to be situated | to lay" https://en.wiktionary.org/wiki/lääse; IPA: row orthography: ää = ɛː (Blääd /blɛːd), intervocalic s = z (Noose /ˈnoːzə), final -e = ə
   }
 };

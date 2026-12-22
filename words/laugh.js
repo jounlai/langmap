@@ -695,6 +695,8 @@ WORDS.laugh = {
     agx: "plain",
     rut: "plain",
     tkr: "plain",
+    sva: "plain",
+    pms: "ridere",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1353,5 +1355,7 @@ WORDS.laugh = {
     agx: ["элхъӏанас", "elqˤanas"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul "Aghul 16-250 laugh элхъІанас (elqˤanas)" https://ids.clld.org/; IPA: IDS transliteration; хъ = q as row цӏабрахъил /tsʼabraqil; -as infinitive as row
     rut: ["йахъ гьыъын", "jaq hɨʔɨn"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry) "Rutul 16-250 laugh йахъ гьыъын (yaq hɨʔɨn)" https://ids.clld.org/; IPA: IDS transliteration; light-verb phrase like row сыс кывъын /sɨs kɨwʔɨn
     tkr: ["аӏхъа нагьаъа", "aˤqa nahaʔa"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Tsakhur (main entry) "Tsakhur 16-250 laugh аІхъа нагьаъа (aˤqa nahaʔa)" https://ids.clld.org/; IPA: IDS transliteration; aˤ as row аӏбын /aˤbɨn, ъ = ʔ as row аьцайаънас
+    sva: ["ლი̄ცუ̂", "liːtsʰw"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to laugh — Svan ლი̄ცუ̂" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule (ი̄→iː, ც→tsʰ, უ̂→w as in ციცუ̂ /tsʰitsʰw/)
+    pms: ["rije", "ˈrije"],  // Wiktionary Piedmontese Swadesh list (Module:Swadesh/data/pms) "100 laugh — rije" https://en.wiktionary.org/wiki/Module:Swadesh/data/pms; IPA: row orthography rule (j→j as in fija /ˈfija/)
   }
 };

@@ -665,6 +665,8 @@ WORDS.say = {
     njo: "plain",
     rar: "plain",
     bnn: "plain",
+    cic: "plain",
+    hai: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1308,5 +1310,7 @@ WORDS.say = {
     njo: ["ashi", "aʃi"],  // English Wiktionary, Chungli Ao entry ashi (via kaikki.org Chungli Ao extract) "ashi (verb) /a˧.si˧/ [a˧.ʃi˧] — to say" https://en.wiktionary.org/wiki/ashi; IPA: stated pronunciation [aʃi]; tones dropped as the row writes none; row writes sh as ʃ (shiti /ʃiti/)
     rar: ["karanga", "kaɾaŋa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "karanga — Rarotonga(n) 1. Say, tell, remark, state. ... Kua karanga 'aia ki te 'akavā ... He told the policeman ..." https://rarotonga.cookislandsdictionary.com/search?keywords=say; IPA: row rules r→ɾ, ng→ŋ (row n99 ngaʻuru /ŋaʔuɾu)
     bnn: ["tupa", "tupa"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "tupa | 郡群布農語 | 說" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography, letters read as written
+    cic: ["aachi", "aːtʃi"],  // English Wiktionary, Chickasaw aachi (kaikki.org dump) "aachi verb: to say (I;3); to mean — IPA /ˈaː.t͡ʃi/"; IPA: Stated IPA, stress mark dropped as in the row (apa, ishko /iʃko)
+    hai: ["súu", "súː"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "to say = súu"; IPA: Row rules: úu = úː (gyúu /ɡʲúː)
   }
 };

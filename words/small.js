@@ -693,6 +693,9 @@ WORDS.small = {
     gun: "plain",
     nrf: "pittus",
     cho: "plain",
+    duu: "plain",
+    jya: "plain",
+    jup: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1358,5 +1361,8 @@ WORDS.small = {
     gun: ["kyrĩ", "kɨɾĩ"],  // Wiktionary Mbyá Guaraní entry kyrĩ "kyrĩ adj | small, little"; IPA: row orthography rule (y = ɨ, r = ɾ)
     nrf: ["p'tit", "pti"],  // Wiktionary Norman entry p'tit (Guernsey, Jersey); en.wiktionary 'small' translations "p'tit adj | small | Guernsey Jersey"; IPA: row rule, final t silent
     cho: ["chipo̱ta", "tʃipõta"],  // Wiktionary Choctaw entry chipo̱ta "chipo̱ta adj | small"; IPA: row rule ch = tʃ, underlined vowel = nasal (cf. mo̱ma /mõma/)
+    duu: ["tɕitɕɑ̆l", "tɕitɕɑ̆l"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | small | tɕi⁵⁵tɕɑ̆l⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
+    jya: ["kə-ktsi", "kəktsi"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | small | kə ktsi" https://github.com/lexibank/suntb; IPA: source transcription; adjective prefix like the row's big kə-ktᴇ
+    jup: ["cĩ́pmʼæh", "cĩ́pmʼæh"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | small | cĩ´pm’æh | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; tone accent placed on the vowel as the row writes it (hũtæ̃́h)
   }
 };

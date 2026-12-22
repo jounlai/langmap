@@ -693,6 +693,11 @@ WORDS.come = {
     cr: "plain",
     nrf: "gwem",
     fax: "gwem",
+    tlh: "plain",
+    moc: "plain",
+    plg: "plain",
+    duu: "lay",
+    jya: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1360,5 +1365,10 @@ WORDS.come = {
     cr: ["ᐯ ᐃᑐᐦᑌᐤ", "peː itohteːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "pê-itohtêw … WordNet (v) come#1 VAI-1 … s/he comes walking, s/he comes over here CW" https://itwewina.altlab.app/search?q=p%C3%AA-itoht%C3%AAw; IPA: The cr row takes its data from itwêwina, the same as crk (see/sit/stand cells). SRO→IPA as in the row.
     nrf: ["v'nîn", "vnĩ"],  // English Wiktionary, Norman v'nîn (Jersey) "v'nîn — (Jersey) to come. Antonyms: aller (to go)" https://en.wiktionary.org/wiki/v%27n%C3%AEn; IPA: Row rule în = ĩ (C'mîns /kmĩ/, Dînmanche /dĩmɑ̃ʃ/). The apostrophe marks the lost vowel, as in g'veu /ʒvø/.
     fax: ["vil", "bil"],  // English Wiktionary (kaikki.org Fala dump), vil "vil — verb: to come; IPA /ˈbil/" https://en.wiktionary.org/wiki/vil; IPA: IPA stated in the source. Stress is dropped on the monosyllable, as in the row's vel /bel/ 'see'.
+    tlh: ["ghoS", "ɣoʂ"],  // TKD via boQwI' data (klingon-assistant-data mem-04-gh.xml) "ghoS | v | approach, go away from, proceed, come, follow (a course) | [1] {TKD}; HIghoS! 'Come here!' TKD p.170" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping gh→ɣ, S→ʂ (SoS /ʂoʂ)
+    moc: ["nanak", "nanak"],  // IDS Mocoví via lexibank/ids "come | n-anak" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped as in the row
+    plg: ["hanak", "hanak"],  // IDS Pilagá via lexibank/ids "come | h-anak" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped
+    duu: ["lɔʔ", "lɔʔ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung come 来: lɔ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones/breve dropped as in the row (ɑʔ)
+    jya: ["ka-po", "kapo"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong come 来: ka po" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row's verb citation ka- (ka-za /kaza)
   }
 };

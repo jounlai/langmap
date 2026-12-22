@@ -583,6 +583,10 @@ WORDS.grease = {
     gun: "plain",
     rbb: "plain",
     shp: "plain",
+    vo: "plain",
+    hai: "plain",
+    niu: "plain",
+    rap: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1140,5 +1144,9 @@ WORDS.grease = {
     gun: ["kyra", "kɨˈɾa"],  // TuLeD (lexibank tuled), Mbyá: Dietrich 1994; Dooley 1998 Léxico "Mbya FAT (ORGANIC SUBSTANCE) kɨra (sources dietrich1994mbya; dooley1998lexico)" https://github.com/lexibank/tuled; IPA: Mbyá orthography y = ɨ (row yvy /ɨˈvɨ), r = ɾ; final stress as row kupe /kuˈpe (also from TuLeD)
     rbb: ["pjoŋ", "pjoŋ"],  // Deepadung et al. 2015 Palaung survey (lexibank deepadungpalaung), Nan Sang (the row's list) "NanSang fat pjoŋ (Guang Ka, Mang Bang pjoŋ too)" https://github.com/lexibank/deepadungpalaung; IPA: IPA transcription from the dataset; no tones as row
     shp: ["xeni", "ʂɨni"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 5-791 grease, fat ṣ̌ɨni" https://ids.clld.org/; IPA: ṣ̌ = ʂ written x (row xao /ʂao), ɨ written e (row xeati /ʂɨati)
+    vo: ["pin", "pin"],  // vo.wiktionary, entry 'pin' "vöd=pin | klad=subsat ... {{en}}: fat, grease" https://vo.wiktionary.org/wiki/pin; IPA: Volapük spelling is regular, one letter per sound; monosyllable (like row's fil /fil)
+    hai: ["kʼatsʼál", "kʼatsʼál"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd066={{l|hai|k'ats'ál}} (66 = fat (noun))" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: ejectives kʼ, tsʼ unchanged (tsʼáng /tsʼáŋ), short á kept
+    niu: ["gako", "ŋako"],  // Sperlich 1997, Niue Language Dictionary, via Pollex-Online "PN.GAKO | Gako | Dripping, cooking-oil; fat (adj) | (Sph)" https://pollex.org.nz/language/niue/?page=9; IPA: Niuean g = ŋ (row: gata /ŋata); Tokelauan row has the same gako /ŋako for grease
+    rap: ["morii", "moɾii"],  // Weber via Pollex-Online, Easter Island "NP.MOOLII | Morii | Grease, fat; lamp, torch; candle | (Wbr)" https://pollex.org.nz/language/easter-island/?page=16; IPA: row's rule r→ɾ; vowels as spelled
   }
 };

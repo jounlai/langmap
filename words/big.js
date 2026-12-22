@@ -774,6 +774,8 @@ WORDS.big = {
     gun: "plain",
     frr: "grautaz",
     chk: "plain",
+    kgg: "plain",
+    hai: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1525,5 +1527,7 @@ WORDS.big = {
     gun: ["guaxu", "ɡʷaʃu"],  // Wiktionary Mbyá Guaraní entry guaxu "guaxu adj | big; [ɡʷaˈt͡ʃu]; from Proto-Tupi-Guarani *wat͡su"; IPA: row's own transcription of guaxu in thumb kuã guaxu /kuã ɡwaʃu/ (x = ʃ)
     frr: ["grut", "ɡrʊt"],  // Wiktionary North Frisian entry grut "grut adj: big, large (Mooring); alt. grat (Föhr-Amrum), gurt (Sylt)"; IPA: row's Mooring rule: single u short = ʊ (cf. hunert /ˈhʊnɐt/)
     chk: ["watte", "watːe"],  // Wiktionary Chuukese entry watte "watte adj | big, large"; IPA: row rule: doubled consonant = long (cf. kattu /katːu/)
+    kgg: ["bətsʰe", "bətsʰe"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "27 big — bɐ.ʦʰe" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription, written in the row's convention (ɐ→ə as row belly gemət for ge.mɐt, ʦ→ts)
+    hai: ["íʼwaan", "íʔwaːn"],  // Lachler, Dictionary of Alaskan Haida p.163, via Wiktionary Haida entry í'waan "í'waan (verb): to be big, large" https://en.wiktionary.org/wiki/í'waan; IPA: row rule (ʼ→ʔ as in ʼláa /ʔlɑ́ː/; unaccented aa→aː as in gujáangaa)
   }
 };

@@ -720,6 +720,7 @@ WORDS.grass = {
     cag: "plain",
     agx: "plain",
     mbc: "plain",
+    ie: "herba",
   },
   family2: {
     pt: "plain",
@@ -1410,5 +1411,6 @@ WORDS.grass = {
     cag: ["tʼaklɔʔk / itxatax", "tʼaklɔʔk / itxatax"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Nivaclé "Nivaclé 8-510 grass tˀaklɔʔk; itxatax" https://ids.clld.org/; IPA: ejective written ʼ as row watkʼisxajanatʃ; both forms given by IDS
     agx: ["ъӏукӏ", "ʔˤukʼ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul (main entry, the row's list) "Aghul 8-510 grass ъІукІ (ʔˤukʼ)" https://ids.clld.org/; IPA: IDS transliteration; palochka ӏ as row хӏаф
     mbc: ["wanaʔ / parɨʔ", "wanaʔ / parɨʔ"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Macushi (the row's list) "Macushi 8-510 grass wanaʔ; parɨʔ" https://ids.clld.org/; IPA: IDS phonemic form as row; both forms from IDS
+    ie: ["herbe", "ˈherbe"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue g) "GRASS -- herbe (-osi, -ari, -iera), grámine" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_g; IPA: Interlingue regular stress rule (vowel before the last consonant), as in the row's dorse /ˈdorse/
   }
 };

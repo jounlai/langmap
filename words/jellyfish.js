@@ -348,6 +348,7 @@ WORDS.jellyfish = {
     co: "plain",
     tvl: "plain",
     esu: "other",
+    ie: "medusa",
   },
   family2: {
     pt: "medusa",
@@ -652,5 +653,6 @@ WORDS.jellyfish = {
     co: ["potta marina", "ˈpɔtta maˈrina"],  // INFCOR (ADECEC), entry potta marina "potta marina — méduse; ZOOLUGIA: Animale marinu di forma massiccia, gelatinosa, emisferica, orlatu di filamenti" https://adecec.net/infcor/; IPA: INFCOR pronunciation pò.tta mari.na (grave = open ɔ)
     tvl: ["kapikapi", "kapikapi"],  // Besnier 1981, Tuvaluan Lexicon (archive.org) "KAPIKAPI N, jellyfish; CF: kalikali <NGA>." https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written
     esu: ["nuayaaq", "nuajaːq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "nuayaaq, nuassaaq jellyfish # literally: 'small saliva'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography y→j, double vowel long
+    ie: ["meduse", "meˈduze"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue j) "JELLY-FISH -- meduse" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_j; IPA: regular orthography; intervocalic s = z (row nase /ˈnaze/); stress before last consonant
   },
 };

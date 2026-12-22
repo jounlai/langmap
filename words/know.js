@@ -671,6 +671,8 @@ WORDS.know = {
     tsz: "plain",
     jiu: "plain",
     cag: "plain",
+    sva: "plain",
+    kgg: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1319,5 +1321,7 @@ WORDS.know = {
     tsz: ["mítini", "ˈmitini"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "mitini conocer, saber ... (Español–Purépecha) saber mítini, jorhenani" https://archive.org/details/purepechadiccionario; IPA: row rule, accent→stress
     jiu: ["tɕɛ44", "tɕɛ˦˦"],  // Sun Hongkai et al. 1991 (lexibank suntb, Jinuo, concept 722 知道) "722_know 知道 — Jinuo tɕɛ⁴⁴" https://github.com/lexibank/suntb; IPA: source transcription with tone letters, row style
     cag: ["aʔjaʔ", "aʔjaʔ"],  // Seelwische 1980 (lexibank chacolanguages) "KNOW (SOMETHING) / know — a'ya' (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: ' = ʔ, y = j per the row's conversion
+    sva: ["ლიხა̈ლ", "lixæl"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to know — Svan ლიხა̈ლ" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule; li- masdar like row drink ლითრე /litʰre/
+    kgg: ["tsirma", "tsirma"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "103 know — ʦir.ma" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription (ʦ→ts as in row həmətsi)
   }
 };

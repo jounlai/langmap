@@ -539,6 +539,10 @@ WORDS.bark = {
     tar: "plain",
     crn: "plain",
     nzm: "plain",
+    mns: "plain",
+    khv: "plain",
+    aqc: "plain",
+    tsi: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1037,5 +1041,9 @@ WORDS.bark = {
     tar: ["ególi", "eɡoli"],  // Miller 1984 Uto-Aztecan cognate sets (lexibank utoaztecan) and Wheeler 2014 (lexibank wheelerutoaztecan), Tarahumara "BARK / bark — Tarahumara ególi (Miller1984); Raramuri ego̱li (Miller1967; Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row's orthography with accent, IPA without stress (rité /ɾite/)
     crn: ["cútzapeʼe", "ˈkutsapeʔe"],  // Miller 1984 (lexibank utoaztecan); Wheeler 2014 (lexibank wheelerutoaztecan), Cora "BARK / bark — Cora kúcapeʔe (Miller1984, c = ts); ku̱tˢɑpe̓ (Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row's Cora orthography c=/k/, tz=/ts/, ʼ=/ʔ/ with stress mark (átziʼi /ˈatsiʔi/)
     nzm: ["chinggei", "tʃiŋɡei"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (lexibank peirosst) (chiŋ=)gei "BARK / Bark (of tree) — ching◦gei (Marrison1967)" https://github.com/lexibank/marrisonnaga; IPA: ng = /ŋ/, ch = /tʃ/, g = /ɡ/ as in the row (migei /miɡei/)
+    mns: ["хуруп", "ˈχurup"],  // English Wiktionary (Northern Mansi) via kaikki.org "хуруп | noun | bark, shell | [xurup]" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated IPA; row writes х as χ
+    khv: ["къел", "qʼel"],  // IDS Khwarshi (Khwarshi dialect) via lexibank/ids "bark | къел | qʼel" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    aqc: ["хъал", "qal"],  // IDS Archi (both varieties) via lexibank/ids "bark | хъал | qal" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    tsi: ["maas", "maːs"],  // IDS Tsimshian via lexibank/ids "bark | maas, maasagan" https://github.com/lexibank/ids; IPA: IDS phonemic; doubled vowel = long as in the row (haas /haːs)
   }
 };

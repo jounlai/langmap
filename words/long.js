@@ -674,6 +674,12 @@ WORDS.long = {
     gun: "plain",
     tar: "plain",
     cag: "plain",
+    dng: "chang",
+    duu: "plain",
+    jya: "plain",
+    cic: "plain",
+    ko_jeju: "kil",
+    sjd: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1322,5 +1328,11 @@ WORDS.long = {
     gun: ["poku", "poˈku"],  // Dooley, Léxico Guarani Mbyá (lexibank TuLeD and gerarditupi) "LONG — poku (575915; dietrich1994mbya; dooley1998lexico); Cadogan 1992 gives puku" https://github.com/lexibank/tuled; IPA: source phonemic form; final stress as the row
     tar: ["wiʼlí", "wiʔli"],  // Miller 1984 (lexibank utoaztecan); Wheeler 2014 (lexibank wheelerutoaztecan), Tarahumara "LONG / long — wiʔlí (Miller1984); wiʔli̱ (Wheeler2014)" https://github.com/lexibank/utoaztecan; IPA: row writes glottal stop ʼ and IPA ʔ (baʼwí /baʔwi/)
     cag: ["pitex", "pitex"],  // Seelwische 1980 (lexibank chacolanguages) "LONG / long — pitej (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: Seelwische j = /x/ as the row writes it (itôj → itɔx)
+    dng: ["чон", "tʂʰɑŋ˨˦"],  // en.wiktionary 長 (zh-pron Dungan field, cháng reading) "長 Pronunciation 1 ... ... # long (of distance)" https://en.wiktionary.org/wiki/長; IPA: tone 1 = ˨˦; он = ɑŋ (row вон vɑŋ, җон tʂɑŋ); ч before back vowel = tʂʰ (row чы tʂʰɻ̩)
+    duu: ["mɹɑŋ", "mɹɑŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-809_long: mɹɑ̆ŋ⁵³" https://github.com/lexibank/suntb; IPA: row convention: Sun forms with tones and breves dropped
+    jya: ["kə-skhᴇn", "kəskʰᴇn"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-809_long: kə_skhᴇn" https://github.com/lexibank/suntb; IPA: row style: big kə-ktᴇ /kəktᴇ; h-aspiration written ʰ in IPA (row ta rkham /tarkʰam)
+    cic: ["falaa", "falaː"],  // en.wiktionary faloha (Related terms: falaa, singular subject); haksibish falaaꞌ etymology 'falaa (to be long)' "faloha (verb) :: to be long ; IPA /fa.lo.ha/" https://en.wiktionary.org/wiki/faloha; IPA: IPA stated /fa.lo.ha/; row writes adjectives as stative verbs (good chokma /tʃokma) [verifier: The faloha entry is tagged plural subject, and it lists falaa as the singular-subject verb. The singular is the citation form for 'long'. The IPA follows the ro]
+    ko_jeju: ["질다", "tɕilda"],  // en.wiktionary 질다 (Jeju) via kaikki.org Jeju extract "질다 (adj) :: to be long | damp ; [t͡ɕiɭda̠]" https://en.wiktionary.org/wiki/질다; IPA: pronunciation stated; written in the row's broad style (크다 /kʰɯda); -다 citation form
+    sjd: ["кӯһкь", "kuːhkʲ"],  // en.wiktionary кӯһкь (Kildin Sami) via kaikki.org "кӯһкь (adj) :: long" IPA: Kildin orthography: ӯ = uː (row шӯрр /ʃuːrː), һ = preaspiration h, кь = palatalized kʲ
   }
 };

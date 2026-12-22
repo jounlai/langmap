@@ -785,6 +785,8 @@ WORDS.friday = {
     mrw: "assembly",
     mev: "plain",
     urh: "plain",
+    tlh: "unknown",
+    yrl: "fast",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1509,5 +1511,7 @@ WORDS.friday = {
     mrw: ["Diyamaʼat", "dijamaʔat"],  // SIL Webonary Maranao dictionary "Diyama'at n Friday" https://cloud-api.webonary.org/v1/search/entry/maranao?text=Friday; IPA: Row rule: apostrophe = glottal stop written ʼ (inaʼ /inaʔ), y→j
     mev: ["sāālɔ̀ɔ̀", "sāːlɔ̀ː"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.151 "sāālɔ̀ɔ̀ n vendredi Syn. zìmàzí" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: same-tone double vowel written as length, as row yíí /jíː, tòò /tòː
     urh: ["ẹdiruoriyorin", "ɛdiɾuoɾijoɾĩ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ẹdiruoríyórín n. Friday" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ẹ → ɛ, r → ɾ, y → j, final Vn = nasal vowel (Blench: 'Nasalisation is indicated by vowel with n following'; row adjan /adʒã)
+    tlh: ["buqjaj", "buqʰdʒɑdʒ"],  // boQwI' data (klingon-assistant-data mem-01-b.xml), Saarbrücken qepHom'a' 2013 "buqjaj | n | Friday" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping q→qʰ, j→dʒ, a→ɑ (qIj /qʰɪdʒ, paq /pʰɑqʰ)
+    yrl: ["yukwakú", "jukʷaˈku"],  // English Wiktionary (Nheengatu) via kaikki.org "yukwakú | noun | Friday | [ju.kʷaˈku]" https://kaikki.org/dictionary/Nheengatu/; IPA: stated IPA
   },
 };

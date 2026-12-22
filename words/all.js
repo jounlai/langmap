@@ -577,6 +577,10 @@ WORDS.all = {
     acn: "plain",
     cng: "plain",
     frr: "h2el",
+    ko_jeju: "plain",
+    fra_jer: "totus",
+    duu: "plain",
+    jya: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1114,5 +1118,9 @@ WORDS.all = {
     acn: ["pʐa31pʐa31", "pʐa˧˩pʐa˧˩"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Achang (Longchuan) doculect "Achang, 999_alleven 'all / even' (都): pʐa³¹pʐa³¹"; IPA: source transcription; row tone-letter rule (tʂʰaʔ31 → tʂʰaʔ˧˩)
     cng: ["kin di", "kin di"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Qiang (Mawo) doculect, the one the row uses (horn ɹəq, wing gzi_guaʴ, meat pi◦s) "MawoQiang, 999_alleven 'all / even' (都): kin_di"; IPA: source transcription; row writes the source's syllable joiner _ as a space (mu_xu → mu xu)
     frr: ["åle", "ˈɔlə"],  // English Wiktionary, entry åle (North Frisian, Mooring) "åle — determiner — (Mooring) all; other dialects: aal (Föhr-Amrum), ale (Wiedingharde), ali (Sylt)"; IPA: row is Mooring; row rule single å = short ɔ (kåt kɔt, slånge ˈslɔŋə), final e = ə, initial stress
+    ko_jeju: ["ᄆᆞᆫ딱", "mɒnt͈ak̚"],  // English Wiktionary ᄆᆞᆫ딱 (Jeju), via kaikki.org "ᄆᆞᆫ딱 adv — all, wholly; altogether. (Jeju City) IPA [mɒnt͈a̠k̚]. From Middle Korean 모도 (mwotwo). Cognate to Korean 모두 (modu)." https://en.wiktionary.org/wiki/ᄆᆞᆫ딱; IPA: Wiktionary IPA (Jeju City), a̠ written a like the row; adverb like the ko row's 모두
+    fra_jer: ["tout", "tu"],  // English Wiktionary tout (Norman: Jersey, Guernsey), via kaikki.org "tout adj (Jersey, Guernsey) all" https://en.wiktionary.org/wiki/tout; IPA: Norman spelling with silent final -t, ou = u, as the row's French-type rules (feu /fø/)
+    duu: ["sɯnɑ̆ʔ", "sɯnɑ̆ʔ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | all / even | sɯ³¹nɑ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped as in the row (ɡɔŋɹĭʔ)
+    jya: ["kə-tʃᴇt", "kətʃᴇt"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | all / even | kə tʃᴇt" https://github.com/lexibank/suntb; IPA: source transcription; prefix hyphenated in surface like the row's kə-ktᴇ /kəktᴇ/
   }
 };

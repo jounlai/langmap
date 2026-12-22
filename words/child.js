@@ -716,6 +716,9 @@ WORDS.child = {
     njo: "plain",
     dtp_kzj: "anak",
     lld: "plain",
+    duu: "plain",
+    jya: "plain",
+    mch: "plain",
   },
   family2: {
     krc: "bala",
@@ -1411,5 +1414,8 @@ WORDS.child = {
     njo: ["tanur", "tanuɹ"],  // English Wiktionary, Chungli Ao entry tanur (via kaikki.org extract) "tanur (noun) 'child (immature person)', IPA /ta˧.nuɾ˥/" https://en.wiktionary.org/wiki/tanur; IPA: Stated IPA, tones dropped and r written ɹ to match the row (shirem /ʃiɹem)
     dtp_kzj: ["tanak", "tanak"],  // SIL Webonary Kadazan dictionary, under *anak "tanak *anak 1 child, seedling, offspring anak; dazanak children, young people" https://www.webonary.org/kadazan/; IPA: Regular orthography
     lld: ["mut", "mut"],  // English Wiktionary (kaikki.org Ladin dump), mut tagged Gherdëina "mut — noun, masculine (Gherdëina): boy, child; feminine muta 'girl'; plural mutons" https://en.wiktionary.org/wiki/mut; IPA: Row orthography read letter for letter (dut /dut/, sut /sut/)
+    duu: ["tɕɑmɹɑ", "tɕɑmɹɑ"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-295_child: tɕɑ̆m⁵⁵ɹɑ³¹" https://github.com/lexibank/suntb; IPA: row convention: Sun forms with tones and breves dropped
+    jya: ["ta-pu", "tapu"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-295_child: ta_pu" https://github.com/lexibank/suntb; IPA: row prefix style tə-mo /təmo (= suntb tə_mo)
+    mch: ["müdeʼkö", "mɨɾ̠eʔkə"],  // en.wiktionary müde'kö (Ye'kwana) via kaikki.org "müde'kö (noun) :: child, from the time when it learns to walk until puberty ; [mɨɾ̠eʔkə]" https://en.wiktionary.org/wiki/müde'kö; IPA: pronunciation stated; row style ɾ̠ for d (amöödö /aməːɾ̠ə), apostrophe as ʼ
   }
 };

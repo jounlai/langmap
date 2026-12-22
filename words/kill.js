@@ -685,6 +685,19 @@ WORDS.kill = {
     rbb: "plain",
     dbq: "plain",
     emp: "plain",
+    fra_jer: "tutari",
+    cic: "plain",
+    mch: "plain",
+    rap: "plain",
+    duu: "sat",
+    kgg: "plain",
+    mic: "plain",
+    hts: "plain",
+    huz: "plain",
+    blc: "plain",
+    kpj: "plain",
+    moc: "plain",
+    plg: "plain",
   },
   family2: {
     enm: "kill",
@@ -1349,5 +1362,18 @@ WORDS.kill = {
     rbb: ["ŋai", "ŋai"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | kill | ŋai (fire ŋaiɁ)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription as the row uses it
     dbq: ["mùc", "mùtʃ"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "Daba | kill | ti mùc (drink: ti sù — row writes su without the ti particle)" https://github.com/lexibank/kraftchadic; IPA: Kraft c = tʃ as in row (hìlèci /hìlètʃi); verbal particle ti dropped as the row's drink su
     emp: ["pea", "pea"],  // Huber & Reed 1992 (lexibank hubercolumbian), Embera Darién (glottocode nort2972 = Northern Emberá) "EmberaDarien | kill | pea (Chamí, Tadó: bea)" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; same shape as the row's die peu (Huber)
+    fra_jer: ["tuer", "tɥe"],  // English Wiktionary Norman entry tuer, labelled Jersey (kaikki.org Norman dump) "tuer [verb] (Jersey) :: to kill; From Old French tuer" https://en.wiktionary.org/wiki/tuer; IPA: Plain orthographic reading as the row does for French-like spellings (café kaˈfe); ue = ɥe
+    cic: ["abi", "abi"],  // English Wiktionary Chickasaw entry abi (Munro & Willmond), kaikki.org dump "abi [verb] :: to kill (I;II) | to abort; IPA /abi/" https://en.wiktionary.org/wiki/abi; IPA: Wiktionary IPA
+    mch: ["aminñöʼka", "aminɲəʔka"],  // English Wiktionary Ye'kwana entry aminñö'ka; IDS De'kwana aminɲaʔkadɨ 'kill' "aminñö'ka [verb] :: to kill; IPA [aminɲəʔka]. IDS 4-760 kill: aminɲaʔkadɨ (Also ema-dɨ)" https://en.wiktionary.org/wiki/aminñö%27ka; IPA: Wiktionary IPA
+    rap: ["tingaʻi", "tiŋaʔi"],  // IDS Rapa Nui 'kill' (lexibank ids, Englert); POLLEX NP.TINA-QI (Fuentes) "IDS 4-760 kill: haka mate; tiŋaʔi ... tiŋaʔi 'killed, destroyed'. POLLEX: Tiŋaʔi | Beat, defeat, kill.... murder (Wbr)" https://pollex.org.nz/language/easter-island/; IPA: IDS phonemic; row writes ng and ʻ
+    duu: ["sɑt", "sɑt"],  // lexibank suntb (Sun 1991), Trung [Dulong] "Trung | kill | sɑt⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription, toneless row
+    kgg: ["oɢʕda", "oɢʕda"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006; Aaley & Bodt 2019) "oɢʕ-da-d-n̩, oɢʕ-da-d-i || vt. || to kill; 104 | to kill | ɔɢ.da ɐ.go | = DIE + DO" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Watters phonemic transcription, hyphens dropped
+    mic: ["neʼpaʼtl", "neːbaːdəl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry ne'pa'tl "ne'pa'tl Translation: He/she kills him/her Part of Speech: verb animate transitive Meanings: kill ... Pronunciation Guide: nee·baa·dêl" https://www.mikmaqonline.org/entries/n/ne'pa'tl/ne'pa'tl.html; IPA: Dictionary pronunciation guide; 3sg verb form as row (mijjit, nepat)
+    hts: ["xô", "k͜ǁoː"],  // English Wiktionary Hadza entry xô "xô :: to kill | to all die; {{IPA|hts|/k͜ǁoː/}}" https://en.wiktionary.org/wiki/x%C3%B4; IPA: Wiktionary IPA (row also writes k͜ǀ)
+    huz: ["бикьа", "bitɬʼa"],  // IDS Hunzib 'kill' (lexibank ids) "4-760 kill: бикьа, бугьла (biƛ̄ʼa)" https://github.com/lexibank/ids; IPA: IDS transliteration; ƛʼ written tɬʼ as row (хулӏа χutɬa)
+    blc: ["wntsʼ", "wntsʼ"],  // English Wiktionary 'kill' translations (Nuxalk wntsʼ); IDS Bella Coola "{{t|blc|wntsʼ}}; IDS 4-760 kill: wnc̷ˀ-is" https://en.wiktionary.org/wiki/kill; IPA: IDS phonemic (c̷ˀ = tsʼ), root without transitive -is
+    kpj: ["rəbu", "rəbu"],  // IDS Karajá 'kill' (lexibank ids) "4-760 kill: rəbu" https://github.com/lexibank/ids; IPA: IDS phonemic
+    moc: ["jalawat", "jalawat"],  // IDS Mocoví 'kill' (lexibank ids) "4-760 kill: y-alawat" https://github.com/lexibank/ids; IPA: IDS phonemic, y = j
+    plg: ["jalaat", "jalaat"],  // IDS Pilagá 4-760 'kill' "4-760 kill: y-alaat — Lit. '3pa-kill'" https://github.com/lexibank/ids; IPA: IDS phonemic [verifier: IDS gives y-alaat. The row keeps double vowels in its IPA (good nʔoota / nʔoota), so the IPA is jalaat, not jalaːt.]
   }
 };

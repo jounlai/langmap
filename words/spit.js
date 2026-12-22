@@ -513,6 +513,15 @@ WORDS.spit = {
     ksh: "spiwan",
     enq: "plain",
     pdc: "plain",
+    mns: "plain",
+    sjd: "plain",
+    vep: "plain",
+    gld: "plain",
+    blc: "plain",
+    khv: "plain",
+    huz: "plain",
+    rap: "plain",
+    duu: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -989,5 +998,14 @@ WORDS.spit = {
     ksh: ["späue", "ˈʃpøy̯ə"],  // English Wiktionary, Central Franconian entry späue "späue /ˈʃpøy̯ə/ (most of Ripuarian, including Kölsch) to spit" https://en.wiktionary.org/wiki/sp%C3%A4ue; IPA: Stated IPA; the label names Kölsch
     enq: ["sopokali talyingi", "sopakali taʎiŋɡi"],  // SIL Webonary Enga dictionary "sopokali talyingi sopakáli talyingi v spit; sopokali n saliva" https://www.webonary.org/enga/; IPA: Row rules ly = ʎ, ng = ŋɡ (kingi /kiŋɡi). The headword is spelled sopokali but its accented form is sopakáli; the headword vowel is used [verifier: Confirmed 'sopokali talyingi, v spit'. The entry's pronunciation field reads 'sopakáli talyingi' and its audio file is named 'sopakali talyingi', so the pronoun]
     pdc: ["schpautze / schpucke", "ˈʃpaʊtsə / ˈʃpʊkə"],  // English Wiktionary, Pennsylvania German entries schpautze and schpucke (via kaikki.org extract) "schpautze (verb) 'to spit'; schpucke (verb) 'to spit' (compare German spucken)" https://en.wiktionary.org/wiki/schpautze; IPA: Row's regular orthography: sch = ʃ, au = aʊ (Fleddermaus /ˈflɛdərmaʊs), tz = ts (Hatz /hats), short u = ʊ (Budder /ˈbʊdər), final e = ə, initial stress
+    mns: ["сальгуӈкве", "ˈsalʲɣuŋkʷe"],  // English Wiktionary (Northern Mansi) via kaikki.org; IDS Mansi 'salʸxuŋkwʸe' "сальгуӈкве | verb | to spit | [salʲɣuŋkʷe]" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated IPA; row's verb style тэ̄ӈкве /ˈteːŋkʷe
+    sjd: ["чо̄ллкэ", "tʃoːlːke"],  // English Wiktionary (Kildin Sami) via kaikki.org "чо̄ллкэ | verb | to spit" https://kaikki.org/dictionary/Kildin%20Sami/; IPA: row's orthography rule: (то̄лл /toːlː), (по̄ррэ /poːrːe)
+    vep: ["sül'kta", "ˈsylʲkta"],  // English Wiktionary (Veps) via kaikki.org "sülʹkta | verb | to spit" https://kaikki.org/dictionary/Veps/; IPA: regular Veps orthography as in the row (ü→y, ʹ→ʲ, initial stress: söda /ˈsøda) [verifier: kaikki: sülʹkta verb 'to spit' confirmed; row writes palatalization with ASCII apostrophe (sel'g, sar', verbl'ud), so surface uses ' not ʹ]
+    gld: ["топимбори", "topimbori"],  // English Wiktionary (Nanai) via kaikki.org; translation table of 'spit' gives stem топин- "топимбори | verb | to spit" https://kaikki.org/dictionary/Nanai/; IPA: row's -ри verb citation form and plain letter values (омиори /omiori)
+    blc: ["łχʷta", "ɬχʷta"],  // English Wiktionary (Nuxalk) via kaikki.org "lhxwta | verb | to spit (intransitive) | /ɬχʷta/" https://kaikki.org/dictionary/Nuxalk/; IPA: stated IPA; surface in the row's Americanist spelling (lh→ł)
+    khv: ["йуцу чалъа", "jutsu tʃaɬa"],  // IDS Khwarshi (Khwarshi dialect) via lexibank/ids "spit | йуцу чалъа | yucu čaɬa" https://github.com/lexibank/ids; IPA: IDS phonemic, c→ts, č→tʃ
+    huz: ["хотӏор ба̇гьа", "χotʼor bɑha"],  // IDS Hunzib via lexibank/ids "spit | хотІор ба̇гьа | xotʼor bɑha" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes х as χ, а̇ as ɑ (къа̇м /qʼɑm)
+    rap: ["ʻaʻanu", "ʔaʔanu"],  // IDS Rapa Nui (Weber) via lexibank/ids "spit | ʔa-ʔanu; Englert aamu, ánu-ánu; Rouss aanu" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes glottal stop ʻ
+    duu: ["lɑi", "lɑi"],  // Sun Hongkai et al. 1991 (Trung/Dulong) via lexibank/suntb; Wiktionary translation 'lai' "Trung spit 吐: lɑi⁵³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes Drung without tones
   }
 };

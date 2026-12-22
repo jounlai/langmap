@@ -661,6 +661,8 @@ WORDS.give = {
     byn: "plain",
     jiu: "bey",
     acn: "plain",
+    duu: "plain",
+    jya: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1295,5 +1297,7 @@ WORDS.give = {
     byn: ["እውና", "ʔɨwna"],  // Reinisch 1887, Wörterbuch der Bilin-Sprache p.59, via en.wiktionary 'éw' (Blin) "éw — to give; infinitive éwna, causative éwis, passive éwést" https://en.wiktionary.org/wiki/éw; IPA: infinitive éwna; é- = ʔɨ (ékhwina /ʔɨxʷina/ = እዂና); Ethiopic spelling transcribed
     jiu: ["pi33", "pi˧˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 694_givesenddeliver 'give / send / deliver' (送(东西)): pi³³"; IPA: source transcription, row tone-letter rule
     acn: ["pʰau35", "pʰau˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Achang (Longchuan) "Achang, 694_givesenddeliver 'give / send / deliver' (送(东西)): phau³⁵"; IPA: source transcription, row ʰ and tone-letter rule
+    duu: ["sɔ", "sɔ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | give / send / deliver | sɔ⁵⁵" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped; bare stem like the row's eat kɑi
+    jya: ["kɐ-wə", "kɐwə"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | give / send / deliver | kɐ wə" https://github.com/lexibank/suntb; IPA: source transcription; infinitive prefix form like the row's eat ka-za, drink ka-mot
   }
 };

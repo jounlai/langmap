@@ -576,6 +576,10 @@ WORDS.wash = {
     agx: "plain",
     shp: "plain",
     dbq: "plain",
+    jya: "plain",
+    mns: "plain",
+    ie: "lewh",
+    fra_jer: "lewh",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1120,5 +1124,9 @@ WORDS.wash = {
     agx: ["ъӏуччанас", "ʔˤutʃːanas"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Aghul "Aghul 9-360 wash ъІуччанас (ʔˤuč̄anas)" https://ids.clld.org/; IPA: IDS transliteration, č̄ = geminate tʃː
     shp: ["chokiti", "tʃokiti"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 9-360 wash čoki-ti; pac̷a-ti" https://ids.clld.org/; IPA: č written ch as row yochi /jotʃi; -ti form as row piti
     dbq: ["cə̀kəp", "tʃə̀kəp"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "Daba wash cə̀kəp" https://github.com/lexibank/kraftchadic; IPA: c = tʃ as row hìlèci /hìlètʃi; tones kept as row
+    jya: ["ka-rtʃi", "kartʃi"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "648_washhand | wash (hand) | ka rtʃi; 649_washclothes | wash (clothes) | ka rtʃi"; IPA: Source transcription; ka- verb prefix as in the row's ka-za eat, ka-rma sleep
+    mns: ["ловтуӈкве", "ˈlowtuŋkʷe"],  // English Wiktionary, Northern Mansi ловтуӈкве (kaikki.org Northern Mansi dump) "ловтуӈкве verb: to wash — IPA [lowtuŋkʷe]"; IPA: Stated IPA, initial stress added as on the row's other -ӈкве verbs (хуюӈкве /ˈχujuŋkʷe)
+    ie: ["lavar", "laˈvar"],  // English Wiktionary, Appendix:Interlingue Swadesh list "132 | to wash | lavar"; IPA: Row's regular Interlingue rule: stress on the vowel before the final consonant (dormir /dorˈmir, cantar /kanˈtar)
+    fra_jer: ["laver", "laˈve"],  // English Wiktionary, Norman laver, labelled Jersey (kaikki.org Norman dump) "laver (Jersey) verb: to wash; laver les vaissieaux 'to wash up'"; IPA: Row's regular Jèrriais rules: infinitive -er = e, final stress marked (solé /sɔˈle)
   }
 };

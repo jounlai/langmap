@@ -721,6 +721,9 @@ WORDS.flower = {
     cbk: "flos",
     ctu: "plain",
     shp: "plain",
+    hai: "plain",
+    tkl: "plain",
+    rap: "plain",
   },
   family2: {
     ku: "gul",
@@ -1412,5 +1415,8 @@ WORDS.flower = {
     cbk: ["plores", "ˈploɾes"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "plores /plOres/ n (Sp) Flower. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form (capital O = stress); r = ɾ
     ctu: ["ñichim", "ɲitʃim"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx ñichim \cg s \ac 1 \tl flor \ac 2 \tl vela; Spanish side: \lxi flor \tli bob, ñichim" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row rule: ñ=ɲ, ch=tʃ (cf. kʼiñ /kʼiɲ/)
     shp: ["joa", "hoa"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 8-570 flower hoa" https://ids.clld.org/; IPA: h written j as row jimi /himi
+    hai: ["x̱iláay", "χilɑ́ːj"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd059={{l|hai|x̱iláay}} (59 = flower)" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's rule: x̱→χ, accented áa→ɑ́ː, y→j (cf. stláay /stɬɑ́ːj)
+    tkl: ["tiale", "tiale"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online (also en.wiktionary flower translations: Tokelauan tiale) "Tokelau | Tiale | Flower, blossom; to flower" https://pollex.org.nz/source/57/?page=21; IPA: regular Tokelauan spelling; surface = IPA as in the row
+    rap: ["tiare", "tiaɾe"],  // Fuentes 1960 / Weber via Pollex-Online, Easter Island; also en.wiktionary flower translations (Rapa Nui tiare) "PN.TIALE | Tiare | Several flowers. Flower (Wbr). | (Fts)" https://pollex.org.nz/language/easter-island/?page=29; IPA: row's rule r→ɾ
   }
 };

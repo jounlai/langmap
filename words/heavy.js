@@ -650,6 +650,8 @@ WORDS.heavy = {
     ja_mvi: "plain",
     pbb: "plain",
     gum: "plain",
+    ie: "pensare",
+    vo: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1275,5 +1277,7 @@ WORDS.heavy = {
     ja_mvi: ["っゔかむ", "vvkam"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | heavy | vvkam" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; geminate vv spelled っゔ as in row あっゔぁ /avva
     pbb: ["duh", "duh"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez "Paez | heavy | duh" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; as row (yuh /juh)
     gum: ["kwatsig", "kwatsik"],  // Huber & Reed 1992 (lexibank hubercolumbian), Guambiano: heavy kwatsik "Guambiano | heavy | kwatsik" https://github.com/lexibank/hubercolumbian; IPA: Source transcription used as surface, as the row does for other Huber words (kalus, pur) [verifier: hubercolumbian, Guambiano: heavy = kwatsik, confirmed. The Misak row spells final /k/ as g in every case (nag /nak, tasig /tasik, kimtsig /kimtsik, misag, tabig]
+    ie: ["pesant", "peˈzant"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue h) "HEAVY -- pesant, ponderosi. HOW ~ IS THE BASKET?: quant pesa li corbe?" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_h; IPA: regular orthography; intervocalic s = z as in the row's caseo /ˈkazeo/, besa /ˈbeza/; stress before last consonant
+    vo: ["vetik", "veˈtik"],  // Wood, Dictionary of Volapük (1889), Volapük–English part; vo.wiktionary vetik (ladyek) "VET : gravity; ponderousness; ... Vetik : heavy; ponderous; massive." https://archive.org/details/dictionaryofvola00woodiala; IPA: Volapük regular orthography with final-syllable stress (row gretik /ɡreˈtik/)
   }
 };

@@ -902,6 +902,7 @@ WORDS.tear = {
     mev: "other",
     krc: "plain",
     crk: "eyewater",
+    mic: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1763,5 +1764,6 @@ WORDS.tear = {
     mev: ["ɲɛ̀ɛ̄yíí", "ɲɛ̀ɛ̄jíː"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.140: 'ɲɛ̀ɛ̄yíí n rel larmes' "(ɲɛ̀ɛ̄ ‘visage’ + yìì eau:CSTR → ɲɛ̀ɛ̄yìì ‘larmes’)" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: orthography copied; y → j, same-tone ìì as length, as row water yíí /jíː [verifier: The form ɲɛ̀ɛ̄yìì comes from the introduction's compounding example, which uses the construct form. The dictionary entry itself (PDF page 140) is 'ɲɛ̀ɛ̄yíí n re]
     krc: ["джыламукъ", "dʒɯlaˈmuq"],  // French Wiktionary 'larme' translation table https://fr.wiktionary.org/wiki/larme; IPA: regular Cyrillic: дж → dʒ, ы → ɯ, къ → q; final stress as in the row (джашил /dʒaˈʃil)
     crk: ["ᐅᐢᑮᓯᒁᐳᕀ", "oskiːsikwaːpoj"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same form as the cr row's tear cell "oskîsikwâpoy NI-2 — oskîsikwâpoy- tears (CW)" https://itwewina.altlab.app/search?q=oskîsikwâpoy; IPA: SRO: î=iː, â=aː, final y=j; identical to the cr row /oskiːsikwaːpoj
+    mic: ["saqpiguʼn", "saxpiɡuːn"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry saqpigu'n "saqpigu'n Translation: Tear drop Part of Speech: noun inanimate ... Pronunciation Guide: sahk·pi·guun" https://www.mikmaqonline.org/entries/s/saqpigu'n/saqpigu'n.html; IPA: Dictionary pronunciation guide
   },
 };

@@ -556,6 +556,8 @@ WORDS.hot = {
     gun: "plain",
     dta: "plain",
     hch: "plain",
+    tlh: "plain",
+    rap: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1079,5 +1081,7 @@ WORDS.hot = {
     gun: ["aku", "aˈku"],  // Dooley, Léxico Guarani, dialeto Mbyá (via lexibank gerarditupi / TuLeD); en.wiktionary Mbyá aku "HOT — a k u (dooley2006lexico); aku adj — hot" https://github.com/lexibank/tuled; IPA: source phonemic /aku/; final stress mark as the row (tata /taˈta/)
     dta: ["xalun", "xalun"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "hot — Dagur xalun" https://github.com/lexibank/robbeetstriangulation; IPA: source transcription, row style
     hch: ["xɨka", "rɨka"],  // Pharao Hansen 2020 (lexibank pharaocoracholaztecan); Wheeler 2014 (wheelerutoaztecan), Huichol "HOT — ʂɨka (Pharao2020); ʂɯ́kɑ̄́ (Wheeler2014)" https://github.com/lexibank/pharaocoracholaztecan; IPA: row writes the retroflex as x in surface and /r/ in IPA (hɨxi /hɨri/, xuriya /ruɾija/)
+    tlh: ["tuj", "tʰudʒ"],  // The Klingon Dictionary (TKD) via boQwI' data (klingon-assistant-data) "tuj | v:is | be hot | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row's regular rule (t→tʰ, j→dʒ; cf. tIn /tʰɪn/)
+    rap: ["hana", "hana"],  // Wiktionary Rapa Nui entry hana "hana (adjective): warm; hot; (verb) to feel hot; from Proto-Polynesian *fana" https://en.wiktionary.org/wiki/hana; IPA: row orthography rule (transparent)
   }
 };

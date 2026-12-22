@@ -1024,6 +1024,9 @@ WORDS.husband = {
     ngu: "other",
     naq: "other",
     cng: "own",
+    frr_amr: "man",
+    auj: "man",
+    ruq: "man",
   },
   family2: {
     no: "man",
@@ -2015,5 +2018,8 @@ WORDS.husband = {
     ngu: ["nohuehuentzin", "nowewentsin"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT), John 4:17 'Xnicpia nohuehuentzin'; also mohuehuentzin (Jn 4:16) and ihuehuentzin (Rom 7:2) "Xhuiya xcanati mohuehuentzin (go call your husband); Xnicpia nohuehuentzin (I have no husband); Rom 7:2 ihuan ihuehuentzin hasta queman miqui" https://ebible.org/nguNT/JHN04.htm; IPA: row orthography rule hu=w, tz=ts; stem without possessive prefix [verifier: The source only ever has possessed forms (no-/mo-/i-huehuentzin). The bare form huehuentzin was made by cutting off the prefix and is not attested. The row alre]
     naq: ["aob", "aob"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 41 'husband' "|wrd041={{l|naq|aob|(ǃgamme-)ao.b}}, {{l|naq|kaikhoeb|kaikhoe.b}} (no. 41 = husband)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: row style with PGN -b kept (khoeb /kʰoeb)
     cng: ["nə guaʴ", "nə ɡua˞"],  // Sun 1991 via lexibank suntb (Qiang, Mawo) "MawoQiang | husband | nə guaʴ" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; ʴ → ˞, g → ɡ
+    frr_amr: ["maan", "maːn"],  // English Wiktionary, North Frisian maan, labelled Föhr-Amrum (kaikki.org North Frisian dump) "maan (Föhr-Amrum) masculine: man (adult male human); husband"; IPA: Same word and IPA as the row's man maan /maːn
+    auj: ["amə̀dən", "aˈmədən"],  // English Wiktionary, Appendix:Awjila Swadesh list "41 | husband | amə̀dən"; IPA: Row grave-accent stress convention; homonym lock man/husband
+    ruq: ["bărbat", "bərˈbat"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "husband = bărbat (man = bărbat, mascur)"; IPA: Same word and IPA as the row's man bărbat /bərˈbat (homonym lock man/husband)
   },
 };

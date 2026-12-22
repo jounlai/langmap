@@ -744,6 +744,14 @@ WORDS.who = {
     ja_rys: "ta",
     ja_mvi: "ta",
     rbb: "plain",
+    mns: "plain",
+    ket: "plain",
+    khv: "plain",
+    huz: "plain",
+    aqc: "plain",
+    kry: "plain",
+    gqu: "plain",
+    duu: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1454,5 +1462,13 @@ WORDS.who = {
     ja_rys: ["たる", "taɾu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | who? | taru (Hatoma: taa)" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; r → ɾ as in row (鳥 tuɾɨ); kana as row uses
     ja_mvi: ["たる", "taɾu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | who? | taru" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription, r → ɾ
     rbb: ["ʨhim̥əː", "tɕʰim̥əː"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | who? | ʨhim̥əː (Guang Ka siː, Mang Bang si dəh)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription; ʨh → tɕʰ
+    mns: ["хо̄ӈха", "ˈχoːŋχa"],  // English Wiktionary (Northern Mansi) via kaikki.org "хо̄ӈха | pron | who (general, unknown referent) | [ˈχoːŋχa]" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated IPA; row writes х as χ
+    ket: ["аня", "aɲa"],  // English Wiktionary (Ket) via kaikki.org "аня | pron | who, whom; which person | [a˩˥nʲa˥˧]" https://kaikki.org/dictionary/Ket/; IPA: stated IPA; row writes no tones and palatals as single symbols (ль /ʎ)
+    khv: ["гьиба", "hiba"],  // IDS (Khalilov & Lange), Khwarshi (Khwarshi dialect), via lexibank/ids "who? | гьиба | hiba" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    huz: ["сукӏу", "sukʼu"],  // IDS Hunzib via lexibank/ids "who? | сукІу | sukʼu" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    aqc: ["квири", "kʷiri"],  // IDS Archi (both varieties) via lexibank/ids "who? | квири | kʷiri" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes р as ɾ (лур /luɾ) [verifier: IDS gives kʷiri; row mostly writes р as r (30 cells vs 6 with ɾ, e.g. ванара /wanara), so follow the source]
+    kry: ["tiy", "tij"],  // IDS Kryz via lexibank/ids "who? | тий | tiy" https://github.com/lexibank/ids; IPA: IDS phonemic; row Latin y=j (yif /jif)
+    gqu: ["həŋ35 na42", "həŋ˧˥ na˦˨"],  // IDS Qau Kelao via lexibank/ids "who? | həŋ.35 na.42" https://github.com/lexibank/ids; IPA: IDS phonemic with tone numbers in the row's style
+    duu: ["ɑmi", "ɑmi"],  // Sun 1991 (Trung) via lexibank/suntb "Trung who 谁: ɑ³¹mi⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row
   }
 };

@@ -623,6 +623,11 @@ WORDS.rope = {
     twm: "thagpa",
     kl: "plain",
     gun: "plain",
+    sjd: "plain",
+    mns: "plain",
+    jya: "plain",
+    mzh: "plain",
+    orh: "plain",
   },
   family2: {
     tl: "calis",
@@ -1218,5 +1223,10 @@ WORDS.rope = {
     twm: ["thek55pᴀ53", "tʰek˥˥pᴀ˥˧"],  // Sun 1991 via lexibank suntb (MamaTshona) "MamaTshona 422_rope 绳子: thek⁵⁵pᴀ⁵³"; IPA: source transcription
     kl: ["allunaasaq", "aɬːunaːsaq"],  // Ordbogen Dansk-Grønlandsk (2003), Oqaasileriffik "reb sb ... et ene tyndere allunaasaq tykkere pituutaq"; IPA: regular orthography; ll = ɬː and aa = aː as in row (nillertoq /niɬːeχtoq/)
     gun: ["xã", "ʃã"],  // Wiktionary Mbyá Guaraní entry xã; en.wiktionary 'rope' translations "xã noun | rope, string"; IPA: row rule x = ʃ
+    sjd: ["нӯррь", "nuːrʲː"],  // en.wiktionary (kaikki.org Kildin Sami) 'нӯррь' "нӯррь [noun] /ˈnuːrʲː/ — rope" https://kaikki.org/dictionary/Kildin%20Sami/; IPA: stated IPA /ˈnuːrʲː/; row writes monosyllables without stress
+    mns: ["ква̄лыг", "ˈkʷaːlɪɣ"],  // en.wiktionary (kaikki.org Northern Mansi) 'ква̄лыг' "ква̄лыг [noun] [kʷaːlɪɣ] — rope" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated phonetic [kʷaːlɪɣ]; row puts initial stress on polysyllables
+    jya: ["tə-brᴇ", "təbrᴇ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | rope | tə brᴇ" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription
+    mzh: ["niyokw", "nijokʷ"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | the rope | niyokw | segments n i j o kʷ" https://wold.clld.org/; IPA: WOLD segments
+    orh: ["ʊrkʊn / uʃikən", "ʊrkʊn / uʃikən"],  // WOLD Oroqen vocabulary via lexibank/wold (two entries for 'the rope') "Oroqen | the rope | uʃikən; Oroqen | the rope | ʊrkʊn" https://wold.clld.org/; IPA: WOLD segments
   }
 };

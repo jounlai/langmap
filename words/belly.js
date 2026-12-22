@@ -729,6 +729,12 @@ WORDS.belly = {
     cuk: "plain",
     nzm: "plain",
     dbq: "plain",
+    sva: "plain",
+    fra_jer: "venter",
+    nrf_gg: "venter",
+    wym: "plain",
+    vep: "plain",
+    sjd: "coavje",
   },
   family2: {
     fkv: "mago",
@@ -1446,5 +1452,11 @@ WORDS.belly = {
     cuk: ["sapana", "sapana"],  // Constenla Umaña 2005 Chibchan comparative lexicon (lexibank constenlachibchan), San Blas Kuna "STOMACH / stomach — SanBlasKuna sapana (Constenla2005)" https://github.com/lexibank/constenlachibchan; IPA: regular Kuna orthography, row style (asu /asu/); source glosses stomach (one word for belly/stomach)
     nzm: ["mibungpui", "mibuŋpui"],  // Marrison 1967 (lexibank marrisonnaga); Peiros 2004 (peirosst) mibuŋ=pui "BELLY / belly — mi◦bung◦pui ; mi◦gu (Marrison1967)" https://github.com/lexibank/marrisonnaga; IPA: row spelling rules (ng = /ŋ/)
     dbq: ["lìɓi", "lìɓi"],  // Kraft 1981 Chadic Wordlists (lexibank kraftchadic), Daba "STOMACH / stomach — lìɓi (Kraft1981)" https://github.com/lexibank/kraftchadic; IPA: source transcription; row keeps low-tone grave and ɓ/ɗ in both fields (wìɗeŋ)
+    sva: ["ჴა̈დ", "qæd"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "belly — Svan ჴა̈დ" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row's script rule (ჴ→q as in ლაჴუ̂რა /laqwra/, ა̈→æ)
+    fra_jer: ["ventre", "vɑ̃tr"],  // Wiktionary Norman entry ventre "ventre m — (Jersey, Guernsey, anatomy) belly, stomach" https://en.wiktionary.org/wiki/ventre; IPA: row orthography rule (en→ɑ̃ as in dent /dɑ̃/, -tre→tr as in pêtre /pɛːtr/)
+    nrf_gg: ["ventre", "vɑ̃tr"],  // Wiktionary Norman entry ventre "ventre m — (Jersey, Guernsey, anatomy) belly, stomach" https://en.wiktionary.org/wiki/ventre; IPA: row orthography rule (en→ɑ̃ as in dent /dɑ̃/; -re→r as in arbre /arbr/)
+    wym: ["maoga", "ˈmaɔɡa"],  // Wiktionary Wymysorys Swadesh list (Module:Swadesh/data/wym) "85 belly — maoga" https://en.wiktionary.org/wiki/Module:Swadesh/data/wym; IPA: row orthography rule (ao→aɔ as in faojer /ˈfaɔjɐ/)
+    vep: ["vac", "vats"],  // Wiktionary Veps entry vac + Veps Swadesh list "vac (noun): belly; from Proto-Finnic *vacca" https://en.wiktionary.org/wiki/vac; IPA: row orthography rule (Veps c = ts)
+    sjd: ["чуэййв", "tʃuejːv"],  // Wiktionary Kildin Sami entry чуэййв + Kildin Swadesh list "чуэййв: stomach; belly (from Proto-Samic *čoavjē)" IPA: row Cyrillic rule as in пуэдтӭ /puedtʲe/, as in ле̄ййп)
   }
 };

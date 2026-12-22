@@ -734,6 +734,13 @@ WORDS.man = {
     dta: "plain",
     ja_rys: "plain",
     ja_mvi: "plain",
+    jya: "plain",
+    cic: "plain",
+    ket: "plain",
+    blc: "plain",
+    vep: "mees",
+    auj: "plain",
+    tlh: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1443,5 +1450,12 @@ WORDS.man = {
     dta: ["er", "er"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dagur "Dagur | man (n.) | er, ərgun kū" https://github.com/lexibank/robbeetstriangulation; IPA: Row's Robbeets transcription, read as IPA
     ja_rys: ["びぎどぅん", "biɡiduɴ"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Yaeyama Ishigaki "YaeyamaIshigaki | man (n.) | bigiduɴ (Hatoma: bigidumu)" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription (ɴ as in row あうさーん /ausaːɴ)
     ja_mvi: ["びきどぅむ", "bikidum"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | man (n.) | bikidum" https://github.com/lexibank/robbeetstriangulation; IPA: Source transcription; final syllabic m as in row むた /mta
+    jya: ["tə-tsa", "tətsa"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "290_manmaleperson | man (male person) | tə tsa"; IPA: Source transcription; row prefix convention (tə-rmi person)
+    cic: ["hattak", "hatːak"],  // English Wiktionary, Chickasaw hattak (IPA /hat.tak/): 'generally person; specifically man, male person' "hattak: 1. person 2. man, male person; IPA /hat.tak/"; IPA: Stated IPA /hat.tak/; row already writes hattak /hattak/ in monkey [verifier: Entry confirmed. The row's person cell is the same word, written hattak /hatːak with the geminate as ː (like issoba /isːoba), so the IPA is changed to match. Th]
+    ket: ["хиг", "hik"],  // English Wiktionary, Ket хиг (kaikki.org Ket dump) "хиг noun: man (adult male human being); husband — IPA [hiˑk͉˧], [hiˑɣ˧]"; IPA: Stated IPA (first variant), tone/length omitted like most row cells
+    blc: ["imlk", "ʔimlc"],  // English Wiktionary, Nuxalk imlk (kaikki.org Nuxalk dump) "imlk noun: man — IPA /ʔimlc/"; IPA: Stated IPA; matches the row's k → c convention (papink /papinc)
+    vep: ["mez'", "mezʲ"],  // English Wiktionary, Veps mezʹ (kaikki.org Veps dump) "mezʹ noun: man (adult male human); person, figure. From *meesi, variant of Proto-Finnic *mees"; IPA: Row's regular orthography, soft sign written ' and ʲ as in sar' /sarʲ
+    auj: ["amə̀dən", "aˈmədən"],  // English Wiktionary, Appendix:Awjila Swadesh list "37 | man (adult male) | amə̀dən; 41 | husband | amə̀dən"; IPA: Row convention: grave accent marks the stressed vowel (imìn /iˈmin, afìw /aˈfiw)
+    tlh: ["loD", "loɖ"],  // Okrand, The Klingon Dictionary (loD 'man, male'), as listed in Wiktionary Appendix:Klingon Swadesh list "man = loD (husband = loDnal)"; IPA: Row's Klingon notation: D = ɖ (HuD /xuɖ)
   }
 };

@@ -677,6 +677,9 @@ WORDS.uncle = {
     ses: "unknown",
     ctu: "split",
     acn: "unknown",
+    mic: "unknown",
+    khv: "unknown",
+    kpj: "split",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1296,5 +1299,8 @@ WORDS.uncle = {
     ses: ["hasay", "hasaj"],  // French Wiktionary, entry 'hasay', section songhaï koyraboro senni "hasay — Nom commun: (Famille) Oncle." https://fr.wiktionary.org/wiki/hasay; IPA: Row's regular Latin orthography (y = /j/, as in the row's other cells: nuune /nuːne/, ɲaa /ɲaː/); no stated IPA in source
     ctu: ["yumijel", "jumihel"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3: '*yumijel s hermano de mi padre'; index 'hermano de mi padre *yumijel' "*ichan s tio (hermano de mi madre); (index) tio m *ichan (hermano de mi madre)" https://archive.org/details/choldiccionarioed3; IPA: ch = tʃ as in the row. Mother's brother specifically; the dictionary gives no other word for tío [verifier: Ch'ol splits the two uncles: '*ichan s tio (hermano de mi madre)' and '*yumijel s hermano de mi padre'. The uncle.js rule says a split cell shows the FATHER'S b]
     acn: ["luŋ55phaʔ55", "luŋ˥˥pʰaʔ˥˥"],  // Sun 1991 via lexibank suntb (Achang) "Achang | uncle (maternal) | luŋ⁵⁵phaʔ⁵⁵; mau³⁵ — uncle (paternal, elder) | luŋ⁵⁵phaʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Source phonetic transcription; ph → pʰ and tone letters as in row (jiu khɔ → kʰɔ)
+    mic: ["ugtlamugsisl", "uktəlamuksisəl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry ugtlamugsisl "ugtlamugsisl Translation: His/her uncle ... Meanings: uncle ... Pronunciation Guide: uk·tê·la·muk·si·sêl; ntlamugsis -- my uncle" https://www.mikmaqonline.org/entries/u/ugtlamugsisl/ugtlamugsisl.html; IPA: Dictionary pronunciation guide; 3sg possessed form as row ugpaqam 'his/her back'
+    khv: ["ес", "es"],  // IDS Khwarshi (Khwarshi dialect) 'uncle' (lexibank ids) "2-510 uncle: ес, ишатІес хунду эс, обутІес хунду эс" https://github.com/lexibank/ids; IPA: IDS transliteration (es)
+    kpj: ["wɨlana", "wɨlana"],  // IDS Karajá 'uncle' (lexibank ids) "2-510 uncle: wɨlana; 2-511 mother's brother: laǰirə" https://github.com/lexibank/ids; IPA: IDS phonemic
   },
 };

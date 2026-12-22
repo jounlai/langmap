@@ -623,6 +623,11 @@ WORDS.stand = {
     cho: "plain",
     nrf: "plain",
     gun: "plain",
+    dng: "zhan",
+    vo: "steh",
+    duu: "plain",
+    jya: "rjap",
+    gld: "ili",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1203,5 +1208,10 @@ WORDS.stand = {
     cho: ["hikia", "hikia"],  // Byington, A Dictionary of the Choctaw Language (1915) "hikia, v. a. i. sing., to stand, Josh. 3: 13 … hikia, n., that which stands; a stand. hikia, a., standing, as hatak hikia." https://archive.org/details/choctawlanguag00byinrich; IPA: Row orthography, read letter for letter (singular-subject verb, like the row's sit bininli)
     nrf: ["dréchi", "dreʃi"],  // English Wiktionary (via kaikki.org Norman dump), dréchi (Jersey); dréchier (Cotentin) IPA /dre.ʃi/ "dréchi — verb: (Jersey) to stand upright. From Vulgar Latin *dīrēctiāre. | dréchier — to stand; IPA /dre.ʃi/ (Cotentin)" https://en.wiktionary.org/wiki/dr%C3%A9chi; IPA: Row rules é = e and ch = ʃ (as in chanter /ʃɑ̃te/). The Cotentin cognate dréchier has the same stated IPA /dre.ʃi/. Wiktionary's sténer and stanner (Jersey) mean 'endure' and 'support', so I did not use them.
     gun: ["ʼã", "ʔã"],  // English Wiktionary (kaikki.org Mbya Guarani dump), 'ã (verb) "'ã /ˈʔã/ — verb: to stand (to support oneself on the feet in an erect position). Inherited from Proto-Tupi-Guarani *ʔam." https://en.wiktionary.org/wiki/%27%C3%A3; IPA: IPA stated in the entry. Stress is not written on the monosyllable.
+    dng: ["зан", "tsæ̃˦"],  // en.wiktionary 站 (zh-pron Dungan field) "站 ... ... # to stand" https://en.wiktionary.org/wiki/站; IPA: tone 3 = ˦ (row сы3 'four' sɹ̩˦); ан = æ̃ (row сан sæ̃); з = ts (row зуә tsuə)
+    vo: ["stanön", "staˈnøn"],  // Wood, Dictionary of Volapük (1889); vo.wiktionary stanön "Wood: 'Stand, to : stanön'; vo.wiktionary stanön: '{{t|en|stand}}'" https://archive.org/download/dictionaryofvola00woodiala; IPA: regular Volapük verb in -ön, stress on final syllable as row seadön /seaˈdøn, fidön /fiˈdøn
+    duu: ["pɑʔdɑŋ", "pɑʔdɑŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb (Trung) "Trung-569_stand: pɑ̆ʔ⁵⁵dɑŋ⁵⁵" https://github.com/lexibank/suntb; IPA: row convention: Sun forms with tones and breves dropped
+    jya: ["ka-rjap", "karjap"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-569_stand: ka_rjap" https://github.com/lexibank/suntb; IPA: row verb style ka-za /kaza, ka-rma /karma
+    gld: ["илиори", "iliori"],  // en.wiktionary илиори (Nanai) via kaikki.org; 'stand' translation table gives или- "илиори (verb) :: to stand" IPA: Nanai Cyrillic read letter by letter as row омиори /omiori
   }
 };

@@ -872,6 +872,8 @@ WORDS.window = {
     mev: "plain",
     crk: "plain",
     tok: "plain",
+    cic: "plain",
+    stq: "fenestra",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1697,5 +1699,7 @@ WORDS.window = {
     mev: ["fìnɛ́ɛ̄trɛ̀", "fìnɛ́ɛ̄trɛ̀"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.69 "fìnɛ́ɛ̄trɛ̀ n fenêtre Syn. wélēnà, wénā" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied
     crk: ["ᐚᓭᓇᒫᐣ", "waːseːnamaːn"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same form as the cr row's window cell "wâsênamân NI-1 — window (CW); Alternatives wâsênamâwin, wâsênikan; RapidWords: Window (6.5.2.5)" https://itwewina.altlab.app/search?q=wâsênamân; IPA: SRO: â=aː, ê=eː; identical to the cr row ᐚᓭᓇᒫᐣ /waːseːnamaːn
     tok: ["lupa", "ˈlupa"],  // lipu Linku Toki Pona dictionary (api.linku.la); pu (Lang 2014) "lupa — hole, pit, cave, doorway, window, portal; pu: NOUN door, hole, orifice, window" https://api.linku.la/v1/words?lang=en; IPA: Toki Pona letters read as written, initial stress as in row (telo /ˈtelo)
+    cic: ["aahashtahliʼ", "aːhaʃtahliʔ"],  // en.wiktionary 'window' translation table "* Chickasaw: {{t+|cic|aahashtahli'}}, {{t+|cic|winda'}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: aa = aː (yaakniʼ /jaːkniʔ), sh = ʃ, hl = ɬ cluster as written lh, ʼ = ʔ [verifier: The table confirms aahashtahli' (alongside winda'). In the row's spelling only lh is ɬ, and hl is a plain h + l sequence, so the drafted ɬ is not supported. Cor]
+    stq: ["Finster", "ˈfɪnstər"],  // en.wiktionary 'window' translation table (Saterland Frisian) "*: Saterland Frisian: {{t+|stq|Finster}}" https://en.wiktionary.org/wiki/window; IPA: row orthography: i = ɪ (Fisk /fɪsk), -er = ər (Woater /ˈvɔːtər), initial stress
   },
 };

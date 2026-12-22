@@ -358,6 +358,7 @@ WORDS.revolution = {
     fit: "roll",
     smn: "plain",
     fkv: "roll",
+    tlh: "plain",
   },
   family2: {
     fkv: "overturn",
@@ -669,6 +670,7 @@ WORDS.revolution = {
         fit: "loan",
         smn: "plain",
         fkv: "loan",
+        tlh: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -971,6 +973,7 @@ WORDS.revolution = {
         fit: "revolutio",
         smn: "plain",
         fkv: "revolutio",
+        tlh: "plain",
       },
       family2: {
         lez: "inqilab",
@@ -1277,5 +1280,6 @@ WORDS.revolution = {
     fit: ["revulysjuuni", "ˈreʋulyʃuːni"],  // Swedish–Meänkieli dictionary (Giellatekno, Nettidigisanat), lookup revolution "revolution (N) 1. (N) revulysjuuni , (N) vallankummous , (N) vallankumous" https://sanat.gtdict-02.uit.no/swe/fit/?lookup=revolution; IPA: Row orthography; sj = ʃ as in row sushi susji /ˈsuʃi/; first-listed
     smn: ["vääldikomettem", "ˈvæːldikometːem"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "vallankumous → vääldikomettem (smn, N)" https://satni.org/; IPA: row rules: ää=/æː/, tt=/tː/ (cf. vääri /ˈvæːri/, itten /ˈitːen/)
     fkv: ["revolusuuni / vallankummous", "ˈreʋolusuːni / ˈʋɑlːɑnˌkumːous"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup revolusjon "revolusjon (subst.) (subst.) revolusuuni, (subst.) vallankummous" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=revolusjon; IPA: Row orthography: v = ʋ, geminates = ː, initial stress, compound secondary stress
+    tlh: ["Daw'", "ɖɑwʔ"],  // The Klingon Dictionary (TKD) via boQwI' data "Daw' | n | revolt, revolution | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (D→ɖ, a→ɑ, '→ʔ)
   }
 };

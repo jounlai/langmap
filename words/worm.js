@@ -590,6 +590,14 @@ WORDS.worm = {
     nrf: "wrmis",
     vro: "plain",
     gun: "plain",
+    jya: "plain",
+    cic: "plain",
+    ket: "plain",
+    gld: "plain",
+    auj: "plain",
+    hai: "plain",
+    tlh: "plain",
+    fra_jer: "wrmis",
   },
   family2: {
     pt_br: "wrmis",
@@ -1150,5 +1158,13 @@ WORDS.worm = {
     nrf: ["vèr", "vɛr"],  // English Wiktionary, Norman vèr (Jersey) + 'worm' translation table "vèr — (Jersey) worm; derived: vèr dé tèrre 'earthworm', vèr à souaie 'silkworm'" https://en.wiktionary.org/wiki/v%C3%A8r; IPA: Row rule è = ɛ with final r sounded (vèrt /vɛr/, tèrre /tɛr/)
     vro: ["husś", "husʲː"],  // English Wiktionary (kaikki.org Võro dump), husś "husś /ˈ(h)usʲː/ — noun: 1. worm 2. snake. Possibly onomatopoeic. See Estonian uss." https://en.wiktionary.org/wiki/hus%C5%9B; IPA: IPA stated in the source, written like the row's snake cell husś /husʲː/. One word covers worm and snake (homonym lock with snake).
     gun: ["evoʼi", "evoˈʔi"],  // English Wiktionary (kaikki.org Mbya Guarani dump), evo'i "evo'i — noun: worm; earthworm. Inherited from Proto-Tupi-Guarani *t͡seβoʔi ('worm')." https://en.wiktionary.org/wiki/evo%27i; IPA: Row rules: ʼ = ʔ with final stress, as in xiviʼi /ʃiviˈʔi/
+    jya: ["kʰɐ rdə lu", "kʰɐrdəlu"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong, 166_earthworm khɐ rdə lu "166_earthworm | earthworm | khɐ rdə lu (also 169 insect/worm kə lu)"; IPA: Source transcription, aspiration written kʰ in IPA as in the row (ʃək phu /ʃəkpʰu, ta rkham /tarkʰam) [verifier: suntb 166_earthworm = khɐ rdə lu confirmed; the row writes aspiration as kʰ/pʰ in the surface too (snake kʰa wrjɛ, wind kʰa li, husband pʰa wja), so the surface]
+    cic: ["isso̱sh", "isːõːʃ"],  // English Wiktionary, Chickasaw isso̱sh (kaikki.org dump) "isso̱sh noun: worm; bug, insect; parasite — IPA /isˈsõːʃ/; from Proto-Muskogean *i¢sonksiCo"; IPA: Stated IPA, geminate written ː and no stress mark as in the row's issoba /isːoba
+    ket: ["кинь", "kiɲ"],  // English Wiktionary, Ket кинь (kaikki.org Ket dump) "кинь noun: worm — IPA [kiˑnʲ˧]; inherited from Proto-Ketic *kinʲ 'worm'"; IPA: Stated IPA, нь written ɲ and tone/length omitted as in the row (көнь /kœɲ)
+    gld: ["пэнтэ", "pəntə"],  // English Wiktionary, Nanai пэнтэ (kaikki.org Nanai dump) "пэнтэ noun: earthworm. From Proto-Tungusic *pente"; IPA: Row's regular Cyrillic rule э = ə (тэвэксэ /təwəksə)
+    auj: ["takùkt", "taˈkukt"],  // English Wiktionary, Appendix:Awjila Swadesh list "50 | worm | takùkt"; IPA: Row grave-accent stress convention (tafùt /taˈfut)
+    hai: ["sag", "saɡ"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "worm = sag"; IPA: Row rules: g = ɡ (tlag /tɬaɡ)
+    tlh: ["ghargh", "ɣɑrɣ"],  // Okrand, The Klingon Dictionary (ghargh 'serpent, worm'), as listed in Wiktionary Appendix:Klingon Swadesh list "worm = ghargh"; IPA: Same word and IPA as the row's snake ghargh /ɣɑrɣ (homonym lock snake/worm)
+    fra_jer: ["vèr", "vɛr"],  // English Wiktionary, Norman vèr, labelled Jersey (kaikki.org Norman dump) "vèr (Jersey) masculine: worm"; IPA: Row's regular rule è = ɛ, final r kept (tèrre /tɛr)
   }
 };

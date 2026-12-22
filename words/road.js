@@ -759,6 +759,11 @@ WORDS.road = {
     nij: "plain",
     tdd: "plain",
     ksh: "strata",
+    sjd: "plain",
+    blc: "plain",
+    stq: "wegaz",
+    duu: "plain",
+    jya: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1505,5 +1510,10 @@ WORDS.road = {
     nij: ["karatak", "karatak"],  // ABVD Dayak Ngaju (language 154); Katingan also karatak ""road/path: karatak"" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form
     tdd: ["ᥖᥣᥒᥰ", "taːŋ˥"],  // English Wiktionary ᥖᥣᥒᥰ (Tai Nüa), via kaikki.org; IDS Dehong "Wiktionary: "ᥖᥣᥒᥰ (täang) noun — way, road, path. From Proto-Southwestern Tai *daːŋ"; IDS Dehong path: "ta:ŋ.2 ʔɔn.5"" https://en.wiktionary.org/wiki/ᥖᥣᥒᥰ; IPA: Tone mark ᥰ = ˥ in the row (ᥜᥭᥰ faj˥, ᥛᥣᥰ maː˥); IDS tone 2
     ksh: ["Stroß", "ʃtʁɔːs"],  // en.wiktionary 'Stroß' (Central Franconian), via kaikki.org "Stroß f (plural Stroße, diminutive Strößje [Ripuarian] or Sträßche) — street; road; IPA /ʃtʀɔːs/" https://en.wiktionary.org/wiki/Stroß; IPA: Stated by the source as /ʃtʀɔːs/. The uvular r is written ʁ to match the row (drinke /ˈdʁɪŋkə/). The Ripuarian diminutive Strößje is given, but the entry is not labelled Kölsch alone.
+    sjd: ["ва̄рр", "vaːrː"],  // English Wiktionary ва̄рр (Kildin Sami), via kaikki.org "ва̄рр (vārr) noun: course, vector; way, road. IPA /ˈvaːrː/. From Proto-Sami *fārō" IPA: Wiktionary IPA; the row marks no stress (кэ̄рр /kɛːrː/)
+    blc: ["mnmnta", "mnmnta"],  // English Wiktionary mnmnta (Nuxalk), via kaikki.org "mnmnta noun — path, road; IPA /mnmnta/ (category blc:Roads)" https://en.wiktionary.org/wiki/mnmnta; IPA: Wiktionary IPA
+    stq: ["Wai", "vaːi"],  // English Wiktionary Wai / wai (Saterland Frisian), via kaikki.org "Wai noun (masculine): way; plural Weege. From Old Frisian wei. (spelling wai: IPA /vaːi/)" https://en.wiktionary.org/wiki/Wai; IPA: Wiktionary IPA on the spelling wai; capitalised noun as the row writes nouns
+    duu: ["mɯlŏŋ", "mɯlŏŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | road / way | mɯ³¹lŏŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
+    jya: ["tʂə la", "tʂəla"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | road / way | tʂə la" https://github.com/lexibank/suntb; IPA: source transcription; unprefixed two-syllable noun spaced like the row's sŋon mbo
   }
 };

@@ -397,6 +397,7 @@ WORDS.culture = {
     sc: "till",
     cbk: "till",
     cab: "plain",
+    tlh: "plain",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -744,6 +745,7 @@ WORDS.culture = {
         sc: "loan",
         cbk: "loan",
         cab: "plain",
+        tlh: "plain",
       },
       family2: {
         tl: "own",
@@ -1088,6 +1090,7 @@ WORDS.culture = {
         sc: "kultur",
         cbk: "kultur",
         cab: "plain",
+        tlh: "plain",
       },
       family2: {
         tl: "plain",
@@ -1434,5 +1437,6 @@ WORDS.culture = {
     sc: ["cultura", "kulˈtura"],  // en.Wiktionary Sardinian cultura (via kaikki.org) "cultura (noun): culture"; IPA: regular LSC spelling, penultimate stress marked as in the row (mandiˈɡare)
     cbk: ["cultura", "kulˈtuɾa"],  // English Wiktionary cultura (Chavacano), via kaikki.org "cultura (Chavacano, noun) — culture (tradition of values in human societies)" https://en.wiktionary.org/wiki/cultura; IPA: Spanish-based orthography as the row writes it (agua ˈaɡwa, fuego ˈfweɡo); penultimate stress
     cab: ["anichigu", "anitʃiɡu"],  // Ramos (coord.) 2014, Diccionario de las lenguas de Honduras: CULTURA 'G. anichigu. I. culture'; also CIVILIZACIÓN 'G. anichigu' "CULTURA Conocimientos y costumbres de un grupo humano. Ch. twa'chir. G. anichigu. I. culture. / Garüdia: anichigu (a-ni-chi-gu), n." https://archive.org/details/diccionario-de-las-lenguas-de-honduras; IPA: regular orthography; ch = tʃ as row (úguchu /uɡutʃu) [verifier: The Honduras dictionary confirms anichigu under CULTURA and CIVILIZACIÓN. The draft's claim that Garüdia supports it is wrong: Garüdia glosses anichigu as 'wisd]
+    tlh: ["meHghem", "mɛxɣɛm"],  // boQwI' data (klingon-assistant-data mem-08-m.xml), Saarbrücken qepHom'a' 2016 "meHghem | n | arts, the arts, culture" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping H→x, gh→ɣ, e→ɛ (Hoch /xotʃ)
   }
 };

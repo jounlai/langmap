@@ -580,6 +580,8 @@ WORDS.ice = {
     rue: "ledus",
     gum: "plain",
     dta: "zuke",
+    vo: "plain",
+    blc: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1130,5 +1132,7 @@ WORDS.ice = {
     rue: ["лед", "led"],  // Kerča, Словник русинсько-руськый (2007) "лед т БГ БС ЕБ ЛД ЛЧ ЯГ ЯЯ =лёд; *(град) =град; *—ы ся крянули =лёд тронулся" https://archive.org/details/rsyn-1; IPA: Cyrillic reading; one syllable, so no stress mark (like the row's зуб /zub/)
     gum: ["sresrug", "ʂeʂuk"],  // Huber & Reed 1992 (lexibank/hubercolumbian), Guambiano "Guambiano ICE: ɕeɕuk" https://github.com/lexibank/hubercolumbian; IPA: Huber ɕ = row sr /ʂ/; final k = g
     dta: ["ǯuku / meis", "dʒuku / meis"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur ICE: ǯuku; meis" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention (ǯ → dʒ); source gives two words
+    vo: ["glad", "ɡlad"],  // vo.wiktionary 'glad' (VpVöd entry; quotes Schleyer's Wörterbuch); en.wiktionary 'ice' translations: Volapük glad "vöd=glad |klad=subsat |pron=ɡlad |WW=Eis" https://vo.wiktionary.org/wiki/glad; IPA: stated pron ɡlad
+    blc: ["cum", "xʷum"],  // en.wiktionary (kaikki.org Nuxalk) 'cum' "cum [noun] /xʷum/ — ice" https://kaikki.org/dictionary/Nuxalk/; IPA: stated IPA
   }
 };

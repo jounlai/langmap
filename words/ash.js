@@ -693,6 +693,11 @@ WORDS.ash = {
     agr: "plain",
     cuk: "plain",
     dta: "hunesu",
+    tlh: "plain",
+    fra_jer: "cinis",
+    nrf_gg: "cinis",
+    pjt: "plain",
+    pms: "cinis",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1361,5 +1366,10 @@ WORDS.ash = {
     agr: ["yuku", "juku"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex), Aguaruna "Aguaruna 4_ashes: juku; comment under 'dust' jukuukuntu: "yuku 'ash' kuntu ..."" https://github.com/lexibank/northperulex; IPA: Dataset IPA j=/j/ (water jumi = row yumi /jumi); spelling yuku given in the source comment
     cuk: ["buru", "puɾu"],  // Constenla 2005 (lexibank/constenlachibchan), San Blas Kuna "SanBlasKuna ASH: puɾu" https://github.com/lexibank/constenlachibchan; IPA: Constenla IPA; row writes /p/ as b (burwa /puɾwa)
     dta: ["unsə", "unsə"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur ASH: unsə" https://github.com/lexibank/robbeetstriangulation; IPA: Row convention, same source
+    tlh: ["tIpqan", "tʰɪpʰqʰɑn"],  // boQwI' data (qep'a' 26, 2019) "tIpqan | n:inhpl | ash, ashes" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (t→tʰ, p→pʰ, q→qʰ, I→ɪ)
+    fra_jer: ["chendre", "ʃɑ̃dr"],  // Wiktionary 'ash' translations + Norman entry chendre "Norman: chendre f (Jersey, Guernsey); chendre: ash, cinder" https://en.wiktionary.org/wiki/chendre; IPA: row orthography rule (ch→ʃ as in chent /ʃɑ̃/, en→ɑ̃, final -re→r as in livre /livr/)
+    nrf_gg: ["chendre", "ʃɑ̃dr"],  // Wiktionary 'ash' translations (Norman) "Norman: chendre f (Jersey, Guernsey)" https://en.wiktionary.org/wiki/ash; IPA: row orthography rule (ch→ʃ as in chent /ʃɑ̃/, -re→r as in arbre /arbr/)
+    pjt: ["unu", "ˈunu"],  // Wiktionary Pitjantjatjara entry unu "unu (noun): ashes" https://en.wiktionary.org/wiki/unu; IPA: row orthography rule (transparent; initial stress as in ˈapu)
+    pms: ["sënner", "ˈsəner"],  // Wiktionary Piedmontese Swadesh list (Module:Swadesh/data/pms); 'ash' translations give sëner f "168 ash — sënner" https://en.wiktionary.org/wiki/Module:Swadesh/data/pms; IPA: row orthography rule (ë→ə; double consonant single as in pess /pes/)
   }
 };

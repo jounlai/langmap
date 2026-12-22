@@ -628,6 +628,11 @@ WORDS.fruit = {
     bnn: "plain",
     tay: "plain",
     nrf: "fructus",
+    mns: "plain",
+    kgg: "plain",
+    ruq: "plain",
+    hai: "plain",
+    fra_jer: "fructus",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1223,5 +1228,10 @@ WORDS.fruit = {
     bnn: ["laas", "laas"],  // 原住民族語言線上詞典 (郡群布農語) "laas=（植物的）果實"; IPA: row orthography rule
     tay: ["bway", "bwaj"],  // 原住民族語言線上詞典 (賽考利克泰雅語) "bway=水果 ; bway=果實"; IPA: row orthography rule
     nrf: ["frit", "fri"],  // Wiktionary Norman entry frit (Jersey) "frit noun | fruit | Jersey masculine"; IPA: row's Jèrriais rule: final t silent (cf. cat /ka/)
+    mns: ["пил", "pil"],  // English Wiktionary, Northern Mansi пил (kaikki.org Northern Mansi dump) "пил noun: berry; fruit (in general) — IPA [ˈpil]; from Proto-Uralic *pola"; IPA: Stated IPA
+    kgg: ["dzoŋdzɐŋ", "dzoŋdzɐŋ"],  // Aaley & Bodt 2020, New Kusunda data: A list of 250 concepts (CALC in Practice 3.4), via Wiktionary Appendix:Kusunda Swadesh list "54 | fruit | ʣoŋ.ʣɐŋ"; IPA: Source is phonetic IPA; syllable dots dropped and ʣ written dz as in the row (dza fire)
+    ruq: ["plod", "plot"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "fruit = plod"; IPA: Row's regular orthography incl. final devoicing (drob /drop)
+    hai: ["g̱áan", "ɢɑ́ːn"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "fruit = g̱áan"; IPA: Row's regular Alaskan Haida rules: g̱ = ɢ, áa = ɑ́ː (g̱ándl /ɢándl, táan /tʰɑ́ːn)
+    fra_jer: ["frit", "fri"],  // English Wiktionary, Norman frit, labelled Jersey (kaikki.org Norman dump) "frit (Jersey) masculine: fruit"; IPA: Row's regular rule: final consonant silent (pid /pi, nez /neː)
   }
 };

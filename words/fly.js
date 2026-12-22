@@ -650,6 +650,7 @@ WORDS.fly = {
     gun: "plain",
     hch: "plain",
     cag: "plain",
+    sva: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1268,5 +1269,6 @@ WORDS.fly = {
     gun: ["veve", "veˈve"],  // Dooley, Léxico Guarani Mbyá (TuLeD/gerarditupi); Cadogan 1992 Diccionario mbya-guaraní–castellano (lexibank chacolanguages) "FLY (MOVE THROUGH AIR) — βeβe (Dooley); fly (vb) — veve (Cadogan 1992)" https://github.com/lexibank/tuled; IPA: row writes v as /v/ (yvyra /ɨvɨˈɾa/) with final stress
     hch: ["wie", "wie"],  // Miller 1984 (lexibank utoaztecan); Pharao Hansen 2020 (pharaocoracholaztecan), Huichol "FLY (MOVE THROUGH AIR) — Huichol wie (Miller1984); wiya 'Fly (v)' (Pharao2020)" https://github.com/lexibank/utoaztecan; IPA: practical orthography read as the row
     cag: ["fɔʔjɔ", "fɔʔjɔ"],  // Seelwische 1980 Diccionario nivaclé (lexibank chacolanguages) "FLY (MOVE THROUGH AIR) / fly (vb) — fô'yô (seelwische1980)" https://github.com/lexibank/chacolanguages; IPA: row converts Seelwische orthography to phonemic form in both fields (inôʼt → inɔʔt): ô=ɔ, '=ʔ, y=j
+    sva: ["ლიპე̄ნა̄̈ლ", "lipʼeːnæːl"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to fly — Svan ლიპე̄ნა̄̈ლ" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule (პ→pʼ, macron = length as in row earthquake ...ნა̈̄ლ /næːl/)
   }
 };

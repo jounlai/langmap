@@ -663,6 +663,18 @@ WORDS.skin = {
     nbl: "plain",
     pmi: "plain",
     twm: "plain",
+    tlh: "plain",
+    mns: "plain",
+    ket: "plain",
+    cic: "plain",
+    khv: "plain",
+    huz: "plain",
+    bdk: "plain",
+    kry: "plain",
+    kpj: "plain",
+    plg: "plain",
+    duu: "plain",
+    jya: "plain",
   },
   family2: {
     tr: "teri",
@@ -1294,5 +1306,17 @@ WORDS.skin = {
     nbl: ["isikhumba", "isikʰumba"],  // DBE Natural Sciences and Technology terminology (Grade 4 CAPS), English–isiNdebele (SADiLaR Lwimi Links) "291. skin isikhumba" https://lwimilinks.sadilar.org/media/documents/Natural_Sciences_and_Technology_English_and_isiNdebele_DBE.pdf; IPA: Regular isiNdebele spelling (kh = kʰ)
     pmi: ["rə53", "rə˥˧"],  // Sun 1991 via lexibank suntb (TaobaPumi) "TaobaPumi 266_skin 皮肤: rə⁵³"; IPA: source transcription
     twm: ["phe55khu53", "pʰe˥˥kʰu˥˧"],  // Sun 1991 via lexibank suntb (MamaTshona) "MamaTshona 266_skin 皮肤: phe⁵⁵khu⁵³"; IPA: source transcription
+    tlh: ["DIr", "ɖɪr"],  // TKD via boQwI' data (klingon-assistant-data mem-03-D.xml) "DIr | n:body | skin | [1] {TKD}" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping D→ɖ, I→ɪ (Sor DIr /ʂor ɖɪr in the bark cell)
+    mns: ["алписов", "ˈalpisow"],  // English Wiktionary (Northern Mansi) via kaikki.org "алписов | noun | skin (on the body) | [ˈalpiˌsoβ], [ˈalpiˌsow]" https://kaikki.org/dictionary/Northern%20Mansi/; IPA: stated IPA variant [ˈalpiˌsow]; row writes в as w (вит /wit)
+    ket: ["и", "i"],  // English Wiktionary (Ket) via kaikki.org "и | noun | skin, pelt, fur | [iˑ˧]" https://kaikki.org/dictionary/Ket/; IPA: stated IPA, tone dropped as in the row
+    cic: ["hakshop", "hakʃop"],  // English Wiktionary (Chickasaw) entry hakshop; Munro & Willmond-based "hakshop … IPA /hak.ʃop/ … # skin # rind # shell # bark" https://en.wiktionary.org/wiki/hakshop; IPA: stated IPA
+    khv: ["хъал / холӏу", "qal / χotɬu"],  // IDS Khwarshi (Khwarshi dialect) via lexibank/ids "skin, hide | хъал, холІу | qal, xoƛu" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes х as χ and лӏ as tɬ (хилӏа /χitɬa)
+    huz: ["беш", "beʃ"],  // IDS Hunzib via lexibank/ids "skin, hide | беш, ма̇га, хъа̇лІу | beš" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    bdk: ["лаьгӏ", "læʕ"],  // IDS Budukh via lexibank/ids "skin, hide | лаьгІ, хІич, къабугъ | läʕ" https://github.com/lexibank/ids; IPA: IDS phonemic;
+    kry: ["ğiç", "ʁitʃ"],  // IDS Kryz via lexibank/ids "skin, hide | гъич | ɣič" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes ğ as ʁ (balığ /balɨʁ), ç=tʃ
+    kpj: ["tɨ", "tɨ"],  // IDS Karajá via lexibank/ids "skin, hide | tɨ" https://github.com/lexibank/ids; IPA: IDS phonemic
+    plg: ["loʔok", "loʔok"],  // IDS Pilagá via lexibank/ids "skin, hide | 'l-oʔok (also 'shell')" https://github.com/lexibank/ids; IPA: IDS phonemic, hyphen dropped
+    duu: ["ɑŋpɯn", "ɑŋpɯn"],  // Sun 1991 (Trung) via lexibank/suntb; Wiktionary translation vngpeun "Trung skin 皮肤: ɑŋ³¹pɯ̆n⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones/breve dropped as in the row
+    jya: ["tə-ndʐi", "təndʐi"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong skin 皮肤: tə ndʐi" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription in the row's prefix style
   }
 };

@@ -601,6 +601,11 @@ WORDS.many = {
     dta: "plain",
     rbb: "plain",
     pbb: "plain",
+    hai: "plain",
+    niu: "plain",
+    tkl: "plain",
+    rap: "plain",
+    pms: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1175,5 +1180,10 @@ WORDS.many = {
     dta: ["bara:n", "baraːn"],  // Robbeets et al. 2021 Transeurasian triangulation dataset (lexibank robbeetstriangulation), Dagur "Dagur | many | bara:n ; many | walan" https://github.com/lexibank/robbeetstriangulation; IPA: Same transcription the row uses (ewe: /eweː, ke:li /keːli), colon = length
     rbb: ["kɨn", "kɨn"],  // Deepadung et al. Palaung survey (lexibank deepadungpalaung), Rumai Palaung Nan Sang "NanSang | many | kɨn (Guang Ka, Mang Bang: ɡɨn)" https://github.com/lexibank/deepadungpalaung; IPA: Source phonetic transcription; row uses the same Nan Sang list, toneless
     pbb: ["kuh", "kuh"],  // Huber & Reed 1992 Vocabulario comparativo (lexibank hubercolumbian), Páez "Paez | many | kuh" https://github.com/lexibank/hubercolumbian; IPA: Source transcription; same h-final notation as row (yuh /juh)
+    hai: ["kwáan", "kʰʷɑ́ːn"],  // Wiktionary Appendix:Haida Swadesh list (from Lachler, Dictionary of Alaskan Haida) "|wrd018=kwáan (18 = many)" https://en.wiktionary.org/wiki/Appendix:Haida_Swadesh_list; IPA: row's Alaskan Haida rule: k→kʰ (kún /kʰún), w-labialized (ḵwaa /qʰʷaː), accented áa→ɑ́ː (táan /tʰɑ́ːn)
+    niu: ["loga", "loŋa"],  // Sperlich 1997, Tohi Vagahau Niue / Niue Language Dictionary, via Pollex-Online "PN.LOGA | Loga | Many, plenty | (Sph)" https://pollex.org.nz/language/niue/?page=21; IPA: Niuean g = ŋ, as the row writes it (lagi /laŋi, mouga /mouŋa)
+    tkl: ["lahi", "lahi"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online "Tokelau | Lahi | Large; many, much; loud (voice)" https://pollex.org.nz/source/57/?page=30; IPA: regular spelling; same form as the row's big lahi /lahi (homonym lock big/many from the source)
+    rap: ["rahi", "ɾahi"],  // Fuentes 1960 (also Weber) via Pollex-Online, Easter Island "PN.LASI | Rahi | More, much, many; large. Many (Wbr). | (Fts)" https://pollex.org.nz/language/easter-island/?page=11; IPA: row's rule r→ɾ (riva /ɾiva)
+    pms: ["vàire", "ˈvajre"],  // Wiktionary Appendix:Piedmontese Swadesh list "18 | many | tant, vàire" https://en.wiktionary.org/wiki/Appendix:Piedmontese_Swadesh_list; IPA: regular spelling: grave accent marks stress, ai→aj (cf. stèila /ˈstɛjla)
   }
 };

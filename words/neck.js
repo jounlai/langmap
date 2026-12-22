@@ -719,6 +719,15 @@ WORDS.neck = {
     agr: "plain",
     shp: "plain",
     dta: "kujuxun",
+    tlh: "plain",
+    huz: "plain",
+    kry: "gardan",
+    rap: "plain",
+    kpj: "plain",
+    moc: "plain",
+    plg: "plain",
+    duu: "plain",
+    jya: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1418,5 +1427,14 @@ WORDS.neck = {
     agr: ["suwe", "suwɨ"],  // Johansson 2021 via NorPeruLex (lexibank/northperulex); also Amazonian Voices (awajun suwɨ) "Aguaruna 103_neck: suwɨ" https://github.com/lexibank/northperulex; IPA: Dataset IPA; row writes ɨ as e (dase /dasɨ)
     shp: ["texo", "tɨʂo"],  // Amazonian Voices (lexibank/amazonianvoices), Shipibo-Konibo "shipibokonibo NECK: tɨʂo" https://github.com/lexibank/amazonianvoices; IPA: Dataset IPA; row writes ɨ as e and ʂ as x (oxe /oʂɨ)
     dta: ["xuǯu", "xudʒu"],  // Robbeets et al. 2021 (lexibank/robbeetstriangulation), Dagur "Dagur NECK: xuǰu" https://github.com/lexibank/robbeetstriangulation; IPA: Row is from the same dataset (tree mo:də, stone čolō); ǰ/ǯ → dʒ as in row ǯagusa /dʒaɡusa [verifier: Source 23_neckn xuǰu (segments ǰ/dʒ) confirmed; the row writes this affricate as ǯ throughout (gaǯiri, ǯagusa, ǯurəgə, ǯun), so surface xuǯu for row consistency]
+    tlh: ["mong", "moŋ"],  // TKD via boQwI' data (klingon-assistant-data mem-08-m.xml) "mong | n:body | neck | [1] {TKD}" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping ng→ŋ (tIr ngogh /tʰɪr ŋoɣ)
+    huz: ["боло", "bolo"],  // IDS Hunzib via lexibank/ids "neck | боло, кІесери | bolo" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    kry: ["gardan", "ɡardan"],  // IDS Kryz via lexibank/ids "neck | гардан | gardan" https://github.com/lexibank/ids; IPA: IDS phonemic transcription
+    rap: ["ngao", "ŋao"],  // IDS Rapa Nui (Weber) via lexibank/ids; Englert ŋao; Wiktionary translation ŋao "neck | ŋao; Englert ŋao; Rouss gao; Thom ngao" https://github.com/lexibank/ids; IPA: IDS phonemic; row spells ŋ as ng (paihenga /paiheŋa)
+    kpj: ["lɔti", "lɔti"],  // IDS Karajá via lexibank/ids "neck | lɔti" https://github.com/lexibank/ids; IPA: IDS phonemic
+    moc: ["lqosot", "lqosot"],  // IDS Mocoví via lexibank/ids "neck | l-ḳosot" https://github.com/lexibank/ids; IPA: IDS phonemic; row style ḳ→q, no hyphen
+    plg: ["loqosot", "loqosot"],  // IDS Pilagá via lexibank/ids "neck | lo-ḳosot" https://github.com/lexibank/ids; IPA: IDS phonemic; ḳ→q, no hyphen as in the row (lowaq)
+    duu: ["liŋɡɯi", "liŋɡɯi"],  // Sun 1991 (Trung) via lexibank/suntb "Trung neck 脖子: liŋ⁵⁵gɯi⁵³" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones dropped as in the row (dɯɡɯi)
+    jya: ["tə-mki", "təmki"],  // Sun 1991 (Maerkang rGyalrong) via lexibank/suntb "MaerkangrGyalrong neck 脖子: tə mki" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription in the row's prefix style
   }
 };

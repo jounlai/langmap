@@ -647,6 +647,9 @@ WORDS.hear = {
     bnn: "plain",
     trv: "plain",
     gun: "plain",
+    stq: "hauz",
+    jup: "plain",
+    orh: "doldi",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1264,5 +1267,8 @@ WORDS.hear = {
     bnn: ["taʼaza", "taʔaða"],  // 原住民族語言線上詞典 (郡群布農語) "taʼaza=聽 ; ta-azaa=聽"; IPA: row rule z→ð, ʼ→ʔ
     trv: ["qbahang", "qbahaŋ"],  // 原住民族語言線上詞典 (太魯閣語) "qbahang=聽到；聽見"; IPA: row orthography rule
     gun: ["endu", "endu"],  // Wiktionary Mbyá Guaraní entry endu "endu verb | to hear"; IPA: row orthography rule
+    stq: ["here", "ˈheːrə"],  // English Wiktionary here (Saterland Frisian), via kaikki.org "here verb: to hear; to obey; to belong to. IPA /ˈheːrə/. From Old Frisian hēra" https://en.wiktionary.org/wiki/here; IPA: Wiktionary IPA
+    jup: ["wɨʔ", "wɨʔ"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | to hear | wɨʔ- | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; bare verb stem like the row's eat wæd, die naʔ
+    orh: ["dɔɔldi", "dɔɔldi"],  // WOLD Oroqen vocabulary via lexibank wold "Oroqen | to hear | dɔ:ldi- | 5. no evidence for borrowing" https://wold.clld.org/; IPA: WOLD form; length written doubled as in the row (muu, aaʃɪn); bare stem like the row's eat dʒəb
   }
 };

@@ -848,6 +848,7 @@ WORDS.week = {
     tly: "seven",
     dtp_kzj: "sunday",
     kxc: "seven",
+    tsu: "plain",
   },
   family2: {
     yue: "libai",
@@ -1646,5 +1647,6 @@ WORDS.week = {
     tly: ["haftə", "haftə"],  // Russian Wiktionary (kaikki ru extract), Talysh һафтә "һафтә (noun) — неделя" https://ru.wiktionary.org/wiki/%D2%BB%D0%B0%D1%84%D1%82%D3%99; IPA: Cyrillic һафтә = Latin haftə; regular
     dtp_kzj: ["mingguʼ", "miŋɡuʔ"],  // SIL Webonary Kadazan dictionary, entry minggu' "minggu' Malay week minggu Pio ko no minggu' do doiti'? ... How many weeks have you been here?" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=week; IPA: row rule ngg→ŋɡ, final ' written ʼ → ʔ (cf. row tuvaʼ /tuvaʔ/)
     kxc: ["torpaa", "torpaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso "torpaa ‘week’ ... A week is tappaa or torpaa from tappa ‘seven’ or torbaa ‘seven’." https://archive.org/details/357-konso; IPA: row rule doubled vowel = length
+    tsu: ["maikayo", "maikajo"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "maikayo | root maikayo | 週" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography (y = j, as the row's yuso /juso/)
   },
 };

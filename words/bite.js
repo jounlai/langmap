@@ -607,6 +607,15 @@ WORDS.bite = {
     crk: "plain",
     cr: "plain",
     rar: "plain",
+    frr_amr: "bitan",
+    rap: "plain",
+    duu: "plain",
+    kgg: "plain",
+    aqc: "plain",
+    blc: "plain",
+    kpj: "plain",
+    moc: "plain",
+    plg: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1171,5 +1180,14 @@ WORDS.bite = {
     crk: ["ᒫᑿᒣᐤ", "maːkwameːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "mâkwamêw VTA-1 — mâkwam- s/he bites s.o., s/he chews on s.o., s/he seizes s.o. hard with teeth or by mouth (CW)" https://itwewina.altlab.app/search?q=bite; IPA: SRO: â=aː, ê=eː, kw=kw; syllabics mâ=ᒫ kwa=ᑿ mê=ᒣ w=ᐤ; same 3sg VTA shape as the row's kiss ᐅᒉᒣᐤ otʃeːmeːw
     cr: ["ᒫᑿᒣᐤ", "maːkwameːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); cr row follows crk forms "mâkwamêw — s/he bites s.o. (CW)" https://itwewina.altlab.app/search?q=bite; IPA: SRO to IPA as in the row
     rar: ["kakati", "kakati"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) "kakati — Rarotonga(n) 1. Bite, nip. Kua kakati te puakāoa i te tamaiti. The dog bit the child" https://rarotonga.cookislandsdictionary.com/search?keywords=bite; IPA: regular orthography, letters read as written
+    frr_amr: ["bitj", "bɪtʲ"],  // English Wiktionary North Frisian entry bitj, labelled Föhr-Amrum "bitj [verb] (Föhr-Amrum) :: to bite; IPA [bɪtʲ] (Föhr-Amrum)" https://en.wiktionary.org/wiki/bitj; IPA: Wiktionary IPA
+    rap: ["ngau", "ŋau"],  // IDS Rapa Nui 'bite' (lexibank ids); POLLEX OC.GAU (Kieviet) "IDS 4-580 bite: ŋau; Englert ŋau. POLLEX: OC.GAU | ŋau | To bite | (Kvt)" https://pollex.org.nz/language/easter-island/; IPA: IDS phonemic; row writes ŋ as ng (rangi raŋi, taringa)
+    duu: ["ŋɑp", "ŋɑp"],  // lexibank suntb (Sun 1991), Trung [Dulong] "Trung | bite | ŋɑp⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription, toneless row
+    kgg: ["kʰam", "kʰam"],  // en.wiktionary Appendix:Kusunda word list (Watters 2006; Aaley & Bodt 2019) "Watters: kʰam-tsi-n ... vt. to bite, chew. Aaley & Bodt: 13 | to bite | kʰɐm" https://en.wiktionary.org/wiki/Appendix:Kusunda_word_list; IPA: Source phonemic transcription, stem without hyphen as row (qai)
+    aqc: ["гьаӏнчӏбос", "haˤntʃʼbos"],  // WOLD Archi 'to bite' (lexibank wold); IDS Archi variety 2 "WOLD: Archi to bite | haˤnčʼbos | haˤnčʼ-bo-s [bite-say-INF]. IDS 4-580: гьаІнчІбос, https://wold.clld.org/language/12; IPA: WOLD phonemic, č = tʃ; palochka as row (до̄ӏзут)
+    blc: ["kʼm", "kʼm"],  // IDS Bella Coola 'bite' (lexibank ids) "4-580 bite: kˀm-is ('Gnaw' kˀiχʷ-is)" https://github.com/lexibank/ids; IPA: IDS phonemic, kˀ written kʼ as row; root without -is
+    kpj: ["rua", "rua"],  // IDS Karajá 'bite' (lexibank ids) "4-580 bite: rua; urua" https://github.com/lexibank/ids; IPA: IDS phonemic
+    moc: ["jaʔkaaɲi", "jaʔkaaɲi"],  // IDS Mocoví 4-580 'bite' "4-580 bite: y-aʔk-aa-ɲi — Lit. '3p actor-bite-aspect-down'" https://github.com/lexibank/ids; IPA: IDS phonemic [verifier: IDS gives y-aʔk-aa-ɲi. The row keeps double vowels in its IPA (raʔaasa, waaʁai, reɡaatolek), so the IPA is jaʔkaaɲi, not jaʔkaːɲi.]
+    plg: ["jito", "jito"],  // IDS Pilagá 'bite' (lexibank ids) "4-580 bite: 'y-ito — Lit. '3pa-bite'" https://github.com/lexibank/ids; IPA: IDS phonemic, stress mark dropped as row (lowiʔ from 'l-owiʔ)
   }
 };

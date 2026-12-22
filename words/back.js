@@ -656,6 +656,14 @@ WORDS.back = {
     kjh: "arka",
     nog: "arka",
     nzm: "plain",
+    stq: "hrugjaz",
+    fra_jer: "dorsum",
+    wym: "hrugjaz",
+    rap: "tuqa",
+    huz: "plain",
+    bdk: "plain",
+    orh: "plain",
+    jup: "plain",
   },
   routes: {
     hrugjaz: {"color":"#2563eb","emoji":"🦴","en":"Proto-Germanic *hrugjaz (Rücken, rug, rygg)","ja":"ゲルマン祖語 *hrugjaz (Rücken, rug, rygg)","ko":"게르만 조어 *hrugjaz (Rücken, rug, rygg)","zh":"原始日耳曼语 *hrugjaz (Rücken, rug, rygg)","yue":"原始日耳曼語 *hrugjaz (Rücken, rug, rygg)","vi":"tiếng German nguyên thủy *hrugjaz (Rücken, rug, rygg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hrugjaz (Rücken, rug, rygg)","id":"Proto-Jermanik *hrugjaz (Rücken, rug, rygg)","hi":"आदि-जर्मनिक *hrugjaz (Rücken, rug, rygg)","de":"urgermanisch *hrugjaz (Rücken, rug, rygg)","fr":"le proto-germanique *hrugjaz (Rücken, rug, rygg)","it":"il protogermanico *hrugjaz (Rücken, rug, rygg)","es":"el protogermánico *hrugjaz (Rücken, rug, rygg)","pt":"o protogermânico *hrugjaz (Rücken, rug, rygg)","ru":"прагерманское *hrugjaz (Rücken, rug, rygg)","uk":"прагерманське *hrugjaz (Rücken, rug, rygg)","ar":"الجرمانية الأم *hrugjaz (Rücken، rug، rygg)","he":"הפרוטו-גרמאנית *hrugjaz (Rücken, rug, rygg)","sw":"Kijerumani asilia *hrugjaz (Rücken, rug, rygg)"},
@@ -1282,5 +1290,13 @@ WORDS.back = {
     kjh: ["арға", "arˈɣa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Khakas "back (n.) — Khakas arɣa" https://github.com/lexibank/robbeetstriangulation; IPA: ғ = /ɣ/ as in the row (суғ /suɣ/); final stress
     nog: ["арка", "arˈqa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Nogai "back (n.) — Nogai arḳa" https://github.com/lexibank/robbeetstriangulation; IPA: row reads к in back-vowel words as /q/ (курсак /qurˈsaq/), final stress
     nzm: ["michai", "mitʃai"],  // Marrison 1967 Naga languages of North-East India (lexibank marrisonnaga), Zeme "BACK / Back (of the body) — mi◦chai ; mi◦ching (Marrison1967)" https://github.com/lexibank/marrisonnaga; IPA: row uses Marrison spelling with mi- body prefix and ch = /tʃ/ (tingchu /tiŋtʃu/)
+    stq: ["Rääch", "rɛːx"],  // English Wiktionary Saterland Frisian entry Rääch (kaikki.org dump) "Rääch [noun] :: back | ridge" https://en.wiktionary.org/wiki/R%C3%A4%C3%A4ch; IPA: Row orthography: ää = ɛː (Gäärs ɣɛːrs), final ch = x (Dochter ˈdɔxtər)
+    fra_jer: ["dos", "do"],  // English Wiktionary Norman entry dos, labelled Jersey "dos [noun] (Jersey, masculine) :: back (of a person)" https://en.wiktionary.org/wiki/dos; IPA: Orthographic reading, final s silent as row os /o/
+    wym: ["ryk", "rɪk"],  // English Wiktionary Vilamovian entry ryk "ryk — Noun (m): back" https://en.wiktionary.org/wiki/ryk; IPA: Row orthography: y = ɪ (tryŋkja ˈtrɪŋkja)
+    rap: ["tuaʻivi", "tuaʔivi"],  // IDS Rapa Nui 'back' (lexibank ids); English Wiktionary 'back' translations (Rapa Nui tua'ivi); POLLEX PN.TUQA-SIWI "IDS 4-190 back: tuaʔivi; Englert tuʔa. POLLEX: Tuaʔivi | Spine, vertebrae, back, loins (Chl)" https://github.com/lexibank/ids; IPA: IDS phonemic transcription; row spells glottal ʻ (matuʻa matuʔa)
+    huz: ["мыхъәр", "mɨqər"],  // IDS Hunzib 'back' (lexibank ids) "4-190 back: мыхъəр (mɨqər)" https://github.com/lexibank/ids; IPA: IDS transliteration, хъ = q as row (хъал qal)
+    bdk: ["йикьидж", "jiqʼidʒ"],  // IDS Budukh 'back' (lexibank ids) "4-190 back: йикьидж, куьрег (yiqʼiǯ)" https://github.com/lexibank/ids; IPA: IDS transliteration, ǯ = dʒ
+    orh: ["ʃɔgdɔnɔ", "ʃɔɡdɔnɔ"],  // WOLD Oroqen 'the back' (lexibank wold) "Oroqen the back | ʃɔgdɔnɔ" https://wold.clld.org/; IPA: WOLD phonemic
+    jup: ["hupáh", "hupáh"],  // WOLD Hup 'the back' (lexibank wold) "Hup the back | hupáh — May have hup ('person') as part of internal composition; also cĩcĩʔ" https://wold.clld.org/; IPA: WOLD phonemic, tone accent as row (ʔín)
   }
 };

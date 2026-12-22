@@ -755,6 +755,17 @@ WORDS.year = {
     mmd: "plain",
     ddo: "plain",
     shp: "plain",
+    fra_jer: "annus",
+    nrf_gg: "annus",
+    frr_amr: "jera",
+    yrl: "plain",
+    mns: "plain",
+    wym: "jera",
+    tkl: "plain",
+    pkp: "plain",
+    tru: "sanat",
+    jya: "plain",
+    ude: "plain",
   },
   family2: {
     dta: "yil",
@@ -1489,5 +1500,16 @@ WORDS.year = {
     mmd: ["mɛ1", "mɛ˦˨"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan "Maonan 14-730 year mɛ.1" https://ids.clld.org/; IPA: tone 1 ˦˨ as row lɛ1 / lɛ˦˨
     ddo: ["лӏеӏб", "tɬeˤb"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Tsez (Sagada and Mokok) "Tsez 14-730 year лІеІб (ƛeˤb), both dialects" https://ids.clld.org/; IPA: ƛ written tɬ as row лӏуза /tɬuza; pharyngealization ˤ on the onset as row беӏже /bˤeʒe [verifier: IDS Tsez 'year' gives лІеІб (ƛeˤb) in both dialects. The row already writes this same form for leaf as лӏеӏб /tɬeˤb, with ˤ after the vowel. The IPA is changed ]
     shp: ["baritia", "baɻitia"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 14-730 year βari-tia" https://ids.clld.org/; IPA: β written b as row pabíki /pabiki; r = ɻ as row kirika /kiɻika
+    fra_jer: ["an", "ɑ̃"],  // English Wiktionary Norman entry an, labelled Guernsey and Jersey "an [noun] (Guernsey, Jersey, masculine) :: year; From Old French an, from Latin annus" https://en.wiktionary.org/wiki/an; IPA: Orthographic reading; an = ɑ̃ as row sang /sɑ̃/, grand /ɡrɑ̃/
+    nrf_gg: ["an", "ɑ̃"],  // English Wiktionary Norman entry an, labelled Guernsey and Jersey "an [noun] (Guernsey, Jersey, masculine) :: year" https://en.wiktionary.org/wiki/an; IPA: Orthographic reading; an = ɑ̃ as row sang /sɑ̃/
+    frr_amr: ["juar", "juɐ̯"],  // English Wiktionary North Frisian entry juar (Föhr-Amrum) "juar n (plural juaren) (Föhr-Amrum) :: year; From Old Frisian iēr" https://en.wiktionary.org/wiki/juar; IPA: Row orthography: ua diphthong like ia in row ial /ia̯l/ [verifier: juar 'year' (Föhr-Amrum) is confirmed. Wiktionary gives uar 'ear' as [uɐ̯], and the row writes ear uar /uɐ̯ and black suart /suɐ̯t, so the IPA should be juɐ̯, n]
+    yrl: ["akayú", "akaˈju"],  // English Wiktionary Nheengatu entry akayú (kaikki.org dump) "akayú [noun] :: year; IPA [a.kaˈju]" https://en.wiktionary.org/wiki/akay%C3%BA; IPA: Wiktionary IPA
+    mns: ["та̄л", "taːl"],  // English Wiktionary Northern Mansi entry та̄л (kaikki.org); IDS Mansi tal 'year' (lexibank ids) "та̄л [noun] :: winter (season) | year (years, of the year); IPA [ˈtaːl]. IDS 14-730 year: tal" https://en.wiktionary.org/wiki/%D1%82%D0%B0%CC%84%D0%BB; IPA: Wiktionary IPA, written without stress mark as row на̄й /naːj/
+    wym: ["jür", "jyr"],  // English Wiktionary Vilamovian entry jür "jür — From Old High German jār ... Noun (n): year" https://en.wiktionary.org/wiki/j%C3%BCr; IPA: Row orthography: ü = y (ür yr, füs fys)
+    tkl: ["tauhaga", "tauhaŋa"],  // English Wiktionary 'year' translation table (Tokelauan) "* Tokelauan: {{t|tkl|tauhaga}}" https://en.wiktionary.org/wiki/year/translations; IPA: Regular Tokelauan orthography, g = ŋ (row mago maŋo, taliga taliŋa)
+    pkp: ["matawiti", "matawiti"],  // POLLEX-Online, Pukapuka EP.MATAFITI (Salisbury), marked Borrowed "EP.MATAFITI | Matawiti | Year Borrowed | (Sby)" https://pollex.org.nz/language/pukapuka/; IPA: Regular orthography, as row (awi awi)
+    tru: ["ܫܬܐ", "ʃato"],  // English Wiktionary Turoyo entry ܫܬܐ "ܫܬܐ :: year; {{IPA|tru|/ʃato/}}" https://en.wiktionary.org/wiki/%DC%AB%DC%AC%DC%90; IPA: Wiktionary IPA
+    jya: ["pa", "pa"],  // lexibank suntb (Sun 1991), rGyalrong (Maerkang) "MaerkangrGyalrong | year | pa; year / age | par" https://github.com/lexibank/suntb; IPA: Source transcription
+    ude: ["сэ̄", "səː"],  // English Wiktionary Udihe entry сэ̄ (Nikolaeva, Perekhvalskaya & Tolskaya, Udeghe Texts) "сэ̄ — Pronunciation /səː/; Noun: year" https://en.wiktionary.org/wiki/%D1%81%D1%8D%CC%84; IPA: Wiktionary IPA
   }
 };

@@ -651,6 +651,14 @@ WORDS.dry = {
     ctu: "plain",
     bsk: "plain",
     pbb: "plain",
+    stq: "drugiz",
+    fra_jer: "siccus",
+    wym: "plain",
+    pkp: "plain",
+    ie: "siccus",
+    vo: "plain",
+    duu: "kam",
+    bdk: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1271,5 +1279,13 @@ WORDS.dry = {
     ctu: ["tikin", "tikin"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "tiquin adj seco (camino, madera, café, arroyo) / seco adj 2. tiquin" https://archive.org/details/choldiccionarioed3; IPA: Aulie qu = k; respelled as row
     bsk: ["yuuỵum", "juːɻum"],  // Bechtholdt, via en.wiktionary یوݷم (Burushaski), tr. yuuẏum "یوݷم tr. yuuẏum — Pronunciation [juːɻum]; Adjective: dry" https://en.wiktionary.org/wiki/یوݷم; IPA: IPA stated; Latin romanization given (row Latin; Bechtholdt ẏ = Berger ỵ) [verifier: Entry confirms 'dry' with IPA [juːɻum]. The row uses Berger's ỵ for the retroflex approximant (doỵ /dɔɻ, -uỵ /oɻ), so Bechtholdt's ẏ is respelled ỵ.]
     pbb: ["uhdx", "uhdʲ"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez "Paez | dry | uhdʲ" https://github.com/lexibank/hubercolumbian; IPA: Row spells dʲ as dx (tudx /tudʲ drink)
+    stq: ["druuch", "druːx"],  // English Wiktionary Saterland Frisian entry druuch (kaikki.org dump) "druuch [adj] :: dry" https://en.wiktionary.org/wiki/druuch; IPA: Row orthography: uu = uː (Fjuur fjuːr, Huus huːs), final ch = x
+    fra_jer: ["sé", "se"],  // English Wiktionary Norman entry sé (adj), labelled Jersey; Guernsey alternative saec "sé [adj] (Jersey, masculine) :: dry; From Old French sec, from Latin siccus" https://en.wiktionary.org/wiki/s%C3%A9; IPA: Orthographic reading, é = e as row santé sɑ̃ˈte
+    wym: ["dyrr", "dɪr"],  // English Wiktionary Vilamovian entry dyrr "dyrr — Adjective: dry" https://en.wiktionary.org/wiki/dyrr; IPA: Row orthography: y = ɪ (tryŋkja ˈtrɪŋkja)
+    pkp: ["pakapaka", "pakapaka"],  // POLLEX-Online, Pukapuka reflex of MP.PAKA.1A (Beaglehole) "MP.PAKA.1A | Paka/paka | Dry | (Bge)" https://pollex.org.nz/language/pukapuka/; IPA: Regular orthography, as row (makalili)
+    ie: ["sicc", "sik"],  // en.wiktionary Appendix:Interlingue Swadesh list; Kemp & Pope 1958 "Swadesh: dry (adjective) | sicc. Kemp & Pope: DRY adj. sicc, arid" https://en.wiktionary.org/wiki/Appendix:Interlingue_Swadesh_list; IPA: Orthography: cc = k, one syllable
+    vo: ["sägik", "sɛˈɡik"],  // en.wiktionary Appendix:Volapük Swadesh list "195 dry: sägik" https://en.wiktionary.org/wiki/Appendix:Volap%C3%BCk_Swadesh_list; IPA: ä = ɛ and final stress as row blägik blɛˈɡik
+    duu: ["kɑm", "kɑm"],  // lexibank suntb (Sun 1991), Trung [Dulong] "Trung | dry | kɑ̆m⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone and breve dropped as row (kɑ̆t⁵⁵ → kɑt)
+    bdk: ["къурагь", "qurah"],  // IDS Budukh 'dry' (lexibank ids) "15-840 dry: къурагь, саъа (q̄urah)" https://github.com/lexibank/ids; IPA: IDS transliteration as row къабугь /qabuh/
   }
 };

@@ -649,6 +649,11 @@ WORDS.feather = {
     twm: "plain",
     xkz: "plain",
     gun: "plain",
+    jya: "plain",
+    cic: "plain",
+    kgg: "plain",
+    ie: "pluma",
+    ruq: "peth",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1270,5 +1275,10 @@ WORDS.feather = {
     twm: ["krɔ13", "krɔ˩˧"],  // Sun 1991 via lexibank suntb (MamaTshona = Dakpa Monpa of Mama, Cuona) "MamaTshona 173_feather 羽毛: krɔ¹³"; IPA: source transcription
     xkz: ["dro", "ɖò"],  // Wiktionary Kurtöp entry དྲོ (kaikki extract) "དྲོ noun: feather, IPA [ɖ(r)ò]; from Proto-Sino-Tibetan *s-graw"; IPA: stated IPA, in row's tone-mark style (cf. dragon druk /ɖùk/); note homonym དྲོ 'six'
     gun: ["ague", "aɡʷe"],  // Wiktionary Mbyá Guaraní entry ague (kaikki extract); also en.wiktionary 'feather' translation table "ague noun | feather"; IPA: row's regular orthography rule (gu = ɡʷ, cf. ogue /oɡʷe/)
+    jya: ["ta-mŋi", "tamŋi"],  // Sun Hongkai et al. 1991 (lexibank suntb), Maerkang rGyalrong "173_feather | feather | ta mŋi"; IPA: Source transcription; prefix hyphenated in the surface and joined in the IPA, like the row's tə-rpi /tərpi
+    cic: ["hishiʼ", "hiʃiʔ"],  // English Wiktionary, Chickasaw hishiꞌ (kaikki.org dump) "hishiꞌ noun: body hair; fur; feather; leaf, needle — IPA /hi.ʃiʔ/"; IPA: Stated IPA; same form as the row's leaf hishiʼ /hiʃiʔ (homonym lock feather/leaf)
+    kgg: ["ɐhun", "ɐhun"],  // Aaley & Bodt 2020, via Wiktionary Appendix:Kusunda Swadesh list "70 | feather | ɐ.hun"; IPA: Source IPA, syllable dot dropped
+    ie: ["plum", "plum"],  // English Wiktionary, Appendix:Interlingue Swadesh list "70 | feather (rather not down) | plum"; IPA: Row's regular rule (fum /fum)
+    ruq: ["peană", "ˈpe̯anə"],  // English Wiktionary, Appendix:Megleno-Romanian Swadesh list "feather = peană"; IPA: Row's regular rule ea = e̯a, ă = ə (peaști /ˈpe̯aʃti, lună /ˈlunə)
   }
 };

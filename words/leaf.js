@@ -742,6 +742,11 @@ WORDS.leaf = {
     pmi: "plain",
     ja_mvi: "pa",
     pbb: "plain",
+    tlh: "plain",
+    tsu: "plain",
+    jya: "plain",
+    jup: "plain",
+    orh: "xabdansa",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1456,5 +1461,10 @@ WORDS.leaf = {
     pmi: ["pa35", "pa˧˥"],  // Sun 1991 via lexibank suntb (Pumi, Taoba) "TaobaPumi | leaf | pa³⁵" https://github.com/lexibank/suntb; IPA: Source transcription; tone letters as in row
     ja_mvi: ["葉", "paː"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Miyako Irabu "MiyakoIrabu | leaf (n.) | paa (Yaeyama Ishigaki, Hatoma: paa)" https://github.com/lexibank/robbeetstriangulation; IPA: aa = aː; written 葉 like the ja_rys row's leaf 葉 /paː
     pbb: ["ets", "ets"],  // Huber & Reed 1992 (lexibank hubercolumbian), Páez: leaf ets "Paez | leaf | ets (Chacon: leaf ets)" https://github.com/lexibank/hubercolumbian; IPA: Row spells /ts/ as ç (çẽy /tsẽj); row's paper comment records the same word written eç [verifier: hubercolumbian, Paez: leaf = ets, confirmed. The claim that the row's paper comment spells it eç is wrong: words/paper.js has pbb ['ets','ets'] with the comment]
+    tlh: ["por", "pʰor"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-11-p), source KGT "por | n | leaf (of a plant) | [1] {KGT:src}, [2] {Saarbrücken qepHom'a' 2014:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography as the row writes it (p = pʰ: paq /pʰɑqʰ/)
+    tsu: ["hʉngʉ", "hɨŋɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "hʉngʉ | root hʉngʉ | 葉子 (also ehʉngʉ 葉子)" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography (ʉ = ɨ, ng = ŋ, as the row's kuaʼonga /kuaʔoŋa/)
+    jya: ["tɐ-jwɐk", "tɐjwɐk"],  // Sun Hongkai et al. 1991 via lexibank suntb, rGyalrong (Maerkang = Situ) "MaerkangrGyalrong | leaf | tɐ jwɐk" https://github.com/lexibank/suntb; IPA: source transcription; noun prefix hyphenated like the row's tɐ-zgən
+    jup: ["cugʼæ̌t", "cuɡʼæ̌t"],  // WOLD Hup vocabulary (Epps) via lexibank wold "Hup | the leaf | cug’æ̌t (2) | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/39; IPA: WOLD segments; same form the row already uses for paper/book
+    orh: ["abdana", "abdana"],  // WOLD Oroqen vocabulary via lexibank wold "Oroqen | the leaf | abdana | 5. no evidence for borrowing (second counterpart nabʊtʃɪ/naptʃɪ is 'clearly borrowed')" https://wold.clld.org/; IPA: WOLD form
   }
 };

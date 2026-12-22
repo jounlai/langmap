@@ -606,6 +606,10 @@ WORDS.dig = {
     mmd: "plain",
     rut: "plain",
     shp: "plain",
+    sva: "plain",
+    kgg: "plain",
+    sjd: "kajwa",
+    frr_amr: "grabana",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1180,5 +1184,9 @@ WORDS.dig = {
     mmd: ["ʔwa:i1", "ʔwaːi˦˨"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Maonan (the row's list) "Maonan 8-220 dig ʔwa:i.1" https://ids.clld.org/; IPA: tone 1 = ˦˨ as row vi1; : = ː as row la:u4
     rut: ["бер йыхыӏн", "ber jɨχɨˤn"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Rutul (main entry; Shinaz the same) "Rutul 8-220 dig бер йыхыІн (ber yɨxɨˤn)" https://ids.clld.org/; IPA: IDS transliteration; х = χ as row мыхыр /mɨχɨr, й = j
     shp: ["mikati", "mikati"],  // Intercontinental Dictionary Series (lexibank/ids CLDF forms.csv), Shipibo-Conibo "Shipibo-Conibo 8-220 dig mikati" https://ids.clld.org/; IPA: -ti verb citation form as row piti / xeati
+    sva: ["ლიბჷრჯე", "libərdʒe"],  // Wiktionary Appendix:Kartvelian Swadesh lists (Svan column) "to dig — Svan ლიბჷრჯე" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: row script rule (ჷ→ə, ჯ→dʒ)
+    kgg: ["mek", "mek"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "118 dig — mek" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription
+    sjd: ["куаййвэ", "kuajːve"],  // Wiktionary Kildin Sami entry куаййвэ + Kildin Swadesh list "куаййвэ (verb): to dig" IPA: row Cyrillic rule
+    frr_amr: ["greew", "ɡreːv"],  // Wiktionary North Frisian entry greew (Föhr-Amrum) "greew — (Föhr-Amrum) to dig; alt. greewe (Mooring)" https://en.wiktionary.org/wiki/greew; IPA: row orthography rule (ee→eː, final w→v as in fiiw /fiːv/)
   }
 };

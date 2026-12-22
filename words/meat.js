@@ -764,6 +764,12 @@ WORDS.meat = {
     jiu: "plain",
     pmi: "plain",
     frr: "flaiski",
+    dng: "rou",
+    jya: "sjan",
+    mch: "plain",
+    blc: "plain",
+    mns: "plain",
+    swb: "nyama",
   },
   family2: {
     tl: "caro",
@@ -1508,5 +1514,11 @@ WORDS.meat = {
     jiu: ["ke35", "ke˧˥"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 399_meatflesh 'meat / flesh' (肉): ke³⁵"; IPA: source transcription, row tone letters
     pmi: ["ʂə53", "ʂə˥˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Pumi (Taoba) "TaobaPumi, 399_meatflesh 'meat / flesh' (肉): ʂə⁵³"; IPA: source transcription, row tone letters
     frr: ["flååsch", "flɔːʃ"],  // English Wiktionary, entry flååsch (North Frisian, Mooring) "flååsch n — (Mooring) flesh, meat"; IPA: row rule åå = ɔː (wååder ˈvɔːdɐ), sch = ʃ (wålfasch ˈvɔlfaʃ)
+    dng: ["жу", "ɻou˦"],  // en.wiktionary 肉 (zh-pron Dungan field) "肉 ... ... # meat; flesh" https://en.wiktionary.org/wiki/肉; IPA: tone 3 = ˦; ж = ɻ, у = ou (row жәту ɻə..., ту tʰou)
+    jya: ["ʃa", "ʃa"],  // Sun Hongkai et al. 1991 via lexibank suntb (Maerkang rGyalrong) "MaerkangrGyalrong-399_meatflesh: ʃa" https://github.com/lexibank/suntb; IPA: Sun's transcription as used by the row
+    mch: ["otü", "otɨ"],  // en.wiktionary otü (Ye'kwana) via kaikki.org "otü (noun) :: meat, catch ; [otɨ]" https://en.wiktionary.org/wiki/otü; IPA: pronunciation stated
+    blc: ["sqʼał", "sqʼaɬ"],  // en.wiktionary sq’alh (Nuxalk) via kaikki.org "sq’alh (noun) :: flesh, meat ; /sqʼaɬ/" https://en.wiktionary.org/wiki/sq’alh; IPA: phonemic IPA stated; surface in the row's Americanist letters (lh → ł as row ʔałwlał)
+    mns: ["нё̄выль", "ˈnʲoːwɪlʲ"],  // en.wiktionary нё̄выль (Northern Mansi) via kaikki.org "нё̄выль (noun) :: meat ; [nʲoːwəlʲ]" IPA: pronunciation stated; ы written ɪ as in row посым /ˈposɪm
+    swb: ["nyama", "ɲama"],  // en.wiktionary 'meat' translation table (Maore Comorian) "*: Maore Comorian: {{tt|swb|nyama|c9|c10}}" https://en.wiktionary.org/wiki/meat; IPA: row orthography: ny = ɲ (nyora /ɲora)
   }
 };

@@ -742,6 +742,11 @@ WORDS.cloud = {
     cab: "plain",
     dru: "plain",
     tay: "plain",
+    jya: "plain",
+    frr_amr: "wulkna",
+    hai: "plain",
+    tlh: "plain",
+    wrh: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1466,5 +1471,10 @@ WORDS.cloud = {
     cab: ["dúrari", "ˈduɾaɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 76 "dúrari (dú-ra-ri), n. — cloud, n. — nube, n." https://archive.org/details/garudia; IPA: acute = stress, r = ɾ as in the row (wéiriti /ˈweiɾiti). The page image shows acute ú, not ü
     dru: ["emeeme", "əməːmə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "emeeme | 霧台魯凱語 | 雲 (also ememe 雲霧；雲)" https://e-dictionary.ilrdf.org.tw/; IPA: row rules e→ə, doubled vowel long (row wakaane /wakaːne)
     tay: ["yulung", "juluŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "yulung | 賽考利克泰雅語 | 雲" https://e-dictionary.ilrdf.org.tw/; IPA: row rules y→j, ng→ŋ
+    jya: ["zdᴇm", "zdᴇm"],  // Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui (lexibank suntb), Maerkang rGyalrong "6_cloud | cloud | zdᴇm"; IPA: Source phonetic transcription (Sun 1991); the row already takes Sun's Maerkang forms (fruit ʃəŋ tok, seed tə rpi, fog sa-zdᴇm)
+    frr_amr: ["wolk", "vɔlk"],  // English Wiktionary, North Frisian wolk, labelled Föhr-Amrum (kaikki.org dump); also in the 'cloud' translation table "wolk (Föhr-Amrum) feminine/neuter: cloud; hyponym swark 'raincloud'"; IPA: Row's regular Öömrang rules: w = v (weeder /ˈveːdər), short o = ɔ (tong /tɔŋ)
+    hai: ["yáan", "jɑ́ːn"],  // English Wiktionary, Appendix:Haida Swadesh list (source: Lachler, Dictionary of Alaskan Haida) "cloud = yáan"; IPA: Row rules: y = j, áa = ɑ́ː
+    tlh: ["'eng", "ʔɛŋ"],  // Okrand, The Klingon Dictionary ('eng 'cloud'), as listed in Wiktionary Appendix:Klingon Swadesh list "cloud = 'eng"; IPA: Row notation: ' = ʔ, e = ɛ, ng = ŋ (ngeng /ŋɛŋ)
+    wrh: ["yuru", "ˈjuɻu"],  // English Wiktionary, Wiradjuri yuru (alt. yurong) "yuru noun: cloud. From Proto-Central New South Wales *yuruŋ"; IPA: Row's regular Wiradjuri orthography: y = j, single r = ɻ, initial stress (yiray /ˈjiɻaj)
   }
 };

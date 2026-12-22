@@ -979,6 +979,7 @@ WORDS.right = {
     sg: "plain",
     sc: "straight",
     cng: "plain",
+    vo: "plain",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1908,5 +1909,6 @@ WORDS.right = {
     sg: ["kötï", "kɔti"],  // SIL Webonary Sango dictionary; Taber 1965 'right hand N: koti N' "kötï [kɔ.ti] droit, bras droit" https://cloud-api.webonary.org/v1/search/entry/sango?text=droite; IPA: Webonary's pronunciation kɔ.ti.
     sc: ["dereta", "deˈreta"],  // Puddu, Ditzionàriu de sa limba e de sa cultura sarda, entry derèta (var. drelta, dresta) "derèta, nf : drelta, dresta Definition una de is duas manos, sa prus àbbile ... ctr. manca Sentences a sa dereta, in coxina, una porta donat a is aposentus ... Translations ... English right hand ... Italian dèstra" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/destra; IPA: Stress from Puddu's accent (derèta); regular spelling, written like the row's manca /ˈmanka/ (its opposite)
     cng: ["nɑ", "nɑ"],  // Sun 1991 via lexibank suntb (MawoQiang) "MawoQiang 54_right 右边: nɑ"; IPA: source transcription; note homonym of the row's good=nɑ (homonym lock)
+    vo: ["detik", "deˈtik"],  // Wood, Dictionary of Volapük (1889); vo.wiktionary detik "Wood: 'Detik : right (direction)'; vo.wiktionary: 'pron=deˈtik ... WW=recht (nicht link)'" https://archive.org/download/dictionaryofvola00woodiala; IPA: pronunciation stated on vo.wiktionary; final stress like row gudik /ɡuˈdik
   },
 };

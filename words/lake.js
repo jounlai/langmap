@@ -657,6 +657,11 @@ WORDS.lake = {
     gum: "plain",
     nzm: "plain",
     gun: "plain",
+    tkl: "loto",
+    cic: "plain",
+    dng: "plain",
+    jya: "mtsho",
+    mzh: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1280,5 +1285,10 @@ WORDS.lake = {
     gum: ["pisu", "pisu"],  // Huber & Reed 1992 (lexibank/hubercolumbian; also chaconcolumbian), Guambiano "Guambiano LAKE: pisu" https://github.com/lexibank/hubercolumbian; IPA: Huber IPA, identical in row spelling
     nzm: ["hezai", "hezai"],  // Marrison 1967, The classification of the Naga languages (lexibank/marrisonnaga), Zeme "Zeme LAKE: hezai; hezaikung" https://github.com/lexibank/marrisonnaga; IPA: Row uses Marrison's romanisation as both (monkey hezua /hezua)
     gun: ["upa", "uˈpa"],  // TuLeD (lexibank/tuled), Mbyá (Dietrich 1994; Dooley 1998) "Mbya LAKE: upa" https://github.com/lexibank/tuled; IPA: Source ɨ written y in row (y /ɨ, ypaʼũ /ɨpaˈʔũ); final stress as in row [verifier: TuLeD Mbya 211 LAKE gives upa with u. TuLeD writes ɨ wherever Mbyá has it (water ɨ, earth ɨβɨ, river ɨakã), so the draft's change to ypa /ɨˈpa has no source. Co]
+    tkl: ["loto", "loto"],  // en.wiktionary (kaikki.org Tokelauan) 'loto'; en.wiktionary 'lake' translations: Tokelauan loto "loto [noun] [ˈlo.to] — lake" https://kaikki.org/dictionary/Tokelauan/; IPA: stated IPA; row style without stress marks
+    cic: ["hayip", "hajip"],  // en.wiktionary (kaikki.org Chickasaw) 'hayip' (Munro & Willmond-based entries); en.wiktionary 'lake' translations "hayip [noun] /ha.jip/ — lake (alienable)" https://kaikki.org/dictionary/Chickasaw/; IPA: stated IPA
+    dng: ["хэзы", "xɛ˥˩ tsɹ̩˨˦"],  // en.wiktionary 'хэзы' (Dungan), Etymology 2, cognate of 海子; quotation from Shisyr Iskhar 2008 "Etymology 2: Cognate to Standard Mandarin 海子. Pronunciation Noun: lake" IPA: stated tone classes хэ2зы1; row maps tone 1=˨˦, tone 2=˥˩ (child хэ1зы2 = /xɛ˨˦ tsɹ̩˥˩/). Homonym in Cyrillic with the row's child хэзы, tones differ
+    jya: ["mtsho", "mtsʰo"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | lake | mtsho" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription; row writes h-aspirates as ʰ in IPA (sea rɟjɐ mtsho /rɟjɐmtsʰo/)
+    mzh: ["lawumek / lhemchitaj", "lawumek / ɬemtʃitax"],  // WOLD Wichí vocabulary via lexibank/wold (two entries for 'the lake') "Wichi | the lake | lawumek (l a w u m e k); Wichi | the lake | lhemchitaj (lˠ e m tʃ i t a x)" https://wold.clld.org/; IPA: WOLD segments; row writes j=/x/ (itäj /itɑx/)
   }
 };

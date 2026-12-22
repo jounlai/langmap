@@ -673,6 +673,9 @@ WORDS.cotton = {
     ar_lb: "qutn",
     wuu_jh: "mian",
     ach: "pambak",
+    vo: "qutn",
+    niu: "plain",
+    tkl: "plain",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1334,5 +1337,8 @@ WORDS.cotton = {
     ar_lb: ["قطن", "ʔutˤun"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "cotton, n. "utun." https://archive.org/details/cu31924026888903; IPA: Crow's "utun, where " = glottal stop for qāf. The epenthetic u is as Crow writes it; ṭ (ط) = tˤ.
     wuu_jh: ["棉花", "mie˧˩˧ xuɑ˧˧˦"],  // English Wiktionary, Module:dialect synonyms/zh/棉花 (Jinhua = 棉花); readings from MCPDict 金華 character table "["Jinhua"] = { "棉花" }; MCPDict 金華: 棉 mie2 (note 1) / miã2 (note 2), 花 xuɑ1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/棉花; IPA: MCPDict 金華 colloquial reading (note 1, cf. 母 m̩3 '1 舅~'); tones mapped to row letters (2 = ˧˩˧, 1 = ˧˧˦)
     ach: ["pama", "pama"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "pama noun cotton ALSO pamba SWA pamba" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Regular Acholi spelling, short vowels, tones dropped (bracket tone marks unreadable in the scan)
+    vo: ["kotin", "koˈtin"],  // vo.wiktionary, entry 'kotin' "kotin | Linglänapük: cotton (en) Portugänapük: algodão (pt)" https://vo.wiktionary.org/wiki/kotin; IPA: regular Volapük spelling with final stress, as the row writes it (lefog /leˈfoɡ, nisul /niˈsul)
+    niu: ["vavae", "vavae"],  // Sperlich 1997, Niue Language Dictionary, via Pollex-Online "XW.VAVAE.* | Vavae | Kapok tree (Ceiba pentandra); cotton plant (Gossypium barbadense) | (Sph)" https://pollex.org.nz/language/niue/?page=54; IPA: regular Niuean spelling; surface = IPA as in the row
+    tkl: ["vavae", "vavae"],  // Simona 1986, Tokelau Dictionary, via Pollex-Online "Tokelau | Vavae | Kapok tree (Ceiba sp.)...; cotton wool; wick, mantle, fuse" https://pollex.org.nz/source/57/?page=37; IPA: regular spelling; same word as Niuean vavae (cotton plant) and the Rapa Nui row's vavai
   },
 };

@@ -684,6 +684,12 @@ WORDS.tail = {
     rar: "siku",
     gun: "plain",
     xkz: "plain",
+    sjd: "plain",
+    huz: "plain",
+    kry: "plain",
+    tsi: "plain",
+    moc: "plain",
+    duu: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1347,5 +1353,11 @@ WORDS.tail = {
     rar: ["ʻiku", "ʔiku"],  // POLLEX-Online, set PN.SIKU.B, Rarotongan reflex (source Sve = Savage 1962, Dictionary of the Maori Language of Rarotonga) "Rarotongan | ʔIku | Tail of animal, fish, bird [Problematic] | (Sve)" https://pollex.eva.mpg.de/entry/siku.b/; IPA: Row writes the glottal stop as ʻ → ʔ (noʻo /noʔo/). POLLEX's 'Problematic' flag is about the reconstruction, not the Rarotongan word.
     gun: ["tuguai", "tuɡuˈai"],  // English Wiktionary, Mbya Guarani uguai (non-possessed form tuguai) "uguai — noun: tail" https://en.wiktionary.org/wiki/uguai; IPA: Row rules: g = ɡ with final stress (jagua /ʒaɡuˈa/) [verifier: Confirmed: uguai 'tail', with '(non-possessed form tuguai)'. The row cites possessable nouns in their non-possessed t-form (blood tuguy, tooth taĩ), so this bec]
     xkz: ["mipang", "mipaŋ"],  // English Wiktionary (kaikki.org Kurtöp dump), མི་པང (romanization mipang) "མི་པང (mipang) [mì.pɐŋ] — noun: tail. Partly from Proto-Sino-Tibetan *lməj; cognate Tibetan རྨེད (rmed)." https://en.wiktionary.org/wiki/%E0%BD%98%E0%BD%B2%E0%BC%8B%E0%BD%94%E0%BD%84; IPA: Source IPA in the row's style: Latin romanization as surface, low tone dropped, ɐ written a (as joma /ɟʑoma/ from [ɟ͡ʑò.mɐ])
+    sjd: ["се̄ййп", "si̯ejːp"],  // English Wiktionary (Kildin Sami) via kaikki.org "се̄ййп | noun | tail (a long one, e.g. of a cat, a mouse or a cow) | /ˈsi̯ejːp/" https://kaikki.org/dictionary/Kildin%20Sami/; IPA: stated IPA; row writes no stress mark
+    huz: ["мигъ", "miʁ"],  // IDS Hunzib via lexibank/ids "tail | мигъ, рикІи | miɣ" https://github.com/lexibank/ids; IPA: IDS phonemic; гъ written ʁ as in the row's sibling rows (гъве /ʁʷe)
+    kry: ["ci", "dʒi"],  // IDS Kryz via lexibank/ids "tail | джи | ǯi" https://github.com/lexibank/ids; IPA: IDS phonemic; row Latin c=dʒ (ʕulcu /ʕuldʒu)
+    tsi: ["tsʼuup", "tsʼuːp"],  // IDS Tsimshian (Coast Tsimshian) via lexibank/ids "tail | c̷ˀuup" https://github.com/lexibank/ids; IPA: IDS phonemic; row writes tsʼ and doubled vowel = long (tsʼal, duula /duːla)
+    moc: ["lqaiʔit", "lqaiʔit"],  // IDS Mocoví via lexibank/ids "tail | l-ḳaiʔit" https://github.com/lexibank/ids; IPA: IDS phonemic; row drops the hyphen and writes ḳ as q (lqahik)
+    duu: ["mitɕɔʔ", "mitɕɔʔ"],  // Sun 1991 (Trung) via lexibank/suntb "Trung tail 尾巴: mi⁵⁵tɕɔ̆ʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription, tones and shortness breve dropped as in the row
   }
 };

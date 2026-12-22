@@ -698,6 +698,12 @@ WORDS.see = {
     lld: "weyd",
     chk: "plain",
     gun: "plain",
+    jya: "plain",
+    duu: "plain",
+    mzh: "plain",
+    orh: "ice",
+    wrh: "plain",
+    xul: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1375,5 +1381,11 @@ WORDS.see = {
     lld: ["udëi", "uˈdəi"],  // English Wiktionary, Ladin udëi (Gherdëina) "udëi — (Gherdëina) to see. From Latin vidēre … (gerund udan)" https://en.wiktionary.org/wiki/ud%C3%ABi; IPA: Row rules (Gherdëina-based row: maië /maˈjə/, pët /pət/, freit /frejt/): ë = ə, final i in a diphthong = j, stress on the infinitive ending. The source gives no IPA, so the verifier should check this. [verifier: Word confirmed: '(Gherdëina) to see'. The row writes ëi as əi, not əj (trëi /ˈtrəi/, nëif /nəif/, stëila /ˈʃtəila/), so the IPA changes from uˈdəj to uˈdəi.]
     chk: ["kuna", "kuna"],  // English Wiktionary (kaikki.org Chuukese dump), kuna "Chuukese — kuna: verb: to see" https://en.wiktionary.org/wiki/kuna; IPA: Chuukese spelling read the way the row reads it (plain u = u; no ú/ó diacritics). This is the same kaikki source as the row's come feito and stand uta cells.
     gun: ["exa", "eˈʃa"],  // English Wiktionary (kaikki.org Mbya Guarani dump), exa "exa — verb: to see. Cognate with Paraguayan Guarani hecha." https://en.wiktionary.org/wiki/exa; IPA: Row rules: x = ʃ (xy /ʃɨ/), final stress marked (jagua /ʒaɡuˈa/, tata /taˈta/)
+    jya: ["ka-mto", "kamto"],  // Sun Hongkai et al. 1991 via lexibank/suntb "MaerkangrGyalrong | see | ka mto" https://github.com/lexibank/suntb; IPA: Sun 1991 transcription
+    duu: ["ɟɑŋ", "ɟɑŋ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | see | ɟɑŋ⁵³" https://github.com/lexibank/suntb; IPA: Sun 1991; tone dropped
+    mzh: ["hiwʼen", "hiwʔen"],  // WOLD Wichí vocabulary via lexibank/wold "Wichi | to see | hiw'en | segments h i w ʔ e n" https://wold.clld.org/; IPA: WOLD segments
+    orh: ["itʃə", "itʃə"],  // WOLD Oroqen vocabulary via lexibank/wold "Oroqen | to see | itʃə- | segments i tʃ ə" https://wold.clld.org/; IPA: WOLD segments
+    wrh: ["ngaay", "ŋaːj"],  // Bowern 2012 via lexibank/bowernpny, Wiradjuri "Wiradjuri | see | ngaay | segments ŋ aː j" https://github.com/lexibank/bowernpny; IPA: stated segments; monosyllable no stress (as wiiny /wiːɲ/)
+    xul: ["goolang", "ɡoːlaŋ"],  // Bowern 2012 via lexibank/bowernpny, Ngunawal "Ngunawal | see | goolang | segments g oː l a ŋ" https://github.com/lexibank/bowernpny; IPA: stated segments; row oo=/oː/ (goondal /ɡoːndal/)
   }
 };

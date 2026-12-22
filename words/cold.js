@@ -609,6 +609,10 @@ WORDS.cold = {
     bsk: "plain",
     cng: "plain",
     yai: "plain",
+    fra_jer: "frigidus",
+    kgg: "plain",
+    pjt: "plain",
+    wym: "kaldaz",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1178,5 +1182,9 @@ WORDS.cold = {
     bsk: ["ćhaġurum", "tɕʰaɣurum"],  // Bechtholdt (R:bsk:Bechtholdt 'ćhaghurum'), via en.wiktionary ݘھغرم (Burushaski) "ݘھغرم tr. ćhaġurum — [t͡ɕʰaɣurum]; Adjective: cold; ant. garurum" https://en.wiktionary.org/wiki/ݘھغرم; IPA: IPA stated (tie bar dropped as row tɕʰ)
     cng: ["mu pu", "mu pu"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Qiang (Mawo) "MawoQiang, 884_cold 'cold' (冷(水)): mu_pu"; IPA: source transcription, row rule _ → space
     yai: ["sort", "sort"],  // English Wiktionary, entry сорт (Yaghnobi) "сорт (sort) — adjective — cold; related to Tajik сард, from Middle Persian slt'"; IPA: Latin transliteration given by the source; row reads it phonemically, monosyllable unstressed
+    fra_jer: ["fraid", "frɛ"],  // Wiktionary Norman entry fraid "fraid — (Jersey) cold; alt. fré, fréi (Guernsey)" https://en.wiktionary.org/wiki/fraid; IPA: row orthography rule (ai→ɛ as in lait /lɛ/, final d silent as in pid /pi/)
+    kgg: ["yəɢəw", "jəɢəw"],  // Wiktionary Kusunda Swadesh list (Module:Swadesh/data/kgg) "181 cold — jɐ.ɢɐw" https://en.wiktionary.org/wiki/Module:Swadesh/data/kgg; IPA: source transcription in row convention (ɐ→ə; surface y for j as in row yuŋ /juŋ/, ɢ kept as in haɢʕo)
+    pjt: ["wari", "ˈwari"],  // Wiktionary Pitjantjatjara entry wari "wari (adjective): cold" https://en.wiktionary.org/wiki/wari; IPA: row orthography rule (r→r as in kuri /ˈkuri/)
+    wym: ["kāłt", "kaːwt"],  // Wiktionary Wymysorys Swadesh list (Module:Swadesh/data/wym) "181 cold — kāłt, kaołder" https://en.wiktionary.org/wiki/Module:Swadesh/data/wym; IPA: row orthography rule (ā→aː as in ād /aːt/, ł→w as in gułd /ɡuwt/)
   }
 };

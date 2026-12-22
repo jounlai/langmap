@@ -525,6 +525,10 @@ WORDS.korea = {
     khq: "goryeo",
     ku: "goryeo",
     la: "goryeo",
+    tlh: "joseon",
+  },
+  family2: {
+    tlh: "hanguk",
   },
   routes: {
     goryeo: {"color":"#16a34a","emoji":"🏺","en":"from Goryeo 高麗 (Korea, Corée, Корея)","ja":"高麗（コリョ）から（Korea, Corée, Корея）","ko":"고려(高麗)에서 (Korea, Corée, Корея)","zh":"源自高丽（Korea、Corée、Корея）","yue":"源自高麗（Korea、Corée、Корея）","vi":"từ Cao Ly 高麗 (Korea, Corée, Корея)","th":"จากโครยอ 高麗 (Korea, Corée, Корея)","id":"dari Goryeo 高麗 (Korea, Corée, Корея)","hi":"गोरियो 高麗 से (Korea, Corée, Корея)","de":"von Goryeo 高麗 (Korea, Corée, Корея)","fr":"de Goryeo 高麗 (Korea, Corée, Корея)","it":"da Goryeo 高麗 (Korea, Corée, Корея)","es":"de Goryeo 高麗 (Korea, Corée, Корея)","pt":"de Goryeo 高麗 (Korea, Corée, Корея)","ru":"от Корё 高麗 (Korea, Corée, Корея)","uk":"від Корьо 高麗 (Korea, Corée, Корея)","ar":"من كوريو 高麗 (Korea, Corée, Корея)","he":"מקוריו 高麗 (Korea, Corée, Корея)","sw":"kutoka Goryeo 高麗 (Korea, Corée, Корея)"},
@@ -989,5 +993,6 @@ WORDS.korea = {
     khq: ["Kooree", "koːreː"],  // Unicode CLDR locale data, Koyra Chiini (khq), common/main/khq.xml.
     ku: ["Kore", "koːˈɾɛ"],  // en.Wiktionary Korea translations (Northern Kurdish: Kore, Korea, Qore); IPA per row
     la: ["Corēa", "koˈreːa"],  // Wiktionary Latin Corea (New Latin); Vicipaedia 'Corea' (citing Hofmann, Lexicon universale) "Wiktionary: {{la-IPA|Corēa}} # (New Latin) two countries of East Asia, North Korea and South Korea; the peninsula containing these two countries / Vicipaedia: 'Corea est paeninsula ...'" https://en.wiktionary.org/wiki/Corea#Latin; IPA: Wiktionary la-IPA template for Corēa; Classical-reading style of row (Germānia ɡerˈmaːnia)
+    tlh: ["choSan / Hanghuq", "tʃoʂɑn / xɑŋxuqʰ"],  // boQwI' data (qep'a' 28, 2021) "choSan | n:place,terran | Korea — 'Both this term and {Hanghuq} are used.'; Hanghuq | Korea" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (ch→tʃ, S→ʂ, H→x, q→qʰ)
   },
 };

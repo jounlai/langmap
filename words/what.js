@@ -720,6 +720,8 @@ WORDS.what = {
     naq: "plain",
     jiu: "plain",
     cng: "plain",
+    ie: "kwid",
+    duu: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1405,5 +1407,7 @@ WORDS.what = {
     naq: ["tare", "tare"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 12 'what' "|wrd012={{l|naq|mâ}}, {{l|naq|tare|ta(r)e}} (no. 12 = what)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: plain letters as in row
     jiu: ["khuɛ33", "kʰuɛ˧˧"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Jinuo "Jinuo, 986_what 'what' (什么): khuɛ³³"; IPA: source transcription, row rule h→ʰ and tone letters
     cng: ["ȵi ka", "ɲi ka"],  // Sun Hongkai et al. 1991 (lexibank/suntb), Qiang (Mawo) "MawoQiang, 986_what 'what' (什么): ȵi_ka"; IPA: source transcription; Sinological ȵ = IPA ɲ (as the sister pmi row does: ȵɛ53 → ɲɛ˥˧)
+    ie: ["quo", "kwo"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue w) "WHAT -- quo. WHAT A: qual. WHATEVER: quocunc" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_w; IPA: regular orthography; qu = kw as in the row's quin /kwin/
+    duu: ["tɑ̆ŋ", "tɑ̆ŋ"],  // Sun Hongkai et al. 1991 via lexibank suntb, Trung [Dulong] "Trung | what | tɑ̆ŋ⁵³" https://github.com/lexibank/suntb; IPA: source transcription, tones dropped
   }
 };

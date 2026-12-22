@@ -3704,13 +3704,46 @@ HTML;
 }
 
 /**
- * Emit hreflang alternates for all 19 UI langs + x-default.
+ * Which UI languages of a page Google may index (owner 2026-12-23).
+ *
+ * Search impressions fell from ~8,500 to ~100 a day on 2026-10-12, four days
+ * after the September 2026 spam update finished, and indexed pages have been
+ * shrinking since: the pattern of a site judged to mass-produce pages. Every
+ * entity was served in all 19 UI languages with the same table of forms, about
+ * 36,000 URLs. Search Console for 2026-09-01..10-11 showed where the traffic
+ * really was: language pages took 88% of impressions, and their clicks came
+ * from en, es, ja, fr, ko, ru, zh and de (the other eleven UIs had 17 clicks
+ * or fewer each); word and Han Map pages barely drew any.
+ *
+ * So: a language page is indexable in those eight UIs, a word or Han Map page
+ * in en and ja, and everything else (hubs, articles) in all 19. The other pages
+ * still exist and are linked as before; they are only noindex, left out of the
+ * hreflang cluster (an alternate must be indexable) and out of the sitemap.
+ */
+const SEO_INDEX_UIS_LANGPAGE = ['en', 'es', 'ja', 'fr', 'ko', 'ru', 'zh', 'de'];
+const SEO_INDEX_UIS_MINOR = ['en', 'ja'];
+
+/** The UI languages in which the page at $altPath is indexable. */
+function seo_index_uis(string $altPath): array
+{
+    if (preg_match('#^/wordmap/[^/]+$#', $altPath)) return SEO_INDEX_UIS_LANGPAGE;
+    if (preg_match('#^/(word|hanmap)/[^/]+$#', $altPath)) return SEO_INDEX_UIS_MINOR;
+    return SEO_UI_LANGS;
+}
+
+function seo_ui_indexable(string $ui, string $altPath): bool
+{
+    return in_array($ui, seo_index_uis($altPath), true);
+}
+
+/**
+ * Emit hreflang alternates for the page's indexable UI langs + x-default.
  * $altPath = the path part after /{ui} for this page, with a leading slash and
  * no UI prefix, e.g. "/wordmap/cjy" or "/hanmap/" or "/".
  */
 function seo_hreflang(string $altPath): void
 {
-    foreach (SEO_UI_LANGS as $ui) {
+    foreach (seo_index_uis($altPath) as $ui) {
         $href = SEO_SITE . '/' . $ui . $altPath;
         echo '<link rel="alternate" hreflang="' . e(seo_hreflang_code($ui)) . '" href="' . e($href) . "\">\n";
     }
@@ -3820,6 +3853,9 @@ function seo_head(array $opts): void
     $robots = $opts['robots'] ?? 'index,follow';
     $lang = $opts['lang'] ?? $ui;
     $altPath = $opts['altpath'] ?? '/';   // path after /{ui}, leading slash
+    if (!seo_ui_indexable($ui, $altPath)) {
+        $robots = 'noindex,follow';   // see seo_index_uis()
+    }
     $rtl = seo_is_rtl($ui);
     ?>
 <!doctype html>

@@ -110,7 +110,8 @@ if ($part < 1) {
  */
 $emit = function (string $altPath, string $priority) use ($today): void {
     $alts = '';
-    foreach (SEO_UI_LANGS as $ui) {
+    $uis = seo_index_uis($altPath);   // noindex'd UI versions stay out (seo_index_uis)
+    foreach ($uis as $ui) {
         $href = SEO_SITE . '/' . $ui . $altPath;
         $alts .= '    <xhtml:link rel="alternate" hreflang="' . e(seo_hreflang_code($ui))
             . '" href="' . e($href) . "\"/>\n";
@@ -118,7 +119,7 @@ $emit = function (string $altPath, string $priority) use ($today): void {
     $alts .= '    <xhtml:link rel="alternate" hreflang="x-default" href="'
         . e(SEO_SITE . '/en' . $altPath) . "\"/>\n";
 
-    foreach (SEO_UI_LANGS as $ui) {
+    foreach ($uis as $ui) {
         $loc = SEO_SITE . '/' . $ui . $altPath;
         echo "  <url>\n";
         echo "    <loc>" . e($loc) . "</loc>\n";

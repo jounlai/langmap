@@ -760,6 +760,7 @@ WORDS.meat = {
     teo: "plain",
     ach: "plain",
     sus: "plain",
+    njo: "sjan",
   },
   family2: {
     tl: "caro",
@@ -1500,5 +1501,6 @@ WORDS.meat = {
     teo: ["akiring", "akiriŋ"],  // Kitching 1915, Handbook of the Ateso Language "akirin', -'no, s., meat, flesh"; IPA: Kitching's alphabet: n' = 'ng as in singer' (ŋ); written ng as in the row's akolong /akoloŋ
     ach: ["ringo", "riŋo"],  // Mairi John Blackings, Acholi–English / English–Acholi Dictionary (LINCOM 2009) "ringo [ringó] noun meat (English–Acholi: meat noun ring…)"; IPA: dictionary's bracketed pronunciation; ng = ŋ as in the row
     sus: ["sube", "sube"],  // Peace Corps, Susu Basic Course (1968), lesson vocabulary (archive.org susu-basic-course) "sube … meat; 'Will we eat meat tomorrow?' (sube in the dialogue)"; IPA: regular orthography as in the row
+    njo: ["shi", "ʃiʔ"],  // en.wiktionary 'shi' (Chungli Ao), via kaikki.org "shi — noun: meat, flesh. From Proto-Central Naga *a-ʃaʔ, from Proto-Sino-Tibetan *sja-n. IPA /siʔ˩/, [ʃiʔ˩]" https://en.wiktionary.org/wiki/shi; IPA: From the source's phonetic form [ʃiʔ˩] with the tone dropped. The row writes sh as ʃ (shirem /ʃiɹem/, shiti /ʃiti/) and keeps the final ʔ. The homograph shi 'yam' has a different tone (/si˧/).
   }
 };

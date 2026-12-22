@@ -436,6 +436,9 @@ WORDS.newspaper = {
     ar_lb: "palm",
     sg: "plain",
     mos: "plain",
+    ho: "newssheet",
+    cab: "plain",
+    xsr: "plain",
   },
   family2: {
     ar: "leaf",
@@ -835,6 +838,9 @@ WORDS.newspaper = {
         ar_lb: "shift",
         sg: "plain",
         mos: "plain",
+        ho: "loan",
+        cab: "plain",
+        xsr: "plain",
       },
       family2: {
         gu: "loan",
@@ -1222,6 +1228,9 @@ WORDS.newspaper = {
         ar_lb: "jarida",
         sg: "plain",
         mos: "plain",
+        ho: "newspaper",
+        cab: "plain",
+        xsr: "plain",
       },
       family2: {
         ar: "plain",
@@ -1623,5 +1632,8 @@ WORDS.newspaper = {
     ar_lb: ["جريدة", "ʒeˈriːde"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "newspaper, n. jurnel p. jurnelat; gazetta; jeridi" https://archive.org/details/cu31924026888903; IPA: Crow's jeridi, with j = ʒ and final ta marbuta written -e as in the row. Long ī follows the Arabic spelling.
     sg: ["mbëtïsango", "mbɛtisaŋɡo"],  // SIL Webonary Sango dictionary "mbëtïsango [mbɛ.ti.sa.ŋgo] journal, revue" https://cloud-api.webonary.org/v1/search/entry/sango?text=journal; IPA: Webonary's pronunciation, with ŋg written ŋɡ as in the row (ngu ŋɡu). Literally 'news paper' (mbëtï 'paper/book' + sango 'news').
     mos: ["kibay sebre", "kibaj sebre"],  // SIL Webonary Mooré dictionary "kibay sebre: journal | journal, newspaper, magazine" https://cloud-api.webonary.org/v1/search/entry/moore?text=newspaper; IPA: Row orthography rule, y = j. sebre 'book' is already in the row as sebre /sebre/.
+    ho: ["nius pepa", "nius pepa"],  // A Dictionary of Police Motu (SIL 1961) "nius pepa: newspaper" https://archive.org/details/police-motu; IPA: phonemic orthography, row rule
+    cab: ["gasibu", "ɡasibu"],  // Ruben Reyes, Garüdia: Garifuna Trilingual Dictionary (Garifuna–English–Spanish) (archive.org garudia) "journal, n. gasibu (ga-si-bu), n. periódico, n.; Garifuna column gasibu (ga-si-bu), n. = newspaper, n. = diario, n." https://archive.org/details/garudia; IPA: Garifuna orthography phonemic; no accent written so no stress mark, as row
+    xsr: ["ཚག་པར", "tsʰakpar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.192 "newspaper ཚག་པར། tshākpar" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription tsh = tsʰ; tone dropped
   }
 };

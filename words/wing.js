@@ -662,6 +662,12 @@ WORDS.wing = {
     wuu_jh: "yi",
     yue_zs: "yi",
     pdt: "plain",
+    bzj: "vaengr",
+    gym: "plain",
+    maz: "plain",
+    ctu: "plain",
+    sce: "plain",
+    hns: "paksa",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1294,5 +1300,11 @@ WORDS.wing = {
     wuu_jh: ["翼膀", "iəʔ˨˩˨ pɑŋ˥˧˥"],  // English Wiktionary, Module:dialect synonyms/zh/翅膀 (Jinhua = 翼膀); readings from MCPDict 金華 character table "["Jinhua"] = { "翼膀" }; MCPDict 金華: 翼 iəʔ8, 膀 pɑŋ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/翅膀; IPA: MCPDict 金華 readings; tone numbers mapped to the row's letters (8 = ˨˩˨, 3 = ˥˧˥, as in 水 ɕy˥˧˥)
     yue_zs: ["翼", "ɪk˧"],  // English Wiktionary, Module:dialect synonyms/zh/翅膀 (Zhongshan = 翼); reading from MCPDict 中山 character table "["Zhongshan"] = { "翼" }; MCPDict 中山: 翼 ɪk6" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/翅膀; IPA: MCPDict 中山 reading; tone 6 = ˧ per the row's existing cells
     pdt: ["Flicht", "flɪçt"],  // Wiktionary via Kaikki (wiktextract), Plautdietsch 'Flicht' (second etymology, noun) "Flicht — noun — wing (separate etymology from Flicht 'duty, obligation')" https://kaikki.org/dictionary/Plautdietsch/; IPA: Regular Plautdietsch orthography: short i in a closed syllable = /ɪ/, ch after a front vowel = /ç/; monosyllable, so no stress mark (like the row's Fia /fia/)
+    bzj: ["wing", "wiŋ"],  // Di Nyoo Testiment eena Bileez Kriol, Matthew 23:37 "laik how wahn hen wuda protek ih baybi chikin dehn anda ih wing" https://ebible.org/bzj/MAT23.htm; IPA: row rule ng=ŋ (king /kiŋ)
+    gym: ["ngike", "ŋike"],  // Kukwe kuin ngöbökwe (Ngäbere NT), Matthew 23:37, Revelation 4:8 and 12:14 "kwita ngäbäli kiakia ngibiare ja ngike täni (hen gathers chicks under her wings); Rev 4:8 ngike krä ti (six wings); Rev 12:14 mü kri ngike" https://ebible.org/gymNT/MAT23.htm; IPA: row rule ng=ŋ (ngoto /ŋoto)
+    maz: ["juaja", "hwaha"],  // Nu o̱ jña mizhocjimi (Mazahua NT), Matthew 23:37, Revelation 4:8 and 12:14 "tsja 'na ngöñi, juis'i c'o o̱ ts'ingöñi a mbo cja o̱ juaja (as a hen gathers her chicks under her wings); Rev 12:14 ye juaja c'o nza cja o̱ juaja o águila" https://ebible.org/mazNT/MAT23.htm; IPA: row rule j=h (jõmü /hõmɨ), ua=wa (ngua /ŋɡwa)
+    ctu: ["wichʼ", "witʃʼ"],  // I T'an Dios (Chol NT), Revelation 4:8 and 12:14 "Tsa' aq'uenti jini x'ixic cha'q'uejl i wich' che' bajche' i wich' colem xiye' (the woman was given two wings like the wings of a great eagle); Rev 4:8 an wʌwʌq'uejl i wich' (six wings)" https://ebible.org/ctuBl/REV12.htm; IPA: row rule chʼ=tʃʼ (chʼichʼ /tʃʼitʃʼ)
+    sce: ["siban", "siˈpɑn"],  // Hudani Kielien (Dongxiang NT, ebible.org/sce), Matthew 23:37, Revelation 4:8 and 12:14 "Rev 4:8 Jieran amitu ojiende niede zhighon siban wo (each of the four living creatures has six wings); Mt 23:37 siban doura (under its wings); Rev 12:14 inni ghua sibanni" https://ebible.org/sce/REV04.htm; IPA: row rule b=p, a=ɑ, final stress (bunzhu /punˈtʂu, antan /ɑnˈtʰɑn)
+    hns: ["pakhna", "pəkʰnaː"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT), Matthew 23:37 "djaise ek moergie aapan battja ke aapan pakhna ke nietje bator lewe hai (as a hen gathers her chicks under her wings)" https://ebible.org/hnsNT/MAT23.htm; IPA: row rule short a=ə, final a=aː, kh=kʰ (karia /kəriaː, khun /kʰuːn)
   }
 };

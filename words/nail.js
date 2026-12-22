@@ -618,6 +618,12 @@ WORDS.nail = {
     mev: "plain",
     urh: "plain",
     mam: "plain",
+    ctu: "plain",
+    njo: "plain",
+    ksh: "naglaz",
+    mdr: "kuskus",
+    frp: "unguis",
+    enq: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1205,5 +1211,11 @@ WORDS.nail = {
     mev: ["sèē", "sèē"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.153 "sèē, sìē (kp), séé (kp), sòō (z) n rel ongle" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied; contour kept as two tone marks like row lìī /lìī
     urh: ["ufifobọ", "ufifobɔ"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "úfífobọ n. fingernail" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; ọ → ɔ; tone accents dropped
     mam: ["xkyʼeqbʼaj", "ʂkʲʼeqɓaχ"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.570 "XKY'EQB'AJ || s. Uña. Ok che' elil njon ch'ina ta txky'eq … Se corta las uñas por favor" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, row rules x → ʂ, ky → kʲ, bʼ → ɓ, j → χ (row neck qulbʼaj /qulɓaχ)
+    ctu: ["ejkʼach", "ehkʼatʃ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section, MDF source in the ianvcaldas/chol-dictionary repository "\lxi uña \cgi f \tli ejk'ach" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_updated/sp_to_chol.txt; IPA: Row's orthography rules: j=h, ch=tʃ, kʼ ejective (row: kʼajk /kʼahk)
+    njo: ["temezüng", "təməzəŋ"],  // English Wiktionary, Chungli Ao entry temezüng "temezüng (noun) 'nail (that grows on fingers and toes)', IPA /tɯ˧.mɯ˧.zɯŋ˥/ [tə˧.mə˧.zɯŋ˥]" https://en.wiktionary.org/wiki/temez%C3%BCng; IPA: Stated IPA, tones dropped, ü/ɯ written ə like the row (tekong /təkuŋ, tzü /tsə)
+    ksh: ["Nääl", "nɛːl"],  // English Wiktionary, Central Franconian entry Nääl "Nääl /nɛːl/, noun m: '(eastern and central Ripuarian) nail'; derived term Fengernääl" https://en.wiktionary.org/wiki/N%C3%A4%C3%A4l; IPA: Stated IPA. Labelled eastern and central Ripuarian, which takes in Cologne; Fengernääl 'fingernail' shows the body-part sense
+    mdr: ["kanuku", "kanuku"],  // English Wiktionary, Mandar entry kanuku (ref. Sagitta, p. 16) "kanuku /kanuku/: fingernail, toenail" https://en.wiktionary.org/wiki/kanuku; IPA: Stated IPA
+    frp: ["ongla", "ˈoŋɡla"],  // French Wiktionary, francoprovençal entry ongla (Valdôtain of Valtournenche; ref. Glossaire du valdôtain) "ongla \ˈoŋɡ.la\ f. (anatomie) Ongle. Forme du valdôtain de la commune de Valtournenche." https://fr.wiktionary.org/wiki/ongla; IPA: Stated IPA, written without the stress mark and syllable dot like the row (eɡwɔ, fwɛ) [verifier: Confirmed 'ongla {{pron|ˈoŋɡ.la|frp}} f. (anatomie) Ongle'. Most polysyllabic cells in the row carry the stress mark (ˈlevro, ˈfeʎe, ˈsabla), so the source's st]
+    enq: ["kindupa", "kindupa"],  // SIL Webonary Enga dictionary (Lang 1973 lineage) "kindupa kindúpa n 1 fingernail 2 claw" https://www.webonary.org/enga/; IPA: Regular orthography as in the row (andake /andake)
   }
 };

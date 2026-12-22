@@ -558,6 +558,9 @@ WORDS.lie = {
     jra: "plain",
     sda: "plain",
     swi: "plain",
+    ksh: "legh",
+    lzz: "plain",
+    njo: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1085,5 +1088,8 @@ WORDS.lie = {
     jra: ["đih", "ɗih"],  // English Wiktionary 'lie down' translation table (Jarai); ABVD Jarai "Wiktionary: "Jarai: {{t|jra|đih}}"; ABVD Jarai to lie down: "ʔdih"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: ABVD transcription ʔd = implosive ɗ (row writes ƀ as ɓ)
     sda: ["mammaʼ", "mamːaʔ"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""to lie down: mammaʔ"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form; same word as the row's sleep cell mammaʼ /mamːaʔ/ (lie/sleep homonym)
     swi: ["nun2", "nun˧˩"],  // IDS Sui 'lie down' ""lie down: nun.2; ʔniŋ.3"" https://ids.clld.org/; IPA: Row's tone mapping (tone 2 = ˧˩, as pi2 /pi˧˩/)
+    ksh: ["lijje", "ˈlijə"],  // en.wiktionary 'lijje' (Central Franconian), via kaikki.org wiktextract "lijje (third-person singular present litt or lich, past tense looch, past participle jeläje) — (Ripuarian) to lie (be in a horizontal position); IPA /ˈlijə/" https://en.wiktionary.org/wiki/lijje; IPA: Stated by the source as /ˈlijə/. Labelled Ripuarian, the dialect group that Kölsch belongs to. The infinitive in -e matches the row (esse, drinke, schlofe).
+    lzz: ["ონჯირუ", "ondʒiru"],  // en.wiktionary 'ინჯირს' (Laz), via kaikki.org "ინჯირს • (incirs) (Latin spelling incirs, verbal noun ონჯირუ) — (dialectal, Vitse–Arkabi, Khopa–Batumi, Chkhala) to lie down, to go to bed, to go to sleep, to lie; (dialectal) to sleep" https://en.wiktionary.org/wiki/ინჯირს; IPA: Georgian-script Laz is read by a regular rule (ჯ = dʒ). This is the same verbal noun and IPA the row already uses for 'sleep' (ონჯირუ /ondʒiru/), so it is a lie/sleep homonym lock. The row cites verbs in the verbal-noun (masdar) form.
+    njo: ["mejang", "mətʃaŋ"],  // en.wiktionary 'mejang' (Chungli Ao), via kaikki.org "mejang — verb: to lie down. IPA /mɯ˥.tʃaŋ˥/, phonetic [mə˥.tʃaŋ˥]" https://en.wiktionary.org/wiki/mejang; IPA: Stated by the source. Tones are dropped and ɯ is written ə, as in the row (tejang /tətʃaŋ/).
   }
 };

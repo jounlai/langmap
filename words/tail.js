@@ -674,6 +674,12 @@ WORDS.tail = {
     ar_sy: "danab",
     luo: "plain",
     teo: "plain",
+    dtp_kzj: "plain",
+    nch: "plain",
+    kxc: "plain",
+    abs: "ikur",
+    ctu: "plain",
+    tsz: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1327,5 +1333,11 @@ WORDS.tail = {
     ar_sy: ["دنب", "danab"],  // F. E. Crow, Arabic Manual: Syrian dialect (1901) "tail, n. danab p. adneb; deyl p. dyal" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription read letter for letter
     luo: ["ip", "ip"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "tail (n) ip." https://archive.org/details/eng-dho; IPA: Row orthography rule (plain letters)
     teo: ["ekori", "ekori"],  // Kitching 1915, Handbook of the Ateso Language (vocabulary and English–Ateso index) "ekori, -ryo, s., giraffe; tail … tail, ekori"; IPA: regular orthography; source gives giraffe/tail homonym
+    dtp_kzj: ["tikiu", "tikiu"],  // SIL Webonary Kadazan dictionary, entry tikiu "tikiu tail ekor" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=tikiu; IPA: row rule (surface = IPA for plain letters)
+    nch: ["kuitlapili", "kʷitɬaˈpili"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry kuitlapili "kuitlapili (sust.) Cola. /kʷi.t͡ɬaˈpi.li/" https://es.wiktionary.org/wiki/kuitlapili; IPA: stated IPA
+    kxc: ["ekta", "ekta"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT 357), phonology minimal pairs and ch. 15 noun list "/e/ and /o/ ekta ‘tail’ ... ekta (F)" https://archive.org/details/357-konso; IPA: source phonemic orthography = IPA
+    abs: ["ekor", "ekor"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia, p. 42 "ekor ekor: anjing tu mati karna orang potong akang pung --" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
+    ctu: ["ñej", "ɲeh"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá, Chiapas (ILV, 3rd electronic ed. 2009) "ñej s cola ... (Español–Ch'ol) cola f ñej (de aves y animales)" https://archive.org/details/choldiccionarioed3; IPA: row rule ñ→ɲ, j→h (row ñaʼ /ɲaʔ/, jaʼ /haʔ/)
+    tsz: ["chʼéti", "ˈtʃʰeti"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "ch’éti cola ... (Español–Purépecha) cola ch’éti" https://archive.org/details/purepechadiccionario; IPA: row rule ch→tʃ, ʼ→aspiration ʰ, accent→stress (row kʼéri /ˈkʰeɾi/, chpíri /ˈtʃpʰiɾi/)
   }
 };

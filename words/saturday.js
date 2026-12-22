@@ -772,6 +772,9 @@ WORDS.saturday = {
     gsw_als: "sabbath",
     pcd: "sabbath",
     enq: "saturn",
+    ho: "plain",
+    ext: "sabbath",
+    xsr: "saturn",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1486,5 +1489,8 @@ WORDS.saturday = {
     gsw_als: ["Sàmschdi", "sɒmʃdi"],  // French Wiktionary (kaikki frwiktionary dump), Alémanique alsacien entry 'Sàmschdi' "Sàmschdi (nom) — Samedi" https://fr.wiktionary.org/wiki/Sàmschdi; IPA: Alsatian orthography as used in row: à=/ɒ/ (Wàsser /vɒsər), sch=/ʃ/ (Schnee /ʃneː)
     pcd: ["sinmdi", "sɛ̃mdi"],  // fr.wiktionary (Picard section) via kaikki.org frwiktionary Picard dump, entry 'sinmdi' "sinmdi — Nom commun (picard): « Samedi »" https://fr.wiktionary.org/wiki/sinmdi; IPA: Row orthography rule: in = /ɛ̃/ as in row's lindi /lɛ̃di/, vérdi /veʁdi/
     enq: ["Satete", "satete"],  // Enga dictionary (SIL Webonary 'enga') "Satete* n 1 Saturday 2 week" https://www.webonary.org/enga/; IPA: regular orthography
+    ho: ["Sadade", "sadade"],  // A Dictionary of Police Motu (SIL 1961) "Saturday: sadade ... Sadade: Saturday" https://archive.org/details/police-motu; IPA: phonemic orthography; capitalised like row's Mandei/Paraide
+    ext: ["sábau", "ˈsaβaw"],  // es.wiktionary, entry 'sábau' (Extremeño), category EXT:Días de la semana "sábau — sustantivo masculino (ext): 1 sábado. Pron. /ˈsa.baw/" https://es.wiktionary.org/wiki/s%C3%A1bau; IPA: stated phonemic IPA; intervocalic b written β per row style (nuvi /ˈnuβi)
+    xsr: ["གཟའ་སྤེན་པ", "za penpa"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.199 "Saturday གཟའ་སྤེན་པ། za pēnpa" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription; same pattern as row's monday གཟའ་ཟླ་བ /za dawa
   },
 };

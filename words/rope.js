@@ -615,6 +615,10 @@ WORDS.rope = {
     pnt: "plain",
     pdt: "plain",
     arn: "plain",
+    ho: "plain",
+    ctu: "plain",
+    tsz: "plain",
+    cab: "plain",
   },
   family2: {
     tl: "calis",
@@ -1202,5 +1206,9 @@ WORDS.rope = {
     pnt: ["σκοινίν", "ʃciˈnin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου; Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 6011 "σκοινίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: σ̌κοινίν — σχοινί ... Μακρύν σ̌κοινίν μη δι’ τ’ ατέν" https://linguapontica.gr/word/?id=6011; IPA: orthography; the source writes σ̌ (= ʃ), and σκ before i gives ʃc as in the row's σκύλος ˈʃcilos; οι = i
     pdt: ["Strank", "stɾaŋk"],  // English Wiktionary Strank (Plautdietsch) "Strank m — rope, cord. From Middle Low German strank" https://en.wiktionary.org/wiki/Strank; IPA: orthography: initial st = ʃt, r = ɾ as in the row's Broot bɾoːt, nk = ŋk as in drinken [verifier: en.wiktionary Strank (pdt) 'rope, cord' confirmed. IPA changed: both existing pdt cells with initial st- are written [st] (Stiern stiːɾn, Steen stɔɪn); ʃ is use]
     arn: ["zef", "ðef"],  // WOLD, Mapudungun vocabulary, meaning 'the rope' "the rope | zef | segments z e f | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: WOLD segments; z is the interdental fricative written ð by the row (llampüzkeñ ʎampɨðkeɲ)
+    ho: ["kwanau / varo", "kʷanau / varo"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "rope, a: kwanau, varo / kwanau: rope / varo, varovaro: rope, cord, string, vine, thread" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row [verifier: Confirmed: 'rope, a: kwanau, varo', 'kwanau: rope', 'varo, varovaro: rope, cord, string, vine, thread'. The row writes kw as kʷ (head kwarana /kʷarana), so the ]
+    ctu: ["chʼajan", "tʃʼahan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "com'esan vt 1. acortar Yom laj com'esan jini ch'ajan. Debemos acortar el mecate. / Mi lac jich' lampara ti ch'ajan. Colgamos la lampara con mecate." https://archive.org/details/choldiccionarioed3; IPA: j = h, ch' = tʃʼ as in the row (head jol /hol). Headword ch'ajan is also glossed 'capulin cimarron (arbol que se usa para amarrar)'; the examples use it for mecate
+    tsz: ["sïndari", "sɨndaɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL, 2nd e-ed. 2007), archive.org purepechadiccionario, p. 29 "lazo sïndari [sÄndari]" https://archive.org/details/purepechadiccionario; IPA: ï = ɨ, r = ɾ as in the row (water itsï /iˈtsɨ). Checked on the page image, not only the OCR
+    cab: ["gurudu", "ɡuɾudu"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 253 (English–Garifuna–Spanish) "rope, n. — gurudu (gu-ru-du), n. — cuerda, n." https://archive.org/details/garudia; IPA: g = ɡ, r = ɾ as in the row. Read from the page image
   }
 };

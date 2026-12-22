@@ -578,6 +578,8 @@ WORDS.grease = {
     tzh: "plain",
     tzo: "plain",
     hif: "carb",
+    ctu: "plain",
+    lzz: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1130,5 +1132,7 @@ WORDS.grease = {
     tzh: ["mantekat", "mantekat"],  // Diccionario tzeltal de Bachajón (SIL) "manteca f mantecat / mantecat s esp manteca" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL c respelled k as elsewhere in the row; regular orthography (a loan of Spanish manteca 'lard')
     tzo: ["mantikat", "mantikat"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (Smithsonian 1975) "mantikat N(Sp, manteca). mantikat, nla. lard." https://archive.org/details/micro_IA41153030_0583; IPA: Regular orthography (Zinacantán, like the row's voʼ)
     hif: ["charbii", "tʃərbiː"],  // Fiji Hindi – English Dictionary "charbii n. fat [from Hindi]" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: ch = tʃ, a = ə, ii = long i
+    ctu: ["lew", "lew"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx lew \cg s \tl manteca (Spanish→Ch'ol side: \lxi manteca \tli lew)" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography is phonemic (cf. yujkel /juhkel/)
+    lzz: ["ალიმა", "alima"],  // English Wiktionary, Laz entry ალიმა (Latin spelling alima), via kaikki.org Laz extract "ალიმა • (alima) (Vitse–Arkabi, Khopa–Batumi, Chkhala) — grease, suet; lard" https://en.wiktionary.org/wiki/ალიმა; IPA: regular Georgian-script reading as the row uses (cf. ალი /ali/)
   }
 };

@@ -601,6 +601,9 @@ WORDS.bite = {
     aii: "plain",
     sda: "plain",
     tdd: "plain",
+    nch: "plain",
+    abs: "plain",
+    tsz: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1159,5 +1162,8 @@ WORDS.bite = {
     aii: ["ܢܓܙ", "naːɡeːz"],  // English Wiktionary ܢܓܙ (Assyrian Neo-Aramaic), via kaikki.org ""ܢܓܙ (ܢܵܓܹܙ, nāgēz) verb — to bite. [nɑːɡeːz]. Dissimilated from ܢܵܩܹܙ 'to puncture'"" https://en.wiktionary.org/wiki/ܢܓܙ; IPA: Stated phonetic form, written in the row's style for verbs (ܚܦܪ xaːpeːr)
     sda: ["kekeʼ", "kekeʔ"],  // ABVD Tae' (S. Toraja) (language 226, source 408) ""to bite: kekeʔ"" https://abvd.eva.mpg.de/austronesian/language.php?id=226; IPA: ABVD form; ʼ for ʔ as in the row's salebuʼ
     tdd: ["ᥐᥣᥙ", "kaːp˥˧"],  // English Wiktionary ᥐᥣᥙ (Tai Nüa), via kaikki.org; IDS Dehong; ABVD Dehong "Wiktionary: "ᥐᥣᥙ (kaap) verb — to bite."; IDS Dehong bite: "ka:p.8"; ABVD Dehong: "kaap5"" https://en.wiktionary.org/wiki/ᥐᥣᥙ; IPA: IDS tone 8 = unmarked checked syllable, which the row writes ˥˧ (ᥙᥣᥖ paːt˥˧, ᥘᥨᥐ lok˥˧)
+    nch: ["tekua", "ˈtekwa"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry tekua "tekua (verbo) Morder. /ˈtek.wa/" https://es.wiktionary.org/wiki/tekua; IPA: stated IPA
+    abs: ["gigi", "ɡiɡi"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "gigi 1 gigi ... 2 gigit: makang palang-palang fang sampe -- lida makan perlahan-lahan jangan sampai menggigit lidah" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule g→ɡ
+    tsz: ["katsárhini", "kaˈtsaɽini"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "katsarhini [katsaɽini] morder ... (Español–Purépecha) morder katsárhini" https://archive.org/details/purepechadiccionario; IPA: source bracket phonemic form; row rule rh→ɽ, accent→stress; -ni infinitive like row tʼireni
   }
 };

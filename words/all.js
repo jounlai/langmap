@@ -571,6 +571,8 @@ WORDS.all = {
     mev: "plain",
     urh: "plain",
     mam: "plain",
+    ho: "plain",
+    ctu: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1102,5 +1104,7 @@ WORDS.all = {
     mev: ["séŋ́", "séŋ́"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.153 and grammar (quantifiers) "séŋ́ det chaque, tout QSyn. tú, tútú … quantificateurs (séŋ́ ‘tous’ …)" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied (tone on syllabic coda as in row orange gɛ̄ŋ́)
     urh: ["ejobi", "edʒobi"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "ejóbi (eje) quant. all/every" https://archive.org/details/urhobodictionaryweb; IPA: phonemic orthography; j → dʒ as row language ejajẹ /edʒadʒɛ
     mam: ["kyaqil", "kʲaqil"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano "KYAQIL || s.r. Todos. Kykyaqil." https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, ky → kʲ as row four kyaje /kʲaχe
+    ho: ["ibounai", "ibounai"],  // A Dictionary of Police Motu (SIL 1961) "all: ibounai, idoinai, iboudiai ... ibounai: every, all, total, entire, completely" https://archive.org/details/police-motu; IPA: phonemic orthography, row rule
+    ctu: ["pejtel", "pehtel"],  // Aulie & Aulie (SIL), Diccionario ch'ol de Tumbalá, 3rd ed. "pejtel adj todo; todo adj 1. Maj, pejtel, pejtelel, petol" https://archive.org/details/choldiccionarioed3; IPA: row rule j → h (jaʼ /haʔ)
   }
 };

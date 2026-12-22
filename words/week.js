@@ -846,6 +846,8 @@ WORDS.week = {
     zgh: "plain",
     tzm: "seven",
     tly: "seven",
+    dtp_kzj: "sunday",
+    kxc: "seven",
   },
   family2: {
     yue: "libai",
@@ -1642,5 +1644,7 @@ WORDS.week = {
     zgh: ["ⵉⵎⴰⵍⴰⵙⵙ", "imalasː"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 7183 "7183. [imalass] n. — semaine" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
     tzm: ["ⵙⵙⵉⵎⴰⵏⴰ", "sːimana"],  // Taifi, Dictionnaire tamazight-français (parlers du Maroc central), 1991, root SMN "ssimana/ssimani ... ssimanat — Semaine." https://archive.org/details/taifi-dict; IPA: Taifi Latin transcription; doubled = ː; Tifinagh by the row's letter mapping
     tly: ["haftə", "haftə"],  // Russian Wiktionary (kaikki ru extract), Talysh һафтә "һафтә (noun) — неделя" https://ru.wiktionary.org/wiki/%D2%BB%D0%B0%D1%84%D1%82%D3%99; IPA: Cyrillic һафтә = Latin haftə; regular
+    dtp_kzj: ["mingguʼ", "miŋɡuʔ"],  // SIL Webonary Kadazan dictionary, entry minggu' "minggu' Malay week minggu Pio ko no minggu' do doiti'? ... How many weeks have you been here?" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=week; IPA: row rule ngg→ŋɡ, final ' written ʼ → ʔ (cf. row tuvaʼ /tuvaʔ/)
+    kxc: ["torpaa", "torpaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso "torpaa ‘week’ ... A week is tappaa or torpaa from tappa ‘seven’ or torbaa ‘seven’." https://archive.org/details/357-konso; IPA: row rule doubled vowel = length
   },
 };

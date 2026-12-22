@@ -574,6 +574,8 @@ WORDS.burn = {
     xmf: "plain",
     yua: "plain",
     pcd: "ardeo",
+    ctu: "plain",
+    njo: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1114,5 +1116,7 @@ WORDS.burn = {
     xmf: ["ჭუალა", "tʃʼuala"],  // en.wiktionary Appendix:Kartvelian Swadesh lists (Mingrelian column) "to burn (intransitive): "ჭუალა" (č̣uala)" https://en.wiktionary.org/wiki/Appendix:Kartvelian_Swadesh_lists; IPA: ჭ = tʃʼ as in row (ჭკომუა tʃʼkʼomua); masdar form like row verbs
     yua: ["elel", "elel"],  // en.wiktionary Appendix:Mayan Swadesh lists (Yucatec, to burn intr.: elel); es.wiktionary elel 'arder, quemarse' "elel (verb) /ʔe.lel/ — Arder, quemarse." https://es.wiktionary.org/wiki/elel; IPA: source IPA /ʔe.lel/ [verifier: Confirmed (Mayan Swadesh item 169 intr. elel; es.wiktionary elel 'arder, quemarse'), but the row never writes word-initial glottal stop in IPA (eekʼ eːkʼ, iikʼ ]
     pcd: ["ardre", "aʁdʁ"],  // French Wiktionary (kaikki fr extract), picard ardre "ardre (verb) \aʁdʁ\ — Brûler." https://fr.wiktionary.org/wiki/ardre; IPA: source IPA
+    ctu: ["pul", "pul"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx pul \cg vt \tl quemar \oi Mach mi lakpul jiñi cholel ... (Spanish side: quemarse \tli pulel)" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography phonemic; row cites verb roots (eat kʼux)
+    njo: ["arong", "aɾuŋ"],  // English Wiktionary, Chungli Ao entry arong (via kaikki.org) "arong (verb) /a˧.ɾuŋ˧/ — to burn. From Proto-Central Naga *ruŋ." https://en.wiktionary.org/wiki/arong; IPA: stated phonemic IPA, tones dropped like the row (cf. naro /naɾu/)
   }
 };

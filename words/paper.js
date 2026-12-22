@@ -831,6 +831,7 @@ WORDS.paper = {
     anp: "kaghaz",
     pcc: "plain",
     sg: "plain",
+    dtp_kzj: "charta",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1643,5 +1644,6 @@ WORDS.paper = {
     anp: ["कागज", "kaːɡədʒ"],  // SIL Angika dictionary (Webonary), anp-tagged example under बेकार: 'कागज का टुकरा फेक दो यह बेकार है' "किरानि :: कागज के साथ काम करै वाला" https://cloud-api.webonary.org/v1/search/entry/angika?text=कागज; IPA: Row rule: ज = dʒ, final schwa dropped; same as the bho row कागज kaːɡədʒ [verifier: The draft's quote is from the किरानि definition, which is tagged lang 'hi' (a Hindi gloss). The only anp-tagged hit is the example under बेकार, so the source no]
     pcc: ["sal", "sa˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "sal :: Paper." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=paper; IPA: Row rules: open a = a, tone l = ˨˦ (dal ta˨˦)
     sg: ["mbëtï", "mbɛti"],  // SIL Webonary Sango dictionary "mbëtï [mbɛ.ti] :: papier; lettre" https://cloud-api.webonary.org/v1/search/entry/sango?text=papier; IPA: Webonary pronunciation [mbɛ.ti], tones dropped
+    dtp_kzj: ["kalatas", "kalatas"],  // SIL Webonary Kadazan dictionary "kalatas Malay paper kertas; kalatas aḇal newspaper" https://www.webonary.org/kadazan/; IPA: Regular orthography
   },
 };

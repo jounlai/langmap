@@ -758,6 +758,7 @@ WORDS.road = {
     cbk: "camminus",
     nij: "plain",
     tdd: "plain",
+    ksh: "strata",
   },
   family2: {
     it_dan: "camminus",
@@ -1503,5 +1504,6 @@ WORDS.road = {
     cbk: ["camino", "kaˈmino"],  // English Wiktionary camino (Chavacano), via kaikki.org Chavacano dump ""camino (noun) — way, path; road"" https://en.wiktionary.org/wiki/camino; IPA: Regular Spanish-based Chavacano orthography with penultimate stress, as in the row's agua /ˈaɡwa/
     nij: ["karatak", "karatak"],  // ABVD Dayak Ngaju (language 154); Katingan also karatak ""road/path: karatak"" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form
     tdd: ["ᥖᥣᥒᥰ", "taːŋ˥"],  // English Wiktionary ᥖᥣᥒᥰ (Tai Nüa), via kaikki.org; IDS Dehong "Wiktionary: "ᥖᥣᥒᥰ (täang) noun — way, road, path. From Proto-Southwestern Tai *daːŋ"; IDS Dehong path: "ta:ŋ.2 ʔɔn.5"" https://en.wiktionary.org/wiki/ᥖᥣᥒᥰ; IPA: Tone mark ᥰ = ˥ in the row (ᥜᥭᥰ faj˥, ᥛᥣᥰ maː˥); IDS tone 2
+    ksh: ["Stroß", "ʃtʁɔːs"],  // en.wiktionary 'Stroß' (Central Franconian), via kaikki.org "Stroß f (plural Stroße, diminutive Strößje [Ripuarian] or Sträßche) — street; road; IPA /ʃtʀɔːs/" https://en.wiktionary.org/wiki/Stroß; IPA: Stated by the source as /ʃtʀɔːs/. The uvular r is written ʁ to match the row (drinke /ˈdʁɪŋkə/). The Ripuarian diminutive Strößje is given, but the entry is not labelled Kölsch alone.
   }
 };

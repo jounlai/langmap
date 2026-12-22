@@ -673,6 +673,10 @@ WORDS.kill = {
     tdd: "qaa",
     rcf: "tutari",
     arn: "plain",
+    ho: "plain",
+    ctu: "plain",
+    tsz: "plain",
+    njo: "plain",
   },
   family2: {
     enm: "kill",
@@ -1325,5 +1329,9 @@ WORDS.kill = {
     tdd: ["ᥑᥣᥲ", "xaː˧˩"],  // English Wiktionary ᥑᥣᥲ (Tai Nüa), Etymology 2, citing Luo Yongxian 1999 A Dictionary of Dehong p. 220 "From Proto-Tai *qaːꟲ (to kill) ... Verb: to kill, slaughter. References: Luo 1999, page 220" https://en.wiktionary.org/wiki/ᥑᥣᥲ; IPA: orthography by the row's own values: ᥑ = x, ᥣ = aː, tone mark ᥲ = ˧˩ (row: ᥞᥣᥲ haː˧˩, ᥑᥤᥲ xi˧˩)
     rcf: ["tié", "tje"],  // English Wiktionary kaoukoun (Réunion Creole) citing Armand, Dictionnaire kréol rénioné p. 147, synonym tié; and the translation table of 'kill' "kaoukoun — (transitive) to kill. Synonym: tié. Reference: Armand p. 147" https://en.wiktionary.org/wiki/kaoukoun; IPA: phonemic orthography (i before vowel = j)
     arn: ["ḻangümün", "l̪aŋɨmɨn"],  // WOLD (World Loanword Database), Mapudungun vocabulary (Zúñiga), meaning 'to kill' "to kill | ḻangümün | segments l̪ a ŋ ɨ m ɨ n | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: source segments
+    ho: ["alaia", "alaia"],  // Brett, Brown, Brown & Foreman (SIL), A Dictionary of Police Motu (1962), archive.org police-motu "kill, to: alaia, hamasea / alaia: to murder, to kill, to slaughter" https://archive.org/details/police-motu; IPA: phonemic orthography read as in the row (water ranu /ranu, eat ania /ania)
+    ctu: ["tsänsan", "tsɨnsan"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "tsAnsan vt matar Seb to tsa' ch'ojyi i tsAnsan i chitam. Se levanto temprano para matar su puerco.; (index) matar 1. vt jisan, tsAnsan" https://archive.org/details/choldiccionarioed3; IPA: dictionary A = ä = ɨ as in the row (die chämel /tʃɨmel)
+    tsz: ["uándikuni", "ˈwandikuni"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007), archive.org purepechadiccionario, p. 31 "matar uándikuni; matador uándikuri, uandikuti; homicida uándikpiti" https://archive.org/details/purepechadiccionario; IPA: u before a vowel = w; acute = stress, as the row's chpíri /ˈtʃpʰiɾi; -ni infinitive like the row's eat tʼireni. Read from the page image
+    njo: ["tepset", "tepset"],  // en.wiktionary Chungli Ao entry tepset (via the kaikki.org Chungli Ao dump) "tepset verb: to kill; /tɯp˥.sɯt˩/ [təp˥.sɯt˩]; from atep ('to strike, hit') + -set ('to kill'). Also lepset 'to kill by cutting'" https://en.wiktionary.org/wiki/tepset; IPA: the row writes orthographic e as e with no tones (bone teret /teɹet where Wiktionary has /tɯ˥.ɾɯt˥/; belly tepok /tepok)
   }
 };

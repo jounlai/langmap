@@ -669,6 +669,7 @@ WORDS.sit = {
     tzh: "plain",
     xmf: "plain",
     cbk: "sed",
+    njo: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1309,5 +1310,6 @@ WORDS.sit = {
     tzh: ["jukajel", "hukaxel"],  // Slocum, Gerdel & Cruz Aguilar, Diccionario tzeltal de Bachajón (SIL) "sentar v prnl 1. hucajel / hucajel vi sentarse" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL h/c respelled j/k as the row already does (behel → bejel /ɓehel/, tehc'anel → tejkʼanel) [verifier: Word confirmed ('hucajel vi sentarse'), but the dictionary's alphabet section explicitly contrasts h (soft /h/) with j (strong /x/) (hun/jun, hulel/julel). In h]
     xmf: ["დოხუნა", "doxuna"],  // Kajaia, Megrelian-Georgian Dictionary "დოხუნა (დოხუნას) სახელი დაახუნუანს, დოხოდუ(ნ) ზმნათა -- დაჯდომა." https://archive.org/details/kajaia; IPA: Script reading; ხ = x as in the row's დაჩხირი /datʃxiri/
     cbk: ["senta", "senˈta"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "senta /sentAh/ v (Sp) To sit down. Var of sinta. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: The dictionary's phonemic form /sentAh/ (capital = stress); stress written like the row's koˈme
+    njo: ["amen", "amən"],  // en.wiktionary 'amen' (Chungli Ao), via kaikki.org "amen — verb: to sit. IPA /a˥.mɯn˩/ (homograph amen 'to be ripe' /a˧.mɯn˧/)" https://en.wiktionary.org/wiki/amen; IPA: Stated by the source. Tones are dropped, and ɯ is written ə following the row's verifier rule (ü/e → ə, e.g. asü /asə/, tejang /tətʃaŋ/).
   }
 };

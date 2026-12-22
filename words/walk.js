@@ -597,6 +597,7 @@ WORDS.walk = {
     nd: "plain",
     szl: "xoditi",
     khb: "plain",
+    njo: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1164,5 +1165,6 @@ WORDS.walk = {
     nd: ["ukuhamba", "ukuhamba"],  // English Wiktionary hamba (Northern Ndebele), via kaikki "hamba verb: to go, to walk, to move" https://en.wiktionary.org/wiki/hamba; IPA: uku- infinitive like the row (ukudla, ukubona)
     szl: ["chodzić", "ˈxɔdʑitɕ"],  // en.wiktionary 'chodzić' (Silesian), refs Dykcjonorz śląskiej godki, Silling "Silesian chodzić: (intransitive) to walk (to move by means of one's feet) — /ˈxɔ.d͡ʑit͡ɕ/" https://en.wiktionary.org/wiki/chodzi%C4%87; IPA: Wiktionary IPA, tie bars dropped as in row (pić /pitɕ)
     khb: ["ᦵᦤᦲᧃ", "dɤn˥˩"],  // en.wiktionary 'ᦵᦤᦲᧃ' (Lü), via kaikki "From Khmer ដើរ (to walk). Verb: # to walk — /dɤn˥˩/" https://en.wiktionary.org/wiki/%E1%A6%B5%E1%A6%A4%E1%A6%B2%E1%A7%83; IPA: Wiktionary khb-pron IPA (same tone-letter style as row)
+    njo: ["jaja", "tʃatʃa"],  // en.wiktionary 'jaja' (Chungli Ao), via kaikki.org "jaja — verb: to walk. Reduplication of Proto-Central Naga *tsaj. IPA /tʃa˧.tʃa˧/" https://en.wiktionary.org/wiki/jaja; IPA: Stated by the source. Tone letters are dropped because the row writes no tones (as for die asü /asə/).
   }
 };

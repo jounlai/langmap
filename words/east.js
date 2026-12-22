@@ -864,6 +864,8 @@ WORDS.east = {
     lad: "rising",
     sg: "plain",
     ses: "plain",
+    cab: "plain",
+    xsr: "rising",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1668,5 +1670,7 @@ WORDS.east = {
     lad: ["oriente", "oˈɾjente"],  // Diksionario de Ladinokomunita: Djudeo-Espanyol a Inglez (archive.org) "oriénte, oryénte (m): east, orient. Eg.: Los sefardim de oriente avian djudeo-espanyol" https://archive.org/details/diksionario-de-djudeo-espanyol-a-inglez-diksionario-de-inglez-a-djudeo-espanyol-pdfdrive-1; IPA: source accent marks stress (oriénte); row orthography r→ɾ, ie→je (row semiente /seˈmjente)
     sg: ["tö", "tɔ"],  // SIL Webonary Sango dictionary "tö 1 [tɔ] est" https://cloud-api.webonary.org/v1/search/entry/sango?text=est; IPA: Webonary's pronunciation tɔ.
     ses: ["waynahunay", "wajnahunaj"],  // French Wiktionary, entry 'waynahunay', section songhaï koyraboro senni "waynahunay — # Est. # Levant." https://fr.wiktionary.org/wiki/waynahunay; IPA: Row's regular Latin orthography (y = /j/)
+    cab: ["lubaroun weyu", "lubaɾoun weju"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "Este, n. Lubaroun weyu (Lu-ba-roun- we-yu), n. East, n." https://archive.org/details/garudia; IPA: phonemic orthography, row rule
+    xsr: ["ཤར", "ɕar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.177 "east ཤར། shār" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription sh = ɕ; tone dropped
   },
 };

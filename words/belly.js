@@ -716,6 +716,10 @@ WORDS.belly = {
     ngl: "plain",
     quc: "plain",
     rue: "bruxo",
+    ho: "plain",
+    naq: "plain",
+    ctu: "plain",
+    xsr: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1420,5 +1424,9 @@ WORDS.belly = {
     ngl: ["mutekhu", "mutekʰu"],  // Lomwe–English dictionary, SIL Webonary, entry mutekhu 2 (synonym waamutekhu), 2.1.2 Torso "niphu n stomach ... 2.1.2 Torso 2.1.8.2 Stomach" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=stomach; IPA: ph = aspirated p. The entry is filed under the Torso domain, so it covers both belly and stomach [verifier: niphu exists but is glossed only 'stomach' (the organ). The same dictionary has a separate abdomen word, mutekhu 2: n 'abdomen' (synonym waamutekhu), domain 2.1]
     quc: ["pamaj", "pamax"],  // Christenson, K'iche'-English Dictionary (FAMSI) "pam<aj> (n) stomach; guts; viscera; interior; womb" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: j=/x/ as in the row (jaʼ /xaʔ/). Unpossessed -aj form, like the row's neck qulaj
     rue: ["бріх", "brix"],  // English Wiktionary, entry 'бріх' (Carpathian Rusyn), IPA [ˈbrix]; further reading Kercha (2012) Словник русько-русинськый "Rusyn бріх: IPA [ˈbrix]; Noun: belly, stomach (synonym ґемба)" IPA: Stated IPA in source [ˈbrix], written with the row's stress mark [verifier: Word confirmed (belly, stomach; IPA [ˈbrix]). Row writes monosyllables without stress mark (дым dɨm, пес pes, сніг sniɡ), so drop the ˈ.]
+    ho: ["boga", "boɡa"],  // A Dictionary of Police Motu (SIL 1961) "boga (na): stomach, womb, abdomen, belly; belly: bogana" https://archive.org/details/police-motu; IPA: phonemic orthography; g → ɡ as in row (guba /ɡuba)
+    naq: ["ǃnāb", "ǃnaːb"],  // Wiktionary Appendix:Khoekhoe Swadesh list (item 85 belly; standard Khoekhoe orthography with orthography-to-IPA notes) "wrd085 = ǃnāb (ǃnā.b)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: orthography rule stated on the page (macron = long vowel); row writes masc. -b forms like hāb /haːb
+    ctu: ["joʼnal", "hoʔnal"],  // Aulie & Aulie (SIL), Diccionario ch'ol de Tumbalá, 3rd ed. "jo'nal s 1. interior del cuerpo, estomago, abdomen 2. interior de un arbol" https://archive.org/details/choldiccionarioed3; IPA: row rule j → h, ʼ → ʔ
+    xsr: ["ཁོག་པ", "kʰokpa"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.203 (belly: See stomach) "belly (See: stomach); stomach ཁོག་པ། khōkpa, གསུབ། sūp" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source transcription kh = kʰ; tone dropped
   }
 };

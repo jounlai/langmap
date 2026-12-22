@@ -683,6 +683,8 @@ WORDS.ash = {
     szl: "asko",
     aoz: "qabu",
     jra: "plain",
+    enq: "plain",
+    nch: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1341,5 +1343,7 @@ WORDS.ash = {
     szl: ["hasie", "ˈxaɕɛ"],  // English Wiktionary hasie (Silesian), via kaikki.org Silesian dump ""hasie (noun) — ash (solid remains of a fire); garbage, trash. IPA /ˈxa.ɕɛ/. Borrowed from German Asche."" https://en.wiktionary.org/wiki/hasie; IPA: Stated IPA in the dictionary entry
     aoz: ["afu", "afu"],  // ABVD Atoni (language 42) ""ashes: afu" (cognate set 1)" https://abvd.eva.mpg.de/austronesian/language.php?id=42; IPA: ABVD phonemic form
     jra: ["hơ̆bao", "həbaːw"],  // ABVD Jarai (language 744, source 279): ashes hơ̆bao ""ashes: hơ̆bao"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Row's reading of Jarai orthography (ơ̆=ə as in gơ̆thul /ɡətʰul/, final o=w as in djai /ɟaj/ pattern) [verifier: ABVD Jarai 146_ashes is hơ̆bao, so the word is confirmed. The row writes plain 'ao' as aːw (pơtao /pətaːw/, plao /plaːw/) and 'ăo' as aw (trăo /tɾaw/), so the I]
+    enq: ["kenai", "kenai"],  // SIL Webonary Enga dictionary, entry kenai "kenai kenai n ash" https://cloud-api.webonary.org/v1/search/entry/enga?text=ash; IPA: row rule (surface = IPA)
+    nch: ["koajnextli", "koahˈneʃtɬi"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry koajnextli "koajnextli (sust.) Ceniza. /ko.ahˈneʃ.t͡ɬi/" https://es.wiktionary.org/wiki/koajnextli; IPA: stated IPA (plain nextli 'ceniza' also listed but flagged cita requerida, so the unflagged entry is used)
   }
 };

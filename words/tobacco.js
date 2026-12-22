@@ -719,6 +719,8 @@ WORDS.tobacco = {
     men: "plain",
     iba: "plain",
     nxq: "plain",
+    cab: "plain",
+    ext: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1413,5 +1415,7 @@ WORDS.tobacco = {
     men: ["tawa", "tawa"],  // Schön, Vocabulary of the Mende Language (1884) "Tawa, n., tobacco. Tawa-vuka, tobacco ground = snuff" https://archive.org/details/vocabularymende00schgoog; IPA: regular orthography
     iba: ["semakau", "səmakau"],  // Howell & Bailey, A Sea Dyak Dictionary (1900) "Samakau or semakau (besamakau or besemakau), tobacco." https://archive.org/details/aseadyakdiction00bailgoog; IPA: row writes e = ə (ketawa /kətawaʔ, nyemerai /ɲəmərai)
     nxq: ["ye", "ʑə˧"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | tobacco | ʑə³³" https://github.com/lexibank/suntb; IPA: Source IPA with mid tone 33 → ˧. Spelling derived (y = ʑ, e = ə as in eqmo ə˨˩mo˧; mid tone unmarked).
+    cab: ["iyuri", "ijuɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 272 "tobacco, n. — iyuri (i-yu-ri), n. — tabaco, n." https://archive.org/details/garudia; IPA: y = j, r = ɾ as in the row. Read from the page image
+    ext: ["tabacu", "taˈβaku"],  // es.wiktionary Extremeño 'tabacu' (sustantivo masculino: tabaco; ref. Carmona García 2017; pron-graf /taˈba.ku/) "tabacu, sustantivo: Tabaco. /taˈba.ku/" https://kaikki.org/eswiktionary/Extreme%C3%B1o/index.html; IPA: source IPA, syllable dot dropped (as for earlier cells from this source, e.g. miércolis) [verifier: The word is confirmed. The row writes intervocalic b as β throughout (caballu /kaˈβaʎu, nuvi /ˈnuβi, cabeça /kaˈβeθa, arroba /aˈroβa), so the IPA is changed to ]
   },
 };

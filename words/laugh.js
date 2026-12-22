@@ -691,6 +691,7 @@ WORDS.laugh = {
     tly: "plain",
     gcf: "ridere",
     ses: "plain",
+    mdr: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1345,5 +1346,6 @@ WORDS.laugh = {
     tly: ["sıre", "sɨɾe"],  // Russian Wiktionary (kaikki ru extract), Talysh сыре "сыре (verb) — смеяться" https://ru.wiktionary.org/wiki/%D1%81%D1%8B%D1%80%D0%B5; IPA: Cyrillic сыре = Latin sıre; ı→ɨ, r→ɾ; -e infinitive like ome, marde
     gcf: ["ri", "ʁi"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen ri "ri (verb) \ʀi\ — Rire." https://fr.wiktionary.org/wiki/ri; IPA: source IPA; row writes r as ʁ (dragon dʁaɡɔ̃)
     ses: ["haaru", "haːru"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni haaru "haaru (verb) — Rire." https://fr.wiktionary.org/wiki/haaru; IPA: row rule: doubled vowel = long (buuru buːru)
+    mdr: ["mecawa", "metʃawa"],  // Wiktionary Appendix:Mandar Swadesh list (item 100 'to laugh', with pronunciation column) "wrd100 = mecawa, pho100 = /met͡ʃawa/" https://en.wiktionary.org/wiki/Appendix:Mandar_Swadesh_list; IPA: stated IPA in source; row writes tʃ without tie bar (ceraq /tʃɛraʔ)
   }
 };

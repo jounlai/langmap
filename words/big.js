@@ -765,6 +765,10 @@ WORDS.big = {
     nxq: "plain",
     ium: "plain",
     asu: "plain",
+    dtp_kzj: "plain",
+    ami: "plain",
+    nch: "plain",
+    ext: "grandis",
   },
   family2: {
     fkv: "suuri",
@@ -1507,5 +1511,9 @@ WORDS.big = {
     nxq: ["ddeeq", "dɯ˨˩"],  // Sun Hongkai 1991 (Lijiang Naxi) via lexibank suntb "LijiangNaxi | big | dɯ³¹" https://github.com/lexibank/suntb; IPA: Source IPA with 31 → ˨˩. Spelling derived (dd = d, ee = ɯ as in teeq tʰɯ˨˩).
     ium: ["hlo", "l̥o˧"],  // English Wiktionary, Iu Mien entry 'hlo'; Chen 2012 via lexibank chenhmongmien (Mien ɬu³³) "hlo — Adjective: big. From Proto-Hmong-Mien *hljo 'big'; cognate White Hmong hlob" https://en.wiktionary.org/wiki/hlo; IPA: IMUS spelling read as the row does: hl = ɬ, unmarked tone → ˧ (sou sou˧, mbao bao˧). Chen's ɬu³³ confirms the initial and the mid tone. [verifier: en.wikt Iu Mien 'hlo' means big, and Chen Mien 527_biglarge is ɬu³³ (mid tone). The row writes IMUS hl as l̥ (hlieqv l̥ieʔ˥˥, and hny as ɲ̊), so the IPA should ]
     asu: ["baha", "baha"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22 Asu "g22asu | big | bàhá" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. A bare stem, like the row's good edi and black jiru.
+    dtp_kzj: ["agazo", "aɡazo"],  // SIL Webonary Kadazan dictionary (cloud-api.webonary.org, slug 'kadazan'), entry gazo "gazo big besar ... agazo big, great, large, chief, main, principal besar" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=gazo; IPA: row rule: Latin orthography read as written, g→ɡ, z kept (cf. row kazu /kazu/, zou /zou/)
+    ami: ["tataʼang", "tataʔaŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 阿美語 秀姑巒阿美語, entry tataʼang "tataʼang [秀姑巒阿美語] = 大的" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ʼ→ʔ, ng→ŋ (cf. row faʼinayan /faʔinajan/, mamangay /mamaŋaj/)
+    nch: ["ueyi", "ˈweji"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central), entry ueyi "ueyi (adj.) Grande. /ˈwe.ji/" https://es.wiktionary.org/wiki/ueyi; IPA: stated IPA
+    ext: ["grandi", "ˈɡɾandi"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Extremeño), entry grandi "grandi (adj.) Grande. /ˈgɾan.di/" https://es.wiktionary.org/wiki/grandi; IPA: stated IPA
   }
 };

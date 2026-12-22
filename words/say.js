@@ -661,6 +661,8 @@ WORDS.say = {
     xmf: "plain",
     hif: "plain",
     mam: "plain",
+    ctu: "plain",
+    njo: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1300,5 +1302,7 @@ WORDS.say = {
     xmf: ["თქუალა", "tʰkʰuala"],  // Kajaia, Megrelian-Georgian Dictionary "თქუალა (თქუალას), თქუმალა (თქუმალას) სახელი თქუანს ზმნისა -- თქმა" https://archive.org/details/kajaia; IPA: Script reading, aspirates marked like the row's თუნთი /tʰuntʰi/; masdar like the row's ჭკომუა
     hif: ["bolo", "bolo"],  // Fiji Hindi – English Dictionary "bolo v. say, speak" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Pronunciation key; -o form like the row
     mam: ["chi", "tʃi"],  // Vocabulario del idioma maya Mam (ALMG 2003) "Chi. Decir. Ku kytzaja quk'ala chi nan ... Vengan con nosotros nos dijo doña Fabiana." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; ch = tʃ
+    ctu: ["al", "al"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx al \hm 2 \cg vi \tl decir \oi Mi käl jiñi wolibä kña'tyañ. \to Digo lo que estoy pensando." https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography phonemic; root form like the row's other verbs. Note: homonym al 1 'pesado' (heavy)
+    njo: ["ashi", "aʃi"],  // English Wiktionary, Chungli Ao entry ashi (via kaikki.org Chungli Ao extract) "ashi (verb) /a˧.si˧/ [a˧.ʃi˧] — to say" https://en.wiktionary.org/wiki/ashi; IPA: stated pronunciation [aʃi]; tones dropped as the row writes none; row writes sh as ʃ (shiti /ʃiti/)
   }
 };

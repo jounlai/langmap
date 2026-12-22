@@ -602,6 +602,9 @@ WORDS.seed = {
     mam: "plain",
     arn: "plain",
     khb: "plain",
+    ho: "plain",
+    ctu: "plain",
+    cab: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1171,5 +1174,8 @@ WORDS.seed = {
     mam: ["iyaj", "ijaχ"],  // en.wiktionary Appendix:Mayan Swadesh lists (Mam column) "seed: Mam "íyaj"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: row rule j→χ (muuj muːχ), y→j
     arn: ["füṉ", "fɨn̪"],  // Spanish Wiktionary (kaikki es extract), Mapudungun füṉ "füṉ (noun) [ˈfɨn̪] — Semilla.; Fruto." https://es.wiktionary.org/wiki/f%C3%BC%E1%B9%89; IPA: source IPA; row writes ṉ = n̪ (piluṉ pilun̪)
     khb: ["ᦐᦽᧈ", "noj˧˥"],  // English Wiktionary (kaikki), Lü entry ᦐᦽᧈ "ᦐᦽᧈ (noun) /noj˧˥/ — seed" https://en.wiktionary.org/wiki/%E1%A6%90%E1%A6%BD%E1%A7%88; IPA: source IPA
+    ho: ["uhena", "uhena"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "seed: uhena, au huahua nadinadi / uhena: seed, pip" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row
+    ctu: ["bäkʼ", "ɓɨkʼ"],  // Aulie & Aulie, Diccionario Ch'ol (SIL, Vocabularios Indígenas 121, ed. 3), archive.org choldiccionarioed3 "bAc' s 1. semilla An i bAc'jini ch'ujm. La calabaza tiene semilla. 2. pupila; (index) semilla 1. a bAc', pac'" https://archive.org/details/choldiccionarioed3; IPA: dictionary A = ä = ɨ, c' = kʼ, b = ɓ, as in the row's other Aulie cells (horn xulub /ʃuluɓ)
+    cab: ["ilaü", "ilaɨ"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 103 "ilaü (i-laü), n. — seed, n. — semilla, n. (the same headword is also given for grain and nut)" https://archive.org/details/garudia; IPA: ü = ɨ as in the row (hitaü /ˈhitaɨ). The page image shows ü; the OCR gives ú
   }
 };

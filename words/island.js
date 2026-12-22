@@ -845,6 +845,8 @@ WORDS.island = {
     lep: "plain",
     ckv: "plain",
     ach: "plain",
+    bsk: "jazira",
+    abs: "pulaw",
   },
   family2: {
     hi: "tappu",
@@ -1648,5 +1650,7 @@ WORDS.island = {
     lep: ["ᰌᰶᰜᰤᰦᰵ", "dəljaŋ"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰌᰶᰜᰤᰦᰵ "ᰌᰶᰜᰤᰦᰵ \də.ljaŋ\ (lepcha, nom) — Île." https://fr.wiktionary.org/wiki/ᰌᰶᰜᰤᰦᰵ; IPA: pronunciation stated in the entry
     ckv: ["lawlaw", "lawlaw"],  // 原住民族語言線上詞典 (噶瑪蘭語) "lawlaw = 島" https://e-dictionary.ilrdf.org.tw/; IPA: orthography = phonemic
     ach: ["acula", "atʃula"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM) "acula [acúlá] noun island ALSO cúla; English part: island noun acúla" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation; row writes c as /tʃ/ (mac /matʃ/)
+    bsk: ["jaziirá", "dʑaziːˈra"],  // Yoshioka Noboru 2012, A Reference Grammar of Eastern Burushaski, glossary: 'jaziirá Y PL -ŋ island ¶ UR jazīra' "jaziirá Y PL -ŋ island || AA.#142 ¶ UR jazīra" https://archive.org/details/a-reference-grammar-of-eastern-burushaski-by-yoshioka-noboru; IPA: source transcription: doubled vowel = long, acute = accent; j→dʒ [verifier: The word is confirmed in the glossary. The IPA is changed: this row writes j as dʑ (east jil manáas /dʑil maˈnaːs/), not dʒ.]
+    abs: ["pulu", "pulu"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "pulu 1 pulau: -- Pombo seng ada ..." https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
   },
 };

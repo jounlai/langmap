@@ -708,6 +708,13 @@ WORDS.grass = {
     jra: "plain",
     nij: "plain",
     akb: "plain",
+    bzj: "grasaz",
+    gym: "plain",
+    maz: "plain",
+    enq: "plain",
+    ctu: "plain",
+    ngu: "zacatl",
+    hns: "ghasa",
   },
   family2: {
     pt: "plain",
@@ -1386,5 +1393,12 @@ WORDS.grass = {
     jra: ["rơk", "ɾək"],  // ABVD Jarai (language 744, source 279) ""grass: rơk"" https://abvd.eva.mpg.de/austronesian/language.php?id=744; IPA: Row orthography rule (ơ=ə, r=ɾ as in prŏng /pɾɔŋ/)
     nij: ["uru", "uru"],  // ABVD Dayak Ngaju (language 154) ""grass: uru" (also uru')" https://abvd.eva.mpg.de/austronesian/language.php?id=154; IPA: ABVD form
     akb: ["rumput", "rumput"],  // ABVD Angkola (language 863, source 8) ""grass: rumput" (also rupput)" https://abvd.eva.mpg.de/austronesian/language.php?id=863; IPA: ABVD form
+    bzj: ["graas", "ɡraːs"],  // Di Nyoo Testiment eena Bileez Kriol (Belize Kriol NT, ebible.org/bzj), Matthew 6:30 "Now if Gaad jres op di graas weh groa owt eena di feel dehn" https://ebible.org/bzj/MAT06.htm; IPA: Kriol orthography rule as in row (aa=aː: waata /waːta, daag /daːɡ)
+    gym: ["mikä", "mikɔ"],  // Kukwe kuin ngöbökwe (Ngäbere NT, ebible.org/gymNT), Mark 6:39, Revelation 8:7 and 9:4 "Rev 8:7 mikä rerebare kukwaba jire jökrä (all green grass was burnt); Mark 6:39 temen ja täritäri mikä rerebarebti; Rev 9:4 ñan mikä kwetadre" https://ebible.org/gymNT/REV08.htm; IPA: row rule ä=ɔ (ñukwä /ɲukwɔ); 'rerebare' is the row's green
+    maz: ["pjindyo", "pʰindjo"],  // Nu o̱ jña mizhocjimi (Mazahua NT, ebible.org/mazNT), John 6:10, Revelation 8:7 and 9:4 "Mi cja na puncjü o pjindyo nu ja mi cãrãji (there was much grass in the place); Rev 8:7 Xo o ndë'ë texe yo pjindyo; Rev 9:4 dya ro zaji yo pjindyo" https://ebible.org/mazNT/JHN06.htm; IPA: row rule pj=pʰ (pjadü /pʰadɨ), dy=dj (ndotyʼe /ndotjʔe, dyoʼo /djoʔo)
+    enq: ["tanu", "tanu"],  // Enga New Testament (2023 Edition, ebible.org/enq2), John 6:10, Revelation 8:7 and 9:4 "Rev 8:7 Tanu saka dupa pitaka tao eteaka (all the green grass was burnt up); John 6:10 tanu longo; Rev 9:4 yuunya tanupi" https://ebible.org/enq2/REV08.htm; IPA: plain letters as in row (pusi /pusi)
+    ctu: ["jam", "ham"],  // I T'an Dios (Chol NT, ebible.org/ctuBl), Mark 6:39, John 6:10, Revelation 9:4 "buchtʌl ... ti yʌjyʌx bʌ jam (sit down on the green grass); John 6:10 Ya'an jam (there was grass there); Rev 9:4 mi' c'ux jam mi pimel" https://ebible.org/ctuBl/MRK06.htm; IPA: row rule j=h (juñ /huɲ)
+    ngu: ["sacatl", "sakatɬ"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT, ebible.org/nguNT), Mark 6:39 and John 6:10 "Ne campa nemiyaj oncatca miyec sacatl (there was much grass in that place); Mark 6:39 ma notlajtlalican ipan on sacatl" https://ebible.org/nguNT/JHN06.htm; IPA: row rule tl=tɬ, c=k (atl /atɬ); this NT also writes fire tlitl as the row
+    hns: ["ghaas", "ɡʱaːs"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT, ebible.org/hnsNT), Matthew 6:30, John 6:10, Revelation 8:7 "Djab Parmeswar ghaas ke etana soendar se banaawe hai; John 6:10 Oe djagaha par dher ghaas raha; Rev 8:7 sab ghaas djar gail" https://ebible.org/hnsNT/MAT06.htm; IPA: row rule gh=ɡʱ, aa=aː (ghora /ɡʱoːɽaː, kaan /kaːn)
   }
 };

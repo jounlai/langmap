@@ -665,6 +665,10 @@ WORDS.know = {
     pis: "sapere",
     gcf: "sapere",
     pcd: "sapere",
+    dtp_kzj: "plain",
+    nch: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1307,5 +1311,9 @@ WORDS.know = {
     pis: ["save", "save"],  // Jourdan & Maebiru, Pijin: A Trilingual Cultural Dictionary (Pacific Linguistics 526, 2002), PDF p.223 "save Variant: safe, sae. act. vi. From: Port, via PPE saber = to know. 1) know someone; connaître … 2) know something; savoir." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: Pijin spelling is phonemic; row writes IPA = spelling (kaekae /kaekae)
     gcf: ["sav", "sav"],  // French Wiktionary 'sav' (Créole guadeloupéen) "Créole guadeloupéen — Verbe: sav — Savoir. An té sav sa. Je le savais." https://fr.wiktionary.org/wiki/sav; IPA: GEREC orthography is phonemic; row writes IPA = spelling (kaz /kaz)
     pcd: ["savoér", "savwɛʁ"],  // French Wiktionary 'savoir' translation table (Picard) "{{trad|pcd|savoér}}" https://fr.wiktionary.org/wiki/savoir; IPA: Feller-Carton spelling: oé = /wɛ/ (Dawson & Smirnova DFFP: 'froède, croère'), r sounded as in row drink boère /bwɛʁ
+    dtp_kzj: ["miho", "miho"],  // SIL Webonary Kadazan dictionary, root *iho "*iho (to) know, identify tahu, mengenali ... miho (to) know tahu ... mogiho (to) know mengetahui" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=iho; IPA: row rule; actor-focus m- form like row eat mangakan, drink monginum
+    nch: ["mati", "ˈmati"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry mati "mati (verbo) Conocer. /ˈma.ti/" https://es.wiktionary.org/wiki/mati; IPA: stated IPA; bare stem like row eat tlacua, sleep cochi
+    ctu: ["ujil", "uhil"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009) "*ujil vt saber Joñon cujil e'tel. Yo sé trabajar. ... Jini winic yujil i melol rebosʌl." https://archive.org/details/choldiccionarioed3; IPA: row rule j→h; bare stem like row eat kʼux
+    tsz: ["mítini", "ˈmitini"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007) "mitini conocer, saber ... (Español–Purépecha) saber mítini, jorhenani" https://archive.org/details/purepechadiccionario; IPA: row rule, accent→stress
   }
 };

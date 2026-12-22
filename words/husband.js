@@ -1021,6 +1021,8 @@ WORDS.husband = {
     crk: "man",
     pal: "fsautar",
     p_hmx: "own",
+    ngu: "other",
+    naq: "other",
   },
   family2: {
     no: "man",
@@ -2009,5 +2011,7 @@ WORDS.husband = {
     crk: ["ᓂᓈᐯᒼ", "ninaːpeːm"],  // itwêwina Plains Cree dictionary (ALTLab), entry ninâpêm, citing Wolvengrey 2001 Cree: Words and the Alberta Elders' Cree Dictionary "ninâpêm NDA-1 — my husband, my male lover (CW); my husband (AECD)" https://itwewina.altlab.app/search?q=husband; IPA: Standard Roman Orthography is phonemic (â/ê = long vowels); possessed form like the row's mother (ᓂᑳᐏᕀ /nikaːwij); syllabics follow the standard SRO-to-syllabics mapping
     pal: ["𐭱𐭥𐭣", "ʃoːj"],  // MacKenzie, A Concise Pahlavi Dictionary (archive.org OCR) "šōy [šwd | N ~] husband. English index: husband gādār, mērag, šōy." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription šōy; row style hōy hoːj
     p_hmx: ["*N-poˣ", "npo"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | husband | *N-poX" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone X → ˣ, dropped; N- prefix written n as the row's *N-təu ntəu
+    ngu: ["nohuehuentzin", "nowewentsin"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT), John 4:17 'Xnicpia nohuehuentzin'; also mohuehuentzin (Jn 4:16) and ihuehuentzin (Rom 7:2) "Xhuiya xcanati mohuehuentzin (go call your husband); Xnicpia nohuehuentzin (I have no husband); Rom 7:2 ihuan ihuehuentzin hasta queman miqui" https://ebible.org/nguNT/JHN04.htm; IPA: row orthography rule hu=w, tz=ts; stem without possessive prefix [verifier: The source only ever has possessed forms (no-/mo-/i-huehuentzin). The bare form huehuentzin was made by cutting off the prefix and is not attested. The row alre]
+    naq: ["aob", "aob"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 41 'husband' "|wrd041={{l|naq|aob|(ǃgamme-)ao.b}}, {{l|naq|kaikhoeb|kaikhoe.b}} (no. 41 = husband)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: row style with PGN -b kept (khoeb /kʰoeb)
   },
 };

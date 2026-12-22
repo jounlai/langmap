@@ -527,8 +527,12 @@ WORDS.cockroach = {
     ngl: "plain",
     dag: "plain",
     mrw: "plain",
+    ctu: "plain",
+    dtp_kzj: "plain",
+    enq: "plain",
   },
   family2: {
+    dtp_kzj: "sipes",
     fr: "latin",
   },
   routes: {
@@ -1010,5 +1014,8 @@ WORDS.cockroach = {
     ngl: ["nintulu", "nintulu"],  // SIL Webonary Lomwe dictionary "nintulu n cockroach 1.6.1.7 Insect" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=cockroach; IPA: Row rule: letters = phonemes
     dag: ["lɛligu", "lɛliɡu"],  // SIL Webonary Dagbani dictionary "lɛligu pl. lɛla 2 ... 1 n cockroach, roach 2 clothes-moth" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cockroach; IPA: Row rule: g→ɡ
     mrw: ["kakaba", "kakaba"],  // SIL Webonary Maranao dictionary "kakaba n cockroach" https://cloud-api.webonary.org/v1/search/entry/maranao?text=cockroach; IPA: Row rule: letters = phonemes
+    ctu: ["makoʼ / pewal", "makoʔ / pewal"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section (original spelling macoꞌ) "\lxi cucaracha \cgi f \tli macoꞌ, pewal \cai insecto" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_original/sp_to_chol.txt; IPA: Row rule ʼ=ʔ after vowel (row: tsʼiʼ /tsʼiʔ); both words given for the one headword
+    dtp_kzj: ["gangak / hipos", "ɡaŋak / hipos"],  // SIL Webonary Kadazan dictionary (two entries), and Wikidata Kadazan Dusun Wikipedia sitelink 'Gangak' for Cockroach "gangak cockroach lipas; hipos cockroach lipas" https://www.webonary.org/kadazan/; IPA: Row rule ng = ŋ (tuhang /tuhaŋ)
+    enq: ["kokalya", "kokaʎa"],  // SIL Webonary Enga dictionary "kokalya kokálya n cockroach" https://www.webonary.org/enga/; IPA: Row rule ly = ʎ (kambilyo /kambiʎo)
   },
 };

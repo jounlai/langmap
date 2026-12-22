@@ -690,6 +690,7 @@ WORDS.see = {
     xmf: "plain",
     hif: "drksati",
     cbk: "plain",
+    njo: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1359,5 +1360,6 @@ WORDS.see = {
     xmf: ["ძირა", "dzira"],  // Kajaia, Megrelian-Georgian Dictionary "ძირა (ძირას), ძირაფა (ძირაფას) სახელი ძირუნს ზმნისა -- ნახვა; ჩვენება." https://archive.org/details/kajaia; IPA: Script reading; ფ = pʰ (aspiration marked as in the row) [verifier: The entry 'ძირა (ძირას), ძირაფა (ძირაფას) ... -- ნახვა; ჩვენება' glosses both 'seeing' and 'showing'. ძირაფა is the -აფა causative ('showing'), so the plain 'se]
     hif: ["dekho", "dekʰo"],  // Fiji Hindi – English Dictionary (archive.org; refs Siegel) "dekho v, see, dekhao - show, dekh bhaal - look after, care for" https://archive.org/details/fiji-hindi-english-dictionary; IPA: The dictionary's pronunciation key (kh aspirated); -o form like the row's khao / pio
     cbk: ["mira", "miˈɾa"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "mira /mirAh/ v (Sp) To look; to see. ... Ya mira ele komigo. 'He saw me.' CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form /mirAh/; r = ɾ as in the row's doɾˈmi
+    njo: ["aji / angu", "atʃi / aŋu"],  // en.wiktionary 'aji' and 'angu' (Chungli Ao), via kaikki.org "aji — verb: to see, look, behold, IPA /a˧.tʃi˧/; angu — verb: 1. to see 2. to find, get, IPA /a˥.ŋu˩/" https://en.wiktionary.org/wiki/angu; IPA: Both forms are stated by the source; tones are dropped. Without tones, aji /atʃi/ is identical to the row's eat achi /atʃi/ (the tones are not given here). If the verifier wants a single word, keep angu.
   }
 };

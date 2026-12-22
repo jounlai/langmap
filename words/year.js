@@ -745,6 +745,10 @@ WORDS.year = {
     nhw: "plain",
     tji: "plain",
     ses: "plain",
+    ctu: "plain",
+    mdr: "taqun",
+    dtp_kzj: "taqun",
+    enq: "plain",
   },
   family2: {
     ar_qur: "am",
@@ -1468,5 +1472,9 @@ WORDS.year = {
     nhw: ["xiuitl", "ˈʃiwitɬ"],  // es.wiktionary xiuitl (Western Huasteca Nahuatl) 'hierba; año' "xiuitl (noun) /ˈʃi.wit͡ɬ/ — Hierba.; Año." https://es.wiktionary.org/wiki/xiuitl; IPA: source IPA; surface in row's traditional hu-spelling (cf. hueyi) [verifier: es.wiktionary nhw entry is spelled xiuitl (sense 2 'año'; locution yankuik xiuitl); xihuitl is attested on the page only for other varieties, and the nhw row al]
     tji: ["nongr", "noŋ˨˩"],  // French Wiktionary (kaikki fr extract), tujia nongr "nongr (noun) \noŋ²¹\ — Année." https://fr.wiktionary.org/wiki/nongr; IPA: source IPA; tone 21 → ˨˩ as in row
     ses: ["jiiri", "dʒiːri"],  // French Wiktionary (kaikki fr extract), songhaï koyraboro senni jiiri "jiiri (noun) — Année.; An, âge." https://fr.wiktionary.org/wiki/jiiri; IPA: row rule j→dʒ, doubled vowel long (jii dʒiː)
+    ctu: ["jab", "haɓ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section "\lxi año \cgi m \tli jab \sui cada año \tsi ja'jabil" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_updated/sp_to_chol.txt; IPA: Row rules j=h, b=ɓ
+    mdr: ["taung", "tauŋ"],  // English Wiktionary, Mandar entry taung (ref. Sagitta, p. 24) "taung /tauŋ/: year" https://en.wiktionary.org/wiki/taung; IPA: Stated IPA
+    dtp_kzj: ["toun", "toun"],  // SIL Webonary Kadazan dictionary "toun year tahun; tikid toun annual, yearly" https://www.webonary.org/kadazan/; IPA: Regular orthography (row: loun /loun)
+    enq: ["ee kana", "eː kana"],  // SIL Webonary Enga dictionary "ee kana n year | lit. garden moon" https://www.webonary.org/enga/; IPA: Row rule: doubled vowel = long (dii /diː, yuu /juː)
   }
 };

@@ -685,6 +685,9 @@ WORDS.small = {
     efi: "plain",
     pcd: "pittus",
     pdt: "klaini",
+    gym: "plain",
+    ctu: "plain",
+    naq: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1342,5 +1345,8 @@ WORDS.small = {
     efi: ["ekpri", "ek͡pri"],  // Rev. F. X. Una, Efik Language (Uyo: Modern Business Press), archive.org efiklanguage00unafrich "ekpri ; mkpri = small, little" https://archive.org/details/efiklanguage00unafrich; IPA: Regular Efik spelling (kp = k͡p); no ambiguous o/ọ vowels
     pcd: ["tiot", "tjo"],  // fr.wiktionary 'tiot' (picard), also listed in 'petit' translations "tiot {{pron|ˈtjo|pcd}} # Petit." https://fr.wiktionary.org/wiki/tiot; IPA: Wiktionary pronunciation, stress mark dropped as in row
     pdt: ["kjlien", "kʲliːn"],  // en.wiktionary 'kjlien' (Plautdietsch); fr.wiktionary 'petit' translations pdt kjlien "kjlien (alt. kjleen) From Middle Low German kleine ... # little, tiny" https://en.wiktionary.org/wiki/kjlien; IPA: Row orthography rule: kj palatal like gj = ɡʲ (Rigjen /ˈrɪɡʲən), ie = iː
+    gym: ["kiakia", "kiakia"],  // Kukwe kuin ngöbökwe (Ngäbere NT), Matthew 13:32 and 10:29 "mostasa nurai ye abko bäri kiakia (the mustard seed is the smallest); Mt 10:29 nukwä kiakia (small birds)" https://ebible.org/gymNT/MAT13.htm; IPA: plain letters read by the row's orthography
+    ctu: ["bikʼit", "ɓikʼit"],  // I T'an Dios (Chol NT), Matthew 13:32 (written biq'uit in this edition's older spelling) "Ma'anic yambʌ pac' ñumen biq'uit bʌ bajche' jini (no other seed is smaller than it)" https://ebible.org/ctuBl/MAT13.htm; IPA: respelled in the row's alphabet (q'u→kʼ); row rule b=ɓ
+    naq: ["ǂkhari", "ǂkʰari"],  // Appendix:Khoekhoe Swadesh list (en.wiktionary), item 32 'small' "|wrd032={{l|naq|ǂkhari}} (no. 32 = small)" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: appendix orthography notes; row style ǂkh=ǂkʰ (ǂkhōb /ǂkʰoːb)
   }
 };

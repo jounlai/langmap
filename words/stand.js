@@ -618,6 +618,8 @@ WORDS.stand = {
     mni: "plain",
     mam: "plain",
     pis: "steh",
+    dtp_kzj: "plain",
+    tsz: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1193,5 +1195,7 @@ WORDS.stand = {
     mni: ["ꯂꯦꯞꯄ", "leppə"],  // en.Wiktionary Manipuri ꯂꯦꯞ (via kaikki.org) "ꯂꯦꯞ (lep) verb [lep]: to stand; to stop, cease"; IPA: stated IPA [lep] + -pə after a stop as in the row (ꯊꯛꯄ /tʰəkpə)
     mam: ["txʼikebʼil", "ʈʂʼikeɓil"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.514 "TX'IKEB'IL || v.i. Pararse verticalmente. O'kxix tkub' tx'ike te xjal tuj qb'eye … El señor se paró en nuestro camino" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, txʼ → ʈʂʼ (row dog txʼyan /ʈʂʼjan); -il verb form like row walk bʼetil, swim xnuʼxil
     pis: ["stanap", "stanap"],  // Jourdan & Maebiru, Pijin: A Trilingual Cultural Dictionary (PL 526), PDF p.249 "stanap act. vi. From: Eng. stand up. 1) stand; tenir debout. Hem stanap long saetrod …" https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: phonemic spelling, IPA = spelling as in row
+    dtp_kzj: ["mingkakat", "miŋkakat"],  // SIL Webonary Kadazan dictionary, root ingkakat "ingkakat (to) stand berdiri ... mingkakat (to) rise, stand, get up berdiri" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=stand; IPA: row rule ng→ŋ; m- verb form like row eat mangakan
+    tsz: ["anháxurhini", "aˈŋaʃuɽini"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007): 'anhaxurhini [aŋašuɽini] pararse'; Spanish side 'pararse anháxurhini [aŋašuɽini]' "anhaxurhini [aŋašuɽini] pararse ... (Español–Purépecha) pararse anháxurhini" https://archive.org/details/purepechadiccionario; IPA: source bracket form; row rule nh→ŋ (anhatapu /aŋaˈtapu/), x→ʃ, rh→ɽ [verifier: The word is confirmed on the page image. The surface has an acute accent on á, which the row turns into a stress mark (anhatapu /aŋaˈtapu/), so the IPA needs ˈ ]
   }
 };

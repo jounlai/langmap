@@ -605,6 +605,8 @@ WORDS.cold = {
     dag: "plain",
     pnt: "plain",
     gcf: "frigidus",
+    mdr: "plain",
+    bsk: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1170,5 +1172,7 @@ WORDS.cold = {
     dag: ["mahim", "mahim"],  // SIL Webonary Dagbani dictionary "'mahim adj cool, cold (water &c.)" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=cold; IPA: Row rule: letters = phonemes (cf. tulli /tulli 'hot')
     pnt: ["κρύον", "ˈkrion"],  // Kirykopoulos and Kykkidis (Χαψίκιοϊ idiom), via linguapontica.gr id 8919 "κρύον (ο) [Ουσιαστικό, Επίθετο] Προφορά: κρύον — ψύχος; 1) ψυχρός, αδιάφορος (για ανθρώπο)" https://linguapontica.gr/word/?id=8919; IPA: orthography; neuter -ον like the row's μαύρον, ξερόν
     gcf: ["fwèt", "fwɛt"],  // French Wiktionary fwèt (créole guadeloupéen) "fwèt \fwεt\ — Frais, froid ... Es i ka fè fwèt en Gwadloup? ... Dlo fwèt ka brilé moun." https://fr.wiktionary.org/wiki/fwèt; IPA: source IPA
+    mdr: ["madzinging", "maðiŋiŋ"],  // Sagitta 2016, Kamus Mandar-Indonesia p.17, via en.wiktionary 'madzinging' (Mandar) "madzinging — from PMP *diŋin; Pronunciation /maðiŋiŋ/; Adjective: cold" https://en.wiktionary.org/wiki/madzinging; IPA: IPA stated; row writes dz as ð (pudzung /puðuŋ)
+    bsk: ["ćhaġurum", "tɕʰaɣurum"],  // Bechtholdt (R:bsk:Bechtholdt 'ćhaghurum'), via en.wiktionary ݘھغرم (Burushaski) "ݘھغرم tr. ćhaġurum — [t͡ɕʰaɣurum]; Adjective: cold; ant. garurum" https://en.wiktionary.org/wiki/ݘھغرم; IPA: IPA stated (tie bar dropped as row tɕʰ)
   }
 };

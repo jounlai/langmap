@@ -646,6 +646,10 @@ WORDS.dry = {
     ar_lb: "nashif",
     lg: "plain",
     mos: "plain",
+    ho: "plain",
+    tsz: "plain",
+    ctu: "plain",
+    bsk: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1261,5 +1265,9 @@ WORDS.dry = {
     ar_lb: ["ناشف", "ˈneːʃif"],  // Crow, Arabic Manual, Syrian dialect (1901), vocabulary in Beirut pronunciation "dry, a. neshif c. anshaf; yebis" https://archive.org/details/cu31924026888903; IPA: Crow's neshif. The source says Beirut elif is pronounced like 'a' in 'fate' (imāla), so ā → eː, as in the row (تيتا teːta).
     lg: ["kikalu", "tʃikalu"],  // English–Luganda Dictionary version 2.0, archive.org "dry ekikalu, okukaza" https://archive.org/details/English-lugandaDictionary; IPA: The stem -kalu is given in the class-7 form without the augment, like the row's good kirungi and big kinene. ki → tʃi as the row does.
     mos: ["koɛɛnga", "koɛːŋɡa"],  // SIL Webonary Mooré dictionary "koɛɛnga 1: sec | dry; énergique, vigoureux" https://cloud-api.webonary.org/v1/search/entry/moore?text=dry; IPA: Row rule: doubled vowel = ː, ng = ŋɡ (zãnga zãŋɡa).
+    ho: ["kaukau", "kaukau"],  // Brett et al. 1962, A Dictionary of Police Motu "dry: kaukau; dry season: kaukau negana; dry, to: hakaukaua" https://archive.org/details/police-motu; IPA: regular orthography as row
+    tsz: ["kʼarhiri", "kʰaɽiɾi"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "seco k'arhiri [k'aliri]; secarse k'arhmitani" https://archive.org/details/purepechadiccionario; IPA: row rules kʼ = kʰ (kʼeri /kʰeɾi), rh = ɽ, r = ɾ
+    ctu: ["tikin", "tikin"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "tiquin adj seco (camino, madera, café, arroyo) / seco adj 2. tiquin" https://archive.org/details/choldiccionarioed3; IPA: Aulie qu = k; respelled as row
+    bsk: ["yuuỵum", "juːɻum"],  // Bechtholdt, via en.wiktionary یوݷم (Burushaski), tr. yuuẏum "یوݷم tr. yuuẏum — Pronunciation [juːɻum]; Adjective: dry" https://en.wiktionary.org/wiki/یوݷم; IPA: IPA stated; Latin romanization given (row Latin; Bechtholdt ẏ = Berger ỵ) [verifier: Entry confirms 'dry' with IPA [juːɻum]. The row uses Berger's ỵ for the retroflex approximant (doỵ /dɔɻ, -uỵ /oɻ), so Bechtholdt's ẏ is respelled ỵ.]
   }
 };

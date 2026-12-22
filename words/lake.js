@@ -649,6 +649,9 @@ WORDS.lake = {
     swi: "hu",
     khb: "plain",
     kaa: "kol",
+    dtp_kzj: "plain",
+    ctu: "plain",
+    tsz: "plain",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1264,5 +1267,8 @@ WORDS.lake = {
     swi: ["fu4", "fu˥˩"],  // IDS Sui; ABVD Sui (language 736, source 378) "IDS: "lake: fu.4; ndam.1"; ABVD: "lake: fu4 (Chinese loan)", also maŋ2" https://ids.clld.org/; IPA: Row's tone-number mapping (tone 4 = ˥˩, as ni4 /ni˥˩/)
     khb: ["ᦐᦸᧂ", "nɔŋ˥"],  // English Wiktionary ᦐᦸᧂ (Lü), via kaikki.org; IDS Tai Lü 'lake' "Wiktionary: "ᦐᦸᧂ (ṅoang) noun — pond; lake. /nɔŋ˥/"; IDS: "lake: nɔŋ.1 sa.1 la.1"" https://en.wiktionary.org/wiki/ᦐᦸᧂ; IPA: Stated IPA
     kaa: ["kól", "køl"],  // Karakalpak Wikipedia, article 'Sudochye kóli' ""Sudochye kóli — Qaraqalpaqstan Respublikası Moynaq rayonındaǵı kól."" https://kaa.wikipedia.org/wiki/Sudochye_kóli; IPA: Row orthography (ó=ø as in kók /køk/, kóz /køz/)
+    dtp_kzj: ["botung tagazo", "botuŋ taɡazo"],  // SIL Webonary Kadazan dictionary, entry botung "botung pond kolam, lopak ... botung tagazo lake tasik" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=lake; IPA: row rule ng→ŋ, g→ɡ, z kept
+    ctu: ["aban", "aɓan"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009), p. image checked "aban s laguna Sab.: petem • colem aban s mar; (Español–Ch'ol) laguna f 1. aban, arayojil" https://archive.org/details/choldiccionarioed3; IPA: row rule b→ɓ (row tsijib /tsihiɓ/)
+    tsz: ["japonda", "xaponda"],  // Maxwell Lathrop, Vocabulario del idioma purépecha (ILV, 2nd electronic ed. 2007) "japonda laguna, lago ... (Español–Purépecha) lago japonda" https://archive.org/details/purepechadiccionario; IPA: row rule j→x (row japunta /xapunta/, jurhiata /xuɽˈjata/)
   }
 };

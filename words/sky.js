@@ -739,6 +739,9 @@ WORDS.sky = {
     gcf: "caelum",
     tji: "plain",
     pdt: "himinaz",
+    mdr: "langic",
+    ext: "caelum",
+    dtp_kzj: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1451,5 +1454,8 @@ WORDS.sky = {
     gcf: ["syèl", "sjɛl"],  // French Wiktionary (kaikki fr extract), créole guadeloupéen syèl "syèl (noun) \sjɛl\ — Ciel." https://fr.wiktionary.org/wiki/sy%C3%A8l; IPA: source IPA
     tji: ["mef", "me˨˦"],  // French Wiktionary (kaikki fr extract), tujia mef "mef (noun) \me²⁴\ — Ciel." https://fr.wiktionary.org/wiki/mef; IPA: source IPA, tone numbers 24 written as tone letters
     pdt: ["Himmel", "ˈhɪməl"],  // English Wiktionary (kaikki), Plautdietsch Himmel "Himmel (noun) — sky; heaven" https://en.wiktionary.org/wiki/Himmel; IPA: row rule short i→ɪ, -el→əl (Voagel ˈfoəɡəl, Kjint cɪnt)
+    mdr: ["langiq", "laŋiʔ"],  // English Wiktionary, Mandar entry langiq (ref. Sagitta, p. 16) "langiq /laŋiʔ/: sky" https://en.wiktionary.org/wiki/langiq; IPA: Stated IPA
+    ext: ["cielu", "ˈθjelu"],  // Extremaduran Wikipedia (ext.wikipedia.org) article Cielu "El cielu se defini cumu el espaciu nel que se muevin los astrus i pol efetu visual pareci rodeal la Tierra." https://ext.wikipedia.org/wiki/Cielu; IPA: Row rules: c before e = θ (cien /θjen), ie = je, penultimate stress
+    dtp_kzj: ["tavan", "tavan"],  // SIL Webonary Kadazan dictionary (cloud-api.webonary.org/v1/search/entry/kadazan) "tavan sky langit" https://www.webonary.org/kadazan/; IPA: Regular orthography like the row (tavu /tavu)
   }
 };

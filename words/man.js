@@ -726,6 +726,9 @@ WORDS.man = {
     nyn: "plain",
     aln: "plain",
     gcf: "plain",
+    ho: "plain",
+    ctu: "plain",
+    cab: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1427,5 +1430,8 @@ WORDS.man = {
     nyn: ["omushaija", "omuʃaija"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE13 Runyankore); UNESCO Runyankore-Rukiga English Dictionary (2009, Scribd copy) "je13runyankore | man | -ʃaija ; dictionary example: 'Omushaija yaashitama kabogye. The man is seated with his legs tucked in.'" https://github.com/lexibank/grollemundbantu; IPA: Stem -ʃaija from Grollemund IPA; full form with class-1 omu- as in the row's omukazi, omuntu
     aln: ["burrë", "buːr"],  // English Wiktionary, Albanian burrë (kaikki.org dump), Gheg pronunciation "burrë noun: man (male person); husband — Tosk /ˈburə/, Gheg /ˈbuːr/" https://en.wiktionary.org/wiki/burrë; IPA: Wiktionary Gheg IPA
     gcf: ["boug", "buɡ"],  // French Wiktionary boug (créole guadeloupéen) "boug (gcf) nom m. — Homme, individu." https://fr.wiktionary.org/wiki/boug; IPA: phonemic orthography (ou = u)
+    ho: ["tau", "tau"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "man: tau / tau: man" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row
+    ctu: ["winik", "winik"],  // Aulie & Aulie, Diccionario Ch'ol (SIL), archive.org choldiccionarioed3 "winic s 1. hombre 2. empleado; (index) hombre m winic" https://archive.org/details/choldiccionarioed3; IPA: dictionary c = k; phonemic orthography as in the row
+    cab: ["eyeri", "ejeɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "eyeri (e-ye-ri), n. — man, n. — hombre, n.; eyeri — male, n. — varón, n." https://archive.org/details/garudia; IPA: y = j, r = ɾ, as in the row (caméyu /kaˈmeju)
   }
 };

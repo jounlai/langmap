@@ -332,6 +332,7 @@ WORDS.economy = {
     smn: "household",
     om: "plain",
     rn: "plain",
+    ext: "household",
   },
   family2: {
     cs: "master",
@@ -616,6 +617,7 @@ WORDS.economy = {
         smn: "loan",
         om: "plain",
         rn: "plain",
+        ext: "loan",
       },
       family2: {
         cs: "own",
@@ -897,6 +899,7 @@ WORDS.economy = {
         smn: "econ",
         om: "plain",
         rn: "plain",
+        ext: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1179,5 +1182,6 @@ WORDS.economy = {
     smn: ["ekonomia", "ˈekonomia"],  // Giellatekno dict-smn-fin / dict-fin-smn "ekonomia — talous (fin-smn talous → ekonomia, ruttâtuálu)" https://github.com/giellalt/dict-smn-fin; IPA: Plain orthography, initial stress as in the row
     om: ["diinagdee", "diːnaɡdeː"],  // Comprehensive Oromo-English Dictionary (2004); Oromo-English/English-Oromo Dictionary & Phrasebook (2017) "diinagdee n economy | phrasebook: economy diinagdee" https://archive.org/details/oromoo-coed; IPA: Regular Oromo orthography (doubled vowel = long)
     rn: ["ubutunzi", "ubutuːnzi"],  // matana.de Kirundi Study & Dictionary "economy ▶ ubutunzi | ubu tūnzi 8 class 8 ▶ (no pl.) 1. wealth, possessions, riches, 2. economy, 3. treasure" https://www.matana.de/index1.php?deep&q=economy; IPA: Macron = length as row
+    ext: ["conomía", "konoˈmia"],  // es.wiktionary, entry 'conomía' (Extremeño) "conomía — sustantivo femenino (ext), variante economía: 1 (Ciencia) economía. Pron. /ko.noˈmi.a/" https://es.wiktionary.org/wiki/conom%C3%ADa; IPA: stated IPA in source
   }
 };

@@ -598,6 +598,8 @@ WORDS.sing = {
     kmb: "jimba",
     mni: "plain",
     pnt: "plain",
+    njo: "plain",
+    mdr: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1157,5 +1159,7 @@ WORDS.sing = {
     kmb: ["kuimba", "kuimba"],  // Chatelain, Kimbundu Grammar / Grammatica elementar do Kimbundu (1888), archive.org kimbundugrammar00chatgoog "-imba, cantar, to sing muimbu, cantiga, song ; text: 'o mbiji iakexile mu kuimba' (the fish was singing)" https://archive.org/details/kimbundugrammar00chatgoog; IPA: ku- infinitive like the row (kudya, kunwa); the infinitive kuimba is attested in the book's texts
     mni: ["ꯁꯛꯄ", "səkpə"],  // English Wiktionary ꯁꯛ (Manipuri) "ꯁꯛ verb: to sing — IPA [sɐk]" https://en.wiktionary.org/wiki/ꯁꯛ; IPA: Wiktionary [sɐk]. Row citation form verb + -ꯄ/ꯕ with the inherent vowel written ə (drink ꯊꯛꯄ /tʰəkpə/)
     pnt: ["τραγωδώ", "traɣoˈðo"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 6548 "τραγωδώ [Ρήμα] Προφορά: τραγωδώ — τραγουδώ ... Τραγωδώ τραγωδία με το ποίο καρδία." https://linguapontica.gr/word/?id=6548; IPA: orthography; γ = ɣ, δ = ð as in the row's θεγατέρα, οστούδιν
+    njo: ["aten", "atən"],  // English Wiktionary, Chungli Ao entry aten "aten (verb) 'to sing', IPA /a˧.tɯn˧/" https://en.wiktionary.org/wiki/aten; IPA: Stated IPA, tones dropped, ɯ→ə as in the row
+    mdr: ["maqelong", "maʔelɔŋ"],  // English Wiktionary, Mandar entry maqelong (ref. Sagitta, p. 17) "maqelong /maʔelɔŋ/: to sing" https://en.wiktionary.org/wiki/maqelong; IPA: Stated IPA
   }
 };

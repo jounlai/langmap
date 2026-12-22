@@ -589,6 +589,13 @@ WORDS.many = {
     mam: "plain",
     nhw: "plain",
     tji: "plain",
+    bzj: "plain",
+    enq: "plain",
+    ctu: "plain",
+    ngu: "plain",
+    sce: "plain",
+    hns: "plain",
+    hui: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1151,5 +1158,12 @@ WORDS.many = {
     mam: ["nim", "nim"],  // en.wiktionary Appendix:Mayan Swadesh lists (Mam column) "many: Mam "nim"" https://en.wiktionary.org/wiki/Appendix:Mayan_Swadesh_lists; IPA: regular ALMG orthography
     nhw: ["miak", "ˈmiak"],  // es.wiktionary miak (Western Huasteca Nahuatl, adverbio) 'mucho' "miak (adv) /ˈmi.ak/ — Mucho." https://es.wiktionary.org/wiki/miak; IPA: source IPA; source spelling miak rendered in row's traditional c-spelling (cf. yayahuic) [verifier: es.wiktionary nhw entry is spelled miak ('mucho'); the respelling miac is unattested, and the nhw row already uses k-spellings (kostik, sakatl, tokatl, koatl), ]
     tji: ["ssir", "zɿ˨˩"],  // French Wiktionary (kaikki fr extract), tujia ssir "ssir (adv) \zɿ²¹\ — Beaucoup." https://fr.wiktionary.org/wiki/ssir; IPA: source IPA
+    bzj: ["lata", "lata"],  // Di Nyoo Testiment eena Bileez Kriol, Matthew 7:22 "wahn lata peepl wahn tel mi seh, 'Laad, Laad...' (Many will say to me, Lord, Lord)" https://ebible.org/bzj/MAT07.htm; IPA: row orthography rule (mada /mada)
+    enq: ["longo", "loŋɡo"],  // Enga New Testament (2023), Matthew 7:22, 20:28, 22:14 "endakali longome namba langyoo, 'Kamongo, Kamongo...' (many people will say to me); Mt 22:14 Goteme endakali longo epena" https://ebible.org/enq2/MAT07.htm; IPA: row rule ng=ŋɡ (tenge /teŋɡe)
+    ctu: ["kabäl", "kaɓɨl"],  // I T'an Dios (Chol NT), Matthew 7:22 and 22:14 (written cabʌl in this edition's older spelling) "Ti jini q'uin cabʌl mi caj i subeñoñob (on that day many will say to me); Mt 22:14 an cabʌl pʌybilo' bʌ (many are called)" https://ebible.org/ctuBl/MAT07.htm; IPA: respelled in the row's modern alphabet (c→k, ʌ→ä, as row kolem = Bible colem); row rules b=ɓ, ä=ɨ (bäk /ɓɨk)
+    ngu: ["miyec", "mijek"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT), Matthew 20:28 and 7:22 "niquinmaquixtis miyec tlacatl (to ransom many people); Mt 7:22 oticchijquej miyec milagros; plural miyequej" https://ebible.org/nguNT/MAT20.htm; IPA: row orthography rule y=j, c=k
+    sce: ["olon", "oˈlon"],  // Hudani Kielien (Dongxiang NT), Matthew 22:14 and 7:22 "Urusan kun olon wo, sunghusan kun choghon wo (many are called, few are chosen); Mt 7:22 olon kunla" https://ebible.org/sce/MAT22.htm; IPA: row rule, final stress (osun /oˈsuŋ)
+    hns: ["dher", "ɖʱeːr"],  // Parmeswar ke naawa poestak (Caribbean Hindustani NT), Matthew 7:22, 20:28, 22:14 "tab dher log hamse boliega (many will say to me); Mt 22:14 Dher manai bolaawal gail (many are called)" https://ebible.org/hnsNT/MAT07.htm; IPA: row rule e=eː, retroflex d as in row (gor /ɡoːɽ); Bhojpuri ḍher
+    hui: ["dewa", "dewa"],  // Habo nalolene bi gahenge lo winigo ogo (Huli Bible, ebible.org/hui), Matthew 7:13, 7:22, 22:14 "Mt 7:22 wali agali dewalime lalu (many people will say); Mt 7:13 wali agali dewaoreme; Mt 22:14 Dewa labe nahe" https://ebible.org/hui/MAT07.htm; IPA: plain letters as in the row (wane /wane)
   }
 };

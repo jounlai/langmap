@@ -823,6 +823,12 @@ WORDS.woman = {
     lhu: "plain",
     jmc: "plain",
     lun: "plain",
+    naq: "plain",
+    kj: "mukadi",
+    ctu: "plain",
+    mhy: "plain",
+    vai: "plain",
+    byn: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1621,5 +1627,11 @@ WORDS.woman = {
     lhu: ["yâ-mî-má", "jâmîmá"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | woman | zᴀ⁵³mi⁵³mᴀ³⁵" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs (53 ^, 35 acute). Sun's initial z is written y/j, as the row's existing yâ-mî jâmî.
     jmc: ["nka", "nka"],  // Grollemund et al. 2015 via lexibank grollemundbantu, E621B Machame "e621bmachame | woman | nka" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
     lun: ["mubanda", "mubanda"],  // Grollemund et al. 2015 via lexibank grollemundbantu, L52 Lunda "l52lunda | woman | mubanda" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
+    naq: ["taras", "taras"],  // Haacke, W. 2006, 'Syntactic Focus Marking in Khoekhoe', ZAS Papers in Linguistics 46, via en.wiktionary 'taras' "taras /tàra̋-s/ — female, woman; 'aob ge tarasa ra mû' (The man is seeing the woman); wife" https://en.wiktionary.org/wiki/taras; IPA: stated /tàra̋-s/; tones dropped to match row (row writes no tones, e.g. ǀaes)
+    kj: ["omukadi", "omukadi"],  // Tobias & Turvey 1965 Kwanyama dictionary p.197 (R:kj:Tobias:1965), via en.wiktionary 'omukadi' "omukadi — from Proto-Bantu *mʊ̀kádí 'woman, wife'; Noun: woman" https://en.wiktionary.org/wiki/omukadi; IPA: regular Kwanyama orthography as row (omeva /omeva)
+    ctu: ["xʼixik", "ʃʔiʃik"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV); also en.wiktionary 'xꞌixik' citing the Diccionario p.120 "mujer f x'ixic; x'ixic che' mi' q'uel lucum. La mujer..." https://archive.org/details/choldiccionarioed3; IPA: dictionary: x = sh, ' = saltillo (glottal stop); row writes ʼ as ʔ (jaʼ /haʔ)
+    mhy: ["babei", "babei"],  // Carle, Rainer 1982, Gavaʻ: Studies in Austronesian Languages and Cultures, via en.wiktionary 'babei' (Ma'anyan) "babei — Noun: woman" https://en.wiktionary.org/wiki/babei; IPA: regular orthography as row (ineh /ineh)
+    vai: ["ꖷꖬ", "musu"],  // en.wiktionary ꖷꖬ (Vai) "ꖷꖬ tr. mùsù — Noun: woman" https://en.wiktionary.org/wiki/ꖷꖬ; IPA: romanization stated; matches row daughter ꔔꘋ ꖷꖬꕮ /deŋ musuma (tones unmarked there)
+    byn: ["እዂና", "ʔɨxʷina"],  // Reinisch 1887, Wörterbuch der Bilin-Sprache p.18, via en.wiktionary 'ékhwina' (Blin) "ékhwina (Ge'ez እዂና) — /ʔɨxʷina/; Noun: woman; < Proto-Agaw *ʔəxwin- 'woman, wife'" https://en.wiktionary.org/wiki/ékhwina; IPA: IPA and Ethiopic spelling stated
   }
 };

@@ -547,6 +547,7 @@ WORDS.hot = {
     yua: "plain",
     tly: "plain",
     pdt: "haitaz",
+    ami: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1061,5 +1062,6 @@ WORDS.hot = {
     yua: ["chokoj", "tʃokoh"],  // Spanish Wiktionary (kaikki es extract), Maya yucateco chokoj; Mayan Swadesh lists; Por Esto 2023 "chokoj (adj) /t͡ʃo.koh/ — Caliente." https://es.wiktionary.org/wiki/chokoj; IPA: source IPA /t͡ʃo.koh/
     tly: ["tat", "tat"],  // Russian Wiktionary (kaikki ru extract), Talysh тат "тат (adj) — горячий" https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D1%82; IPA: Cyrillic тат = Latin tat; regular
     pdt: ["heet", "heːt"],  // English Wiktionary (kaikki), Plautdietsch heet "heet (adjective) — hot; ant. kolt" https://en.wiktionary.org/wiki/heet; IPA: row rule ee→eː (Kjees ceːs, jreen jɾeːn)
+    ami: ["fa^detay", "faʔðətaj"],  // English Wiktionary, Amis entry fa^detay (via kaikki.org Amis extract) "fa^detay (adj) — hot" https://en.wiktionary.org/wiki/fa%5Edetay; IPA: row rule: ^=ʔ (soleda^ /soləðaʔ/), d=ð, e=ə, y=j (tomay /tomaj/)
   }
 };

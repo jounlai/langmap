@@ -583,6 +583,9 @@ WORDS.worm = {
     yua: "plain",
     lhu: "plain",
     swi: "plain",
+    dtp_kzj: "plain",
+    csb: "plain",
+    kxc: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1136,5 +1139,8 @@ WORDS.worm = {
     yua: ["nookʼol", "noːkʼol"],  // French Wiktionary, Yucatec Maya entry 'nook'ol'; English Wiktionary 'worm' translation table (Yucatec Maya nook'ol) "nook'ol — Ver. / en.wikt worm: Yucatec Maya: nook'ol" https://fr.wiktionary.org/wiki/nook’ol; IPA: Read from the row's spelling: oo → oː, kʼ is an ejective (kʼáakʼ kʼaːkʼ).
     lhu: ["pû-tī", "pûtȉ"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb, concept 'earthworm' "BlackLahu | earthworm | pu⁵³ti¹¹" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs: 53 → ^, 11 → macron (IPA ̏).
     swi: ["han4", "han˥˩"],  // Castro & Pan, Sui dialect survey, via lexibank castrosui (Shuigen, Zhonghe, Tangzhou all agree) "ShuigenCentralSandong | worm | han⁴" https://github.com/lexibank/castrosui; IPA: Tone 4 → ˥˩ as the row writes it (laau4 laːu˥˩).
+    dtp_kzj: ["tonggohivang", "toŋɡohivaŋ"],  // SIL Webonary Kadazan dictionary, entry tonggohivang "tonggohivang worms cacing; (under gizom) Gumizom iho' tonggohivang. That worm is crawling. Cacing itu merayap." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=cacing; IPA: row rule ngg→ŋɡ, ng→ŋ (cf. row tusing /tusiŋ/)
+    csb: ["robôk", "ˈrɔbɞk"],  // Polish Wiktionary (via kaikki.org plwiktionary, język kaszubski) entry robôk = robak; English Wiktionary robôk 'bug, worm' as second source "pl.wiktionary: robôk — robak, wymowa ˈɾɔbɘ̟k; en.wiktionary: robôk noun — bug, worm /ˈrɔ.bɞk/" https://pl.wiktionary.org/wiki/robôk; IPA: stated IPA (en.wiktionary /ˈrɔ.bɞk/, matching row's ô→ɞ convention)
+    kxc: ["muutiya", "muːtija"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso, /y/ table and noun list "muutiya ‘worm’ ... muutiya (M) muutiyaɗɗaa" https://archive.org/details/357-konso; IPA: row rule: doubled vowel = length, y→j (cf. row aayyaa /aːjːaː/)
   }
 };

@@ -732,6 +732,12 @@ WORDS.leaf = {
     ngl: "plain",
     mas: "plain",
     krc: "yapurgak",
+    frp: "folium",
+    nch: "plain",
+    kxc: "plain",
+    bsk: "plain",
+    abs: "dahun",
+    ctu: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1436,5 +1442,11 @@ WORDS.leaf = {
     ngl: ["nikukhu", "nikukʰu"],  // SIL Webonary Lomwe dictionary "nikukhu n leaf" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=leaf; IPA: Row rule: kh→kʰ (cf. nikhuwa /nikʰuwa)
     mas: ["embeneyio", "embenejːo"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary (Maa Lexicon, Univ. of Oregon) "em-bénéyíó [èmbénéyyó] ... n. Leaf. Nɛ́ná ɛmbénéyíó nanyɔ́rɨ. Here is a green leaf." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/03.htm; IPA: Dictionary's own phonetic form [èmbénéyyó], tones dropped as in the row
     krc: ["чапракъ", "tʃapˈraq"],  // en.wiktionary 'чапракъ' (Karachay-Balkar); fr.wiktionary 'чапракъ' Feuille "From Proto-Turkic *yapurgak. Cognate to Turkish yaprak. Noun # leaf" https://en.wiktionary.org/wiki/%D1%87%D0%B0%D0%BF%D1%80%D0%B0%D0%BA%D1%8A; IPA: Row rule ч = tʃ, къ = q, final stress (чабакъ /tʃaˈbaq, топракъ /topˈraq)
+    frp: ["folye", "ˈfoʎə"],  // French Wiktionary (via kaikki.org frwiktionary Francoprovençal), entry folye "folye (nom) — Feuille d’arbre. Prononciation \ˈfo.ʎə\. Du latin folium." https://fr.wiktionary.org/wiki/folye; IPA: stated IPA \ˈfo.ʎə\ (syllable dot removed)
+    nch: ["isuatl", "ˈiswatɬ"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry isuatl "isuatl (sust.) Hoja. /ˈis.wat͡ɬ/" https://es.wiktionary.org/wiki/isuatl; IPA: stated IPA, tie bar dropped as in row (atl /atɬ/)
+    kxc: ["haashshaa", "haːʃːaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso, consonant contrasts "/ʃ/ and /ʃʃ/ ... haaʃʃaa ‘leaf, leaves’" https://archive.org/details/357-konso; IPA: source phonemic form haaʃʃaa; row writes ʃ as sh (pisha /piʃa/), so geminate ʃʃ → shsh
+    bsk: ["tap", "tap"],  // Yoshioka Noboru 2012, A Reference Grammar of Eastern Burushaski (TUFS doctoral thesis), glossary "tap Y PL -ŋ leaf, petal, sepal || AA.#124 B.420 (1tap)" https://archive.org/details/a-reference-grammar-of-eastern-burushaski-by-yoshioka-noboru; IPA: source transcription is phonemic; plain letters
+    abs: ["daong", "daoŋ"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia, p. 38 "daong daun: kalu potong pisang buang akang pung -- kalau menebang pisang buang daunnya" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule ng→ŋ (bulang /bulaŋ/)
+    ctu: ["yopol", "jopol"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009) "yopol s hoja ... (Español–Ch'ol) hoja f 1. yopol 2. yopmal (Sab.)" https://archive.org/details/choldiccionarioed3; IPA: row rule y→j
   }
 };

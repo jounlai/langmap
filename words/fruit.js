@@ -618,6 +618,11 @@ WORDS.fruit = {
     pdt: "fructus",
     tji: "plain",
     lhu: "plain",
+    ho: "plain",
+    tsz: "plain",
+    ctu: "plain",
+    bsk: "mewag",
+    cja: "buaq",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1203,5 +1208,10 @@ WORDS.fruit = {
     pdt: ["Frucht", "fɾʊxt"],  // English Wiktionary, Plautdietsch entry 'Frucht' "Frucht f (pl. Fruchten) — fruit. 2003 De Bibel, Matäus 7:17: 'Jrod soo drajcht een gooda Boom goode Frucht'" https://en.wiktionary.org/wiki/Frucht; IPA: Read from the spelling the way the row does (Brost bɾɔst, Dochta ˈdoxta).
     tji: ["buli", "pu˧˥li˥˥"],  // Sun Hongkai 1991 (Tujia) via lexibank suntb "Tujia | fruit | pu³⁵li⁵⁵" https://github.com/lexibank/suntb; IPA: Source IPA, tones as the row writes them (35 → ˧˥, 55 → ˥˥). Romanization b = p as in the row.
     lhu: ["í-sī", "ísȉ"],  // Sun Hongkai 1991 (Black Lahu) via lexibank suntb "BlackLahu | fruit | i³⁵si¹¹" https://github.com/lexibank/suntb; IPA: Tones by the row's pairs: 35 → acute, 11 → macron (IPA ̏).
+    ho: ["au huahua", "au huahua"],  // Brett et al. 1962, A Dictionary of Police Motu "fruit; au huahua — fruit, to bear: au huahua havaraia" https://archive.org/details/police-motu; IPA: regular orthography as row
+    tsz: ["amanhejchakua", "amaŋextʃakʷa"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "fruta amanhejchakua [ama,ejchakua] / amanhejchakua fruta" https://archive.org/details/purepechadiccionario; IPA: row rules nh = ŋ (anhatapu /aŋaˈtapu), j = x, ch = tʃ, kua = kʷa
+    ctu: ["yäkʼbal", "jɨkʼɓal"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "yäc'bal s 1. fruta 2. obra / fruta f *wut, yäc'bal" https://archive.org/details/choldiccionarioed3; IPA: ä = ɨ, c' = kʼ; row writes b as ɓ (chab /tʃaɓ)
+    bsk: ["miiwa", "miːwa"],  // Bechtholdt (R:bsk:Bechtholdt 'miiwa'), via en.wiktionary میوݳ (Burushaski); borrowed from Persian میوه mēwa "میوݳ tr. miiwa — [miːwa]; Noun: fruit" https://en.wiktionary.org/wiki/میوݳ; IPA: IPA stated
+    cja: ["بوه", "bɔh"],  // en.wiktionary 'boh' (Western Cham), < Proto-Chamic *bɔh, PMP *buaq; ACD 'buaq' "boh — Pronunciation /bɔh/; Noun: fruit (part of plant); classifier" https://en.wiktionary.org/wiki/boh; IPA: IPA stated; Jawi spelling بوه as the row's egg cell (same word boh)
   }
 };

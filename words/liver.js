@@ -706,6 +706,11 @@ WORDS.liver = {
     din: "plain",
     mev: "plain",
     mam: "plain",
+    ho: "qacay",
+    tsz: "plain",
+    cja: "qacay",
+    rad: "plain",
+    xsr: "msin",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1386,5 +1391,10 @@ WORDS.liver = {
     din: ["cuany", "tʃuaɲ"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "liver — cuany Pl: cuaany. n. 1) liver. SEb: cueny." https://archive.org/details/englishdinkadictionary; IPA: Row rules c = tʃ, ny = ɲ
     mev: ["ɓúlú", "ɓúlú"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.56 "ɓúlú n rel foie Syn. fùá" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied (row bread ɓìlé /ɓìlé)
     mam: ["sasebʼ", "saseɓ"],  // Comunidad Lingüística Mam (ALMG), Diccionario bilingüe Mam–Castellano, PDF p.421 "SASEB' || s. Hígado. Qa ma tzaj tlq'o'n nmane qchi'ye tsaseb' wakx … Si mi padre compraba hígado de res" https://web.classicistranieri.com/es-biblioteca/Idiomas%20Mayas/Maya%20Mam/Diccionario%20Mam%20(1).pdf; IPA: ALMG orthography, bʼ → ɓ as in row
+    ho: ["asena", "asena"],  // Brett et al. 1962, A Dictionary of Police Motu "liver: asena, liva" https://archive.org/details/police-motu; IPA: regular orthography as row; English loan liva not used
+    tsz: ["tauasi", "tawasi"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "higado tauasi [tauasA] / tauasi higado" https://archive.org/details/purepechadiccionario; IPA: row rule u between vowels = w (auanda /awanda)
+    cja: ["هتاي", "hatai"],  // en.wiktionary 'hatai' (Western Cham), < Proto-Chamic *hatay, PMP *qaCay 'liver' "hatai — Cham Jawi spelling هتاي; Noun: liver" https://en.wiktionary.org/wiki/hatai; IPA: Jawi spelling given; IPA as the row's heart هتاي /hatai (same word, liver/heart lock)
+    rad: ["tiê", "tie"],  // Tharp, James A. & Y-Bhăm Ƀuôn-yă 1980, A Rhade-English Dictionary (Pacific Linguistics C-58) p.119, via en.wiktionary 'tiê' "tiê — Noun: liver; classifier boh; syn. atiê" https://en.wiktionary.org/wiki/tiê; IPA: row rule iê = ie (miêô /mieo, hruê /hrue)
+    xsr: ["མཆིན་པ", "tɕʰinba"],  // en.wiktionary མཆིན་པ (Sherpa), tr. chhīnpa, < Proto-Sino-Tibetan *m-sin "མཆིན་པ tr. chhīnpa — Noun: liver" https://en.wiktionary.org/wiki/མཆིན་པ; IPA: romanization chh = tɕʰ (row ཆུ /tɕʰu), ī = iː [verifier: Entry confirms 'liver' but has no IPA. The macron in the Wiktionary Sherpa romanization is not vowel length: the row turns kārma into /karma, and writes length ]
   }
 };

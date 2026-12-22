@@ -549,6 +549,7 @@ WORDS.pineapple = {
     ar_tn: "nanas",
     ff: "other",
     ngl: "other",
+    dtp_kzj: "other",
   },
   family2: {
     tpi: "nanas",
@@ -1081,5 +1082,6 @@ WORDS.pineapple = {
     ar_tn: ["أناناس", "anaːnaːs"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), p.290 "PINEAPPLE ... n.coll. ananas (anana:s)" https://archive.org/details/ERIC_ED183017; IPA: dictionary transcription anana:s [verifier: Page scan shows 'PINEAPPLE (3) f.w.u. ananas (ana:na:s) آناناس'. Both a's are long, so the IPA changes from ananaːs to anaːnaːs.]
     ff: ["fuuñeere", "fuːɲeːɾe"],  // Bettison, Pular-English Dictionary (2005) "fuuñeere n. pineapple. Class: nden. Pl: fuuñeeje" https://archive.org/details/pular-english-dictionary; IPA: Fula orthography; r=ɾ as in the row's hoodere /hoːdeɾe/
     ngl: ["ekolosi", "ekolosi"],  // Lomwe–English dictionary, SIL Webonary "ekolosi n pineapple" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=pineapple; IPA: orthography read letter for letter
+    dtp_kzj: ["tintingabai", "tintiŋabai"],  // SIL Webonary Kadazan dictionary, entry tintingabai "tintingabai pineapple nenas" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=pineapple; IPA: row rule ng→ŋ
   },
 };

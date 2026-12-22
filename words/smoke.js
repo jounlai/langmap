@@ -720,6 +720,8 @@ WORDS.smoke = {
     quc: "plain",
     ach: "plain",
     tll: "plain",
+    ho: "plain",
+    cab: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1407,5 +1409,7 @@ WORDS.smoke = {
     quc: ["sibʼ", "siɓ"],  // Christenson, K'iche'-English Dictionary (FAMSI) "sïb (n) smoke; -sibal q’aq’ (n) smoke from fire" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson b = modern bʼ (implosive ɓ); short vowel (ï = lax i), double vowels only for long in the row
     ach: ["yito", "jito"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "yito [yito] noun smoke ALSO ito, yiro; English–Acholi: smoke noun yito" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation; y = /j/
     tll: ["udinga", "udiŋɡa"],  // Otetela and English Dictionary (1925) "udinga, n. 2, smoke" https://archive.org/details/20240917_20240917_0151; IPA: Regular orthography; ng = /ŋɡ/ as in the row's nyango /ɲaŋɡo/
+    ho: ["kwalahu", "kwalahu"],  // A Dictionary of Police Motu (SIL 1961) "smoke: (1) to smoke: kuku ania (2) the smoke: kwalahu ... kwalahu: smoke, haze, steam, vapour" https://archive.org/details/police-motu; IPA: phonemic orthography, row rule
+    cab: ["gumuleli", "ɡumuleli"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "gumuleli (gu-mu-le-li), n. smoke, n. humo, n." https://archive.org/details/garudia; IPA: phonemic orthography, row rule
   }
 };

@@ -719,6 +719,7 @@ WORDS.flower = {
     hif: "phulla",
     mam: "plain",
     cbk: "flos",
+    ctu: "plain",
   },
   family2: {
     ku: "gul",
@@ -1408,5 +1409,6 @@ WORDS.flower = {
     hif: ["fuul", "fuːl"],  // Fiji Hindi – English Dictionary "fuul ... flower [from Hindi] (fulori / fuul / fuul gobhi = savoury / flower / cauliflower)" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Key: uu = long u
     mam: ["bʼech", "ɓetʃ"],  // Vocabulario del idioma maya Mam (Comunidad Lingüística Mam, ALMG 2003) "B'ech. Flor. Kchinxe'la laq'o nim b'ech tujk'a'yb'il. Iré a comprar muchas flores al mercado." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; bʼ = ɓ as in the row's bʼetil /ɓetil/
     cbk: ["plores", "ˈploɾes"],  // Riego de Dios, A Composite Dictionary of Philippine Creole Spanish (1989) "plores /plOres/ n (Sp) Flower. CV do TR do ZM do" https://archive.org/details/micro_IA41152953_0210; IPA: Dictionary phonemic form (capital O = stress); r = ɾ
+    ctu: ["ñichim", "ɲitʃim"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF source "\lx ñichim \cg s \ac 1 \tl flor \ac 2 \tl vela; Spanish side: \lxi flor \tli bob, ñichim" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row rule: ñ=ɲ, ch=tʃ (cf. kʼiñ /kʼiɲ/)
   }
 };

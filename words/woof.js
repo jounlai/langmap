@@ -313,5 +313,6 @@ WORDS.woof = {
     cnp: ["汪汪", "wɐu˥˥ wɐu˥˥"],
     ja_kanbun: ["狺狺", "ɡiŋɡiɴ"],
     liv: ["auh-auh", "ɑuh ɑuh"],
+    csb: ["hau", "xaw"],  // pl.wiktionary entry 'hau' (język kaszubski, wykrzyknik = hau) "hau ({{język kaszubski}}) ... wykrzyknik : (1.1) hau" https://pl.wiktionary.org/wiki/hau; IPA: Kashubian h=x (as ch: chléb /xlep), u after vowel = w
   },
 };

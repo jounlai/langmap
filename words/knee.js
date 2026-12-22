@@ -659,6 +659,7 @@ WORDS.knee = {
     urh: "plain",
     krc: "plain",
     tll: "plain",
+    bzj: "knewa",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1283,5 +1284,6 @@ WORDS.knee = {
     urh: ["eghrugbo", "eɣɾuɡbo"],  // Ukere, Urhobo–English Dictionary (c.1986), ed. R. Blench 2005 "éghrúgbo n. knee" https://archive.org/details/urhobodictionaryweb; IPA: Blench: 'the orthography is phonemic'; row rules gh → ɣ, r/rh → ɾ, gb → ɡb; high-tone accents dropped like the rest of the row
     krc: ["тобукъ", "toˈbuq"],  // Russian Wiktionary 'тобукъ' (Karachay-Balkar section); also French Wiktionary 'genou' translations "= {{-krc-}} = … ==== Значение ==== # колено" IPA: regular Cyrillic: къ → q; final stress as in the row (къулакъ /quˈlaq)
     tll: ["dui", "dui"],  // Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais (Asbury University Archives) "dui, adui, n,3, knee" https://archive.org/details/20240917_20240917_0156; IPA: plain Tetela orthography; row IPA = spelling for such forms (tui /tui)
+    bzj: ["nee", "niː"],  // Di Nyoo Testiment eena Bileez Kriol, Philippians 2:10 "wahn hafu jrap dong pahn dehn nee ahn bow dong tu hihn" https://ebible.org/bzj/PHP02.htm; IPA: row rule ee=iː (eet /iːt, see /siː)
   }
 };

@@ -712,6 +712,9 @@ WORDS.child = {
     dje: "plain",
     luo: "plain",
     ach: "plain",
+    ctu: "plain",
+    njo: "plain",
+    dtp_kzj: "anak",
   },
   family2: {
     krc: "bala",
@@ -1403,5 +1406,8 @@ WORDS.child = {
     dje: ["zanka", "zanka"],  // FSI Djerma Basic Course (1966) "Ay si'da zanka. — I don't have a child. / Abdu si'da zanka. — Abdu doesn't have a child." https://archive.org/details/micro_IA41153361_0401; IPA: Course notes one-to-one sound/symbol orthography; stress mark not used in the row
     luo: ["nyathi", "ɲaθi"],  // A. B. Odaga, English-Dholuo Dictionary (1997) "child, children (n) nyathi, pl nyithindo." https://archive.org/details/eng-dho; IPA: Row rules ny = ɲ, th = θ (thuno θuno)
     ach: ["latin", "latin"],  // Blackings, Acholi-English English-Acholi Dictionary (LINCOM 2009) "latin [latin] noun child; English–Acholi: child noun latiin" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation [latin], tones dropped
+    ctu: ["alob", "aloɓ"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), Spanish–Ch'ol section "\lxi niño \cgi m \aci 1 \tli alob, alp'eñel" https://github.com/ianvcaldas/chol-dictionary/blob/master/source_updated/sp_to_chol.txt; IPA: Row rule: b=ɓ (row: bij /ɓih, bäk /ɓɨk)
+    njo: ["tanur", "tanuɹ"],  // English Wiktionary, Chungli Ao entry tanur (via kaikki.org extract) "tanur (noun) 'child (immature person)', IPA /ta˧.nuɾ˥/" https://en.wiktionary.org/wiki/tanur; IPA: Stated IPA, tones dropped and r written ɹ to match the row (shirem /ʃiɹem)
+    dtp_kzj: ["tanak", "tanak"],  // SIL Webonary Kadazan dictionary, under *anak "tanak *anak 1 child, seedling, offspring anak; dazanak children, young people" https://www.webonary.org/kadazan/; IPA: Regular orthography
   }
 };

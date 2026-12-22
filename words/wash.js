@@ -562,6 +562,12 @@ WORDS.wash = {
     teo: "plain",
     seh: "plain",
     doi: "dhauvati",
+    ho: "plain",
+    mdr: "plain",
+    naq: "plain",
+    ctu: "plain",
+    cab: "plain",
+    xsr: "kraw",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1092,5 +1098,11 @@ WORDS.wash = {
     teo: ["akilot", "akilot"],  // Kitching, A Handbook of the Ateso Language (1915) "wash, akilot, akilon' ... Wash your hands. Kilot akonikanin." https://archive.org/details/handbookofatesol00kitc; IPA: regular orthography; aki- infinitive like row akimat
     seh: ["kutsuka", "kutsuka"],  // Anderson, An Introductory Grammar of the Sena Language (1897), vocabulary "tsuka, wash; clean [OCR 'tswka']" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: regular orthography, ku- infinitive
     doi: ["धोना", "dʱoːnaː"],  // हिन्दी-डोगरी डिक्शनरी (2009) "धोना---स० क्रि० धोना।" https://archive.org/details/dli.language.2363; IPA: row writes voiced aspirates with ʱ (धीऽ /dʱiː)
+    ho: ["huria", "huria"],  // Brett, Brown, Brown & Foreman (SIL), A Dictionary of Police Motu, Port Moresby 1961 (archive.org police-motu) "wash: (1) to wash: huria, digu ... huria: to wash" https://archive.org/details/police-motu; IPA: Hiri Motu orthography is phonemic; row writes IPA = spelling (ranu /ranu)
+    mdr: ["masassa", "masasːa"],  // Wiktionary Appendix:Mandar Swadesh list (item 132 'to wash') "wrd132 = masassa, pho132 = /masasːa/" https://en.wiktionary.org/wiki/Appendix:Mandar_Swadesh_list; IPA: stated IPA in source (row cells taken from same list, e.g. ummande /umːande)
+    naq: ["ǁā", "ǁaː"],  // Wiktionary Appendix:Khoekhoe Swadesh list (item 132 to wash) "wrd132 = ǁā, khō" https://en.wiktionary.org/wiki/Appendix:Khoekhoe_Swadesh_list; IPA: orthography rule (macron = long vowel); first-listed form taken
+    ctu: ["pok", "pok"],  // Aulie & Aulie (SIL), Diccionario ch'ol de Tumbalá, Chiapas, 3rd ed. (archive.org choldiccionarioed3) "poc vt lavar (manos, cara, trastos) La' i poc i c'Ab jini ch'iton. Que el joven se lave las manos. / lavar vt ... 2. poc (manos, cara, trastos)" https://archive.org/details/choldiccionarioed3; IPA: old orthography c → modern k (row uses k/kʼ); Chol orthography phonemic
+    cab: ["achiba", "atʃiba"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary "achiba (a-chi-ba), tr.v. | wash, tr.v. | lavar, v. (also achibagua 'wash, scrub')" https://archive.org/details/garudia; IPA: phonemic orthography; ch → tʃ; a- infinitive like row's ata, éiga
+    xsr: ["ཀྲུད", "ʈʂu"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009) p.208 "wash, to ཀྲུད། trū(t)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source tr = retroflex affricate as row's ཁྲག /ʈʂʰaʔ; optional final (t) omitted
   }
 };

@@ -874,6 +874,7 @@ WORDS.grandmother = {
     fkv: "one",
     hy_grab: "unknown",
     zgh: "unknown",
+    njo: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1692,5 +1693,6 @@ WORDS.grandmother = {
     fkv: ["isoäiti / muori", "ˈisoˌæiti / ˈmuori"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup bestemor "bestemor (subst.) 1. (subst.) isoäiti 2. (subst.) muori 3. (subst.) pästämuori 4. (subst.) ämmi" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=bestemor; IPA: Row orthography; compound secondary stress like row päivälintu /ˈpæiʋæˌlintu/
     hy_grab: ["հան", "han"],  // Wiktionary Old Armenian հան (via kaikki.org) "հան noun 'grandmother' — From PIE *h₂en- 'old woman, ancestor'; cf. Lat. anus, Gk. ἀννίς 'grandmother', Hitt. ḫanna- 'grandmother'; by-form հանի" https://en.wiktionary.org/wiki/հան; IPA: Classical Armenian letter values (հ=h, ա=a, ն=n)
     zgh: ["ⵏⴰⵏⵏⴰ", "nanːa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 8108 "8108. [nanna] n. — grand-mère | sage-femme" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
+    njo: ["otsü", "otsə"],  // en.wiktionary Chungli Ao entry otsü (via the kaikki.org Chungli Ao dump) "otsü noun: one's own grandmother; from o- (prefix for one's own relatives) + tetsü ('(grand)mother')" https://en.wiktionary.org/wiki/otsü; IPA: the row's rule ü = ə (water tzü /tsə, die asü /asə)
   },
 };

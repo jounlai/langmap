@@ -599,6 +599,10 @@ WORDS.dig = {
     shu: "hapar",
     teo: "plain",
     nbl: "cimba",
+    ho: "plain",
+    cab: "plain",
+    tsz: "plain",
+    ctu: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1166,5 +1170,9 @@ WORDS.dig = {
     shu: ["حفر", "hafar"],  // SIL Chadian Arabic–English Lexicon 2016 "hafar vt. to dig; impf: yahfir"; IPA: lexicon romanization
     teo: ["aibok", "aibok"],  // Kitching 1915, Handbook of the Ateso Language "-bok, ai, v. tr., to dig up, dig … (index) dig, aswam, aibok"; IPA: infinitive given in the index; regular orthography
     nbl: ["ukwemba", "ukwemba"],  // en.Wiktionary Southern Ndebele -emba (via kaikki.org) "emba (verb) -emba: to dig. From Proto-Bantu *-jìmba."; IPA: uku- + vowel stem contracts to ukw- (regular Nguni infinitive), orthography = IPA
+    ho: ["geia", "ɡeia"],  // Brett, Brown, Brown & Foreman 1962, A Dictionary of Police Motu (SIL / Dept. of Information and Extension Services, Port Moresby) "dig, to: geia, matu karaia; to dig out: geia dae" https://archive.org/details/police-motu; IPA: regular orthography as row (ranu /ranu, lahi /lahi)
+    cab: ["achiga", "atʃiɡa"],  // Ramos (coord.) 2014, Diccionario de las lenguas de Honduras, EXCAVAR 'G. achiga'; Reyes & Martínez 2012, Garüdia Garifuna Trilingual Dictionary: achiga (a-chi-ga) tr.v. 'excavate / delve / cavar' "CAVAR Escarbar. Ch. pajnir. G. ahiga. I. dig." https://archive.org/details/diccionario-de-las-lenguas-de-honduras; IPA: regular Garifuna orthography as row (verbs in a-: eiga /eiɡa, ata) [verifier: The same dictionary's EXCAVAR entry gives 'achiga', and Garüdia gives achiga for excavate and delve (cavar). The CAVAR entry's 'ahiga' is a misprint for achiga.]
+    tsz: ["jarhakuni", "xaɽakuni"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "excavar jarhakuni [jalakuni] / jarhakuni excavar" https://archive.org/details/purepechadiccionario; IPA: row rules j = x, rh = ɽ
+    ctu: ["pik", "pik"],  // Aulie, H. W. & E. W. de Aulie 1978 (3rd ed. 2009), Diccionario ch'ol de Tumbalá, Chiapas, ILV "pic vt cavar — Mi caj i pic jini lum cha'an... / cavar vt pic" https://archive.org/details/choldiccionarioed3; IPA: Aulie c = k; respelled in row's modern orthography; verbs as roots like kʼux, uchʼ
   }
 };

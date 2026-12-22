@@ -739,6 +739,7 @@ WORDS.cloud = {
     ium: "plain",
     asu: "plain",
     tll: "plain",
+    cab: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1460,5 +1461,6 @@ WORDS.cloud = {
     ium: ["mouc", "məu˨˩"],  // English Wiktionary, Iu Mien entry 'mouc'; Chen via lexibank chenhmongmien (Mien məu²¹) "mouc — Pronunciation /məu˨˩/ — Noun: cloud" https://en.wiktionary.org/wiki/mouc; IPA: source IPA
     asu: ["ijumbi", "idʒumbi"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22 Asu (North Pare and South Pare ijumbi; Asu stem ʤ̑ùmbí) "g22asu | cloud | ʤ̑ùmbí" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped. j = dʒ as in the row's jiru dʒiru. [verifier: Grollemund g22asu gives the bare stem ʤùmbí. The row writes nouns with their prefixes (iziso, izina, ivindi, izuva) and matches the Pare doculects (mntu, ɲoka).]
     tll: ["dinge", "diŋɡe"],  // Grollemund et al. 2015 via lexibank grollemundbantu, C71 Tetela; Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais (archive.org 20240917_20240917_0156) "c71tetela | cloud | dìngé; Dictionnaire Otetela: 'Dingi ambuhutama yanyi, the cloud darkens the sun.'" https://github.com/lexibank/grollemundbantu; IPA: Grollemund IPA with tones dropped, as the row's Grollemund cell ɔnɛ́nɛ → ɔnɛnɛ.
+    cab: ["dúrari", "ˈduɾaɾi"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 76 "dúrari (dú-ra-ri), n. — cloud, n. — nube, n." https://archive.org/details/garudia; IPA: acute = stress, r = ɾ as in the row (wéiriti /ˈweiɾiti). The page image shows acute ú, not ü
   }
 };

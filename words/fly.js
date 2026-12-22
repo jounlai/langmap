@@ -642,6 +642,8 @@ WORDS.fly = {
     ee: "plain",
     urh: "plain",
     pis: "fleugana",
+    bzj: "fleugana",
+    acf: "volare",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1252,5 +1254,7 @@ WORDS.fly = {
     ee: ["dzo", "dzo"],  // Westermann, Gbesela Yeye or English-Ewe Dictionary (1930) "fly vn. dzo. n. dzodzo" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography, toneless like the row; same spelling as the row's fire dzo /dzo (homonym)
     urh: ["rha", "ɾa"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005 "rha2 v.i fly" https://archive.org/details/urhobodictionaryweb; IPA: rh → ɾ as row erhanre /eɾanɾe; bare verb root like row give=ke, eat=re
     pis: ["flae", "flae"],  // Jourdan & Maebiru, Pijin: A Trilingual Cultural Dictionary (PL 526), PDF p.75 "flae2 act. vi. fly; voler. Kokorako blong mifala no save flae. Our chickens cannot fly." https://openresearch-repository.anu.edu.au/bitstream/1885/146147/1/PL-526.pdf; IPA: phonemic spelling, IPA = spelling as in row (faea /faea)
+    bzj: ["flai", "flai"],  // Di Nyoo Testiment eena Bileez Kriol, Revelation 14:6 "Den Ah si wahn nada aynjel di flai eena di skai" https://ebible.org/bzj/REV14.htm; IPA: row rule ai=ai (botaflai /botaflai, nait /nait)
+    acf: ["volé", "vole"],  // Tèstèman nèf-la (Saint Lucian Creole NT), Revelation 14:6 and 12:14 "Mwen wè an lòt nanj ki té ka volé byen ho an syèl-la; Rev 12:14 I volé alé an plas-la" https://ebible.org/acfNT/REV14.htm; IPA: row rule é=e, o=o (difé /dife)
   }
 };

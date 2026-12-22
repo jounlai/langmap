@@ -1013,6 +1013,10 @@ WORDS.twenty = {
     aja: "plain",
     kpe: "tens",
     fia: "plain",
+    ho: "tens",
+  },
+  family2: {
+    ho: "fused",
   },
   routes: {
     tens: {"color":"#2563eb","emoji":"🔟","en":"two and the free word for ten","ja":"二と「十」の語","ko":"둘과 ‘열’이라는 낱말","zh":"二加“十”这个词","yue":"二加「十」呢個詞","vi":"hai và từ “mười”","th":"สองกับคำว่าสิบ","id":"dua dan kata untuk sepuluh","hi":"दो और दस का शब्द","de":"zwei und das Wort für zehn","fr":"deux et le mot pour dix","it":"due e la parola per dieci","es":"dos y la palabra para diez","pt":"dois e a palavra para dez","ru":"два и слово «десять»","uk":"два і слово «десять»","ar":"اثنان وكلمة عشرة","he":"שתיים והמילה עשר","sw":"mbili na neno la kumi"},
@@ -1965,5 +1969,6 @@ WORDS.twenty = {
     aja: ["ewî", "ewî"],  // Chan, Numeral Systems — Aja page (Terry & Nancy Sullivan, SIL Togo-Benin 1999) "20. ewî" https://lingweb.eva.mpg.de/channumerals/Aja.htm; IPA: Source form; regular orthography
     kpe: ["buu feerɛ", "buː feːrɛ"],  // Chan, Numeral Systems — Kpelle-Liberia page (Dunne Sannah via Donald Slager, UBS 2008) "20. buu feerɛ" https://lingweb.eva.mpg.de/channumerals/Kpelle-Liberia.htm; IPA: Row rule doubled vowel = long (two = feerɛ /feːrɛ)
     fia: ["áróo", "áróː"],  // Chan, Numeral Systems — Nobiin page (Roland Werner 1994; Hans-Christian Knöppler 2010: a˥roː˥) "20. áróo" https://lingweb.eva.mpg.de/channumerals/Nobiin.htm; IPA: Source; doubled vowel = long as in row (wèèr /wèːr)
+    ho: ["rua ahui / tuenti", "rua ahui / tuenti"],  // A Dictionary of Police Motu (SIL 1962), archive.org police-motu "twenty: rua ahui (Cent.), tuenti / rua ahui: twenty (Cent.) / tuenti: twenty" https://archive.org/details/police-motu; IPA: phonemic orthography as in the row. rua ahui = 'two tens' (rua two; forty hari-ahui, fifty imahui in the same dictionary); tuenti is the English loan
   },
 };

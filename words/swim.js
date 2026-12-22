@@ -558,6 +558,7 @@ WORDS.swim = {
     ttj: "plain",
     yua: "plain",
     pdt: "swimman",
+    njo: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1081,5 +1082,6 @@ WORDS.swim = {
     ttj: ["kuziha", "kuziha"],  // English Wiktionary, Tooro entry 'ziha' (refs Kaji 2007:236-237; Rubongoya 2013:425; BLR 6338) "ziha — Pronunciation /zíha/ — Verb (intransitive): to swim; derived omuzihi 'swimmer'" https://en.wiktionary.org/wiki/ziha; IPA: Source IPA /zíha/ with the tone dropped, as the row does. The ku- infinitive follows the row's own verbs (kulya, kunywa).
     yua: ["báab", "ɓaːɓ"],  // English Wiktionary, Yucatec Maya entry 'báab' (ref. Montgomery 2004:50); French Wiktionary 'baab' "báab — Verb (intransitive): to swim; fr.wikt baab — Nager." https://en.wiktionary.org/wiki/báab; IPA: Read from the row's spelling: b → ɓ (boox ɓoːʃ, maʼalob maʔaloɓ), double vowel → long, tone not written in the IPA (kʼáakʼ kʼaːkʼ).
     pdt: ["schwamen", "ˈʃvamən"],  // English Wiktionary, Plautdietsch entry 'schwamen' "schwamen (past schwomm, ptcp jeschwommen) — to swim; from Middle Low German schwemmen" https://en.wiktionary.org/wiki/schwamen; IPA: Read from the spelling the way the row does: sch ʃ, w v, -en ən (äten ˈɛːtən, drinken ˈdɾɪŋkən, Fada ˈfada). It is an infinitive, like the row's eat and drink cells.
+    njo: ["awa", "awaʔ"],  // en.wiktionary 'awa' (Chungli Ao), via kaikki.org "awa — verb: to swim. From Proto-Central Naga *ɣaʔ. IPA /a˥.waʔ˩/" https://en.wiktionary.org/wiki/awa; IPA: Stated by the source. Tones are dropped; the final ʔ is kept, as the row does (dog azü /azəʔ/).
   }
 };

@@ -407,6 +407,9 @@ WORDS.fart = {
     dag: "plain",
     pnt: "perd",
     lus: "plain",
+    nch: "plain",
+    abs: "plain",
+    ctu: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -762,5 +765,8 @@ WORDS.fart = {
     dag: ["binfam", "binfam"],  // Naden, Dagbani Dictionary (SIL Webonary 'dagbani') "binfam ['n'] :: flatulence, anal wind, fart" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=fart; IPA: regular Dagbani orthography, as the row (kom /kom, buɣim /buɣim)
     pnt: ["πορδή", "porˈði"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου (Oinoe idiom), via linguapontica.gr id 18900 "πορδή (η) [Ουσιαστικό] Προφορά: πορδή — πορδή ... Εκόπανε τσή νύφες τα πορδές." https://linguapontica.gr/word/?id=18900; IPA: orthography
     lus: ["vawih", "vɔiʔ"],  // Pachuau, English-Mizo Dictionary 1997 (archive.org dli.language.0175); Lorrain & Savidge 1898 (archive.org grammardictionar00lorr) "Pachuau: 'fart (fat ; vi, n) vawih'; Lorrain & Savidge: 'Voih, (v.) to break wind.'" https://archive.org/details/dli.language.0175; IPA: orthography; aw = ɔ, final h = ʔ as in the row's seh seʔ, ruh ruʔ
+    nch: ["ijyali", "ihˈjali"],  // Spanish Wiktionary, Náhuatl de la Huasteca central, entry ijyali "ijyali (sust.) Pedo, ventocidad. /ihˈja.li/" https://es.wiktionary.org/wiki/ijyali; IPA: stated IPA
+    abs: ["konto", "konto"],  // Takaria & Pieter 1998, Kamus Bahasa Melayu Ambon–Indonesia "konto kentut: ose seng sopang dudu deng orang totua lalu -- engkau tidak sopan duduk dengan orang tua lalu kentut" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: row rule (surface = IPA)
+    ctu: ["tis", "tis"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 2009), page image checked (no ejective mark) "tis s pedo; (Español–Ch'ol) pedo m tis" https://archive.org/details/choldiccionarioed3; IPA: row rule (surface = IPA)
   },
 };

@@ -642,6 +642,7 @@ WORDS.hear = {
     xmf: "plain",
     hif: "klew",
     mam: "plain",
+    acf: "intendere",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1254,5 +1255,6 @@ WORDS.hear = {
     xmf: ["გაგონა", "ɡaɡona"],  // Kajaia, Megrelian-Georgian Dictionary "გაგონა, გაგონება (გაგონას, გაგონებას) სახელი გააგონენს, გეეგონენს ზმნათა -- გაგონება, გაგება, შესმენა." https://archive.org/details/kajaia; IPA: Georgian-script reading
     hif: ["suno", "suno"],  // Fiji Hindi – English Dictionary "suno V. 1. listen, hear 2. hear a rumour" https://archive.org/details/fiji-hindi-english-dictionary; IPA: Pronunciation key; -o form like the row
     mam: ["bʼil", "ɓil"],  // Vocabulario del idioma maya Mam (ALMG 2003) "B'il. Oír, escuchar. Machinxa b'il tyol Xwan." https://archive.org/details/vocabulario-mam; IPA: ALMG orthography; bʼ = ɓ
+    acf: ["tann", "tãn"],  // Tèstèman nèf-la (Saint Lucian Creole NT, ebible.org/acfNT), Matthew 13:13 and 13:16 "Yo ka tann sa mwen ka di-a, mé yo pa ka konpwann; v.16 zyéʼw ka wè épi zòwèy ou ka tann" https://ebible.org/acfNT/MAT13.htm; IPA: row rule: vowel+nn = nasal vowel + n (twanblanntè /twãblãntɛ)
   }
 };

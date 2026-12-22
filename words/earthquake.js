@@ -744,6 +744,9 @@ WORDS.earthquake = {
     bnn: "plain",
     ar_lb: "shake",
     anp: "earth",
+    ksh: "earth",
+    ext: "earth",
+    dtp_kzj: "earth",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1436,5 +1439,8 @@ WORDS.earthquake = {
     bnn: ["unul", "unul"],  // 原住民族語言線上詞典, 郡群布農語 "unul = 地震 ; ununlan = 地震" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row
     ar_lb: ["هزة / زلزال", "hazze / zilzeːl"],  // Feghali, Spoken Lebanese (1999), vocabulary "earthquake hazze, zilzeel" https://archive.org/details/SpokenLebanese; IPA: Feghali transcription; doubled vowel ee = long /eː/ (Lebanese imala), zz geminate
     anp: ["भूकम्प", "bʱuːkəmp"],  // SIL Angika dictionary (Webonary) "भूकम्प :: भूकम्प अथवा धरती-हिलना" https://cloud-api.webonary.org/v1/search/entry/angika?text=भूकंप; IPA: Row rule: Devanagari (भ = bʱ as भालू bʱaːluː), final schwa dropped; same reading as the mai row भूकम्प bʱuːkəmp
+    ksh: ["Äädbevve", "ˈɛːtbɛvə"],  // Kölsch Wikipedia (ksh.wikipedia.org) article Äädbevve "En Äädbevve hät mer, wann der Boddem unger unsere Fööß enne Rock määt odder et Rappelle aanfängk." https://ksh.wikipedia.org/wiki/%C3%84%C3%A4dbevve; IPA: Compound read from the row's own cells: Ääd /ɛːt/ (earth) + bevve with short e = ɛ and vv = v (Levver /ˈlɛvʌ); initial stress like Räjeboge
+    ext: ["terremotu", "tereˈmotu"],  // Extremaduran Wikipedia article Terremotu "Un terremotu — tamién llamau seísmu o sismu ... o, simplementi, tembrol de tierra ... — es una sacudia del terrenu" https://ext.wikipedia.org/wiki/Terremotu; IPA: Row rules: rr = r (perru /ˈperu), penultimate stress for a word ending in a vowel
+    dtp_kzj: ["koguzuan do tanaʼ", "koɡuzuan do tanaʔ"],  // SIL Webonary Kadazan dictionary, under guzu' "koguzuan do tana' guzu' earthquake gempa bumi, gegaran bumi" https://www.webonary.org/kadazan/; IPA: Regular orthography; ʼ = ʔ as in the row
   },
 };

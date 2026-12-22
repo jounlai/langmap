@@ -711,6 +711,7 @@ WORDS.soap = {
     lua: "sabao",
     tsg: "sabun",
     ay: "sapo",
+    ext: "sapo",
   },
   family2: {
     zh_jn: "other",
@@ -1431,5 +1432,6 @@ WORDS.soap = {
     lua: ["nsabanga", "nsabaŋɡa"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language, 1906 (archive.org) "Soap, n., nsabanga, 3. From Portuguese." https://archive.org/details/grammardictionar00morr; IPA: Orthographic ng = ŋɡ (row ngondo ŋɡondo)
     tsg: ["sabun", "sabun"],  // SIL Webonary Tausug dictionary "sabun n Soap. Bī kaw sabun hipagdakdak ta. Buy some soap for our washing." https://cloud-api.webonary.org/v1/search/entry/tausug?text=soap; IPA: Row rule: letters = phonemes (cf. minum /minum)
     ay: ["jawuna", "xaˈwuna"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "jawuna (<c). s. Jabón. Pasta que sirve para lavar." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule: j→x (jachʼa /ˈxatʃʼa), penultimate stress
+    ext: ["xabón", "xaˈβon"],  // Extremaduran Wikipedia article Xabón "El xabón es un produtu que sirvi pa la igieni presonal i pa laval determinaus ojetus." https://ext.wikipedia.org/wiki/Xab%C3%B3n; IPA: Row rules: x = x (páxaru /ˈpaxaɾu), intervocalic b = β (caballu /kaˈβaʎu), the written accent marks the stress
   },
 };

@@ -729,6 +729,9 @@ WORDS.hair = {
     asu: "plain",
     jmc: "plain",
     lun: "plain",
+    njo: "plain",
+    frp: "pilus",
+    dtp_kzj: "bukes",
   },
   family2: {
     fi: "hibus",
@@ -1442,5 +1445,8 @@ WORDS.hair = {
     asu: ["lujwii", "ludʒwiː"],  // Grollemund et al. 2015 via lexibank grollemundbantu, G22b South Pare (lujwii; North Pare lujwi; Asu stem ʤ̑wíì) "g22asu | hair | ʤ̑wíì" https://github.com/lexibank/grollemundbantu; IPA: Source IPA with the tone dropped; the double vowel is written long. [verifier: g22asu gives the bare stem ʤ̑wíì. The prefixed South Pare form lujwii (North Pare lujwi) fits the row's prefixed nouns, with the long vowel written as in moo mo]
     jmc: ["fii", "fiː"],  // Grollemund et al. 2015 via lexibank grollemundbantu, E621B Machame "e621bmachame | hair | fii" https://github.com/lexibank/grollemundbantu; IPA: Source form, double vowel long as the row writes shuu ʃuː.
     lun: ["nsuki", "nsuki"],  // Grollemund et al. 2015 via lexibank grollemundbantu, L52 Lunda "l52lunda | hair | nsuki" https://github.com/lexibank/grollemundbantu; IPA: source form (IPA transcription)
+    njo: ["ku", "ku"],  // English Wiktionary, Chungli Ao entry ku (etymology 2) "ku (noun) 'hair (on top on a person's head)'" https://en.wiktionary.org/wiki/ku; IPA: Same spelling as etymology 1 ku 'basket' with stated /ku˧/; tone dropped per row
+    frp: ["pél", "pel"],  // French Wiktionary, francoprovençal entry pél (Novalesa, Val Cenischia); frp.wikipedia article 'Pêl' for the same word "pél \pel\ m. (anatomie) Cheveu. Forme du francoprovençal de Novalesa dans le Val Cenischia, Piémont." https://fr.wiktionary.org/wiki/p%C3%A9l; IPA: Stated IPA (local form; the ORB spelling on frp.wikipedia is Pêl)
+    dtp_kzj: ["tobuk", "tobuk"],  // SIL Webonary Kadazan dictionary "tobuk 1 hair (of the head) rambut (kepala)" https://www.webonary.org/kadazan/; IPA: Regular orthography
   }
 };

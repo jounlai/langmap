@@ -491,6 +491,7 @@ WORDS.milkyway = {
     iba: "other",
     myv: "birds",
     mdf: "birds",
+    ab: "other",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -925,5 +926,6 @@ WORDS.milkyway = {
     iba: ["tali kemarau", "tali kəmarau"],  // Anthony Richards, An Iban-English Dictionary (entries kemarau and tali) "kemarau. 1. (M.) Drought, dry weather ... tali (or bintang) kemarau, Milky Way." https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban spelling rule: e=ə
     myv: ["Каргонь Ки", "karɡonʲ ki"],  // Akusanat, entry Ки "Каргонь Ки: rus Млечный путь; fin linnunrata; def. 'Менельсэ ашо кикс, юты менеленть трокс ...'" IPA: regular Erzya Cyrillic reading in row style (ь = ʲ)
     mdf: ["Каргонь ки", "karɡənʲ ɡi"],  // Akusanat, entry ки "Каргонь ки, phonet kargəń gi; fin (astr.) linnunrata (also Мациень ки 'maćijəń ki')" IPA: source phonetic transcription 'kargəń gi'
+    ab: ["Асар Рымҩа", "asar rəmɥa"],  // Abkhaz Wikipedia article 'Асар Рымҩа' "'''Асар Рымҩа''' — Адгьыли Амратә системеи ахьыҟоу агалактика ауп." IPA: row rule ы=ə, ҩ=ɥ (абаҩ /abaɥ)
   },
 };

@@ -665,6 +665,10 @@ WORDS.long = {
     ay: "plain",
     pnt: "plain",
     arn: "plain",
+    mdr: "plain",
+    ho: "plain",
+    tsz: "plain",
+    ctu: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1304,5 +1308,9 @@ WORDS.long = {
     ay: ["saytʼu", "ˈsajtʼu"],  // Laime, Arteaga & Lucero, Paytani Arupirwa — Diccionario Bilingüe Aymara-Castellano (2020) "sayt’u. adj. Largo. Que tiene longitud." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Row rule: penultimate stress, y→j, ejective tʼ (cf. jachʼa /ˈxatʃʼa)
     pnt: ["μακρύν", "maˈkrin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 14564 "μακρύς (ο) [Επίθετο] Προφορά: μακρύς — μακρύς. 1) Μακρύν σ̌κοινίν μή δί’ τ’ ατεν’" https://linguapontica.gr/word/?id=14564; IPA: orthography; the neuter μακρύν is used in the source's own example 'long rope', matching the row's neuter adjectives
     arn: ["alütuw", "alɨtuw"],  // WOLD, Mapudungun vocabulary, meaning 'long' "long | alütuw | segments a l ɨ t u w | no evidence for borrowing" https://wold.clld.org/vocabulary/41; IPA: source segments
+    mdr: ["malakka", "malakːa"],  // Sagitta, Nadia Almira 2016, Kamus Mandar-Indonesia p.17, via en.wiktionary 'malakka' (Mandar) "malakka — Pronunciation /malakːa/; Adjective: long" https://en.wiktionary.org/wiki/malakka; IPA: IPA stated in entry
+    ho: ["lata", "lata"],  // Brett et al. 1962, A Dictionary of Police Motu "long: lata" https://archive.org/details/police-motu; IPA: regular orthography as row
+    tsz: ["iosti", "josti"],  // Lathrop 2007, Vocabulario del idioma purépecha (ILV) "largo iosti / iosti largo" https://archive.org/details/purepechadiccionario; IPA: row rule initial i+vowel = j (iorhekua /joɽekʷa)
+    ctu: ["jältäl", "hɨltɨl"],  // Aulie & Aulie 1978/2009, Diccionario ch'ol (ILV) "jäłtäl 1. adv así de largo 2. adj largo — Che' to jältäl jini te' tsa' bä c seq'ue. Es bien largo el palo que tumbé." https://archive.org/details/choldiccionarioed3; IPA: dictionary notes: j = light h, ä = ɨ as row (chäy /tʃɨj)
   }
 };

@@ -545,7 +545,7 @@ WORDS.dry = {
     shi: "plain",
     txb: "plain",
     xto: "plain",
-    slr: "plain",
+    slr: "kuru",
     szy: "plain",
     tyz: "plain",
     blc: "plain",

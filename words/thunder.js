@@ -950,7 +950,7 @@ WORDS.thunder = {
     ik: "kallu",
     mus: "plain",
     win: "plain",
-    alt: "plain",
+    alt: "imitative",
     tdd: "sky",
     guz: "plain",
     hay: "plain",

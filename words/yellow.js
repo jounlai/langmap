@@ -526,7 +526,7 @@ WORDS.yellow = {
     kmc: "plain",
     kxm: "hlueng",
     lic: "plain",
-    lis: "plain",
+    lis: "gold",
     lwl: "plain",
     mlm: "plain",
     mmd: "plain",

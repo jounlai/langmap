@@ -555,7 +555,7 @@ WORDS.heavy = {
     cho: "plain",
     stq: "swer",
     pdc: "swer",
-    dv: "plain",
+    dv: "bhara",
     xlu: "plain",
     el_kath: "gwrehus",
     pi: "gwrehus",

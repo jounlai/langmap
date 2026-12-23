@@ -110,7 +110,7 @@ WORDS.burn = {
     cng: "plain",
     cni: "plain",
     crh: "yan",
-    crs: "plain",
+    crs: "brusler",
     cs: "goreti",
     csb: "plain",
     cu: "goreti",

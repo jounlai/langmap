@@ -385,7 +385,7 @@ WORDS.octopus = {
     ar_ps: "eight",
     toj: "many",
     tzo: "many",
-    kos: "plain",
+    kos: "kurita",
     kbd: "eight",
     myv: "eight",
     udm: "eight",

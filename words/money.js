@@ -131,7 +131,7 @@ WORDS.money = {
     ur: "coin",
     vec: "coin",
     vep: "other",
-    wo: "plain",
+    wo: "silver",
     yo: "plain",
     zza: "coin",
     ja: "silver",

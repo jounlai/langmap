@@ -463,7 +463,7 @@ WORDS.leaf = {
     rar: "dahun",
     rbb: "plain",
     rgn: "folium",
-    rhg: "plain",
+    rhg: "patra",
     rim: "plain",
     rm: "folium",
     rmf: "patra",

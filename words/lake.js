@@ -216,7 +216,7 @@ WORDS.lake = {
     fr_qc: "lacus",
     fr_sn: "lacus",
     fro: "lacus",
-    fur: "plain",
+    fur: "lacus",
     ga: "loku",
     gan: "hu",
     gd: "loku",

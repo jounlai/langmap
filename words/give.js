@@ -83,7 +83,7 @@ WORDS.give = {
     az: "ber",
     azb: "ber",
     ba: "ber",
-    bal: "plain",
+    bal: "deh",
     ban: "plain",
     bdk: "plain",
     bdq: "plain",

@@ -345,7 +345,7 @@ WORDS.bark = {
     sga: "rusko",
     si: "plain",
     sk: "kora",
-    sl: "plain",
+    sl: "kora",
     sm: "plain",
     smj: "barkuz",
     smn: "plain",

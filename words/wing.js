@@ -121,7 +121,7 @@ WORDS.wing = {
     chk: "plain",
     cho: "plain",
     cjy: "chi",
-    ckb: "plain",
+    ckb: "bal",
     ckv: "plain",
     clk: "plain",
     cng: "plain",

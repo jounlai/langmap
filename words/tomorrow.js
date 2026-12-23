@@ -867,7 +867,7 @@ WORDS.tomorrow = {
     nan_hai: "morning",
     cjy_lv: "ming",
     cnp: "ming",
-    orh: "plain",
+    orh: "morning",
     peh: "margasi",
     blr: "unknown",
     kmc: "unknown",

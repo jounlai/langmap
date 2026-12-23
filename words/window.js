@@ -717,7 +717,7 @@ WORDS.window = {
     kru: "other",
     lun: "wind",
     tcy: "khidki",
-    tll: "plain",
+    tll: "door",
     tsz: "wind",
     vmw: "door",
     wls: "door",

@@ -433,7 +433,7 @@ WORDS.feather = {
     sm: "bulu",
     sma: "plain",
     smj: "tulka",
-    smn: "plain",
+    smn: "tulka",
     sms: "plain",
     so: "plain",
     sq: "peth",

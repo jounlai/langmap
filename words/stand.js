@@ -242,7 +242,7 @@ WORDS.stand = {
     kpv: "plain",
     krc: "tur",
     krj: "plain",
-    krl: "plain",
+    krl: "saistak",
     ksb: "plain",
     ksh: "steh",
     kw: "steh",

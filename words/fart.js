@@ -397,7 +397,7 @@ WORDS.fart = {
     ty: "plain",
     ja_oki: "pi",
     rup: "plain",
-    pwn: "plain",
+    pwn: "qetut",
     bnn: "plain",
     mh: "plain",
     vro: "plain",

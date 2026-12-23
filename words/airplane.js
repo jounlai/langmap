@@ -71,7 +71,7 @@ WORDS.airplane = {
     aa: "flyer",
     acw: "flyer",
     af: "machine",
-    aii: "plain",
+    aii: "flyer",
     ak: "plain",
     ale: "plain",
     am: "flat",

@@ -373,7 +373,7 @@ WORDS.many = {
     tk: "kop",
     tl: "plain",
     tlh: "plain",
-    toi: "plain",
+    toi: "jingi",
     tok: "plain",
     tpi: "plain",
     tpy: "plain",

@@ -821,7 +821,7 @@ WORDS.camel = {
     ar_sy: "gamal",
     ar_lb: "gamal",
     crk: "plain",
-    peo: "plain",
+    peo: "ushtra",
     ar_iq: "gamal",
     nxq: "luotuo",
     dzg: "plain",

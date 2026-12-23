@@ -488,7 +488,7 @@ WORDS.worm = {
     atj: "plain",
     agu: "plain",
     cjs: "kurt",
-    cpx: "plain",
+    cpx: "yin",
     acw: "dud",
     pnb: "plain",
     min: "plain",

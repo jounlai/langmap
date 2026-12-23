@@ -259,7 +259,7 @@ WORDS.society = {
     lld: "companion",
     lmo: "companion",
     lo: "gather",
-    loz: "plain",
+    loz: "people",
     lt: "whole",
     lus: "plain",
     lv: "companion",

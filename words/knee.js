@@ -116,7 +116,7 @@ WORDS.knee = {
     co: "genu",
     cop: "plain",
     cpx: "plain",
-    crh: "plain",
+    crh: "tir",
     crn: "plain",
     crs: "genu",
     cs: "koleno",

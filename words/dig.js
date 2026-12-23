@@ -399,7 +399,7 @@ WORDS.dig = {
     ssw: "cimba",
     st: "cimba",
     su: "kalih",
-    suk: "plain",
+    suk: "cimba",
     sv: "grabana",
     sw: "cimba",
     sxn: "plain",

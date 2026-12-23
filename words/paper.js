@@ -841,7 +841,7 @@ WORDS.paper = {
     djr: "other",
     wbp: "papyrus",
     cay: "plain",
-    ruq: "plain",
+    ruq: "charta",
     atj: "plain",
     nrf_gg: "papyrus",
   },

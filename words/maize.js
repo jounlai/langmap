@@ -743,7 +743,7 @@ WORDS.maize = {
     azb: "qargidali",
     wuu_wz: "grain",
     urh: "plain",
-    co: "plain",
+    co: "grain",
     mwl: "grain",
     arq: "grain",
     dje: "plain",

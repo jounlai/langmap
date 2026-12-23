@@ -69,7 +69,7 @@ WORDS.wife = {
   family: {
     ne: "potni",
     rim: "unknown",
-    myx: "unknown",
+    myx: "woman",
     jqr: "woman",
     aae: "woman",
     ab: "woman",

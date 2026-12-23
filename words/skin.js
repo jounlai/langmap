@@ -350,7 +350,7 @@ WORDS.skin = {
     mrq: "kulit",
     ms: "kulit",
     mt: "gild",
-    mtq: "plain",
+    mtq: "ta",
     my: "plain",
     myv: "plain",
     myx: "plain",

@@ -408,7 +408,7 @@ WORDS.cuckoo = {
     shn: "plain",
     ssw: "plain",
     nd: "plain",
-    rhg: "plain",
+    rhg: "kokila",
     ctg: "kokila",
     mag: "kokila",
     lmo: "call",

@@ -242,7 +242,7 @@ WORDS.grease = {
     ljp: "plain",
     lkt: "plain",
     ln: "makuta",
-    loz: "plain",
+    loz: "makuta",
     lt: "plain",
     luo: "plain",
     lus: "plain",

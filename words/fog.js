@@ -424,7 +424,7 @@ WORDS.fog = {
     vi: "plain",
     vi_c: "plain",
     vi_s: "plain",
-    wa: "plain",
+    wa: "brouillard",
     wbp: "plain",
     wls: "kabut",
     wuu: "wu",

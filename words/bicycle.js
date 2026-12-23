@@ -412,7 +412,7 @@ WORDS.bicycle = {
     ami: "plain",
     tyv: "plain",
     fit: "pedal",
-    bi: "plain",
+    bi: "two",
     oj: "plain",
     zh_jh: "self",
     ki: "two",

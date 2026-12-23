@@ -346,7 +346,7 @@ WORDS.all = {
     sjd: "plain",
     sk: "wisas",
     sl: "wisas",
-    sm: "plain",
+    sm: "katoa",
     sr: "wisas",
     stq: "h2el",
     suk: "plain",

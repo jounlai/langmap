@@ -222,7 +222,7 @@ WORDS.bird = {
     th_isan: "nok",
     th_n: "nok",
     th_s: "nok",
-    za: "plain",
+    za: "nok",
     mmd: "plain",
     mlm: "plain",
     swi: "plain",

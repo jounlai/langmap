@@ -521,7 +521,7 @@ WORDS.rope = {
     slr: "plain",
     bbl: "plain",
     fax: "chorda",
-    syl: "plain",
+    syl: "rasmi",
     mag: "plain",
     sco: "raipaz",
     pnb: "rasmi",

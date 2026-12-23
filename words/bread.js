@@ -234,7 +234,7 @@ WORDS.bread = {
     lg: "mkate",
     ki: "mkate",
     kg: "panis",
-    lol: "plain",
+    lol: "panis",
     bm: "plain",
     dds: "plain",
     yua: "waaj",

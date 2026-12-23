@@ -523,7 +523,7 @@ WORDS.right = {
     hy_grab: "plain",
     kho: "other",
     sog: "eat",
-    txb: "plain",
+    txb: "eat",
     xlu: "other",
     xpr: "dexter",
     ain: "plain",

@@ -723,7 +723,7 @@ WORDS.liver = {
     pyu: "plain",
     dlg: "bagir",
     cjs: "bagir",
-    rtm: "plain",
+    rtm: "qacay",
     yuy: "heligen",
     mjg: "heligen",
     ybe: "bagir",

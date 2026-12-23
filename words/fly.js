@@ -303,7 +303,7 @@ WORDS.fly = {
     mai: "uddiyate",
     mdf: "plain",
     meu: "plain",
-    mfe: "plain",
+    mfe: "volare",
     mg: "plain",
     mhr: "plain",
     mi: "lele",

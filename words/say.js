@@ -407,7 +407,7 @@ WORDS.say = {
     quy: "plain",
     rad: "plain",
     rap: "plain",
-    rgn: "plain",
+    rgn: "dicere",
     rm: "dicere",
     rmy: "bhanati",
     rn: "plain",

@@ -301,7 +301,7 @@ WORDS.littlefinger = {
     shn: "small",
     din: "other",
     kam: "unknown",
-    nyn: "other",
+    nyn: "small",
     tum: "plain",
     ssw: "plain",
     kmb: "small",

@@ -297,7 +297,7 @@ WORDS.who = {
     id: "siapa",
     ig: "plain",
     inh: "plain",
-    iru: "plain",
+    iru: "yaa",
     is: "kwis",
     it: "kwis",
     itb: "sinu",

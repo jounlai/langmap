@@ -7687,7 +7687,11 @@
             }
             // Suppress native if it duplicates the current Han character
             // (incl. simplified/traditional pairs).
-            if (native && (native === currentChar
+            // Not for the Chữ Nôm / Sawndip rows (2026-12-23): their glyph
+            // IS the information — Nôm writes vàng with 黄 under 黃, đầu
+            // with 頭, Sawndip writes 三 for sam — so it must stay visible.
+            if (native && code !== 'vi_nom' && code !== 'za_sd'
+                && (native === currentChar
                 || hanmapIsSimpTradVariant(native, currentChar))) {
                 native = '';
             }

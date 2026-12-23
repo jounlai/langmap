@@ -750,6 +750,8 @@ WORDS.child = {
     dsh: "plain",
     bm: "plain",
     pqm: "plain",
+    auj: "plain",
+    mic: "plain",
   },
   family2: {
     krc: "bala",
@@ -1479,5 +1481,7 @@ WORDS.child = {
     dsh: ["inyi", "iɲi"],  // Daasanach Dictionary (Webonary) "ínyi N son; child kijana; mtoto" https://www.webonary.org/daasanach/; IPA: row rule ny→ɲ (cf. nyinyi /ɲiɲi)
     bm: ["den", "den"],  // Bamadaba / Dictionnaire bambara-français-anglais (Webonary 'bambara') "den n enfant child Kind — N den don. He's my child." https://www.webonary.org/bambara/; IPA: row orthography = IPA
     pqm: ["wasis", "wasis"],  // Peskotomuhkati-Wolastoqey Language Portal "wasis — child, baby; 'Where did that child go?'" https://pmportal.org/search?query=child; IPA: row orthography = IPA
+    auj: ["irìw", "iˈriw"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root RW "irìw [m.] pl. irìwən 'boy, child' — irîu, rijù [Z:IV] — P: ragazzo, bambino; figlio; M: enfant" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; grave = stress
+    mic: ["mijuaʼjiʼj", "midʒuaːdʒiːtʃ"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mijua'ji'j "mijua'ji'j — Translation: Baby or child; noun animate; Meanings: baby, child; plural mijua'ji'jg 'babies, children'; Pronunciation Guide: mi·ju·aa·jiich" https://www.mikmaqonline.org/entries/m/mijua'ji'j/mijua'ji'j.html; IPA: dictionary pronunciation guide mi·ju·aa·jiich; apostrophe written ʼ (= vowel length) as elsewhere in the row
   }
 };

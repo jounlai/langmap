@@ -731,6 +731,8 @@ WORDS.see = {
     djr: "plain",
     wmt: "plain",
     piu: "plain",
+    tlh: "plain",
+    ruq: "weyd",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1441,5 +1443,7 @@ WORDS.see = {
     djr: ["nhäma", "n̪aːma"],  // Yolŋu Matha Dictionary, Charles Darwin University, entry id 6598 "nhäma Meaning: see, look (at, out, for) find ... Moiety: Both moieties" https://yolngudictionary.cdu.edu.au/word_details.php?id=6598; IPA: row orthography nh=n̪, ä=aː (Nhämirri /n̪aːmiri/)
     wmt: ["nyangu", "ˈɲaŋu"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "nyangu tv,ng,inf. see; look. Conjugates as: nyangu, nyanya, nyangani ... 'to see, saw, was seeing ...'" https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: infinitive like row's eat=ngarnu; ny=ɲ, ng=ŋ
     piu: ["nyanganyi", "ɲaŋaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "nyanganyi 1 tv. see; look; look around." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat/drink; ny=ɲ, ng=ŋ
+    tlh: ["legh", "lɛɣ"],  // Klingonska Akademien, Klingon Pocket Dictionary database (dict.zdb), def: TKD (Okrand, The Klingon Dictionary) "tlh: {legh} pos: verb en: <see> def: TKD" https://klingonska.org/dict/dict.zdb; IPA: Klingon orthography conventions used in the row (e = ɛ, gh = ɣ; cf. bo'Degh /boʔɖɛɣ/)
+    ruq: ["videari", "viˈde̯ari"],  // Th. Capidan, Dicționar meglenoromân "Ved vb. II. Văd. Vez mulari tsi zarbă ... Derivate: videári f. = vedere" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's accent (videári); row convention for II-conj. -eari (șideari /ʃiˈde̯ari/)
   }
 };

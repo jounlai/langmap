@@ -745,6 +745,8 @@ WORDS.liver = {
     dsh: "plain",
     osa: "plain",
     crx: "plain",
+    auj: "plain",
+    tsu: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1464,5 +1466,7 @@ WORDS.liver = {
     dsh: ["chira", "tʃira"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "chira [N] liver ; inner being; will of a person (Swahili gloss: ini)" https://www.webonary.org/daasanach/; IPA: row rule ch=tʃ
     osa: ["hcéhpe", "htséhpe"],  // Osage dictionary (Webonary, osage) "𐓊𐒷𐓄𐒷 [noun] liver; pronunciations 𐓋𐒷𐓅𐒷́ / 𐓋𐒷́𐓅𐒷" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (EHTSA = hc, EHPA = hp); row c = ts (hpéece /hpéːtse/). The second listed accent is used; the source also gives hcehpé
     crx: ["ʼuz̲ut", "ʔuzut"],  // Poser, Nak'albun Carrier Dictionary, entry 004841 "-z̲ut N liver ... Areal ind 'uz̲ut ... 'Uz̲ut 'i 'uk'enus̲ ... Liver helps the body to manufacture blood" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/004841.html; IPA: indefinite-possessor form as for the row's foot; z̲ = z
+    auj: ["tìsi", "ˈtisi"],  // van Putten, M. (2014) A Grammar of Awjila Berber (Libya), based on Umberto Paradisi's material, Berber Studies 41, Rüdiger Köppe — lexicon, root S (archive.org 361-awjila-berber) "tìsi [f.] 'liver' ... Berber, cf. Kb. tasa 'liver'; ... Siwa tsa 'liver'" https://archive.org/details/361-awjila-berber; IPA: van Putten's phonemic transcription; grave accent = stress, rendered ˈ as in the row (tisə̀nt → tiˈsənt)
+    tsu: ["hʼonʉ", "hʔonɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "hʼonʉ — 肝臟 / 肝 (liver); hʼonʉsi 他的肝, hʼonʉʼu 我的肝" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography as the row reads it: ʼ = ʔ, ʉ = ɨ (sʼosʼo → sʔosʔo)
   }
 };

@@ -363,6 +363,7 @@ WORDS.adamsapple = {
     sg: "plain",
     mos: "plain",
     kdt: "plain",
+    arp: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -673,5 +674,6 @@ WORDS.adamsapple = {
     sg: ["gbegô", "ɡbɛɡɔ"],  // SIL Webonary Sango dictionary "gbegô [gbɛ.gɔ] larynx, pomme d'Adam; voix" https://cloud-api.webonary.org/v1/search/entry/sango?text=pomme%20d%27Adam; IPA: Webonary's pronunciation gbɛ.gɔ, with g written ɡ.
     mos: ["koko-yodre", "kokojodre"],  // SIL Webonary Mooré dictionary "koko-yodre: pomme d'Adam | Adam's apple" https://cloud-api.webonary.org/v1/search/entry/moore?text=Adam%27s%20apple; IPA: Row orthography rule: y = j, hyphen joined, tones dropped.
     kdt: ["klɑːŋ faːj", "klɑːŋ faːj"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Prasert Srivises, Kuay–Thai–English dictionary) "Adam's apple klɑːŋ faːj Kui Pra1978:C:960" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription, used as given
+    arp: ["ceʼítoo", "tʃeʔítoː"],  // Arapaho Lexical Dictionary (Cowell et al., Univ. of Colorado online database), entry ce'itoo; also Dictionary of the Arapaho Language, 4th ed. 2012, s.v. ADAM'S APPLE (ce'iitooo) "ce'itoo (ni) "Adam's Apple" — underlying form: ce'íto.o; semantic domain: bod; sources: Gatschet 231:92" https://verbs.colorado.edu/arapaho/public/view_search; IPA: The accented form comes from the database's underlying form. Converted with the row's conventions: c = tʃ, ' = ʔ, doubled vowel = ː, accent kept. The 2012 print edition spells it ce'iitooo.
   },
 };

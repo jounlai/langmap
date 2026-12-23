@@ -720,6 +720,9 @@ WORDS.come = {
     kgp: "plain",
     kdt: "plain",
     aau: "plain",
+    arp: "plain",
+    ter: "plain",
+    auj: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1414,5 +1417,8 @@ WORDS.come = {
     kgp: ["kãtĩg", "kãtĩŋ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "katĩg v.i.sg. chegar, vir. Inh vẽ jé katĩg' hem nĩ! Venha sempre me visitar!" https://archive.org/details/kaingangdicionario; IPA: final g=ŋ like the row's star krĩg /kɾĩŋ/; the OCR's T read as ĩ, the same mapping checked against page images for nĩ [verifier: The p.44 page image shows the headword as kãtĩg v.i.sg. chegar, vir (tilde on the a too; also kãtĩg in examples on pp.62 and 68), not katĩg. IPA follows the row]
     kdt: ["caw", "caw"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 (Huffman) "come caw Kui Huf1971:C:1482-195-7" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription (Pra1978 glosses the same caw as 'to come back')
     aau: ["le", "le"],  // SIL PNG Abau dictionary (Webonary, abau) "le [v] come | ex: Hakwe wueir kose le. = I am coming out of the garden." https://www.webonary.org/abau/; IPA: regular orthography; verb root as in the row (la, peyk)
+    arp: ["neheic", "neheitʃ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry COME "COME come in!: cihciitei; come here!: neheic, neheicoo' (to more than one person); he (she) has come (here): noo'useet" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Singular imperative, like the row's eat and drink cells. Orthography: c = tʃ
+    ter: ["uketi", "uketi"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "uketi v. vir, veio. Ukeati tikotike ikorokeovo ra kalivono." https://archive.org/details/terenadicionario; IPA: The -ti verb form, like the row's eat and drink. Plain orthographic reading; stress is unmarked in the source
+    auj: ["yid", "jid"],  // van Putten, A Grammar of Awjila Berber (2014), glossary Š(-D), Y-D "yi-d [v.vc*.irreg.] ‘to come’ pf. ušá-d ... imp. sg. yīd pl.m. yīdât" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription (y = j). Citation/imperative stem, like the row's eat əčč and drink šu
   }
 };

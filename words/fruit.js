@@ -657,6 +657,13 @@ WORDS.fruit = {
     tao: "plain",
     tiw: "plain",
     ik: "plain",
+    jup: "plain",
+    orh: "plain",
+    car: "plain",
+    tsu: "plain",
+    vep: "plain",
+    kwk: "plain",
+    tsi: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1281,5 +1288,12 @@ WORDS.fruit = {
     tao: ["asi no kayo", "asi no kajo"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "asi no kayo | 水果 ; asi no kayo | （植物的）果實 ; asi | 果實，果肉" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y=j (koyta /kojta/)
     tiw: ["kiruti", "kiɾuti"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "kiruti Variant: kuruti. noun. fruit. Plural: kurutuwi" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention r=ɾ
     ik: ["asiaq", "asiaq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "asiaq n. 1) berry. 2) fruit. Variant: asriaq. asiaq saunaalik n. prune. Lit: 'fruit with a bone'." https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
+    jup: ["ʔág", "ʔáɡ"],  // WOLD Hup (Epps), 5-71 'the fruit' ʔág (segments ʔ á g); SIL Webonary Hup dictionary 'ág 1 n fruit' "WOLD: Hup | the fruit | ʔág | no evidence for borrowing. Webonary: "ág 1 n fruit — tɨh ág (taʼág) fruit"" https://cloud-api.webonary.org/v1/search/entry/hup?text=fruit; IPA: WOLD phonemic form (segments), the row writes surface = IPA [verifier: Confirmed in both WOLD and Webonary. The IPA must use IPA ɡ, as the row does (wɨg /wɨɡ, tǝ́g /tə́ɡ).]
+    orh: ["tubiɣə", "tubiɣə"],  // WOLD Oroqen, meaning 5-71 'the fruit' "Oroqen | the fruit | tubiɣə | segments t u b i ɣ ə | clearly borrowed" https://wold.clld.org/; IPA: WOLD phonemic form; row writes surface = IPA
+    car: ["epely", "epelɨ"],  // WOLD Kali'na (Renault-Lescure), meaning 5-71 'the fruit' "Kalina | the fruit | epelɨ | segments e p e l ɨ | no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments; surface writes ɨ as y like the row's WOLD-sourced tytyty/unty
+    tsu: ["beahci", "beahtsi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "beahci | 果實 (also: beahci | 結果子)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rules c→ts (cf. acʉhʉ /atsɨhɨ)
+    vep: ["plod", "plod"],  // VepKar (dictorpus.krc.karelia.ru) "plod — вепсский — существительное — плод" IPA: regular Veps orthography; monosyllables unmarked as in the row (lind)
+    kwk: ["iʼxp̓a̱ʼomas", "iʔxpʼəʔomas"],  // FirstVoices Kwak'wala dictionary "i'xp̓a̱'omas | fruit" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=fruit&domain=translation&types=word; IPA: U'mista orthography as the row reads it: a̱→ə, '→ʔ, p̓→pʼ
+    tsi: ["maaya ḵʼamksiwah", "maːja qʼamksiwah"],  // FirstVoices Sm'algyax dictionary "maaya ḵ'amksiwah | fruit" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=fruit&domain=translation&types=word; IPA: row rules aa→aː, y→j, ḵʼ→qʼ
   }
 };

@@ -646,6 +646,8 @@ WORDS.cold = {
     sel: "plain",
     ale: "plain",
     ckt: "plain",
+    auj: "plain",
+    mic: "plain",
   },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
@@ -1252,5 +1254,7 @@ WORDS.cold = {
     sel: ["ӄоӈӄый", "qoŋqɨj"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 504_cold "sel 504_cold: ӄоӈӄый [q o ŋ q ɨ j]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -ый adjective like the row's hot пётпый
     ale: ["qinganalix", "qeŋanɛlix"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 504_cold "ale 504_cold: qingana-lix [q e ŋ a n ɛ l i x]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -lix form with the hyphen dropped, like the row's hot akinalix /akinɛlix/
     ckt: ["ныкивъеӄин", "nəkiβjeqin"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Chukchi 504_cold "ckt 504_cold: ныкивъек’ин [n ə k i β j e q i n]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; к’ → ӄ; ны-…-ӄин adjective like the row's hot нытгылӄин
+    auj: ["ašəmmàṭ", "aʃəˈmːatˤ"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root ŠMṬ "ašəmmàṭ [adj.] pl. šəmmàṭən f. təšəmmàṭ 'cold' — m. sg. ašemmâṭ ... P: freddo" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; ṭ = tˤ, š = ʃ as in the row (azəlmàṭ → azəlˈmatˤ)
+    mic: ["tegig", "deɡik"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry tegig "tegig — Translation: It is cold; verb inanimate intransitive; Meanings: cold; 'Me' tegig gisgug' = It is still cold today; Pronunciation Guide: de·gik" https://www.mikmaqonline.org/entries/t/tegig/tegig.html; IPA: dictionary pronunciation guide de·gik (initial stop voiced, as in the row's pugtew → buktew)
   }
 };

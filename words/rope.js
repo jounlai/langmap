@@ -661,6 +661,11 @@ WORDS.rope = {
     pqm: "plain",
     mus: "plain",
     osa: "plain",
+    tsu: "plain",
+    pkp: "taura",
+    mic: "plain",
+    kwk: "plain",
+    tsi: "plain",
   },
   family2: {
     tl: "calis",
@@ -1294,5 +1299,10 @@ WORDS.rope = {
     pqm: ["ahpap", "ahpap"],  // Peskotomuhkati-Wolastoqey Language Portal "ahpap — rope, cord; 'The rope tangled up.'" https://pmportal.org/search?query=rope; IPA: row orthography = IPA
     mus: ["eswvnakv", "iswənáːkə"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "eswvnakv is-waná:-ka noun rope" https://www.webonary.org/muscogee/; IPA: source phonemic; row v→ə
     osa: ["wéðį", "wéðĩ"],  // Osage Dictionary (Webonary 'osage') "𐓏𐒷𐓍𐒻͘ / 𐓏𐒷́𐓍𐒻͘ noun rope, cord, lariat" https://www.webonary.org/osage/; IPA: script transliteration (𐓍 = ð, ͘ nasal)
+    tsu: ["teesi", "teesi"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "teesi | 繩子 ; teesi | 繩索" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography read as written
+    pkp: ["taula", "taula"],  // POLLEX-Online, entry PN.TAURA (Pukapuka, Mta) "Pukapuka | Taula | Rope, thread, yarn" https://pollex.org.nz/entry/taura/; IPA: regular orthography read as written
+    mic: ["aʼpapi", "aːbabi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "a'papi — Translation: Rope — noun animate — Meanings: rope, fishing line — Pronunciation Guide: aa·ba·bi" https://mikmaqonline.org/entries/a/a'papi/a'papi.html; IPA: dictionary pronunciation guide (as row piʼgun /biːɡun)
+    kwk: ["da̱na̱m", "dənəm"],  // FirstVoices Kwak'wala dictionary "da̱na̱m | rope" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=rope&domain=translation&types=word; IPA: U'mista orthography: a̱→ə
+    tsi: ["dee", "deː"],  // FirstVoices Sm'algyax dictionary "dee | line; rope" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=rope&domain=translation&types=word; IPA: doubled vowel long, as in the row (goom /ɡoːm)
   }
 };

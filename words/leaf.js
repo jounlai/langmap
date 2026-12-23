@@ -772,6 +772,14 @@ WORDS.leaf = {
     ale: "plain",
     yux: "plain",
     niv: "plain",
+    arp: "plain",
+    mic: "plain",
+    srb: "plain",
+    har: "plain",
+    kpf: "plain",
+    kmh: "plain",
+    abe: "plain",
+    car: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1516,5 +1524,13 @@ WORDS.leaf = {
     ale: ["siĝlix̂", "seʁleχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 117_leaf "ale 117_leaf: siǵli-x́ [s e ʁ l e χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; ǵ → ĝ and x́ → x̂ as in the row (blue chidĝilix)
     yux: ["полжичэ", "polʒitʃə"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 117_leaf "yux 117_leaf: polžičə [p o l ʒ i tʃ ə]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; ž → ж (ажуу /aʒuː/), č → ч, ə → э (аҥдьэ /aŋdʒə/) as in the row
     niv: ["тёмр̌", "tʲomr̥"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Amur Nivkh 117_leaf "niv 117_leaf: тёмр̌ [t j o m r̥]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; р̌ = r̥ as in the row's tree чӽар̌ /tʃʰχar̥/ [verifier: NEL niv 117_leaf тёмр̌, lexibank form tjomr̥. The word is confirmed, but the row writes тё as tʲ (тёӈр̌ /tʲoŋr̥/), so the IPA becomes tʲomr̥ instead of tjomr̥.]
+    arp: ["biicíís", "biːtʃíːs"],  // Arapaho Lexical Dictionary (CU Boulder); also CU Arapaho Project word list 'Leaf: biiciis, pl. biiciixo' "biiciis (ni) "leaf; tea" underlying form: biicíís, biicíis ... (1) "leaf"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row rules c = tʃ, doubled vowel = length
+    mic: ["nipi", "nibi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: Leaf Part of Speech: noun animate Meanings: leaf (of tree) ... Pronunciation Guide: ni·bi" https://mikmaqonline.org/entries/n/nipi/nipi.html; IPA: dictionary pronunciation guide ni·bi
+    srb: ["ola", "ola"],  // Rosetta Project Sora Swadesh List; Ramamurti 1931 'leaf 'o:la:-n' "leaf: o:la:" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription, length dropped as in row
+    har: ["quṭi", "qutʼi"],  // Rosetta Project Harari Swadesh List "leaf: k\ʊt\i; leaf: QuTTi" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: first (IPA-style) entry: k\ = q, t\ = tʼ
+    kpf: ["iin", "iːn"],  // Rosetta Project Komba Swadesh List (archive.org rosettaproject_kpf_swadesh-1) "leaf: iin-; leaf: iːn-" https://archive.org/download/rosettaproject_kpf_swadesh-1/kpf.txt; IPA: source IPA; bound noun written without hyphen as row kâdât
+    kmh: ["kas", "kas"],  // Rosetta Project Kalam Swadesh List (archive.org rosettaproject_kmh_swadesh-1) "leaf: kas" https://archive.org/download/rosettaproject_kmh_swadesh-1/kmh.txt; IPA: source transcription
+    abe: ["wanibagw", "wanibaɡʷ"],  // Rosetta Project Western Abenaki Swadesh List "leaf: wanibagw" https://archive.org/download/rosettaproject_abe_swadesh-1/abe.txt; IPA: row rule gw = ɡʷ (otawagw /otawaɡʷ)
+    car: ["saʼrombo", "saʔɾombo"],  // Rosetta Project Galibi Carib Swadesh List (archive.org rosettaproject_car_swadesh-1) "leaf: saʔrombo" https://archive.org/download/rosettaproject_car_swadesh-1/car.txt; IPA: source IPA; row writes ʔ as ʼ (iʼmo /iʔmo), r = ɾ
   }
 };

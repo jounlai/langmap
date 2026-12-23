@@ -686,6 +686,11 @@ WORDS.give = {
     mus: "plain",
     osa: "plain",
     cak: "plain",
+    mic: "plain",
+    har: "plain",
+    dbl: "plain",
+    deg: "plain",
+    rap: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1345,5 +1350,10 @@ WORDS.give = {
     mus: ["emetv", "imitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "emetv im-íta verb 1 to give (something) to (someone) ... Vmes. Give it to me." https://cloud-api.webonary.org/v1/search/entry/muscogee?text=give; IPA: row rules e→i, final v→ə (cf. row hompetv /hompitə/)
     osa: ["kʼú", "kʔú"],  // Osage dictionary (Webonary, slug 'osage') "𐒼'𐓎 𐒼'𐓎́ transitive verb 1 give Bob ... 𐒼'𐓎́𐓄𐒷 Bob gave Joe a blanket" https://cloud-api.webonary.org/v1/search/entry/osage?text=give; IPA: script KA+ʼ+U(acute) = kʼú; row rule ʼ→ʔ (cf. mihkákʼe /mihkákʔe/)
     cak: ["yaʼïk", "jaʔɪk"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011), Spanish–Kaqchikel section "dar ya'ik ; ya’ïk dar" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: -ïk infinitive like row drink qumunïk; y→j, ʼ→ʔ, ï→ɪ
+    mic: ["ignmuatl", "iɡənmuadəl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she gives it to him/her Part of Speech: verb animate transitive Meanings: give to allow permit ... Pronunciation Guide: i·gên·mu·a·dêl" https://mikmaqonline.org/entries/i/ignmuatl/ignmuatl.html; IPA: guide i·gên·mu·a·dêl; 3sg form as row eat mijjit / bite paqaʼlatl
+    har: ["säṭä", "sətʼə"],  // Rosetta Project Harari Swadesh List "give: sɛt\ɛ" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription, t\ = ṭ /tʼ, ɛ = ä /ə; row has no verb cells, list citation form kept
+    dbl: ["wugal", "ˈwuɡal"],  // Rosetta Project Dyirbal Swadesh List "give: wugal (listed three times)" https://archive.org/download/rosettaproject_dbl_swadesh-1/dbl.txt; IPA: source; -l conjugation form as row drink gunyjal
+    deg: ["kịyẹ", "kɪjɛ"],  // Rosetta Project Degema Swadesh List "give: kɪjɛ́" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped; row letters ị = ɪ, ẹ = ɛ; bare stem as row eat ḍi
+    rap: ["vaʻai", "vaʔai"],  // Rosetta Project Rapanui Swadesh List (archive.org rosettaproject_rap_swadesh-1) "give: vaʔai" https://archive.org/download/rosettaproject_rap_swadesh-1/rap.txt; IPA: row writes glottal as ʻ (vaʻe /vaʔe)
   }
 };

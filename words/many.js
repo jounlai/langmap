@@ -633,6 +633,11 @@ WORDS.many = {
     aau: "plain",
     osa: "plain",
     crx: "plain",
+    koy: "plain",
+    auj: "plain",
+    mic: "plain",
+    cro: "plain",
+    dak: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1239,5 +1244,10 @@ WORDS.many = {
     aau: ["kraiar", "kɾaiaɾ"],  // SIL PNG Abau dictionary (Webonary, abau) "kraiar [ADJ] many | ex: uwr-sa kraiar = many people" https://www.webonary.org/abau/; IPA: row orthography rule r→ɾ (swaro /swaɾo/)
     osa: ["huuwálį", "huːwálĩ"],  // Osage dictionary (Webonary, osage) "𐒹𐓎𐓏𐒰𐒿𐒻͘ (pron. 𐒹𐓎̄𐓏𐒰́𐒿𐒻͘) many; a lot of; a large number of; a great many; very much" https://www.webonary.org/osage/; IPA: transliterated from the pronunciation field; macron = long vowel (doubled), the row's VV = Vː
     crx: ["lhai", "ɬai"],  // Poser, Nak'albun Carrier Dictionary, entry 002316 "lhai Q many (generic), much ... Ts'u'alh-i lhai 'onket. He bought many groceries." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002316.html; IPA: dictionary IPA [ɬai]
+    koy: ["lonee", "loniː"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "many lonee ... There are many people in town. Kkaayah dinaa lonh."; IPA: Row orthography: ee = iː (eetaa /iːtaː/).
+    auj: ["əggùt", "əˈɡːut"],  // Marijn van Putten, A Grammar of Awjila Berber (2013), §9.5 and glossary GT "(ə)ggùt [quant] 'much, many' ... W=i-žigàž ggùt išfìwən 'And he would walk many days'"; IPA: Row convention: grave = stress, a doubled consonant is long (dìmmən /ˈdimːən/).
+    mic: ["pugwelg", "buɡʷelk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry pugwelg "pugwelg — Translation: Lots; Meanings: lots several many much ... Pugwelgig mimajuinu'g peita'jig ugjit Se'ta'neumg. 'Many people have arrived for St. Anne's Day.' Pronunciation Guide: bu·gwelk"; IPA: From the pronunciation guide bu·gwelk; initial p → b and gw → ɡʷ as in the row (pugtew /buktew/).
+    cro: ["ahú", "ahú"],  // Comparative Siouan Dictionary, Crow, set 'many, much' (Graczyk; Gordon & Graczyk) "many, much — Crow ahú 'many' (RG; GG: 4; RGG: 80)"; IPA: Phonemic Crow spelling. The accent is kept in the IPA as the row does (bilí /bilí/).
+    dak: ["óta", "óta"],  // S. R. Riggs, A Dakota-English Dictionary (1890); J. P. Williamson, An English-Dakota Dictionary (1902), archive.org "Riggs: o'-ta-ka, adj. many, much. See ota. — Williamson: many, a. O'ta."; IPA: The accent is marked in both sources (o'-ta) and kept as in the row (sápa /sápa/).
   }
 };

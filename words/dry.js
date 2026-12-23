@@ -680,6 +680,8 @@ WORDS.dry = {
     tay: "plain",
     aau: "plain",
     kos: "plain",
+    mic: "plain",
+    tsi: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1329,5 +1331,7 @@ WORDS.dry = {
     tay: ["mkzyay", "mkzjaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mkzyay | 賽考利克泰雅語 | 乾 (root kzyay 乾; also mkizyay)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y=j; m- stative like row mtalah red, mqalux black
     aau: ["ahahay", "ahahaj"],  // Abau dictionary (Lock / SIL PNG), Webonary "ahahay ADJ dry — Hakwe hu hawr lowpway menkin, hakwe ey mon lorok ahahay. 'When I had washed myself, I stood in the sun to get myself dry.'" https://www.webonary.org/abau/; IPA: row convention ay→aj (nonkay /nonkaj/)
     kos: ["paho", "pæo"],  // Lee, Kusaiean-English Dictionary (1976), s.v. paho2; pronunciation guide "paho2 ADJ. dry. (i, yak, lah) Nuknuk nga ollah paholah." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide (a [a], o [o]) [verifier: The word is confirmed: 'paho2 ADJ. dry. Nuknuk nga ollah paholah.' The drafted IPA is wrong. In Lee's guide h is never a consonant; it only marks a vowel (ah = ]
+    mic: ["gispateg", "ɡispadek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry gispateg "gispateg — Translation: It is dry; Part of Speech: verb inanimate intransitive; Meanings: dry ... Gi's gispategl gutapsunal? 'Is our clothing dry yet?' Pronunciation Guide: gis·pa·dek" https://www.mikmaqonline.org/entries/g/gispateg/gispateg.html; IPA: Row rules: intervocalic t = d, final g = k (gelu'lg /ɡeluːlk/). Matches the guide gis·pa·dek.
+    tsi: ["güünks", "ɡɯːnks"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entries 471, 506, 1255) "güünks — dry; dried — Intransitive Verb" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/b7adae8a-1346-4218-85e0-e4a9d6e89589; IPA: Row rules: ü = ɯ, long üü = ɯː (ʼnüüyu /ʔnɯːju/), g = ɡ.
   }
 };

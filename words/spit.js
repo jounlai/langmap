@@ -542,6 +542,9 @@ WORDS.spit = {
     kfa: "plain",
     szy: "plain",
     aau: "plain",
+    tsu: "plain",
+    tkl: "plain",
+    kwk: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1047,5 +1050,8 @@ WORDS.spit = {
     kfa: ["ತುಪ್ಪ್", "tuppɨ"],  // Burrow & Emeneau, DED 3323, p.290 (DSAL) "3323 Ta. tuppu (tuppi-) to spit ... Koḍ. tupp- (tuppi-) to spit." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=290; IPA: DED stem tupp- is written as a consonant-final verb, like the row's ತಿನ್ನ್ tinnɨ.
     szy: ["tadamisupaʼ", "tadamisupaʔ"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "tadamisupaʼ | root supaʼ | 吐口水" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ʼ→ʔ (lumeniʼ /luməniʔ/), e→ə
     aau: ["sawn", "sawn"],  // Abau dictionary (Lock / SIL PNG), Webonary "sawn 1 v spit; somor sawn say 'spit saliva'" https://www.webonary.org/abau/; IPA: Abau orthography phonemic as in row
+    tsu: ["tfui", "tfui"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "tfui | 吐口水" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography read as written
+    tkl: ["anu", "anu"],  // POLLEX-Online, entry OC.QANU.3 (Tokelau, Simona 1986 Tokelau Dictionary) "Tokelau | Anu | Spit, spittoon" https://pollex.org.nz/entry/qanu.3/; IPA: regular orthography read as written
+    kwk: ["kwisʼid", "kʷisʔid"],  // FirstVoices Kwak'wala dictionary "kwis'id | spit, to (also kwisa | spitting)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=spit&domain=translation&types=word; IPA: U'mista orthography: kw→kʷ, '→ʔ
   }
 };

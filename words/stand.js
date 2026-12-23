@@ -665,6 +665,10 @@ WORDS.stand = {
     trv: "plain",
     esu: "plain",
     ik: "plain",
+    auj: "plain",
+    mic: "plain",
+    tsu: "plain",
+    dbl: "plain",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1287,5 +1291,9 @@ WORDS.stand = {
     trv: ["mhiyug", "mhijuɡ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "mhiyug (root hiyug) 站立; hiyug 站立" https://e-dictionary.ilrdf.org.tw/; IPA: row's Truku orthography y=j, g=ɡ (cf. baga /baɡa/)
     esu: ["nangengqauq", "naŋəŋqauq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "nanger- standing (root: postural) * nangengqauq he is standing; nangertuq he stood up" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography ng=ŋ, e=ə; 3sg form like the row's verbs
     ik: ["qichaqtuq", "qitʃaqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "qichaq- vi. to stand, to maintain an upright position on one's feet. Syn: makit-. Variant: qikaq-." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Row's 3sg form: q-stem + -tuq (aggiqtuq, uunaqtuq); ch=tʃ
+    auj: ["vdə́d", "vdəd"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root VDD "vdə́d [v.ccc] 'to stop; to stand; to stand up' ... ◃dveddétt-ká 'do not stand up!' — cf. Kb. bdəd 'to stand up'" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; verb cited as imperative stem like the row's əčč / šu; one vowel, so no stress mark
+    mic: ["gaqamit", "ɡaxamit"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry gaqamit "gaqamit — Translation: He/she is standing; verb animate intransitive; Meanings: stand; Pronunciation Guide: ga·hga·mit" https://www.mikmaqonline.org/entries/g/gaqamit/gaqamit.html; IPA: pronunciation guide ga·hga·mit; q → x as in the row (gaqtugwaw → ɡaxtuɡwaw); animate 3sg like the row's verbs (nepat, epit)
+    tsu: ["yacʼʉ", "jatsʔɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "yacʼʉ — 站著 (standing, to stand)" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou orthography as the row reads it: y = j, c = ts, ʼ = ʔ, ʉ = ɨ (chumu → tsumu, sʼosʼo → sʔosʔo)
+    dbl: ["janay", "ˈɟanaj"],  // Rosetta Project, Dyirbal Swadesh List (rosettaproject_dbl_swadesh-1) "stand: ɟanay (bracketed alternant [dindal])" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: list gives IPA ɟanay; written j for ɟ as in the row (janggay → ˈɟaŋɡaj); verb root like the row's eat/drink
   }
 };

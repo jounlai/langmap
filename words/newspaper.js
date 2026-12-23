@@ -454,6 +454,9 @@ WORDS.newspaper = {
     inh: "coin",
     pot: "plain",
     yur: "plain",
+    vep: "coin",
+    mic: "plain",
+    tsi: "plain",
   },
   family2: {
     ar: "leaf",
@@ -871,6 +874,9 @@ WORDS.newspaper = {
         inh: "loan",
         pot: "plain",
         yur: "plain",
+        vep: "loan",
+        mic: "plain",
+        tsi: "plain",
       },
       family2: {
         gu: "loan",
@@ -1276,6 +1282,9 @@ WORDS.newspaper = {
         inh: "gazeta",
         pot: "plain",
         yur: "plain",
+        vep: "gazeta",
+        mic: "plain",
+        tsi: "plain",
       },
       family2: {
         ar: "plain",
@@ -1695,5 +1704,8 @@ WORDS.newspaper = {
     inh: ["газет", "ɡazet"],  // Russian Wiktionary (kaikki.org ru-edition extract), Ingush entry газет "газет (сущ.), ингушский — газета" IPA: regular Cyrillic reading, as in the row (е = /e/ in седкъа /sedqʼa/)
     pot: ["mzen'egen", "mzənʔəɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "mzen'egen | newspaper | None (also: pamajmo mzenegen | newspaper | Noun)" https://www.potawatomidictionary.com/; IPA: Identical to the row's book cell mzen'egen /mzənʔəɡən/. One word covers book and newspaper.
     yur: ["ʼahtemar", "ʔahtemaɹ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'newspaper' "'ahtemar write, draw, make basket designs, marking on baskets, paper, writing, drawing, book, newspaper" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Identical to the row's book cell ʼahtemar /ʔahtemaɹ/. One word covers writing, book and newspaper.
+    vep: ["gazet", "ˈɡazet"],  // VepKar (dictorpus.krc.karelia.ru) "gazet — вепсский — существительное — газета (also lugendlehtez — газета)" IPA: regular Veps orthography with initial stress, as in the row
+    mic: ["sulnaljiʼj", "sulnaltʃiːtʃ"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "sulnalji'j :: bulletin / newspaper / periodical / journal — Pronunciation Guide: sul·nal·chiich" https://mikmaqonline.org/entries/s/sulnalji'j/sulnalji'j.html; IPA: dictionary pronunciation guide
+    tsi: ["malsgm saʼwinsk", "malsɡm̩ saʔwinsk"],  // FirstVoices Sm'algyax dictionary: malsgm sa'winsk = newspaper "malsgm sa'winsk | newspaper" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=newspaper&domain=translation&types=word; IPA: row rules ' →ʔ, syllabic m unmarked as in row ba̱xbog̱mgyemk [verifier: The word is confirmed. The draft's claim that the row leaves syllabic m unmarked is wrong: the row writes m̩ (ba̱xbog̱mgyemk /bʌχboɢm̩ɡʲemk, gyemgm aatk /ɡʲemɡm]
   }
 };

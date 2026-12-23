@@ -773,6 +773,11 @@ WORDS.who = {
     aau: "plain",
     mus: "plain",
     osa: "plain",
+    arp: "plain",
+    mic: "plain",
+    srb: "plain",
+    har: "mann",
+    dbl: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1512,5 +1517,10 @@ WORDS.who = {
     aau: ["posokwaw", "posokwaw"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "posokwaw who, which person ... Hne kokwe posokwaw lonkuwrowp so? Who rebuked you?" https://cloud-api.webonary.org/v1/search/entry/abau?text=who; IPA: regular orthography read as written
     mus: ["estimv", "istejmə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "estimv istéyma pronoun 1 who 2 someone 3 (with a negative) anyone, no one" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=who; IPA: stated form istéyma; row rules e→i, final v→ə; Creek letter i = /ej/ per the source transcription
     osa: ["pée", "péː"],  // Osage dictionary (Webonary, slug 'osage') "𐓄𐒷 𐓄𐒷̋ 1 who 2 who? 3 whom 4 to who(m) 5 whose turn?" https://cloud-api.webonary.org/v1/search/entry/osage?text=who; IPA: script double acute = long stressed vowel (water 𐓁𐒻̋ = row níi /níː/); row doubled vowel → ː
+    arp: ["héneeʼeehék", "héneːʔeːhék"],  // Arapaho Lexical Dictionary (Cowell et al., CU Boulder), verbs.colorado.edu/arapaho: henee'eehek (vai.pseudo.interr) 'who?.3S', underlying hénee'eehék, sense 'who?' "henee'eehek (vai.pseudo.interr) "who?.3S" underlying form: hénee'eehék ... (1) "who?"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography: ' = ʔ, doubled vowel = length [verifier: The entry is confirmed. The draft surface used an ASCII apostrophe, but this row writes the glottal stop as ʼ (U+02BC), as in beʼ and nówoʼ, so the surface is c]
+    mic: ["wen", "wen"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Part of Speech: pronoun Meanings: who ... Text: Wen gisipisgwa't? Translation: Who just came in? ... Pronunciation Guide: wen" https://mikmaqonline.org/entries/w/wen/wen.html; IPA: dictionary pronunciation guide wen
+    srb: ["bote", "bote"],  // Rosetta Project Sora Swadesh List "who: b\o:te" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription, length dropped (row bʔo:b → bʼob; \ ignored as in row → minyam)
+    har: ["män", "mən"],  // Rosetta Project Harari Swadesh List "who: mɛn" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription, ɛ = ä /ə
+    dbl: ["wanya", "ˈwaɲa"],  // Rosetta Project Dyirbal Swadesh List (archive.org rosettaproject_dbl_swadesh-1) "who: waɲa" https://archive.org/download/rosettaproject_dbl_swadesh-1/dbl.txt; IPA: source IPA; row practical spelling ny = ɲ, initial stress
   }
 };

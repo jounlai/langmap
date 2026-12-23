@@ -630,6 +630,9 @@ WORDS.dig = {
     szy: "plain",
     bm: "plain",
     chr: "plain",
+    yap: "plain",
+    tsi: "plain",
+    kwk: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1228,5 +1231,8 @@ WORDS.dig = {
     szy: ["mikutkut", "mikutkut"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "mikutkut = 挖地 (also kutkut 挖掘, kutkuten 去挖)" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography. The actor-focus mi- form matches the row's minanum 'drink'
     bm: ["sen", "sẽ"],  // An ka taa dictionary (Donaldson) 'sěn 2 vt. dig; creuser'; Bamadaba 'sèn … creuser: à bɛ́ kɔ̀lɔn sèn' "sěn 2 vt. dig; creuser. Jula: sògi." https://dictionary.ankataa.com/search.php?input=dig&search=english; IPA: Bambara orthography: V+n = nasal vowel (the row's dun /dũ/); tones dropped as in the row [verifier: Word confirmed, but both sources spell it with e, not ɛ. Surface and IPA corrected to sen / sẽ (final n marks a nasal vowel, like the row's dun /dũ/).]
     chr: ["ᎠᏍᎪᏍᎦ", "askoːska"],  // Cherokee-English Dictionary online (cherokeedictionary.net, from Feeling 1975) "ᎠᏍᎪᏍᎦ asgosga a¹sgo²³sga — he's digging it; ᎠᎹᏢᏗ ᎦᏍᎪᏍᎦ. I am digging a water well." https://www.cherokeedictionary.net/; IPA: Tone-marked transcription: two tone digits (²³) = long vowel; g written k as in the row's ᎠᏗᏔᏍᎦ /aːtiːtʰaska/; tones dropped as in the row; 3sg present like the row's eat
+    yap: ["keer", "keːr"],  // Jensen, Yapese-English Dictionary (Univ. of Hawaii Press 1977), English-Yapese word list p.104 (scan hosted at tekinged.com) "dig — to dig: keer, kerkeer." https://tekinged.com/books/yapese_dict/images/page-120.png; IPA: Jensen orthography: double vowel = long (the row writes teel /teːl/). Bare verb, like the row's kay 'eat' and mool 'sleep'.
+    tsi: ["wa̱ʼa̱x", "wʌʔʌχ"],  // FirstVoices Sm'algya̱x dictionary (from Dunn, Practical Dictionary of the Coast Tsimshian Language, entry 2015) "wa̱'a̱x — dig; excavate, bury — Intransitive Verb — Dunn, Practical Dictionary entry: 2015." https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/d8761a16-b82f-4be1-8327-166efc99c14d; IPA: Dunn orthography as the row uses it: a̱ = ʌ (la̱k /lʌk/), ' = ʔ, x = χ (tsʼa̱x /tsʼʌχ/).
+    kwk: ["ʼlapa", "ʔlapa"],  // FirstVoices Kwak̓wala dictionary, entry 'lapa (source: Esther Alfred) "'lapa — dig with a shovel, to (cf. 'lapa ḵa̱'e da ma̱ḵ̕wa̱t̕si 'digging for onions')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/73a42eb7-858e-493f-a444-f794c085d80a; IPA: Row rules: initial ʼ + resonant = ʔ + resonant (ʼna̱m /ʔnəm/, ʼyugwa /ʔjuɡʷa/).
   }
 };

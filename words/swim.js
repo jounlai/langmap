@@ -590,6 +590,9 @@ WORDS.swim = {
     bm: "plain",
     pqm: "plain",
     osa: "plain",
+    ie: "plain",
+    wym: "swimman",
+    pkp: "kau",
   },
   family2: {
     wuu_jh: "you",
@@ -1145,5 +1148,8 @@ WORDS.swim = {
     bm: ["nɔn", "nɔn"],  // Bamadaba / Dictionnaire bambara-français-anglais (Webonary 'bambara') "nɔn 1 vi nager swim schwimmen — A bɛ nɔn i ko jɛgɛ. He swims like a fish." https://www.webonary.org/bambara/; IPA: row orthography = IPA (cf. min /min)
     pqm: ["tkahsomu", "tkahsomu"],  // Peskotomuhkati-Wolastoqey Language Portal "tkahsomu — s/he swims (as recreation; to cool off); 'Let's go swim in the brook.'" https://pmportal.org/dictionary/t/tkahsomu; IPA: row orthography = IPA; 3sg form like row drink lossomu
     osa: ["nímą", "nímã"],  // Osage Dictionary (Webonary 'osage') "𐓁𐒻𐓀𐒰͘ / 𐓁𐒻́𐓀𐒰͘ intransitive verb swim" https://www.webonary.org/osage/; IPA: script transliteration (͘ nasal)
+    ie: ["svimmar", "sviˈmar"],  // Interlingue Wiktionary, Apéndice:anglés-interlingue s "SWIM -- v. svimmar, flottar. ... SWIMMING BATH: piscine, svimm-bassine" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: row convention: -ar infinitives stressed on last syllable (trincar /trinˈkar/), double consonants single (cavalle /kaˈvale/)
+    wym: ["śwyma", "ˈʃvɪma"],  // pl.wiktionary, śwyma (język wilamowski), ref. Gara 2003; variant śwymma (Latosiński 1909 p. 301) "śwyma (język wilamowski) ... czasownik (1.1) pływać [Gara2003]; etym. śwn. swimmen" https://pl.wiktionary.org/wiki/śwyma; IPA: row convention: ś = ʃ, w = v, y = ɪ, initial stress (świöc /ʃviøts/, wysa /ˈvɪsa/)
+    pkp: ["kakau", "kakau"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (PN.KA-KAU.1) "PN.KA-KAU.1 | Kakau | Swim | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography; row writes IPA = spelling for such words (kati /kati/)
   }
 };

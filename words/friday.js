@@ -794,6 +794,11 @@ WORDS.friday = {
     ik: "count",
     aau: "goddess",
     mus: "goddess",
+    dak: "count",
+    cay: "count",
+    ar_ye: "assembly",
+    ayl: "assembly",
+    ruq: "venus",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1527,5 +1532,10 @@ WORDS.friday = {
     ik: ["tallimmiġñiq", "talːimːiʁɲiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "tallimmiġñiq n. Friday. ... Friday n. tallimmiġñiq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row rules: doubled consonant = long (tallimat /talːimat/), ġ→ʁ (amiġaq /amiʁaq/), ñ→ɲ
     aau: ["fraiday", "fɾaidaj"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "fraiday n Friday" https://cloud-api.webonary.org/v1/search/entry/abau?text=Friday; IPA: row rules r→ɾ, final y→j (cf. row nonkay /nonkaj/)
     mus: ["Flite", "flajti"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "Flite fláy-ti noun Friday" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=Friday; IPA: stated form fláy-ti, written without stress like most row cells
+    dak: ["Aŋpetuizaptaŋ", "ãpetuizaptã"],  // Williamson, An English-Dakota Dictionary (1902), archive.org anenglishdakota00willgoog "Friday, n. Anpetu Izaptaŋ." https://archive.org/details/anenglishdakota00willgoog; IPA: Row orthography: aŋpetu as in row monday /ãpetu.../, zaptaŋ as row five záptaŋ /záptã/
+    cay: ["Hwíhs Hadǫʼt", "hwíhs hadõʔt"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, days of the week "Hwíhs Hadǫˀt 'Friday' (hwíhs 'five')" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row five hwíhs /hwíhs/; ǫ = õ, ˀ = ʔ
+    ar_ye: ["الجمعة", "alˈdʒumʕa"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, vocabulary of days "'al-jum9a Friday ... 'al-yawm al-jum9a. 'Today is Friday.'" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription (9 = ʕ); written with the article like row monday الاثنين /alʔiθˈnajn/
+    ayl: ["جمعة", "ˈʒumʕa"],  // Dickinson, Spoken Libyan Arabic (2004), Selection 8 'The Markets' "suug ijjumʕa w-suug ittlaat w-suug laahadd ... 'the Friday Market, the Tuesday Market and the Sunday Market'" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription; bare form without article like row tuesday تلات /tlaːt/; ج = ʒ as row camel ʒmal
+    ruq: ["viniri", "ˈviniri"],  // Capidan, Dicționar meglenoromân (archive.org scan, OCR) "Viniri f. Vineri. — Din lat. Veneris (dies), (arom. viniri)." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Regular row orthography; initial stress as in Latin Véneris and Romanian vineri; lowercase like row monday luni
   },
 };

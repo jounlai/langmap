@@ -737,6 +737,9 @@ WORDS.root = {
     ale: "plain",
     ckt: "plain",
     itl: "plain",
+    ter: "plain",
+    auj: "plain",
+    hai: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1444,5 +1447,8 @@ WORDS.root = {
     ale: ["halgix̂", "halɡeχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 111_root "ale 111_root: halgi-x́ [h a l g e χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. Written in the row's x̂ orthography with the hyphen dropped, as in its ash utxix̂ /utxeχ/
     ckt: ["кэнмыԓгын", "kenməɬɣən"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Chukchi 111_root "ckt 111_root: кэнмылгын [k e n m ə ɬ ɣ ə n]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; л → ԓ as in the row
     itl: ["пӈылпӈыл", "pŋilpŋil"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Itelmen 111_root "itl 111_root: пӈылпӈыл [p ŋ i l p ŋ i l]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA (as the row's leaf пәллапәл)
+    ter: ["poeheve", "poehewe"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "poeheve n. raiz. Pu'iti poeheve ra xuve tikoti. “A raiz dessa arvore e grande”, (→ ana)" https://archive.org/details/terenadicionario; IPA: Row orthography: v = w (as in vôʼu → ˈwoːʔu). Stress is unmarked in the source
+    auj: ["twəržìt", "twərˈʒit"],  // van Putten, A Grammar of Awjila Berber (2014), glossary WRZ "twəržìt [f.] pl. twəržìn ‘root of a plant’ ... P: radice di pianta" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription with its stress (grave accent), in the row's style (ž = ʒ)
+    hai: ["ḵʼúl", "qʼúl"],  // Lachler, Dictionary of Alaskan Haida (2010) "k̲'úl nn. roots. DEF: k̲'uláay. ·K̲'úl k'ujuwáay k̲'íigaagang. The stump is old." https://archive.org/details/haidadictionary; IPA: Row conventions: ḵʼ = qʼ. The English index also gives skusáangw 'root (non-tuberous)'
   }
 };

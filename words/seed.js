@@ -641,6 +641,8 @@ WORDS.seed = {
     pqm: "plain",
     mus: "plain",
     osa: "plain",
+    mic: "plain",
+    tsu: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1249,5 +1251,7 @@ WORDS.seed = {
     pqm: ["skonimin", "skonimin"],  // Peskotomuhkati-Wolastoqey Language Portal "skonimin — seed, grain; (corn) kernel; 'I will have to buy seeds so I can plant a garden.'" https://pmportal.org/dictionary/s/skonimin; IPA: row orthography = IPA
     mus: ["nērkv", "níːɬkə"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "nērkv ní:ɬka noun seed" https://www.webonary.org/muscogee/; IPA: source phonemic ní:ɬka; row v→ə
     osa: ["súu", "súː"],  // Osage Dictionary (Webonary 'osage') "𐓆𐓎 / 𐓆𐓎̋ noun seed, pit, kernel" https://www.webonary.org/osage/; IPA: script ̋ = long accented vowel (cf. 𐓅𐒷̋𐓊𐒷 = row fire hpéece)
+    mic: ["sgilmin", "əskilmin"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry sgilmin "sgilmin — Translation: Seed; noun inanimate; 'Sgilminn msigue'l gisnigwetal ms't tami' = The grass seeds can grow anywhere; Pronunciation Guide: ês·gil·min" https://www.mikmaqonline.org/entries/s/sgilmin/sgilmin.html; IPA: dictionary pronunciation guide ês·gil·min (epenthetic ə as in the row's mgumi → əmkumi)
+    tsu: ["tutu", "tutu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "tutu — 種子 (seed); derived tutuno 種子的, tutno 是……的種子 (a second homonymous entry tutu = 眼球 'eyeball')" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography, every letter one phoneme
   }
 };

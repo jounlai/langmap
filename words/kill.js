@@ -727,6 +727,8 @@ WORDS.kill = {
     djr: "plain",
     wbp: "plain",
     piu: "plain",
+    har: "plain",
+    deg: "plain",
   },
   family2: {
     enm: "kill",
@@ -1433,5 +1435,7 @@ WORDS.kill = {
     djr: ["buma", "buma"],  // Yolŋu Matha Dictionary, Charles Darwin University, entry id 905 "buma | hit (hard), beat kill gather, pick, collect (wild foods, honey, shellfish)" https://yolngudictionary.cdu.edu.au/; IPA: orthography = IPA; two-syllable verb, so no final-vowel drop
     wbp: ["pinyi", "piɲi"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "pinyi vs3t. ... strike, hit, affect, attack, knock, kill, hunt, bite, sting ..." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: row convention ny=ɲ; non-past form like row's nyanyi 'see'
     piu: ["iluntananyi", "iluntanaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "iluntananyi 1 tv. kill; cause death. Variant: yiluntananyi. Iluntara itarrinu purikutu kaḻaya. After killing it (by shooting) he dragged the emu to the shade." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat=ngalkuni; ny=ɲ
+    har: ["gädälä", "ɡədələ"],  // Rosetta Project Harari Swadesh List "kill: gɛ\dɛlɛ" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription, ɛ = ä /ə
+    deg: ["gbiye", "ɡbije"],  // Rosetta Project Degema Swadesh List "kill: gbijé" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped
   }
 };

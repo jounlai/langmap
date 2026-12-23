@@ -779,6 +779,10 @@ WORDS.saturday = {
     urh: "plain",
     mrw: "sabbath",
     aau: "saturn",
+    dak: "wash",
+    cay: "wash",
+    ar_ye: "sabbath",
+    ayl: "sabbath",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1500,5 +1504,9 @@ WORDS.saturday = {
     urh: ["ẹdidjanarotete", "ɛdidʒanaɾotete"],  // Ukere, Urhobo–English Dictionary, ed. Blench 2005: 'edidjanarotete n. Saturday' "ẹdidjanarotete 1 n Saturday" https://www.webonary.org/urhobo/; IPA: row orthography rule (ẹ = ɛ, dj = dʒ, r = ɾ) [verifier: Confirmed in Ukere ('edidjana' week, 'edidjanarode' Sunday). The text copy drops underdots, but the row's Monday and Friday cells from the same dictionary PDF s]
     mrw: ["Sabtoʼ", "sabtoʔ"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450): headword SABTOQ (q = glottal stop) glossed 'Saturday' "Sabto' n Saturday" https://www.webonary.org/maranao/; IPA: row orthography rule (' = ʔ, written ʼ in the row as lopaʼ /lopaʔ/) [verifier: Confirmed in the 1967 edition (OCR SABTOQ, aligned to the gloss SATURDAY). The capitalised spelling and ʼ = ʔ follow the row's Diyamaʼat cell.]
     aau: ["sarere", "saɾeɾe"],  // Abau dictionary (Lock / SIL PNG), Webonary "sarere — Saturday" https://www.webonary.org/abau/; IPA: row convention r→ɾ
+    dak: ["Owaŋkayužažapi", "owãkajuʒaʒapi"],  // Williamson, An English-Dakota Dictionary (1902); Riggs, A Dakota-English Dictionary (1890) s.v. yu-ža'-ža 'to wash, as clothes' "Saturday, n. pr. Owaŋkayužažapi. ('floor-washing day')" https://archive.org/details/anenglishdakota00willgoog; IPA: Regular row orthography (ž=ʒ, y=j, aŋ=ã); unaccented like the row's other weekday names
+    cay: ["Nakdóhaehs", "nakdóhaehs"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, days of the week "Nakdóhaehs 'Saturday' ⌊nakd-ohae-hs⌋ bed-wash-hab" https://archive.org/details/oapen-20.500.12657-90226; IPA: Plain orthographic reading as row
+    ar_ye: ["السبت", "asˈsabt"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, vocabulary of days "'as-sabt Saturday" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription with assimilated article, as row wednesday الربوع /arraˈbuːʕ/
+    ayl: ["سبت", "sabt"],  // Dickinson, Spoken Libyan Arabic (2004), Selection 8 'The Markets' "... wallaa suug issabt '... or the Saturday Market'" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription; bare form like row tuesday تلات
   },
 };

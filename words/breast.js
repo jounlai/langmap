@@ -670,6 +670,11 @@ WORDS.breast = {
     wmt: "plain",
     piu: "plain",
     ik: "plain",
+    arp: "plain",
+    mic: "plain",
+    srb: "plain",
+    har: "plain",
+    tsu: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1314,5 +1319,10 @@ WORDS.breast = {
     wmt: ["ngamarna", "ˈŋamaɳa"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "ngamarna Variant: ngapurlu (E); nyumu (E). nom. breast; breast milk; milk." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: same word and IPA as row's milk=ngamarna /ˈŋamaɳa/
     piu: ["yama", "jama"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yama n. breast; breast milk. Used of human and animal breast milk. (Variant ama)" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention y=j
     ik: ["miluk", "miluk"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "miluk n. 1) nipple of a breast; whole breast. Syn: mulu; qipmiuraq. 2) milk (from breast or udder)." https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
+    arp: ["bé3en", "béθen"],  // Arapaho Lexical Dictionary (CU Boulder) "be3en (ni.oblposs) "female breast (one's)" underlying form: bé3en ... (1) "(one's) female breast"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row rule 3 = θ (be3énec /beθénetʃ)
+    mic: ["ugmlagejml", "ukməlaɡedʒəməl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: His/her mammary Part of Speech: noun animate Meanings: mammary breast ... The baby just bit his/her mother's breast. Pronunciation Guide: uk·mê·la·ge·jê·mêl" https://mikmaqonline.org/entries/u/ugmlagejml/ugmlagejml.html; IPA: guide uk·mê·la·ge·jê·mêl; j = dʒ as row lmuʼj /lmuːdʒ
+    srb: ["meme", "meme"],  // Rosetta Project Sora Swadesh List (archive.org rosettaproject_srb_swadesh-1); Ramamurti 1931 'breast me-'me' "breast: mem\e:" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription; row drops length (as bʔo:b → bʼob)
+    har: ["ṭuʔt", "tʼuʔt"],  // Rosetta Project Harari Swadesh List (archive.org rosettaproject_har_swadesh-1) "breast: t\ʊʔt" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: same list and conversion as row black ṭäy from t\ɛy (t\ = tʼ)
+    tsu: ["nunʼu", "nunʔu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語; also Rosetta Tsou list 'breast: nunʔu' "nunʼu | 乳房" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ʼ = ʔ (tʼango /tʔaŋo)
   }
 };

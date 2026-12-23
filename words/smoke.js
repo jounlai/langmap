@@ -756,6 +756,9 @@ WORDS.smoke = {
     aau: "plain",
     dsh: "plain",
     crx: "plain",
+    auj: "plain",
+    mic: "plain",
+    cro: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1479,5 +1482,8 @@ WORDS.smoke = {
     aau: ["yakuw", "jakuw"],  // SIL PNG Abau dictionary (Webonary, abau) "yakuw [n] smoke" https://www.webonary.org/abau/; IPA: row rule y→j
     dsh: ["eer", "eːr"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "éér [N] smoke" https://www.webonary.org/daasanach/; IPA: doubled vowel = ː; tone unmarked
     crx: ["lhut", "ɬut"],  // Poser, Nak'albun Carrier Dictionary, entry 002530 "lhut N smoke (IPA [ɬʌt])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002530.html; IPA: row lh = ɬ, u = u
+    auj: ["avú", "aˈvu"],  // Marijn van Putten, A Grammar of Awjila Berber (2013), glossary and §2 accent "avú [m.] 'smoke' ... Berber, cf. Ghd. ofu 'smoke'; Kb. abbu 'smoke'; 'Other nouns with phonological accent on the final syllable are təžə́r 'moon' ... avú 'smoke'"; IPA: Lexical final accent, written with an acute as in the row's təžə́r and tisí. Stress on the final syllable.
+    mic: ["mtluʼtew", "əmdəluːdew"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mtlu'tew "mtlu'tew — Translation: Smoke; noun inanimate ... Maqtawe'g mtlu'tew wettuoq'mig ala mulin. 'Black smoke is coming out of that mill.' Pronunciation Guide: êm·dê·luu·dew"; IPA: From the pronunciation guide êm·dê·luu·dew: ê = ə, uu = uː, t voiced between vowels as in the row.
+    cro: ["púaee", "púaeː"],  // Comparative Siouan Dictionary, Crow, set 'fog (2) > smoke' (Graczyk; Gordon & Graczyk) "fog (2) > smoke — Crow púaee 'smoke, steam' (RG; GG: 54; RGG: 49)"; IPA: Row orthography: a doubled vowel is long (bilée /biléː/), accent kept.
   }
 };

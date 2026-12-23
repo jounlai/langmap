@@ -680,6 +680,8 @@ WORDS.fly = {
     pot: "plain",
     smj: "plain",
     yur: "plain",
+    ter: "plain",
+    hai: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1328,5 +1330,7 @@ WORDS.fly = {
     pot: ["bmesé", "bməse"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "bmesé | fly he/she does | VAI" https://www.potawatomidictionary.com/; IPA: Regular row orthography. Verbs in this row are 3sg VAI forms (wisne 'eat', mnekwé 'drink'). bmashi 'fly he/she does' is listed too.
     smj: ["girddet", "ˈkirdːɛt"],  // Norwegian–Lule Sámi dictionary (Giellatekno), giellalt dict-nob-smj, V_nobsmj.xml "<l pos="V" src="fad">fly</l> → <t pos="V">girddet</t>" https://github.com/giellalt/dict-nob-smj/blob/main/src/V_nobsmj.xml; IPA: The row's orthography conventions (g→k as in girjje /ˈkirjːe/; double consonant = long, as in vaddet /ˈvadːɛt/)
     yur: ["lolekʼ", "lɔlekʼ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'fly' "lolek' I fly (also laayolek' I fly, I fly along; letkolek' I fly)" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Row convention: verbs in 1sg -ekʼ (nepekʼ 'eat', ʼahspekʼ 'drink'); o→ɔ as in lɔʔɔpʼ
+    ter: ["oponeti", "oponeti"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "oponeti v. voar. Opone ne mbeyo xe'exa ko'eru. “O meu filhote de papagaio voou”." https://archive.org/details/terenadicionario; IPA: The -oti verb form, matching the row's eat níkoti and drink énovoti. Stress is not marked in the source, so none is given
+    hai: ["xid", "xid"],  // Lachler, Dictionary of Alaskan Haida (2010) "xid vb. to fly, fly away (sg). SP: xíid|ang ... ·Hahlgwíi ts'áak'aay xíidang. The eagle is flying this way." https://archive.org/details/haidadictionary; IPA: Bare stem, like the row's eat/drink; plain x = x (x̱ = χ in the row)
   }
 };

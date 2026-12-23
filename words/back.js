@@ -697,6 +697,10 @@ WORDS.back = {
     dsh: "plain",
     osa: "plain",
     crx: "plain",
+    arp: "plain",
+    chy: "plain",
+    auj: "plain",
+    hai: "plain",
   },
   family2: {
     it_dan: "skina",
@@ -1367,5 +1371,9 @@ WORDS.back = {
     dsh: ["kerich", "keritʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "kerich [N] back; spine | ex: /kerich hé ʼbíl gaa ijo./ = The back is in the house." https://www.webonary.org/daasanach/; IPA: row rule ch=tʃ (icho /itʃo/)
     osa: ["ną́hka", "nã́hka"],  // Osage dictionary (Webonary, osage) "𐓁𐒰͘𐒼𐒰 (pron. 𐓁𐒰́͘𐒽𐒰) [noun] back (of a human or animal's body); back" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (EHKA = hk), as in the row's mihkákʼe
     crx: ["ʼutʼa", "ʔutʼa"],  // Poser, Nak'albun Carrier Dictionary (online), entry 003697 "-t'a N back (of body) ... Areal ind 'ut'a ... St'a hoonts̲'ut. Scratch my back." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/003697.html; IPA: indefinite-possessor form, as the row cites body parts (ʼuke /ʔuke/); ' = ʔ word-initially and ʼ for ejectives
+    arp: ["wokooo", "wokooː"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry BACK "BACK (upper rear part of the human body (someone's) back: wokooo, pl. wokoowo; my back: nokooo" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography; for the triple vowel the row's own bóoo → bóoː / híií pattern is followed as long + short [verifier: BACK entry confirmed ('back: wokooo, pl. wokoowo'). IPA changed so the triple vowel follows the row's own pattern, which writes it short + long: bóoo → bóoː, bo]
+    chy: ["maʼpaʼo", "maʔpaʔo"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org lexicon, letter M "ma'pa'o ni. Gram: poss back (of body). See: -'pa'o ; he'pa'o . Category: body ." https://cheyennelanguage.org/dictionary/lexicon.php?letter=06; IPA: Row orthography: ' = ʔ. The ma- indefinite-possessor form, like the row's hand maʼahtse
+    auj: ["zərr", "zərː"],  // van Putten, A Grammar of Awjila Berber (2014), glossary ZR1 "zərr, zzər [m.] pl. zə̀rrən ‘back’ ... P: dorso M: dos ghezzer" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; final geminate written ː as in the row's əčč → ətʃː
+    hai: ["sgwáay", "sɡʷɑ́ːj"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute, 2010) "sgwáay n-ip. one's back. RFX: sgwáang. ·Sgwáayang hal k'índaang. She's warming her back by the fire." https://archive.org/details/haidadictionary; IPA: Row conventions: stressed áa = ɑ́ː and gw = ɡʷ (row gwáay island → ɡʷɑ́ːj)
   }
 };

@@ -718,6 +718,8 @@ WORDS.know = {
     pqm: "plain",
     mus: "plain",
     osa: "plain",
+    pkp: "qiloa",
+    rap: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1413,5 +1415,7 @@ WORDS.know = {
     pqm: ["kcicihtu", "ktʃitʃihtu"],  // Peskotomuhkati-Wolastoqey Language Portal "kcicihtu — s/he knows; 'We will know once it happens.'" https://pmportal.org/search?query=know; IPA: row rule c→tʃ (cf. cipenuk /tʃipenuk)
     mus: ["kerretv", "kiɬːitə́"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "kerretv kiɬɬ-itá verb to know (something, someone), know about ... understand" https://www.webonary.org/muscogee/; IPA: source phonemic; row -etv infinitive like eat hompetv /hompitə
     osa: ["ípahǫ", "ípahõ"],  // Osage Dictionary (Webonary 'osage') "𐒻𐓄𐒰𐒹𐓂͘ / 𐒻́𐓄𐒰𐒹𐓂͘ transitive verb know (e.g., a fact, the answer to a question)" https://www.webonary.org/osage/; IPA: script transliteration; ͘ = nasal (row ǫ /õ)
+    pkp: ["iloa", "iloa"],  // POLLEX-Online, Pukapuka entries from Salisbury (Sby) (MP.QILO-A) "MP.QILO-A | Iloa | Know, understand | (Sby)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography, as row (loa /loa/)
+    rap: ["ʻite", "ʔite"],  // POLLEX-Online, Easter Island entries from Weber (Wbr) (AN.KITE.A) "AN.KITE.A | ʔIte | Know Borrowed | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ (matuʻa /matuʔa/)
   }
 };

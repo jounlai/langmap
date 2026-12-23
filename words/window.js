@@ -883,6 +883,7 @@ WORDS.window = {
     dsh: "eye",
     osa: "plain",
     crx: "plain",
+    kwk: "plain",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1719,5 +1720,6 @@ WORDS.window = {
     dsh: ["ɓil il", "ɓil il"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "ʼbíl íl [N-CPX] house window ; father's household; lineage" https://www.webonary.org/daasanach/; IPA: literally 'house eye'; both parts spelled as the row's house ɓil and eye il
     osa: ["okáhąpa", "okáhãpa"],  // Osage dictionary (Webonary, osage) "𐓂𐒼𐒰𐒹𐒰͘𐓄𐒰 [noun] window; pane of glass; window glass | ex: close the window" https://www.webonary.org/osage/; IPA: pronunciation field transliterated
     crx: ["dadintʼaz̲", "dadintʼaz"],  // Poser, Nak'albun Carrier Dictionary, entry 001133 "dadint'az̲ N window ... Dadint'az̲ whuts'un nenilh'en. She is looking at us from the window." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/001133.html; IPA: dictionary IPA [dadintʼaz̪]
+    kwk: ["wa̱nda", "wənda"],  // FirstVoices Kwak'wala dictionary "wa̱nda | window" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=window&domain=translation&types=word; IPA: U'mista orthography: a̱→ə
   },
 };

@@ -832,6 +832,9 @@ WORDS.sunday = {
     aau: "sun",
     osa: "holy",
     crx: "lord",
+    koy: "plain",
+    mic: "plain",
+    dak: "holy",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1604,5 +1607,8 @@ WORDS.sunday = {
     aau: ["sande", "sande"],  // SIL PNG Abau dictionary (Webonary, abau) "sande [n] Sunday" https://www.webonary.org/abau/; IPA: regular orthography
     osa: ["hą́ąpa wahkǫtáki", "hã́ːpa wahkõtáki"],  // Osage dictionary (Webonary, osage) "𐒹𐒰͘𐓄𐒰 𐓏𐒰𐒼𐓂͘𐓈𐒰𐒼𐒻 [noun] week; Sunday" https://www.webonary.org/osage/; IPA: pronunciation field transliterated; long nasal vowel written as the row writes mį́į. The same phrase also means 'week' (homonym)
     crx: ["dimosdzin", "dimosdzin"],  // Poser, Nak'albun Carrier Dictionary, entry 001105 "Dimosdzin N Sunday. Etymology: Loan from French dimanche plus Carrier dzin. Dimosdzin te 'et ts̲'iyane nalyih. Sunday when then everyone he rests" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/001105.html; IPA: dictionary IPA [dimosdzin] [verifier: Entry 001105 confirms Dimosdzin N Sunday [dimosdzin]. The surface is lowercased to match the row's monday cell (jimosdzen hukwʼelhʼaz).]
+    koy: ["Dzaanhyeet", "tsaːnhjiːt"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "Sunday Dzaanhyeet — It is Sunday. Dzaanhyee hoolaanh."; IPA: Same spelling and IPA as the first word of the row's monday cell, Dzaanhyeet hukkʼodona /tsaːnhjiːt hukʼodona/.
+    mic: ["aqantieʼumg", "axəndieːumk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry aqantie'umg "aqantie'umg — Translation: Sunday; noun inanimate ... Aqantie'umg na atlasmu'ltimgewei na'gweg. 'Sunday is a day of rest.' Pronunciation Guide: a·hgênn·di·ee·umk"; IPA: From the pronunciation guide a·hgênn·di·ee·umk, read as the row reads these guides: hg = x (paqaʼlatl → baxaːladəl), ê = ə, ee = eː.
+    dak: ["Aŋpetuwakaŋ", "ãpetuwakã"],  // J. P. Williamson, An English-Dakota Dictionary (1902), archive.org djvu text "Sunday, n. Aŋpetuwakaŋ. Sunday-school, n. Aŋpetuwakaŋ ..."; IPA: Spelt and transcribed like the row's monday cell Aŋpetutokaheya /ãpetutokaheja/ (same source style, no accents): aŋ = ã.
   },
 };

@@ -691,6 +691,11 @@ WORDS.lake = {
     iba: "danaw",
     tvl: "plain",
     tiw: "plain",
+    tsu: "plain",
+    ruq: "ezeran",
+  },
+  family2: {
+    ruq: "lacus",
   },
   routes: {
     lacus: {"color":"#be185d","emoji":"🏛️","en":"Latin lacus (lago, lac, llac)","ja":"ラテン語 lacus (lago, lac, llac)","ko":"라틴어 lacus (lago, lac, llac)","zh":"拉丁语 lacus (lago, lac, llac)","yue":"拉丁語 lacus (lago, lac, llac)","vi":"tiếng Latinh lacus (lago, lac, llac)","th":"ภาษาละติน lacus (lago, lac, llac)","id":"bahasa Latin lacus (lago, lac, llac)","hi":"लातिन lacus (lago, lac, llac)","de":"lateinisch lacus (lago, lac, llac)","fr":"le latin lacus (lago, lac, llac)","it":"il latino lacus (lago, lac, llac)","es":"el latín lacus (lago, lac, llac)","pt":"o latim lacus (lago, lac, llac)","ru":"латинское lacus (lago, lac, llac)","uk":"латинське lacus (lago, lac, llac)","ar":"اللاتينية lacus (lago، lac، llac)","he":"הלטינית lacus (lago, lac, llac)","sw":"Kilatini lacus (lago, lac, llac)"},
@@ -1348,5 +1353,7 @@ WORDS.lake = {
     iba: ["danau", "danau"],  // Richards, An Iban-English Dictionary (1981) "danau. 1. (M.) Lake, natural pond, shallow pool ... D. Kapuas, D. Selimbau, the Kapuas Lakes." https://archive.org/details/AnIbanEnglishDictionaryByAnthonyRichards; IPA: Iban orthography as in the row
     tvl: ["vaituloto", "vaituloto"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "lake — vaituloto" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
     tiw: ["yirringarni", "jiɾiŋaɾni"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "yirringarni masculine noun. waterhole, lake, lagoon, fresh still water left when running stream dries up, swamp, puddle. Syn: kilinjini" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention y=j, rr=ɾ, ng=ŋ, rn=ɾn
+    tsu: ["topngu", "topŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "topngu — 湖泊" https://e-dictionary.ilrdf.org.tw/; IPA: ILRDF Tsou orthography as used in the row (ng = ŋ, cf. fnguu /fŋuu/)
+    ruq: ["iezer / lac", "ˈjezer / lak"],  // Th. Capidan, Dicționar meglenoromân "Iézer m. Lac. — Din bg. ezero. / Lac n. Lac. — Din lat. lacus, -um, (arom. lac)." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Iézer); regular orthography as in row
   }
 };

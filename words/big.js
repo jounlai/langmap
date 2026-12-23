@@ -802,6 +802,9 @@ WORDS.big = {
     aau: "plain",
     kos: "plain",
     pqm: "plain",
+    yap: "plain",
+    tsi: "plain",
+    kwk: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1581,5 +1584,8 @@ WORDS.big = {
     aau: ["aiopey / apway", "aiopej / apwaj"],  // Abau dictionary (Lock / SIL PNG), Webonary "aiopey ADJ big — a aiopey hay 'a very big house'; apway 1 ADJ big — now apway 'big tree'" https://www.webonary.org/abau/; IPA: row conventions ey→ej, ay→aj
     kos: ["yohk", "jɔk"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "yohk ADJ. big, large. (lac, ack, elihk)" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide: oh [ɔ]; row fohk /fɔk/
     pqm: ["kinkihqon", "kinkihkʷon"],  // Passamaquoddy-Maliseet Language Portal dictionary (pmportal.org) "kinkihqon — big, bulky — it is big, is bulky" https://pmportal.org/dictionary/search/advanced?definition=it%20is%20big; IPA: row convention q→kʷ (tkiqon /tkikʷon/, same II-verb type as heavy)
+    yap: ["gaaʼ", "ɡaːʔ"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.87 (tekinged.com scan) "big — big, large: gaaq, gaqgaaq. huge, big, large: gang'." https://tekinged.com/books/yapese_dict/images/page-103.png; IPA: Jensen q = glottal stop, which the row writes ʼ word-finally (dirraʼ /dirːaʔ/, rachaʼ /ratʃaʔ/). aa = aː. Verifier note: the row's thumb cell spells this word gaʼ /ɡaʔ/ ('bugul ni gaʼ u paʼ'), so the vowel length may need to be harmonised.
+    tsi: ["ʼwiileeks", "ʔwiːleːks"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entries 2080, 2081) "'wiileeks — big; large; great; older. Note that likleeks is the plural of 'wiileeks — Intransitive Verb" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/6969922e-633b-43da-95ad-7229e20a9100; IPA: Row rules: ʼw = ʔw, ii = iː, ee = eː.
+    kwk: ["ʼwalas", "ʔwalas"],  // FirstVoices Kwak̓wala dictionary, entry 'walas (source: Lorraine Hunt) "'walas — big, large (cf. 'walastsayukw 'big person', 'walasa̱x̱sa 'big blanket')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/3b3b2753-037b-42e1-b1f8-bcc720b3753b; IPA: Row rules: ʼw = ʔw (ʼwap /ʔwap/).
   }
 };

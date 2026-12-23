@@ -588,6 +588,7 @@ WORDS.lie = {
     kdt: "plain",
     osa: "plain",
     crx: "plain",
+    tsu: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1145,5 +1146,6 @@ WORDS.lie = {
     kdt: ["bic", "bic"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 and Pra1978 "lie down bic Kui Huf1971:C:3504-471-7; to lie (down) bic Kui Pra1978:C:328" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription; the two sources agree
     osa: ["óžą", "óʒã"],  // Osage dictionary (Webonary, osage) "𐓂𐓓𐒰͘ (pron. 𐓂́𐓓𐒰͘) lie abed, lie down; lie down in; bed, place one lies in" https://www.webonary.org/osage/; IPA: Osage script transliterated letter by letter into the row's Latin spelling (checked against the row's own cells: wažį́ka, mį́įǫpa, hpéece, iiną́ come out the same); ž=ʒ, ogonek = nasal (tilde)
     crx: ["nutih", "nutih"],  // Poser, Nak'albun Carrier Dictionary, entry 067139 (verb paradigm) "Verb Paradigm go to bed, lie down, retire for the night: ia 1sg nustih, 3sg nutih, 3pl hunutes" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/067139.html; IPA: regular orthography; 3sg imperfective, like the row's verb cells (ʼoonjuh, dunjuh)
+    tsu: ["tohbako", "tohbako"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "tohbako — 躺 / 躺臥 (lie down, lie); related tohbaki, tohbakneni 躺" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography, every letter one phoneme; actor-focus form like the row's verbs (bonʉ, mimo)
   }
 };

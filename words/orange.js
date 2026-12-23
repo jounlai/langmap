@@ -772,6 +772,7 @@ WORDS.orange = {
     dzg: "local",
     ch: "local",
     crx: "naranj",
+    arp: "local",
   },
   routes: {
     naranj: {"color":"#ea580c","emoji":"🐪","en":"overland · Sanskrit नारङ्ग → نارنج","ja":"陸路・サンスクリット नारङ्ग → نارنج","ko":"육로 · 산스크리트 नारङ्ग → نارنج","zh":"陆路 · 梵语 नारङ्ग → نارنج","yue":"陸路 · 梵文 नारङ्ग → نارنج","vi":"đường bộ · tiếng Phạn नारङ्ग → نارنج","th":"ทางบก · สันสกฤต नारङ्ग → نارنج","id":"jalur darat · Sanskerta नारङ्ग → نارنج","hi":"स्थल मार्ग · संस्कृत नारङ्ग → نارنج","de":"Landweg · Sanskrit नारङ्ग → نارنج","fr":"voie terrestre · sanskrit नारङ्ग → نارنج","it":"via terrestre · sanscrito नारङ्ग → نارنج","es":"ruta terrestre · sánscrito नारङ्ग → نارنج","pt":"rota terrestre · sânscrito नारङ्ग → نارنج","ru":"по суше · санскрит नारङ्ग → نارنج","uk":"суходолом · санскрит नारङ्ग → نارنج","ar":"برًّا · سنسكريتية नारङ्ग ← نارنج","he":"ביבשה · סנסקריט नारङ्ग → نارنج","sw":"nchi kavu · Kisanskriti नारङ्ग → نارنج"},
@@ -1555,5 +1556,6 @@ WORDS.orange = {
     dzg: ["oraš", "ɔ̀ráʃ"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "oraš ['ɔ̀ráʃ'] :: orange (fruit)"; IPA: Dictionary pronunciation field
     ch: ["kåhit", "ˈkɑhit"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter K "kåhit n. type of plant: orange, sweet orange" https://natibunmarianas.org/k/; IPA: regular orthography
     crx: ["olanj", "olandʒ"],  // Poser, Nak'albun Carrier Dictionary, entry 044780 "olanj N orange Etymology: A loan from English orange. Olanj maitoo lugafi bulh intnai. You're drinking orange juice and coffee." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/044780.html; IPA: dictionary IPA [olandʒ]; row nj = ndʒ (dunjuh /dundʒuh/)
+    arp: ["niihooniceʼeeʼ", "niːhoːnitʃeʔeːʔ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ORANGE "ORANGE niihoonice'ee', pl. niihoonice'ei'i" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: double vowels long, c = tʃ, ' = ʔ
   },
 };

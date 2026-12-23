@@ -840,6 +840,10 @@ WORDS.paper = {
     dzg: "kaghaz",
     djr: "other",
     wbp: "papyrus",
+    cay: "plain",
+    ruq: "plain",
+    atj: "plain",
+    nrf_gg: "papyrus",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1661,5 +1665,9 @@ WORDS.paper = {
     dzg: ["kakar / laarka", "kákàr / láárkà"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "kakar kákàr ar. n. 1 papier paper ... syn. laarka; laarka láárkà n. 1 papier paper 2 page page syn. kakar" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=papier; IPA: Dictionary transcription for both synonyms; kakar is marked as an Arabic loan (ar.)
     djr: ["djorraʼ", "ɟoraʔ"],  // Yolŋu Matha Dictionary (CDU), entry djorra' ID 2982 "djorra' Meaning: paper, book, newspaper ... A synonym of djorra' is: boyaŋ ... Etymology: Mkr sura? letter (Cense (736)) equals Mal surat" https://yolngudictionary.cdu.edu.au/word_details.php?id=2982; IPA: Row rules: dj = c (djäri /caːɻi/), rr = r, ʼ = ʔ (ganyuʼ /ɡaɲuʔ/). Etymology note: a Makassarese loan (sura 'letter' = Malay surat) [verifier: Reopened: 'paper, book, newspaper'. The row already has this exact word in book.js as ['djorraʼ','ɟoraʔ'], and most dj- cells use ɟ (only djäri has c). IPA chan]
     wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Warlpiri Lexicon Project, 2019 lexicon printout), entry pipa "pipa nm. 1 • paper, book, newspaper. 2 • church." https://archive.org/details/warlpiridictionary; IPA: Regular orthography, every letter matches its IPA symbol. A loan from English paper
+    cay: ["ga̱hyádǫ̱hsraʼ", "ɡḁhjádõ̥hsraʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, noun-root list "[hyadǫhsra] ga̱hyádǫ̱hsraˀ 'paper' (ga̱-hyádǫ̱-hsr-aˀ 3s.a-write-nmlz-nsf)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: ˀ→ʼ/ʔ, y=j, ǫ̱ = õ̥ (as row awę́yǫ̱hsaʼ /awɛ̃́jõ̥hsaʔ/)
+    ruq: ["carti", "ˈkarti"],  // Capidan, Dicționar meglenoromân (archive.org scan, OCR) "Carti f. 1°. Hârtie. Leasi di tel ştirnuti cu carti (lese de sârmă așternute cu hârtie) ... 2°. Scrisoare." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Same word and IPA as the row's book carti /ˈkarti/ (sense 1 'paper')
+    atj: ["masinahikanickwemokw", "masinahikaniʃkwemokʷ"],  // French Wiktionary Atikamekw masinahikanickwemokw (kaikki.org frwiktionary Atikamekw extract) "masinahikanickwemokw — nom: Du papier." https://fr.wiktionary.org/wiki/masinahikanickwemokw; IPA: Row orthography: c = ʃ, final kw = kʷ, as row masinahikan /masinahikan/
+    nrf_gg: ["papier", "paˈpje"],  // English Wiktionary Norman papier, labelled Guernsey (kaikki.org Norman dump) "papier (Guernsey) masculine: paper" https://en.wiktionary.org/wiki/papier; IPA: Row orthography: -ier = je as row mangier /mɑ̃ˈʒje/, marchier /marˈʃje/
   },
 };

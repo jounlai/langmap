@@ -611,6 +611,9 @@ WORDS.wash = {
     aau: "plain",
     kos: "plain",
     pqm: "plain",
+    mic: "plain",
+    dak: "plain",
+    tsu: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1190,5 +1193,8 @@ WORDS.wash = {
     aau: ["hawr / kos", "hawɾ / kos"],  // Abau dictionary (Lock / SIL PNG), Webonary "hawr v wash (hu hawr 'wash oneself'); kos v wash, rinse (naw kos 'wash sago')" https://www.webonary.org/abau/; IPA: row convention r→ɾ (swaro /swaɾo/)
     kos: ["oul", "oul"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "oul Vt. (VI: owo) wash. Olma sie ahluh an wihn." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide (o [o], u [u])
     pqm: ["ʼkospahtun", "kospahtun"],  // Passamaquoddy-Maliseet Language Portal dictionary (pmportal.org) "'kospahtun — wash — s/he washes it" https://pmportal.org/dictionary/search/advanced?definition=wash; IPA: row writes the prefix apostrophe as ʼ and leaves it out of IPA (ʼpahkam /pahkam/)
+    mic: ["gesispaʼtoq", "ɡesispaːdox"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she washes it Part of Speech: verb inanimate transitive Meanings: wash ... Pronunciation Guide: ge·sis·paa·dohk" https://mikmaqonline.org/entries/g/gesispa'toq/gesispa'toq.html; IPA: guide ge·sis·paa·dohk; final hk = x as row nuʼgwaʼq /nuːɡʷaːx
+    dak: ["yužáža", "juʒáʒa"],  // S. R. Riggs, A Dakota-English Dictionary (1890) "yu-ża'-ża, v. a. to wash, as clothes, etc. — mduzaza, duzaza, uŋzazapi" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs ż = ž, accent on second syllable; row y = j, ž = ʒ
+    tsu: ["toniou", "toniou"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "toniou | 洗（洗物品）" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: root form as row eat bonʉ; orthography read as written
   }
 };

@@ -959,6 +959,7 @@ WORDS.thousand = {
     szy: "plain",
     dsh: "plain",
     osa: "plain",
+    dak: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1870,5 +1871,6 @@ WORDS.thousand = {
     szy: ["malebut", "maləbut"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 撒奇萊雅語 "malebut | 撒奇萊雅語 | 千" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e→ə (cf. sepat /səpat)
     dsh: ["elufono", "elufono"],  // Daasanach Dictionary (Webonary) "elufono N thousand elfu" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
     osa: ["žą́ąhkoke", "ʒã́ːhkoke"],  // Osage Dictionary (Webonary 'osage') "𐓓𐒰͘𐒼𐓂𐒼𐒷 / 𐓓𐒰̋͘𐒽𐓂𐒼𐒷 box noun, wooden box, coffer, trunk; thousand adjective" https://www.webonary.org/osage/; IPA: script transliteration (𐓓 = ž, 𐒽 = hk as in row hkáwa)
+    dak: ["kektópawiŋǧe", "kektópawĩɣe"],  // S. R. Riggs, A Dakota-English Dictionary (1890), archive.org adakotaenglishd00rigggoog "ke-kto'-pa-wiŋ-ge, adj. a thousand: kektopawiŋge wikcemna, ten thousand. See koktopawiŋge and opawiŋge." https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs accent on second syllable; opawiŋǧe written as the row's hundred opáwiŋǧe /opáwĩɣe
   },
 };

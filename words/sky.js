@@ -779,6 +779,8 @@ WORDS.sky = {
     mus: "plain",
     osa: "plain",
     cak: "plain",
+    bin: "plain",
+    kwk: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1531,5 +1533,7 @@ WORDS.sky = {
     mus: ["sutv", "sotə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "sutv sotá noun sky" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=sky; IPA: stated form sotá; row rules u→o, final v→ə (cf. row catv /tʃatə/)
     osa: ["mą́ąxe", "mã́ːxe"],  // Osage dictionary (Webonary, slug 'osage') "𐓀𐒰͘𐓐𐒷 𐓀𐒰̋͘𐓐𐒷 noun 1 sky 2 weather 3 the upper world" https://cloud-api.webonary.org/v1/search/entry/osage?text=sky; IPA: script MA A(double acute, nasal) KHA E = mą́ąxe; row rules (cf. žą́ą /ʒã́ː/)
     cak: ["kaj", "kax"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'cielo caj (s) sky, heaven' "kaj cielo" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: row rule j→x (cf. row wuj /wux/)
+    bin: ["iso", "iso"],  // Agheyisi, An Edo-English Dictionary (1986), archive.org full text; Melzian, A Concise Dictionary of the Bini Language (1937) "Agheyisi: "iso [iso] n. sky; space." Melzian: "iso [/] sky"" https://archive.org/details/AgheysiRebeccaN.AnEdoEnglishDictionary; IPA: Agheyisi's bracketed pronunciation [iso]; row leaves tone unmarked
+    kwk: ["ik̓i", "ikʼi"],  // FirstVoices Kwak'wala dictionary "ik̓i | sky or above, the" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=sky&domain=translation&types=word; IPA: U'mista orthography: k̓→kʼ (row ta̱k̓i /təkʼi)
   }
 };

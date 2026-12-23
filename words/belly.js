@@ -754,6 +754,8 @@ WORDS.belly = {
     dtp_kzj: "plain",
     ik: "plain",
     cak: "plain",
+    jup: "plain",
+    tsi: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1496,5 +1498,7 @@ WORDS.belly = {
     dtp_kzj: ["tizan", "tizan"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "tizan abdomen, belly perut" https://www.webonary.org/kadazan/; IPA: Row keeps z as z (kazu→kazu, tagazo→taɡazo)
     ik: ["aqiaq", "aqiaq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012) "aqiaq n. belly. Syn: narraak. / English index: belly n. aqiaq; n. narraak." https://archive.org/details/inupiatuneskimodictionary; IPA: Regular orthography (q = /q/), every letter matches its IPA symbol
     cak: ["pamaj", "pamax"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "estómago pamaj (sg) Me duele el estómago. Ni-k'axon nu-pan. stomach ... panza pamaj (sg) Ese hombre tiene una panza grande" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: The row's rule j = x (jolom /xolom/, wuj /wux/)
+    jup: ["tǒk", "tǒk"],  // WOLD Hup (Epps), 'the belly' and 'the stomach'; SIL Webonary Hup dictionary tö̀k "WOLD: Hup | the belly | tǒk. Webonary: "tö̀k n 1 belly, abdomen, back ... 2 chest"" https://cloud-api.webonary.org/v1/search/entry/hup?text=belly; IPA: WOLD phonemic form; row writes surface = IPA
+    tsi: ["ban", "ban"],  // FirstVoices Sm'algyax dictionary "ban | abdomen; belly; stomach (variant ben)" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=belly&domain=translation&types=word; IPA: read as written
   }
 };

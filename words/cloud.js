@@ -773,6 +773,9 @@ WORDS.cloud = {
     aau: "plain",
     osa: "plain",
     crx: "plain",
+    arp: "plain",
+    mic: "plain",
+    win: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1528,5 +1531,8 @@ WORDS.cloud = {
     aau: ["waw", "waw"],  // SIL PNG Abau dictionary (Webonary, abau) "waw [n] cloud, sky | ex: Napuar homkwe waw mon lwak. = The stars are in the sky." https://www.webonary.org/abau/; IPA: regular orthography
     osa: ["mą́xpu", "mã́xpu"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓐𐓄𐓎 cloud; cloudy" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (KHA = x)
     crx: ["kwʼus̲", "kʷʼus"],  // Poser, Nak'albun Carrier Dictionary, entry 002134 "kw'us̲ N cloud ... Bunda' kw'us̲ hoonli da'. There were clouds this morning. / yat N cloud (IPA [jat])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002134.html; IPA: dictionary IPA [kʷʼʌs̪], [jat], with the row's u and s̲ = s (dus̲tlʼus, t̲s̲e /tse/) [verifier: kw'us̲ 'cloud' is confirmed (IPA [kʷʼʌs̪]). Entry 014215 says yat is 'used only in expressions about it being cloudy, not to refer to individual clouds', so it ]
+    arp: ["híínoonóʼet", "híːnoːnóʔet"],  // Arapaho Language Project, RMNP weather vocabulary (verbs.colorado.edu/ArapahoLanguageProject/RMNP/Stories/weather/summervoc.html): 'híínoonó'et = cloud'; Cowell 2012 s.v. CLOUD hiinoono'et "CLOUD hiinoono'et, pl. hiinoono'etii"; IPA: Row orthography: doubled vowel = long, ' = ʔ. No pitch accent is marked in the source. [verifier: Confirmed. Cowell 2012 gives 'CLOUD hiinoono'et' without accents. The ALP page gives the accented form 'híínoonó'et = cloud', which matches the row's accented s]
+    mic: ["alug", "aluk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry alug "alug — Translation: Cloud; Part of Speech: noun animate ... Ge' angam alugg. 'Look at the clouds.' Pronunciation Guide: a·luk"; IPA: From the dictionary's pronunciation guide a·luk; final g is devoiced, as in the row's pugtew /buktew/.
+    win: ["mąąxíwi", "mãːˈxiwi"],  // Comparative Siouan Dictionary, Hooca, set 'cloud' (Miner lexicon KM: 2044) "cloud — Hooca mąąxíwi 'clouds, be cloudy' (KM: 2044); mąąxi(wi)"; IPA: Row orthography: ąą = ãː. The accent is shown as stress (ˈ), as in taaxú /taːˈxu/.
   }
 };

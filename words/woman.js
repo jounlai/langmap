@@ -874,6 +874,10 @@ WORDS.woman = {
     sma: "nison",
     enf: "plain",
     yux: "plain",
+    ar_ye: "imraa",
+    ayl: "imraa",
+    frr_amr: "wib",
+    ko_jeju: "nu",
   },
   family2: {
     fkv: "nainen",
@@ -1723,5 +1727,9 @@ WORDS.woman = {
     sma: ["nyjsene", "ˈnyjsɛnɛ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern Sami 194_woman; Giellatekno Norwegian–South Sámi dictionary (dict-nob-sma N_nobsma.xml) "NEL sma 194_woman: nyjsene [n y j s ɛ n ɛ]; Giellatekno 'kvinne (N) → nyjsene; nyjsenæjja'" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA with the row's stress mark
     enf: ["ne", "nɛ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 194_woman "enf 194_woman: нэ [n ɛ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. The row already writes нэ as ne: daughter ne ne /nɛ ɲɛ/ 'woman child'. Child не /ɲɛ/ is also spelled ne, so the two differ only in IPA
     yux: ["пай", "pɑj"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 194_woman "yux 194_woman: paj [p ɑ j]; pajpə" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; Latin paj written in the row's Cyrillic (й for j, as эмэй /emej/)
+    ar_ye: ["مرة", "mara"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic course, archive.org "In two-syllable words in SA stress falls on the last syllable if it is long ... otherwise the first syllable is stressed. Examples: ... mara 'woman'" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription with its stated stress rule
+    ayl: ["مرا", "mraː"],  // Dickinson, Spoken Libyan Arabic (Dunwoody Press 2004), glossary, archive.org SpokenLibyanArabic "mraa (maraa, ʔimraʔa) /pl nsaawiin/ n woman (cf. MSA ʔimraʔa)" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription (aa = aː)
+    frr_amr: ["wüf", "vʏf"],  // English Wiktionary North Frisian wüf, labelled Föhr-Amrum and Mooring (kaikki.org dump) "wüf (Föhr-Amrum, Mooring) feminine: woman (adult female human); wife" https://en.wiktionary.org/wiki/wüf; IPA: Same word and IPA as the sister frr row's wüf /vʏf/; w = v as row weeder /ˈveːdər/
+    ko_jeju: ["여재", "jʌdʑɛ"],  // English Wiktionary Jeju 여재 (kaikki.org Jeju dump), Jeju City pronunciation "여재 — woman; girl; lady; female. Cognate with Korean 여자. IPA (Jeju City) [jəd͡ʑæ], also 여제 [jəd͡ʑe]" https://en.wiktionary.org/wiki/여재; IPA: Wiktionary Jeju City IPA, respelled in row notation (ㅓ = ʌ, ㅐ = ɛ as row 남저 /namdʑʌ/, 고냉이 /konɛŋi/)
   }
 };

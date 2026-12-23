@@ -722,6 +722,8 @@ WORDS.laugh = {
     ssf: "cawa",
     bm: "plain",
     kos: "plain",
+    arp: "plain",
+    mic: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1407,5 +1409,7 @@ WORDS.laugh = {
     ssf: ["mathathawa", "maθaθawa"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "mathathawa | root thaua- | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: th→θ (rithkuy /ɾiθkuj/)
     bm: ["yɛlɛ", "jɛlɛ"],  // Bamadaba Bambara–French dictionary (Corpus Bambara de Référence, maslinych/bamadaba) "\lx yɛ́lɛ \ps v \gf rire" https://github.com/maslinych/bamadaba; IPA: Bambara orthography phonemic; y→j as row (tasuma etc.); row writes surfaces without tone marks
     kos: ["ngihs", "ŋɨs"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "ngihs N., Vi. laugh, giggle, guffaw, hee-haw, chuckle" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ng [ŋ], ih [ɨ]; row same (mihsrihsr /mɨʂɨʂ/)
+    arp: ["hoxóoní", "hoxóoní"],  // Arapaho Lexical Dictionary (CU Boulder) "verb hoxooni- (vai) "laugh" underlying form: hoxó.oní-" https://verbs.colorado.edu/arapaho/public/view_search; IPA: vai stem without hyphen, as row eat bii3íhi / sleep nókohú; ó.o is two syllables
+    mic: ["etlenmit", "edəlenmit"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she is laughing Part of Speech: verb animate intransitive Meanings: laugh ... Pronunciation Guide: e·dê·len·mit" https://mikmaqonline.org/entries/e/etlenmit/etlenmit.html; IPA: guide e·dê·len·mit, ê = ə; 3sg AI as row eat mijjit
   }
 };

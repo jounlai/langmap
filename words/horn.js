@@ -668,6 +668,13 @@ WORDS.horn = {
     pyu: "plain",
     tao: "plain",
     dsh: "plain",
+    arp: "plain",
+    mic: "plain",
+    srb: "kring",
+    har: "qarn",
+    tsu: "plain",
+    deg: "plain",
+    abe: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1313,5 +1320,12 @@ WORDS.horn = {
     pyu: ["suang", "suaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "suang | 角" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng→ŋ
     tao: ["ozong", "ozoŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 雅美語 "ozong | 角" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng→ŋ (cf. row among /amoŋ/)
     dsh: ["gaas", "ɡaːs"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "gáás gáːs N animal horn pembe M SG 1 Pl gaaso" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=horn; IPA: stated phonetic form gáːs, tone dropped as in the row (cf. row gas /ɡas/)
+    arp: ["hiníínis", "hiníːnis"],  // Arapaho Lexical Dictionary (Cowell et al., CU Boulder), verbs.colorado.edu/arapaho "hiniinis (ni) "horn" underlying form: hiníínis ... senses: (1) "horn, antler"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography: doubled vowel = length, accents kept as in row (hóókuhúʼee /hóːkuhúʔeː)
+    mic: ["ugsmuʼl", "uksəmuːl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "ugsmu'l ... Part of Speech: noun animate Meanings: antler horn ... Pronunciation Guide: uk·sê·muul" https://mikmaqonline.org/entries/u/ugsmu'l/ugsmu'l.html; IPA: guide uk·sê·muul (ê = ə, uu = uː)
+    srb: ["dereng", "dereŋ"],  // Rosetta Project Sora Swadesh List; Ramamurti 1931 'horn 'dere:ŋ-ən' "horn: d\ere:ŋ" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription, length dropped, ŋ written ng as row areng /areŋ
+    har: ["qär", "qər"],  // Rosetta Project Harari Swadesh List "horn: k\ɛr" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: k\ = ejective q as row red qey from k\eħ; ɛ = ä /ə as row
+    tsu: ["sungu", "suŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語; also Rosetta Tsou Swadesh list 'horn: suŋu' "sungu | （動物的）角" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng = ŋ (fnguu /fŋuu)
+    deg: ["ụkpan", "ʊkpan"],  // Rosetta Project Degema Swadesh List (archive.org rosettaproject_deg_swadesh-1) "horn: ʊkpán" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped as row (utóm → utom); ʊ written ụ
+    abe: ["askan", "askan"],  // Rosetta Project Western Abenaki Swadesh List (archive.org rosettaproject_abe_swadesh-1) "horn: askan" https://archive.org/download/rosettaproject_abe_swadesh-1/abe.txt; IPA: orthography read as written, as row oskan /oskan
   }
 };

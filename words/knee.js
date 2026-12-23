@@ -694,6 +694,10 @@ WORDS.knee = {
     aau: "plain",
     pqm: "plain",
     mus: "plain",
+    orh: "plain",
+    pkp: "tudus",
+    mic: "plain",
+    tsi: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1353,5 +1357,9 @@ WORDS.knee = {
     aau: ["pamuow", "pamuow"],  // Abau Dictionary (SIL PNG, Webonary) "pamuow n knee — Hano pamuow hokwe yia non nakoum. My knee hurts" https://www.webonary.org/abau/; IPA: row orthography = IPA (cf. mnuw /mnuw)
     pqm: ["wotkul", "wotkul"],  // Peskotomuhkati-Wolastoqey Language Portal (Francis & Leavitt dictionary, UNB) "wotkul — noun animate (dependent) — h/ knee; Notq. My knee." https://pmportal.org/dictionary/w/wotkul; IPA: row orthography = IPA; 3rd-person dependent form like row hand ʼpihtin
     mus: ["etorkowv", "itoːɬkowə́"],  // Muscogee (Creek) Dictionary, Martin & Mauldin, Muscogee Nation (Webonary 'muscogee') "torkowv etorkowv (i)to:ɬkowá noun his/her knee" https://www.webonary.org/muscogee/; IPA: source phonemic (i)to:ɬkowá; row writes v as ə and e- forms for body parts (efone /ifóni)
+    orh: ["əŋŋən", "əŋŋən"],  // WOLD Oroqen, meaning 4-36 'the knee' "Oroqen | the knee | əŋŋən | segments ə ŋː ə n | no evidence for borrowing" https://wold.clld.org/; IPA: WOLD phonemic form; row writes surface = IPA
+    pkp: ["tulivae", "tulivae"],  // POLLEX-Online, entry AN.TURI (Pukapuka, Mta) "Pukapuka | Tuli/vae | Knee" https://pollex.org.nz/entry/turi/; IPA: regular Pukapukan orthography; no y/w letters involved
+    mic: ["ugjigunn", "uktʃiɡunː"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "ugjigunn — Translation: His/her knee — noun animate — Meanings: knee — Pronunciation Guide: uk·chi·gunn" https://mikmaqonline.org/entries/u/ugjigunn/ugjigunn.html; IPA: dictionary pronunciation guide; doubled consonant long as in row mijjit /mitʃːit
+    tsi: ["g̱a̱lḵʼaysik", "ɢʌlqʼajsik"],  // FirstVoices Sm'algyax dictionary "g̱a̱lḵ'aysik | knee (also g̱a̱lḵ'aysü | knee)" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=knee&domain=translation&types=word; IPA: row rules g̱→ɢ, a̱→ʌ, ḵʼ→qʼ, y→j
   }
 };

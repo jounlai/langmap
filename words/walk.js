@@ -637,6 +637,9 @@ WORDS.walk = {
     sel: "plain",
     kca: "plain",
     ale: "plain",
+    mic: "plain",
+    tsu: "plain",
+    deg: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1244,5 +1247,8 @@ WORDS.walk = {
     sel: ["куррытӄа", "kurːɨtqa"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 757_walk "sel 757_walk: куррытӄа [k u rː ɨ t q a]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -ӄа infinitive like the row's eat амӄа
     kca: ["яӈхты", "ˈjaŋxtɯ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Khanty 757_walk "kca 757_walk: яӈхты [j a ŋ χ t ɪ]; шушты" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex form in the row's IPA style: stress mark, ы=ɯ, (ёхатты /ˈjoxattɯ/)
     ale: ["agaxsix", "aɡaxsix"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 757_walk "ale 757_walk: agax-six [a g a x s i x]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -six verb form like the row's bite kixsix
+    mic: ["uggwataʼq", "ukːʷadaːx"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she goes by foot. Part of Speech: verb animate intransitive Meanings: go by foot travel by walking walk ... Pronunciation Guide: uk·kwa·daahk" https://mikmaqonline.org/entries/u/uggwata'q/uggwata'q.html; IPA: guide uk·kwa·daahk; ggw = kːʷ as row uggwat /ukːʷat, final hk = x
+    tsu: ["coeconʉ", "tsoetsonɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "coeconʉ | 走路" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules c = ts, ʉ = ɨ (bonʉ /bonɨ)
+    deg: ["rere", "ɾeɾe"],  // Rosetta Project Degema Swadesh List "walk: reré" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source, tones dropped; r = ɾ as row ọkpar /ɔkpaɾ
   }
 };

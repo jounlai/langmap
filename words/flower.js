@@ -752,6 +752,12 @@ WORDS.flower = {
     fkv: "kukka",
     cak: "plain",
     pqm: "plain",
+    arp: "plain",
+    koy: "plain",
+    ter: "plain",
+    mic: "plain",
+    win: "plain",
+    dak: "plain",
   },
   family2: {
     ku: "gul",
@@ -1474,5 +1480,11 @@ WORDS.flower = {
     fkv: ["kukka", "ˈkukːɑ"],  // Giellatekno / Kven Institute Kven–Norwegian dictionary (giellalt dict-fkv-nob, N_fkvnob.xml) "kukka → blomst" https://github.com/giellalt/dict-fkv-nob; IPA: regular Kven orthography in row style (a→ɑ, geminate → ː: kaikki /ˈkɑikːi/)
     cak: ["kotzʼiʼj", "kotsʼiʔx"],  // Living Dictionaries — Kaqchikel (Vista Bella), speaker recording 2014 "Kotz'i'j [ko.'t͡s'iʔχ] n, flor · flower" https://livingdictionaries.app/kaqchikel/entry/hblaQNnZhItvjnAcDo66; IPA: source phonetic [ko.'t͡s'iʔχ], written in row style (tz→ts, j→x as in jay /xaj/, no stress)
     pqm: ["pesqahsuwehsok", "peskʷahsuwehsok"],  // Passamaquoddy-Maliseet Language Portal dictionary (pmportal.org) "pesqahsuwehsok, pehsuwahsuwehsok — blossom, flower — flower" https://pmportal.org/dictionary/search/advanced?definition=flower; IPA: row convention q→kʷ (wolokasq /wolokaskʷ/)
+    arp: ["cééʼeséʼeinóóʼ", "tʃéːʔeséʔeinóːʔ"],  // A. Cowell, Linguistics for Arapaho Students (Arapaho Language Project), pitch-accent section: 'Céé'esé'einóó' Flower; Céé'esé'einóú'u Flowers'; Cowell 2012 s.v. FLOWER cee'ese'einoo' "FLOWER cee'ese'einoo', pl. cee'ese'einou'u"; IPA: Row orthography: c = tʃ (néc /nétʃ/), doubled vowel = long, ' = ʔ. No pitch accent in the source. [verifier: Confirmed. The 2012 dictionary has 'FLOWER cee'ese'einoo'' without accents. ALP's pitch-accent lesson gives the accented form Céé'esé'einóó', so I used it to ma]
+    koy: ["kʼitʼonʼ", "kʼitʼonʔ"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "flower k'it'on' — The flower is pretty. Go k'it'on' deezoonh. (also: leaves k'it'on')"; IPA: Row orthography: kʼ/tʼ ejectives, final ʼ = ʔ (kkunʼ /kːunʔ/). The same word also means 'leaves' in this dictionary.
+    ter: ["hiu", "hiu"],  // Denise Silva, Estudo lexicográfico da língua Terena: proposta de um dicionário bilíngue Terena-Português (UNESP Araraquara thesis, 2013) "hiu n. flor. Homomo'iti hiu ra mara'o. 'A flor do ipê é amarela'"; IPA: The spelling is phonemic. The source marks no stress, so none is written, as in the row's tapuia /tapuia/.
+    mic: ["wasueg", "wasuek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry wasueg "wasueg — Translation: A flower; noun inanimate; Meanings: flower blossom ... Pe'l nte'pitem igmaqap wasueg. Pronunciation Guide: wa·su·ek"; IPA: From the dictionary's pronunciation guide wa·su·ek.
+    win: ["hoxeré", "hoxeˈɾe"],  // Comparative Siouan Dictionary, Hooca, set 'flower (1)' (Miner lexicon KM: 1586) "flower (1) — Hooca hoxeré 'blossom' (KM: 1586); hoxere"; IPA: Row orthography: r = ɾ (hirawaxiri /hiɾawaxiɾi/). Final accent shown as stress, as in hiicgé.
+    dak: ["waȟčá", "waχtʃá"],  // S. R. Riggs, A Dakota-English Dictionary (1890); Williamson, English-Dakota Dictionary (1902) "Riggs: wa-ḣća', n. the generic name for flowers: wahća kamdu and wahća namdu, to unfold or blossom. — Williamson: flower, n. 1. Wahca"; IPA: Riggs ḣ = row ȟ /χ/ (maȟpiya /maχpija/), ć = č /tʃ/. The accent on the last syllable is Riggs's.
   }
 };

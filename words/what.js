@@ -746,6 +746,9 @@ WORDS.what = {
     pqm: "plain",
     mus: "plain",
     osa: "plain",
+    arp: "plain",
+    mic: "plain",
+    yap: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1457,5 +1460,8 @@ WORDS.what = {
     pqm: ["keq", "kekʷ"],  // Peskotomuhkati-Wolastoqey Language Portal "keq, keqoss, keqsey — what; something; 'What is that?'" https://pmportal.org/search?query=what; IPA: row rule q→kʷ (cf. ktahkomiq /ktahkomikʷ)
     mus: ["nake", "naːki"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "nake nak' nâ:k(i) noun what — Naken ceyaca? What do you want?" https://www.webonary.org/muscogee/; IPA: source phonemic nâ:k(i)
     osa: ["táatą", "táːtã"],  // Osage Dictionary (Webonary 'osage') "𐓈𐒰𐓈𐒰͘ / 𐓈𐒰̋𐓈𐒰͘ what (interrogative) — What clan are you?" https://www.webonary.org/osage/; IPA: script transliteration (̋ long accented, ͘ nasal)
+    arp: ["heeyóu", "heːjóu"],  // Arapaho Lexical Dictionary (Cowell et al., online database), entry heeyou; Dictionary of the Arapaho Language 2012 s.v. WHAT "heeyou (vii.pseudo.interr) "what (is it)?" underlying form: heeyóu ... (Used on its own) what? huh?" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Accented underlying form. ee = eː, y = j, accent kept (the row writes accents, e.g. hisítee).
+    mic: ["goqwei", "ɡoxʷej"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (mikmaqonline.org), entry goqwei "goqwei — Translation: What ... Example: Etug goqwei algwilg? 'What do you think he/she is looking for?' Pronunciation Guide: gohk·wey" https://www.mikmaqonline.org/entries/g/goqwei/goqwei.html; IPA: Listuguj orthography, as the row uses. Row rules: q = x, and qw = xʷ (esamqwat /esamxʷat/), ei = ej (ta'puowei /daːbuowej/). Matches the dictionary's guide gohk·wey.
+    yap: ["maang", "maːŋ"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.179 (tekinged.com scan) "what — what?: maang1." https://tekinged.com/books/yapese_dict/images/page-195.png; IPA: aa = aː, ng = ŋ, as in the row's doonguch /doːŋutʃ/ and malaang /malaːŋ/.
   }
 };

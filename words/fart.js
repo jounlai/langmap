@@ -421,6 +421,8 @@ WORDS.fart = {
     mus: "plain",
     osa: "plain",
     bm: "plain",
+    ruq: "plain",
+    rap: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -790,5 +792,7 @@ WORDS.fart = {
     mus: ["hokcetv", "hoktʃitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "hokcetv hokc-itá 1 verb to pass wind, fart 2 noun flatulence" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=fart; IPA: row rules c→tʃ, e→i, final v→ə; the source lists the noun sense 'flatulence'
     osa: ["xpi", "xpi"],  // Osage dictionary (Webonary, slug 'osage') "𐓐𐓄𐒻 𐓐𐓄𐒻 1 flatulence, fart noun 2 expel gas from the body intransitive verb" https://cloud-api.webonary.org/v1/search/entry/osage?text=fart; IPA: script KHA PA I = xpi; source prints no accent (cf. unstressed row ho /ho/)
     bm: ["boci", "botʃi"],  // Bambara dictionary (Webonary, slug 'bambara') "boci n Frn pet Eng fart Ger Furz Synonyme bofiɲɛ bo-ci" https://cloud-api.webonary.org/v1/search/entry/bambara?text=fart; IPA: regular orthography, c→tʃ (cf. row jakuma /dʒakuma/ for j)
+    ruq: ["bișǫnă", "biˈʃɔnə"],  // Th. Capidan, Dicționar meglenoromân "Beș vb. IV. Băș. ... Derivate: bișǫnă f. (<*bissina) = băşină ... bişătură f. = bășină" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: row convention ǫ = ɔ stressed (mǫnă /ˈmɔnə/), ș = ʃ, ă = ə
+    rap: ["hū", "huː"],  // POLLEX-Online, Easter Island entries from Fuentes (Fts) (NP.SUU.2) "NP.SUU.2 | Huu | Fart | (Fts)" https://pollex.eva.mpg.de/language/easter-island/; IPA: POLLEX double vowel = long vowel; row writes long vowels with macron (ū /uː/)
   },
 };

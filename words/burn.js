@@ -619,6 +619,7 @@ WORDS.burn = {
     fkv: "pala",
     bm: "plain",
     fud: "plain",
+    kwk: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1204,5 +1205,6 @@ WORDS.burn = {
     fkv: ["pallaat", "ˈpɑlːɑːt"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob, V_fkvnob.xml "<l>pallaat</l> → <t>brenne</t>, <t>svette</t> (transitive: polttaat → røyke, skålde, svi, brenne)" https://github.com/giellalt/dict-fkv-nob/blob/main/src/V_fkvnob.xml; IPA: Regular orthography, matching the row's -aat infinitives (kaivaat /ˈkɑiʋɑːt/, lenttäät /ˈlentːæːt/)
     bm: ["jeni", "dʒeni"],  // Bamadaba, Bambara–French dictionary of the Corpus Bambara de Référence (Vydrin et al.), j.htm via Wayback Machine (huma-num server closed) "jèni ... vt. 1 • brûler, griller, rôtir. sìsi , jíran . 2 • émouvoir fortement. ... jènida ... n. 1 • brûlure." https://web.archive.org/web/2025/https://cormand.huma-num.fr/Bamadaba/lexicon/j.htm; IPA: Regular Bambara orthography as the row uses it (j→dʒ, as in dʒoli); verbs bare, like sa 'die', na 'come'
     fud: ["vela", "vela"],  // POLLEX-Online, entry WELA.A 'Burn, be on fire, burnt', East Futuna reflex (Moyse-Faurie) "East Futuna Vela Bruler (vi) (Mfr)" https://pollex.eva.mpg.de/entry/wela.a/; IPA: Regular orthography; the row writes surface = IPA
+    kwk: ["xix̱ʼid", "xiχʔid"],  // FirstVoices Kwak̓wala dictionary, entry xix̱'id "xix̱'id — burn, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/af2e4dc7-1fa2-4da4-a86a-092db15072fc; IPA: Row rules: x = x, x̱ = χ (x̱aḵ /χaq/), ' = ʔ.
   }
 };

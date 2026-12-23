@@ -718,6 +718,7 @@ WORDS.soap = {
     tvl: "sapo",
     tiw: "plain",
     sma: "sapo",
+    ruq: "sapo",
   },
   family2: {
     zh_jn: "other",
@@ -1445,5 +1446,6 @@ WORDS.soap = {
     tvl: ["sopu", "sopu"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "soap — sopu" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
     tiw: ["jikiringini", "dʒikiɾiŋini"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "jikiringini masculine noun. 1 • soap tree. Alphitonia excelsa. When people rub the leaves together in water it produces a lather like soap ... 2 • soap. See: jikira; jikiringa. Category: Introduced items." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (j→dʒ, r→ɾ, ng→ŋ). Related to jikira 'froth' and jikiringa 'foam'.
     sma: ["såapa", "ˈsoɒpa"],  // Norwegian–Southern Sámi dictionary (Giellatekno), giellalt dict-nob-sma, N_nobsma.xml "<l pos="N">såpe</l> → <t>såapa</t> / <t>såapoe</t> (also tjoele, tjåale)" https://github.com/giellalt/dict-nob-sma/blob/main/src/N_nobsma.xml; IPA: Row convention: åa = /oɒ/ (måaroe /ˈmoɒruʌ/, jåarta /ˈjoɒrta/)
+    ruq: ["săpun", "səˈpun"],  // Th. Capidan, Dicționar meglenoromân "Săpún n. Săpun. Leà un călop di săpun, 8/38. [Derivat: săpundzí m. = vânzător de săpun] — Din lat. sapo, -onem" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: regular orthography as in row (ă = ə); final stress as in Capidan headword
   },
 };

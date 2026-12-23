@@ -698,6 +698,11 @@ WORDS.wing = {
     mus: "plain",
     osa: "plain",
     cak: "plain",
+    arp: "plain",
+    mic: "plain",
+    tsu: "plain",
+    kpf: "plain",
+    fai: "plain",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1366,5 +1371,10 @@ WORDS.wing = {
     mus: ["tvrpv", "təɬpə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "tvrpv etvrpv (i)táɬpa noun wing" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=wing; IPA: stated form táɬpa; row rules v→ə, r→ɬ (cf. row rvro /ɬaɬo/, etorwv /itóɬwə/)
     osa: ["áhu", "áhu"],  // Osage dictionary (Webonary, slug 'osage') "𐒰𐒹𐓎 𐒰́𐒹𐓎 noun 1 wing 2 wings 3 shoulder blade" https://cloud-api.webonary.org/v1/search/entry/osage?text=wing; IPA: script A(acute) HA U = áhu, read as written
     cak: ["xikʼ", "ʃikʼ"],  // Diccionario Español-Cakchiquel-Inglés (1981), archive.org "ala xic' (s) El pájaro tiene alas muy grandes Ri chicop c'o ru-xic' yalan nima'k" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: old orthography c'→ALMG kʼ; row rule x→ʃ (cf. row räx /rəʃ/)
+    arp: ["hi3éʼ", "hiθéʔ"],  // Arapaho Lexical Dictionary (CU Boulder) "hi3e' (ni.oblposs) "wing" underlying form: hi3é' ... (1) "wing, of an animal"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row rules 3 = θ, ʼ = ʔ
+    mic: ["ulisqiʼl", "ulisxiːl"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: His/her wing Part of Speech: noun animate Meanings: wing ... Ula sisip ulisqi'l teme'nitl. 'This bird has a broken wing.' Pronunciation Guide: u·lis·hkiil" https://mikmaqonline.org/entries/u/ulisqi'l/ulisqi'l.html; IPA: guide u·lis·hkiil; hk = x and doubled vowel = ː as row (paqaʼlatl /baxaːladəl); possessed form as row ugpaqam
+    tsu: ["yopngu", "jopŋu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "yopngu | 翅膀" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules y = j, ng = ŋ
+    kpf: ["awât", "awɐt"],  // Rosetta Project Komba Swadesh List "wing: awât-; wing: awɑt-" https://archive.org/download/rosettaproject_kpf_swadesh-1/kpf.txt; IPA: row â = ɐ (kâu /kɐu)
+    fai: ["bal", "bal"],  // Rosetta Project Faiwol Swadesh List (archive.org rosettaproject_fai_swadesh-1) "wing: bal" https://archive.org/download/rosettaproject_fai_swadesh-1/fai.txt; IPA: IPA-style source, as row egg win
   }
 };

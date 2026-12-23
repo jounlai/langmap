@@ -791,6 +791,8 @@ WORDS.road = {
     ik: "plain",
     wbp: "plain",
     cak: "beeh",
+    tsi: "plain",
+    kwk: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1569,5 +1571,7 @@ WORDS.road = {
     ik: ["apqun", "apqun"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012) "apqun n. path, way, trail, road, / English index: path n. apqun" https://archive.org/details/inupiatuneskimodictionary; IPA: Regular orthography, every letter matches its IPA symbol
     wbp: ["yirdiyi", "jiɽiji"],  // Warlpiri Dictionary (Warlpiri Lexicon Project), examples using yirdiyi ('kulkurru yirdiyi-wana … along the road'; jaarl-mani 'block the path') "Nyiyangurlulpankulu-nyanu kulungku-ngarrirninjarla wangkaja yangkaju kulkurru yirdiyi-wana? What were you all arguing about back there along the road?" https://archive.org/details/warlpiridictionary; IPA: Row orthography: y = j, rd = ɖ (retroflex, as rn = ɳ in ngarni /ŋaɳi/); -wana = perlative suffix, stripped [verifier: Word confirmed by many examples. But the row writes rd as the flap ɽ, not ɖ (rdaka /ɽaka/, kartirdi /kaʈiɽi/), so the IPA is corrected to jiɽiji.]
     cak: ["bʼey", "ɓej"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "camino bey (s) road ... camino estrecho. Xoj-k'ax pa jun bey ... Ri bey yalan nej. The road is very long" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: Blair writes the implosive as plain b; modern spelling bʼ = ɓ as in the row's bʼaq /ɓaq/; y = j
+    tsi: ["g̱ayna̱", "ɢajnʌ"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entry 457) "g̱ayna̱ — road, trail, path, street, way — Noun" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/1a12ca1d-89e9-413d-98a3-521d763c2911; IPA: Row rules: g̱ = ɢ (g̱a̱n /ɢʌn/), y = j, a̱ = ʌ.
+    kwk: ["ka̱lnas", "kəlnas"],  // FirstVoices Kwak̓wala dictionary, entry ka̱lnas (source: Lorraine Hunt) "ka̱lnas — road, highway" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/f98b4737-cfab-4d44-beaa-5bba4a2e9fa6; IPA: Row rules: a̱ = ə.
   }
 };

@@ -740,6 +740,8 @@ WORDS.grass = {
     vot: "plain",
     aau: "plain",
     kos: "plain",
+    mic: "plain",
+    dbl: "plain",
   },
   family2: {
     pt: "plain",
@@ -1450,5 +1452,7 @@ WORDS.grass = {
     vot: ["roho", "ˈroho"],  // Vadja keele sõnaraamat (EKI, Votic dictionary) "roho ... 1. rohi (taimestik) | трава (растительность) — roho lüüvvää, a ruiss niitetää" https://eki.ee/dict/vadja/index.cgi?Q=rohi; IPA: regular Votic orthography as in row (ˈ initial stress; tuhka /ˈtuhka/)
     aau: ["pan", "pan"],  // Abau dictionary (Lock / SIL PNG), Webonary "pan — grass" https://www.webonary.org/abau/; IPA: Abau orthography phonemic as in row
     kos: ["mah", "mæ"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "mah1 N. grass. Mah soko kapack pa nga fuhsack." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ah [æ] (lah 'branch'); row ahtro /ætro/
+    mic: ["msigu", "əmsiɡu"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry msigu "msigu — Translation: Hay or grass; noun inanimate; Meanings: hay, grass; plural msigu'l 'grass(pl), grasses'; Pronunciation Guide: êm·si·gu" https://www.mikmaqonline.org/entries/m/msigu/msigu.html; IPA: dictionary pronunciation guide êm·si·gu
+    dbl: ["yidir", "ˈjidiɻ"],  // Rosetta Project, Dyirbal Swadesh List (rosettaproject_dbl_swadesh-1) "grass: yidiɹ̣" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: list gives yidiɹ̣ (retroflex approximant); Dixon/row spelling r = ɻ (gagara → ˈɡaɡaɻa)
   }
 };

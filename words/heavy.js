@@ -673,6 +673,8 @@ WORDS.heavy = {
     aau: "plain",
     dsh: "plain",
     crx: "plain",
+    cay: "plain",
+    fra_jer: "pensare",
   },
   family2: {
     zh_xa: "zhong",
@@ -1321,5 +1323,7 @@ WORDS.heavy = {
     aau: ["low", "low"],  // SIL PNG Abau dictionary (Webonary, abau) "low [n] heavy | ex: Yia-now somokwe low-peyp nuw-wak. = The fire-wood is very heavy." https://www.webonary.org/abau/; IPA: regular orthography (row lowswa /lowswa/)
     dsh: ["ɗigir", "ɗiɡir"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "ʼdígir [ADJ] heavy" https://www.webonary.org/daasanach/; IPA: implosive ʼd written ɗ, as the row writes its implosives (ɠileeb, ʄaa); tone left unmarked, as the row does
     crx: ["hoondaz̲", "hoːndaz"],  // Poser, Nak'albun Carrier Dictionary, entry 027686 "hoondaz̲ V it is heavy [∅ - daz̲ < daz̲₁ «heavy»] Imperfective Affirmative Stative Shape class: wh" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/027686.html; IPA: dictionary IPA [hundaz̪]; the row writes oo as oː (ootsʼun /oːtsʼun/) and z̲ as z
+    cay: ["ohsdeʼ", "ohsdeʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, verb-root list "[ahsdeˀ] 'heavy' — ohsdeˀ 'it is heavy'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Plain orthographic reading as row (cited as the stative like row new á:se:ʼ)
+    fra_jer: ["b'sant", "bzɑ̃"],  // English Wiktionary Norman b'sant, labelled Jersey (with Jersey audio Jer-b'sant.ogg) "b'sant (Jersey) heavy. From p'ser. Compare French pesant. Alternative form pésant." https://en.wiktionary.org/wiki/b'sant; IPA: Row orthography: an = ɑ̃, final t silent (grand /ɡrɑ̃/); b' before s marks the voiced cluster [bz]
   }
 };

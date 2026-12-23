@@ -599,6 +599,8 @@ WORDS.ice = {
     dtp_kzj: "isa",
     tkr: "plain",
     fkv: "jane",
+    ie: "plain",
+    rap: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1168,5 +1170,7 @@ WORDS.ice = {
     dtp_kzj: ["ais", "ais"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "ais English ice air batu (also: vaig pinokodou ice air batu)" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=ais; IPA: Transparent orthography. The source marks it as an English loan.
     tkr: ["мык", "mɨk"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "mık isim IV (-bı) Az buz лёд Eng ice" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=ice; IPA: The source writes Azerbaijani-based Latin. ı = /ɨ/ = Cyrillic ы, as in the row's гыргын /ɡɨrɡɨn/. Surface transliterated letter for letter into the row's Cyrillic.
     fkv: ["jää", "jæː"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob, N_fkvnob.xml "<l>jää</l> → <t>is</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular Kven/Finnish orthography as the row uses it (ä→æ, doubled vowel long; monosyllables unmarked like luː, mɑː)
+    ie: ["glacie", "ˈɡlatsie"],  // Interlingue Wiktionary, Apéndice:anglés-interlingue i (English–Interlingue word list) "ICE -- glacie (-al); (sweetmeat) gelate" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_i; IPA: regular Interlingue orthography as used in the row (c before i/e = ts, cf. Grecia /ˈɡretsia/, cordie /ˈkordie/)
+    rap: ["pape toʻe", "pape toʔe"],  // POLLEX-Online, Easter Island entries from Weber (Wbr) (CE.TOKE.2) "CE.TOKE.2 | Pape toʔe/toʔe | Ice (from Tahitian) Borrowed | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ; phonemic spelling
   }
 };

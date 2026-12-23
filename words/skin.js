@@ -698,6 +698,7 @@ WORDS.skin = {
     fkv: "plain",
     bm: "plain",
     cak: "plain",
+    auj: "plain",
   },
   family2: {
     tr: "teri",
@@ -1364,5 +1365,6 @@ WORDS.skin = {
     fkv: ["iho", "ˈiho"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>iho</l> → <t>hud</t> (nahka → skinn, hud, lær)" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography. iho is the human-skin word; nahka is first glossed 'skinn' (hide).
     bm: ["wolo", "wolo"],  // Bamadaba (Vydrin et al.), g.htm via Wayback Machine "gòlo ... Voir entrée principale : wòlo . n. 1 • peau. wòlo bɔ́ enlever la peau, dépouiller ... 3 • cuir." https://web.archive.org/web/2025/https://cormand.huma-num.fr/Bamadaba/lexicon/g.htm; IPA: Orthography is phonemic and the letters map one to one. Main entry is wòlo, with gòlo as variant.
     cak: ["tzʼumal", "tsʼumal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "tz'umal piel o cuero | Blair 1981: "piel tz'um (s) ... leather, skin ... tz'umal (s:s)"" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (tzʼ→tsʼ, as in tsʼikin)
+    auj: ["glìm", "ɡlim"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root GLM1 "glìm [m.] pl. glìmən 'skin' — glîm, glīm-(énnes) [PT:XV] — P: pelle; M: peau" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; monosyllable without stress mark as in the row (tmùrt → tmurt)
   }
 };

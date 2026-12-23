@@ -695,6 +695,10 @@ WORDS.uncle = {
     bnn: "one",
     pon: "split",
     ssf: "unknown",
+    arp: "split",
+    vep: "unknown",
+    yap: "unknown",
+    kwk: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1332,5 +1336,9 @@ WORDS.uncle = {
     bnn: ["pantamaun", "pantamaun"],  // 原住民族語言線上詞典 (ILRDF), 郡群布農語 "pantamaun [郡群布農語] = 伯父；叔叔；舅舅" https://e-dictionary.ilrdf.org.tw; IPA: Regular orthography
     pon: ["ullap", "ulːap"],  // Rehg, Sohl & Andreas, New Pohnpeian-English Online Dictionary (pnp-u page, Wayback 2024) "ullap n. (3sg. ullepe) uncle, of the same clan; any person one's mother would call brother. (ullapitik = maternal uncle, mother's youngest brother)" https://web.archive.org/web/2024/https://www2.hawaii.edu/~rehg/pnp-u.htm; IPA: Doubled ll = geminate lː; other letters as is
     ssf: ["pan'amaan", "panʔamaan"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "panʼamaan | root ama1 | （伯父；叔叔）通稱" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ' → ʔ (mara'in /maraʔin/); paternal uncle general term
+    arp: ["nési", "nési"],  // Arapaho Lexical Dictionary (Cowell et al., online database), entry nesi; Dictionary of the Arapaho Language 2012 s.v. UNCLE "nesi (na.oblposs) "uncle, my, mother's brother, my" underlying form: nésih ... Terms refers only to mother's brothers. Father's brothers are 'father'." https://verbs.colorado.edu/arapaho/public/view_search; IPA: Accented underlying form nésih, written without the final underlying h the way the headword is. Possessed 'my' form, like the row's mother néinoo and father neisónoo. Arapaho calls the father's brother 'father'.
+    vep: ["däd'", "dædʲ"],  // VepKar Open corpus of Veps and Karelian (Karelian Research Centre RAS), dictionary lemma däd' (Veps) "däd' — Noun — uncle (search: дядя)" IPA: Regular Veps orthography: ä = æ, ' = palatalization (the row writes sur' /surʲ/). Monosyllable, so no stress mark, as in mam /mam/.
+    yap: ["toengiin", "tøŋiːn"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.175 (tekinged.com scan) "uncle — an uncle who takes care of his sister's children if they die: waag2. his uncle: toengiin." https://tekinged.com/books/yapese_dict/images/page-191.png; IPA: oe = ø, ng = ŋ, ii = iː. Possessed 'his' form, like the row's chitiningin 'his mother'.
+    kwk: ["ḵ̕wa̱liʼ", "qʼʷəliʔ"],  // FirstVoices Kwak̓wala dictionary, entry ḵ̕wa̱li' (source: Esther Alfred) "ḵ̕wa̱li' — uncle" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/c25ae183-03c2-4e84-a713-389d89aae7f3; IPA: U'mista orthography as the row uses it: ḵ̕w = qʼʷ (ḵ̕wax̱ /qʼʷaχ/), a̱ = ə, final ' = ʔ.
   },
 };

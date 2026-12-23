@@ -727,6 +727,8 @@ WORDS.die = {
     aau: "plain",
     mus: "plain",
     osa: "plain",
+    mic: "plain",
+    yap: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1426,5 +1428,7 @@ WORDS.die = {
     aau: ["lokrue", "lokɾue"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "lokrue v die uwr pa po lokrue the men died" https://cloud-api.webonary.org/v1/search/entry/abau?text=die; IPA: row rule r→ɾ, ue kept (cf. row yaprue /japɾue/)
     mus: ["eletv", "ilitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "eletv il-íta pl. pvsvtketv verb 1 to die (of one) ... Elepvtēt os. He is dead." https://cloud-api.webonary.org/v1/search/entry/muscogee?text=die; IPA: row rules e→i, final v→ə (cf. row hompetv /hompitə/, esketv /iskitə/)
     osa: ["cʼé", "tsʔé"],  // Osage dictionary (Webonary, slug 'osage'; Osage-script entries) "𐓊'𐒷 𐓊'𐒷́ adjective 1 die 2 be dead 3 death ... listed as an adjective, but it is conjugated as a verb" https://cloud-api.webonary.org/v1/search/entry/osage?text=die; IPA: Osage script TSA+ʼ+E(acute) = Latin cʼé; row rule cʼ→tsʔ (cf. row ðaacʼé /ðaːtsʔé/)
+    mic: ["nepg", "nepk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry nepg "nepg — Translation: He/she is dead; Part of Speech: verb animate intransitive ... Pa'qala'i, mu nutmawas nepgaq! 'I'm shocked, I didn't know he/she had died!' Pronunciation Guide: nepk" https://www.mikmaqonline.org/entries/n/nepg/nepg.html; IPA: Taken from the dictionary's pronunciation guide 'nepk'; final g = k by the row rule. Animate intransitive 3sg verb, like the row's nepat 'sleep'. The example sentence uses it for 'had died'.
+    yap: ["loel / yiimʼ", "løl / jiːmʼ"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.103 (tekinged.com scan) "die — to die: loel, yiim'." https://tekinged.com/books/yapese_dict/images/page-119.png; IPA: Jensen orthography as the row uses it: oe = ø (goenöw /ɡønøw/), y = j, ii = iː, C' = glottalized consonant written ʼ (yal' -> yalʼ /jalʼ/). Both are listed as plain 'to die'.
   }
 };

@@ -650,6 +650,9 @@ WORDS.bite = {
     enf: "plain",
     sel: "plain",
     yux: "plain",
+    tsu: "plain",
+    kwk: "plain",
+    tsi: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1257,5 +1260,8 @@ WORDS.bite = {
     enf: ["sekruguɕ", "sækruɡuɕʲ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 854_bite "enf 854_bite: сԑкругуҫь [s æ k r u g u ɕʲ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised like the row's drink ihruguɕ /ihruɡuɕʲ/ and four tet /tæt/ (ԑ → e)
     sel: ["сөтыӄа", "søtɨqa"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 854_bite "sel 854_bite: сөтыӄа [s ø t ɨ q a]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -ӄа infinitive like the row
     yux: ["тодээ-", "todeː"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 854_bite "yux 854_bite: todē- [t o d eː]; keriləš-" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; stem with a hyphen like the row's drink ӧгэйи-; long vowel doubled (мээмээ /meːmeː/)
+    tsu: ["boecʉ", "boetsɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "boecʉ | 咬" https://e-dictionary.ilrdf.org.tw/; IPA: row rules c→ts, ʉ→ɨ
+    kwk: ["ḵ̓a̱xʼid", "qʼəxʔid"],  // FirstVoices Kwak'wala dictionary "ḵ̓a̱x'id | bite, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=bite&domain=translation&types=word; IPA: U'mista orthography: ḵ̓→qʼ, a̱→ə, '→ʔ (row la̱ḵ̕wa̱s /ləqʼʷəs)
+    tsi: ["ḵʼaay", "qʼaːj"],  // FirstVoices Sm'algyax dictionary "ḵ'aay | bite; bite off" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=bite&domain=translation&types=word; IPA: row rules ḵʼ→qʼ, aa→aː, y→j
   }
 };

@@ -676,6 +676,7 @@ WORDS.kiss = {
     szy: "suck",
     mrq: "smell",
     ik: "smell",
+    vep: "plain",
   },
 
   routes: {
@@ -1284,6 +1285,7 @@ WORDS.kiss = {
         szy: "plain",
         mrq: "plain",
         ik: "plain",
+        vep: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1899,5 +1901,6 @@ WORDS.kiss = {
     szy: ["micepcep", "mitsəptsəp"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "micepcep | 親吻 ; cepcep | 吸；吻" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography c=ts, e=ə
     mrq: ["honi", "honi"],  // POLLEX-Online, PN.SOGI, Marquesas entry citing Académie Marquisienne dictionary (Atl) "Marquesas | PN.SOGI | Hoki (MQN), honi (MQS) | Flairer, sentir; baiser ... Embrasser, kiss. (Atl)" https://pollex.org.nz/; IPA: row is South Marquesan (person=ʻenana); orthography = IPA
     ik: ["kunik", "kunik"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "kunik n. kiss. / kunik- vt. ... 2) to kiss someone with the lips" https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
+    vep: ["čuk", "tʃuk"],  // VepKar Open corpus of Veps and Karelian, lemma 24522 čuk (Veps, New written Veps paradigm) "čuk — Noun — ru: поцелуй; phrase: antta čukoid 'поцеловать (букв. дать поцелуи)'; kacu, mitte laskav laps', kaiken baboile čukoid andab" http://dictorpus.krc.karelia.ru/en/dict/lemma/24522; IPA: Regular Veps orthography: č = tʃ. VepKar also lists the synonyms cuk and čoksuine (поцелуй). I chose čuk because it is the one with usage examples.
   },
 };

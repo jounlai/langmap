@@ -674,6 +674,10 @@ WORDS.nail = {
     tiw: "plain",
     pot: "plain",
     fkv: "kunce",
+    cay: "plain",
+    ruq: "unguis",
+    frr_amr: "naglaz",
+    atj: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1317,5 +1321,9 @@ WORDS.nail = {
     tiw: ["munaga", "munaɡa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "munaga Variant: ... Modern_Tiwi: munanga. noun, nail (finger or toe), claw (of animal). See: kirimunaga; milimunaga." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (g→ɡ as in puŋintaɡa). Kirimunaga 'fingernail' is built on it (kiri- 'hand' + munaga 'nail').
     pot: ["shkesh", "ʃkəʃ"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation), potawatomidictionary.com "shkesh | finger nail | Noun An. (also: nshkesh | fingernail mine)" https://www.potawatomidictionary.com/; IPA: The row's regular orthography mapping (sh→ʃ, e→ə, as in mskwə, ʃtəɡwan)
     fkv: ["kynsi", "ˈkynsi"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>kynsi</l> → <t>negl</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography
+    cay: ["ojíʼehdaʼ", "odʒíʔehdaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, ch. on noun roots and noun-root list "ojíˀehdaˀ, ojíˀohdaˀ (o-jíˀehd/jiǫˀd-aˀ 3s.p-fingernail-nsf) 'fingernail'; list: 'fingernails, toenails, animal nails, claws'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: j = dʒ (row ojíkeʼdaʼ /odʒíkeʔdaʔ/), ˀ = ʔ
+    ruq: ["ungľă", "ˈunɡʎə"],  // IE-CoR (lexibank/iecor CLDF) Megleno-Romanian 'nail'; Saenko Romance (lexibank saenkoromance) 'claw (nail)'; Capidan, Dicționar meglenoromân s.v. Úngl'ă "IE-CoR: úngľă; Saenko: ˈungʎ-ə {úngľă}; Capidan: 'Úngľă f. Unghie'" https://github.com/lexibank/saenkoromance; IPA: Saenko Romance phonemic form ˈunɡʎə; ľ = ʎ as row ureacľă /uˈre̯akʎə/
+    frr_amr: ["naiel", "ˈnaːjəl"],  // English Wiktionary North Frisian naiel, labelled Föhr-Amrum (kaikki.org North Frisian dump) "naiel (Föhr-Amrum) masculine: fingernail, toenail; IPA [ˈnaːjəl]" https://en.wiktionary.org/wiki/naiel; IPA: Dictionary IPA
+    atj: ["ockaci", "oʃkaʃiʷ"],  // French Wiktionary Atikamekw ockaci (kaikki.org frwiktionary Atikamekw extract) "ockaci \ockaciʷ\ — nom (anatomie): Ongle." https://fr.wiktionary.org/wiki/ockaci; IPA: Source pronunciation with final ʷ (as row omisitai /omisitaiʷ/); c = ʃ by row convention
   }
 };

@@ -635,6 +635,10 @@ WORDS.worm = {
     cng: "plain",
     tsj: "plain",
     fkv: "mato",
+    arp: "plain",
+    mic: "plain",
+    tsu: "plain",
+    kgg: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1240,5 +1244,9 @@ WORDS.worm = {
     cng: ["qhsɑ bu lu", "qʰsɑ bu lu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Mawo Qiang = Northern Qiang) "MawoQiang 166_earthworm: qhsɑ bu lu (insect-worm 169: bu lu)" https://github.com/lexibank/suntb; IPA: Source IPA; row surfaces equal Sun's Mawo forms (water tsə, eat dzə, grass dʐu), h→ʰ in IPA as in row khuə→kʰuə
     tsj: ["jiŋbu", "jiŋbu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo/Medog Tsangla) "MotuoTsangla 166_earthworm: jiŋbu (insect-worm 169: bu)" https://github.com/lexibank/suntb; IPA: Source IPA; row already matches Sun's Motuo forms (sky ŋam, water ri, fire mi) and has IPA-form surfaces (pʰabaŋ, roŋɕambu)
     fkv: ["mato", "ˈmɑto"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "mark — f.eks. metemark: mato" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: a=ɑ, initial stress (kaikki /ˈkɑikːi/)
+    arp: ["béexoubíísee", "béexoubíːseː"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Worm: anim. noun; beexoubiisee' "beexoubiisee (na) "worm" underlying form: béexoubíísee ... (1) "worm" (2) "caterpillar"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography; ée (unequal accent) kept as two vowels as row hoʼóowúʼ /hoʔóowúʔ
+    mic: ["weti", "wedi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: Worm Part of Speech: noun animate Meanings: worm ... Pronunciation Guide: we·di" https://mikmaqonline.org/entries/w/weti/weti.html; IPA: dictionary pronunciation guide we·di
+    tsu: ["polo", "polo"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "polo | 蚯蚓" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: orthography read as written
+    kgg: ["koliŋa", "koliŋa"],  // Rosetta Project Kusunda Swadesh List (archive.org rosettaproject_kgg_swadesh-1) "worm: koliŋa" https://archive.org/download/rosettaproject_kgg_swadesh-1/kgg.txt; IPA: source transcription; row writes ŋ (iŋdzũ)
   }
 };

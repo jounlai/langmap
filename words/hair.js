@@ -770,6 +770,10 @@ WORDS.hair = {
     tiw: "plain",
     pot: "plain",
     cak: "plain",
+    auj: "plain",
+    mic: "plain",
+    vep: "plain",
+    dbl: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1524,5 +1528,9 @@ WORDS.hair = {
     tiw: ["kayimwaga", "kajimʷaɡa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "kayimwaga Variant: ... Modern_Tiwi: kayimoga. noun, hair (of head), foliage, leaves. Syn: murrula." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (y→j; Cw→Cʷ as in tokʷampini, pʷadʒa)
     pot: ["winses", "winsəs"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "winses | hair (single strand) | Noun In. (cf. nékdosha winsesen | horse hair)" https://www.potawatomidictionary.com/; IPA: Regular row orthography (e→ə). The gloss is a single hair strand; no other plain hair noun is listed.
     cak: ["wiʼaj", "wiʔax"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011) "cabello rismal wi'aj, wi'aj | rismal wi'aj, wi'aj cabello" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (ʼ→ʔ, j→x)
+    auj: ["ažəvú", "aʒəˈvu"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root ŽV "ažəvú, ažə̀vu [m.] pl. əžəvùwən ? 'hair' — P: capelli, peli; ◃afĕttîu n ažévū 'one hair'" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription, first-listed accentuation; ž = ʒ as in the row (žlàn → ʒlan)
+    mic: ["usapun", "usabun"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry usapun "usapun — Translation: His/her hair; noun inanimate; Meanings: hair of head, hair; nusapunn 'my hair(p)'; Pronunciation Guide: u·sa·bun" https://www.mikmaqonline.org/entries/u/usapun/usapun.html; IPA: dictionary pronunciation guide u·sa·bun; possessed 3rd-person form like the row's head unji
+    vep: ["tukad", "ˈtukad"],  // VepKar / dictorpus (KarRC RAS), Veps meaning search 'hair' "tukad — Noun (pluralia tantum) — hair (beside hibuz, Noun, 'hair' = a single hair)" http://dictorpus.krc.karelia.ru/en/dict/lemma?search_lang=1&search_meaning=hair; IPA: Veps standard orthography; initial stress as in the row (vauged → ˈvauɡed)
+    dbl: ["murray", "ˈmuraj"],  // Rosetta Project, Dyirbal Swadesh List (archive.org rosettaproject_dbl_swadesh-1, dbl.txt): 'hair: muray' (trill r; retroflex written ɹ̣ elsewhere in the list) "hair: muray (main forms; bracketed alternants [gumuray], [ɟilmuray])" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: Dixon orthography as the row uses it: r = retroflex continuant ɻ (gagara → ˈɡaɡaɻa), y = j; initial stress [verifier: Confirmed in dbl.txt ('hair: muray'), but the list writes the retroflex continuant as ɹ̣ (grass yidiɹ̣, man yaɹ̣a, heart ɹ̣ulgu) and uses plain r for the trill ]
   }
 };

@@ -722,6 +722,7 @@ WORDS.tail = {
     aau: "plain",
     pqm: "plain",
     osa: "plain",
+    cay: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1423,5 +1424,6 @@ WORDS.tail = {
     aau: ["orow", "oɾow"],  // Abau Dictionary (SIL PNG, Webonary) "orow 2 n tail — Huok so orow The tail of a pig" https://www.webonary.org/abau/; IPA: row rule r→ɾ (cf. worim /woɾim)
     pqm: ["ʼsoqon", "sokʷon"],  // Peskotomuhkati-Wolastoqey Language Portal "'soqon — h/ tail" https://pmportal.org/dictionary/s/soqon; IPA: row rules q→kʷ, initial ʼ not in IPA (cf. ʼsisoq /sisokʷ)
     osa: ["sį́įce", "sĩ́ːtse"],  // Osage Dictionary (Webonary 'osage') "𐓆𐒻͘𐓊𐒷 / 𐓆𐒻̋͘𐓊𐒷 noun tail, animal's tail" https://www.webonary.org/osage/; IPA: script transliteration (̋ long accented, ͘ nasal, 𐓊 = c /ts/)
+    cay: ["oʼnhę́htsaʼ", "oʔnhɛ̃́htsaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, noun-root list "[ˀnhęhtsa, ˀnhwęhtsa] oˀnhę́htsaˀ, oˀnhwę́htsaˀ 'tail of an animal'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: ę = ɛ̃, ˀ = ʔ, accent kept
   }
 };

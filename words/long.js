@@ -708,6 +708,10 @@ WORDS.long = {
     esu: "plain",
     bm: "plain",
     pqm: "plain",
+    mic: "plain",
+    yap: "plain",
+    tsi: "plain",
+    kwk: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1390,5 +1394,9 @@ WORDS.long = {
     esu: ["takʼuq", "takːuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "take- to be long x tak'uq it is long / taktauq uutun it is as long as this one" https://archive.org/details/micro_IA41153349_0993; IPA: apostrophe marks gemination as in row's nerʼuq /nəʁːuq/; 3sg like assirtuq good
     bm: ["ka jan", "ka dʒã"],  // An ka taa Bambara/Jula dictionary (Coleman Donaldson), dictionary.ankataa.com "jǎn vq/adj. 1 • tall, long; grand, long. Cɛ̀ jan ̀ bɛ yàn. There's a tall man here." https://dictionary.ankataa.com/search.php?input=long&search=english; IPA: Quality verb with ka, as in the row's good 'ka ɲi' and big 'ka bon'; j = dʒ (ji /dʒi/); final n = nasal vowel
     pqm: ["pittokot", "pittokot"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "pittokot, pihtatokot ⇒ (something string-like, story, etc.) it is long; pittoksu ⇒ (rope, string, snake) s/he is long" https://pmportal.org/search?query=%22is+long%22; IPA: Regular orthography; double letters kept, as in the row's lossomu /lossomu/
+    mic: ["pittaq", "bitːax"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry pittaq "pittaq — Translation: It is long; Part of Speech: verb inanimate intransitive; Meanings: long ... Pronunciation Guide: bit·tahk" https://www.mikmaqonline.org/entries/p/pittaq/pittaq.html; IPA: Row rules: initial p = b, tt = tː, final q = x (pittalu /bitːalu/, maqtawe'g /maxtaweːɡ/). Matches the guide bit·tahk. Inanimate 3sg, like the row's big mesgi'g.
+    yap: ["nʼuw", "nʼuw"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.130 (tekinged.com scan) "long — long, tall: n'uw1." https://tekinged.com/books/yapese_dict/images/page-146.png; IPA: Jensen n' = glottalized n, written nʼ as in the row's rain cell nʼuw /nʼuw/. Homonym lock: Jensen numbers this n'uw1, separate from rain n'uw.
+    tsi: ["ʼnuunk", "ʔnuːnk"],  // FirstVoices Sm'algya̱x dictionary, entry 'nuunk "'nuunk — long — Intransitive Verb (plural 'nik'nuunk 'long; tall; long time (pl.)')" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/d8ba883b-df7b-46ae-8c71-4c1dd6326745; IPA: Row rules: ʼ = ʔ (ʼwaan /ʔwaːn/), uu = uː.
+    kwk: ["ga̱lt̓a", "ɡəltʼa"],  // FirstVoices Kwak̓wala dictionary, entry ga̱lt̓a (source: Lorraine Hunt) "ga̱lt̓a — long (cf. ga̱lt̓a̱x̱u 'long neck', ga̱lt̓adzi 'long, something really...')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/3dd78789-57c0-4490-9f11-7ea18f996ee2; IPA: Row rules: a̱ = ə, t̓ = tʼ (t̓ut̓u /tʼutʼu/).
   }
 };

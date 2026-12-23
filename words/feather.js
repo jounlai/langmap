@@ -680,6 +680,10 @@ WORDS.feather = {
     dsh: "plain",
     osa: "plain",
     crx: "plain",
+    orh: "plain",
+    tsu: "plain",
+    niu: "bulu",
+    kwk: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1332,5 +1336,9 @@ WORDS.feather = {
     dsh: ["baalle", "baːle"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "baalle [N] feather" https://www.webonary.org/daasanach/; IPA: row convention: doubled vowel = ː, geminate written single in the IPA (ʔurro /ʔuro/, dhuunna /ðuːna/)
     osa: ["mą́šǫ", "mã́ʃõ"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓇𐓂͘ [noun] feather; feathers of certain kinds of birds (such as eagle, hawk, and macaw)" https://www.webonary.org/osage/; IPA: pronunciation field transliterated; š=ʃ
     crx: ["tsʼuntʼa", "tsʼuntʼa"],  // Poser, Nak'albun Carrier Dictionary, entry 071939 "ts'unt'a N feather (IPA [tsʼʌntʼa])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/071939.html; IPA: dictionary IPA with the row's u
+    orh: ["ʃuptʃu", "ʃuptʃu"],  // WOLD Oroqen, meaning 4-393 'the feather' "Oroqen | the feather | ʃuptʃu | segments ʃ u p tʃ u" https://wold.clld.org/; IPA: WOLD phonemic form; row writes surface = IPA
+    tsu: ["mʼumʼu", "mʔumʔu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "mʼumʼu | 毛，鬚，羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ (cf. cucʼu /tsutsʔu)
+    niu: ["fulu", "fulu"],  // POLLEX-Online, entry MP.FULU.1 (Niue, Sperlich 1997) "Niue | Fulu | Hair, feathers" https://pollex.org.nz/entry/fulu.1/; IPA: regular Niuean orthography read as written
+    kwk: ["t̕sa̱lt̕sa̱lka", "tsʼəltsʼəlka"],  // FirstVoices Kwak'wala dictionary "t̕sa̱lt̕sa̱lka | feather(s)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=feather&domain=translation&types=word; IPA: U'mista orthography: t̕s→tsʼ (row ʼwat̕si /ʔwatsʼi), a̱→ə
   }
 };

@@ -692,6 +692,11 @@ WORDS.say = {
     esu: "plain",
     fkv: "sanoidak",
     enf: "plain",
+    arp: "plain",
+    auj: "plain",
+    win: "plain",
+    cro: "plain",
+    dak: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1362,5 +1367,10 @@ WORDS.say = {
     esu: ["qanertuq", "qanəʁtuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "qaneq mouth (anatomical) and qaner- to speak, to utter * qanertuq he is speaking" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography e=ə, r=ʁ (cf. qaneryaraq /qanəʁjaʁaq/)
     fkv: ["sannoot", "ˈsɑnːoːt"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, V_nobfkv.xml) "si — sannoot (stem sano) 'For å si det mildt. — Kevveesti sanottunna.'; sanostaat" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: doubled consonant long (purra /ˈpurːɑ/), oo=oː, a=ɑ, initial stress
     enf: ["mad", "madʲ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 981_say "enf 981_say: мадь [m a dʲ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised like the row's fly chid /tʃidʲ/
+    arp: ["nihii", "nihiː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012), s.v. SAY "SAY I am saying it: niihiinoo; he (she) said it: niihnihiit; say it!: nihii"; IPA: Imperative form, the form the row uses for eat (bii3íhi) and drink (béne). Doubled vowel = long. No pitch accent in the source.
+    auj: ["an-ìs", "aˈnis"],  // Marijn van Putten, A Grammar of Awjila Berber (2013), glossary root N2 "an-ìs [v.c*] 'to say; to say to s.o. (+ IO)' ... This verb always takes an automatic indirect object 3sg.m. pronoun suffix."; IPA: Van Putten's citation (imperative). The grave accent is stress, shown with ˈ as in the row (imìn /iˈmin/).
+    win: ["ée", "eː"],  // Comparative Siouan Dictionary, Hooca, set 'say' (Miner lexicon KM: 295) "say — Hooca ée 'say' (KM: 295); ee"; IPA: Doubled vowel = long, as in the row (hoo /hoː/). The row's IPA drops pitch accents on single-syllable words.
+    cro: ["sheé", "ʃeé"],  // Comparative Siouan Dictionary, Crow, set 'say' (RGG: 51) "say — Crow sheé 'say' (RGG: 51); also he 'quotative' (RG)"; IPA: Row orthography: sh = ʃ, accent kept (cf. xoóxaashe /χoóχaːʃe/).
+    dak: ["éya", "éja"],  // S. R. Riggs, A Dakota-English Dictionary (1890), archive.org djvu text; also Comparative Siouan Dictionary, Dakota 'say' (SRR: 118) "e'-ya, v. to say anything — epa, eha, ... eyapi"; IPA: Riggs marks the accent (e'-ya). y = j and the accent is kept, as in the row (yúta /júta/).
   }
 };

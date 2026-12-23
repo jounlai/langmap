@@ -467,6 +467,7 @@ WORDS.electricity = {
     kln: "steam",
     pyu: "lightning",
     fkv: "amber",
+    arp: "plain",
   },
   family2: {
     fkv: "spark",
@@ -905,6 +906,7 @@ WORDS.electricity = {
         kln: "loan",
         pyu: "loan",
         fkv: "loan",
+        arp: "plain",
       },
       family2: {
         de: "shift",
@@ -1338,6 +1340,7 @@ WORDS.electricity = {
         kln: "plain",
         pyu: "den",
         fkv: "elektr",
+        arp: "plain",
       },
       family2: {
         am: "korent",
@@ -1775,5 +1778,6 @@ WORDS.electricity = {
     kln: ["sitimet", "sitimet"],  // Freelang Kipsigis-English online dictionary "electricity (1 results) | Electricity | Sitimet" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; from Swahili stima
     pyu: ["dinki", "dinki"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 (南王卑南語) "dinki | root dinki | （外來語自日語）電; midinki | 有電" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography; all letters have their IPA values
     fkv: ["elektriski / sähkö", "ˈelektriski / ˈsæhkø"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "elektrisitet — elektriski, elektrisiteetti, sähkö; strøm (elektrisitet) — virta, elektrisiteetti, sähkö" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: ä=æ, ö=ø, h=h, initial stress
+    arp: ["ceheekuut", "tʃeheːkuːt"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ELECTRICITY "ELECTRICITY ceheekuut" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, double vowels long
   }
 };

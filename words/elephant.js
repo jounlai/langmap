@@ -819,6 +819,7 @@ WORDS.elephant = {
     dsh: "plain",
     mus: "plain",
     osa: "plain",
+    arp: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1585,5 +1586,6 @@ WORDS.elephant = {
     dsh: ["arab", "arab"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "árab N 1 elephant (AMH-zahon) ndovu Loxodonta africana 2 butterfly (AMH-birrabiro) kipepeo" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=elephant; IPA: regular orthography, tone dropped; same word as the row's butterfly arab (one entry with both senses — homonym lock)
     mus: ["yopo-lowake", "jopo lowaki"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "yopo-lowake ’yopo:-lowá:k-i noun elephant" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=elephant; IPA: stated form; row rules y→j, e→i, hyphen as space in IPA (cf. row fo-encvmpe /fo intʃəmpi/)
     osa: ["níita", "níːta"],  // Osage dictionary (Webonary, slug 'osage') "𐓁𐒻𐓈𐒰 𐓁𐒻̋𐓈𐒰 1 elephant La Flesche notes ... 'The bones of great animals were frequently found in banks by the people of this tribe ... which they indiscriminately called by this name.'" https://cloud-api.webonary.org/v1/search/entry/osage?text=elephant; IPA: script NA I(double acute) TA A = níita; same spelling as the separate entry 'flood' (homonym)
+    arp: ["benéesetéét", "benéesetéːt"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Elephant: ... beneeseteet (refers to "large ears")' "beneeseteet (na/vai.incorp) "elephant" underlying form: benéesetéét ... (1) "elephant"; scientific: Loxodonta africana (African); Elephas maximus (Asian)" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography; equal-accent doubled vowel = length
   },
 };

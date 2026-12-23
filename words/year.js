@@ -796,6 +796,8 @@ WORDS.year = {
     kdt: "plain",
     aau: "jera",
     crx: "plain",
+    arp: "plain",
+    har: "am",
   },
   family2: {
     arq: "sanat",
@@ -1573,5 +1575,7 @@ WORDS.year = {
     kdt: ["tmɑː", "tmɑː"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Sidwell 2005 set) "year tmɑɑ Kui Pra1978:C:Sid2005~887-1; year tmɑː Kui Pra1978:C:2638" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription
     aau: ["yia", "jia"],  // SIL PNG Abau dictionary (Webonary, abau) "yia [n] year | ex: yia kiy-kin kiy-kin = year after year" https://www.webonary.org/abau/; IPA: row rule y→j
     crx: ["nawhudiz̲ut", "naxʷudizut"],  // Poser, Nak'albun Carrier Dictionary, entry 048122 "nawhudiz̲ut N year ... 'Ilhoh nawdiz̲ut. One year." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/048122.html; IPA: dictionary IPA [naxʷʌdiz̪ʌt]; row wh = xʷ (whunizyat /xʷunizjat/), u = u
+    arp: ["cec", "tʃetʃ"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Year: cec (also: winter)' "cec (ni) "year" underlying form: cec ... (1) "winter, year"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row rule c = tʃ (néc /nétʃ)
+    har: ["amat", "ɑmɑt"],  // Rosetta Project Harari Swadesh List "year: amat" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription; a = ɑ as row ḥarat /ħɑrɑt
   }
 };

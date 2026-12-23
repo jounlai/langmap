@@ -626,6 +626,8 @@ WORDS.grease = {
     mus: "plain",
     osa: "plain",
     cak: "plain",
+    arp: "plain",
+    ter: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1226,5 +1228,7 @@ WORDS.grease = {
     mus: ["neha", "niha"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "neha nihá: noun fat, grease, lard, oil, gasoline" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=grease; IPA: stated form nihá:; row rule e→i (row leaves final length/stress unmarked, cf. ehe /ihi/)
     osa: ["wéli", "wéli"],  // Osage dictionary (Webonary, slug 'osage') "𐓏𐒷𐒿𐒻 𐓏𐒷́𐒿𐒻 noun 1 oil 2 lard 3 grease 4 grease or similar substance (such as shoe polish) 5 gasoline" https://cloud-api.webonary.org/v1/search/entry/osage?text=grease; IPA: script WA E(acute) LA I = wéli, read as written
     cak: ["qʼanal", "qʼanal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'grasa k'anal (adj:s) grease' "q'anal grasa ; saqq'anal manteca grasa" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: ALMG orthography read as written (cf. row qʼeq /qʼeq/)
+    arp: ["cebitee", "tʃebiteː"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry GREASE "GREASE cebitee; I have eaten too much fat, grease: neneeti'ininoo" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, ee = eː
+    ter: ["xikixi", "ʃikiʃi"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "xikixi n. 1) graxa. 2) banha. Eno xikixi vo'okuke ra hoyeno." https://archive.org/details/terenadicionario; IPA: Row orthography: x = ʃ (as in káxe → ˈkaʃe). Stress is unmarked in the source
   }
 };

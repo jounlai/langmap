@@ -683,6 +683,10 @@ WORDS.hear = {
     clk: "plain",
     ers: "plain",
     bca: "plain",
+    auj: "plain",
+    mic: "plain",
+    win: "plain",
+    wym: "plain",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1336,5 +1340,9 @@ WORDS.hear = {
     clk: ["a55hɹoŋ55", "a˥˥hɹoŋ˥˥"],  // STEDT database (Matisoff et al.), Idu, Sun Hongkai et al. 1991 (Sun H 91 IduQ), the row's own source "a⁵⁵hɹoŋ⁵⁵ | hear | Idu | Sun H 91 IduQ | 3.6.7" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=hear&lg=Idu; IPA: Sun 1991 transcription with Chao tone digits; the row writes digits in the surface (mɑ55tɕi55) and tone letters in the IPA
     ers: ["bɐȵi", "bɐ˧˧ɲi˥˥"],  // STEDT database (Matisoff et al.), Ersu, Sun Hongkai et al. 1991 (Sun H 91 ErsQ), the row's own source "bɐ³³ ȵi⁵⁵ | hear | Ersu | Sun H 91 ErsQ" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=hear&lg=Ersu; IPA: Sun 1991 transcription with Chao tones. The row writes the surface without tones and ȵ as ɲ in the IPA (ȵokuɑ /ɲo˧˧kuɑ˧˧/)
     bca: ["tɕʰæ̃", "tɕʰæ̃˥˥"],  // STEDT database (Matisoff et al.), Bai (Jianchuan), Zhao 1990; also Huang & Dai 1992 TBL tɕhã⁵⁵tiə̱³³ "tɕʰæ̃⁵⁵ | hear | Bai (Jianchuan) | Zhao 90 | 3.6.7" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=hear&lg=Bai%20(Jianchuan); IPA: Source transcription with Chao tone; the row's IPA-style surfaces drop tones (su /su˥˥/)
+    auj: ["əsə́l", "əˈsəl"],  // Marijn van Putten, A Grammar of Awjila Berber (Libya), Leiden PhD 2013, glossary root SL1 "əsə́l, àsəl [v.cc*] 'to hear' ... imp. sg. esél, ásel"; IPA: Cited as the imperative, as van Putten cites all verbs and as the row cites eat (əčč) and drink (šu). The accent on ə is the stressed vowel, written with ˈ as in the row.
+    mic: ["nutg", "nutk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry nutg "nutg — Translation: He/she hears it; verb ... Ntue'm nest'g ugwisunnm ta'n tujiw nutg. Pronunciation Guide: nutk"; IPA: From the pronunciation guide nutk. 'He/she hears it' is the same form as the row's see cell nemitoq 'he/she sees it'.
+    win: ["nąąxgų́", "nãːxˈɡũ"],  // Comparative Siouan Dictionary, Hooca, set 'hear' (Miner lexicon KM: 2266) "hear — Hooca nąąxgų́ 'hear, understand' (KM: 2266)"; IPA: Row orthography: ąą = ãː, ų = ũ. The accent is shown as stress (ˈ), as in the row's hiicgé /hiːˈtʃɡe/.
+    wym: ["fulgia", "ˈfulɡja"],  // English Wiktionary, Vilamovian entry fulgia (with audio by Józef Gara) and Module:Swadesh/data/wym no. 102 'hear' "fulgia — Verb — to hear; Swadesh list m[102] = {{term = "fulgia"}} (102 = hear)"; IPA: Row orthography: an infinitive in -gia/-kja is read as -ɡja/-kja with initial stress (tryŋkja /ˈtrɪŋkja/). Plain l = l.
   }
 };

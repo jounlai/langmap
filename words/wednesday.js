@@ -762,6 +762,8 @@ WORDS.wednesday = {
     gsw_als: "middle",
     bnn: "count",
     tiw: "god",
+    dak: "count",
+    cay: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1462,5 +1464,7 @@ WORDS.wednesday = {
     gsw_als: ["Mittwuch", "metvʊx"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB) II 784b, entry Mittwuch(e), via Trier Wörterbuchnetz open API (lemid W00128) "Mittwuch(e) [Metwùχ fast allg.; ‘Mittwuche’ Mü. Mat. 5, 52] m." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=W00128; IPA: ElsWB notation, given as 'fast allg.' (almost everywhere). ù = lax /ʊ/ as in the row's Hùnd /hʊnt/. χ = x. w is written v, as the row does (Wàsser /vɒsər/, zwei /tsvei/).
     bnn: ["asitau", "asitau"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "asitau | 郡群布農語 | 星期三" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as row asitasa
     tiw: ["wanijiyi", "wanidʒiji"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "wanijiyi Variant: waniji. From: English, temporal word. Wednesday. Category: Time." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (j→dʒ, y→j as in madʒipani). A loan from English Wednesday.
+    dak: ["Aŋpetuiyamni", "ãpetuijamni"],  // Williamson, An English-Dakota Dictionary (1902), archive.org anenglishdakota00willgoog "Wednesday, n. Anpetuiyamni." https://archive.org/details/anenglishdakota00willgoog; IPA: Row orthography as in its monday Aŋpetutokaheya /ãpetutokaheja/ and three yamni /jamni/: aŋpetu 'day' + i-yamni 'third'
+    cay: ["Ahsę́h Hadǫʼt", "ahsɛ̃́h hadõʔt"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, days of the week "Ahsę́h Hadǫˀt 'Wednesday' (ahsę́h 'three')" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row three ahsę́h /ahsɛ̃́h/; ǫ = õ, ˀ = ʔ
   },
 };

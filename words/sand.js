@@ -745,6 +745,10 @@ WORDS.sand = {
     lad: "harena",
     djr: "plain",
     tiw: "plain",
+    tsu: "plain",
+    ruq: "plain",
+    pkp: "qenay",
+    rap: "qenay",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1463,5 +1467,9 @@ WORDS.sand = {
     lad: ["arena", "aɾena"],  // Living Dictionaries — Djudeo-espanyol (Ladino) dictionary, entry 'arena', sources: Julia Peck, Ladino in contact (Istanbul Judeo-Spanish); Flori Senor Rosenthal, Nono's kisses "arena (f) — sand" https://livingdictionaries.app/djudeoespanyol/entry/RbELKw0qQ5NPCsDJKre8; IPA: Regular Judeo-Spanish spelling: r=/ɾ/ as in the row's madre madɾe. Stress is left unmarked, as everywhere in the row.
     djr: ["munathaʼ", "munat̪aʔ"],  // Yolŋu Matha Dictionary, Charles Darwin University (Zorc), entry id 5647 "munatha' | ground, soil, sand, earth Ext world, Earth grave sugar (dhambur entry: synonym munatha' (sand))" https://yolngudictionary.cdu.edu.au/word_details.php?id=5647; IPA: same word and IPA as row's earth=munathaʼ /munat̪aʔ/
     tiw: ["tingati", "tiŋati"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "tingati masculine noun. 1 • sand. Syn: nampirrangini, wujuwujini" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: same IPA as row's sugar=tingati /tiŋati/
+    tsu: ["efuefuʼu", "efuefuʔu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "efuefuʼu — 沙子" https://e-dictionary.ilrdf.org.tw/; IPA: ILRDF Tsou orthography as used in the row (ʼ = ʔ)
+    ruq: ["pisoc", "piˈsok"],  // Th. Capidan, Dicționar meglenoromân "Pisóc n. Nisip. La pusi pri disupra pisoc" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Pisóc); regular orthography as in row (c = k)
+    pkp: ["one", "one"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (AN.QONE) "AN.QONE | One | Sand | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography as in row
+    rap: ["ʻone", "ʔone"],  // POLLEX-Online, Easter Island entries from Fuentes (Fts) Diccionario rapanui (AN.QONE) "AN.QONE | ʔOne | Sand | (Fts)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ
   }
 };

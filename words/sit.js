@@ -706,6 +706,9 @@ WORDS.sit = {
     djr: "plain",
     ik: "plain",
     wbp: "plain",
+    arp: "plain",
+    auj: "plain",
+    hai: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1383,5 +1386,8 @@ WORDS.sit = {
     djr: ["nhina", "n̪ina"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry nhina (ID 6660); Usage SY = Southern Yolŋu, includes Dhuwal('mirr), the language group Djambarrpuyŋu belongs to "nhina Meaning: sit stay, stop at, live (in a place) be (in, at, on) ... Etymology: PY *nhina sit" https://yolngudictionary.cdu.edu.au/word_details.php?id=6660; IPA: Yolŋu orthography: nh = dental n̪, parallel to the row's th = t̪ and dh = d̪ (gurtha /ɡuɻt̪a/, dhä /d̪aː/)
     ik: ["aquppiruq", "aqupːiʐuq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012), entries aquppi- and saniga- "aquppi- vi. to sit. ... Putu aquppiruq sanigaani iknigum. Putu was sitting next to a fire." https://archive.org/details/inupiatuneskimodictionary; IPA: Attested 3sg -ruq form like the row's niġiruq; orthography r = ʐ, doubled consonant = long
     wbp: ["nyinami", "ɲinami"],  // Warlpiri Dictionary (Laughren, Hale et al., Warlpiri Lexicon Project, 2019 lexicon printout), entry nyinami "nyinami vsii. 1 • be, exist. ... 3 • ... yangka karrinja-wangu, ngunanja-wangu ... remain, sit, reside." https://archive.org/details/warlpiridictionary; IPA: Row orthography: ny = ɲ (nyanyi /ɲaɲi/); nonpast -mi citation like the row's ngarni
+    arp: ["ceenoku", "tʃeːnoku"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry SIT "SIT I am sitting: 3ii'okunoo; sit down!: ceenoku; sit down (pl.)!: ceenoku'" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Imperative form, matching the row's eat bii3íhi and drink béne, which are the dictionary's imperatives 'eat!' and 'drink!'. Orthography: c = tʃ, ee = eː; no accent marks in the source
+    auj: ["qim", "qim"],  // van Putten, A Grammar of Awjila Berber (2014), glossary QM1 "qim [v.c̄vc] ‘to remain, stay, sit’ ... P: stare, restare, sedere" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; citation stem like the row's eat/drink. Note: the general Berber sit/stay verb (Kabyle qqim)
+    hai: ["ḵʼáwa", "qʼáwa"],  // Lachler, Dictionary of Alaskan Haida (2010) "k̲'áwa vb. to be sitting. SP: k̲'áwaa|ng ... ·Náay x̲ánggw hl k̲'áwaa! Sit in front of the house!" https://archive.org/details/haidadictionary; IPA: Bare stem, like the row's eat táa. Row conventions: ḵʼ = qʼ (ḵʼada → qʼada). The PDF font prints ḵ as ñ; this was checked against the row's own words
   }
 };

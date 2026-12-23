@@ -1032,6 +1032,8 @@ WORDS.husband = {
     nhx: "own",
     ik: "uyi",
     dsh: "own",
+    cay: "spouse",
+    ar_ye: "zawj",
   },
   family2: {
     no: "man",
@@ -2031,5 +2033,7 @@ WORDS.husband = {
     nhx: ["ihue̱huej", "iweːweh"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "ihue̱huej, ihué̱j s. pos. esposo, marido (su) Véase: hue̱huej (p. 55); Spanish index: esposo m. ihuehuej, itahuícal" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, hu=w, j=h); possessed citation form, as the dictionary lists it
     ik: ["ui", "ui"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "ui n. husband. See: tuvaaqqan. ... husband n. aŋutnuniq; n. ui." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography read as written
     dsh: ["bel", "bel"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "bél N husband; my husband; friend bwana ... Usually encountered as /bélchú/" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=husband; IPA: regular orthography, tone dropped as in the row
+    cay: ["hegę́hjih", "heɡɛ̃́hdʒih"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, §23 kinship terms and English index s.v. husband/spouse "⌊int-gęhjih⌋ 'spouse' (literally 'old person'): hegę́hjih 'my husband', 'my old man' (informal)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: j = dʒ, ę = ɛ̃; possessed kin form like row mother knó:haʼ 'my mother'
+    ar_ye: ["زوج", "zawdʒ"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, drills and texts "zawj -- zawjata; ... Hagg zawji ('my husband's')" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription; one syllable
   },
 };

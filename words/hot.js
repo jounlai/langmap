@@ -587,6 +587,8 @@ WORDS.hot = {
     toj: "plain",
     ssf: "plain",
     pqm: "plain",
+    mic: "plain",
+    vep: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1141,5 +1143,7 @@ WORDS.hot = {
     toj: ["kʼixin", "kʼiʃin"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "caliente. k'ak', k'ak'al, k'ixin, k'ixinal. ... Agua caliente, k'ixin ja'." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules x = ʃ (ixaw /iʃaw/), kʼ = kʼ
     ssf: ["matata", "matata"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 邵語 "matata (root tata-) = 熱（狀態）; matatawan 還熱熱的; matataiza 已熱了 (weather: mahnar 炎熱)" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography, every letter matches its IPA symbol; ma- stative like the row's maqitan 'good'
     pqm: ["ksopote", "ksopote"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "ksihpote, ksopote ⇒ (weather, object, liquid) it is hot; ksopehte ⇒ (water) it is hot" https://pmportal.org/search?query=%22it+is+hot%22; IPA: Regular orthography, every letter matches its IPA symbol
+    mic: ["epteg", "eptek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (mikmaqonline.org), entry epteg "epteg — Translation: It is hot; verb inanimate intransitive; Meanings: hot, hot temperature; 'Malqutesnu epteg lasup' = We will eat hot soup; Pronunciation Guide: ep·tek" https://www.mikmaqonline.org/entries/e/epteg/epteg.html; IPA: dictionary pronunciation guide ep·tek; the inanimate -g form matches the row's adjectives (mesgiʼg, wapeʼg)
+    vep: ["hul", "hul"],  // VepKar / dictorpus (Open corpus of Veps and Karelian languages, KarRC RAS), Veps lemma hul "hul — Adjective — hot (having a high temperature) [Russian meaning горячий]; also listed palab, hulakaz" http://dictorpus.krc.karelia.ru/en/dict/lemma?search_lang=1&search_lemma=hul; IPA: Veps standard orthography (phonemic, one letter one phoneme); monosyllable
   }
 };

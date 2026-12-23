@@ -777,6 +777,11 @@ WORDS.man = {
     ale: "plain",
     ckt: "plain",
     yux: "plain",
+    arp: "plain",
+    koy: "plain",
+    ter: "plain",
+    win: "plain",
+    cro: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1529,5 +1534,10 @@ WORDS.man = {
     ale: ["tayaĝux̂", "tɛjɑʁoχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 193_man "ale 193_man: tayaǵu-x́ [t ɛ j ɑ ʁ o χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; written in the row's orthography
     ckt: ["ӄԓявыԓ", "qɬaβəɬ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Chukchi 193_man "ckt 193_man: к’лявыл [q ɬ a β ə ɬ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. к’ → ӄ and л → ԓ as in the row (back к’эптин → ӄэптин)
     yux: ["шоромо", "ʃoromə"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 193_man "yux 193_man: šoromə [ʃ o r o m ə]" https://github.com/lexibank/northeuralex; IPA: Same word and spelling as the row's person шоромо /ʃoromə/. The definition counts a man/person word
+    arp: ["hinén", "hinén"],  // Arapaho Language Project (Univ. of Colorado), 'Arapaho First One Hundred Words' (verbs.colorado.edu/ArapahoLanguageProject); also Cowell et al., Dictionary of the Arapaho Language 4th ed. (2012) s.v. MAN (hinen, unaccented) "MAN anim. noun; hinen, obv. sg., hinenin, pl. hinenno'; he is a man: hiineniinit"; IPA: Arapaho orthography read as the row does (doubled vowels long). This edition marks no pitch accent, so none is written, as in the row's noon, yein and bee. [verifier: Confirmed. Cowell 2012 has 'MAN anim. noun; hinen', but that edition marks no pitch accent. The row writes pitch accent (néc /nétʃ/), and the ALP word list give]
+    koy: ["dinaa", "dinaː"],  // Eliza Jones (comp.), Junior Dictionary for Central Koyukon Athabaskan (Alaska Native Language Center, 1992; ERIC ED395488) "man dinaa ... bad man dinaa ts'ot'aagganh; good man dinaa zoo'u; old man dinaa hulona'"; IPA: Same word as the row's person cell dinaa /dinaː/ (the rule allows one word for man and person). aa = aː.
+    ter: ["hoyeno", "hojeno"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP thesis, 2013), gender section and example sentences "Masculino hoyeno 'homem' ... komo-m-o hekere hoyeno 'O homem olha/olhou a estrela'"; IPA: Row orthography: y = j (yóti /ˈjoti/). The source marks no stress, so none is written.
+    win: ["wąąk", "wãːk"],  // Comparative Siouan Dictionary (csd.clld.org), Hooca, set 'man, person (1)' (JWE) "man, person (1) — Hooca wąąk# ~ wąąg- 'man' (JWE); wąąk"; IPA: Row orthography: ąą = ãː (mąą /mãː/). The row's own husband cell already notes 'The word for man is wąąk'.
+    cro: ["bacheé", "batʃeé"],  // Comparative Siouan Dictionary, Crow, set 'man, person (1)' "man, person (1) — Crow bacheé 'man'"; IPA: Row orthography: ch = tʃ, accent kept (isché /istʃé/).
   }
 };

@@ -1039,6 +1039,9 @@ WORDS.wife = {
     pwn: "spouse",
     enf: "own",
     ale: "woman",
+    cay: "spouse",
+    ar_ye: "zawja",
+    frr_amr: "woman",
   },
   family2: {
     ht: "own",
@@ -2043,5 +2046,8 @@ WORDS.wife = {
     pwn: ["madju", "maɟu"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "madju [北排灣語] = 先生；太太 (one word for either spouse)" https://e-dictionary.ilrdf.org.tw; IPA: Row rule dj→ɟ
     enf: ["mensi", "mʲɛnsi"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 211_wife "enf 211_wife: менси [mʲ ɛ n s i]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised as in the row (husband буси → busi)
     ale: ["ayagax̂", "ajaɣaχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 211_wife; row woman cell (Bergsland: ayaga-x̂ woman, wife) "ale 211_wife: ayaga-x́ [a j a g ɑ χ]" https://github.com/lexibank/northeuralex; IPA: Same word as the row's woman ayagax̂ /ajaɣaχ/; that cell's IPA is reused
+    cay: ["kegę́hjih", "keɡɛ̃́hdʒih"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, §23 kinship terms "kegę́hjih 'my wife', 'my old lady' (informal)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: j = dʒ, ę = ɛ̃
+    ar_ye: ["زوجة", "ˈzawdʒa"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic "zawja wife (f.) ... Wife is either zawja or 9aa'ila" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription (j = dʒ as row رجل /ˈrɪdʒɪl/); first-syllable stress by Qafisheh's rule
+    frr_amr: ["wüf", "vʏf"],  // English Wiktionary North Frisian wüf, labelled Föhr-Amrum and Mooring (kaikki.org dump) "wüf (Föhr-Amrum, Mooring) feminine: ... wife" https://en.wiktionary.org/wiki/wüf; IPA: Same as the woman cell; one word for woman and wife
   },
 };

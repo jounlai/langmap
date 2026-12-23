@@ -604,6 +604,11 @@ WORDS.full = {
     ssf: "plain",
     tao: "penuq",
     piu: "plain",
+    jup: "plain",
+    tsu: "plain",
+    mic: "plain",
+    tsi: "plain",
+    blc: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1165,5 +1170,10 @@ WORDS.full = {
     ssf: ["mapunish", "mapuniʃ"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "mapunish | 滿" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography sh=ʃ
     tao: ["mapno", "mapno"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "mapno | 滿 ; pono | 滿" https://e-dictionary.ilrdf.org.tw/; IPA: Yami orthography regular, letters = IPA
     piu: ["katukaṯitja", "katukaʈica"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "katukaṯitja idm. full; full to the brim. ... Each of those wooden dishes have become full with seed food" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention ṯ=ʈ, tj=c
+    jup: ["hitáb", "hitáb"],  // SIL Webonary Hup dictionary; WOLD Hup 'full' hitab- "Webonary: "hitáb 2 vi to be full — Tö́dʼ hitábáy. The container is full and overflowing." WOLD: Hup | full | hitab-" https://cloud-api.webonary.org/v1/search/entry/hup?text=full; IPA: WOLD segmental form hitab- with the Webonary high tone on the second syllable; row writes surface = IPA
+    tsu: ["ngangcʉngcʉ", "ŋaŋtsɨŋtsɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "ngangcʉngcʉ | 充滿；滿的" https://e-dictionary.ilrdf.org.tw/; IPA: row rules ng→ŋ, c→ts, ʉ→ɨ
+    mic: ["wajuʼaq", "wadʒuːax"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "waju'aq — Translation: It is full — verb inanimate intransitive — Meanings: full (with non·liquid) — Pronunciation Guide: wa·juu·ahk" https://mikmaqonline.org/entries/w/waju'aq/waju'aq.html; IPA: dictionary pronunciation guide; q→x as in row nuʼgwaʼq /nuːɡʷaːx
+    tsi: ["holtk", "holtk"],  // FirstVoices Sm'algyax dictionary "holtk | full (halholtk | full (pl.))" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=full&domain=translation&types=word; IPA: Sm'algyax practical orthography read as written
+    blc: ["ałlikʼ", "aɬlikʼ"],  // FirstVoices Nuxalk dictionary "Alhlik’ | full" https://api.firstvoices.com/api/1.0/sites/nuxalk/search?q=full&domain=translation&types=word; IPA: practical lh = ł/ɬ and k’ = kʼ, written in the row's Americanist style (row ałqʷuł for FirstVoices alhqulh)
   }
 };

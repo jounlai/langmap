@@ -337,6 +337,7 @@ WORDS.economy = {
     ar_gulf: "moderation",
     ami: "order_people",
     bm: "plain",
+    vep: "household",
   },
   family2: {
     cs: "master",
@@ -626,6 +627,7 @@ WORDS.economy = {
         ar_gulf: "loan",
         ami: "loan",
         bm: "plain",
+        vep: "loan",
       },
       family2: {
         cs: "own",
@@ -912,6 +914,7 @@ WORDS.economy = {
         ar_gulf: "qtisad",
         ami: "keizai",
         bm: "plain",
+        vep: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1199,5 +1202,6 @@ WORDS.economy = {
     ar_gulf: ["اقتصاد", "ʔiɣtisˤaːd"],  // Feghali, Gulf Arabic (Dunwoody 2008), p. 26 "MSA ʔiqtiṣaad → Gulf ʔiɣtiṣaad economy (example of q → ɣ)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription; OCR renders ɣ as y and loses the dot on ṣ — verifier should check page [verifier: Confirmed as the book's example of q → ɣ ('as غ') in Gulf dialects: MSA ʔiqtiṣaad → ʔiɣtiṣaad 'economy' (OCR shows ɣ as y). The glottal stop is restored, as in ]
     ami: ["kicay", "kitsaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Amis (秀姑巒阿美語) "kicay — 經濟 (Japanese 経済 keizai loan)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (c=ts, y=j)
     bm: ["nafasɔrɔsira", "nafasɔrɔsira"],  // Bamadaba Bambara–French dictionary (Corpus Bambara de Référence, maslinych/bamadaba) "\lx nàfasɔrɔsira \ps n \gf économie" https://github.com/maslinych/bamadaba; IPA: Bambara orthography phonemic, row writes surface = IPA without tones
+    vep: ["ekonomik", "ˈekonomik"],  // VepKar (Open corpus of Veps and Karelian), dictorpus.krc.karelia.ru "ekonomik — вепсский — существительное (только единственное число) — экономика" IPA: regular Veps orthography with initial stress, as in the row (ˈʃokolad, ˈkofe)
   }
 };

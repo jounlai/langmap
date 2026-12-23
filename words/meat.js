@@ -806,6 +806,9 @@ WORDS.meat = {
     wmt: "plain",
     piu: "plain",
     cjs: "at",
+    ter: "plain",
+    auj: "plain",
+    koy: "plain",
   },
   family2: {
     tl: "caro",
@@ -1592,5 +1595,8 @@ WORDS.meat = {
     wmt: ["ngilyki", "ˈŋiʎki"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "ngilyki Variant: nganti. nom. flesh; skin group. Kunyarru jangarnani ngilyki purlumanu. The dog was chewing some bullock meat." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: row convention ng=ŋ, ly=ʎ, initial stress
     piu: ["kuka", "kuka"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "kuka n. meat. All edible types; small or large meat animals and reptiles ..." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: orthography = IPA
     cjs: ["эт", "et"],  // Russian Wiktionary, мясо, translations (Shor) IPA: regular Cyrillic reading as in row (от /ot/)
+    ter: ["naum", "naum"],  // Denise Silva, Estudo lexicográfico da língua Terena: proposta de um dicionário bilíngue Terena-Português (PhD thesis, UNESP Araraquara, 2013) "naum n. carne. Uheti naum ra mayane kamo. “A carne da anta e muito gostosa”." https://archive.org/details/terenadicionario; IPA: Plain orthographic reading. The source deliberately leaves stress unmarked (no consensus on Terena accent), so no stress mark is given, as in the row's puiti and tapuia
+    auj: ["ksùm", "ksum"],  // Marijn van Putten, A Grammar of Awjila Berber (Libya), based on Umberto Paradisi's material (Köppe, 2014), glossary root KSM "ksùm [m.] ‘meat’ ksûm, ksūm-(âya) [PT:II] ... P: carne ... M: chair aksoum" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription. Stress on the initial-cluster monosyllable is not marked in IPA, like the row's tmùrt → tmurt
+    koy: ["nilaana", "nilaːna"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (National Bilingual Materials Development Center, Univ. of Alaska, 1978) "meat nilaana; The chickadee is eating meat. K'its'ahultoon nilaan ahonh." https://archive.org/details/micro_IA41153415_0250; IPA: Row orthography: aa = aː (as in eenaa → iːnaː)
   }
 };

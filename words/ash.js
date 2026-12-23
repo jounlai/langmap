@@ -731,6 +731,10 @@ WORDS.ash = {
     kgp: "plain",
     tiw: "plain",
     wmt: "plain",
+    arp: "plain",
+    ter: "plain",
+    auj: "plain",
+    hai: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1437,5 +1441,9 @@ WORDS.ash = {
     kgp: ["mrẽj", "mɾẽj"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "mrẽj sub. cinza. Mrẽj ki ẽg tóg … Assamos o pão de milho na cinza; Mrẽj nũkãn ẽg tĩ … Tiramos a cinza (quente) (p. 68)" https://archive.org/details/kaingangdicionario; IPA: Wiesemann orthography as the row uses it (r=ɾ, tilde = nasal); tilde read from the page image
     tiw: ["pumutinga", "pumutiŋa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "pumutinga Variant: pumwutinga; pumutunga. feminine noun. ashes. Syn: yarikatinga" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention ng=ŋ
     wmt: ["jurnpul", "ˈɟuɳpul"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "jurnpul Variant: kawurn. nom. ashes. Category: fire, cooking." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: row convention j=ɟ, rn=ɳ
+    arp: ["ceʼi3ee", "tʃeʔiθeː"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ASH "ASH (what is left after the burning of combustible material) ce'i3ee, pl. ce'i3eeno (individual piles of ashes)" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, 3 = θ, ' = ʔ, ee = eː
+    ter: ["poʼu", "poʔu"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "po'u n. cinza. Kurikoti po'u ne yukuna ne eno. “Minha mae jogou a cinza da lenha”." https://archive.org/details/terenadicionario; IPA: Row orthography: ' = ʔ. Stress is unmarked in the source
+    auj: ["àɣvəl", "ˈaɣvəl"],  // van Putten, A Grammar of Awjila Berber (2014), glossary ƔVL "àɣvəl, ə̀gvəl [m.] ‘ash’ áġvęl, éġvęl P: cenere M: cendre aghwel" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription with its stress (grave accent → ˈ), in the row's style
+    hai: ["hldáamad", "ɬdɑ́ːmad"],  // Lachler, Dictionary of Alaskan Haida (2010) "hldáamad nn. ash, soot. DEF: hldáamadaay." https://archive.org/details/haidadictionary; IPA: Row conventions: hl = ɬ (hlg̱ahl → ɬɢaɬ), stressed áa = ɑ́ː
   }
 };

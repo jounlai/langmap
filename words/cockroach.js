@@ -535,6 +535,8 @@ WORDS.cockroach = {
     lus: "plain",
     pau: "plain",
     kdt: "plain",
+    tlh: "plain",
+    niu: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1027,5 +1029,7 @@ WORDS.cockroach = {
     lus: ["chukchu", "tʃuktʃu"],  // English-Mizo Dictionary (1997); Lorrain & Savidge (1898) "cockroach (kokrautsh; n) chukchu. / 1898: Chuk-chu, (s.) a large species of cockroach." https://archive.org/details/dli.language.0175; IPA: ch = /tʃ/ in Mizo orthography (row chh = /tʃʰ/)
     pau: ["bechars", "bəˈʔaɾs"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "bechars — cockroach. n." https://tekinged.com/?lookup=cockroach&direction=ep; IPA: Follows the row's be-ch- pattern: bechos /bəˈʔos/ (thumb), beches /bəˈʔɛs/; ch = /ʔ/, r = /ɾ/.
     kdt: ["asiːp", "ʔasiːp"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 and Sho2006 "cockroach (Ɂa)siːp Kui Pra1978:C:262; cockroach (ʔaː)siːp Kui Sho2006:C:1252a-9" http://sealang.net/monkhmer/database/; IPA: source phonemic form. The surface leaves out the initial glottal stop, as the row does (uh /ʔuh/, aɲ /ʔaɲ/)
+    tlh: ["vetlh", "vɛtɬ"],  // Klingonska Akademien, Klingon Pocket Dictionary database (dict.zdb), def: TKD "tlh: {vetlh} pos: noun en: <cockroach> def: TKD tag: animal" https://klingonska.org/dict/dict.zdb; IPA: row convention: tlh = tɬ (vatlh /vɑtɬ/), e = ɛ
+    niu: ["mogamoga", "moŋamoŋa"],  // POLLEX-Online, Niue entries from Sperlich (Sph), Tohi vagahau Niue 1997 (PN.MOGAMOGA) "PN.MOGAMOGA | Mogamoga | Cockroach | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: row convention g = ŋ (mago /maŋo/, guti /ŋuti/)
   },
 };

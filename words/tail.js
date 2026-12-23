@@ -723,6 +723,10 @@ WORDS.tail = {
     pqm: "plain",
     osa: "plain",
     cay: "plain",
+    xto: "plain",
+    vi_mid: "toj",
+    kho: "dumah",
+    pmay: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1425,5 +1429,9 @@ WORDS.tail = {
     pqm: ["ʼsoqon", "sokʷon"],  // Peskotomuhkati-Wolastoqey Language Portal "'soqon — h/ tail" https://pmportal.org/dictionary/s/soqon; IPA: row rules q→kʷ, initial ʼ not in IPA (cf. ʼsisoq /sisokʷ)
     osa: ["sį́įce", "sĩ́ːtse"],  // Osage Dictionary (Webonary 'osage') "𐓆𐒻͘𐓊𐒷 / 𐓆𐒻̋͘𐓊𐒷 noun tail, animal's tail" https://www.webonary.org/osage/; IPA: script transliteration (̋ long accented, ͘ nasal, 𐓊 = c /ts/)
     cay: ["oʼnhę́htsaʼ", "oʔnhɛ̃́htsaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, noun-root list "[ˀnhęhtsa, ˀnhwęhtsa] oˀnhę́htsaˀ, oˀnhwę́htsaˀ 'tail of an animal'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: ę = ɛ̃, ˀ = ʔ, accent kept
+    xto: ["𑀲𑀺", "si"],  // CEToM (Comprehensive Edition of Tocharian Manuscripts), TA lexeme si, after Carling & Pinault 2023 Dictionary and thesaurus of Tocharian A "si — Meaning: Carling and Pinault 2023: “tail”; Word class: noun; Language: TA; Lexeme variants: si; siyās. Occurrence A 12 b4: si cacpu ..." https://cetom.univie.ac.at/?F_A_si; IPA: Brahmi sa + vowel sign i, read regularly as in the row (𑀯𑀭𑁆 wər)
+    vi_mid: ["đuôi", "ɗuəj˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile OCR + 1991 translation) "đuôi: rabo: cauda, æ: cụt đuôi: ... caudâ amputatum animal (translation: ĐUÔI : Đuôi)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: đ = ɗ (đen ɗɛn˧), uô = uə (cf. ươ → ɨə in nước), ngang ˧
+    kho: ["𑀤𑀼𑀫𑁃", "dumai"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'tail' "Khotanese | tail | dumai | phon_form dʊmɐi | Phonemic dumai̯ | NOM.SG | Stem dumaa-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; final ai written 𑁃 and transcribed ai as in the row's fire 𑀤𑁃 dai
+    pmay: ["*nheeh", "ŋeːh"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section TAIL p. 312 "TAIL — pM *nheeh: WASw wew ~ ERG+ weew 'cola // tail'; YUK ne; pCh *neh '// tail' [K&N 356]; TZO ne; TOJ nej; CHJ nhe; QAN ne" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J notation as the row uses it: nh = ŋ (*huʔnh → huʔŋ), double vowel = long (*paat → paːt)
   }
 };

@@ -712,6 +712,9 @@ WORDS.long = {
     yap: "plain",
     tsi: "plain",
     kwk: "plain",
+    xct_litpr: "sring",
+    pkar: "plain",
+    p_dra: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1398,5 +1401,8 @@ WORDS.long = {
     yap: ["nʼuw", "nʼuw"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.130 (tekinged.com scan) "long — long, tall: n'uw1." https://tekinged.com/books/yapese_dict/images/page-146.png; IPA: Jensen n' = glottalized n, written nʼ as in the row's rain cell nʼuw /nʼuw/. Homonym lock: Jensen numbers this n'uw1, separate from rain n'uw.
     tsi: ["ʼnuunk", "ʔnuːnk"],  // FirstVoices Sm'algya̱x dictionary, entry 'nuunk "'nuunk — long — Intransitive Verb (plural 'nik'nuunk 'long; tall; long time (pl.)')" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/d8ba883b-df7b-46ae-8c71-4c1dd6326745; IPA: Row rules: ʼ = ʔ (ʼwaan /ʔwaːn/), uu = uː.
     kwk: ["ga̱lt̓a", "ɡəltʼa"],  // FirstVoices Kwak̓wala dictionary, entry ga̱lt̓a (source: Lorraine Hunt) "ga̱lt̓a — long (cf. ga̱lt̓a̱x̱u 'long neck', ga̱lt̓adzi 'long, something really...')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/3dd78789-57c0-4490-9f11-7ea18f996ee2; IPA: Row rules: a̱ = ə, t̓ = tʼ (t̓ut̓u /tʼutʼu/).
+    xct_litpr: ["རིང་པོ", "riŋpo"],  // Rangjung Yeshe Tibetan-English Dictionary (02-RangjungYeshe file in the christiansteinert/tibetan-dictionary repository) "ring po|long, elongated" https://raw.githubusercontent.com/christiansteinert/tibetan-dictionary/master/_input/dictionaries/public/02-RangjungYeshe; IPA: same pattern as the row's ཡག་པོ /jakpo and ཤིང /ɕiŋ
+    pkar: ["*gRʒ-", "ɡrdz"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 65, EWK 90-91) "Proto-Kartvelian: *gRʒ- / Russian meaning: быть длинным / English meaning: to be long / Georgian: grʒ- / Laz: ginʒ-, gunʒ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=long&method_meaning=substring; IPA: reconstruction notation; ʒ written dz as in the row's *ʒec₁xl- /dzetsxl; R (resonant) given as r. The source glosses it as a stem 'to be long' (Georgian grʒeli), and the row has no adjective form for good (— /—).
+    p_dra: ["*nīḷ-", "niːɭ"],  // StarLing Dravidian etymology database (Starostin) "Proto-Dravidian: *nīḷ- / Meaning: long / Proto-South Dravidian: *nīḷ- / Proto-Telugu: *nīl- / Proto-Gondi-Kui: *nīl-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&text_meaning=long&method_meaning=substring; IPA: reconstruction notation; row style (*weḷ- /weɭ, *nīr /niːr)
   }
 };

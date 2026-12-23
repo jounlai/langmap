@@ -805,6 +805,9 @@ WORDS.big = {
     yap: "plain",
     tsi: "plain",
     kwk: "plain",
+    p_sit: "plain",
+    vi_mid: "plain",
+    ohu: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1587,5 +1590,8 @@ WORDS.big = {
     yap: ["gaaʼ", "ɡaːʔ"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.87 (tekinged.com scan) "big — big, large: gaaq, gaqgaaq. huge, big, large: gang'." https://tekinged.com/books/yapese_dict/images/page-103.png; IPA: Jensen q = glottal stop, which the row writes ʼ word-finally (dirraʼ /dirːaʔ/, rachaʼ /ratʃaʔ/). aa = aː. Verifier note: the row's thumb cell spells this word gaʼ /ɡaʔ/ ('bugul ni gaʼ u paʼ'), so the vowel length may need to be harmonised.
     tsi: ["ʼwiileeks", "ʔwiːleːks"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entries 2080, 2081) "'wiileeks — big; large; great; older. Note that likleeks is the plural of 'wiileeks — Intransitive Verb" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/6969922e-633b-43da-95ad-7229e20a9100; IPA: Row rules: ʼw = ʔw, ii = iː, ee = eː.
     kwk: ["ʼwalas", "ʔwalas"],  // FirstVoices Kwak̓wala dictionary, entry 'walas (source: Lorraine Hunt) "'walas — big, large (cf. 'walastsayukw 'big person', 'walasa̱x̱sa 'big blanket')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/3b3b2753-037b-42e1-b1f8-bcc720b3753b; IPA: Row rules: ʼw = ʔw (ʼwap /ʔwap/).
+    p_sit: ["*ta-y", "ta-j"],  // STEDT etymon #2697 (Matisoff HPTB; cf. STC#298; Mortensen 2012) "#2697 PTB *ta-y BIG ... Reconstructed mesoroots below: PTani *tə ~ ta BIG PTk *dej LARGE / BIG" https://stedtdb.johnblowe.com/etymon/2697; IPA: Row's STEDT notation, y written j as in *m(y/r)uk → m(j/r)uk
+    vi_mid: ["mlớn", "mləːn˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "mlớn: grande: magnus, a, um; lớn, idem (translation: MLỚN : Lớn. Cùng một nghĩa)" https://archive.org/details/tu-dien-viet-bo-la; IPA: de Rhodes cluster ml- kept as the row keeps bl-/tl- (blời bləːj˨˩); ơ = əː as in mới məːj˧˥; sắc ˧˥
+    ohu: ["nagy", "nɒɟ"],  // Új magyar etimológiai szótár (ÚESz), entry nagy "nagy A: 1037/ Nogʒẏl [hn.]; 1055 nogu (TA.) ... J: ‹mn› 1. 1055 'terjedelmes | groß, von großem Ausmaß' (TA.)" https://uesz.nytud.hu/files/uesz-N.pdf; IPA: Hungarian orthography (a = ɒ, gy = ɟ) as the row reads száraz saːrɒz; Tihany charter 1055 nogu
   }
 };

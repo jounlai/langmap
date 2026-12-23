@@ -653,6 +653,8 @@ WORDS.bite = {
     tsu: "plain",
     kwk: "plain",
     tsi: "plain",
+    pi_edu: "denk",
+    xct: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1263,5 +1265,7 @@ WORDS.bite = {
     tsu: ["boecʉ", "boetsɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "boecʉ | 咬" https://e-dictionary.ilrdf.org.tw/; IPA: row rules c→ts, ʉ→ɨ
     kwk: ["ḵ̓a̱xʼid", "qʼəxʔid"],  // FirstVoices Kwak'wala dictionary "ḵ̓a̱x'id | bite, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=bite&domain=translation&types=word; IPA: U'mista orthography: ḵ̓→qʼ, a̱→ə, '→ʔ (row la̱ḵ̕wa̱s /ləqʼʷəs)
     tsi: ["ḵʼaay", "qʼaːj"],  // FirstVoices Sm'algyax dictionary "ḵ'aay | bite; bite off" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=bite&domain=translation&types=word; IPA: row rules ḵʼ→qʼ, aa→aː, y→j
+    pi_edu: ["ḍasati", "ɖasati"],  // Pali Text Society Pali-English Dictionary, s.v. Ḍasati (DSAL) "Ḍasati (& ḍaŋsati) [cp. Sk. daśati] to bite (esp. of flies, snakes, scorpions, etc.), pres. ḍasati M i. 519" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=%E1%B8%8Dasati&searchhws=yes&matchtype=default; IPA: Romanised Pali read as the row does (Pali row has डसति /ɖasati/)
+    xct: ["རྨུག", "rmuk"],  // Huang Bufan 1992 (Written Tibetan) in Sagart et al. 2019 Sino-Tibetan database (lexibank/sagartst) "OldTibetan 'to bite': rmug (Huang1992)" https://github.com/lexibank/sagartst; IPA: Row writes final ག as k (རྟུག་དྲི /rtukdri/) and keeps prefixed letters (བཟའ /bza/)
   }
 };

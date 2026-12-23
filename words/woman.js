@@ -878,6 +878,7 @@ WORDS.woman = {
     ayl: "imraa",
     frr_amr: "wib",
     ko_jeju: "nu",
+    ja_edo: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1731,5 +1732,6 @@ WORDS.woman = {
     ayl: ["مرا", "mraː"],  // Dickinson, Spoken Libyan Arabic (Dunwoody Press 2004), glossary, archive.org SpokenLibyanArabic "mraa (maraa, ʔimraʔa) /pl nsaawiin/ n woman (cf. MSA ʔimraʔa)" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription (aa = aː)
     frr_amr: ["wüf", "vʏf"],  // English Wiktionary North Frisian wüf, labelled Föhr-Amrum and Mooring (kaikki.org dump) "wüf (Föhr-Amrum, Mooring) feminine: woman (adult female human); wife" https://en.wiktionary.org/wiki/wüf; IPA: Same word and IPA as the sister frr row's wüf /vʏf/; w = v as row weeder /ˈveːdər/
     ko_jeju: ["여재", "jʌdʑɛ"],  // English Wiktionary Jeju 여재 (kaikki.org Jeju dump), Jeju City pronunciation "여재 — woman; girl; lady; female. Cognate with Korean 여자. IPA (Jeju City) [jəd͡ʑæ], also 여제 [jəd͡ʑe]" https://en.wiktionary.org/wiki/여재; IPA: Wiktionary Jeju City IPA, respelled in row notation (ㅓ = ʌ, ㅐ = ɛ as row 남저 /namdʑʌ/, 고냉이 /konɛŋi/)
+    ja_edo: ["女", "onna"],  // 精選版 日本国語大辞典 (kotobank), おんな【女】 "おんな をんな【女】〘名詞〙(「をみな（女）」の変化した語) ① 年齢に関係なく、女性。婦人。... ⑤ 下女。女中。〔随筆・守貞漫稿（1837‐53）〕 ⑦ 女性の容貌、器量。「然様して女(ヲンナ)も大層美いさうですから」(人情本・花暦封じ文（1866頃）) ... ヲミナも平安時代にヲンナと変化し、女性一般を指すようになった" https://kotobank.jp/word/%E5%A5%B3; IPA: Edo reading をんな = onna (wo merged with o); moraic nasal ɴ as the row (本 /hoɴ/) [verifier: I fetched the entry. It confirms をんな as the general word for woman (from the Heian period on), with Edo citations (洒落本・船頭深話 1802; 人情本・花暦封じ文 c.1866, 女(ヲンナ)). The]
   }
 };

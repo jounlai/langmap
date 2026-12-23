@@ -701,6 +701,8 @@ WORDS.back = {
     chy: "plain",
     auj: "plain",
     hai: "plain",
+    ofs: "baka",
+    orv: "xrbt",
   },
   family2: {
     it_dan: "skina",
@@ -1375,5 +1377,7 @@ WORDS.back = {
     chy: ["maʼpaʼo", "maʔpaʔo"],  // Cheyenne Dictionary (Chief Dull Knife College), cheyennelanguage.org lexicon, letter M "ma'pa'o ni. Gram: poss back (of body). See: -'pa'o ; he'pa'o . Category: body ." https://cheyennelanguage.org/dictionary/lexicon.php?letter=06; IPA: Row orthography: ' = ʔ. The ma- indefinite-possessor form, like the row's hand maʼahtse
     auj: ["zərr", "zərː"],  // van Putten, A Grammar of Awjila Berber (2014), glossary ZR1 "zərr, zzər [m.] pl. zə̀rrən ‘back’ ... P: dorso M: dos ghezzer" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; final geminate written ː as in the row's əčč → ətʃː
     hai: ["sgwáay", "sɡʷɑ́ːj"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute, 2010) "sgwáay n-ip. one's back. RFX: sgwáang. ·Sgwáayang hal k'índaang. She's warming her back by the fire." https://archive.org/details/haidadictionary; IPA: Row conventions: stressed áa = ɑ́ː and gw = ɡʷ (row gwáay island → ɡʷɑ́ːj)
+    ofs: ["bek", "bek"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_b.html), s.v. bek* "bek* 21, afries., st. M. (a): nhd. Rücken (M.); ne. back (N.); ÜG.: lat. tergum W 4, L 12 ... vgl. an. bak, ae. bæc" https://www.koeblergerhard.de/afries/afries_b.html; IPA: Row orthography rule: Old Frisian spelling read letter-for-letter as in the row (wetir /ˈwetir/); monosyllable, no stress mark
+    orv: ["хребетъ", "xrebetŭ"],  // IE-CoR (lexibank/iecor CLDF), Old Novgorod (Old East Slavic), meaning 'back' "back | Old Novgorod | xrebetŭ | native script хребетъ" https://github.com/lexibank/iecor; IPA: IE-CoR transliteration xrebetŭ; row convention writes final ъ as ŭ without stress (пепелъ /pepelŭ/, котъ /kotŭ/)
   }
 };

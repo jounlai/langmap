@@ -601,6 +601,8 @@ WORDS.ice = {
     fkv: "jane",
     ie: "plain",
     rap: "plain",
+    arc: "plain",
+    xqa: "bur",
   },
   family2: {
     dta: "molsun",
@@ -1172,5 +1174,7 @@ WORDS.ice = {
     fkv: ["jää", "jæː"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob, N_fkvnob.xml "<l>jää</l> → <t>is</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular Kven/Finnish orthography as the row uses it (ä→æ, doubled vowel long; monosyllables unmarked like luː, mɑː)
     ie: ["glacie", "ˈɡlatsie"],  // Interlingue Wiktionary, Apéndice:anglés-interlingue i (English–Interlingue word list) "ICE -- glacie (-al); (sweetmeat) gelate" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_i; IPA: regular Interlingue orthography as used in the row (c before i/e = ts, cf. Grecia /ˈɡretsia/, cordie /ˈkordie/)
     rap: ["pape toʻe", "pape toʔe"],  // POLLEX-Online, Easter Island entries from Weber (Wbr) (CE.TOKE.2) "CE.TOKE.2 | Pape toʔe/toʔe | Ice (from Tahitian) Borrowed | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ; phonemic spelling
+    arc: ["גְּלִידָא", "ɡəliːðaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma glyd N "glyd, glydˀ (glīḏ, glīḏā) n.m. ice, frost ... Qumran, JLAtg, PTA, Sam, Syr, JBA, LJLA ... 11QtgJob 31.6 ומן בטן מן נפק גלידא; TgJ Ez1:22 כְעֵין גְלִיד חַסִין 'like the color of thick ice'" https://cal.huc.edu/oneentry.php?lemma=glyd%20N; IPA: CAL vocalisation glīḏā, emphatic state like the row (מַיָּא /majjaː); spirant ḏ = ð as row תְּדָא /tðaː/
+    xqa: ["buz", "buz"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 bu:z "1 bu:z 'ice', S.i.a.m.l.g. ... Xak. xi buz (bi'l-işbāʿ 'with back vowels') al-camd 'ice' Kaş. III 123 (prov.); I 186 (erüş-) and five o.o.: KB buz kar toli 'ice, snow, and hail' 6013" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription, read as the row (quš /quʃ/)
   }
 };

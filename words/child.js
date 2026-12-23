@@ -752,6 +752,7 @@ WORDS.child = {
     pqm: "plain",
     auj: "plain",
     mic: "plain",
+    arc: "plain",
   },
   family2: {
     krc: "bala",
@@ -1483,5 +1484,6 @@ WORDS.child = {
     pqm: ["wasis", "wasis"],  // Peskotomuhkati-Wolastoqey Language Portal "wasis — child, baby; 'Where did that child go?'" https://pmportal.org/search?query=child; IPA: row orthography = IPA
     auj: ["irìw", "iˈriw"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root RW "irìw [m.] pl. irìwən 'boy, child' — irîu, rijù [Z:IV] — P: ragazzo, bambino; figlio; M: enfant" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; grave = stress
     mic: ["mijuaʼjiʼj", "midʒuaːdʒiːtʃ"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mijua'ji'j "mijua'ji'j — Translation: Baby or child; noun animate; Meanings: baby, child; plural mijua'ji'jg 'babies, children'; Pronunciation Guide: mi·ju·aa·jiich" https://www.mikmaqonline.org/entries/m/mijua'ji'j/mijua'ji'j.html; IPA: dictionary pronunciation guide mi·ju·aa·jiich; apostrophe written ʼ (= vowel length) as elsewhere in the row
+    arc: ["יָנוֹקָא", "jaːnoːqaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ynwq N "ynwq, ynwqˀ (yānōq, yānōqā) nom.ag. suckling child √ ynq vb. 1 infant, suckling child CPA, Sam, Syr, JBA, LJLA ... (1) child JBA, JBAg" https://cal.huc.edu/oneentry.php?lemma=ynwq%20N; IPA: CAL vocalisation yānōqā; qamats = aː as the row (מַיָּא /majjaː/), emphatic state
   }
 };

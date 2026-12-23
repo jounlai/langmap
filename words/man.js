@@ -782,6 +782,9 @@ WORDS.man = {
     ter: "plain",
     win: "plain",
     cro: "plain",
+    xpr: "mard",
+    xct: "plain",
+    pkar: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1539,5 +1542,8 @@ WORDS.man = {
     ter: ["hoyeno", "hojeno"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP thesis, 2013), gender section and example sentences "Masculino hoyeno 'homem' ... komo-m-o hekere hoyeno 'O homem olha/olhou a estrela'"; IPA: Row orthography: y = j (yóti /ˈjoti/). The source marks no stress, so none is written.
     win: ["wąąk", "wãːk"],  // Comparative Siouan Dictionary (csd.clld.org), Hooca, set 'man, person (1)' (JWE) "man, person (1) — Hooca wąąk# ~ wąąg- 'man' (JWE); wąąk"; IPA: Row orthography: ąą = ãː (mąą /mãː/). The row's own husband cell already notes 'The word for man is wąąk'.
     cro: ["bacheé", "batʃeé"],  // Comparative Siouan Dictionary, Crow, set 'man, person (1)' "man, person (1) — Crow bacheé 'man'"; IPA: Row orthography: ch = tʃ, accent kept (isché /istʃé/).
+    xpr: ["mard", "mard"],  // IE-CoR (lexibank/iecor), Parthian, meaning MAN "Parthian mard (native script mrd), comment "man, person"; phonemic mard" https://github.com/lexibank/iecor; IPA: Phonemic form given by IE-CoR; same transliteration style as the row (āb /aːb/)
+    xct: ["ཕོ", "pʰo"],  // Huang Bufan 1992 (Written Tibetan) in Sagart et al. 2019 Sino-Tibetan database (lexibank/sagartst); also en.Wiktionary ཕོ "OldTibetan 'the man (male human)': pʰo (Huang1992); Wiktionary Tibetan ཕོ: male, man, gentleman" https://github.com/lexibank/sagartst; IPA: Transliteration-style IPA as the row uses (མཐོང /mtʰoŋ/)
+    pkar: ["*ḳac₁-", "kʼats"],  // G. A. Klimov, Etymological Dictionary of the Kartvelian Languages (1998), archive.org KlimovEtymological "CK *ḳac₁- 'man, male, husband': Georg. ḳac- 'man, male'; Megr. ḳoč- 'man, male'; Laz ḳoč-; Svan ḳač 'husband'" https://archive.org/details/KlimovEtymological; IPA: Same reconstruction and IPA as the row's person cell (*ḳac₁- /kʼats/)
   }
 };

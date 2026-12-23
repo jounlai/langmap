@@ -545,6 +545,7 @@ WORDS.spit = {
     tsu: "plain",
     tkl: "plain",
     kwk: "plain",
+    p_dra: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1053,5 +1054,6 @@ WORDS.spit = {
     tsu: ["tfui", "tfui"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "tfui | 吐口水" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography read as written
     tkl: ["anu", "anu"],  // POLLEX-Online, entry OC.QANU.3 (Tokelau, Simona 1986 Tokelau Dictionary) "Tokelau | Anu | Spit, spittoon" https://pollex.org.nz/entry/qanu.3/; IPA: regular orthography read as written
     kwk: ["kwisʼid", "kʷisʔid"],  // FirstVoices Kwak'wala dictionary "kwis'id | spit, to (also kwisa | spitting)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=spit&domain=translation&types=word; IPA: U'mista orthography: kw→kʷ, '→ʔ
+    p_dra: ["*tup-", "tup"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *tup- Meaning : to spit : Proto-South Dravidian: *tup- Proto-Telugu : *tupp- Proto-Gondi-Kui : *sū̆p- Proto-North Dravidian : *tup-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=spit&method_meaning=substring; IPA: Reconstruction notation read as written, like the row's *uṇ /uɳ
   }
 };

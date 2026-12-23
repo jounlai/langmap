@@ -693,6 +693,7 @@ WORDS.lake = {
     tiw: "plain",
     tsu: "plain",
     ruq: "ezeran",
+    p_tun: "plain",
   },
   family2: {
     ruq: "lacus",
@@ -1355,5 +1356,6 @@ WORDS.lake = {
     tiw: ["yirringarni", "jiɾiŋaɾni"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "yirringarni masculine noun. waterhole, lake, lagoon, fresh still water left when running stream dries up, swamp, puddle. Syn: kilinjini" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention y=j, rr=ɾ, ng=ŋ, rn=ɾn
     tsu: ["topngu", "topŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "topngu — 湖泊" https://e-dictionary.ilrdf.org.tw/; IPA: ILRDF Tsou orthography as used in the row (ng = ŋ, cf. fnguu /fŋuu/)
     ruq: ["iezer / lac", "ˈjezer / lak"],  // Th. Capidan, Dicționar meglenoromân "Iézer m. Lac. — Din bg. ezero. / Lac n. Lac. — Din lat. lacus, -um, (arom. lac)." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Iézer); regular orthography as in row
+    p_tun: ["*āmu-", "aːmu"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL) "Proto-Tungus-Manchu: *āmu- Meaning: 1 lake 2 river ... Evenki: āmut 1 ... Literary Manchu: omo 1 Jurchen: omo (45) 1 Nanai: amoã 1 Oroch: amu 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=lake&method_meaning=substring; IPA: ā = aː as the row's *nā /naː
   }
 };

@@ -749,6 +749,7 @@ WORDS.sand = {
     ruq: "plain",
     pkp: "qenay",
     rap: "qenay",
+    otk: "kum",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1471,5 +1472,6 @@ WORDS.sand = {
     ruq: ["pisoc", "piˈsok"],  // Th. Capidan, Dicționar meglenoromân "Pisóc n. Nisip. La pusi pri disupra pisoc" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Pisóc); regular orthography as in row (c = k)
     pkp: ["one", "one"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (AN.QONE) "AN.QONE | One | Sand | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography as in row
     rap: ["ʻone", "ʔone"],  // POLLEX-Online, Easter Island entries from Fuentes (Fts) Diccionario rapanui (AN.QONE) "AN.QONE | ʔOne | Sand | (Fts)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ
+    otk: ["𐰴𐰆𐰢", "qum"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. kum "kum 'sand'. S.i.a.m.l.g. ... Uyğ. viii ff. Man. M III 37 ... Bud. yeri kumı alku kümüş 'its soil and sand were all silver' PP 36, 6-7; kum sanınça burxanlar 'Buddhas as numerous as (grains of) sand' U III 57, 12" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's transcription with k written q, as the row does (𐰴𐰆𐰽 /quʃ/). The runes are spelled from the transcription the way the row's own cells are (q¹ + o/u + m).
   }
 };

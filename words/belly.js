@@ -756,6 +756,8 @@ WORDS.belly = {
     cak: "plain",
     jup: "plain",
     tsi: "plain",
+    pmng: "plain",
+    p_dra: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1500,5 +1502,7 @@ WORDS.belly = {
     cak: ["pamaj", "pamax"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "estómago pamaj (sg) Me duele el estómago. Ni-k'axon nu-pan. stomach ... panza pamaj (sg) Ese hombre tiene una panza grande" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: The row's rule j = x (jolom /xolom/, wuj /wux/)
     jup: ["tǒk", "tǒk"],  // WOLD Hup (Epps), 'the belly' and 'the stomach'; SIL Webonary Hup dictionary tö̀k "WOLD: Hup | the belly | tǒk. Webonary: "tö̀k n 1 belly, abdomen, back ... 2 chest"" https://cloud-api.webonary.org/v1/search/entry/hup?text=belly; IPA: WOLD phonemic form; row writes surface = IPA
     tsi: ["ban", "ban"],  // FirstVoices Sm'algyax dictionary "ban | abdomen; belly; stomach (variant ben)" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=belly&domain=translation&types=word; IPA: read as written
+    pmng: ["*keweli", "keweli"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *keweli Meaning: belly; pregnancy ... Written Mongolian: kegel, kebel ... Middle Mongolian: ke'eli (HY 47, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=belly&method_meaning=substring; IPA: Reconstruction notation read as written
+    p_dra: ["*poṭ-", "poʈ"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *poṭ- (*pavṭ-) Meaning : belly : Proto-South Dravidian: *poṭ-ai Proto-Telugu : *poṭṭ- Proto-Kolami-Gadba : *poṭ- Proto-Gondi-Kui : *pavṭ- Proto-North Dravidian : *poṭ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=belly&method_meaning=substring; IPA: ṭ = ʈ as the row's *cuṭV- /tʃuʈV
   }
 };

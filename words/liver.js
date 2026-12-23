@@ -747,6 +747,9 @@ WORDS.liver = {
     crx: "plain",
     auj: "plain",
     tsu: "plain",
+    kho: "jigar",
+    otk: "bagir",
+    okz: "klam",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1468,5 +1471,8 @@ WORDS.liver = {
     crx: ["ʼuz̲ut", "ʔuzut"],  // Poser, Nak'albun Carrier Dictionary, entry 004841 "-z̲ut N liver ... Areal ind 'uz̲ut ... 'Uz̲ut 'i 'uk'enus̲ ... Liver helps the body to manufacture blood" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/004841.html; IPA: indefinite-possessor form as for the row's foot; z̲ = z
     auj: ["tìsi", "ˈtisi"],  // van Putten, M. (2014) A Grammar of Awjila Berber (Libya), based on Umberto Paradisi's material, Berber Studies 41, Rüdiger Köppe — lexicon, root S (archive.org 361-awjila-berber) "tìsi [f.] 'liver' ... Berber, cf. Kb. tasa 'liver'; ... Siwa tsa 'liver'" https://archive.org/details/361-awjila-berber; IPA: van Putten's phonemic transcription; grave accent = stress, rendered ˈ as in the row (tisə̀nt → tiˈsənt)
     tsu: ["hʼonʉ", "hʔonɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "hʼonʉ — 肝臟 / 肝 (liver); hʼonʉsi 他的肝, hʼonʉʼu 我的肝" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography as the row reads it: ʼ = ʔ, ʉ = ɨ (sʼosʼo → sʔosʔo)
+    kho: ["𑀕𑁆𑀬𑀕𑀭𑁆𑀭", "ɡjaɣarə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'liver' "Khotanese | liver | gyagarrä | phon_form ɟɐɣɐrə | Phonemic ɡi̯aɣarə | NOM.SG | comment: AF jatärrä, jarä" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, i̯ written j as in the row (harjaːsa); Brahmi follows the row's spelling of -rrä as 𑀭𑁆𑀭 (uspurrä 𑀉𑀲𑁆𑀧𑀼𑀭𑁆𑀭) and final ä as ə (maysirkä mazirkə)
+    otk: ["𐰉𐰍𐰺", "baɣɯr"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. bağır (archive.org) "(birds peck his entrails, his lungs and) bağırın 'his liver' U III 79, 4 ... Civ. bağırdın tepremiş ig ol 'it is a disease arising from the liver' TT I 221 ... Xak. bağır al-kabid 'the liver'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; ğ = ɣ, ı = ɯ as in the row (qarɯn 𐰴𐰺𐰣 with unwritten vowels)
+    okz: ["ត្លេំ", "tʰlɤːm"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics 597, 2009), ANU open access, s.v. tleṃ "tleṃ /tʰlɤːm/. [Ang. thleṃ ~ thlem; mod. ថ្លើម thlœm 'n. liver (regarded as a seat of emotions)'] 1. n. Liver (jecur). 2. n. Slavename. K.18:8 (A.D. 726), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner (same system the row uses, e.g. mās /maːh/)
   }
 };

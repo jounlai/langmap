@@ -724,6 +724,8 @@ WORDS.small = {
     cak: "plain",
     tkl: "plain",
     pkp: "plain",
+    pmay: "plain",
+    xto: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1420,5 +1422,7 @@ WORDS.small = {
     cak: ["koʼöl", "koʔʊl"],  // Kaqchikel choltzij, kolon chuqa' k'ak'a taq tzij (Kaqchikel Cholchi' / ALMG, 2011), archive.org "ko’öl pequeño" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: ALMG orthography: ʼ→ʔ, ö = lax /ɔ/ (row treats ä/ï/ü as lax ə/ɪ/ʊ) [verifier: Choltzij text confirms 'ko’öl pequeño'. The cak row writes ö as ʊ (köj /kʊx/), not ɔ]
     tkl: ["liki", "liki"],  // POLLEX-Online, Tokelau entries from Simona (Sma), Tokelau Dictionary 1986 (AN.RIKI) "AN.RIKI | Liki | Small sized (Sma); Li/liki/ | Be small (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: Tokelauan orthography is phonemic; row writes IPA = spelling (lahi /lahi/)
     pkp: ["liki", "liki"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (AN.RIKI) "AN.RIKI | Li(li)ki/(liki) | Small, tiny | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography as in row
+    pmay: ["*tyʼiin", "tʲʼiːn"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section LITTLE "pM *ty'iin `small' [contains a suffix] [TK 1978 13.2] — TZE ch'in aj pequeño, chico; TOJ ch'in aj pequeño, chico; TUZ ch'in // small" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's ty = tʲ, as in the row's *tyaq.iinh /tʲaqiːŋ/; ' = ejective; a double vowel is long, as in *paat /paːt/.
+    xto: ["𑀮𑁆𑀬𑁆𑀓𑀮𑁆𑀬𑁆", "ljkəlj"],  // IE-CoR (Indo-European Cognate Relationships), Tocharian A, meaning 'small' "small | lykäly | phonetic lʲkɨlʲ | phonemic lʲklʲ | cognate set *h₃lei̯ǵ- [Proto-Indo-European]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: The transliteration lykäly is read in the row's style: ly = lj as in 𑀮𑁆𑀬𑀫𑁆 /ljəm/, and ä = ə is the inherent vowel. The Brahmi is spelled from the transliteration the way the row's other cells are. [verifier: IE-CoR 81-147-1 (Tocharian A) has lykäly, phonetic lʲkɨlʲ, phonemic lʲklʲ. The drafted Brahmi 𑀮𑁆𑀬𑀓𑀮𑁆𑀬𑁆 leaves YA without a virama, so it reads lyä-kä-ly. The ro]
   }
 };

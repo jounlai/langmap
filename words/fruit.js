@@ -664,6 +664,8 @@ WORDS.fruit = {
     vep: "plain",
     kwk: "plain",
     tsi: "plain",
+    p_tun: "plain",
+    arc: "piry",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1295,5 +1297,7 @@ WORDS.fruit = {
     vep: ["plod", "plod"],  // VepKar (dictorpus.krc.karelia.ru) "plod — вепсский — существительное — плод" IPA: regular Veps orthography; monosyllables unmarked as in the row (lind)
     kwk: ["iʼxp̓a̱ʼomas", "iʔxpʼəʔomas"],  // FirstVoices Kwak'wala dictionary "i'xp̓a̱'omas | fruit" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=fruit&domain=translation&types=word; IPA: U'mista orthography as the row reads it: a̱→ə, '→ʔ, p̓→pʼ
     tsi: ["maaya ḵʼamksiwah", "maːja qʼamksiwah"],  // FirstVoices Sm'algyax dictionary "maaya ḵ'amksiwah | fruit" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=fruit&domain=translation&types=word; IPA: row rules aa→aː, y→j, ḵʼ→qʼ
+    p_tun: ["*tube-", "tube"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL) "Proto-Tungus-Manchu: *tube- Meaning: 1 fruit 2 berry 3 blue-berry ... Spoken Manchu: t́ufǝxi, t́uvǝxī 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=fruit&method_meaning=substring; IPA: Reconstruction notation read as written
+    arc: ["פֵּירָא", "peːraː"],  // Comprehensive Aramaic Lexicon (CAL), lemma pyr N (fruit) "pyr, pyrˀ (pēr, pērā) n.m. fruit — JLAtg, CPA, Syr, JBA ...; TgJ Mi4:4 תְחוֹת פֵירֵי גוּפנוֹהִי 'beneath the fruit of his vines'" https://cal.huc.edu/oneentry.php?lemma=pyr%232%20N&cits=all; IPA: CAL vocalisation pērā, emphatic state like the row's מַיָּא majjaː
   }
 };

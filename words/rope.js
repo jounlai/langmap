@@ -666,6 +666,7 @@ WORDS.rope = {
     mic: "plain",
     kwk: "plain",
     tsi: "plain",
+    vi_mid: "day",
   },
   family2: {
     tl: "calis",
@@ -1304,5 +1305,6 @@ WORDS.rope = {
     mic: ["aʼpapi", "aːbabi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "a'papi — Translation: Rope — noun animate — Meanings: rope, fishing line — Pronunciation Guide: aa·ba·bi" https://mikmaqonline.org/entries/a/a'papi/a'papi.html; IPA: dictionary pronunciation guide (as row piʼgun /biːɡun)
     kwk: ["da̱na̱m", "dənəm"],  // FirstVoices Kwak'wala dictionary "da̱na̱m | rope" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=rope&domain=translation&types=word; IPA: U'mista orthography: a̱→ə
     tsi: ["dee", "deː"],  // FirstVoices Sm'algyax dictionary "dee | line; rope" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=rope&domain=translation&types=word; IPA: doubled vowel long, as in the row (goom /ɡoːm)
+    vi_mid: ["dêy", "ðej˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "facsimile: "dây; vide dêy." / "dêy: corda ... đứt dêy: quebrar a corda: funem dirumpi"; translation: "DÊY : Dây. Đứt dêy : Dây bị đứt."" https://archive.org/details/tu-dien-viet-bo-la; IPA: de Rhodes spelling kept as the row does (blái, tlòn, dĕơi); row rules d = ð (dài /ðaːj˨˩/, da /ðaː˧/), ê = e, final y = j, no tone mark = ngang ˧
   }
 };

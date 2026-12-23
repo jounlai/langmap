@@ -699,6 +699,9 @@ WORDS.uncle = {
     vep: "unknown",
     yap: "unknown",
     kwk: "unknown",
+    fa_clas: "split",
+    otk: "unknown",
+    okz: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1340,5 +1343,8 @@ WORDS.uncle = {
     vep: ["däd'", "dædʲ"],  // VepKar Open corpus of Veps and Karelian (Karelian Research Centre RAS), dictionary lemma däd' (Veps) "däd' — Noun — uncle (search: дядя)" IPA: Regular Veps orthography: ä = æ, ' = palatalization (the row writes sur' /surʲ/). Monosyllable, so no stress mark, as in mam /mam/.
     yap: ["toengiin", "tøŋiːn"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.175 (tekinged.com scan) "uncle — an uncle who takes care of his sister's children if they die: waag2. his uncle: toengiin." https://tekinged.com/books/yapese_dict/images/page-191.png; IPA: oe = ø, ng = ŋ, ii = iː. Possessed 'his' form, like the row's chitiningin 'his mother'.
     kwk: ["ḵ̕wa̱liʼ", "qʼʷəliʔ"],  // FirstVoices Kwak̓wala dictionary, entry ḵ̕wa̱li' (source: Esther Alfred) "ḵ̕wa̱li' — uncle" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/c25ae183-03c2-4e84-a713-389d89aae7f3; IPA: U'mista orthography as the row uses it: ḵ̕w = qʼʷ (ḵ̕wax̱ /qʼʷaχ/), a̱ = ə, final ' = ʔ.
+    fa_clas: ["عم", "ʔamm"],  // Steingass, A Comprehensive Persian-English Dictionary (1892), p. 865 (DSAL) "عم ʻamm A father's brother, a paternal uncle (also p. 868: عمو ʻammū A paternal uncle)" https://dsal.uchicago.edu/dictionaries/steingass/; IPA: Arabic ʿayn rendered as glottal stop as in the row's عشق ʔiʃq, عنکبوت ʔankabuːt; doubled m. Father's brother per map rule; mother's brother is خال (Steingass)
+    otk: ["𐰲𐰃", "etʃi"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. éçi: (archive.org); Kül Tegin inscription E 14 "éçi: ... means 'a close male relative younger than one's father and older than oneself', i.e. both '(junior) paternal uncle' and 'elder brother' ... Türkü viii eçi:m xağan olurtı: 'my (junior) paternal uncle ascended the" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Runic spelling as in the inscription (𐰲𐰃𐰢 ečim, initial e unwritten); č = tʃ as in the row
+    okz: ["អ្មា", "maː"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. ʼmā "ʼmā /maː/. [Ang. ʼmā ~ ʼma; mod. មា mā 'n. uncle (younger brother of one's father or mother)'] n. Younger brother of either parent, younger uncle. Cf. Angkorian ʼpe. K.1029:5 (A.D. 744), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner. Note for reviewer: the term splits by age, not by side (younger brother of either parent); the elder uncle term is Angkorian ʼpe
   },
 };

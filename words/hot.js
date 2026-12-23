@@ -589,6 +589,10 @@ WORDS.hot = {
     pqm: "plain",
     mic: "plain",
     vep: "plain",
+    xqa: "isig",
+    kaw: "plain",
+    pmh: "plain",
+    p_tun: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1145,5 +1149,9 @@ WORDS.hot = {
     pqm: ["ksopote", "ksopote"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "ksihpote, ksopote ⇒ (weather, object, liquid) it is hot; ksopehte ⇒ (water) it is hot" https://pmportal.org/search?query=%22it+is+hot%22; IPA: Regular orthography, every letter matches its IPA symbol
     mic: ["epteg", "eptek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (mikmaqonline.org), entry epteg "epteg — Translation: It is hot; verb inanimate intransitive; Meanings: hot, hot temperature; 'Malqutesnu epteg lasup' = We will eat hot soup; Pronunciation Guide: ep·tek" https://www.mikmaqonline.org/entries/e/epteg/epteg.html; IPA: dictionary pronunciation guide ep·tek; the inanimate -g form matches the row's adjectives (mesgiʼg, wapeʼg)
     vep: ["hul", "hul"],  // VepKar / dictorpus (Open corpus of Veps and Karelian languages, KarRC RAS), Veps lemma hul "hul — Adjective — hot (having a high temperature) [Russian meaning горячий]; also listed palab, hulakaz" http://dictorpus.krc.karelia.ru/en/dict/lemma?search_lang=1&search_lemma=hul; IPA: Veps standard orthography (phonemic, one letter one phoneme); monosyllable
+    xqa: ["isig", "isiɡ"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. isig "isig N./A.S. fr. isi:- ; 'hot, heat' ... Xak. xi ... isiğ ne: 'anything hot (ḥārr), hence one says isiğ kü:n 'a hot day' Kaş. I 72; KB bu kün tuğsa yérke isiğ 'when this sun rises over the earth (and is) hot' 829" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Front-vowel word, so final g = ɡ (the row writes ğ only for back ɣ, as in uruğ /uruɣ); i, s read as written
+    kaw: ["ꦄꦥꦤꦱ꧀", "apanas"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry panas 1250:6 "panas 1250:6 heat ... apanas 1250:6.3 hot" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=panas; IPA: Phonemic romanization as the row writes it (amati, aɡni); Zoetmulder gives the a- form for the adjective 'hot'
+    pmh: ["उण्ह", "uɳha"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 153 (DSAL) "उण्ह uṇha पुं उष्ण १ आतप, गरमी (णाया १, १) २. वि. गरम, तप्त (कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=उण्ह&searchhws=yes; IPA: Adjective sense 2 (वि. गरम, तप्त); ṇ = ɳ, h = h as the row's सीह /siːha
+    p_tun: ["*peku-", "peku"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *peku- Meaning: hot ... Evenki: heku Even: hök Negidal: xeku-gdi ... Nanai: peku 'hot' ... Oroch: xeku, xekusi Udighe: xekuhi Comments: ТМС 2, 362, 322" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=hot&method_meaning=substring; IPA: EDAL notation as the row's other cells (*palgan /palɡan); hyphen dropped
   }
 };

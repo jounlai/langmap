@@ -679,6 +679,8 @@ WORDS.river = {
     cak: "plain",
     cay: "plain",
     ruq: "plain",
+    ave: "plain",
+    xlu: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1327,5 +1329,7 @@ WORDS.river = {
     cak: ["raqän yaʼ", "raqən jaʔ"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "raqän ya' río | Blair 1981: "Ese río es muy pequeño ... La jun ti r-aken ya' la' ..."" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (ä→ə as in aqən, y→j, ʼ→ʔ as in jaʔ)
     cay: ["gi̱hę:", "ɡi̥hɛ̃ː"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press (OAPEN, archive.org oapen-20.500.12657-90226), §11 noun suffixes "gi̱hę: — no.prefix.river — 'river'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Source orthography read as row: underlined vowel devoiced (row a̱ → ḁ, i̱ → i̥), ę = ɛ̃, colon = length
     ruq: ["vali", "ˈvali"],  // IE-CoR (lexibank/iecor CLDF) Megleno-Romanian 'river'; Capidan, Dicționar meglenoromân (archive.org) usage example "IE-CoR river: váli; Capidan: 'Dindi di vali (dincolo de râu)'" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: IE-CoR stress accent on first syllable; regular row orthography
+    ave: ["𐬛𐬁𐬥𐬎𐬱", "daːnuʃ"],  // IE-CoR (Indo-European Cognate Relationships), Avestan: Younger, meaning 'river' "river | dānuš | phonemic daːnuʃ | native script 𐬛𐬁𐬥𐬎𐬱 | cognate set *dānu- [Proto-Iranic] | "Probably the best candidate for the Swadesh term, since it is attested twice (as simplex and in a compound) and not just once."" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic transcription, as the row's other IE-CoR cells use (paršti /parʃti/).
+    xlu: ["ḫāpa/i-", "ˈxaːpa"],  // IE-CoR (Indo-European Cognate Relationships), Luvian, meaning 'river' "river | ḫāpa/i- | native ḫa-a-pi-iš (CL) | cognate set *h₂ebʰ- [Proto-Indo-European]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Stem transliteration in the row's style (tanima/i- /ˈtanima/, āšḫar- /ˈaːsxar/): ḫ = x, ā = aː.
   }
 };

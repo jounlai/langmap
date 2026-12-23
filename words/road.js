@@ -793,6 +793,7 @@ WORDS.road = {
     cak: "beeh",
     tsi: "plain",
     kwk: "plain",
+    pkar: "plain",
   },
   family2: {
     it_dan: "camminus",
@@ -1573,5 +1574,6 @@ WORDS.road = {
     cak: ["bʼey", "ɓej"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "camino bey (s) road ... camino estrecho. Xoj-k'ax pa jun bey ... Ri bey yalan nej. The road is very long" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: Blair writes the implosive as plain b; modern spelling bʼ = ɓ as in the row's bʼaq /ɓaq/; y = j
     tsi: ["g̱ayna̱", "ɢajnʌ"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entry 457) "g̱ayna̱ — road, trail, path, street, way — Noun" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/1a12ca1d-89e9-413d-98a3-521d763c2911; IPA: Row rules: g̱ = ɢ (g̱a̱n /ɢʌn/), y = j, a̱ = ʌ.
     kwk: ["ka̱lnas", "kəlnas"],  // FirstVoices Kwak̓wala dictionary, entry ka̱lnas (source: Lorraine Hunt) "ka̱lnas — road, highway" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/f98b4737-cfab-4d44-beaa-5bba4a2e9fa6; IPA: Row rules: a̱ = ə.
+    pkar: ["*gz(a)-", "ɡza"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 62-63, EWK 84-85) "Proto-Kartvelian: *gz(a)- / Russian meaning: дорога / English meaning: road / Georgian: gza / Laz: gza" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=road&method_meaning=substring; IPA: reconstruction notation; row style (*c̣q̇al- /tsʼqʼal), with the bracketed vowel kept as in *cic(o)- /tsitso
   }
 };

@@ -776,6 +776,10 @@ WORDS.cloud = {
     arp: "plain",
     mic: "plain",
     win: "plain",
+    kho: "abhras",
+    pmay: "plain",
+    ohu: "pilwe",
+    okz: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1534,5 +1538,9 @@ WORDS.cloud = {
     arp: ["híínoonóʼet", "híːnoːnóʔet"],  // Arapaho Language Project, RMNP weather vocabulary (verbs.colorado.edu/ArapahoLanguageProject/RMNP/Stories/weather/summervoc.html): 'híínoonó'et = cloud'; Cowell 2012 s.v. CLOUD hiinoono'et "CLOUD hiinoono'et, pl. hiinoono'etii"; IPA: Row orthography: doubled vowel = long, ' = ʔ. No pitch accent is marked in the source. [verifier: Confirmed. Cowell 2012 gives 'CLOUD hiinoono'et' without accents. The ALP page gives the accented form 'híínoonó'et = cloud', which matches the row's accented s]
     mic: ["alug", "aluk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry alug "alug — Translation: Cloud; Part of Speech: noun animate ... Ge' angam alugg. 'Look at the clouds.' Pronunciation Guide: a·luk"; IPA: From the dictionary's pronunciation guide a·luk; final g is devoiced, as in the row's pugtew /buktew/.
     win: ["mąąxíwi", "mãːˈxiwi"],  // Comparative Siouan Dictionary, Hooca, set 'cloud' (Miner lexicon KM: 2044) "cloud — Hooca mąąxíwi 'clouds, be cloudy' (KM: 2044); mąąxi(wi)"; IPA: Row orthography: ąą = ãː. The accent is shown as stress (ˈ), as in taaxú /taːˈxu/.
+    kho: ["𑀧𑁆𑀭𑁆𑀬𑁅𑀭", "prjoːrə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'cloud' "Khotanese | cloud | pryaurä | phon_form pɾjɔːɾə | Phonemic pri̯oːrə | N.m | More often pyaura-, cf. De Chiara 2014: 199 < *pari-abra-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic (au = oː), i̯ → j; final ä = ə as in the row's mazirkə
+    pmay: ["*tyoq", "tʲoq"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 476–477 "pM *tyoq: WASw tokow 'nube'; TZO tok 'nube'; GTz+ *tyoq.al: pCh *tokal '// cloud' [K&N 527]; CHL tokal 'nube'; QEQ choql 'nube'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J ty = tʲ as in the row's *tyaq.iinh → tʲaqiːŋ
+    ohu: ["felhő", "fɛlhøː"],  // Új magyar etimológiai szótár (ÚESz), entry felhő "felhő A: 1519 feelhó̗ (JordK. 859) ... J: 1. 1519 'a levegőbe felszállt vízpárából alakult vízcseppek halmaza | Wolke' (JordK. 859)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Hungarian orthography (e = ɛ, ő = øː) as in the row; Jordánszky Codex 1519 is before 1526
+    okz: ["វ្រវោក", "wrəˈwɔːk"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. vravok "vravok /wrəˈwɔːk/. [Cf. mod. ពពក babak 'n. cloud'; pfx /wrə-/ + *vok /wɔːk/] 1. n. Cloud, clouds. 2. n. Toponym. K.728:3 (A.D. 678-777), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
   }
 };

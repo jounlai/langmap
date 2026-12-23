@@ -682,6 +682,7 @@ WORDS.dry = {
     kos: "plain",
     mic: "plain",
     tsi: "plain",
+    orv: "sausos",
   },
   family2: {
     acw: "nashif",
@@ -1333,5 +1334,6 @@ WORDS.dry = {
     kos: ["paho", "pæo"],  // Lee, Kusaiean-English Dictionary (1976), s.v. paho2; pronunciation guide "paho2 ADJ. dry. (i, yak, lah) Nuknuk nga ollah paholah." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide (a [a], o [o]) [verifier: The word is confirmed: 'paho2 ADJ. dry. Nuknuk nga ollah paholah.' The drafted IPA is wrong. In Lee's guide h is never a consonant; it only marks a vowel (ah = ]
     mic: ["gispateg", "ɡispadek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry gispateg "gispateg — Translation: It is dry; Part of Speech: verb inanimate intransitive; Meanings: dry ... Gi's gispategl gutapsunal? 'Is our clothing dry yet?' Pronunciation Guide: gis·pa·dek" https://www.mikmaqonline.org/entries/g/gispateg/gispateg.html; IPA: Row rules: intervocalic t = d, final g = k (gelu'lg /ɡeluːlk/). Matches the guide gis·pa·dek.
     tsi: ["güünks", "ɡɯːnks"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entries 471, 506, 1255) "güünks — dry; dried — Intransitive Verb" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/b7adae8a-1346-4218-85e0-e4a9d6e89589; IPA: Row rules: ü = ɯ, long üü = ɯː (ʼnüüyu /ʔnɯːju/), g = ɡ.
+    orv: ["сухыи", "suxɨj"],  // IE-CoR (lexibank/iecor), Old Novgorod, meaning DRY: suxyi, native script сухыи "Old Novgorod suxyi, native script сухыи (meaning: dry)" https://github.com/lexibank/iecor; IPA: Row's Cyrillic reading: ы = ɨ (ꙗзыкъ /jazɨkŭ/), х = x [verifier: IE-CoR confirms Old Novgorod DRY suxyi, native script сухыи. Its phonemic form is suˈxɛjɪ, but the row reads final -ыи as ɨj (стрыи /strɨj/, чьрвленыи /tʃĭrvlen]
   }
 };

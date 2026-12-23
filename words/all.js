@@ -602,6 +602,7 @@ WORDS.all = {
     arp: "plain",
     auj: "kull",
     hai: "plain",
+    xqa: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1164,5 +1165,6 @@ WORDS.all = {
     arp: ["beisiihiʼ", "beisiːhiʔ"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (Northern Arapaho Tribe, 2012), entry ALL "ALL all together: hono'ut; ... all of it: beisiihi'; all men will go hunting: beisiihi' hinenno' heetniinoo'ei3i'" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography rules (double vowel = long, ' = ʔ); the dictionary prints no pitch accents, as in the row's existing seed 3oox and tea biiciixo cells
     auj: ["kkull", "kːulː"],  // van Putten, A Grammar of Awjila Berber (2014), glossary KLB and §quantifiers "kkull [quant.] ‘all, whole’ ... ♦Ar. kull ‘all, each, every’; The word kkull ‘all’ functions as a general quantifier that marks the entirety of a group." https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; geminates written ː as in the row's dìmmən → ˈdimːən. Arabic loan, as the source states
     hai: ["ʼwáadluwaan", "ʔwɑ́ːdluwaːn"],  // Lachler, Dictionary of Alaskan Haida (2010), English–Haida index 'all' and examples "all: 'wáadluwaan. ... ·'Wáadluwaan dáng k̲íntl'aasaang. We'll all come to see you." https://archive.org/details/haidadictionary; IPA: Row conventions: initial ʼ = ʔ (ʼláa → ʔlɑ́ː), stressed áa = ɑ́ː, unstressed aa = aː
+    xqa: ["qamuğ", "qamuɣ"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. kamağ "F kamağ (?xamağ) 'all' ... Xak. xı kamuğ a Particle (harf) meaning al-kull 'all', hence one says kamuğ kişi: ..." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: The Xakani (Karakhanid, Kashgari 11th c.) form kamuğ, with k written q and ğ = ɣ as in the row's adhığ /aðɯɣ/ and qarïn.
   }
 };

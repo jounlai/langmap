@@ -723,6 +723,7 @@ WORDS.come = {
     arp: "plain",
     ter: "plain",
     auj: "plain",
+    vi_mid: "plain",
   },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
@@ -1420,5 +1421,6 @@ WORDS.come = {
     arp: ["neheic", "neheitʃ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry COME "COME come in!: cihciitei; come here!: neheic, neheicoo' (to more than one person); he (she) has come (here): noo'useet" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Singular imperative, like the row's eat and drink cells. Orthography: c = tʃ
     ter: ["uketi", "uketi"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "uketi v. vir, veio. Ukeati tikotike ikorokeovo ra kalivono." https://archive.org/details/terenadicionario; IPA: The -ti verb form, like the row's eat and drink. Plain orthographic reading; stress is unmarked in the source
     auj: ["yid", "jid"],  // van Putten, A Grammar of Awjila Berber (2014), glossary Š(-D), Y-D "yi-d [v.vc*.irreg.] ‘to come’ pf. ušá-d ... imp. sg. yīd pl.m. yīdât" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription (y = j). Citation/imperative stem, like the row's eat əčč and drink šu
+    vi_mid: ["lại", "laj˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR) "lại: venho: venio, is. lại đây: vinde cá: venite huc" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ai = aj (row tay taj), nặng tone ˧˨ʔ
   }
 };

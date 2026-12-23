@@ -639,6 +639,9 @@ WORDS.worm = {
     mic: "plain",
     tsu: "plain",
     kgg: "plain",
+    qwc: "plain",
+    arc: "plain",
+    pkar: "plain",
   },
   family2: {
     pt_br: "wrmis",
@@ -1248,5 +1251,8 @@ WORDS.worm = {
     mic: ["weti", "wedi"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: Worm Part of Speech: noun animate Meanings: worm ... Pronunciation Guide: we·di" https://mikmaqonline.org/entries/w/weti/weti.html; IPA: dictionary pronunciation guide we·di
     tsu: ["polo", "polo"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "polo | 蚯蚓" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: orthography read as written
     kgg: ["koliŋa", "koliŋa"],  // Rosetta Project Kusunda Swadesh List (archive.org rosettaproject_kgg_swadesh-1) "worm: koliŋa" https://archive.org/download/rosettaproject_kgg_swadesh-1/kgg.txt; IPA: source transcription; row writes ŋ (iŋdzũ)
+    qwc: ["kuru", "kuɾu"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz: 'Curu. Todo gusano, y la polilla de cuerpos' "Curu. Todo gusano, y la polilla de ... (González Holguín 1608); Gusano. curu. (Vocabulario 1586)" https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial c = k; written in the row's normalised spelling, r = ɾ as in ruru /ɾuɾu/ [verifier: Confirmed in the González Holguín 1608 archive.org text: 'Curu. Todo gusano, y la polilla de cuerpos' (part 1) and 'gusano ... Curu' (part 2). The 1586 anonymou]
+    arc: ["תוֹלַעתָא", "towlaʕtaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma twlʕh N "twlˁh, twlˁtˀ (tawləˁā, tawlaˁtā) n.f. worm — Common Aramaic; TgJ Jonah 4:7 וְזָמֵין יוי תוֹלַעתָא בְמִיסַק צַפרָא 'at dawn the Lord prepared the worm'" https://cal.huc.edu/oneentry.php?lemma=twl%28h%20N&cits=all; IPA: Vocalisation of the cited Targum text (CAL transcription towlaˁtāˀ); emphatic state like the row's מַיָּא /majjaː
+    pkar: ["*ma-tl-", "matl"],  // G. A. Klimov, Etymological Dictionary of the Kartvelian Languages (1998), archive.org KlimovEtymological "CK *ma-tl- 'worm': Georg. matl- 'worm'; Megr. muntur-; Laz munt(r)-; Svan mat. Well attested in Old Georgian (matli mati ar daesruleba 'their worm dieth not' Mk. 9.48)" https://archive.org/details/KlimovEtymological; IPA: Klimov notation without hyphens, as the row does (*č̣am- /tʃʼam/)
   }
 };

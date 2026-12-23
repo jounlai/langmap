@@ -423,6 +423,12 @@ WORDS.fart = {
     bm: "plain",
     ruq: "plain",
     rap: "plain",
+    paus: "qetut",
+    de_lut: "perd",
+    ko_em: "plain",
+    ang: "perd",
+    qwc: "plain",
+    kaw: "qetut",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -794,5 +800,11 @@ WORDS.fart = {
     bm: ["boci", "botʃi"],  // Bambara dictionary (Webonary, slug 'bambara') "boci n Frn pet Eng fart Ger Furz Synonyme bofiɲɛ bo-ci" https://cloud-api.webonary.org/v1/search/entry/bambara?text=fart; IPA: regular orthography, c→tʃ (cf. row jakuma /dʒakuma/ for j)
     ruq: ["bișǫnă", "biˈʃɔnə"],  // Th. Capidan, Dicționar meglenoromân "Beș vb. IV. Băș. ... Derivate: bișǫnă f. (<*bissina) = băşină ... bişătură f. = bășină" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: row convention ǫ = ɔ stressed (mǫnă /ˈmɔnə/), ș = ʃ, ă = ə
     rap: ["hū", "huː"],  // POLLEX-Online, Easter Island entries from Fuentes (Fts) (NP.SUU.2) "NP.SUU.2 | Huu | Fart | (Fts)" https://pollex.eva.mpg.de/language/easter-island/; IPA: POLLEX double vowel = long vowel; row writes long vowels with macron (ū /uː/)
+    paus: ["*qetut", "qetut"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online, cognate set 27759) "PAN *qetut 'fart, flatulence'" https://acd.clld.org/cognatesets/27759; IPA: PAN reconstruction notation written as-is, like the row's *Sapuy /Sapuy
+    de_lut: ["Furtz", "fʊrts"],  // Grimm, Deutsches Wörterbuch, s.v. furz (Wörterbuchnetz) "furz, m. ein bauchwind, flatus, ventris crepitus ... furtz, crepitus ventris. Alberus [1540] ... unnd liesz einen grossen furtz. Frey gartengesellschaft [1556]; am geläufigsten von allen dreien ist furz" https://woerterbuchnetz.de/?sigle=DWB&lemid=F13465; IPA: 16th-c. spelling furtz from the DWB citations (like the row's Wurtzel, Schwantz); IPA as the row writes u before r+cons (Wurm /vʊrm/)
+    ko_em: ["방긔", "paŋɡɯj"],  // NIKL 우리말어휘역사사전, entry 방귀 (etymNo 515) "放屁 방긔 ᄒᆞ다. ≪1690 역어유해 상:39ㄱ≫; 屁 방긔 放屁 방긔 ᄒᆞ다. ≪1748 동문유해 상:20ㄴ≫; ᄇᆡ속이 굼틀ᄒᆞ며 방긔가 나오려 ᄒᆞ고. ≪1869 남원고사≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=515; IPA: Hangul read as the row does: ㅇ coda ŋ, voiced ㄱ between sonorants (안개 /anɡɛ/), ㅡ = ɯ (믈 /mɯl/), ㅢ = ɯj
+    ang: ["feorting", "ˈfeortinɡ"],  // Bosworth-Toller Anglo-Saxon Dictionary, s.v. feorting "feorting, e; f. Crĕpĭtus ventris; Feorting pēdātio, Ælfc. Gl. 79; Wrt. Voc. 46, 22" https://bosworthtoller.com/search?q=feorting; IPA: Row's Old English reading: eo as in eorþe /ˈeorðe/, -ing as in cyning /ˈkyninɡ/
+    qwc: ["supi", "supi"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org "Çupi. Ventosidades del vientre. Çupini. Ventosear." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial ç = s; plain row orthography
+    kaw: ["ꦲꦼꦤ꧀ꦠꦸꦠ꧀", "əntut"],  // Zoetmulder 1982, Old Javanese-English Dictionary, as cited in the Austronesian Comparative Dictionary (lexibank/acd forms, Old Javanese) "Old Javanese entut 'fart, wind'; aŋ-entut 'to fart, break wind' (zoetmulder1982)" https://github.com/lexibank/acd; IPA: ACD writes the pepet as e; Javanese script with pepet like the row's egg ꦲꦼꦟ꧀ꦝꦺꦴꦒ꧀ /əɳɖoɡ/
   },
 };

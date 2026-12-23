@@ -684,6 +684,10 @@ WORDS.feather = {
     tsu: "plain",
     niu: "bulu",
     kwk: "plain",
+    otk: "plain",
+    ptrk: "plain",
+    pmng: "plain",
+    p_tun: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1340,5 +1344,9 @@ WORDS.feather = {
     tsu: ["mʼumʼu", "mʔumʔu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "mʼumʼu | 毛，鬚，羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ→ʔ (cf. cucʼu /tsutsʔu)
     niu: ["fulu", "fulu"],  // POLLEX-Online, entry MP.FULU.1 (Niue, Sperlich 1997) "Niue | Fulu | Hair, feathers" https://pollex.org.nz/entry/fulu.1/; IPA: regular Niuean orthography read as written
     kwk: ["t̕sa̱lt̕sa̱lka", "tsʼəltsʼəlka"],  // FirstVoices Kwak'wala dictionary "t̕sa̱lt̕sa̱lka | feather(s)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=feather&domain=translation&types=word; IPA: U'mista orthography: t̕s→tsʼ (row ʼwat̕si /ʔwatsʼi), a̱→ə
+    otk: ["𐱅𐰇", "ty"],  // StarLing Turkic etymology database (turcet; EDAL), entry Proto-Turkic *tǖk "Proto-Turkic: *tǖk Meaning: 1 feather 2 (animal's) hair 3 (body) hair ... Old Turkic: tü 1, 3 (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&table=0&text_meaning=feather&method_meaning=substring; IPA: Source tü; ü = y as in the row's 𐰾𐰇𐰭𐰜 syŋyk; runes t² + ö/ü like the row's 𐱅𐰇𐰼𐱅 tørt
+    ptrk: ["*tǖk", "tyːk"],  // StarLing Turkic etymology database (turcet; EDAL), entry *tǖk "Proto-Turkic: *tǖk Meaning: 1 feather 2 (animal's) hair 3 (body) hair 4 fur 5 hair ... Turkish: tüj 1-5" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&table=0&text_meaning=feather&method_meaning=substring; IPA: Reconstruction notation; ǖ = yː as the row's *kȫk /køːk
+    pmng: ["*hödü", "hødy"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *hödü Meaning: feather ... Written Mongolian: ödü Middle Mongolian: odun (HY 15, SH) ... Khalkha: öd(ön)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=feather&method_meaning=substring; IPA: ö = ø, ü = y as the row's *hüsün /hysyn, *köl /køl
+    p_tun: ["*dekte-", "dekte"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL), citing ТМС "Proto-Tungus-Manchu: *dekte- Meaning: 1 feather 2 wing ... Evenki: dektenne 1, 2 Even: detle 1, 2 ... Literary Manchu: detxe 1, 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=feather&method_meaning=substring; IPA: Reconstruction notation as given by EDAL (stem hyphen kept as in the row's *xel- bat)
   }
 };

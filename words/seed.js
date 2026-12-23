@@ -643,6 +643,10 @@ WORDS.seed = {
     osa: "plain",
     mic: "plain",
     tsu: "plain",
+    pmh: "bija",
+    ohu: "plain",
+    pmng: "hure",
+    juc: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1253,5 +1257,9 @@ WORDS.seed = {
     osa: ["súu", "súː"],  // Osage Dictionary (Webonary 'osage') "𐓆𐓎 / 𐓆𐓎̋ noun seed, pit, kernel" https://www.webonary.org/osage/; IPA: script ̋ = long accented vowel (cf. 𐓅𐒷̋𐓊𐒷 = row fire hpéece)
     mic: ["sgilmin", "əskilmin"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry sgilmin "sgilmin — Translation: Seed; noun inanimate; 'Sgilminn msigue'l gisnigwetal ms't tami' = The grass seeds can grow anywhere; Pronunciation Guide: ês·gil·min" https://www.mikmaqonline.org/entries/s/sgilmin/sgilmin.html; IPA: dictionary pronunciation guide ês·gil·min (epenthetic ə as in the row's mgumi → əmkumi)
     tsu: ["tutu", "tutu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "tutu — 種子 (seed); derived tutuno 種子的, tutno 是……的種子 (a second homonymous entry tutu = 眼球 'eyeball')" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography, every letter one phoneme
+    pmh: ["बीअ", "biːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 636 (DSAL) "बीअ bīa न बीज १ बीज; 'बीया; 'लाउअबीअं इक्कं नासइ भारं गुडस्स जह सहसा' (प्रासू १५१; आचा; जी १३; औप)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=बीअ&searchhws=yes; IPA: Vowel-hiatus a written as in the row's हिअय /hiaja; ī = iː
+    ohu: ["mag", "mɒɡ"],  // Szarvas & Simonyi, NySz II, s.v. MAG (archive.org magyarnyelvtrt02szaruoft) "MAG ... 1) semen, granum C. [kern, samen]. Magot vetőc: semino MA. ... Vetni ő maguat: seminare (MünchC. 37) ... Magot vet: seminavit semen (JordC. 394)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: a = ɒ as in the row's vaj /vɒj; Munich Codex (1466) attestation
+    pmng: ["*hüre", "hyre"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *hüre Meaning: seed, child, descendant ... Written Mongolian: üre (L 1011) Middle Mongolian: xüre (HY 7), huran, hurun (MA) Khalkha: ür" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=seed&method_meaning=substring; IPA: ü = y; matches the row's Middle Mongol seed ᠦᠷ᠎ᠡ /hyre
+    juc: ["use", "usə"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *üse "Proto-Tungus-Manchu: *üse Meaning: 1 seed 2 to grow 3 field ready for ploughing ... Literary Manchu: use 1, usi-n 3 Jurchen: use 1, usi-in (50) 3" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=seed&method_meaning=substring; IPA: e = ə as the row's bitehe /bitəxə
   }
 };

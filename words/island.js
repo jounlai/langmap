@@ -852,6 +852,7 @@ WORDS.island = {
     din: "plain",
     kha: "plain",
     tao: "plain",
+    nci: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1662,5 +1663,6 @@ WORDS.island = {
     din: ["thuooc", "t̪uoːtʃ"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "island — thuooc SWr n. island, cf: rel." https://archive.org/details/englishdinkadictionary; IPA: Row rules: th = /t̪/ (thok /t̪ɔk/), doubled vowel = long (yuɔɔm /juɔːm/), c = /tʃ/
     kha: ["ka 'dewlynnong", "ka dewlənːɔŋ"],  // Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary (1920) "'dewlynnong, ka, n. an island. / Island n. Ka 'dew-lynnong." https://archive.org/details/khasienglishdict00singrich; IPA: row conventions: y = /ə/, double consonant long (pylleng /pəlːeŋ/), o = /ɔ/ (tdong /t̪dɔŋ/)
     tao: ["pongso", "poŋso"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "pongso | 蘭嶼，島；國" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ng→ŋ (ngongoy /ŋoŋoj/)
+    nci: ["tlālhuāctli", "tɬaːlˈwaːktɬi"],  // Online Nahuatl Dictionary (Wired Humanities), entry tlalhuactli, citing Molina 1571 "tlalhuactli. an island, or dry land; Molina: tlalhuactli. ysla, o tierra seca. IPA spelling: tɬɑːlwɑːktɬi" https://nahuatl.wired-humanities.org/content/tlalhuactli; IPA: IPA from the dictionary, with the row's a and penultimate stress
   },
 };

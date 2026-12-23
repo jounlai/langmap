@@ -783,6 +783,8 @@ WORDS.saturday = {
     cay: "wash",
     ar_ye: "sabbath",
     ayl: "sabbath",
+    kaw: "saturn",
+    el_grc: "sabbath",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1508,5 +1510,7 @@ WORDS.saturday = {
     cay: ["Nakdóhaehs", "nakdóhaehs"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, days of the week "Nakdóhaehs 'Saturday' ⌊nakd-ohae-hs⌋ bed-wash-hab" https://archive.org/details/oapen-20.500.12657-90226; IPA: Plain orthographic reading as row
     ar_ye: ["السبت", "asˈsabt"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, vocabulary of days "'as-sabt Saturday" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription with assimilated article, as row wednesday الربوع /arraˈbuːʕ/
     ayl: ["سبت", "sabt"],  // Dickinson, Spoken Libyan Arabic (2004), Selection 8 'The Markets' "... wallaa suug issabt '... or the Saturday Market'" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription; bare form like row tuesday تلات
+    kaw: ["ꦯꦤꦻꦯ꧀ꦕꦫ", "sanaistʃara"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry 1652:15 "śanaiścara, śaneścara 1652:15 (Skt) ``moving slowly'', the planet Saturn, Saturday" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=%C5%9Banai%C5%9Bcara; IPA: Row rules: ś written ꦯ and read s (row ꦯꦸꦏꦿ sukra for Friday), c = tʃ (row ꦕꦶꦤ tʃina)
+    el_grc: ["σάββατον", "sábbaton"],  // LSJ s.v. σάββατον; en.Wiktionary Ancient Greek σάββατον (LXX Exod 20:8) "σάββατον ... (Judaism) Sabbath — μνήσθητι τὴν ἡμέραν τῶν σαββάτων ἁγιάζειν αὐτήν; a week" https://en.wiktionary.org/wiki/σάββατον; IPA: Attic-style reading with pitch accent as the row's παρασκευή (Friday, Jewish usage) and κυριακή; acute on first syllable, geminate ββ
   },
 };

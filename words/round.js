@@ -537,6 +537,10 @@ WORDS.round = {
     rtm: "plain",
     aau: "plain",
     kos: "rotundus",
+    arc: "plain",
+    ko_mid: "plain",
+    h_vedic: "plain",
+    xqa: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1033,5 +1037,9 @@ WORDS.round = {
     rtm: ["kạlkạlu", "kɔlkɔlu"],  // Churchward, Rotuman Grammar and Dictionary (1940) — English–Rotuman Wordlist (Howard et al., IPS USP 1998), rotuma.net "round kalkalu kạlkạlu; circular kalkalu kạlkạlu" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row convention ạ → ɔ (rạhu /rɔhu/, mạnmạnu /mɔnmɔnu/)
     aau: ["wawney", "wawnej"],  // Abau dictionary (Lock / SIL PNG), Webonary "wawney — round" https://www.webonary.org/abau/; IPA: row convention ey→ej (ahney /ahnej/)
     kos: ["raun", "raun"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "raun ADJ. round. (i, yak, lac, me, wot) Sifacl raunlac. [Eng.]" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide (r [r], a [a], u [u])
+    arc: ["עֲגִיל", "ʕaɣiːl"],  // Comprehensive Aramaic Lexicon (CAL), lemma ˁgyl A "ˁgyl (ˁăḡīl) adj. round √ ˁgl vb. round Gal, JBA ... עגיל הוא מלמטה 'it is round below'; BT Zev 74b האיי משיך האיי עגיל 'this one is elongated, (and) that one is round'" https://cal.huc.edu/oneentry.php?lemma=%28gyl%20A; IPA: CAL vocalisation ˁăḡīl; ʕ as row עֲנָנָא /ʕanaːnaː/, spirant ḡ = ɣ like the row's spirant notation (ð, θ, χ)
+    ko_mid: ["두렵다", "tuɾjəpta"],  // 우리말샘 (NIKL), 두렵다 「003」 옛말 "두렵다 「형용사」「옛말」 둥그렇거나 원만하다. ... 발츠기 두려시며 ≪월석 2:40≫ 번역: 발뒤축이 둥그시며 ... 두려 올ᄒᆞᆫ녀그로 도ᄅᆞ시며 ≪월석 2:57~58≫ 번역: 둥글게 오른쪽으로 돌으시며; also ≪석상 19:7≫" https://opendict.korean.go.kr/dictionary/view?sense_no=565819; IPA: Regular hangul reading in the row's style (ᄆᆞᄅᆞ다 /mʌɾʌta/, 므겁다 /mɨkəpta/): intervocalic ㄹ = ɾ, ㅕ = jə, ㅂ before 다 = p; written without tone dots like several row cells (검다)
+    h_vedic: ["परिमण्डल", "pɐrimɐɳɖɐlɐ́"],  // Monier-Williams Sanskrit-English Dictionary (Cologne MWScan 2020) s.v. parimaṇḍala; IE-CoR Vedic: Early 'round' "MW: pari-maṇḍala mf(ā)n. round, circular, globular, ŚBr.; MBh. &c. IE-CoR: Vedic: Early | round | parimaṇḍalá- | pɐɾimɐɳɖɐˈlɐ- | परिमण्ढल- | Kāṭh.+" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=parimaRqala&filter=roman&noLit=off&transLit=slp1; IPA: IE-CoR phonemic with the accent on the final syllable (parimaṇḍalá-); stem form and acute accent as the row (दीर्घ /diːrɡʱɐ́/), r as the row writes it
+    xqa: ["tegirme", "teɡirme"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. tegirme:/tegirmi: "D tegirme:/tegirmi: (d-) 'round, circular' ... Xak. xı tegirme: neŋ 'anything circular' (mudawwar) like a loaf, mill-stone, or coin Kaş. I 490: Oğuz xı ... tes tegirme: Kaş. I 328" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription, Kāšġarī's Xak. form in -me; read as the row (bitig /bitiɡ/)
   }
 };

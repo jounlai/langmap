@@ -774,6 +774,8 @@ WORDS.hair = {
     mic: "plain",
     vep: "plain",
     dbl: "plain",
+    p_dra: "plain",
+    arc: "sar",
   },
   family2: {
     fi: "hibus",
@@ -1532,5 +1534,7 @@ WORDS.hair = {
     mic: ["usapun", "usabun"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry usapun "usapun — Translation: His/her hair; noun inanimate; Meanings: hair of head, hair; nusapunn 'my hair(p)'; Pronunciation Guide: u·sa·bun" https://www.mikmaqonline.org/entries/u/usapun/usapun.html; IPA: dictionary pronunciation guide u·sa·bun; possessed 3rd-person form like the row's head unji
     vep: ["tukad", "ˈtukad"],  // VepKar / dictorpus (KarRC RAS), Veps meaning search 'hair' "tukad — Noun (pluralia tantum) — hair (beside hibuz, Noun, 'hair' = a single hair)" http://dictorpus.krc.karelia.ru/en/dict/lemma?search_lang=1&search_meaning=hair; IPA: Veps standard orthography; initial stress as in the row (vauged → ˈvauɡed)
     dbl: ["murray", "ˈmuraj"],  // Rosetta Project, Dyirbal Swadesh List (archive.org rosettaproject_dbl_swadesh-1, dbl.txt): 'hair: muray' (trill r; retroflex written ɹ̣ elsewhere in the list) "hair: muray (main forms; bracketed alternants [gumuray], [ɟilmuray])" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: Dixon orthography as the row uses it: r = retroflex continuant ɻ (gagara → ˈɡaɡaɻa), y = j; initial stress [verifier: Confirmed in dbl.txt ('hair: muray'), but the list writes the retroflex continuant as ɹ̣ (grass yidiɹ̣, man yaɹ̣a, heart ɹ̣ulgu) and uses plain r for the trill ]
+    p_dra: ["*majir", "majir"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *majir Meaning : hair : Proto-South Dravidian: *majir" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=hair&method_meaning=substring; IPA: Starostin's j = IPA j (the y of *muyil /mujil)
+    arc: ["סַעְרָא", "saʕraː"],  // Comprehensive Aramaic Lexicon (CAL), lemma sˁr N "sˁr, sˁrˀ (săˁar, saˁrā) n.m. hair — Common Aramaic; Dan 3:27 שְׂעַר רֵאשְׁהוֹן; TgO Lev13:3 וְסַעְרָא בְמַכתָשָא ... while the hair in the infected area had turned white" https://cal.huc.edu/oneentry.php?lemma=s%28r%20N&cits=all; IPA: CAL vocalisation saˁrā in emphatic state like the row's כַּרְסָא karsaː
   }
 };

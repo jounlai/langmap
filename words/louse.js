@@ -827,6 +827,11 @@ WORDS.louse = {
     mus: "plain",
     osa: "plain",
     auj: "plain",
+    vi_mid: "cii",
+    ave: "spis",
+    pmay: "plain",
+    pban: "plain",
+    otk: "bit",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1616,5 +1621,10 @@ WORDS.louse = {
     mus: ["eckv", "itʃkə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "eckv ícka noun louse ; eckv-espokv louse comb" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=louse; IPA: stated form ícka; row rules e→i, c→tʃ, final v→ə (cf. row ekv /ikə/)
     osa: ["hée", "héː"],  // Osage dictionary (Webonary, slug 'osage') "𐒹𐒷 𐒹𐒷̋ noun 1 lice 2 louse" https://cloud-api.webonary.org/v1/search/entry/osage?text=louse; IPA: script HA E(double acute) = hée; doubled vowel → ː
     auj: ["twəllìkt", "twəˈlːikt"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root WLK "twəllìkt [f.] pl. twəllkìn 'louse' ... cf. Ghd. talləkt 'louse'; Kb. tilkit 'louse'" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; geminate and stress written like the row's tələmmùšt → tələˈmːuʃt
+    vi_mid: ["chếy", "cej˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), s.v. chếy, archive.org tu-dien-viet-bo-la "chếy: piolhos da cabeça: pediculi a capite. chải chếy: pectine pediculos abstergere (translation: CHẾY : Chấy trên đầu)" https://archive.org/details/tu-dien-viet-bo-la; IPA: de Rhodes êy = modern ây, written in modern spelling as the row does for mây məj˧; ch = c (cháy caj˧˥); sắc ˧˥ [verifier: The entry is confirmed: 'chếy ... pediculi a capite. chải chếy ... pectine pediculos abstergere'. But this row keeps de Rhodes's own spelling and reads it lette]
+    ave: ["𐬯𐬞𐬌𐬱", "spiʃ"],  // IE-CoR (lexibank iecor forms.csv), Younger Avestan, meaning 'louse' (gloss after Bartholomae) "Avestan: Younger | louse | spiš | native_script 𐬯𐬞𐬌𐬱 | Phonemic spiʃ | N.n | Laus, Milbe" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; native script as given
+    pmay: ["*ʔukʼ", "ʔukʼ"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section LOUSE "LOUSE — pM *7uk' [2]: WASw utx' piojo; YUK uk' piojo; pCh *7uch' '// head louse' [K&N 593]; TZO uch'; CHJ uk'; QAN uk' piojo" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J 7 = ʔ and ' = ʼ, written as the row writes *ʔejqʼ, *kikʼ
+    pban: ["*-dá", "-dá"],  // Bastin et al., Bantu Lexical Reconstructions 3 (RMCA online), no. 780 "MAIN 780 *dá H (N 9/10) English louse French pou — Regions 3: Ce NE SE; Zones 7: D E F J M N S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=louse; IPA: BLR form with its tone (H, image code aA = á), written as a stem with hyphen as the row does (*-bùmò)
+    otk: ["𐰋𐰃𐱅", "bit"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. bit (archive.org) "bit originally 'louse', but also used for 'bug' and other parasites ... Uyğ. viii ff. Man.-A tonnun biti 'body (lit. clothes) louse' M I 8, 14: Xak. xı bit al-qaml 'louse'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; runic b² + i + t² as the row spells bitig 𐰋𐰃𐱅𐰃𐰏
   },
 };

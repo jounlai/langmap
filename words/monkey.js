@@ -832,6 +832,7 @@ WORDS.monkey = {
     kaw: "plain",
     egy_dem: "plain",
     pau: "plain",
+    pmay: "batz",
   },
   family2: {
     ln: "nkima",
@@ -1622,5 +1623,6 @@ WORDS.monkey = {
     kaw: ["ꦏꦼꦫ", "kəra"],  // ACD (lexibank acd) Old Javanese, source zoetmulder1982 "kaw kəra | monkey | zoetmulder1982" https://acd.clld.org/; IPA: ĕ = ə written with pepet ꦼ as the row's ꦥꦼꦤꦸꦃ pənuh
     egy_dem: ["ꜥꜥn", "eːn"],  // Coptic Dictionary Online C792 ⲏⲛ, etymology field (TLA Demotic lemma d886) "ⲏⲛ; egy_lemma jꜥnꜥ, demo_lemma 'ꜥꜥn(j)' d886, english 'baboon'" https://coptic-dictionary.org/entry/C792; IPA: Coptic reflex ⲏⲛ, the cop row's monkey cell /eːn/
     pau: ["sikou", "sikou"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "sikou — monkey; crab eating macaque. n. (also sukerii; mongkii E)" https://tekinged.com/?lookup=monkey&direction=ep; IPA: Transparent orthography, no ambiguous e.
+    pmay: ["*bʼaʔtzʼ", "ɓaʔtsʼ"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section MONKEY "MONKEY — pM *b'a7tz' — YUK #baadz mono grande barbado; ITZ b'atz' mono; MOP b'a7atz' mono; EpM <ba-tz'u> /b'a7tz'/ howler monkey; pCh *b'atz' // howler monkey" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's notation: 7 = ʔ, b' = ɓ, tz' = tsʼ, as in the row's *tzʼiʔ /tsʼiʔ/. Note: the reflexes include both generic 'mono' (Itzaj, Mopan) and 'howler monkey'.
   },
 };

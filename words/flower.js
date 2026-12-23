@@ -758,6 +758,10 @@ WORDS.flower = {
     mic: "plain",
     win: "plain",
     dak: "plain",
+    p_sit: "plain",
+    vi_mid: "hua",
+    pban: "dubaa",
+    otk: "cecek",
   },
   family2: {
     ku: "gul",
@@ -1486,5 +1490,9 @@ WORDS.flower = {
     mic: ["wasueg", "wasuek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry wasueg "wasueg — Translation: A flower; noun inanimate; Meanings: flower blossom ... Pe'l nte'pitem igmaqap wasueg. Pronunciation Guide: wa·su·ek"; IPA: From the dictionary's pronunciation guide wa·su·ek.
     win: ["hoxeré", "hoxeˈɾe"],  // Comparative Siouan Dictionary, Hooca, set 'flower (1)' (Miner lexicon KM: 1586) "flower (1) — Hooca hoxeré 'blossom' (KM: 1586); hoxere"; IPA: Row orthography: r = ɾ (hirawaxiri /hiɾawaxiɾi/). Final accent shown as stress, as in hiicgé.
     dak: ["waȟčá", "waχtʃá"],  // S. R. Riggs, A Dakota-English Dictionary (1890); Williamson, English-Dakota Dictionary (1902) "Riggs: wa-ḣća', n. the generic name for flowers: wahća kamdu and wahća namdu, to unfold or blossom. — Williamson: flower, n. 1. Wahca"; IPA: Riggs ḣ = row ȟ /χ/ (maȟpiya /maχpija/), ć = č /tʃ/. The accent on the last syllable is Riggs's.
+    p_sit: ["*b/s-wat", "b/s-wat"],  // STEDT etymon #2185 (Matisoff, HPTB; cf. STC p.24) "#2185 PTB *b/s-wat FLOWER ... Reconstructed mesoroots below: PLB *s-watᴴ BLOOM / FLOWER" https://stedtdb.johnblowe.com/etymon/2185; IPA: Row copies STEDT reconstruction letters (cf. *s/m-raŋ, *g-wa-t); no y to convert
+    vi_mid: ["hoa", "hwaː˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "hoa: flor: flos, oris; hoè, idem; hoa nở: a flor abrirse: florem aperiri (translation: HOA : Hoa, bông)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: oa = waː (as the vi row hoa hwaː˧), ngang ˧
+    pban: ["*-dʊ̀bà", "-dʊ̀bà"],  // Bastin et al., Bantu Lexical Reconstructions 3 (RMCA online), no. 1158 "MAIN 1158 *dʊ̀bà LL (N 5/6, (7/8), 14/6) English flower French fleur — Regions 4: SW Ce NE SE; Zones 10: D E G J K L M N P S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=flower; IPA: BLR form with tones (LL; image codes uMG = ʊ̀, aG = à), stem with hyphen as the row
+    otk: ["𐰲𐰲𐰚", "tʃetʃek"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. çeçek (archive.org) "çeçek 'flower', hence metaph. 'a skin eruption' ... Uyğ. viii ff. Bud. çeçek is used as the equivalent of Sanskrit Puṣpa; Chinese hua 'flower' TT V 20, Suv. 137, 18" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; č = tʃ as the row's tabɣatʃ; runic č + č + k² with unwritten front e, as the row writes Uyghur-attested words in runic (jæmiʃ 𐰘𐰢𐰃𐱁)
   }
 };

@@ -675,6 +675,11 @@ WORDS.breast = {
     srb: "plain",
     har: "plain",
     tsu: "plain",
+    pmh: "psten",
+    ohu: "plain",
+    ofs: "brusts",
+    pmng: "plain",
+    p_tun: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1324,5 +1329,10 @@ WORDS.breast = {
     srb: ["meme", "meme"],  // Rosetta Project Sora Swadesh List (archive.org rosettaproject_srb_swadesh-1); Ramamurti 1931 'breast me-'me' "breast: mem\e:" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription; row drops length (as bʔo:b → bʼob)
     har: ["ṭuʔt", "tʼuʔt"],  // Rosetta Project Harari Swadesh List (archive.org rosettaproject_har_swadesh-1) "breast: t\ʊʔt" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: same list and conversion as row black ṭäy from t\ɛy (t\ = tʼ)
     tsu: ["nunʼu", "nunʔu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語; also Rosetta Tsou list 'breast: nunʔu' "nunʼu | 乳房" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ʼ = ʔ (tʼango /tʔaŋo)
+    pmh: ["थण", "tʰaɳa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 447 (DSAL) "थण thaṇa पुं स्तन थन, कुच, पयोधर, चूची (आचा; कुमा; काप्र १९१)। °जीवि ... स्तन-पान पर निभनेवाला बालक" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=थण&searchhws=yes; IPA: th = tʰ as the row's थणिय /tʰaɳija; ṇ = ɳ
+    ohu: ["csecs", "tʃɛtʃ"],  // Szarvas & Simonyi, NySz I, s.v. CSECS, CSÖCS (archive.org magyarnyelvtrt01szaruoft) "CSECS, CSÖCS: 1) mamma, ruma C. uber MA. papilla PPBl. [brust, die saugende brust] ... El valaztuan a germőkét a cectől ... az emlőtűl (NádC. 400)" https://archive.org/details/magyarnyelvtrt01szaruoft; IPA: cs = tʃ, e = ɛ as in the row's tele /tɛlɛ
+    ofs: ["brust", "brust"],  // Köbler, Altfriesisches Wörterbuch, s.v. brust "brust 6, burst, borst, afries., st. F. (i): nhd. Brust; ne. breast (N.); Vw.: s. erm-, -bên*, -breke*, -wunde; Hw.: s. briāst*; vgl. got. brusts, ahd. brust (2); Q.: R, E, H, W, S" https://www.koeblergerhard.de/afries/afries_b.html; IPA: Monosyllable read as written, like the row's ful /ful and hals /hals; same word as the filled Gothic brusts / Old Saxon briost cells
+    pmng: ["*kökön", "køkøn"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kökön Meaning: breast (fem.), nipple ... Written Mongolian: kökü(n), köke(n) (L 482, 483) Middle Mongolian: kokan (SH), keuke (IM), kukän (MA) Khalkha: xöx" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=nipple&method_meaning=substring; IPA: ö = ø as the row's *köke /køke
+    p_tun: ["*xuku-n", "xukun"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *xuku-n / *kuku-n Meaning: breast (fem.) ... Evenki: ukun Even: Negidal: öxön / ökön ... Ulcha: kue(n), kuku(n) ... Nanai: kū(n) Oroch: oko(n)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=breast&method_meaning=substring; IPA: x = x as the row's *xosī-kta /xosiːkta; suffix hyphen dropped
   }
 };

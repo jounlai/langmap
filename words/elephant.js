@@ -820,6 +820,7 @@ WORDS.elephant = {
     mus: "plain",
     osa: "plain",
     arp: "plain",
+    otk: "xiang",
   },
   family2: {
     fi: "elephas",
@@ -1587,5 +1588,6 @@ WORDS.elephant = {
     mus: ["yopo-lowake", "jopo lowaki"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "yopo-lowake ’yopo:-lowá:k-i noun elephant" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=elephant; IPA: stated form; row rules y→j, e→i, hyphen as space in IPA (cf. row fo-encvmpe /fo intʃəmpi/)
     osa: ["níita", "níːta"],  // Osage dictionary (Webonary, slug 'osage') "𐓁𐒻𐓈𐒰 𐓁𐒻̋𐓈𐒰 1 elephant La Flesche notes ... 'The bones of great animals were frequently found in banks by the people of this tribe ... which they indiscriminately called by this name.'" https://cloud-api.webonary.org/v1/search/entry/osage?text=elephant; IPA: script NA I(double acute) TA A = níita; same spelling as the separate entry 'flood' (homonym)
     arp: ["benéesetéét", "benéesetéːt"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Elephant: ... beneeseteet (refers to "large ears")' "beneeseteet (na/vai.incorp) "elephant" underlying form: benéesetéét ... (1) "elephant"; scientific: Loxodonta africana (African); Elephas maximus (Asian)" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography; equal-accent doubled vowel = length
+    otk: ["𐰖𐰭𐰀", "jaŋa"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 yaŋa: "1 yaŋa: 'elephant'; pec. to Uyğ.: an obvious l.-w. of unknown origin, also spelt yağa:n, yaga:n ... Uyğ. viii ff. Man. yaŋam 'my elephant' M II 8, 13 ... Bud. Sanskrit nāgavat 'like an elephant' yaŋa teg TT VIII B.8" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription yaŋa; runes y¹ ŋ a written like the row's back-vowel words (𐰴𐰺𐰀 qara); y = j as row 𐰘𐰼 /jer/
   },
 };

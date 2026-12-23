@@ -685,6 +685,7 @@ WORDS.cotton = {
     dsh: "plain",
     ruq: "pambak",
     wym: "treewool",
+    gez: "plain",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1358,5 +1359,6 @@ WORDS.cotton = {
     dsh: ["hoch", "hotʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "hóch [N] cotton or kapok; cattail/s" https://www.webonary.org/daasanach/; IPA: row rule ch=tʃ; tone unmarked
     ruq: ["bumbac", "bumˈbak"],  // Th. Capidan, Dicționar meglenoromân "Bumbác n. Bumbac. Culcă-ti ... dn bumbac. [Derivate: bumbăchişti ...; bumbătsină id.]" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Bumbác); regular orthography as in row (c = k)
     wym: ["baumwułł", "ˈbaumvuw"],  // pl.wiktionary, baumwułł (język wilamowski); variant baumvułł (Mojmir 1930, A-R p. 37) "baumwułł ... rzeczownik, rodzaj żeński (1.1) Gossypium, bawełna (1.2) bawełna (włókno)" https://pl.wiktionary.org/wiki/baumwułł; IPA: row convention: w = v, ł = w, doubled consonant single (dyrr /dɪr/), initial stress
+    gez: ["ጥጥ", "tʼətʼ"],  // Leslau, Comparative Dictionary of Geʿez (1987), p. 598, s.v. ṭəṭ (archive.org text) "ṭəṭ, ṭuṭ ጥጥ፡ ጡጥ 'cotton'; SEMITIC: Ar. ṭuṭ 'cotton'. ETHIOPIC: Tna. ṭuṭ, Amh.Arg.Gur. ṭəṭ, Har. ṭuṭ" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: ṭ = tʼ as the row's ጢስ tʼiːs; ə as the row's ሕምሥ ħəms
   },
 };

@@ -798,6 +798,10 @@ WORDS.year = {
     crx: "plain",
     arp: "plain",
     har: "am",
+    emy: "plain",
+    pmay: "plain",
+    xqa: "yil",
+    xto: "plain",
   },
   family2: {
     arq: "sanat",
@@ -1577,5 +1581,9 @@ WORDS.year = {
     crx: ["nawhudiz̲ut", "naxʷudizut"],  // Poser, Nak'albun Carrier Dictionary, entry 048122 "nawhudiz̲ut N year ... 'Ilhoh nawdiz̲ut. One year." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/048122.html; IPA: dictionary IPA [naxʷʌdiz̪ʌt]; row wh = xʷ (whunizyat /xʷunizjat/), u = u
     arp: ["cec", "tʃetʃ"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Year: cec (also: winter)' "cec (ni) "year" underlying form: cec ... (1) "winter, year"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row rule c = tʃ (néc /nétʃ)
     har: ["amat", "ɑmɑt"],  // Rosetta Project Harari Swadesh List "year: amat" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription; a = ɑ as row ḥarat /ħɑrɑt
+    emy: ["hab", "haɓ"],  // Erik Boot, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb 2009) "..hab n. year » ti-HAB-li > ti habil "in (the) year" Dresden 73B-5 ... » 1-HAB[bi]-ya > jun habiy "one year" NAR Stela 22: E20; English index: year hab" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's epigraphic transcription read the way the row reads it: b = ɓ, as in kab /kaɓ/. Kaufman 2003 gives Epigraphic Mayan <YEAR-bi> /ha7b'/ for the same word.
+    pmay: ["*haʔbʼ", "haʔɓ"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section YEAR "pM *ha7b' `year' [+ TK 1978 11b.a] — YUK ha7b' año; EpM <YEAR-bi> /ha7b'/ year; pCh *hab' // year [K&N 142]; PQMj haab' año" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 is the glottal stop and b' is implosive ɓ. Written with ʔ/ʼ as in the row's *qʼaʔqʼ and *kabʼ /kaɓ/.
+    xqa: ["yïl", "jɯl"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. yıl "yıl 'year' ... Xak. xı yıl al-sana 'a year', hence one says bir yıl keçti: 'one year has passed' Kaş. III 5; KB iki yıl sekiz ay 'for two years and eight months' 131" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's ı is written ï as in the row's qarïn /qarɯn/; y = j as in the row's other cells.
+    xto: ["𑀧𑁆𑀓𑀼𑀮𑁆", "pkul"],  // IE-CoR (Indo-European Cognate Relationships), Tocharian A, meaning 'year' "year | pkul | phonetic pkul (pkʷɨl) | phonemic pkʷl | Phonetic labiovelar suggested by spellings such as pl. puklā, pᵤklā. | cognate set *pʸəkʷəl [Proto-Tocharian]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR's phonetic form pkul, read straight from the transliteration as the row does.
   }
 };

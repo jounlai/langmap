@@ -729,6 +729,10 @@ WORDS.kill = {
     piu: "plain",
     har: "plain",
     deg: "plain",
+    pmh: "marayati",
+    pmng: "plain",
+    xng: "plain",
+    juc: "wa",
   },
   family2: {
     enm: "kill",
@@ -1437,5 +1441,9 @@ WORDS.kill = {
     piu: ["iluntananyi", "iluntanaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "iluntananyi 1 tv. kill; cause death. Variant: yiluntananyi. Iluntara itarrinu purikutu kaḻaya. After killing it (by shooting) he dragged the emu to the shade." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat=ngalkuni; ny=ɲ
     har: ["gädälä", "ɡədələ"],  // Rosetta Project Harari Swadesh List "kill: gɛ\dɛlɛ" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription, ɛ = ä /ə
     deg: ["gbiye", "ɡbije"],  // Rosetta Project Degema Swadesh List "kill: gbijé" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped
+    pmh: ["मार", "maːra"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 686 (DSAL) "मार māra सक मारय् १ ताड़न करना। २ हिंसा करना। मारइ, मारेइ (आचा; कुमा; भग) ... हेकृ. मारेउं (महा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=मार&searchhws=yes; IPA: Verb stem as the row writes verbs (मर /mara, पिब /piba); ā = aː
+    pmng: ["*ala-", "ala"],  // Starostin, Dybo & Mudrak 2003, EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *ala- Meaning: to kill ... Written Mongolian: ala- (L 26) Middle Mongolian: ala- (SH 4), ala- (HY t), ala- (IM 432), alā- (MA 97). Khalkha: ala- ... Comments: KW 7, MGCD 102" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=to%20kill; IPA: Reconstruction read as written; stem hyphen dropped in IPA as the row's *ide- /ide
+    xng: ["ᠠᠯᠠ", "ala"],  // EDAL, StarLing Mongolian etymology database (monget), entry *ala- "Meaning: to kill ... Middle Mongolian: ala- (SH 4), ala- (HY t), ala- (IM 432), alā- (MA 97)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=to%20kill; IPA: Secret History ala-; Uyghur-Mongol spelling as the row writes verb stems (ᠢᠳᠡ /ide)
+    juc: ["wa", "wa"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *wā- (Jurchen per Kiyose 459) "Proto-Tungus-Manchu: *wā- (= *ebā-) Meaning: to kill ... Literary Manchu: wa- Jurchen: wa-du-lar (459)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=to%20kill&method_meaning=substring; IPA: Bare verb stem as the row writes verbs (umi, dedu)
   }
 };

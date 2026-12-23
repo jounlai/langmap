@@ -614,6 +614,9 @@ WORDS.wash = {
     mic: "plain",
     dak: "plain",
     tsu: "plain",
+    pmng: "ugiya",
+    pkar: "plain",
+    p_dra: "plain",
   },
   routes: {
     waskan: {"color":"#2563eb","emoji":"🧼","en":"Proto-Germanic *waskaną (wash, waschen, vaske)","ja":"ゲルマン祖語 *waskaną (wash, waschen, vaske)","ko":"게르만 조어 *waskaną (wash, waschen, vaske)","zh":"原始日耳曼语 *waskaną (wash, waschen, vaske)","yue":"原始日耳曼語 *waskaną (wash, waschen, vaske)","vi":"tiếng German nguyên thủy *waskaną (wash, waschen, vaske)","th":"ภาษาเจอร์แมนิกดั้งเดิม *waskaną (wash, waschen, vaske)","id":"Proto-Jermanik *waskaną (wash, waschen, vaske)","hi":"आदि-जर्मनिक *waskaną (wash, waschen, vaske)","de":"urgermanisch *waskaną (wash, waschen, vaske)","fr":"le proto-germanique *waskaną (wash, waschen, vaske)","it":"il protogermanico *waskaną (wash, waschen, vaske)","es":"el protogermánico *waskaną (wash, waschen, vaske)","pt":"o protogermânico *waskaną (wash, waschen, vaske)","ru":"прагерманское *waskaną (wash, waschen, vaske)","uk":"прагерманське *waskaną (wash, waschen, vaske)","ar":"الجرمانية الأم *waskaną (wash، waschen، vaske)","he":"הפרוטו-גרמאנית *waskaną (wash, waschen, vaske)","sw":"Kijerumani asilia *waskaną (wash, waschen, vaske)"},
@@ -1196,5 +1199,8 @@ WORDS.wash = {
     mic: ["gesispaʼtoq", "ɡesispaːdox"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she washes it Part of Speech: verb inanimate transitive Meanings: wash ... Pronunciation Guide: ge·sis·paa·dohk" https://mikmaqonline.org/entries/g/gesispa'toq/gesispa'toq.html; IPA: guide ge·sis·paa·dohk; final hk = x as row nuʼgwaʼq /nuːɡʷaːx
     dak: ["yužáža", "juʒáʒa"],  // S. R. Riggs, A Dakota-English Dictionary (1890) "yu-ża'-ża, v. a. to wash, as clothes, etc. — mduzaza, duzaza, uŋzazapi" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs ż = ž, accent on second syllable; row y = j, ž = ʒ
     tsu: ["toniou", "toniou"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "toniou | 洗（洗物品）" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: root form as row eat bonʉ; orthography read as written
+    pmng: ["*ug-", "uɡ"],  // StarLing Mongolian etymology database (Starostin, Dybo & Mudrak; refs MGCD 667, Lessing 865) "Proto-Mongolian: *ug- / Meaning: to wash / Written Mongolian: ugija-, uguɣa- (L 865) / Middle Mongolian: ukija- (SH) / Khalkha: ugā-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&text_meaning=to%20wash&method_meaning=substring; IPA: reconstruction notation; the row writes verb stems with a hyphen and drops it in IPA (*ide- /ide)
+    pkar: ["*ban-", "ban"],  // StarLing Kartvelian etymology database, based on Klimov ЭСКЯ 48 and Fähnrich EWK 43 "Proto-Kartvelian: *ban- / English meaning: to wash / Georgian: ban / Megrel: bon / Laz: (m)bon / ЭСКЯ 48, EWK 43" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=wash&method_meaning=substring; IPA: reconstruction notation; row style *č̣am- /tʃʼam
+    p_dra: ["*kaẓ-", "kaɻ"],  // StarLing Dravidian etymology database (Starostin) "Proto-Dravidian: *kaẓ- / Meaning: to wash" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&text_meaning=wash&method_meaning=substring; IPA: reconstruction notation; the row writes ẓ as ɻ (*maẓ- /maɻ, *poẓutu /poɻutu)
   }
 };

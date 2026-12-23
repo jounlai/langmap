@@ -639,6 +639,9 @@ WORDS.fog = {
     tiw: "plain",
     piu: "plain",
     ik: "plain",
+    pmng: "plain",
+    p_dra: "plain",
+    akk: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1243,5 +1246,8 @@ WORDS.fog = {
     tiw: ["kuma", "kuma"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "kuma feminine noun. fog. See: kumurrupuni. Category: Weather" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: orthography = IPA
     piu: ["yaarrka", "jaːɾka"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yaarrka n. fog; mist after rain; rainless cloud type. Comes from the south in winter. Variant: aarrka. Ngayulu pakara nyangu yaarrka ... I got up and I saw the fog around" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention y=j, aa=aː, rr=ɾ
     ik: ["taktuk", "taktuk"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012), archive.org inupiatuneskimodictionary "taktuk n. fog. / taktuk- vi. to be foggy." https://archive.org/details/inupiatuneskimodictionary; IPA: Inupiaq orthography regular; letters = IPA here
+    pmng: ["*budaŋ", "budaŋ"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *budaŋ Meaning: fog ... Written Mongolian: budaŋ ... Middle Mongolian: budan (SH, MA) ... Khalkha: budan" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=fog&method_meaning=substring; IPA: Reconstruction notation read as written
+    p_dra: ["*mūḍ-", "muːɖ"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *mūḍ- (*-ō-) Meaning : fog : Proto-South Dravidian: *mōḍ- Proto-Telugu : *mōḍ- Proto-Kolami-Gadba : *mūḍ- Proto-Gondi-Kui : *mūḍ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=fog&method_meaning=substring; IPA: ū = uː, ḍ = ɖ as the row's *mīn /miːn, *cuṭV /tʃuʈV
+    akk: ["𒅁𒁀𒊒𒌝", "ibbarum"],  // Supplement to the Akkadian Dictionaries (Univ. Leipzig, Altorientalisches Institut), letter I, s.v. imbaru, ibbaru "imbaru, ibbaru 'fog' ... OB lit.: īḫuz ib-ba-ru-um īn šamši 'a fog seized the eye of the sun' (CUSAS 32, 94: 26)" https://gkr.uni-leipzig.de/fileadmin/Fakult%C3%A4t_GKR/Altorientalisches_Institut/Dokumente/Forschung/Supplement_Dateien/I.pdf; IPA: The attested syllabic spelling ib-ba-ru-um (IB.BA.RU.UM) read as written; mimated form like the row's alaːkum / rabuːm
   }
 };

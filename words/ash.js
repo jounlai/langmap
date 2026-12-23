@@ -735,6 +735,10 @@ WORDS.ash = {
     ter: "plain",
     auj: "plain",
     hai: "plain",
+    xqa: "kul",
+    pmh: "plain",
+    pmng: "hunesu",
+    xng: "hunesu",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1445,5 +1449,9 @@ WORDS.ash = {
     ter: ["poʼu", "poʔu"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "po'u n. cinza. Kurikoti po'u ne yukuna ne eno. “Minha mae jogou a cinza da lenha”." https://archive.org/details/terenadicionario; IPA: Row orthography: ' = ʔ. Stress is unmarked in the source
     auj: ["àɣvəl", "ˈaɣvəl"],  // van Putten, A Grammar of Awjila Berber (2014), glossary ƔVL "àɣvəl, ə̀gvəl [m.] ‘ash’ áġvęl, éġvęl P: cenere M: cendre aghwel" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription with its stress (grave accent → ˈ), in the row's style
     hai: ["hldáamad", "ɬdɑ́ːmad"],  // Lachler, Dictionary of Alaskan Haida (2010) "hldáamad nn. ash, soot. DEF: hldáamadaay." https://archive.org/details/haidadictionary; IPA: Row conventions: hl = ɬ (hlg̱ahl → ɬɢaɬ), stressed áa = ɑ́ː
+    xqa: ["kül", "kyl"],  // Clauson 1972, s.v. 1 kül "1 kül 'ashes, cinders'; s.i.a.m.l.g. ... Xak. xı kül al-ramād 'ashes' Kaş. I 337" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ü = y as in the row's öldür- /øldyr
+    pmh: ["छार", "tʃʰaːra"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 337 (DSAL) "छार chāra वि क्षार ... ६ भस्म, भूति (विसे १२५६; स ४४; प्रासू १४५; णाया १, २)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=छार&searchhws=yes; IPA: Sense 6 'ashes' (भस्म, भूति); ch = tʃʰ as the row's अच्छ /atʃːʰa
+    pmng: ["*hüne-sü", "hynesy"],  // EDAL / StarLing monget, *hüne-sü "Proto-Mongolian: *hüne-sü Meaning: ashes ... Written Mongolian: ünesü(n) (L 1009) Middle Mongolian: xunesu (SH), honǟsun (IM), hunäsun (MA) Khalkha: üns(en) ... Comments: KW 458, MGCD 695" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=ashes; IPA: ü = y as the row's *hüsün /hysyn; morpheme hyphen of *hüne-sü dropped [verifier: Word confirmed: 'Proto-Mongolian: *hüne-sü Meaning: ashes ... Middle Mongolian: xunesu (SH)'. The surface should keep the source's reconstruction notation with ]
+    xng: ["ᠦᠨᠡᠰᠦ", "hynesy"],  // EDAL, StarLing Mongolian etymology database (monget), entry *hüne-sü "Meaning: ashes ... Written Mongolian: ünesü(n) (L 1009) Middle Mongolian: xunesu (SH), honǟsun (IM), hunäsun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=ashes; IPA: Initial h- kept in IPA but not in the script, as the row's seed ᠦᠷ᠎ᠡ /hyre; ü = y; Secret History form has no final -n
   }
 };

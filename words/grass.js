@@ -742,6 +742,10 @@ WORDS.grass = {
     kos: "plain",
     mic: "plain",
     dbl: "plain",
+    otk: "ot",
+    kho: "plain",
+    egy_dem: "plain",
+    vi_mid: "koh",
   },
   family2: {
     pt: "plain",
@@ -1454,5 +1458,9 @@ WORDS.grass = {
     kos: ["mah", "mæ"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "mah1 N. grass. Mah soko kapack pa nga fuhsack." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ah [æ] (lah 'branch'); row ahtro /ætro/
     mic: ["msigu", "əmsiɡu"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry msigu "msigu — Translation: Hay or grass; noun inanimate; Meanings: hay, grass; plural msigu'l 'grass(pl), grasses'; Pronunciation Guide: êm·si·gu" https://www.mikmaqonline.org/entries/m/msigu/msigu.html; IPA: dictionary pronunciation guide êm·si·gu
     dbl: ["yidir", "ˈjidiɻ"],  // Rosetta Project, Dyirbal Swadesh List (rosettaproject_dbl_swadesh-1) "grass: yidiɹ̣" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: list gives yidiɹ̣ (retroflex approximant); Dixon/row spelling r = ɻ (gagara → ˈɡaɡaɻa)
+    otk: ["𐰆𐱃", "ot"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 2 ot "2 ot 'grass, vegetation, usually that growing naturally as opposed to a cultivated crop (tarığ) ... Türkü viii ff. yaş ot 'fresh grass' IrkB 17, 53 ... Bud. oti yaşı yaş 'its vegetation and fresh grass is fresh'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Attested in the runic Irk Bitig; same spelling and reading as the row's fire 𐰆𐱃 /ot (homonym)
+    kho: ["𑀕𑁆𑀕𑀻𑀲𑁃", "ɡiːsai"],  // IE-CoR (lexibank/iecor forms.csv), Khotanese, meaning 'grass' "Khotanese | grass | ggīsai | phon_form ɡiːsæi | Phonemic ɡiːsai̯ | comment: stem ggīsaa-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; final -ai written with the ai sign as the row's 𑀲𑁆𑀧𑀢𑁃 /spəðai/, gg as 𑀕𑁆𑀕 (row 𑀕𑁆𑀕𑀭𑁆𑀔)
+    egy_dem: ["sm", "siːm"],  // Coptic Dictionary Online (KELLIA/TLA), entry C3525 ⲥⲓⲙ, etymology field (TLA Demotic lemma d5275) "C3525 ⲥⲓⲙ N 'grass, fodder, herbs (in general)'; etym: egy_lemma sm.w, demo_lemma 'sm' d5275, english 'plants; vegetables; pasture' (de 'Kraut; Futterkraut')" https://coptic-dictionary.org/entry.cgi?tla=C3525; IPA: Coptic reflex ⲥⲓⲙ /siːm/ as in the cop row's grass cell, the row's convention
+    vi_mid: ["cỏ", "kɔ˧˩˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), Vietnamese translation (Từ điển Việt-Bồ-La), archive.org tu-dien-viet-bo-la "CỎ : Cỏ. Cắn cỏ lại : Cắn cỏ, để tỏ dấu khiêm tốn trước mặt ai ... dường như tự xưng mình là súc vật. Cây cỏ : Cây và cỏ." https://archive.org/details/tu-dien-viet-bo-la; IPA: Rhodes spelling cỏ is the modern spelling; hỏi tone ˧˩˧ and vowel as the row (cửa sổ /kɨə˧˩˧ ʂo˧˩˧/)
   }
 };

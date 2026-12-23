@@ -678,6 +678,7 @@ WORDS.nail = {
     ruq: "unguis",
     frr_amr: "naglaz",
     atj: "plain",
+    ohu: "kunce",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1325,5 +1326,6 @@ WORDS.nail = {
     ruq: ["ungľă", "ˈunɡʎə"],  // IE-CoR (lexibank/iecor CLDF) Megleno-Romanian 'nail'; Saenko Romance (lexibank saenkoromance) 'claw (nail)'; Capidan, Dicționar meglenoromân s.v. Úngl'ă "IE-CoR: úngľă; Saenko: ˈungʎ-ə {úngľă}; Capidan: 'Úngľă f. Unghie'" https://github.com/lexibank/saenkoromance; IPA: Saenko Romance phonemic form ˈunɡʎə; ľ = ʎ as row ureacľă /uˈre̯akʎə/
     frr_amr: ["naiel", "ˈnaːjəl"],  // English Wiktionary North Frisian naiel, labelled Föhr-Amrum (kaikki.org North Frisian dump) "naiel (Föhr-Amrum) masculine: fingernail, toenail; IPA [ˈnaːjəl]" https://en.wiktionary.org/wiki/naiel; IPA: Dictionary IPA
     atj: ["ockaci", "oʃkaʃiʷ"],  // French Wiktionary Atikamekw ockaci (kaikki.org frwiktionary Atikamekw extract) "ockaci \ockaciʷ\ — nom (anatomie): Ongle." https://fr.wiktionary.org/wiki/ockaci; IPA: Source pronunciation with final ʷ (as row omisitai /omisitaiʷ/); c = ʃ by row convention
+    ohu: ["köröm", "kørøm"],  // Szarvas & Simonyi, NySz II, s.v. KÖRÖM (archive.org magyarnyelvtrt02szaruoft) "KÖRÖM (kerem KeszthC. 172 ...): ungvis, ungula C. MA. nagel an fingern oder zahen PPB. Kellemetes lezen ystennek zarw ees kérem newelew boryunak feliette (KeszthC. 172)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: ö = ø as in the row's zöld /zøld
   }
 };

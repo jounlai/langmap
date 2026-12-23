@@ -565,6 +565,7 @@ WORDS.bark = {
     pms: "scortea",
     vo: "plain",
     fra_jer: "scortea",
+    kho: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1089,5 +1090,6 @@ WORDS.bark = {
     pms: ["scòrsa", "ˈskɔrsa"],  // Saenko Romance (lexibank saenkoromance) Barbania, Carmagnola and Vercellese Piedmontese 'bark'; Sant'Albino, Gran dizionario piemontese-italiano (1859) s.v. Pel "skˈɔrs-a {scòrsa}; Sant'Albino: 'Pel d'erbo. Corteccia. V. Scorssa.'" https://github.com/lexibank/saenkoromance; IPA: Saenko phonemic form skˈɔrsa
     vo: ["bimaskin", "bimaˈskin"],  // Wood, Dictionary of Volapük (1889), English-Volapük part, archive.org dictionaryofvola00woodiala "Bark : bimaskin." https://archive.org/details/dictionaryofvola00woodiala; IPA: bim 'tree' (genitive bima) + skin 'skin', both row words; Volapük final stress as row bat flitamug /flitaˈmuɡ/
     fra_jer: ["êcorche", "ɛːkɔrʃ"],  // English Wiktionary Norman êcorche, labelled Jersey (botany) "êcorche f — (Jersey, botany) bark. From Old French escorce. Synonym p'liche dé bouais." https://en.wiktionary.org/wiki/êcorche; IPA: Row orthography: ê = ɛː as row êfant /ɛːfɑ̃/, ch = ʃ, final -e silent
+    kho: ["𑀤𑀮", "dala"],  // IE-CoR (lexibank/iecor CLDF), Khotanese, meaning 'bark' "bark | Khotanese | dala | phonemic dala | stem dalaa-" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic /dala/; Brahmi transliterated letter-for-letter (d + l, inherent a) as the row's cells (𑀧𑀺𑀢 /pita/)
   }
 };

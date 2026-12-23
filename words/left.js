@@ -1001,6 +1001,7 @@ WORDS.left = {
     dsh: "plain",
     osa: "plain",
     arp: "plain",
+    otk: "sol",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1957,5 +1958,6 @@ WORDS.left = {
     dsh: ["ʄibach", "ʄibatʃ"],  // Daasanach Dictionary (Webonary) "ʼjíbach ADJ left; left hand kushoto; ʼdaa ʼjíbach DIRL left side" https://www.webonary.org/daasanach/; IPA: dictionary ʼj = ʄ (its own IPA: ʼjiete ʄìɛ̀t̪ɛ̀), written ʄ in row (fire ʄiet); ch→tʃ
     osa: ["ðáhta", "ðáhta"],  // Osage Dictionary (Webonary 'osage') "𐓍𐒰𐓈𐒰 / 𐓍𐒰́𐓉𐒰 adverb left, leftward, lefthand, on the left" https://www.webonary.org/osage/; IPA: script transliteration (𐓉 = ht)
     arp: ["nowoo3", "nowoːθ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry LEFT "LEFT (left side) nowoo3; to, on the left (side): nowoo3iihiiteeniihi', nowoo3iihi'" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: 3 = θ, oo = oː
+    otk: ["𐰽𐰆𐰞", "sol"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. so:l "so:l 'left' (opposite to 'right'). S.i.a.m.l.g. ... Uyğ. viii ff. Bud. sol közi 'his left eye' Suv. 595, 12; sol atsız erngek 'the left ring finger' TT V, p. 16" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's transcription; vowel length is not marked, as in the row's other cells. Runes s¹ o/u l¹, with s¹ = 𐰽 as in 𐰴𐰆𐰽 /quʃ/.
   },
 };

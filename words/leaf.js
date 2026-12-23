@@ -780,6 +780,10 @@ WORDS.leaf = {
     kmh: "plain",
     abe: "plain",
     car: "plain",
+    pmay: "plain",
+    p_dra: "plain",
+    ohu: "plain",
+    okz: "sla",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1532,5 +1536,9 @@ WORDS.leaf = {
     kmh: ["kas", "kas"],  // Rosetta Project Kalam Swadesh List (archive.org rosettaproject_kmh_swadesh-1) "leaf: kas" https://archive.org/download/rosettaproject_kmh_swadesh-1/kmh.txt; IPA: source transcription
     abe: ["wanibagw", "wanibaɡʷ"],  // Rosetta Project Western Abenaki Swadesh List "leaf: wanibagw" https://archive.org/download/rosettaproject_abe_swadesh-1/abe.txt; IPA: row rule gw = ɡʷ (otawagw /otawaɡʷ)
     car: ["saʼrombo", "saʔɾombo"],  // Rosetta Project Galibi Carib Swadesh List (archive.org rosettaproject_car_swadesh-1) "leaf: saʔrombo" https://archive.org/download/rosettaproject_car_swadesh-1/car.txt; IPA: source IPA; row writes ʔ as ʼ (iʼmo /iʔmo), r = ɾ
+    pmay: ["*xaq", "ʃaq"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section LEAF "LEAF — pM *xaq, *ERG-xaaq: WASw xek-lek 'hoja'; QAN xaq 'hoja'; POP xajh 'hoja'; MCH xaaq; MAM xaq 'hoja'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J x = ʃ as in the row's *xikin → ʃikin
+    p_dra: ["*ā(t)k-", "aː(t)k"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *ā(t)k- Meaning: leaf; Proto-South Dravidian: *āk-; Proto-Telugu: *āk-; Proto-Kolami-Gadba: *āk-; Proto-Gondi-Kui: *āk-; Proto-North Dravidian: *ātq-ā" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=leaf&method_meaning=substring; IPA: Row copies StarLing letters, ā = aː, hyphen dropped (*maɣ- → maɣ)
+    ohu: ["levél", "lɛveːl"],  // Új magyar etimológiai szótár (ÚESz), entry levél "levél A: 1067 k./ Leveluky [sz.] [hn.]; 1372 u./ leuelet (JókK. 141) ... J: 2. 1395 k. 'növényeknek lapos, rendszerint zöld, lemezszerű része | Blatt einer Pflanze' (BesztSzj. 805.)" https://uesz.nytud.hu/files/uesz-L.pdf; IPA: Hungarian orthography read letter by letter as the row does (e = ɛ, é = eː); Besztercei Szójegyzék c.1395 attests the leaf sense
+    okz: ["ស្លិក", "slɪk"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. slik "slik ~ slicc /slɪk/. [Ang. slik; mod. ស្លឹក slïk 'n. leaf; sheet'] 1. n. Leaf (of plant). 2. n., quantifier, four hundred units. slik: K.138:30 (A.D. 620); K.910:12 (A.D. 651) ..." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
   }
 };

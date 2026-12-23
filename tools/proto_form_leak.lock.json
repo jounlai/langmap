@@ -1324,5 +1324,47 @@
     "proto": "ptrk",
     "ruling": "circular",
     "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "cmg|kill": {
+    "form": "ala-",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical/Middle Mongol is a primary witness for Proto-Mongolic; the reconstruction is essentially its form. Row-level ruling on the structural relationship (gap round 53)."
+  },
+  "cmg|say": {
+    "form": "kele-",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical/Middle Mongol is a primary witness for Proto-Mongolic; the reconstruction is essentially its form. Row-level ruling on the structural relationship (gap round 53)."
+  },
+  "otk|grass": {
+    "form": "ot",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Old Turkic is with Karakhanid the primary witness for Proto-Turkic. Row-level ruling on the structural relationship (gap round 53)."
+  },
+  "xqa|ash": {
+    "form": "kül",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|hot": {
+    "form": "isig",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|smoke": {
+    "form": "tütün",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|year": {
+    "form": "yïl",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
   }
 }

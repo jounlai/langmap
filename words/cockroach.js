@@ -537,6 +537,8 @@ WORDS.cockroach = {
     kdt: "plain",
     tlh: "plain",
     niu: "plain",
+    paus: "sipes",
+    es_sgl: "cucaracha",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1031,5 +1033,7 @@ WORDS.cockroach = {
     kdt: ["asiːp", "ʔasiːp"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 and Sho2006 "cockroach (Ɂa)siːp Kui Pra1978:C:262; cockroach (ʔaː)siːp Kui Sho2006:C:1252a-9" http://sealang.net/monkhmer/database/; IPA: source phonemic form. The surface leaves out the initial glottal stop, as the row does (uh /ʔuh/, aɲ /ʔaɲ/)
     tlh: ["vetlh", "vɛtɬ"],  // Klingonska Akademien, Klingon Pocket Dictionary database (dict.zdb), def: TKD "tlh: {vetlh} pos: noun en: <cockroach> def: TKD tag: animal" https://klingonska.org/dict/dict.zdb; IPA: row convention: tlh = tɬ (vatlh /vɑtɬ/), e = ɛ
     niu: ["mogamoga", "moŋamoŋa"],  // POLLEX-Online, Niue entries from Sperlich (Sph), Tohi vagahau Niue 1997 (PN.MOGAMOGA) "PN.MOGAMOGA | Mogamoga | Cockroach | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: row convention g = ŋ (mago /maŋo/, guti /ŋuti/)
+    paus: ["*Sipes", "Sipes"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online, cognate set 28253) "PAN *Sipes 'cockroach' (PMP *ipes 'cockroach')" https://acd.clld.org/cognatesets/28253; IPA: PAN reconstruction notation written as-is, like the row's *Sapuy /Sapuy
+    es_sgl: ["cucaracha", "kukaˈɾatʃa"],  // Sebastián de Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. CUCARACHA (archive.org scan tesorodelalengua00covauoft) "CVCARACHA. Son las cucarachas ciertos insectos, menores que escarauajos, largos, y con muchos pies, críanse debaxo de las tinajas del agua" https://archive.org/details/tesorodelalengua00covauoft; IPA: Regular Spanish orthography as the row uses it (ch = tʃ, single r = ɾ, stress on penult)
   },
 };

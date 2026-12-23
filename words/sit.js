@@ -709,6 +709,7 @@ WORDS.sit = {
     arp: "plain",
     auj: "plain",
     hai: "plain",
+    nci: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1389,5 +1390,6 @@ WORDS.sit = {
     arp: ["ceenoku", "tʃeːnoku"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry SIT "SIT I am sitting: 3ii'okunoo; sit down!: ceenoku; sit down (pl.)!: ceenoku'" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Imperative form, matching the row's eat bii3íhi and drink béne, which are the dictionary's imperatives 'eat!' and 'drink!'. Orthography: c = tʃ, ee = eː; no accent marks in the source
     auj: ["qim", "qim"],  // van Putten, A Grammar of Awjila Berber (2014), glossary QM1 "qim [v.c̄vc] ‘to remain, stay, sit’ ... P: stare, restare, sedere" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; citation stem like the row's eat/drink. Note: the general Berber sit/stay verb (Kabyle qqim)
     hai: ["ḵʼáwa", "qʼáwa"],  // Lachler, Dictionary of Alaskan Haida (2010) "k̲'áwa vb. to be sitting. SP: k̲'áwaa|ng ... ·Náay x̲ánggw hl k̲'áwaa! Sit in front of the house!" https://archive.org/details/haidadictionary; IPA: Bare stem, like the row's eat táa. Row conventions: ḵʼ = qʼ (ḵʼada → qʼada). The PDF font prints ḵ as ñ; this was checked against the row's own words
+    nci: ["tlāliā", "tɬaːˈliaː"],  // Online Nahuatl Dictionary (Wired Humanities), entry tlalia: Karttunen 1992 and Molina 1571 "Karttunen: TLĀLIĀ vrefl, vt to sit down, to settle ... Molina: tlalia. nino. asentarse. IPA spelling: tɬɑːliɑː" https://nahuatl.wired-humanities.org/content/tlalia; IPA: IPA from the dictionary (tɬɑːliɑː), with the row's a and penultimate stress (tlacua /ˈtɬakʷa/)
   }
 };

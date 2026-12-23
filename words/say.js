@@ -697,6 +697,11 @@ WORDS.say = {
     win: "plain",
     cro: "plain",
     dak: "plain",
+    xqa: "te",
+    pmh: "bhanati",
+    pmng: "plain",
+    xng: "plain",
+    juc: "gon",
   },
   family2: {
     rup: "dicere",
@@ -1372,5 +1377,10 @@ WORDS.say = {
     win: ["ée", "eː"],  // Comparative Siouan Dictionary, Hooca, set 'say' (Miner lexicon KM: 295) "say — Hooca ée 'say' (KM: 295); ee"; IPA: Doubled vowel = long, as in the row (hoo /hoː/). The row's IPA drops pitch accents on single-syllable words.
     cro: ["sheé", "ʃeé"],  // Comparative Siouan Dictionary, Crow, set 'say' (RGG: 51) "say — Crow sheé 'say' (RGG: 51); also he 'quotative' (RG)"; IPA: Row orthography: sh = ʃ, accent kept (cf. xoóxaashe /χoóχaːʃe/).
     dak: ["éya", "éja"],  // S. R. Riggs, A Dakota-English Dictionary (1890), archive.org djvu text; also Comparative Siouan Dictionary, Dakota 'say' (SRR: 118) "e'-ya, v. to say anything — epa, eha, ... eyapi"; IPA: Riggs marks the accent (e'-ya). y = j and the accent is kept, as in the row (yúta /júta/).
+    xqa: ["te-", "te"],  // Clauson 1972, s.v. té:- (dé:-) "té:- (dé:-) specifically 'to say', not 'to speak', which is ay- or sözle:- ... Xak. xı ol maŋa: andağ té:di: hadā qāla lī 'this is what he said to me' Kaş. III 247 (tér, té:me:k), many o.o." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Stem as the row writes verbs (öl- /øl, yi- /ji); Clauson's é (closed e) is written plain e in the row's spelling
+    pmh: ["भण", "bʱaɳa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 643 (DSAL) "भण bhaṇa सक भण् कहना, बोलना, प्रतिपादन करना। भणइ, भणेइ (हे ४, २३९; कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=भण&searchhws=yes; IPA: Verb stem like the row's मर /mara; bh = bʱ as the row's धोअ /dʱoːa, ṇ = ɳ as णव /ɳaʋa
+    pmng: ["*kele-", "kele"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kele- Meaning: 1 to say 2 tongue, language ... Written Mongolian: kele- 1, kele 2 (L 447) Middle Mongolian: kele(n) (SH), kelen (HY 45) 2, kele- 1 (SH, HY t), kele- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=say&method_meaning=substring; IPA: Read as written; stem hyphen dropped in IPA as the row's *ide- /ide
+    xng: ["ᠬᠡᠯᠡ", "kele"],  // EDAL, StarLing Mongolian etymology database (monget), entry *kele- "Meaning: 1 to say 2 tongue, language ... Middle Mongolian: kele(n) (SH), kelen (HY 45) 2, kele- 1 (SH, HY t), kele- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=say&method_meaning=substring; IPA: Stem as the row writes verbs; spelling ᠬᠡᠯᠡ = kele
+    juc: ["hendu", "xəndu"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *gūn- (Jurchen per Kiyose 467) "Proto-Tungus-Manchu: *gūn- Meaning: 1 to say 2 to think ... Jurchen: xen-du-ru (467) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=to%20say&method_meaning=substring; IPA: Stem from xen-du-ru; x written h as the row's hacu /xatʃu, e = ə
   }
 };

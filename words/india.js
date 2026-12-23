@@ -668,6 +668,8 @@ WORDS.india = {
     myv: "greek",
     rup: "greek",
     ar_ma: "persian",
+    pal: "persian",
+    non: "greek",
   },
   routes: {
     greek: {"color":"#2563eb","emoji":"🏛️","en":"through Greek Ἰνδία, Latin India (India, Inde, Индия)","ja":"ギリシャ語 Ἰνδία、ラテン語 India 経由（India, Inde, Индия）","ko":"그리스어 Ἰνδία, 라틴어 India를 거쳐 (India, Inde, Индия)","zh":"经希腊语 Ἰνδία、拉丁语 India（India、Inde、Индия）","yue":"經希臘文 Ἰνδία、拉丁文 India（India、Inde、Индия）","vi":"qua tiếng Hy Lạp Ἰνδία, Latin India (India, Inde, Индия)","th":"ผ่านกรีก Ἰνδία ละติน India (India, Inde, Индия)","id":"lewat Yunani Ἰνδία, Latin India (India, Inde, Индия)","hi":"यूनानी Ἰνδία, लैटिन India से होकर (India, Inde, Индия)","de":"über griechisch Ἰνδία, lateinisch India (India, Inde, Индия)","fr":"par le grec Ἰνδία, le latin India (India, Inde, Индия)","it":"attraverso il greco Ἰνδία, il latino India (India, Inde, Индия)","es":"por el griego Ἰνδία, el latín India (India, Inde, Индия)","pt":"pelo grego Ἰνδία, o latim India (India, Inde, Индия)","ru":"через греческое Ἰνδία, латинское India (India, Inde, Индия)","uk":"через грецьке Ἰνδία, латинське India (India, Inde, Индия)","ar":"عبر اليونانية Ἰνδία واللاتينية India (India, Inde, Индия)","he":"דרך היוונית Ἰνδία והלטינית India (India, Inde, Индия)","sw":"kupitia Kigiriki Ἰνδία, Kilatini India (India, Inde, Индия)"},
@@ -1277,5 +1279,7 @@ WORDS.india = {
     myv: ["Индия", "ˈindʲija"],  // Erzya Wikipedia article 'Индия Мастор' (infobox: Эрзянь лем = Индия) "|Эрзянь лем = Индия" IPA: row rule as Греция /ˈɡretsija, Корея /koˈreja (no palatal mark before e/i) [verifier: The word is confirmed: the infobox has 'Эрзянь лем = Индия' (genitive Индиянь). The draft's IPA rule is wrong, though: the myv row does mark palatalisation befo]
     rup: ["India", "ˈindia"],  // Aromanian Wikipedia article 'India' (roa-rup.wikipedia.org); fr.wiktionary Inde translations (rup: India) "Inde → {{trad|rup|India}}; article title India" https://roa-rup.wikipedia.org/wiki/India; IPA: Aromanian orthography read by row rule
     ar_ma: ["الهند", "lhənd"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic "India – hend, blad l-hend; (blad) l-hend India" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription l-hend (Harrell's e = ə), with the article, like the ar_tn cell /lhind/.
+    pal: ["𐭧𐭭𐭣𐭥𐭪𐭠𐭭", "hinduːɡaːn"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. hindūg "hindūg [hndwk' | M hyndwg, N hindī] Indian. ~ān [-ʾn'] India." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription Hindūgān; spelling hndwkʾn mapped letter for letter as the row does for MacKenzie forms (h = 𐭧 as hušk 𐭧𐭥𐭱𐭪, k = 𐭪, ʾ = 𐭠 as zānūg 𐭦𐭠𐭭𐭥𐭪, final stroke dropped)
+    non: ["Indialand", "ˈindiɑlɑnd"],  // Cleasby & Vigfusson, An Icelandic-English Dictionary (1874), s.v. India-land "India-land, n. India, passim: also in mod. usage Ind-land or Indíin, n. pl.: India-maðr, m. an Indian ... Ind-verskr, adj. Indian, Al. 147, Stj. 70" https://cleasby-vigfusson-dictionary.vercel.app/word/india-land; IPA: Normalised Old Norse orthography read as the row does (vatn /vɑtn/: a = ɑ), initial stress; spelling exactly as Cleasby-Vigfusson without the hyphen
   },
 };

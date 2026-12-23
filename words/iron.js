@@ -1135,6 +1135,7 @@ WORDS.iron = {
     p_dra: "irumpu",
     pban: "plain",
     osa: "plain",
+    pkar: "plain",
   },
   routes: {
     isarna: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *īsarną (iron, Eisen, ijzer)","ja":"ゲルマン祖語 *īsarną (iron, Eisen, ijzer)","ko":"게르만 조어 *īsarną (iron, Eisen, ijzer)","zh":"原始日耳曼语 *īsarną (iron, Eisen, ijzer)","yue":"原始日耳曼語 *īsarną (iron, Eisen, ijzer)","vi":"tiếng German nguyên thủy *īsarną (iron, Eisen, ijzer)","th":"ภาษาเจอร์แมนิกดั้งเดิม *īsarną (iron, Eisen, ijzer)","id":"Proto-Jermanik *īsarną (iron, Eisen, ijzer)","hi":"आदि-जर्मेनिक *īsarną (iron, Eisen, ijzer)","de":"urgermanisch *īsarną (iron, Eisen, ijzer)","fr":"le proto-germanique *īsarną (iron, Eisen, ijzer)","it":"il protogermanico *īsarną (iron, Eisen, ijzer)","es":"el protogermánico *īsarną (iron, Eisen, ijzer)","pt":"o protogermânico *īsarną (iron, Eisen, ijzer)","ru":"прагерманское *īsarną (iron, Eisen, ijzer)","uk":"прагерманське *īsarną (iron, Eisen, ijzer)","ar":"الجرمانية الأم *īsarną (iron، Eisen، ijzer)","he":"הפרוטו-גרמאנית *īsarną (iron, Eisen, ijzer)","sw":"Kijerumani asilia *īsarną (iron, Eisen, ijzer)"},
@@ -2336,5 +2337,6 @@ WORDS.iron = {
     p_dra: ["*irmb-", "irmb"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian : *irmb- Meaning : iron Proto-South Dravidian: *irumb- Proto-Telugu: *inum-" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=/data/drav/dravet&text_meaning=iron&method_meaning=substring; IPA: The reconstruction as stated, with the hyphen dropped as the row does. Note: South Dravidian *irumb- (Ta. irumpu) is the better-known form.
     pban: ["*-gèdà", "-ɡèdà"],  // Bantu Lexical Reconstructions 3 (RMCA online), no. 1349 "MAIN 1349 *gèdà LL N 7 iron; iron thing — zones A C D E F G J L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: g → ɡ in IPA as row
     osa: ["mą́ze", "mã́ze"],  // Osage dictionary (Webonary, slug 'osage') "𐓀𐒰͘𐓒𐒷 𐓀𐒰́͘𐓒𐒷 noun 1 metal of any kind 2 lead or iron (metal) 3 wire 4 cable" https://cloud-api.webonary.org/v1/search/entry/osage?text=iron; IPA: script MA A(acute, nasal) ZA E = mą́ze, ą→ã
+    pkar: ["*rḳina-", "rkʼina"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 156) "Proto-Kartvelian: *rḳina- / Russian meaning: железо / English meaning: iron / Georgian: (r)ḳina- / Megrel: (r)ḳina-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=iron&method_meaning=substring; IPA: reconstruction notation; ḳ written kʼ as in the row's *ḳac₁- /kʼats
   },
 };

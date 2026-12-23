@@ -589,6 +589,7 @@ WORDS.lie = {
     osa: "plain",
     crx: "plain",
     tsu: "plain",
+    vi_mid: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1147,5 +1148,6 @@ WORDS.lie = {
     osa: ["óžą", "óʒã"],  // Osage dictionary (Webonary, osage) "𐓂𐓓𐒰͘ (pron. 𐓂́𐓓𐒰͘) lie abed, lie down; lie down in; bed, place one lies in" https://www.webonary.org/osage/; IPA: Osage script transliterated letter by letter into the row's Latin spelling (checked against the row's own cells: wažį́ka, mį́įǫpa, hpéece, iiną́ come out the same); ž=ʒ, ogonek = nasal (tilde)
     crx: ["nutih", "nutih"],  // Poser, Nak'albun Carrier Dictionary, entry 067139 (verb paradigm) "Verb Paradigm go to bed, lie down, retire for the night: ia 1sg nustih, 3sg nutih, 3pl hunutes" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/067139.html; IPA: regular orthography; 3sg imperfective, like the row's verb cells (ʼoonjuh, dunjuh)
     tsu: ["tohbako", "tohbako"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "tohbako — 躺 / 躺臥 (lie down, lie); related tohbaki, tohbakneni 躺" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography, every letter one phoneme; actor-focus form like the row's verbs (bonʉ, mimo)
+    vi_mid: ["nằm", "nam˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "facsimile: "nằm: deitarse: decumbo, is. nằm ngủ: dormir deitado: iacendo dormire ... nằm nghiêng: deitarse de ilharga: decumbere supra latus"; translation: "NĂM: Nằm. Nằm ngủ: Nằm để ngủ."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ă = a (năm /nam˧/ year), huyền tone ˨˩ (dài /ðaːj˨˩/)
   }
 };

@@ -749,6 +749,9 @@ WORDS.what = {
     arp: "plain",
     mic: "plain",
     yap: "plain",
+    p_sit: "plain",
+    ohu: "mi",
+    okz: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1463,5 +1466,8 @@ WORDS.what = {
     arp: ["heeyóu", "heːjóu"],  // Arapaho Lexical Dictionary (Cowell et al., online database), entry heeyou; Dictionary of the Arapaho Language 2012 s.v. WHAT "heeyou (vii.pseudo.interr) "what (is it)?" underlying form: heeyóu ... (Used on its own) what? huh?" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Accented underlying form. ee = eː, y = j, accent kept (the row writes accents, e.g. hisítee).
     mic: ["goqwei", "ɡoxʷej"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary (mikmaqonline.org), entry goqwei "goqwei — Translation: What ... Example: Etug goqwei algwilg? 'What do you think he/she is looking for?' Pronunciation Guide: gohk·wey" https://www.mikmaqonline.org/entries/g/goqwei/goqwei.html; IPA: Listuguj orthography, as the row uses. Row rules: q = x, and qw = xʷ (esamqwat /esamxʷat/), ei = ej (ta'puowei /daːbuowej/). Matches the dictionary's guide gohk·wey.
     yap: ["maang", "maːŋ"],  // Jensen, Yapese-English Dictionary 1977, English-Yapese word list p.179 (tekinged.com scan) "what — what?: maang1." https://tekinged.com/books/yapese_dict/images/page-195.png; IPA: aa = aː, ng = ŋ, as in the row's doonguch /doːŋutʃ/ and malaang /malaːŋ/.
+    p_sit: ["*(b/m)a-y", "(b/m)a-j"],  // STEDT etymon #167 (Matisoff HPTB p.488) "#167 PTB *(b/m)a-y WHAT. This high-frequency morpheme shows alternation between labial stop and labial nasal." https://stedtdb.johnblowe.com/etymon/167; IPA: Row's STEDT notation, y → j
+    ohu: ["mi", "mi"],  // Új magyar etimológiai szótár (ÚESz), entry mi² "mi² A: 12. sz. vége/ meret [r.]; mic (HB.) ... J: 1. 12. sz. vége/ 'miféle dolog, tárgy? | was?' (HB.)" https://uesz.nytud.hu/files/uesz-M.pdf; IPA: Hungarian orthography; Halotti beszéd (12th c.) mic 'what (pl.)'
+    okz: ["អវិ", "wiː"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. ʼavi "ʼavi /wiː/. [Mod. អ្វី ʼvī ~ អី ʼī] 1. pro., interr. What? 2. pro., indef. Whatever; something, anything. K.76:5 (A.D. 578-677); K.562B:12" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
   }
 };

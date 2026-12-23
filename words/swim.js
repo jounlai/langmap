@@ -593,6 +593,12 @@ WORDS.swim = {
     ie: "plain",
     wym: "swimman",
     pkp: "kau",
+    p_sit: "plain",
+    ofs: "swimman",
+    fa_clas: "sneh",
+    nci: "plain",
+    p_dra: "nintu",
+    otk: "yuz",
   },
   family2: {
     wuu_jh: "you",
@@ -1151,5 +1157,11 @@ WORDS.swim = {
     ie: ["svimmar", "sviˈmar"],  // Interlingue Wiktionary, Apéndice:anglés-interlingue s "SWIM -- v. svimmar, flottar. ... SWIMMING BATH: piscine, svimm-bassine" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_s; IPA: row convention: -ar infinitives stressed on last syllable (trincar /trinˈkar/), double consonants single (cavalle /kaˈvale/)
     wym: ["śwyma", "ˈʃvɪma"],  // pl.wiktionary, śwyma (język wilamowski), ref. Gara 2003; variant śwymma (Latosiński 1909 p. 301) "śwyma (język wilamowski) ... czasownik (1.1) pływać [Gara2003]; etym. śwn. swimmen" https://pl.wiktionary.org/wiki/śwyma; IPA: row convention: ś = ʃ, w = v, y = ɪ, initial stress (świöc /ʃviøts/, wysa /ˈvɪsa/)
     pkp: ["kakau", "kakau"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (PN.KA-KAU.1) "PN.KA-KAU.1 | Kakau | Swim | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography; row writes IPA = spelling for such words (kati /kati/)
+    p_sit: ["*pyaw", "pjaw"],  // STEDT etymon #2590 (Benedict STC #176) "#2590 PTB *pyaw SWIM / FLOAT / RAFT ... Benedict 72 STC 176: pyaw 'fly, swim, float'" https://stedtdb.johnblowe.com/etymon/2590; IPA: Row's STEDT notation, y → j
+    ofs: ["swima", "ˈswima"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de), s.v. swima "swima 1 und häufiger, afries., st. V. (3a): nhd. schwimmen, umherstreunen; ne. swim (V.), roam; Hw.: vgl. got. *swimman, an. svimma, ae. swimman, ahd. swimman*" https://www.koeblergerhard.de/afries/afries_s.html; IPA: Row's verb infinitive in -a (eta, drinka ˈdriŋka), letters read regularly
+    fa_clas: ["شنا کردن", "ʃinaː kardan"],  // Steingass, A Comprehensive Persian-English Dictionary (1892), p. 761 (DSAL), s.v. شنا "شنا shinā, Swimming; a swimmer; exercise of wrestlers; see شنو. shinā kardan, To swim" https://dsal.uchicago.edu/dictionaries/steingass/; IPA: Steingass transliteration shinā; row's Early New Persian values (kardan, short i as in biˈrindʒ)
+    nci: ["māneloā", "maːneˈloaː"],  // Alonso de Molina, Vocabulario (1571), part 2 f. 52r, and Karttunen, Analytical Dictionary of Nahuatl (1992) p.136, via Online Nahuatl Dictionary (Wired Humanities) "Alonso de Molina: maneloa. nitla. (pret. onitlamanelo.) nadar, o reboluer algo conla mano. — Karttunen: MĀNELOĀ vt ... to swim / nadar o revolver algo con la mano (M)" https://nahuatl.wired-humanities.org/content/maneloa; IPA: Karttunen vowel length (MĀNELOĀ); penultimate stress as in the row (ˈtɬakʷa); IPA field of the dictionary mɑːneloɑː
+    p_dra: ["*ńīnʒ-", "ɲiːndz"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *ńīnʒ- Meaning: to swim; Proto-South Dravidian: *ńīnc- (?); Proto-Telugu: *īnd-; Proto-Kolami-Gadba: *ńīnd-; Proto-Gondi-Kui: *īnt-" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=swim&method_meaning=substring; IPA: StarLing notation: ń = ɲ, ī = iː, ʒ = voiced affricate dz; hyphen dropped in IPA as in the row (*vāpal- → waːpal)
+    otk: ["𐰘𐰇𐰔-", "jyz"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 yüz- (archive.org) "1 yüz- 'to swim'; s.i.a.m.l.g. ... Xak. xı er suvda: yüzdi: 'the man swam in the water' Kaş. III 59 ... xiv Muh. al-sabaha 'to swim' yüzmek" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row writes verb stems with hyphen and IPA without (𐰇𐰠𐰼- ølyr); y = j, ü = y
   }
 };

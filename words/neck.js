@@ -757,6 +757,9 @@ WORDS.neck = {
     pot: "plain",
     fkv: "kaklas",
     cak: "plain",
+    pmh: "griva",
+    ohu: "plain",
+    juc: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1494,5 +1497,8 @@ WORDS.neck = {
     pot: ["kwégen", "kweɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "kwégen | neck | Noun" https://www.potawatomidictionary.com/; IPA: Regular row orthography (é→e, e→ə, g→ɡ, as in pkweʃɡən)
     fkv: ["kaula", "ˈkɑulɑ"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>kaula</l> → <t>hals</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography (a→ɑ as in ˈkɑlɑ)
     cak: ["qulaj", "qulax"],  // Kaqchikel choltzij, kolon chuqa' k'ak'a taq tzij (Kaqchikel Cholchi' / ALMG, 2011), archive.org; cross-checked in Blair et al., Diccionario Español-Cakchiquel-Inglés (BYU 1981) "qulaj cuello, garganta | Blair 1981: "cuello kulaj (sg) ... ru-kul ... neck"" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular ALMG orthography as the row uses it (j→x, as in xolom)
+    pmh: ["गीवा", "ɡiːʋaː"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 295 (DSAL) "गीवा gīvā स्त्री ग्रीवा कण्ठ, गरदन (पाअ)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=गीवा&searchhws=yes; IPA: v = ʋ as the row's णव /ɳaʋa; long vowels with ː as माया /maːjaː
+    ohu: ["nyak", "ɲɒk"],  // Szarvas & Simonyi, NySz II, s.v. NYAK (archive.org magyarnyelvtrt02szaruoft) "NYAK: cervix, collum C. MA. nacken ... Ketcor ... ő nakat es elmetué ő feiet (BécsiC. 38). Az Akőr ki vonza az ő nyakat az igabol (VirgC. 92)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: ny = ɲ, a = ɒ as in the row's anya /ɒɲɒ; Vienna Codex (15th c.) attestation
+    juc: ["meifen", "məifən"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *moń-ga-n, *moń-pen "Proto-Tungus-Manchu: *moń-ga-n, *moń-pen Meaning: neck ... Literary Manchu: moŋgon, meifen Jurchen: mei-fen (509) 'neck, throat'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=neck&method_meaning=substring; IPA: Syllables joined as the row's lefu / bitehe; e = ə as dʒəfu
   }
 };

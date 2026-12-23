@@ -638,6 +638,7 @@ WORDS.many = {
     mic: "plain",
     cro: "plain",
     dak: "plain",
+    egy_dem: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1249,5 +1250,6 @@ WORDS.many = {
     mic: ["pugwelg", "buɡʷelk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry pugwelg "pugwelg — Translation: Lots; Meanings: lots several many much ... Pugwelgig mimajuinu'g peita'jig ugjit Se'ta'neumg. 'Many people have arrived for St. Anne's Day.' Pronunciation Guide: bu·gwelk"; IPA: From the pronunciation guide bu·gwelk; initial p → b and gw → ɡʷ as in the row (pugtew /buktew/).
     cro: ["ahú", "ahú"],  // Comparative Siouan Dictionary, Crow, set 'many, much' (Graczyk; Gordon & Graczyk) "many, much — Crow ahú 'many' (RG; GG: 4; RGG: 80)"; IPA: Phonemic Crow spelling. The accent is kept in the IPA as the row does (bilí /bilí/).
     dak: ["óta", "óta"],  // S. R. Riggs, A Dakota-English Dictionary (1890); J. P. Williamson, An English-Dakota Dictionary (1902), archive.org "Riggs: o'-ta-ka, adj. many, much. See ota. — Williamson: many, a. O'ta."; IPA: The accent is marked in both sources (o'-ta) and kept as in the row (sápa /sápa/).
+    egy_dem: ["ꜥšꜣ", "aʃaj"],  // Coptic Dictionary Online (KELLIA/TLA), entry C255 ⲁϣⲁⲓ, etymology field (TLA Demotic lemma d1112) "C255 ⲁϣⲁⲓ V 'become many, multiply'; C256 ⲟϣ VSTAT 'be many, numerous'; etym: demo_lemma 'ꜥšꜣ' d1112, english 'to be numerous; to be rich'" https://coptic-dictionary.org/entry.cgi?tla=C255; IPA: Coptic reflex ⲁϣⲁⲓ (ϣ = ʃ, final ⲁⲓ = aj as row ⲗⲁⲃⲟⲓ /laboj/), the row's Coptic-reflex convention
   }
 };

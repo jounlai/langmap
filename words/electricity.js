@@ -465,8 +465,11 @@ WORDS.electricity = {
     tlh: "plain",
     el_kath: "amber",
     kln: "steam",
+    pyu: "lightning",
+    fkv: "amber",
   },
   family2: {
+    fkv: "spark",
     am: "flow",
     de: "flow",
     de_at: "flow",
@@ -900,6 +903,8 @@ WORDS.electricity = {
         tlh: "plain",
         el_kath: "loan",
         kln: "loan",
+        pyu: "loan",
+        fkv: "loan",
       },
       family2: {
         de: "shift",
@@ -1331,6 +1336,8 @@ WORDS.electricity = {
         tlh: "plain",
         el_kath: "elektr",
         kln: "plain",
+        pyu: "den",
+        fkv: "elektr",
       },
       family2: {
         am: "korent",
@@ -1766,5 +1773,7 @@ WORDS.electricity = {
     tlh: ["'ul", "ʔul"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-25-u), source KGT "'ul | n | electricity | [1] {KGT:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon regular orthography (' = ʔ as in the row's 'Iw /ʔɪw/)
     el_kath: ["ἠλεκτρισμός", "ilektriˈzmos"],  // Greek Wiktionary ηλεκτρισμός (etymology after Λεξικό της Κοινής Νεοελληνικής) "ηλεκτρισμός < λόγιο δάνειο < γαλλ. électricité ή αγγλ. electricity < λατ. electricitas < electrum < ἤλεκτρον + -ισμός; ΔΦΑ i.lek.tɾiˈzmos" https://el.wiktionary.org/wiki/%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%B9%CF%83%CE%BC%CF%8C%CF%82; IPA: Wiktionary IPA i.lek.tɾiˈzmos, written with r and the stress mark as the row does (kaˈpnos, ʝeˈomilon); a learned (Katharevousa-register) coinage, polytonic spelling
     kln: ["sitimet", "sitimet"],  // Freelang Kipsigis-English online dictionary "electricity (1 results) | Electricity | Sitimet" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; from Swahili stima
+    pyu: ["dinki", "dinki"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 (南王卑南語) "dinki | root dinki | （外來語自日語）電; midinki | 有電" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography; all letters have their IPA values
+    fkv: ["elektriski / sähkö", "ˈelektriski / ˈsæhkø"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "elektrisitet — elektriski, elektrisiteetti, sähkö; strøm (elektrisitet) — virta, elektrisiteetti, sähkö" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: ä=æ, ö=ø, h=h, initial stress
   }
 };

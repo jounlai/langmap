@@ -770,6 +770,9 @@ WORDS.who = {
     ses: "plain",
     bnn: "ima",
     esu: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1506,5 +1509,8 @@ WORDS.who = {
     ses: ["may", "maj"],  // Rosetta Project, Koyraboro Senni Swadesh List "who: may" https://archive.org/download/rosettaproject_ses_swadesh-1/ses.txt; IPA: List form; y = j
     bnn: ["sima", "sima"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 布農語 郡群布農語 "issima (root sima) 誰的" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography, letters read as in row
     esu: ["kina", "kina"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "kina who (interrogative pronoun) … kina taiga? who is coming?" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography
+    aau: ["posokwaw", "posokwaw"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "posokwaw who, which person ... Hne kokwe posokwaw lonkuwrowp so? Who rebuked you?" https://cloud-api.webonary.org/v1/search/entry/abau?text=who; IPA: regular orthography read as written
+    mus: ["estimv", "istejmə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "estimv istéyma pronoun 1 who 2 someone 3 (with a negative) anyone, no one" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=who; IPA: stated form istéyma; row rules e→i, final v→ə; Creek letter i = /ej/ per the source transcription
+    osa: ["pée", "péː"],  // Osage dictionary (Webonary, slug 'osage') "𐓄𐒷 𐓄𐒷̋ 1 who 2 who? 3 whom 4 to who(m) 5 whose turn?" https://cloud-api.webonary.org/v1/search/entry/osage?text=who; IPA: script double acute = long stressed vowel (water 𐓁𐒻̋ = row níi /níː/); row doubled vowel → ː
   }
 };

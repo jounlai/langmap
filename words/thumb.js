@@ -808,6 +808,7 @@ WORDS.thumb = {
     kmb: "mother",
     mdh: "mother",
     mrj: "big",
+    tiw: "plain",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1574,5 +1575,6 @@ WORDS.thumb = {
     kmb: ["mulembu ua kikota", "mulembu wa kikota"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Dedo, s., mulembu, II ... — pollegar, mulembu ua kikota (litt. dedo mais velho)"" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: source spelling; ua = /wa/, other letters = IPA as in the row
     mdh: ["ama lima", "ˈʔama ˈlima"],  // Juanmartí, Diccionario moro-maguindanao-español (1892) ""PULGAR—Ama lima."" https://archive.org/details/diccionariomoro00juangoog; IPA: same words as the row's own father ama /ˈʔama/ and hand lima /ˈlima/
     mrj: ["коговарня", "koɣovarnja"],  // Горномарийско-русский словарь (Hill Mari–Russian dictionary) on dict.fu-lab.ru: коговарня большой палец "коговарня большой палец (cf. парня палец)" IPA: г between vowels/after sonorant=/ɣ/ as in row пӹлгом /pɯlɣom/; [verifier: Горномарийско-русский словарь (fu-lab): коговарня 'большой палец' is confirmed. The IPA is changed to match the row's own ня spelling (ӓрня /ˈærnja/) instead of]
+    tiw: ["kirikurti", "kiɾikuɾti"],  // Tiwi Lexicon (AuSIL, ausil.org/Dictionary/Tiwi/lexicon), printed copy on archive.org 'tiwidictionary' "kirikurti Variant: kirikuti. noun, thumb. Morph: kiri-'hand' +-kurti 'digit'." https://archive.org/details/tiwidictionary; IPA: The row's regular orthography mapping (rr/r→ɾ, rt→ɾt, as in pulaɾti, kiluwaɾti)
   },
 };

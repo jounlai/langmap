@@ -362,6 +362,7 @@ WORDS.adamsapple = {
     ki: "plain",
     sg: "plain",
     mos: "plain",
+    kdt: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -671,5 +672,6 @@ WORDS.adamsapple = {
     ki: ["ngumba", "ŋɡumba"],  // T. G. Benson, Kikuyu–English Dictionary (1964), archive.org: 'ngumba, ~, n. (Iv), 1. glottis, Adam's apple. 2. pendulous swelling in the neck, goitre ... [see kumbata]' "ngumba, ~, n. (IV), 1. glottis, Adam's apple. 2. pendulous swelling in the neck, goitre ... ; kibürügütü, i-, n. (v), Adam's apple; cf. ngümba" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Row conventions: ũ = o (maitũ maito), ng = ŋɡ (ngamĩra ŋɡameɾa). The cross-reference 'ngümba' (OCR ü = ũ) gives the tilde. [verifier: Benson headword is printed 'ngumba, ~, n. (Iv), 1. glottis, Adam's apple' with plain u, and its root reference is [see kumbata], also plain u. Only the cross-re]
     sg: ["gbegô", "ɡbɛɡɔ"],  // SIL Webonary Sango dictionary "gbegô [gbɛ.gɔ] larynx, pomme d'Adam; voix" https://cloud-api.webonary.org/v1/search/entry/sango?text=pomme%20d%27Adam; IPA: Webonary's pronunciation gbɛ.gɔ, with g written ɡ.
     mos: ["koko-yodre", "kokojodre"],  // SIL Webonary Mooré dictionary "koko-yodre: pomme d'Adam | Adam's apple" https://cloud-api.webonary.org/v1/search/entry/moore?text=Adam%27s%20apple; IPA: Row orthography rule: y = j, hyphen joined, tones dropped.
+    kdt: ["klɑːŋ faːj", "klɑːŋ faːj"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Prasert Srivises, Kuay–Thai–English dictionary) "Adam's apple klɑːŋ faːj Kui Pra1978:C:960" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription, used as given
   },
 };

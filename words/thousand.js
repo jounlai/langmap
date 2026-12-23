@@ -955,6 +955,10 @@ WORDS.thousand = {
     zh_han: "qian",
     pmng: "minkan",
     ksb: "tenhund",
+    tao: "ribu",
+    szy: "plain",
+    dsh: "plain",
+    osa: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1862,5 +1866,9 @@ WORDS.thousand = {
     zh_han: ["千", "shiǝ̄n"],  // StarLing bigchina, character 千, Eastern Han reading "Character: 千 ... Western Han Chinese: shjǝ̄n Eastern Han Chinese: shiǝ̄n ... English meaning: be a thousand" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina; IPA: StarLing Eastern Han reading as in the row
     pmng: ["*miŋgan", "miŋɡan"],  // StarLing Mongolic etymology database (EDAL), Proto-Mongolian *miŋgan "Proto-Mongolian: *miŋgan Meaning: thousand | Written Mongolian: miŋɣa(n) (L 539) Middle Mongolian: minga..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=thousand&method_meaning=substring; IPA: Reconstruction notation; g written ɡ as in the row (*gal /ɡal)
     ksb: ["magana kumi", "maɡana kumi"],  // Steere, Collections for a Handbook of the Shambala Language (1867), numerals "A hundred is gana, a thousand, magana kumi." https://archive.org/details/collectionsfora00steegoog; IPA: regular orthography as in the row
+    tao: ["zivo", "zivo"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 雅美語 "zivo | 雅美語 | 千 (audio 朗島, 野銀, 漁人)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography = IPA
+    szy: ["malebut", "maləbut"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 撒奇萊雅語 "malebut | 撒奇萊雅語 | 千" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e→ə (cf. sepat /səpat)
+    dsh: ["elufono", "elufono"],  // Daasanach Dictionary (Webonary) "elufono N thousand elfu" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
+    osa: ["žą́ąhkoke", "ʒã́ːhkoke"],  // Osage Dictionary (Webonary 'osage') "𐓓𐒰͘𐒼𐓂𐒼𐒷 / 𐓓𐒰̋͘𐒽𐓂𐒼𐒷 box noun, wooden box, coffer, trunk; thousand adjective" https://www.webonary.org/osage/; IPA: script transliteration (𐓓 = ž, 𐒽 = hk as in row hkáwa)
   },
 };

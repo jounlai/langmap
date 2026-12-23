@@ -677,6 +677,9 @@ WORDS.fly = {
     huv: "plain",
     kgp: "plain",
     tsz: "plain",
+    pot: "plain",
+    smj: "plain",
+    yur: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1322,5 +1325,8 @@ WORDS.fly = {
     huv: ["ajlüel", "ahlɨel"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "volar: vuela vi ajlüel; vuela lentamente andapndapüy (p. 281)" https://archive.org/details/huavesanmateodiccionario; IPA: read from the page image; ü=ɨ, j=h as in the row; 3sg verb form like the row's atsaj 'eat'
     kgp: ["tẽ", "tẽ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "tẽ v.i.sg. voar. Jógóg vỹ, kynhmỹ tẽ tĩ. O gavião voa lá no alto (p. 85); pl. tẽgtẽ" https://archive.org/details/kaingangdicionario; IPA: tilde = nasal, read from the page image
     tsz: ["karani", "kaɾani"],  // Diccionario purépecha–español / español–purépecha (ILV), archive.org purepechadiccionario "karani volar (Purépecha–Español; also a homonym karani escribir); Español–Purépecha: volar karani" https://archive.org/details/purepechadiccionario; IPA: Purépecha practical orthography as the row uses it (r=ɾ); stress left unmarked like the row's uarhini /waɽini/
+    pot: ["bmesé", "bməse"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "bmesé | fly he/she does | VAI" https://www.potawatomidictionary.com/; IPA: Regular row orthography. Verbs in this row are 3sg VAI forms (wisne 'eat', mnekwé 'drink'). bmashi 'fly he/she does' is listed too.
+    smj: ["girddet", "ˈkirdːɛt"],  // Norwegian–Lule Sámi dictionary (Giellatekno), giellalt dict-nob-smj, V_nobsmj.xml "<l pos="V" src="fad">fly</l> → <t pos="V">girddet</t>" https://github.com/giellalt/dict-nob-smj/blob/main/src/V_nobsmj.xml; IPA: The row's orthography conventions (g→k as in girjje /ˈkirjːe/; double consonant = long, as in vaddet /ˈvadːɛt/)
+    yur: ["lolekʼ", "lɔlekʼ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'fly' "lolek' I fly (also laayolek' I fly, I fly along; letkolek' I fly)" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Row convention: verbs in 1sg -ekʼ (nepekʼ 'eat', ʼahspekʼ 'drink'); o→ɔ as in lɔʔɔpʼ
   }
 };

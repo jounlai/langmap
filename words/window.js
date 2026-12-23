@@ -879,6 +879,10 @@ WORDS.window = {
     tn: "fenestra",
     gwc: "khidki",
     dtp_kzj: "plain",
+    kdt: "plain",
+    dsh: "eye",
+    osa: "plain",
+    crx: "plain",
   },
   family2: {
     wuu_jh: "chuang",
@@ -1711,5 +1715,9 @@ WORDS.window = {
     tn: ["fensetere", "fensetere"],  // Matumo, Setswana-English-Setswana Dictionary (1993) (same in Brown 1895) "window N., seipone; seboni; fensetere [For]; _ in a hut, without glass, letshofa" https://archive.org/details/setswana-en; IPA: regular Setswana orthography; e written /e/ as in the row's metsi /metsi, molelo /molelo. seipone (listed first) is also 'mirror', so the loanword fensetere was chosen
     gwc: ["کِڑکٞئی", "kiɽkaj"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کِڑکٞئی nfem کھڑکی window (also چوئی دٞریٹ H nfem window)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=window; IPA: -کٞئی = /kaj/, as in the row's chili مٞرچکٞئی /martɕakaj/; ڑ = /ɽ/ (ہڈ /hɑɽ/).
     dtp_kzj: ["titihion", "titihion"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "titihion tihiu (a) window, dormer; (an) opening tingkap, ruang terbuka" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=titihion; IPA: Transparent orthography.
+    kdt: ["nətaaŋ", "nətaːŋ"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 "window nətaaŋ Kui Huf1971:C:6687-868-7" http://sealang.net/monkhmer/database/; IPA: doubled vowel written as ː
+    dsh: ["ɓil il", "ɓil il"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "ʼbíl íl [N-CPX] house window ; father's household; lineage" https://www.webonary.org/daasanach/; IPA: literally 'house eye'; both parts spelled as the row's house ɓil and eye il
+    osa: ["okáhąpa", "okáhãpa"],  // Osage dictionary (Webonary, osage) "𐓂𐒼𐒰𐒹𐒰͘𐓄𐒰 [noun] window; pane of glass; window glass | ex: close the window" https://www.webonary.org/osage/; IPA: pronunciation field transliterated
+    crx: ["dadintʼaz̲", "dadintʼaz"],  // Poser, Nak'albun Carrier Dictionary, entry 001133 "dadint'az̲ N window ... Dadint'az̲ whuts'un nenilh'en. She is looking at us from the window." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/001133.html; IPA: dictionary IPA [dadintʼaz̪]
   },
 };

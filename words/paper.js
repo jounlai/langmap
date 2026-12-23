@@ -838,6 +838,8 @@ WORDS.paper = {
     zh_han: "chinese",
     kln: "charta",
     dzg: "kaghaz",
+    djr: "other",
+    wbp: "papyrus",
   },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
@@ -1657,5 +1659,7 @@ WORDS.paper = {
     zh_han: ["紙", "će"],  // StarLing database bigchina (S. Starostin), character 紙 "Western Han Chinese: te Eastern Han Chinese: će ... English meaning: paper [Han]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&table=0&text_character=紙; IPA: StarLing Eastern Han reading, as the row
     kln: ["karatasit", "karatasit"],  // Freelang Kipsigis-English online dictionary "paper (1 results) | Paper | Karatasit" https://www.freelang.net/online/kipsigis.php; IPA: Kalenjin orthography letter for letter; Swahili karatasi + Kalenjin singulative -t
     dzg: ["kakar / laarka", "kákàr / láárkà"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "kakar kákàr ar. n. 1 papier paper ... syn. laarka; laarka láárkà n. 1 papier paper 2 page page syn. kakar" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=papier; IPA: Dictionary transcription for both synonyms; kakar is marked as an Arabic loan (ar.)
+    djr: ["djorraʼ", "ɟoraʔ"],  // Yolŋu Matha Dictionary (CDU), entry djorra' ID 2982 "djorra' Meaning: paper, book, newspaper ... A synonym of djorra' is: boyaŋ ... Etymology: Mkr sura? letter (Cense (736)) equals Mal surat" https://yolngudictionary.cdu.edu.au/word_details.php?id=2982; IPA: Row rules: dj = c (djäri /caːɻi/), rr = r, ʼ = ʔ (ganyuʼ /ɡaɲuʔ/). Etymology note: a Makassarese loan (sura 'letter' = Malay surat) [verifier: Reopened: 'paper, book, newspaper'. The row already has this exact word in book.js as ['djorraʼ','ɟoraʔ'], and most dj- cells use ɟ (only djäri has c). IPA chan]
+    wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Warlpiri Lexicon Project, 2019 lexicon printout), entry pipa "pipa nm. 1 • paper, book, newspaper. 2 • church." https://archive.org/details/warlpiridictionary; IPA: Regular orthography, every letter matches its IPA symbol. A loan from English paper
   },
 };

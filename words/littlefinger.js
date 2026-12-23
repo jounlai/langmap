@@ -642,6 +642,7 @@ WORDS.littlefinger = {
     myv: "plain",
     th_isan: "small",
     kum: "plain",
+    szy: "plain",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1235,5 +1236,6 @@ WORDS.littlefinger = {
     myv: ["вежаське", "vʲeʒasʲkʲe"],  // Russian Wiktionary (kaikki ru dump), Erzya вежаське "вежаське noun: анат. мизинец" IPA: regular Erzya orthography (row коське ˈkosʲkʲe, кумажа ˈkumaʒa)
     th_isan: ["นิ้วก้อย", "niw˧˩kɔːj˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ก้อย แปลว่า … นิ้วมือนิ้วเท้าที่เล็ก เรียก นิ้วก้อยมือ นิ้วก้อยตีน … smallest (of little finger, toe …); Typhoon: นิ้ว n i w ˧˩, ก้อย k ɔː j ˧˩" https://esan108.com/dict/view/ก้อย; IPA: Typhoon Isan dictionary IPA for each syllable
     kum: ["чиначай бармакъ", "tʃinaˈtʃaj barˈmaq"],  // French Wiktionary, Kumyk entry 'чиначай бармакъ' "чиначай бармакъ — (Anatomie) Auriculaire." IPA: Regular Kumyk Cyrillic as the row reads it (ч tʃ, й j, къ q; final stress as in башбармакъ baʃbarˈmaq, уллу ulˈlu).
+    szy: ["taluduʼ", "taluduʔ"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "taluduʼ | root taluduʼ | 小指頭" https://e-dictionary.ilrdf.org.tw/; IPA: Row orthography ʼ=ʔ (thumb tatuzuʼ /tatuzuʔ/)
   },
 };

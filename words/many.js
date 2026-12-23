@@ -629,6 +629,10 @@ WORDS.many = {
     iu: "plain",
     esu: "plain",
     meu: "plain",
+    kdt: "plain",
+    aau: "plain",
+    osa: "plain",
+    crx: "plain",
   },
   family2: {
     sk: "managaz",
@@ -1231,5 +1235,9 @@ WORDS.many = {
     iu: ["ᐅᓄᖅᑐᑦ", "unuqtut"],  // French Wiktionary, Inuktitut entry unuqtut / ᐅᓄᖅᑐᑦ, kaikki.org frwiktionary extract "unuqtut (syllabics ᐅᓄᖅᑐᑦ) — Nombreux, beaucoup de, maint. From ᐅᓄᖅ unuq- « être nombreux » + -ᔪᑦ. Ex.: ᓄᓇᕗᒥ ᐅᓄᖅᑐᑦ ... Nunavumi unuqtut ... \unʊqtut\" https://fr.wiktionary.org/wiki/unuqtut; IPA: Syllabic spelling and transcription are as the source gives them. The IPA is written with plain u, as in the row (ᐃᒪᖅ imaq; qt is not a geminate).
     esu: ["amllertut", "amɬəʁtut"],  // French Wiktionary, Central Yupik entry amller-, with a cited example from Frank Andrew Sr., Paitarkiutenka — My legacy to you (Univ. of Washington Press 2005, p.22) "amller- (verbe) Être nombreux, être beaucoup. « Makliit makut amllertut. » Ces phoques barbus sont nombreux." https://fr.wiktionary.org/wiki/amller-; IPA: Yup'ik orthography following the row's own pairs: ll=/ɬ/ (row qamlleq qamɬəq), e=/ə/, r=/ʁ/ (row mertuq məʁtuq). The form is inflected like the row's good assirtuq; it is 3rd person plural, as attested in the example.
     meu: ["momo", "momo"],  // W. G. Lawes, Grammar and vocabulary of language spoken by Motu tribe (New Guinea), 1896 (archive.org grammarvocabular00laweuoft) "English–Motu: "Many, Huti.ma. Diagau. Momo."; grammar: "nadi momo, many stones ; manu momo, many birds"" https://archive.org/details/grammarvocabular00laweuoft; IPA: The Motu spelling is phonemic and the row writes IPA identical to the spelling (aniani, bada, namo).
+    kdt: ["daːl", "daːl"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 "much, many, several, a lot (of), a great deal (of) daːl Kui Pra1978:C:538" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription
+    aau: ["kraiar", "kɾaiaɾ"],  // SIL PNG Abau dictionary (Webonary, abau) "kraiar [ADJ] many | ex: uwr-sa kraiar = many people" https://www.webonary.org/abau/; IPA: row orthography rule r→ɾ (swaro /swaɾo/)
+    osa: ["huuwálį", "huːwálĩ"],  // Osage dictionary (Webonary, osage) "𐒹𐓎𐓏𐒰𐒿𐒻͘ (pron. 𐒹𐓎̄𐓏𐒰́𐒿𐒻͘) many; a lot of; a large number of; a great many; very much" https://www.webonary.org/osage/; IPA: transliterated from the pronunciation field; macron = long vowel (doubled), the row's VV = Vː
+    crx: ["lhai", "ɬai"],  // Poser, Nak'albun Carrier Dictionary, entry 002316 "lhai Q many (generic), much ... Ts'u'alh-i lhai 'onket. He bought many groceries." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002316.html; IPA: dictionary IPA [ɬai]
   }
 };

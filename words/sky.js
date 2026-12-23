@@ -775,6 +775,10 @@ WORDS.sky = {
     lhu: "plain",
     nan_pn: "tian",
     gwc: "hacma",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
+    cak: "plain",
   },
   family2: {
     hi: "akasa",
@@ -1523,5 +1527,9 @@ WORDS.sky = {
     lhu: ["mû", "mû"],  // Matisoff 74 TJLB #232 via STEDT; Matisoff 85 GSTC (mû-phe) "mû | sky | Lahu (Black) | Matisoff 74 TJLB; mû-phe | sky ('sky-spread'?) | Matisoff 85 GSTC" https://stedt.berkeley.edu/; IPA: Matisoff romanization, as row's mû-ni /mûni/ 'sun'
     nan_pn: ["天", "tʰĩ˧˧"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com, Taiji romanisation) "sky: (noun) thni1 [thĩ]" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Taiji tone 1 = yinping, row ˧˧ (沙/sua1 pattern); nasalised as stated [thĩ]
     gwc: ["اٞسمان", "asmɑːn"],  // SIL Webonary Gawri dictionary, entry اٞسمان "اٞسمان H(L) nmasc آسمان sky" https://www.webonary.org/gawri/; IPA: row rules ٞ=a (row یٞسُون /jasun/), ا=ɑː (row نام /nɑːm/)
+    aau: ["non", "non"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "non 1 n heaven, sky ... napuar n star Napuar homkwe non mon lwak. The stars are in the sky." https://cloud-api.webonary.org/v1/search/entry/abau?text=sky; IPA: regular orthography; homonym of the row's name word non (separate dictionary entry non 1)
+    mus: ["sutv", "sotə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "sutv sotá noun sky" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=sky; IPA: stated form sotá; row rules u→o, final v→ə (cf. row catv /tʃatə/)
+    osa: ["mą́ąxe", "mã́ːxe"],  // Osage dictionary (Webonary, slug 'osage') "𐓀𐒰͘𐓐𐒷 𐓀𐒰̋͘𐓐𐒷 noun 1 sky 2 weather 3 the upper world" https://cloud-api.webonary.org/v1/search/entry/osage?text=sky; IPA: script MA A(double acute, nasal) KHA E = mą́ąxe; row rules (cf. žą́ą /ʒã́ː/)
+    cak: ["kaj", "kax"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'cielo caj (s) sky, heaven' "kaj cielo" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: row rule j→x (cf. row wuj /wux/)
   }
 };

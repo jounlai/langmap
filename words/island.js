@@ -851,6 +851,7 @@ WORDS.island = {
     p_kor: "syem",
     din: "plain",
     kha: "plain",
+    tao: "plain",
   },
   family2: {
     hi: "tappu",
@@ -1660,5 +1661,6 @@ WORDS.island = {
     p_kor: ["*syəm", "sjəm"],  // StarLing koret (EDAL), citing Nam 305, KED 953 "Proto-Korean: *sjǝ̄m Meaning: island Russian meaning: остров Modern Korean: sǝm Middle Korean: sjǝ̄m" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=island&method_meaning=substring; IPA: Row writes the glide as y in surface and j in IPA (*spyə /spjə, *hyəl /hjəl); length/accent dropped
     din: ["thuooc", "t̪uoːtʃ"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "island — thuooc SWr n. island, cf: rel." https://archive.org/details/englishdinkadictionary; IPA: Row rules: th = /t̪/ (thok /t̪ɔk/), doubled vowel = long (yuɔɔm /juɔːm/), c = /tʃ/
     kha: ["ka 'dewlynnong", "ka dewlənːɔŋ"],  // Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary (1920) "'dewlynnong, ka, n. an island. / Island n. Ka 'dew-lynnong." https://archive.org/details/khasienglishdict00singrich; IPA: row conventions: y = /ə/, double consonant long (pylleng /pəlːeŋ/), o = /ɔ/ (tdong /t̪dɔŋ/)
+    tao: ["pongso", "poŋso"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "pongso | 蘭嶼，島；國" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ng→ŋ (ngongoy /ŋoŋoj/)
   },
 };

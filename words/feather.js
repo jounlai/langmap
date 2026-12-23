@@ -676,6 +676,10 @@ WORDS.feather = {
     ami: "plain",
     co: "pluma",
     rar: "bulu",
+    kdt: "plain",
+    dsh: "plain",
+    osa: "plain",
+    crx: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1324,5 +1328,9 @@ WORDS.feather = {
     ami: ["opih", "opih"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Amis, 秀姑巒阿美語 entry "opih [秀姑巒阿美語] = 羽毛" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values (row falah /falah/)
     co: ["piuma", "ˈpjuma"],  // INFCOR – Banca di dati di a lingua corsa (ADECEC) "piuma, n.f. — FRANCESE: plume; INGLESE: feather, pen; PRUNUNCIA: piu.ma — Ogni organu ... chì veste, copre, ricopre l'ocelli" https://adecec.net/infcor/; IPA: INFCOR stress mark on u; Italian-type reading like row cells
     rar: ["ʻuruʻuru", "ʔuɾuʔuɾu"],  // Cook Islands Māori Dictionary (Buse & Taringa), cookislandsdictionary.com, Rarotonga "‘uru‘uru Rarotonga(n) 1. Body hair, fur, fleece, feathers. The long feathers on the wild fowl's wings were cut off" https://cookislandsdictionary.com/search?keywords=feather&dictionary=Action; IPA: ʻ=/ʔ/, r=/ɾ/ as in row rauru /ɾauɾu/
+    kdt: ["səlaap", "səlaːp"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 "feather səlaap Kui Huf1971:C:2238-300-7" http://sealang.net/monkhmer/database/; IPA: doubled vowel written as long vowel ː in IPA, as the row does (sabaaj /sabaːj/)
+    dsh: ["baalle", "baːle"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "baalle [N] feather" https://www.webonary.org/daasanach/; IPA: row convention: doubled vowel = ː, geminate written single in the IPA (ʔurro /ʔuro/, dhuunna /ðuːna/)
+    osa: ["mą́šǫ", "mã́ʃõ"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓇𐓂͘ [noun] feather; feathers of certain kinds of birds (such as eagle, hawk, and macaw)" https://www.webonary.org/osage/; IPA: pronunciation field transliterated; š=ʃ
+    crx: ["tsʼuntʼa", "tsʼuntʼa"],  // Poser, Nak'albun Carrier Dictionary, entry 071939 "ts'unt'a N feather (IPA [tsʼʌntʼa])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/071939.html; IPA: dictionary IPA with the row's u
   }
 };

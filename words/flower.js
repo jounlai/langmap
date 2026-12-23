@@ -749,6 +749,9 @@ WORDS.flower = {
     gsw_als: "blomo",
     esu: "plain",
     toj: "plain",
+    fkv: "kukka",
+    cak: "plain",
+    pqm: "plain",
   },
   family2: {
     ku: "gul",
@@ -1468,5 +1471,8 @@ WORDS.flower = {
     gsw_als: ["Blüm", "blyːm"],  // Martin & Lienhart, ElsWB II 156b, entry Bluem(e), Blum (Plŷm Str.), via Wörterbuchnetz API (lemid P03179) "Bluem(e), Blum [Plùamə Roppenzw. Hi.; ... Plyùm M.; Plŷm Str.; Plûm Betschd. Obröd. Lobs. Bühl W.; Pl. –ə ...] f." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=P03179; IPA: Strasbourg form Plŷm: ŷ = long ü. ElsWB P is the lenis, which the row writes b (Blüet /blyət/). [verifier: ElsWB confirms 'Plŷm Str.' The draft surface 'Bluem' is the Upper Alsatian lemma, and in this row 'ue/üe' reads as a diphthong (Blüet /blyət/), which clashes wi]
     esu: ["naucetaaq", "nautʃətaːq"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "naucetaaq blossom; flower; plant # naucetaaq uituq 'the flower is blooming'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rules c = tʃ, e = ə, aa = aː
     toj: ["nichim", "nitʃim"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "flor, nich, nichim. ... Muchas flores, jel ja nichimi." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule ch = tʃ
+    fkv: ["kukka", "ˈkukːɑ"],  // Giellatekno / Kven Institute Kven–Norwegian dictionary (giellalt dict-fkv-nob, N_fkvnob.xml) "kukka → blomst" https://github.com/giellalt/dict-fkv-nob; IPA: regular Kven orthography in row style (a→ɑ, geminate → ː: kaikki /ˈkɑikːi/)
+    cak: ["kotzʼiʼj", "kotsʼiʔx"],  // Living Dictionaries — Kaqchikel (Vista Bella), speaker recording 2014 "Kotz'i'j [ko.'t͡s'iʔχ] n, flor · flower" https://livingdictionaries.app/kaqchikel/entry/hblaQNnZhItvjnAcDo66; IPA: source phonetic [ko.'t͡s'iʔχ], written in row style (tz→ts, j→x as in jay /xaj/, no stress)
+    pqm: ["pesqahsuwehsok", "peskʷahsuwehsok"],  // Passamaquoddy-Maliseet Language Portal dictionary (pmportal.org) "pesqahsuwehsok, pehsuwahsuwehsok — blossom, flower — flower" https://pmportal.org/dictionary/search/advanced?definition=flower; IPA: row convention q→kʷ (wolokasq /wolokaskʷ/)
   }
 };

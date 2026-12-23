@@ -665,6 +665,9 @@ WORDS.horn = {
     toj: "plain",
     huv: "plain",
     kgp: "plain",
+    pyu: "plain",
+    tao: "plain",
+    dsh: "plain",
   },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
@@ -1307,5 +1310,8 @@ WORDS.horn = {
     toj: ["xulubʼ", "ʃuluɓ"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "cuerno, xulub', kacho. — Su cuerno mide dos cuartas, jun wakan ja sxulub'i" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (x=ʃ, bʼ=ɓ as in the row's bʼak /ɓak/)
     huv: ["weak", "weak"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "weac s mi-A el cuerno, el cacho: Aaga toro quiaj najaljal miweac nej. Ese toro tiene los cuernos muy largos (p. 178)" https://archive.org/details/huavesanmateodiccionario; IPA: dictionary c respelled k as the row does (kiek ← quiec, ndek ← ndec); read from the page image
     kgp: ["nĩka", "nĩka"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "nĩka sub.dep. chifre. Monh ẽn nĩka tóg, runrur pẽ nĩ. Os chifres daquele boi são bem curtos (p. 66)" https://archive.org/details/kaingangdicionario; IPA: tilde read from the page image; like the row's nose nĩjẽ
+    pyu: ["suang", "suaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "suang | 角" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng→ŋ
+    tao: ["ozong", "ozoŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 雅美語 "ozong | 角" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng→ŋ (cf. row among /amoŋ/)
+    dsh: ["gaas", "ɡaːs"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "gáás gáːs N animal horn pembe M SG 1 Pl gaaso" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=horn; IPA: stated phonetic form gáːs, tone dropped as in the row (cf. row gas /ɡas/)
   }
 };

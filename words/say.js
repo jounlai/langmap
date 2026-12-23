@@ -690,6 +690,8 @@ WORDS.say = {
     hac: "plain",
     gsw_als: "sekw",
     esu: "plain",
+    fkv: "sanoidak",
+    enf: "plain",
   },
   family2: {
     rup: "dicere",
@@ -1358,5 +1360,7 @@ WORDS.say = {
     hac: ["watey", "waːtaj"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 112 (page scan checked) "wāt'ay, wāč-, v. t. (pres. māč-). say. [Kd. wutɪn. Sin. ež-, bež-, Sul. -le-]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ā = /aː/ (row 'a'); the -ay infinitive is written -ey /aj/ as in the row's ward̂ey.
     gsw_als: ["sawe", "savə"],  // Martin & Lienhart, ElsWB, entry sagen, via Trier Wörterbuchnetz API (lemid S00342) "sagen [sâkə S. bis sü. von Co.; ... sâjə Dü. Schlettst. Bf.; ... sáwə Str. Kindw.; syjə K. Z.; ...]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S00342; IPA: Strasbourg form sáwə: á = clear a; w is written v as in the row (zwei /tsvei/); ə = schwa.
     esu: ["qanertuq", "qanəʁtuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "qaneq mouth (anatomical) and qaner- to speak, to utter * qanertuq he is speaking" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography e=ə, r=ʁ (cf. qaneryaraq /qanəʁjaʁaq/)
+    fkv: ["sannoot", "ˈsɑnːoːt"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, V_nobfkv.xml) "si — sannoot (stem sano) 'For å si det mildt. — Kevveesti sanottunna.'; sanostaat" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: doubled consonant long (purra /ˈpurːɑ/), oo=oː, a=ɑ, initial stress
+    enf: ["mad", "madʲ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 981_say "enf 981_say: мадь [m a dʲ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised like the row's fly chid /tʃidʲ/
   }
 };

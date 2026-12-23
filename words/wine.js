@@ -1042,6 +1042,7 @@ WORDS.wine = {
     zdj: "ie",
     pban: "other",
     p_ryu: "other",
+    smj: "ie",
   },
   routes: {
     ie: { color: "#7c2d12", emoji: "🏺", en: "Indo-European *wóyh₁nom", ja: "印欧祖語 *wóyh₁nom", ko: "인도유럽조어 *wóyh₁nom", zh: "原始印欧语 *wóyh₁nom", yue: "原始印歐語 *wóyh₁nom", vi: "Ấn-Âu nguyên thủy *wóyh₁nom", th: "อินโด-ยูโรเปียนดั้งเดิม *wóyh₁nom", id: "Proto-Indo-Eropa *wóyh₁nom", hi: "आदि-भारोपीय *wóyh₁nom", de: "Urindogermanisch *wóyh₁nom", fr: "indo-européen commun *wóyh₁nom", it: "proto-indoeuropeo *wóyh₁nom", es: "protoindoeuropeo *wóyh₁nom", pt: "proto-indo-europeu *wóyh₁nom", ru: "праиндоевроп. *wóyh₁nom", uk: "праіндоєвроп. *wóyh₁nom", ar: "الهندية الأوروبية الأم *wóyh₁nom", he: "הודו-אירופית קדומה *wóyh₁nom", sw: "Kihindi-Ulaya cha kale *wóyh₁nom" },
@@ -2113,5 +2114,6 @@ WORDS.wine = {
     zdj: ["nvinyo", "nviɲo"],  // fr.wiktionary 'nvinyo' (shingazidja) "nvinyo {{pron|nviɲo|zdj}} # Vin." https://fr.wiktionary.org/wiki/nvinyo; IPA: Wiktionary pronunciation
     pban: ["*-dògù", "-dòɡù"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 1108 "MAIN 1108 *dògù LL (N 6) English: wine; beer — Regions 3: NW SW Ce; Zones 6: A B D K L R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=beer; IPA: BLR stem with hyphen as the row; g = ɡ
     p_ryu: ["*sake", "sake"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/sake, citing Lin 2015 (A Reconstruction of Old Okinawan) "*sake noun: rice wine, sake. From Proto-Japonic *sakay … Haytong Ceykwukki (1501) 사긔, 사가" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/sake; IPA: Reconstruction as IPA. It is rice wine, the same choice as the parent p_jpn row's wine *sakai
+    smj: ["vijnna", "ˈvijnːa"],  // Norwegian–Lule Sámi dictionary (Giellatekno), giellalt dict-nob-smj, N_nobsmj.xml "<l pos="N" src="fad">vin</l> → <t pos="N">vijnna</t>" https://github.com/giellalt/dict-nob-smj/blob/main/src/N_nobsmj.xml; IPA: Row conventions (jC + double consonant as in niejdda /ˈniejdːa/)
   },
 };

@@ -703,6 +703,9 @@ WORDS.sit = {
     dtp_kzj: "plain",
     jiu: "plain",
     cng: "plain",
+    djr: "plain",
+    ik: "plain",
+    wbp: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1377,5 +1380,8 @@ WORDS.sit = {
     dtp_kzj: ["miikau", "miikau"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "iikau sit duduk … miniikau sat; 'Mimang no kozo anḏang do miikau. Sit down properly.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
     jiu: ["ni35ɣɯ33", "ni˧˥ɣɯ˧˧"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 574_sit: ni³⁵ɣɯ³³" https://github.com/lexibank/suntb; IPA: Source IPA; row's eat tsɔ33 equals Sun's tsɔ³³
     cng: ["dzu", "dzu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Mawo Qiang) "MawoQiang 574_sit: dzu" https://github.com/lexibank/suntb; IPA: Source IPA
+    djr: ["nhina", "n̪ina"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry nhina (ID 6660); Usage SY = Southern Yolŋu, includes Dhuwal('mirr), the language group Djambarrpuyŋu belongs to "nhina Meaning: sit stay, stop at, live (in a place) be (in, at, on) ... Etymology: PY *nhina sit" https://yolngudictionary.cdu.edu.au/word_details.php?id=6660; IPA: Yolŋu orthography: nh = dental n̪, parallel to the row's th = t̪ and dh = d̪ (gurtha /ɡuɻt̪a/, dhä /d̪aː/)
+    ik: ["aquppiruq", "aqupːiʐuq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012), entries aquppi- and saniga- "aquppi- vi. to sit. ... Putu aquppiruq sanigaani iknigum. Putu was sitting next to a fire." https://archive.org/details/inupiatuneskimodictionary; IPA: Attested 3sg -ruq form like the row's niġiruq; orthography r = ʐ, doubled consonant = long
+    wbp: ["nyinami", "ɲinami"],  // Warlpiri Dictionary (Laughren, Hale et al., Warlpiri Lexicon Project, 2019 lexicon printout), entry nyinami "nyinami vsii. 1 • be, exist. ... 3 • ... yangka karrinja-wangu, ngunanja-wangu ... remain, sit, reside." https://archive.org/details/warlpiridictionary; IPA: Row orthography: ny = ɲ (nyanyi /ɲaɲi/); nonpast -mi citation like the row's ngarni
   }
 };

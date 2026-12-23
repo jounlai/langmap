@@ -615,6 +615,10 @@ WORDS.burn = {
     dzg: "plain",
     maw: "plain",
     ngl: "plain",
+    pot: "plain",
+    fkv: "pala",
+    bm: "plain",
+    fud: "plain",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1196,5 +1200,9 @@ WORDS.burn = {
     dzg: ["warti", "wártɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "warti wártɪ́ v.3 griller, brûler burn, grill Tîna suna wîni-i warci. Ses effets, le feu les a brulé." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=burn; IPA: Dictionary transcription; -ti citation form like the row's verbs (ndiledi, ndunasi)
     maw: ["nyɔ", "ɲɔ"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "nyɔ ... v to kindle, burn Ka u daa doaai n kyaŋŋi u puu gyilagyila n nyɔ tiseesi an bɛ bɛni maa zaa 'And he ... burned all the trees that were there'" https://cloud-api.webonary.org/v1/search/entry/mampruli?text=burn; IPA: Row rule ny = ɲ (nyu /ɲu/); cognate of the Dagbani row's nyo
     ngl: ["opaha / osuka", "opaha / osuka"],  // Lomwe–English dictionary, SIL Webonary "opaha v burn synonym osuka; osuka v burn synonym opaha" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=burn; IPA: Row rule: letters = phonemes (nintulu /nintulu/), o- infinitive
+    pot: ["jagzo", "dʒaɡzo"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "jagzo | burn it does (something animate) | VAI" https://www.potawatomidictionary.com/; IPA: Regular row orthography (j→dʒ, as in dʒima, dʒis). The 3sg intransitive form matches the row's verb citation style.
+    fkv: ["pallaat", "ˈpɑlːɑːt"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob, V_fkvnob.xml "<l>pallaat</l> → <t>brenne</t>, <t>svette</t> (transitive: polttaat → røyke, skålde, svi, brenne)" https://github.com/giellalt/dict-fkv-nob/blob/main/src/V_fkvnob.xml; IPA: Regular orthography, matching the row's -aat infinitives (kaivaat /ˈkɑiʋɑːt/, lenttäät /ˈlentːæːt/)
+    bm: ["jeni", "dʒeni"],  // Bamadaba, Bambara–French dictionary of the Corpus Bambara de Référence (Vydrin et al.), j.htm via Wayback Machine (huma-num server closed) "jèni ... vt. 1 • brûler, griller, rôtir. sìsi , jíran . 2 • émouvoir fortement. ... jènida ... n. 1 • brûlure." https://web.archive.org/web/2025/https://cormand.huma-num.fr/Bamadaba/lexicon/j.htm; IPA: Regular Bambara orthography as the row uses it (j→dʒ, as in dʒoli); verbs bare, like sa 'die', na 'come'
+    fud: ["vela", "vela"],  // POLLEX-Online, entry WELA.A 'Burn, be on fire, burnt', East Futuna reflex (Moyse-Faurie) "East Futuna Vela Bruler (vi) (Mfr)" https://pollex.eva.mpg.de/entry/wela.a/; IPA: Regular orthography; the row writes surface = IPA
   }
 };

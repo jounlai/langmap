@@ -908,6 +908,9 @@ WORDS.tear = {
     vi_mid: "eyewater",
     psem: "dima",
     ach: "eyewater",
+    dsh: "plain",
+    pqm: "plain",
+    osa: "eye",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1775,5 +1778,8 @@ WORDS.tear = {
     vi_mid: ["nước mắt", "nɨək˧˥ mat˧˥"],  // de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la', s.v. chảy "chảy: correr cousa liquida: fluo, is. chảy nước mắt ra: correr as lagrimas dos olhos: fluunt lacrymae ex oculis" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row cells nước nɨək˧˥ (water) and mắt mat˧˥ (eye = con mắt)
     psem: ["*dimʕ-at-", "dimʕat"],  // StarLing Semitic etymology database (Militarev & Kogan), no. 2030 "Proto-Semitic: *dimʕ-at-/*damʕ- Meaning: tear (-drop) Akkadian: dīm/ntu ... Ugaritic: dmʕ ... Hebrew: dimʕā ... Syrian Aramaic: demʕĕtā" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Csemham%5Csemet&text_meaning=tear&method_meaning=substring; IPA: Reconstruction notation in the row's style (*ʔanṯ-at- /ʔanθat)
     ach: ["pig wang", "piːɡ waːŋ"],  // Blackings, Acholi English–English Acholi Dictionary (LINCOM 2009) "pig [piig] noun water of; juice of … piig dék soup; piig waang tears" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed forms [piig] and [waang] ('water of eye'); the row's eye cell is written wang /waŋ/ without length, so the verifier may want to align the length marks
+    dsh: ["imirte", "imirte"],  // Daasanach Dictionary (Webonary) "imirte N tear chozi moja F SGL; Gnr imiro" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
+    pqm: ["sopiqon", "sopikʷon"],  // Peskotomuhkati-Wolastoqey Language Portal "sopiqon — tear; 'They say tears taste salty.'; sopiqonis tear drop" https://pmportal.org/search?query=tear; IPA: row rule q→kʷ
+    osa: ["įįštábri", "ĩːʃtábri"],  // Osage Dictionary (Webonary 'osage') "𐒻͘𐓇𐓈𐒰𐒴𐒻 / 𐒻̄͘𐓇𐓈𐒰́𐒴𐒻 noun tear, teardrop" https://www.webonary.org/osage/; IPA: script transliteration (̄ long, 𐒴 = br as in row lébrą); begins with row eye įįštá
   },
 };

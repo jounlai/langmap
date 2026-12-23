@@ -585,6 +585,8 @@ WORDS.hot = {
     tzo: "plain",
     kmb: "plain",
     toj: "plain",
+    ssf: "plain",
+    pqm: "plain",
   },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
@@ -1137,5 +1139,7 @@ WORDS.hot = {
     tzo: ["kʼixin", "kʼiʃin"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (2005 Spanish ed., Haviland web version); Living Dictionaries Tsotsil ""k'ixin, adj. cálido, 'caliente' /el alimento, la enfermedad, la medicina/"; Living Dictionaries: k'ixin adj. 'caliente' — 'El atole está caliente'" https://pages.ucsd.edu/~jhaviland/Laughlin/LaughlinTzotzilEne2005/tz1a2.pdf; IPA: row orthography: kʼ = /kʼ/, x = /ʃ/ (as max /maʃ/)
     kmb: ["kutema", "kutema"],  // J. Pereira do Nascimento, Diccionario portuguez-kimbundu (1903) ""Quente, (ser, estar, ficar), v. q., -tema; -laúka. A agua está quente ou agua quente, menha ..."" https://archive.org/details/DiccionarioPortuguezKimbundu; IPA: stative verb in the infinitive ku- form as the row's black kuxikela; letters = IPA
     toj: ["kʼixin", "kʼiʃin"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "caliente. k'ak', k'ak'al, k'ixin, k'ixinal. ... Agua caliente, k'ixin ja'." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules x = ʃ (ixaw /iʃaw/), kʼ = kʼ
+    ssf: ["matata", "matata"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 邵語 "matata (root tata-) = 熱（狀態）; matatawan 還熱熱的; matataiza 已熱了 (weather: mahnar 炎熱)" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography, every letter matches its IPA symbol; ma- stative like the row's maqitan 'good'
+    pqm: ["ksopote", "ksopote"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "ksihpote, ksopote ⇒ (weather, object, liquid) it is hot; ksopehte ⇒ (water) it is hot" https://pmportal.org/search?query=%22it+is+hot%22; IPA: Regular orthography, every letter matches its IPA symbol
   }
 };

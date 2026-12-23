@@ -1030,6 +1030,8 @@ WORDS.husband = {
     zh_han: "wopito",
     dru: "own",
     nhx: "own",
+    ik: "uyi",
+    dsh: "own",
   },
   family2: {
     no: "man",
@@ -2027,5 +2029,7 @@ WORDS.husband = {
     zh_han: ["夫", "pwa"],  // StarLing database bigchina, character 夫 "Character: 夫 ... Western Han Chinese: pa; Eastern Han Chinese: pwa ... English meaning: man, husband; suffix for men in various occupations" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=夫; IPA: StarLing Eastern Han reading (row field)
     dru: ["tawane", "tawanə"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "tawane — 丈夫" https://e-dictionary.ilrdf.org.tw/; IPA: the row writes Budai e as ə (lridame /ɭidamə/)
     nhx: ["ihue̱huej", "iweːweh"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "ihue̱huej, ihué̱j s. pos. esposo, marido (su) Véase: hue̱huej (p. 55); Spanish index: esposo m. ihuehuej, itahuícal" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, hu=w, j=h); possessed citation form, as the dictionary lists it
+    ik: ["ui", "ui"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "ui n. husband. See: tuvaaqqan. ... husband n. aŋutnuniq; n. ui." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography read as written
+    dsh: ["bel", "bel"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "bél N husband; my husband; friend bwana ... Usually encountered as /bélchú/" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=husband; IPA: regular orthography, tone dropped as in the row
   },
 };

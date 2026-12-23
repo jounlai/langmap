@@ -752,6 +752,10 @@ WORDS.smoke = {
     bzg: "plain",
     pis: "smuko",
     kfa: "pokay",
+    kdt: "plain",
+    aau: "plain",
+    dsh: "plain",
+    crx: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1471,5 +1475,9 @@ WORDS.smoke = {
     bzg: ["chatto", "tʃatːo"],  // Happart 1650, tr. Medhurst 1840 (archive.org dictionaryfavor00happgoog OCR); ABVD Favorlang F69/OL03 145_smoke chatto "Chatto, smoke, tobacco. … achatto, mi, ma, achattoa, to smoke" https://archive.org/details/dictionaryfavor00happgoog; IPA: Row rules ch = tʃ, doubled consonant = ː (totto /totːo/); smoke/tobacco homonym lock needed (row's tobacco is chatto)
     pis: ["smok", "smok"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""smok Variant: smoko, simok. n. From: Eng. smoke. 1) smoke; fumee. Staka smok stap long smolkisin ia." (senses 2–4 cigarette, pipe, tobacco)" https://archive.org/details/pijindictionary; IPA: letters = IPA
     kfa: ["ಪೊಗೆ", "poɡe"],  // Burrow & Emeneau, DED 4240, p.375 (DSAL) "4240 Ta. pukai smoke ... Ka. poge to smoke; n. smoke, steam, vapour. Koḍ. poge smoke." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=375; IPA: DED transliteration converted directly to Kannada script. The vowels are short e and o, like the row's ಮಂಡೆ maɳɖe.
+    kdt: ["mpiːʔ", "mpiːʔ"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 "smoke, vapor mpiːɁ Kui Pra1978:C:1411" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription; Ɂ = ʔ
+    aau: ["yakuw", "jakuw"],  // SIL PNG Abau dictionary (Webonary, abau) "yakuw [n] smoke" https://www.webonary.org/abau/; IPA: row rule y→j
+    dsh: ["eer", "eːr"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "éér [N] smoke" https://www.webonary.org/daasanach/; IPA: doubled vowel = ː; tone unmarked
+    crx: ["lhut", "ɬut"],  // Poser, Nak'albun Carrier Dictionary, entry 002530 "lhut N smoke (IPA [ɬʌt])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002530.html; IPA: row lh = ɬ, u = u
   }
 };

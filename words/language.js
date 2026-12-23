@@ -1004,6 +1004,7 @@ WORDS.language = {
     qxs: "plain",
     zh_han: "speech",
     nan_pn: "speech",
+    pyu: "plain",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1947,5 +1948,6 @@ WORDS.language = {
     qxs: ["zɿmə", "zɿ˧˩mə˥˥"],  // Sun 1991 (lexibank suntb), Taoping Qiang "language 语言: zɿ³¹mə⁵⁵"; IPA: Sun IPA, tone letters
     zh_han: ["語", "ŋá"],  // StarLing Chinese characters database (Starostin), bigchina, 語 (same character as the zh_tang/och cells) "Character: 語 ... Western Han Chinese: ŋá Eastern Han Chinese: ŋá ... Middle Chinese: ŋö́ ... English meaning: to talk, tell" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=語; IPA: Starostin's Eastern Han reading as given
     nan_pn: ["話", "ua˨˩"],  // Timothy Tye, Penang Hokkien Dictionary (penang-traveltips.com/dictionary) "wa33 ~ 1. noun ~ English: speech, talk, language, word ... Hokkien TC: 話 ... Church Romanisation: ōa (Penang, Xiamen, Zhangzhou); cf. Hok1kien1 Wa33 福建話 'Hokkien language', Huan3na1 wa33 番仔話 'Malay language'" https://www.penang-traveltips.com/dictionary/index.htm; IPA: dictionary IPA (ua in compounds); POJ ō tone 7 = ˨˩ as row 雨 hɔ˨˩
+    pyu: ["ngai", "ŋai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "ngai | root ngai | 語言 (also ngaiyan 語言)" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography as in row: ng=ŋ
   },
 };

@@ -871,6 +871,9 @@ WORDS.woman = {
     ote: "plain",
     gwc: "plain",
     trv: "plain",
+    sma: "nison",
+    enf: "plain",
+    yux: "plain",
   },
   family2: {
     fkv: "nainen",
@@ -1717,5 +1720,8 @@ WORDS.woman = {
     ote: ["ʼbɛhñä", "ʔbɛhɲã"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 2-22 'the woman' "Otomi | the woman | 'be̲hñä | segments ˀb æ h ɲ ɐ | 5. no evidence for borrowing" https://wold.clld.org/vocabulary/35; IPA: same word and same spelling/IPA as the row's existing wife cell ʼbɛhñä /ʔbɛhɲã/ (woman=wife word)
     gwc: ["اِس", "is"],  // SIL Webonary Gawri dictionary (slug gawri), entry اِس "اِس HL nfem عورت woman (plural اِسپوجا 'woman/women')" https://www.webonary.org/gawri/; IPA: same word and IPA as the row's wife cell اِس /is/ (woman=wife word)
     trv: ["kuyuh", "kujuh"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "kuyuh | 女性；女人；女生；太太；婦女" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y=j (cf. row qsiya /qsija/)
+    sma: ["nyjsene", "ˈnyjsɛnɛ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern Sami 194_woman; Giellatekno Norwegian–South Sámi dictionary (dict-nob-sma N_nobsma.xml) "NEL sma 194_woman: nyjsene [n y j s ɛ n ɛ]; Giellatekno 'kvinne (N) → nyjsene; nyjsenæjja'" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA with the row's stress mark
+    enf: ["ne", "nɛ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 194_woman "enf 194_woman: нэ [n ɛ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. The row already writes нэ as ne: daughter ne ne /nɛ ɲɛ/ 'woman child'. Child не /ɲɛ/ is also spelled ne, so the two differ only in IPA
+    yux: ["пай", "pɑj"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 194_woman "yux 194_woman: paj [p ɑ j]; pajpə" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; Latin paj written in the row's Cyrillic (й for j, as эмэй /emej/)
   }
 };

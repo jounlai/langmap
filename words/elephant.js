@@ -814,6 +814,11 @@ WORDS.elephant = {
     trv: "plain",
     pwn: "xiang",
     dru: "plain",
+    tao: "plain",
+    ik: "plain",
+    dsh: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1575,5 +1580,10 @@ WORDS.elephant = {
     trv: ["kacing wiwil muhing", "katsiŋ wiwil muhiŋ"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Truku (太魯閣語) "kacing wiwil muhing — 大象 (lit. cattle with a tail on the nose; muhing is the row's word for nose)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: c=ts, ng=ŋ (the row has muhing /muhiŋ/)
     pwn: ["zau", "zau"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Paiwan (北排灣語) "zau — 大象 (variant zu; loan from Japanese 象 zō)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: z=z (zaljum /zaʎum/)
     dru: ["zu", "zu"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Rukai (霧台魯凱語 Budai) "zu — 大象 (loan from Japanese 象 zō)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly
+    tao: ["mammocipot", "mammotsipot"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 雅美語 "mammocipot | 大象" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule c→tɕ (cf. row ciriciring /tɕiritɕiriŋ/), rest as written [verifier: ILRDF confirms mammocipot | 大象. The tao row reads c as ts in most cells (cinalab /tsinalab/, cimoy /tsimoj/, icioy /itsioj/, macita /matsita/) and as tɕ in only]
+    ik: ["kiligvak", "kiliɣvak"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "kiligvak n. mammoth, mastodon, elephant. Variant: kiligivak (C). ... elephant n. kiligvak." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row rule g→ɣ (cf. row iglu /iɣlu/)
+    dsh: ["arab", "arab"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "árab N 1 elephant (AMH-zahon) ndovu Loxodonta africana 2 butterfly (AMH-birrabiro) kipepeo" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=elephant; IPA: regular orthography, tone dropped; same word as the row's butterfly arab (one entry with both senses — homonym lock)
+    mus: ["yopo-lowake", "jopo lowaki"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "yopo-lowake ’yopo:-lowá:k-i noun elephant" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=elephant; IPA: stated form; row rules y→j, e→i, hyphen as space in IPA (cf. row fo-encvmpe /fo intʃəmpi/)
+    osa: ["níita", "níːta"],  // Osage dictionary (Webonary, slug 'osage') "𐓁𐒻𐓈𐒰 𐓁𐒻̋𐓈𐒰 1 elephant La Flesche notes ... 'The bones of great animals were frequently found in banks by the people of this tribe ... which they indiscriminately called by this name.'" https://cloud-api.webonary.org/v1/search/entry/osage?text=elephant; IPA: script NA I(double acute) TA A = níita; same spelling as the separate entry 'flood' (homonym)
   },
 };

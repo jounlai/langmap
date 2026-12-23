@@ -752,6 +752,8 @@ WORDS.belly = {
     pwn: "tian",
     enq: "plain",
     dtp_kzj: "plain",
+    ik: "plain",
+    cak: "plain",
   },
   family2: {
     fkv: "mago",
@@ -1492,5 +1494,7 @@ WORDS.belly = {
     pwn: ["tialj", "tiaʎ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "tialj [北排灣語] = 腹部；肚子 (also tjialj = 肚子)" https://e-dictionary.ilrdf.org.tw; IPA: Row rule lj→ʎ (palalj→paɭaʎ)
     enq: ["tomba", "tomba"],  // SIL Enga Dictionary (Webonary, enga) "tomba tǒmba n 1 abdomen 2 stomach" https://www.webonary.org/enga/; IPA: Row drops the dictionary's tone accents (cf. other Enga cells); plain letters
     dtp_kzj: ["tizan", "tizan"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "tizan abdomen, belly perut" https://www.webonary.org/kadazan/; IPA: Row keeps z as z (kazu→kazu, tagazo→taɡazo)
+    ik: ["aqiaq", "aqiaq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012) "aqiaq n. belly. Syn: narraak. / English index: belly n. aqiaq; n. narraak." https://archive.org/details/inupiatuneskimodictionary; IPA: Regular orthography (q = /q/), every letter matches its IPA symbol
+    cak: ["pamaj", "pamax"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "estómago pamaj (sg) Me duele el estómago. Ni-k'axon nu-pan. stomach ... panza pamaj (sg) Ese hombre tiene una panza grande" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: The row's rule j = x (jolom /xolom/, wuj /wux/)
   }
 };

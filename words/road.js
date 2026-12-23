@@ -785,6 +785,12 @@ WORDS.road = {
     hac: "hratha",
     gsw_als: "strata",
     dtp_kzj: "plain",
+    djr: "plain",
+    pyu: "zalan",
+    szy: "zalan",
+    ik: "plain",
+    wbp: "plain",
+    cak: "beeh",
   },
   family2: {
     it_dan: "camminus",
@@ -1557,5 +1563,11 @@ WORDS.road = {
     hac: ["řa", "raː"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 106 "ṙā, n. f. road; '~na, on the road; (see also luāy). [Kd. ṙe]" https://archive.org/details/The_Dialect_of_Awroman; IPA: ṙ is MacKenzie's trilled r, so it is written /r/ here and not the flap ɾ. ā = /aː/. [verifier: Confirmed: 'ṙā, n. f. road; ~na, on the road'. The row writes MacKenzie's trilled ṙ as ř (řas /raːs/, řojyar /roːʒjaːɾ/), so the surface is changed from 'ra' to]
     gsw_als: ["Strass", "ʃtroːs"],  // Martin & Lienhart, ElsWB, entry Strass, via Trier Wörterbuchnetz API (lemid S05840) "Strass [ʿStrôs Liebsd. Bf. Str.; ʿStrós Steinbr. Ensish. Su. Co.; ʿStrûs Logelnh. Dü. Rapp. Ndhsn. ...] f. Strasse." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S05840; IPA: Strasbourg form ʿStrôs. ElsWB S = ʃ, as in the row's Schokela cell. ô = long o.
     dtp_kzj: ["lahan", "lahan"],  // SIL Webonary Kadazan dictionary (slug kadazan), entry lahan 1 "lahan 1 road, way, path, route, footpath jalan, lorong ... Minompus isido diho' lahan do minamanau. He walked along the road." https://www.webonary.org/kadazan/; IPA: regular orthography, as row (tuhun /tuhun/)
+    djr: ["dhukarr", "d̪ukar"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry dhukarr (ID 2135) "dhukarr Meaning: path, road, street, track(s), footprints way, means ... Other ways of saying, or spelling dhukarr are: dhuka ... A synonym of dhukarr is: gatjaḻ" https://yolngudictionary.cdu.edu.au/word_details.php?id=2135; IPA: Row rules: dh = d̪ (dhä /d̪aː/), rr = r (ḏilmurr /ɖilmur/)
+    pyu: ["dalan", "dalan"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "南王卑南語 dalan (root dalan) = 路；路途" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography, every letter matches its IPA symbol
+    szy: ["dadan", "dadan"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "dadan (root dadan) = 道路" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography, every letter matches its IPA symbol
+    ik: ["apqun", "apqun"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012) "apqun n. path, way, trail, road, / English index: path n. apqun" https://archive.org/details/inupiatuneskimodictionary; IPA: Regular orthography, every letter matches its IPA symbol
+    wbp: ["yirdiyi", "jiɽiji"],  // Warlpiri Dictionary (Warlpiri Lexicon Project), examples using yirdiyi ('kulkurru yirdiyi-wana … along the road'; jaarl-mani 'block the path') "Nyiyangurlulpankulu-nyanu kulungku-ngarrirninjarla wangkaja yangkaju kulkurru yirdiyi-wana? What were you all arguing about back there along the road?" https://archive.org/details/warlpiridictionary; IPA: Row orthography: y = j, rd = ɖ (retroflex, as rn = ɳ in ngarni /ŋaɳi/); -wana = perlative suffix, stripped [verifier: Word confirmed by many examples. But the row writes rd as the flap ɽ, not ɖ (rdaka /ɽaka/, kartirdi /kaʈiɽi/), so the IPA is corrected to jiɽiji.]
+    cak: ["bʼey", "ɓej"],  // Blair, Robertson et al., Diccionario Español-Cakchiquel-Inglés (Garland 1981) "camino bey (s) road ... camino estrecho. Xoj-k'ax pa jun bey ... Ri bey yalan nej. The road is very long" https://archive.org/details/cakchiqueldictionarykaqchikel; IPA: Blair writes the implosive as plain b; modern spelling bʼ = ɓ as in the row's bʼaq /ɓaq/; y = j
   }
 };

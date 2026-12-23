@@ -718,6 +718,10 @@ WORDS.tail = {
     fj: "plain",
     gwc: "plain",
     tkr: "plain",
+    djr: "plain",
+    aau: "plain",
+    pqm: "plain",
+    osa: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1415,5 +1419,9 @@ WORDS.tail = {
     fj: ["bui", "mbui"],  // Hazlewood, A Fijian and English and an English and Fijian Dictionary (1872/1890) "Tail, bui,-na, *buku,-na ..." https://archive.org/details/fijianenglishand00hazl; IPA: Fijian b = /mb/ as in the row (buka /mbuka/)
     gwc: ["لُمٹ", "lumʈ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "لُمٹ Hy nmasc دُم tail" https://cloud-api.webonary.org/v1/search/entry/gawri?text=tail; IPA: ُ = /u/; ٹ = /ʈ/ (row ٹماٞٹٞر /ʈamaːʈar/).
     tkr: ["быӏт", "bɨˤt"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "bı`t isim IV (-ar) Az quyruq хвост Eng tail" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=tail; IPA: The source marks pharyngealisation with ` after the vowel (ı` ). The row writes this as vowel + ӏ with IPA ˤ (аӏбын /aˤbɨn/), so: быӏт /bɨˤt/.
+    djr: ["djewaṯ", "ɟewaʈ"],  // Yolŋu Matha Dictionary (CDU), entry 2870 "djewaṯ — Meaning: tail, lower leg, handle; other spelling djegaṯ (Gupapuyŋu)" https://yolngudictionary.cdu.edu.au/word_details.php?id=2870; IPA: row rule dj→ɟ, ṯ→ʈ (cf. ḏutjṯutj /ɖucʈuc, djäl /ɟaːl)
+    aau: ["orow", "oɾow"],  // Abau Dictionary (SIL PNG, Webonary) "orow 2 n tail — Huok so orow The tail of a pig" https://www.webonary.org/abau/; IPA: row rule r→ɾ (cf. worim /woɾim)
+    pqm: ["ʼsoqon", "sokʷon"],  // Peskotomuhkati-Wolastoqey Language Portal "'soqon — h/ tail" https://pmportal.org/dictionary/s/soqon; IPA: row rules q→kʷ, initial ʼ not in IPA (cf. ʼsisoq /sisokʷ)
+    osa: ["sį́įce", "sĩ́ːtse"],  // Osage Dictionary (Webonary 'osage') "𐓆𐒻͘𐓊𐒷 / 𐓆𐒻̋͘𐓊𐒷 noun tail, animal's tail" https://www.webonary.org/osage/; IPA: script transliteration (̋ long accented, ͘ nasal, 𐓊 = c /ts/)
   }
 };

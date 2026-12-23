@@ -744,6 +744,12 @@ WORDS.child = {
     pau: "plain",
     gwc: "bacce",
     tkr: "bala",
+    pyu: "plain",
+    yur: "plain",
+    aau: "plain",
+    dsh: "plain",
+    bm: "plain",
+    pqm: "plain",
   },
   family2: {
     krc: "bala",
@@ -1467,5 +1473,11 @@ WORDS.child = {
     pau: ["ngalek", "ˈŋalək"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "ngalek — child; baby; anyone younger than speaker; sweetheart; fiance(e); pinkie; small finger. n." https://tekinged.com/?lookup=child&direction=ep; IPA: Identical to the row's littlefinger cell ngalek /ˈŋalək/. The same entry glosses both 'child' and 'pinkie'.
     gwc: ["بٞچئی", "batɕɑj"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "بٞچئی LH nmasc بچہ child" https://cloud-api.webonary.org/v1/search/entry/gawri?text=child; IPA: ٞ = /a/; چئی as in the row's tea چئی /tɕɑj/.
     tkr: ["бала", "bala"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "bala isim I, II (-bı) 1 I, II Az bala ребёнок Eng child 2 III ... young animal (synonyms listed: çoçğa, t`ı`ğa, uşax)" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=child; IPA: Plain letters, transliterated directly from Latin bala to Cyrillic.
+    pyu: ["walrak", "walak"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "walrak | 南王卑南語 | 小孩" https://e-dictionary.ilrdf.org.tw/; IPA: row's own daughter cell walrak na babayan /walak na babajan (lr→l)
+    yur: ["huuek", "huːk"],  // Yurok Language Project online dictionary (UC Berkeley), huuek 'child, baby' "huuek child, baby; huueksoh child, children" https://linguistics.berkeley.edu/~yurok/; IPA: Yurok orthography uu = long u, e = e (row cf. ʼne-yah /nejah) [verifier: The Berkeley lexicon confirms 'huuek child, baby'. The IPA is wrong. In Yurok spelling ue = /u/ and uue = long /uː/, the same way the row reads eee as long /iː/]
+    aau: ["ney", "nej"],  // Abau Dictionary (SIL PNG, Webonary) "ney 3 n child — Sa hokwe ney se liwak. The woman gave birth to a male child." https://www.webonary.org/abau/; IPA: row's daughter ney swanyo /nej swanjo
+    dsh: ["inyi", "iɲi"],  // Daasanach Dictionary (Webonary) "ínyi N son; child kijana; mtoto" https://www.webonary.org/daasanach/; IPA: row rule ny→ɲ (cf. nyinyi /ɲiɲi)
+    bm: ["den", "den"],  // Bamadaba / Dictionnaire bambara-français-anglais (Webonary 'bambara') "den n enfant child Kind — N den don. He's my child." https://www.webonary.org/bambara/; IPA: row orthography = IPA
+    pqm: ["wasis", "wasis"],  // Peskotomuhkati-Wolastoqey Language Portal "wasis — child, baby; 'Where did that child go?'" https://pmportal.org/search?query=child; IPA: row orthography = IPA
   }
 };

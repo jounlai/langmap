@@ -726,6 +726,11 @@ WORDS.see = {
     ote: "plain",
     pwn: "plain",
     tay: "kita",
+    pyu: "plain",
+    szy: "plain",
+    djr: "plain",
+    wmt: "plain",
+    piu: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1431,5 +1436,10 @@ WORDS.see = {
     ote: ["nu", "nu"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 15-51 'to see' "Otomi | to see | nu (1) | segments n u (also k’äts’i)" https://wold.clld.org/vocabulary/35; IPA: WOLD segments n u; plain letters as row
     pwn: ["pacun", "patsun"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "pacun | 北排灣語 | 看見 (also 看); cun 看；看到；看見" https://e-dictionary.ilrdf.org.tw/; IPA: row rule c=ts (row macai /matsai/)
     tay: ["mitaʼ", "mitaʔ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mitaʼ | root kitaʼ | 賽考利克泰雅語 | 看 (also kitaʼ, mnitaʼ 看)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ʼ=ʔ; m- actor form like row maniq 'eat'
+    pyu: ["menau", "mənau"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 南王卑南語 "menau | 南王卑南語 | 看 (root nau)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography e=ə; actor-focus m- form like row's mekan 'eat'
+    szy: ["maazih", "maazih"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "maazih | 看見 (root azih 看)" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography regular, letters = IPA here
+    djr: ["nhäma", "n̪aːma"],  // Yolŋu Matha Dictionary, Charles Darwin University, entry id 6598 "nhäma Meaning: see, look (at, out, for) find ... Moiety: Both moieties" https://yolngudictionary.cdu.edu.au/word_details.php?id=6598; IPA: row orthography nh=n̪, ä=aː (Nhämirri /n̪aːmiri/)
+    wmt: ["nyangu", "ˈɲaŋu"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "nyangu tv,ng,inf. see; look. Conjugates as: nyangu, nyanya, nyangani ... 'to see, saw, was seeing ...'" https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: infinitive like row's eat=ngarnu; ny=ɲ, ng=ŋ
+    piu: ["nyanganyi", "ɲaŋaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "nyanganyi 1 tv. see; look; look around." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat/drink; ny=ɲ, ng=ŋ
   }
 };

@@ -723,6 +723,10 @@ WORDS.die = {
     nus: "plain",
     pau: "plain",
     gwc: "mer",
+    rtm: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
@@ -1418,5 +1422,9 @@ WORDS.die = {
     nus: ["lia", "lia"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "die: lia; die: liyah" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: List form; toneless like the row (cam, math)
     pau: ["mad", "mað"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "mad — die; (electricity, etc.) go out; go numb. v.i." https://tekinged.com/?lookup=die&direction=ep; IPA: Same form and IPA as the row's eye cell mad /mað/ (d = /ð/). Homonym of eye.
     gwc: ["مٞروگ", "maroːɡ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "مٞروگ H v مرنا to die (variant مٞرٞوگ H vi)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=die; IPA: ٞ = /a/; plain و = /oː/; infinitive in -گ like the row's پُوگ and کھاگ.
+    rtm: ["ala", "ala"],  // Howard et al., English–Rotuman Wordlist (companion to Churchward's A New Rotuman Dictionary), rotuma.net "die, to | ala | ala" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: regular orthography (row writes plain vowels as written, cf. sunu /sunu/)
+    aau: ["lokrue", "lokɾue"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "lokrue v die uwr pa po lokrue the men died" https://cloud-api.webonary.org/v1/search/entry/abau?text=die; IPA: row rule r→ɾ, ue kept (cf. row yaprue /japɾue/)
+    mus: ["eletv", "ilitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "eletv il-íta pl. pvsvtketv verb 1 to die (of one) ... Elepvtēt os. He is dead." https://cloud-api.webonary.org/v1/search/entry/muscogee?text=die; IPA: row rules e→i, final v→ə (cf. row hompetv /hompitə/, esketv /iskitə/)
+    osa: ["cʼé", "tsʔé"],  // Osage dictionary (Webonary, slug 'osage'; Osage-script entries) "𐓊'𐒷 𐓊'𐒷́ adjective 1 die 2 be dead 3 death ... listed as an adjective, but it is conjugated as a verb" https://cloud-api.webonary.org/v1/search/entry/osage?text=die; IPA: Osage script TSA+ʼ+E(acute) = Latin cʼé; row rule cʼ→tsʔ (cf. row ðaacʼé /ðaːtsʔé/)
   }
 };

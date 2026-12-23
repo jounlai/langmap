@@ -918,6 +918,7 @@ WORDS.bread = {
     xct: "plain",
     ar_gulf: "khubz",
     mnw: "plain",
+    pmt: "flour",
   },
   family2: {
     maw: "braud",
@@ -1786,5 +1787,6 @@ WORDS.bread = {
     xct: ["བག་ལེབ", "baɡleb"],  // lexibank marrisonnaga, Written Tibetan (Marrison 1967) "WrittenTibetan 92_bread bagleb (b a g l e b) Marrison1967" https://github.com/lexibank/marrisonnaga; IPA: letter-for-letter reading of the Wylie, row style; g = ɡ [verifier: marrisonnaga WrittenTibetan 92_bread bagleb is confirmed. The row writes polysyllables as one IPA string with no space (mtsʰanmo, ɡaŋba, pʰruɡu), so 'baɡ leb' b]
     ar_gulf: ["خبز", "xubiz"],  // Feghali, Gulf Arabic (Dunwoody 2008), lexicon and texts "xub(i)z Iiraanii phr. Iranian bread; xub(i)z rgaag n phr. thin, flat bread" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription xub(i)z (epenthetic i optional, omitted) [verifier: Confirmed: 'xub(i)z rgaag n phr. thin, flat bread', 'xub(i)z ?iiranii Iranian bread', and in the texts 'xubzak ... your bread' and '-lxubiz'. The row writes the]
     mnw: ["ကွာၚ်ဂျုၚ်", "kwaiŋ cɜ̀ŋ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online: 'ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ noun bread' (head ကွာၚ် kwaiŋ 'confection prepared from flour, (loaf of) bread, cake, pudding, biscuit') ""ကွာၚ် kwaiŋ noun Confection prepared from flour, (loaf of) bread, cake, pudding, biscuit."" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription [verifier: On its own, kwaiŋ is the generic word for confection, cake or biscuit. Shorto lists the compound ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ with the plain gloss 'bread', and that i]
+    pmt: ["faraoa-hopue", "faraoa hopue"],  // J. Frank Stimson & D. S. Marshall, A Dictionary of Some Tuamotuan Dialects of the Polynesian Language (1964), entry FARAOA "FARAOA [+ Eng.] S. Flour, faraoa-hopue Mod. Bread. faraoa-ipo Flour mixed with a little water and boiled" https://archive.org/details/dictionaryofsome00stim; IPA: Regular Polynesian orthography, every letter matches its IPA symbol, as the row writes metua vahine. faraoa is an English loan (flour)
   },
 };

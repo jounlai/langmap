@@ -1001,6 +1001,9 @@ WORDS.money = {
     zh_han: "coin",
     ptrk: "plain",
     esu: "plain",
+    aau: "plain",
+    osa: "silver",
+    crx: "plain",
   },
   routes: {
     silver: {"color":"#64748b","emoji":"🥈","en":"a word for silver or gold (argent, כסף, เงิน)","ja":"銀や金を指す語（argent, כסף, เงิน）","ko":"은이나 금을 뜻하는 말 (argent, כסף, เงิน)","zh":"指银或金的词（argent, כסף, เงิน）","yue":"指銀或者金嘅詞（argent, כסף, เงิน）","vi":"từ chỉ bạc hoặc vàng (argent, כסף, เงิน)","th":"คำที่หมายถึงเงินหรือทอง (argent, כסף, เงิน)","id":"kata untuk perak atau emas (argent, כסף, เงิน)","hi":"चाँदी या सोने का शब्द (argent, כסף, เงิน)","de":"ein Wort für Silber oder Gold (argent, כסף, เงิน)","fr":"un mot pour l'argent métal ou l'or (argent, כסף, เงิน)","it":"una parola per l'argento o l'oro (argent, כסף, เงิน)","es":"una palabra para la plata o el oro (argent, כסף, เงิน)","pt":"uma palavra para a prata ou o ouro (argent, כסף, เงิน)","ru":"слово для серебра или золота (argent, כסף, เงิน)","uk":"слово для срібла чи золота (argent, כסף, เงิน)","ar":"كلمة للفضة أو الذهب (argent, כסף, เงิน)","he":"מילה לכסף המתכת או לזהב (argent, כסף, เงิน)","sw":"neno la fedha au dhahabu (argent, כסף, เงิน)"},
@@ -1943,5 +1946,8 @@ WORDS.money = {
     zh_han: ["錢", "ʒjan"],  // StarLing database bigchina (S. Starostin), character 錢 "Character: 錢 ... Eastern Han Chinese: ʒjan ... Middle Chinese: ʒjen ... English meaning: money [Zhanguo]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=\data\china\bigchina; IPA: StarLing Eastern Han reading, as the row
     ptrk: ["*yarmak", "jarmak"],  // English Wiktionary Reconstruction:Proto-Turkic/yarmak, citing Clauson EDPT p. 969 "# money # coin. Possibly from Tocharian. Compare Tocharian B yarm 'measure'. <ref>Clauson page 969 yarma:k</ref>; descendants Old Anatolian Turkish یرمق yarmaq, Kazakh жармақ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/yarmak; IPA: Row rule y = j, k after back vowel kept k (*kulkak kulkak)
     esu: ["aki", "aki"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984): 'aki, akiq, akiun coin, money'; English index 'aki money' "aki, akiq, akiun coin, money + akiutaituq don't have any money" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography [verifier: Jacobson, line 3657: 'aki, akiq, akiun coin, money'. The first-listed form is aki, and the English index (line 35933) lists 'aki money'. The examples use the in]
+    aau: ["pie / meinowon", "pie / meinowon"],  // SIL PNG Abau dictionary (Webonary, abau) "pie [n] money, exchange value | ex: Huok kamon hokwe hakwe pie nonok e nan. = I think to sell this one pig for money.; meinowon [CMPND.N] half of stones, money | ex: Hiykwe hyo mein-owon me lonok-yaw. = He gathered all h" https://www.webonary.org/abau/; IPA: regular orthography; ei kept as ei, as the row does (kyei /kjei/)
+    osa: ["mą́zeska", "mã́zeska"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓒𐒷𐓆𐒼𐒰 [noun] money; coin; silver" https://www.webonary.org/osage/; IPA: pronunciation field transliterated
+    crx: ["sooniya", "soːnija"],  // Poser, Nak'albun Carrier Dictionary, entry 003394 "sooniya N money, precious metal (IPA [sunija])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/003394.html; IPA: row writes oo as oː
   },
 };

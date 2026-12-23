@@ -992,6 +992,8 @@ WORDS.gold = {
     pau: "yellow",
     gwc: "yellow",
     crk: "yellow",
+    djr: "plain",
+    wbp: "yellow",
   },
   routes: {
     yellow: {"color":"#ca8a04","emoji":"💛","en":"from a \"yellow\" word (gold, золото, zar, vàng)","ja":"「黄色」の語から (gold, золото, zar, vàng)","ko":"'노랑'의 말에서 (gold, золото, zar, vàng)","zh":"来自表示“黄”的词 (gold, золото, zar, vàng)","yue":"嚟自解「黃」嘅詞 (gold, золото, zar, vàng)","vi":"từ một từ chỉ \"màu vàng\" (gold, золото, zar, vàng)","th":"จากคำว่า \"เหลือง\" (gold, золото, zar, vàng)","id":"dari kata \"kuning\" (gold, золото, zar, vàng)","hi":"\"पीले\" के शब्द से (gold, золото, zar, vàng)","de":"von einem Wort für „gelb“ (gold, золото, zar, vàng)","fr":"d'un mot pour « jaune » (gold, золото, zar, vàng)","it":"da una parola per «giallo» (gold, золото, zar, vàng)","es":"de una palabra para «amarillo» (gold, золото, zar, vàng)","pt":"de uma palavra para «amarelo» (gold, золото, zar, vàng)","ru":"от слова «жёлтый» (gold, золото, zar, vàng)","uk":"від слова «жовтий» (gold, золото, zar, vàng)","ar":"من كلمة «أصفر» (gold, золото, zar, vàng)","he":"ממילה ל\"צהוב\" (gold, золото, zar, vàng)","sw":"kutoka neno la \"manjano\" (gold, золото, zar, vàng)"},
@@ -1935,5 +1937,7 @@ WORDS.gold = {
     pau: ["kolt", "kolt"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "kolt — gold. n. E [English loan]" https://tekinged.com/?lookup=gold&direction=ep; IPA: Transparent orthography.
     gwc: ["زٞر", "zar"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "زٞر H(L) nmasc سونا gold" https://cloud-api.webonary.org/v1/search/entry/gawri?text=gold; IPA: Row orthography: ٞ = /a/ (نٞم /nam/, مٞکِر /makir/).
     crk: ["ᐅᓵᐏᓲᓂᔮᐤ", "osaːwisoːnijaːw"],  // itwêwina Plains Cree dictionary (ALTLab), from Wolvengrey, Cree: Words (2001) and the Alberta Elders' Cree Dictionary (2002) "osâwi-sôniyâw NA-2 — gold nugget (CW); Gold or gold nugget (AECD); WordNet category gold#3, RapidWords Metal" https://itwewina.altlab.app/search?q=osâwi-sôniyâw; IPA: SRO osâwi-sôniyâw ('yellow money') converted to the row's syllabics. IPA follows the row (â = aː, ô = oː, y = j; misaːw, pijeːsiːs).
+    djr: ["garwarrwarrʼ", "ɡaɻwarwarʔ"],  // Yolŋu Matha Dictionary (CDU), id 3533: garwarrwarr' gold, bronze "garwarrwarr' Meaning: gold, bronze. A synonym of garwarrwarr' is: bulayi" https://yolngudictionary.cdu.edu.au/word_details.php?id=3533; IPA: Yolŋu orthography as in row: rr=r, ʼ=ʔ, g=ɡ [verifier: CDU entry 3533 confirms garwarrwarr' 'gold, bronze'. The first r is a single r, which the row reads as ɻ (mäkiriʼ /maːkiɻiʔ/, birayti /biɻajti/), not the trill ]
+    wbp: ["kawurlu", "kawuɭu"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "kawurlu From: English. nm. gold. (purrami: Kalalu purraja kawurlu yirnmi-karda 'They used to heat the gold until it was refined')" https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: row convention rl=ɭ
   },
 };

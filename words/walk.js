@@ -630,6 +630,13 @@ WORDS.walk = {
     ctu: "plain",
     to: "plain",
     ote: "plain",
+    fkv: "plain",
+    vot: "plain",
+    ik: "plain",
+    enf: "plain",
+    sel: "plain",
+    kca: "plain",
+    ale: "plain",
   },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
@@ -1230,5 +1237,12 @@ WORDS.walk = {
     ctu: ["xäñ", "ʃɨɲ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF chol_to_sp.txt: "\lx xäñ \cg vi \tl andar" (also xäñtyesañ vt 'hacer caminar'); https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt "\lx xämbal \cg s \tl paseo \su cha'leñ xämbal \ts andar" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: row orthography rules x=ʃ, ä=ɨ, b=ɓ (cf. row xajlel /ʃahlel/, bäkʼ /ɓɨkʼ/) [verifier: The drafted xämbal is a noun in the dictionary (\cg s \tl paseo); only the phrase cha'leñ xämbal means 'andar'. The dictionary's verb headword for 'andar' is xä]
     to: ["lue", "lue"],  // NSW Department of Education and Training (2001), Bilingual Dictionary for ESL Beginners English/Tongan (Tikisinale Faka-Pālangi mo Faka-Tonga) "walk — lue (v); walkway — lue'anga" https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/multicultural-education/eald/eald-bilingual-dictionary-tongan.pdf; IPA: regular Tongan orthography, surface = IPA as in row (inu /inu/, kai /kai/)
     ote: ["ʼyo", "ʔjo"],  // WOLD (World Loanword Database), Otomi (Mezquital) vocabulary, meaning 10-45 'to walk' "Otomi | to walk | 'yo (2) | segments ˀj o (also ‘yowa, ne’ñu); homonym number (2) separates it from 'yo 'dog'" https://wold.clld.org/vocabulary/35; IPA: WOLD segments ˀj o; row writes ʼy as /ʔj/ (row dog ʼyo /ʔjo/ — homonym lock needed: walk/dog)
+    fkv: ["kävelä", "ˈkæʋelæ"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, V_nobfkv.xml) "gå — ferdes til fots: kävelä, kulkkeet, kulkkuut, astela … 'Sinne saattaa kävelä.'; spasere → kävelä" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: ä=æ, v=ʋ, initial stress (cold kylmä /ˈkylmæ/)
+    vot: ["tšävvä", "ˈtʃævːæ"],  // Vadja keele sõnaraamat (EKI Votic dictionary), s.v. tšävvä "tšävvä … 1. käia; kõndida; liikuda; minna | vn ходить; двигаться, прогуливаться … I tšen eb jaksaɢ jalgollaa tšävväɢ" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=k%C3%A4ia&F=V&C06=et; IPA: Row orthography: tš=tʃ (tšülmä /ˈtʃylmæ/), vv=vː (süüvvä /ˈsyːvːæ/), initial stress. An r45 negative rejected Wiktionary čäüvve for its spelling; the EKI headword uses the row's tš
+    ik: ["pisuaqtuq", "pisuaqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "pisuaq- vi. to walk. … walk, to ~ vi. pisuaq-; pisuk- (1); pisruk- (1)" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Row's 3sg form: q-stem + -tuq, as aggiq- → aggiqtuq and uunaq- → uunaqtuq; regular orthography
+    enf: ["kanuch", "kanutʃʲ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 757_walk "enf 757_walk: канучь [k a n u tʃʲ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised like the row's eat ooch /ɔːtʃʲ/
+    sel: ["куррытӄа", "kurːɨtqa"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 757_walk "sel 757_walk: куррытӄа [k u rː ɨ t q a]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -ӄа infinitive like the row's eat амӄа
+    kca: ["яӈхты", "ˈjaŋxtɯ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Khanty 757_walk "kca 757_walk: яӈхты [j a ŋ χ t ɪ]; шушты" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex form in the row's IPA style: stress mark, ы=ɯ, (ёхатты /ˈjoxattɯ/)
+    ale: ["agaxsix", "aɡaxsix"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 757_walk "ale 757_walk: agax-six [a g a x s i x]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -six verb form like the row's bite kixsix
   }
 };

@@ -433,6 +433,10 @@ WORDS.bicycle = {
     dru: "plain",
     bnn: "plain",
     trv: "plain",
+    pyu: "self",
+    rtm: "plain",
+    mus: "other",
+    osa: "plain",
   },
   family2: {
     ts: "two",
@@ -819,6 +823,10 @@ WORDS.bicycle = {
         dru: "plain",
         bnn: "plain",
         trv: "plain",
+        pyu: "loan",
+        rtm: "plain",
+        mus: "own",
+        osa: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1194,6 +1202,10 @@ WORDS.bicycle = {
         dru: "plain",
         bnn: "plain",
         trv: "plain",
+        pyu: "jitensha",
+        rtm: "plain",
+        mus: "plain",
+        osa: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1578,5 +1590,9 @@ WORDS.bicycle = {
     dru: ["lrikili", "ɭikili"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Rukai, 霧台魯凱語 entry "lrikili [霧台魯凱語] = 腳踏車 ; lrilrikili = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: lr=/ɭ/ as in row lrima /ɭima/
     bnn: ["tanpu", "tanpu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "tanpu [郡群布農語] = 腳踏車 ; tampu = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values
     trv: ["tdruy gakat", "tdɾuj ɡakat"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Truku entry "tdruy gakat = 腳踏車" https://e-dictionary.ilrdf.org.tw/; IPA: r=/ɾ/, y=/j/, g=/ɡ/ as in row bruwa /bɾuwa/, kumay /kumaj/
+    pyu: ["dinsiya", "dinsija"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "dinsiya | 腳踏車 (also didinsiya | 腳踏車)" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule y→j (cf. ngiyaw /ŋijaw/)
+    rtm: ["tokiri", "tokiri"],  // Howard et al., English–Rotuman Wordlist (companion to Churchward's A New Rotuman Dictionary), rotuma.net "bicycle | tokiri | tokiri" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: regular orthography, read as written
+    mus: ["esletketv", "islitkitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "esletketv is-litk-itá 1 verb to run off with (something, of one) 2 noun bicycle, bike from letketv" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=bicycle; IPA: stated form is-litk-itá; row rules e→i, final v→ə
+    osa: ["hcéðe álįį", "htséðe álĩː"],  // Osage dictionary (Webonary, slug 'osage') "𐓊𐒷𐓍𐒷 𐒰𐒿𐒻͘ 𐓋𐒷́𐓍𐒷 𐒰́𐒿𐒻̄͘ noun 1 bicycle" https://cloud-api.webonary.org/v1/search/entry/osage?text=bicycle; IPA: script EHTSA E(acute) DHA E, A(acute) LA I(macron, nasal) = hcéðe álįį; macron = long unstressed (cf. 𐒻̄𐒽𐓂́ = row iihkó); hc→hts (row hcí /htsí/)
   }
 };

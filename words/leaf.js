@@ -767,6 +767,11 @@ WORDS.leaf = {
     ets: "plain",
     lep: "plain",
     kfa: "elay",
+    enf: "plain",
+    sel: "plain",
+    ale: "plain",
+    yux: "plain",
+    niv: "plain",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1506,5 +1511,10 @@ WORDS.leaf = {
     ets: ["umhabe", "um̤abe"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "umhabe [um̤abe] n Leaf" https://cloud-api.webonary.org/v1/search/entry/etsako?text=leaf; IPA: Dictionary IPA
     lep: ["ᰇᰨᰜᰬᰱ", "cʰolep"],  // French Wiktionary, Lepcha entry ᰇᰨᰜᰬᰱ (nom commun), kaikki.org frwiktionary extract "ᰇᰨᰜᰬᰱ — Nom commun — Feuille. \cʰo.lep\" https://fr.wiktionary.org/wiki/ᰇᰨᰜᰬᰱ; IPA: Wiktionary IPA \cʰo.lep\ with the dot removed. The row writes ᰇ as cʰ (ᰇᰨ cʰo 'book', ᰇᰨᰀᰨ cʰoko 'paper').
     kfa: ["ಎಲಕಂಡ", "elakaɳɖa"],  // Burrow & Emeneau, DED 497, p.48 (DSAL) "497 Ta. ilai leaf, petal ... Ka. ele, ela id. Koḍ. elakaṇḍa id." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=48; IPA: DED ṇḍ = /ɳɖ/, written as in the row's ಮಂಡೆ maɳɖe.
+    enf: ["debi", "dʲɛbi"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 117_leaf "enf 117_leaf: деби [dʲ ɛ b i]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. Romanised like the row's hot депиза → depiza /dʲɛpiza/
+    sel: ["чопы", "tɕopɨ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 117_leaf "sel 117_leaf: чопы [tɕ o p ɨ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA (as in the row's worm нени [ɲeɲi])
+    ale: ["siĝlix̂", "seʁleχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 117_leaf "ale 117_leaf: siǵli-x́ [s e ʁ l e χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; ǵ → ĝ and x́ → x̂ as in the row (blue chidĝilix)
+    yux: ["полжичэ", "polʒitʃə"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 117_leaf "yux 117_leaf: polžičə [p o l ʒ i tʃ ə]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; ž → ж (ажуу /aʒuː/), č → ч, ə → э (аҥдьэ /aŋdʒə/) as in the row
+    niv: ["тёмр̌", "tʲomr̥"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Amur Nivkh 117_leaf "niv 117_leaf: тёмр̌ [t j o m r̥]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; р̌ = r̥ as in the row's tree чӽар̌ /tʃʰχar̥/ [verifier: NEL niv 117_leaf тёмр̌, lexibank form tjomr̥. The word is confirmed, but the row writes тё as tʲ (тёӈр̌ /tʲoŋr̥/), so the IPA becomes tʲomr̥ instead of tjomr̥.]
   }
 };

@@ -829,6 +829,9 @@ WORDS.sunday = {
     urh: "plain",
     bnn: "rest",
     pwn: "plain",
+    aau: "sun",
+    osa: "holy",
+    crx: "lord",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1598,5 +1601,8 @@ WORDS.sunday = {
     urh: ["ẹdidjanarode", "ɛdidʒanaɾode"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005), page image p.11 "edidjanarode n. Sunday" https://archive.org/details/urhobodictionaryweb; IPA: dj = /dʒ/ as in the row (adjan /adʒã/, idjo /idʒo/); r = /ɾ/ [verifier: The page image shows 'ẹdidjanarode n. Sunday' with an under-dotted initial ẹ, listed in the Ẹ section next to ẹdidjana 'week'. The OCR text had dropped the dot.]
     bnn: ["islunghuan", "isluŋhuan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "islunghuan | 郡群布農語 | 星期日" https://e-dictionary.ilrdf.org.tw/; IPA: row rule ng=ŋ (row madanghas /madaŋhas/)
     pwn: ["pulavai", "pulavai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "pulavai | 北排灣語 | 星期日" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography, final ai as row cumai /tsumai/
+    aau: ["sande", "sande"],  // SIL PNG Abau dictionary (Webonary, abau) "sande [n] Sunday" https://www.webonary.org/abau/; IPA: regular orthography
+    osa: ["hą́ąpa wahkǫtáki", "hã́ːpa wahkõtáki"],  // Osage dictionary (Webonary, osage) "𐒹𐒰͘𐓄𐒰 𐓏𐒰𐒼𐓂͘𐓈𐒰𐒼𐒻 [noun] week; Sunday" https://www.webonary.org/osage/; IPA: pronunciation field transliterated; long nasal vowel written as the row writes mį́į. The same phrase also means 'week' (homonym)
+    crx: ["dimosdzin", "dimosdzin"],  // Poser, Nak'albun Carrier Dictionary, entry 001105 "Dimosdzin N Sunday. Etymology: Loan from French dimanche plus Carrier dzin. Dimosdzin te 'et ts̲'iyane nalyih. Sunday when then everyone he rests" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/001105.html; IPA: dictionary IPA [dimosdzin] [verifier: Entry 001105 confirms Dimosdzin N Sunday [dimosdzin]. The surface is lowercased to match the row's monday cell (jimosdzen hukwʼelhʼaz).]
   },
 };

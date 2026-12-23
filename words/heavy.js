@@ -669,6 +669,10 @@ WORDS.heavy = {
     ami: "plain",
     vro: "plain",
     co: "pensare",
+    kdt: "plain",
+    aau: "plain",
+    dsh: "plain",
+    crx: "plain",
   },
   family2: {
     zh_xa: "zhong",
@@ -1313,5 +1317,9 @@ WORDS.heavy = {
     ami: ["kareteng", "karətəŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Amis, 秀姑巒阿美語 entry "kareteng [秀姑巒阿美語] = 重" https://e-dictionary.ilrdf.org.tw/; IPA: e=/ə/, ng=/ŋ/ as in row kakeleng /kakələŋ/
     vro: ["rassõ", "ˈrɑsːɤ"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.) "raske → rassõ (Rõugõ, Harglõ); väga raske väega palľo rassõ; raske kott kaalsa kotť" https://synaq.org/dict/index.php?vaade=raamat&syna=raske&suund=ev; IPA: Võro orthography: õ=/ɤ/, ss=/sː/, a=/ɑ/ as in row taivas /ˈtɑivɑs/
     co: ["pisiu", "piˈziu"],  // INFCOR – Banca di dati di a lingua corsa (ADECEC) "pisiu pisivu pesiu, a. — FRANCESE: pesant, lourd; INGLESE: heavy; PRUNUNCIA: pisi.u — Chì pesa assai, chì hè difficile à move, à purtà" https://adecec.net/infcor/; IPA: INFCOR stress mark (pisì.u); intervocalic s=/z/ as in row nasu /ˈnazu/
+    kdt: ["ntɑŋ", "ntɑŋ"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 "heavy ntɑŋ Kui Pra1978:C:1608 (Huf1971: heavy ntɔŋ)" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription
+    aau: ["low", "low"],  // SIL PNG Abau dictionary (Webonary, abau) "low [n] heavy | ex: Yia-now somokwe low-peyp nuw-wak. = The fire-wood is very heavy." https://www.webonary.org/abau/; IPA: regular orthography (row lowswa /lowswa/)
+    dsh: ["ɗigir", "ɗiɡir"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "ʼdígir [ADJ] heavy" https://www.webonary.org/daasanach/; IPA: implosive ʼd written ɗ, as the row writes its implosives (ɠileeb, ʄaa); tone left unmarked, as the row does
+    crx: ["hoondaz̲", "hoːndaz"],  // Poser, Nak'albun Carrier Dictionary, entry 027686 "hoondaz̲ V it is heavy [∅ - daz̲ < daz̲₁ «heavy»] Imperfective Affirmative Stative Shape class: wh" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/027686.html; IPA: dictionary IPA [hundaz̪]; the row writes oo as oː (ootsʼun /oːtsʼun/) and z̲ as z
   }
 };

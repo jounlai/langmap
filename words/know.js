@@ -714,6 +714,10 @@ WORDS.know = {
     bnn: "plain",
     trv: "plain",
     rar: "plain",
+    djr: "plain",
+    pqm: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1405,5 +1409,9 @@ WORDS.know = {
     bnn: ["haiap", "haiap"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "haiap [郡群布農語] = 知道 (also ha-iap, mahansiap = 知道)" https://e-dictionary.ilrdf.org.tw/; IPA: Plain orthography, letters = IPA values (row maun /maun/)
     trv: ["mkla", "mkla"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Truku entry: Mkla = 知道 (root kla) "Kla = 知道 ; klaan = 知道 ; Mkla = 知道 ; pgklaaw = 讓…知道" https://e-dictionary.ilrdf.org.tw/; IPA: Plain Truku orthography, letters = IPA values [verifier: ILRDF glosses Kla as 原來 ('so it turns out') and klaan as 認識. The entry for 知道 is Mkla (root kla). The m- form matches the row's verbs (mtaqi, mimah).]
     rar: ["kite", "kite"],  // Cook Islands Māori Dictionary (Buse & Taringa), cookislandsdictionary.com, Rarotonga "kite Rarotonga(n) 1. See, observe ... 3. Find, discover ... 4. Know, understand, feel; knowledge, clever, skilful" https://cookislandsdictionary.com/search?keywords=know&dictionary=Action; IPA: Plain orthography; note: same word as the row's 'see' cell kite (one verb, dictionary sense 4)
+    djr: ["marŋgi", "maɻŋɡi"],  // Yolŋu Matha Dictionary (CDU), entry 5084 "marŋgi — Meaning: know(ledgeable), aware, informed; V-Adj; 'Marŋgi ŋay' He knows" https://yolngudictionary.cdu.edu.au/word_details.php?id=5084; IPA: row rule r→ɻ, ŋg→ŋɡ (cf. ŋaraka /ŋaɻaka, wuŋgan /wuŋɡan)
+    pqm: ["kcicihtu", "ktʃitʃihtu"],  // Peskotomuhkati-Wolastoqey Language Portal "kcicihtu — s/he knows; 'We will know once it happens.'" https://pmportal.org/search?query=know; IPA: row rule c→tʃ (cf. cipenuk /tʃipenuk)
+    mus: ["kerretv", "kiɬːitə́"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "kerretv kiɬɬ-itá verb to know (something, someone), know about ... understand" https://www.webonary.org/muscogee/; IPA: source phonemic; row -etv infinitive like eat hompetv /hompitə
+    osa: ["ípahǫ", "ípahõ"],  // Osage Dictionary (Webonary 'osage') "𐒻𐓄𐒰𐒹𐓂͘ / 𐒻́𐓄𐒰𐒹𐓂͘ transitive verb know (e.g., a fact, the answer to a question)" https://www.webonary.org/osage/; IPA: script transliteration; ͘ = nasal (row ǫ /õ)
   }
 };

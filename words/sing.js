@@ -626,6 +626,10 @@ WORDS.sing = {
     tay: "plain",
     trv: "plain",
     esu: "plain",
+    bm: "plain",
+    pqm: "plain",
+    wbp: "plain",
+    chr: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1213,5 +1217,9 @@ WORDS.sing = {
     tay: ["mqwas", "mqwas"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 泰雅語 賽考利克泰雅語 "mqwas (root pqwas) 唱歌、讀書; mquwas/mqwas 讀書 唱" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography as in row
     trv: ["muuyas", "muujas"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 太魯閣語 "muuyas (root uyas) 唱歌; uyas 唱（唱歌）、音樂" https://e-dictionary.ilrdf.org.tw/; IPA: row's Truku orthography y=j (cf. qsiya /qsija/)
     esu: ["aturtuq", "atuʁtuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "atuq useful thing and atur- to use; to wear; to sing … aturtuq he is using something; he is singing" https://archive.org/details/micro_IA41153349_0993; IPA: row's orthography r=ʁ; 3sg intransitive like qavartuq /qavaʁtuq/ (homonym of 'use/wear')
+    bm: ["dɔnkili da", "dɔ̃kili da"],  // An ka taa Bambara/Jula dictionary (Coleman Donaldson), dictionary.ankataa.com "dɔ̀nkili da sing; chanter." https://dictionary.ankataa.com/search.php?input=sing&search=english; IPA: Bambara orthography: n before a consonant marks a nasal vowel (the row's dun /dũ/); tones dropped as in the row
+    pqm: ["lintu", "lintu"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "lintu ⇒ s/he sings, s/he sings thus; lintuwakon ⇒ song" https://pmportal.org/search?query=lintu; IPA: Regular orthography as the row writes it; intransitive 3sg form like the row's mitsu
+    wbp: ["yunparni", "junpaɳi"],  // Warlpiri Dictionary (Warlpiri Lexicon Project, 2019 lexicon printout), compounds and examples using yunparni (the y-section headword is missing from this printout) "rangkarr-rdangkarr-yunparni vc2t. sing until dawn. ... juyurdurlu-yunparni vc2t. curse, work sorcery. Upon someone by singing them. ... It is said this snake sings (pirntina ... kanyanu yunparni)" https://archive.org/details/warlpiridictionary; IPA: Row orthography: y = j, rn = ɳ (ngarni /ŋaɳi/); nonpast -rni like the row's ngarni. Confirmed only through compounds and an example: verifier should check a headword source
+    chr: ["ᏕᎧᏃᎩᎠ", "tekanokiʔa"],  // Cherokee-English Dictionary online (cherokeedictionary.net, from Feeling 1975) "ᏕᎧᏃᎩᎠ dekanogia de²kạ³no²gi³ɂa — he's singing; ᎤᎵᏨᏓᏆᏓ ᏚᏂᏃᎩᏒ ᏗᏂᏃᎩᏍᎩ. The singers sang all night." https://www.cherokeedictionary.net/; IPA: Source transcription with glottal ɂ; d/g written t/k as in the row's ᎠᏗᏔᏍᎦ /aːtiːtʰaska/; tones dropped
   }
 };

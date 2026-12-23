@@ -732,6 +732,7 @@ WORDS.tobacco = {
     koi: "tabaco",
     mrj: "tabaco",
     sa: "plain",
+    wbp: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1439,5 +1440,6 @@ WORDS.tobacco = {
     koi: ["табак", "tabak"],  // Перем коми кывкуд (Komi-Permyak–Russian dictionary) on dict.fu-lab.ru "крепыт табак крепкий табак; куритны табак курить табак" IPA: Plain Cyrillic reading, unstressed like row туман /tuman/
     mrj: ["табак", "taˈbak"],  // Горномарийско-русский словарь (Hill Mari–Russian dictionary) on dict.fu-lab.ru "табак таба́к табак; табачный; табак шыпшаш курить (variant тавак)" IPA: Stress as marked in the dictionary (таба́к)
     sa: ["ताम्रकूट", "taːmɾɐkuːʈɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne Digital Sanskrit Dictionaries), p. 443 "tāmra-kūṭa m. or n. N. of a shrub (tobacco, W.), Kulārṇ." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAmrakUwa; IPA: Devanagari read like row cells: a=/ɐ/, ā=/aː/, r=/ɾ/, ṭ=/ʈ/ (row आलुक /aːlukɐ/); m./n. stem cited bare like row उरङ्ग
+    wbp: ["janyungu", "ɟaɲuŋu"],  // Warlpiri Dictionary (Warlpiri Lexicon Project, 2019 lexicon printout), entry janyungu "janyungu nm. Ngulaji ngarninja-kurlangu parla ... tobacco. Syn: pama-pardu, ngunju. See: jangkulypa; jungarrayi-jungarrayi; jurnpurnpu; yarunpa. Category: plant." https://archive.org/details/warlpiridictionary; IPA: Row orthography: j = ɟ (ngurrju /ŋurɟu/), ny = ɲ, ng = ŋ
   },
 };

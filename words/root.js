@@ -731,6 +731,12 @@ WORDS.root = {
     pis: "wrehds",
     gwc: "plain",
     dtp_kzj: "ramec",
+    fkv: "jowre",
+    ik: "plain",
+    enf: "plain",
+    ale: "plain",
+    ckt: "plain",
+    itl: "plain",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1432,5 +1438,11 @@ WORDS.root = {
     pis: ["rut", "rut"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""rut Variant: rutu. n. root; racine."" https://archive.org/details/pijindictionary; IPA: letters = IPA
     gwc: ["نر / نیر", "nɑr / neːr"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "نر H nfem جڑ root; نیر 1 HL nfem جڑ root" https://cloud-api.webonary.org/v1/search/entry/gawri?text=root; IPA: Unmarked short vowel = /ɑ/ (دن /dɑn/, کن /kɑn/); ی = /eː/ (دید /deːd/).
     dtp_kzj: ["gamut", "ɡamut"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "gamut root akar ... momugamut rooting" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=root; IPA: Transparent orthography (g = /ɡ/).
+    fkv: ["juuri", "ˈjuːri"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "rot — den delen av en plante som er under jorda: juuri (stem juure)" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: uu=uː, initial stress (luu /luː/)
+    ik: ["amaaq", "amaːq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "amaaq n. root. … root n. amaaq; n. maññuq (1)" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Regular orthography: aa=aː (taangax-style length as the row's uunaqtuq /uːnaqtuq/)
+    enf: ["badu", "badu"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 111_root "enf 111_root: баду [b a d u]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. Romanised in the row's Latin, as with its other NEL cells (ash туҫа → tuɕa)
+    ale: ["halgix̂", "halɡeχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 111_root "ale 111_root: halgi-x́ [h a l g e χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. Written in the row's x̂ orthography with the hyphen dropped, as in its ash utxix̂ /utxeχ/
+    ckt: ["кэнмыԓгын", "kenməɬɣən"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Chukchi 111_root "ckt 111_root: кэнмылгын [k e n m ə ɬ ɣ ə n]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; л → ԓ as in the row
+    itl: ["пӈылпӈыл", "pŋilpŋil"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Itelmen 111_root "itl 111_root: пӈылпӈыл [p ŋ i l p ŋ i l]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA (as the row's leaf пәллапәл)
   }
 };

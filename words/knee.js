@@ -689,6 +689,11 @@ WORDS.knee = {
     kjh: "tir",
     jiu: "plain",
     twm: "plain",
+    tao: "plain",
+    djr: "plain",
+    aau: "plain",
+    pqm: "plain",
+    mus: "plain",
   },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
@@ -1343,5 +1348,10 @@ WORDS.knee = {
     kjh: ["тізек", "tiˈzek"],  // Russian Wiktionary, Khakas entry тізек (kaikki.org ruwiktionary Хакасский extract) "тізек — существительное — анат. колено (also тістенек — анат. колено)" IPA: Khakas Cyrillic is regular: (row тіс tis, тіл til), Final stress is marked as in the row (азах aˈzax, харах xaˈrax).
     jiu: ["phɤ55tshɤ55", "pʰɤ˥˥tsʰɤ˥˥"],  // STEDT lexicon: Huang Bufan & Dai Qingxia 1992 (TBL), Jinuo; confirmed by Gai Xingzhi 1986 Jinuoyu jianzhi (Youle) "Jinuo | phɤ⁵⁵tshɤ⁵⁵ | knee | Huang and Dai 92 TBL; Jinuo (Youle) | pʰɤ⁵⁵ tsʰɤ⁵⁵ | knee | Gai 86 JZ-Jinuo" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=knee&lg=Jinuo; IPA: Source IPA. Aspiration is written h in the surface and ʰ in the IPA, as the row does (vu33khɛ33 / vu˧˧kʰɛ˧˧). Two independent sources agree on the 55 tones.
     twm: ["po55moŋ53", "po˥˥moŋ˥˧"],  // STEDT lexicon: Huang Bufan & Dai Qingxia 1992 (TBL), Cuona Menba (= Tshona/Dakpa Monpa) "Cuona Menba | po⁵⁵moŋ⁵³ | knee | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=knee&lg=Cuona; IPA: Source IPA with tone numbers, written as tone letters like the row (tshi53 / tsʰi˥˧). Tones 55/53 agree between Huang & Dai and the row's Sun 1991 data (water tshi⁵³ in both). The form has no 'a' vowel, so the ᴀ/a notation difference does not arise.
+    tao: ["otod", "otod"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 雅美語 "otod | 雅美語 | 膝蓋 (audio from 朗島, 野銀, 漁人); variant atod also listed as 膝蓋" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography = IPA (cf. ovid /ovid)
+    djr: ["bunʼkumu", "bunʔkumu"],  // Yolŋu Matha Dictionary (Charles Darwin University; Zorc 1986 base), entry 937 "bun'kumu — Meaning: knee; synonyms ḏulkun, ṉepaḻ, ŋäwala; no clan restriction (common Yolŋu)" https://yolngudictionary.cdu.edu.au/word_details.php?id=937; IPA: row rule ʼ→ʔ (cf. ganuʼ /ɡanuʔ)
+    aau: ["pamuow", "pamuow"],  // Abau Dictionary (SIL PNG, Webonary) "pamuow n knee — Hano pamuow hokwe yia non nakoum. My knee hurts" https://www.webonary.org/abau/; IPA: row orthography = IPA (cf. mnuw /mnuw)
+    pqm: ["wotkul", "wotkul"],  // Peskotomuhkati-Wolastoqey Language Portal (Francis & Leavitt dictionary, UNB) "wotkul — noun animate (dependent) — h/ knee; Notq. My knee." https://pmportal.org/dictionary/w/wotkul; IPA: row orthography = IPA; 3rd-person dependent form like row hand ʼpihtin
+    mus: ["etorkowv", "itoːɬkowə́"],  // Muscogee (Creek) Dictionary, Martin & Mauldin, Muscogee Nation (Webonary 'muscogee') "torkowv etorkowv (i)to:ɬkowá noun his/her knee" https://www.webonary.org/muscogee/; IPA: source phonemic (i)to:ɬkowá; row writes v as ə and e- forms for body parts (efone /ifóni)
   }
 };

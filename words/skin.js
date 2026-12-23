@@ -694,6 +694,10 @@ WORDS.skin = {
     srr: "plain",
     tvl: "plain",
     esu: "plain",
+    tiw: "plain",
+    fkv: "plain",
+    bm: "plain",
+    cak: "plain",
   },
   family2: {
     tr: "teri",
@@ -1356,5 +1360,9 @@ WORDS.skin = {
     srr: ["ɗol", "ɗol"],  // Rosetta Project, Serer-Sine Swadesh List "skin: ɗol" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Phonetic list form; ɗ as row ɓaal/fiɗel
     tvl: ["pakili", "pakili"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "skin — pakili; skin (verb) — fole te pakili" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
     esu: ["amiq", "amiq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "amiq pelt, skin * tertulit amiit maqarcet'lartut lynx skins feel soft and warm" https://archive.org/details/micro_IA41153349_0993; IPA: regular orthography
+    tiw: ["mipurra", "mipuɾa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "mipurra Variant: mupurra . feminine noun. 1 • skin. See: kurlugi; tawila; warlirra; puliminta. ... The paint has stuck to my skin." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (rr→ɾ, as in kuɾampali). The same word also covers bark and snake skin.
+    fkv: ["iho", "ˈiho"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>iho</l> → <t>hud</t> (nahka → skinn, hud, lær)" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography. iho is the human-skin word; nahka is first glossed 'skinn' (hide).
+    bm: ["wolo", "wolo"],  // Bamadaba (Vydrin et al.), g.htm via Wayback Machine "gòlo ... Voir entrée principale : wòlo . n. 1 • peau. wòlo bɔ́ enlever la peau, dépouiller ... 3 • cuir." https://web.archive.org/web/2025/https://cormand.huma-num.fr/Bamadaba/lexicon/g.htm; IPA: Orthography is phonemic and the letters map one to one. Main entry is wòlo, with gòlo as variant.
+    cak: ["tzʼumal", "tsʼumal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "tz'umal piel o cuero | Blair 1981: "piel tz'um (s) ... leather, skin ... tz'umal (s:s)"" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (tzʼ→tsʼ, as in tsʼikin)
   }
 };

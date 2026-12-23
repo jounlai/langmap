@@ -585,6 +585,11 @@ WORDS.swim = {
     ctu: "plain",
     lep: "plain",
     kfa: "nintu",
+    djr: "plain",
+    dsh: "plain",
+    bm: "plain",
+    pqm: "plain",
+    osa: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1135,5 +1140,10 @@ WORDS.swim = {
     ctu: ["ñuxijel", "ɲuʃihel"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV 1978/1998), modern-orthography edition (github ianvcaldas/chol-dictionary, source_updated/chol_to_sp.txt) "\lx ñuxijel \cg vi \tl nadar; \lx ñuxukña \tl nadando \oi Ñuxukña mi imajlel tyi ja' jiñi chäy." https://github.com/ianvcaldas/chol-dictionary; IPA: Orthography: ñ=/ɲ/, x=/ʃ/, j=/h/. The intransitive -el form matches the row's die chämel and sleep wäyel.
     lep: ["ᰑᰦ", "fa"],  // French Wiktionary, Lepcha entry ᰑᰦ (verbe), via kaikki.org frwiktionary Lepcha extract "ᰑᰦ — Verbe — Nager. Prononciation \fɑ\" https://fr.wiktionary.org/wiki/ᰑᰦ; IPA: Wiktionary gives \fɑ\. The vowel sign ᰦ is written /a/ in this row (ᰑᰦᰳ fat, ᰣᰦᰕᰫ ʔamu), so this cell writes /fa/.
     kfa: ["ಮೀಂದ್", "miːndɨ"],  // Burrow & Emeneau, DED 3687, p.328 (DSAL) "3687 Ta. nīntu (nīnti-) to swim ... Koḍ. mi·nd- (mi·ndi-) to swim." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=328; IPA: DED's · marks vowel length, so mi·nd- is /miːnd-/ (ಮೀ). The stem is written with a final virama and /ɨ/, like the row's tinnɨ. [verifier: DSAL page checked: 'Koḍ. mi·nd- (mi·ndi-) to swim.' DED writes plain nd (dental), not ṇḍ, and the IPA /miːndɨ/ is dental. The draft's surface ಮೀಂಡ್ uses retrofl]
+    djr: ["waythun", "wajt̪un"],  // Yolŋu Matha Dictionary (CDU), entry 7606 "waythun — Meaning: swim; V-1-in; synonyms dhaŋdhaŋdhun, watjkaḻyun" https://yolngudictionary.cdu.edu.au/word_details.php?id=7606; IPA: row rule y→j, th→t̪ (cf. ŋiḏirrkthun /ŋiɖirkt̪un)
+    dsh: ["dhano", "ðano"],  // Daasanach Dictionary (SIL Ethiopia/Kenya, Webonary) "dháno V swim ogelea; dhám N swimming" https://www.webonary.org/daasanach/; IPA: row rule dh→ð (cf. odho /oðo); tone accents dropped as in row; dictionary citation form (imperative sg)
+    bm: ["nɔn", "nɔn"],  // Bamadaba / Dictionnaire bambara-français-anglais (Webonary 'bambara') "nɔn 1 vi nager swim schwimmen — A bɛ nɔn i ko jɛgɛ. He swims like a fish." https://www.webonary.org/bambara/; IPA: row orthography = IPA (cf. min /min)
+    pqm: ["tkahsomu", "tkahsomu"],  // Peskotomuhkati-Wolastoqey Language Portal "tkahsomu — s/he swims (as recreation; to cool off); 'Let's go swim in the brook.'" https://pmportal.org/dictionary/t/tkahsomu; IPA: row orthography = IPA; 3sg form like row drink lossomu
+    osa: ["nímą", "nímã"],  // Osage Dictionary (Webonary 'osage') "𐓁𐒻𐓀𐒰͘ / 𐓁𐒻́𐓀𐒰͘ intransitive verb swim" https://www.webonary.org/osage/; IPA: script transliteration (͘ nasal)
   }
 };

@@ -655,6 +655,12 @@ WORDS.rope = {
     lhu: "plain",
     ach: "plain",
     tsj: "plain",
+    pyu: "plain",
+    yur: "plain",
+    bm: "plain",
+    pqm: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   family2: {
     tl: "calis",
@@ -1282,5 +1288,11 @@ WORDS.rope = {
     lhu: ["câʼ", "tsâʔ"],  // Matisoff 72 LTSR via STEDT; Sun Hongkai 1991 ZMYY (Lahu Black) "câʔ | rope / string | Lahu (Black) | Matisoff 72 LTSR | 58; ᴀ³⁵khɛ³³tsᴀ⁵⁴ | rope | Sun H 91" https://stedt.berkeley.edu/; IPA: Matisoff romanization converted as row (c→ts)
     ach: ["tol", "toːl"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "tol [tóól] noun string, rope" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [tóól] (long vowel; tones not written in row)
     tsj: ["do", "do"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 422_rope: do" https://github.com/lexibank/suntb; IPA: Source IPA
+    pyu: ["trali", "ʈaɭi"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "trali | 南王卑南語 | 繩" https://e-dictionary.ilrdf.org.tw/; IPA: row rule tr→ʈ, l→ɭ (cf. tralun /ʈaɭun, lima /ɭima)
+    yur: ["pekcheech", "pektʃitʃ"],  // Yurok Language Project online dictionary (UC Berkeley) "pekcheech thread, string, rope" https://linguistics.berkeley.edu/~yurok/; IPA: row rules ch→tʃ, ee→i (cf. mech /metʃ, kopeen /kɔpin)
+    bm: ["juru", "dʒuru"],  // Bamadaba / Dictionnaire bambara-français-anglais (Webonary 'bambara') "juru 1 n corde, fil, lien, cordeau — rope, string, strap, line" https://www.webonary.org/bambara/; IPA: row rule j→dʒ (cf. joli /dʒoli)
+    pqm: ["ahpap", "ahpap"],  // Peskotomuhkati-Wolastoqey Language Portal "ahpap — rope, cord; 'The rope tangled up.'" https://pmportal.org/search?query=rope; IPA: row orthography = IPA
+    mus: ["eswvnakv", "iswənáːkə"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "eswvnakv is-waná:-ka noun rope" https://www.webonary.org/muscogee/; IPA: source phonemic; row v→ə
+    osa: ["wéðį", "wéðĩ"],  // Osage Dictionary (Webonary 'osage') "𐓏𐒷𐓍𐒻͘ / 𐓏𐒷́𐓍𐒻͘ noun rope, cord, lariat" https://www.webonary.org/osage/; IPA: script transliteration (𐓍 = ð, ͘ nasal)
   }
 };

@@ -626,6 +626,10 @@ WORDS.dig = {
     ach: "plain",
     gwc: "plain",
     dtp_kzj: "plain",
+    pyu: "plain",
+    szy: "plain",
+    bm: "plain",
+    chr: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1220,5 +1224,9 @@ WORDS.dig = {
     ach: ["pur", "pur"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "pur [pùr] verb (to) dig, cultivate" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation (tones not written in row)
     gwc: ["کھٞنوگ", "kʰanoːɡ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کھٞنوگ LH vt کھودنا to dig" https://cloud-api.webonary.org/v1/search/entry/gawri?text=dig; IPA: کھ = /kʰ/, ٞ = /a/, plain و = /oː/ (the dictionary does not write ُو here, unlike بٞچُوگ /batɕuːɡ/), گ = /ɡ/.
     dtp_kzj: ["mogukad", "moɡukad"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "ukad (to) dig ... mogukad (to) dig membuat lubang dalam tanah; mongukad (to) dig out" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=ukad; IPA: Actor-focus verb form like the row's monginum and mangakan; transparent orthography.
+    pyu: ["kemurekur", "kəmurəkur"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "南王卑南語 kemurekur (root kemurekur) = 挖；掘" https://e-dictionary.ilrdf.org.tw/; IPA: The row's rule e→ə (mekan /məkan/); actor-focus form like the row's mekan, tremekel
+    szy: ["mikutkut", "mikutkut"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "mikutkut = 挖地 (also kutkut 挖掘, kutkuten 去挖)" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography. The actor-focus mi- form matches the row's minanum 'drink'
+    bm: ["sen", "sẽ"],  // An ka taa dictionary (Donaldson) 'sěn 2 vt. dig; creuser'; Bamadaba 'sèn … creuser: à bɛ́ kɔ̀lɔn sèn' "sěn 2 vt. dig; creuser. Jula: sògi." https://dictionary.ankataa.com/search.php?input=dig&search=english; IPA: Bambara orthography: V+n = nasal vowel (the row's dun /dũ/); tones dropped as in the row [verifier: Word confirmed, but both sources spell it with e, not ɛ. Surface and IPA corrected to sen / sẽ (final n marks a nasal vowel, like the row's dun /dũ/).]
+    chr: ["ᎠᏍᎪᏍᎦ", "askoːska"],  // Cherokee-English Dictionary online (cherokeedictionary.net, from Feeling 1975) "ᎠᏍᎪᏍᎦ asgosga a¹sgo²³sga — he's digging it; ᎠᎹᏢᏗ ᎦᏍᎪᏍᎦ. I am digging a water well." https://www.cherokeedictionary.net/; IPA: Tone-marked transcription: two tone digits (²³) = long vowel; g written k as in the row's ᎠᏗᏔᏍᎦ /aːtiːtʰaska/; tones dropped as in the row; 3sg present like the row's eat
   }
 };

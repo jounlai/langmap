@@ -740,6 +740,11 @@ WORDS.liver = {
     gsw_als: "libro",
     crk: "plain",
     cr: "plain",
+    kdt: "plain",
+    aau: "plain",
+    dsh: "plain",
+    osa: "plain",
+    crx: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1454,5 +1459,10 @@ WORDS.liver = {
     gsw_als: ["Lëber", "lævər"],  // Martin & Lienhart, ElsWB I 542a, entry Lëber(e), via Trier Wörterbuchnetz API (lemid L00078) "Lëber(e) [Láwər Ruf. Su. Rapp. Bf.; Lawər Ensish. Geisp. K. Z.; Læwər Str. W. ...] ... Leber. Rda. e durstige L. ha be n gern trinken Str." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=L00078; IPA: Strasbourg form Læwər. The lemma spelling ë = æ matches the row's Hërz /hærts/; w is written v.
     crk: ["ᒥᐢᑯᐣ", "miskon"],  // itwêwina Plains Cree dictionary (ALTLab), citing Maskwacîs Dictionary 1998 (-skon 'the liver') and Wolvengrey Cree: Words "-skon N — The liver. MD; miskon — someone's [liver], WordNet (n) liver#1" https://itwewina.altlab.app/search?q=liver; IPA: SRO miskon read plainly; mi- unpossessed form like row mitahtahkwan (wing), mîkwan; syllabics like the row
     cr: ["ᒥᐢᑯᐣ", "miskon"],  // itwêwina Plains Cree dictionary (ALTLab), citing Maskwacîs Dictionary 1998 "-skon N — The liver. MD; miskon WordNet (n) liver#1" https://itwewina.altlab.app/search?q=liver; IPA: Same Plains Cree forms as this row's other cells (water ᓂᐱᕀ, etc.); SRO read plainly
+    kdt: ["lṳam", "luam"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 / Huf1971 / Sho2006 "liver lṳam Kui Pra1978:C:1194; liver lùam Kui Huf1971:C:3563-478-6" http://sealang.net/monkhmer/database/; IPA: breathy-register mark kept in the surface and dropped in the IPA, as the row does (mɜ̤t /mɜt/, mṳːy /muj/)
+    aau: ["wokuom", "wokuom"],  // SIL PNG Abau dictionary (Webonary, abau) "wokuom [n] liver" https://www.webonary.org/abau/; IPA: regular orthography
+    dsh: ["chira", "tʃira"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "chira [N] liver ; inner being; will of a person (Swahili gloss: ini)" https://www.webonary.org/daasanach/; IPA: row rule ch=tʃ
+    osa: ["hcéhpe", "htséhpe"],  // Osage dictionary (Webonary, osage) "𐓊𐒷𐓄𐒷 [noun] liver; pronunciations 𐓋𐒷𐓅𐒷́ / 𐓋𐒷́𐓅𐒷" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (EHTSA = hc, EHPA = hp); row c = ts (hpéece /hpéːtse/). The second listed accent is used; the source also gives hcehpé
+    crx: ["ʼuz̲ut", "ʔuzut"],  // Poser, Nak'albun Carrier Dictionary, entry 004841 "-z̲ut N liver ... Areal ind 'uz̲ut ... 'Uz̲ut 'i 'uk'enus̲ ... Liver helps the body to manufacture blood" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/004841.html; IPA: indefinite-possessor form as for the row's foot; z̲ = z
   }
 };

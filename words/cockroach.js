@@ -534,6 +534,7 @@ WORDS.cockroach = {
     ksb: "plain",
     lus: "plain",
     pau: "plain",
+    kdt: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1025,5 +1026,6 @@ WORDS.cockroach = {
     ksb: ["tele", "tele"],  // Steere, Collections for a Handbook of the Shambala Language (1867), vocabulary "Cockroach, tele, ma —" https://archive.org/details/collectionsfora00steegoog; IPA: regular orthography as in the row
     lus: ["chukchu", "tʃuktʃu"],  // English-Mizo Dictionary (1997); Lorrain & Savidge (1898) "cockroach (kokrautsh; n) chukchu. / 1898: Chuk-chu, (s.) a large species of cockroach." https://archive.org/details/dli.language.0175; IPA: ch = /tʃ/ in Mizo orthography (row chh = /tʃʰ/)
     pau: ["bechars", "bəˈʔaɾs"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "bechars — cockroach. n." https://tekinged.com/?lookup=cockroach&direction=ep; IPA: Follows the row's be-ch- pattern: bechos /bəˈʔos/ (thumb), beches /bəˈʔɛs/; ch = /ʔ/, r = /ɾ/.
+    kdt: ["asiːp", "ʔasiːp"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 and Sho2006 "cockroach (Ɂa)siːp Kui Pra1978:C:262; cockroach (ʔaː)siːp Kui Sho2006:C:1252a-9" http://sealang.net/monkhmer/database/; IPA: source phonemic form. The surface leaves out the initial glottal stop, as the row does (uh /ʔuh/, aɲ /ʔaɲ/)
   },
 };

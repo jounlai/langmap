@@ -801,6 +801,11 @@ WORDS.meat = {
     cab: "plain",
     ctu: "plain",
     tsz: "plain",
+    tao: "plain",
+    tiw: "plain",
+    wmt: "plain",
+    piu: "plain",
+    cjs: "at",
   },
   family2: {
     tl: "caro",
@@ -1582,5 +1587,10 @@ WORDS.meat = {
     cab: ["uwi", "uwi"],  // Garüdia: Garifuna Trilingual Dictionary (Garifuna–English–Spanish), 2012, archive.org garudia "meat, n. uwi (u-wi), n. carne, n." https://archive.org/details/garudia; IPA: row orthography = IPA for plain letters (watu /watu/)
     ctu: ["weʼel", "weʔel"],  // Aulie & Aulie, Diccionario ch'ol 3rd ed. "*we'el s carne, alimento ... we'elʌl s carne, alimento (asterisk = root cited without possessive prefix)" https://archive.org/details/choldiccionarioed3; IPA: row rule ʼ = ʔ
     tsz: ["kʼuiripita", "kʰʷiɾipita"],  // Lathrop, Vocabulario del idioma purépecha, 2nd electronic ed. (ILV 2007), archive.org purepechadiccionario "k'uiripita carne ... carne k'uiripita" https://archive.org/details/purepechadiccionario; IPA: row rules kʼ = kʰ (kʼéri /ˈkʰeɾi/), ui = w + i (uíchu /ˈwitʃu/), r = ɾ; same source as row's hair jauiri [verifier: Lathrop: 'k'uiripita carne' (OCR 'came') and 'carne k'uiripita'. The word is confirmed. The row writes k(ʼ)u + vowel as labialized: kʼuetsapiti /kʰʷetsapiti/, k]
+    tao: ["vinyay", "vinjaj"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "vinyay | 肉 ; oviniay (root viniay) | 肉 (audio 朗島/野銀/漁人)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y=j; o- in oviniay is the nominative marker, not part of the word
+    tiw: ["purnikapa", "puɾnikapa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL, Lexique Pro 2013) "purnikapa Variant: purninkapa. masculine noun. meat, flesh, (including flesh of nuts); body, wood (of tree)" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention rn=ɾn (purnayi /puɾnaji/)
+    wmt: ["ngilyki", "ˈŋiʎki"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "ngilyki Variant: nganti. nom. flesh; skin group. Kunyarru jangarnani ngilyki purlumanu. The dog was chewing some bullock meat." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: row convention ng=ŋ, ly=ʎ, initial stress
+    piu: ["kuka", "kuka"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "kuka n. meat. All edible types; small or large meat animals and reptiles ..." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: orthography = IPA
+    cjs: ["эт", "et"],  // Russian Wiktionary, мясо, translations (Shor) IPA: regular Cyrillic reading as in row (от /ot/)
   }
 };

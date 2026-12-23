@@ -769,6 +769,10 @@ WORDS.cloud = {
     urh: "plain",
     gwc: "plain",
     dtp_kzj: "plain",
+    kdt: "plain",
+    aau: "plain",
+    osa: "plain",
+    crx: "plain",
   },
   family2: {
     ar: "ghaym",
@@ -1520,5 +1524,9 @@ WORDS.cloud = {
     urh: ["ikoro", "ikoɾo"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005) "ikoro 1 (idadeghe) n. cloud" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography; r = /ɾ/ as in the row
     gwc: ["بُروݭ", "buroːʂ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "بُروݭ n بادل cloud (also آگہ 'cloud', and ماگشوُر 'cloud, fog')" https://cloud-api.webonary.org/v1/search/entry/gawri?text=cloud; IPA: ُ = /u/, plain و = /oː/, ݭ = /ʂ/ (کِݭٞن /kiʂan/).
     dtp_kzj: ["gavun", "ɡavun"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "gavun mist, fog, (white) cloud awan, kabus" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=gavun; IPA: Same form as the row's fog cell gavun /ɡavun/. Homonym of fog; the source glosses both.
+    kdt: ["lmʌ̤l", "lmʌl"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 / Sho2006 / Huf1971 "cloud lmʌ̤l Kui Pra1978:C:1174; cloud lmə̀l Kui Sho2006:C:1811-6; cloud ləmə̀l Kui Huf1971" http://sealang.net/monkhmer/database/; IPA: breathy mark dropped in the IPA, as the row does
+    aau: ["waw", "waw"],  // SIL PNG Abau dictionary (Webonary, abau) "waw [n] cloud, sky | ex: Napuar homkwe waw mon lwak. = The stars are in the sky." https://www.webonary.org/abau/; IPA: regular orthography
+    osa: ["mą́xpu", "mã́xpu"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓐𐓄𐓎 cloud; cloudy" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (KHA = x)
+    crx: ["kwʼus̲", "kʷʼus"],  // Poser, Nak'albun Carrier Dictionary, entry 002134 "kw'us̲ N cloud ... Bunda' kw'us̲ hoonli da'. There were clouds this morning. / yat N cloud (IPA [jat])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/002134.html; IPA: dictionary IPA [kʷʼʌs̪], [jat], with the row's u and s̲ = s (dus̲tlʼus, t̲s̲e /tse/) [verifier: kw'us̲ 'cloud' is confirmed (IPA [kʷʼʌs̪]). Entry 014215 says yat is 'used only in expressions about it being cloudy, not to refer to individual clouds', so it ]
   }
 };

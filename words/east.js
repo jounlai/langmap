@@ -871,6 +871,8 @@ WORDS.east = {
     sux: "other",
     bho: "front",
     ar_gulf: "rising",
+    ik: "plain",
+    dsh: "plain",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1682,5 +1684,7 @@ WORDS.east = {
     sux: ["𒆳", "kur"],  // en.Wiktionary 𒆳 (Sumerian) "𒆳 (kur): mountain; (foreign) land, country; east, easterner, east wind; netherworld" https://en.wiktionary.org/wiki/𒆳; IPA: Sumerological reading kur, row convention
     bho: ["पुरुब", "puɾub"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh "पुरुब पु० पूर्व दिशा। (OCR reads 'पुरुष'; entry sits between पुरुखा and 'पुरुब जनम पु० पहले का जन्म')" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Devanagari reading; row ɾ for र. Verifier should confirm the headword on the page image (OCR shows ष for ब)
     ar_gulf: ["شرق", "ʃarɡ"],  // Feghali, Gulf Arabic (Dunwoody 2008) "MSA / Gulf Dialects: šarq šarg east" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription šarg; q→ɡ as in row (قلب /ɡalb/)
+    ik: ["kivaliġiq", "kivaliʁiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "kivaliġiq n. east side; eastward. ... east side; eastward n. kivaliġiq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row rule ġ→ʁ
+    dsh: ["baryo", "barjo"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "baryo 1 DIRL Eastern ... 2 N East mashariki ... spl. var. baryu" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=east; IPA: row rule y→j
   },
 };

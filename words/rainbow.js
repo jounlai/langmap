@@ -972,6 +972,7 @@ WORDS.rainbow = {
     nha: "plain",
     ers: "plain",
     dtp_kzj: "plain",
+    pot: "plain",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1896,5 +1897,6 @@ WORDS.rainbow = {
     nha: ["minara", "minaɹa"],  // Lexibank bowernpny (Bowern 2012 Pama-Nyungan / Chirila database), doculect Nhanta, citing Bowern2012 "Nhanta-234_rainbow-1 | rainbow | <min-a-ra> | segments m i n + a + ɹ a" https://github.com/lexibank/bowernpny; IPA: The IPA is the dataset's segments (m i n a ɹ a). The source marks morpheme breaks with hyphens and angle brackets; these are left out of the surface form. The row also writes r for an approximant (nhuntira /n̪untiɹa).
     ers: ["mɛkʰuaʴ", "mɛ˥˥kʰuaʴ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "16_rainbow 虹: mɛ⁵⁵khuaʴ⁵⁵"; IPA: source transcription
     dtp_kzj: ["bohuntung", "bohuntuŋ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "bohuntung rainbow pelangi" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=rainbow; IPA: Transparent orthography (ng = /ŋ/).
+    pot: ["ngwabjegen", "ŋɡwabdʒəɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "ngwabjegen | rainbow | Noun (also listed: mdemozé ngwagen | rainbow; jigwé myéw | rainbow)" https://www.potawatomidictionary.com/; IPA: Regular row orthography (initial ng→ŋɡ as in ŋɡijə 'mother', j→dʒ, e→ə)
   },
 };

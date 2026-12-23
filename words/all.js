@@ -596,6 +596,9 @@ WORDS.all = {
     dag: "plain",
     pau: "plain",
     gwc: "plain",
+    pyu: "plain",
+    szy: "plain",
+    pqm: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1152,5 +1155,8 @@ WORDS.all = {
     dag: ["zaa", "zaː"],  // Dagbani–English Dictionary (Blench ed., circulation draft, with Naden et al.): 'zaa a. 1. all; zaa kahikahi completely' "zaa 1 ... qnt all" https://www.webonary.org/dagbani/; IPA: row orthography rule (doubled vowel = long, as saa /saː/) [verifier: Confirmed. The row rule writes a doubled vowel as long (sabilifaa /sabilifaː/). Source changed to the copy that was reopened.]
     pau: ["rokui", "ɾokui"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "rokui — all of them. pro. (also rokir — all of it)" https://tekinged.com/?lookup=all&direction=ep; IPA: Row: r = /ɾ/ (rasech /ɾaˈsəʔ/, rois /ɾois/).
     gwc: ["ہاٞرہ", "haːrɑ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "ہاٞرہ HL det تمام all" https://cloud-api.webonary.org/v1/search/entry/gawri?text=all; IPA: اٞ = /aː/; final ہ = /ɑ/ (جُمہ /dʑumɑ/, شمہ /ɕɑmɑ/).
+    pyu: ["peniya", "pənija"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 卑南語 (南王卑南語) "南王卑南語 peniya (root piya) = 全部；大家" https://e-dictionary.ilrdf.org.tw/; IPA: The row's rules: e→ə, y→j (enay /ənaj/)
+    szy: ["amin", "amin"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw), 撒奇萊雅語 "amin (root amin) = 全部; also mahamin 全部的, mamin 都是" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography, every letter matches its IPA symbol
+    pqm: ["psi", "psi"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary (Francis & Leavitt) "psi, psiw, psi-te ⇒ all, every; completely, entirely" https://pmportal.org/search?query=psi; IPA: Regular orthography, every letter matches its IPA symbol, as the row writes woli /woli/
   }
 };

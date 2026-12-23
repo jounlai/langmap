@@ -452,6 +452,8 @@ WORDS.newspaper = {
     arq: "palm",
     hil: "report",
     inh: "coin",
+    pot: "plain",
+    yur: "plain",
   },
   family2: {
     ar: "leaf",
@@ -867,6 +869,8 @@ WORDS.newspaper = {
         arq: "shift",
         hil: "own",
         inh: "loan",
+        pot: "plain",
+        yur: "plain",
       },
       family2: {
         gu: "loan",
@@ -1270,6 +1274,8 @@ WORDS.newspaper = {
         arq: "jarida",
         hil: "plain",
         inh: "gazeta",
+        pot: "plain",
+        yur: "plain",
       },
       family2: {
         ar: "plain",
@@ -1687,5 +1693,7 @@ WORDS.newspaper = {
     arq: ["جريدة", "ʒəriːda"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Journal, جريدة jerida, — جرنال journal, — قازيطة gazit'a" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration jerida; ج = /ʒ/
     hil: ["pamantalaan", "pamantaˈlaʔan"],  // Kaufmann, Visayan-English Dictionary 1934 "pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent on the first listed form [verifier: Kaufmann: 'pamantaláan, pamantalaán, Newspaper, periodical, magazine, gazette.' The word is confirmed, but the row puts a glottal stop between two like vowels (]
     inh: ["газет", "ɡazet"],  // Russian Wiktionary (kaikki.org ru-edition extract), Ingush entry газет "газет (сущ.), ингушский — газета" IPA: regular Cyrillic reading, as in the row (е = /e/ in седкъа /sedqʼa/)
+    pot: ["mzen'egen", "mzənʔəɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "mzen'egen | newspaper | None (also: pamajmo mzenegen | newspaper | Noun)" https://www.potawatomidictionary.com/; IPA: Identical to the row's book cell mzen'egen /mzənʔəɡən/. One word covers book and newspaper.
+    yur: ["ʼahtemar", "ʔahtemaɹ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'newspaper' "'ahtemar write, draw, make basket designs, marking on baskets, paper, writing, drawing, book, newspaper" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Identical to the row's book cell ʼahtemar /ʔahtemaɹ/. One word covers writing, book and newspaper.
   }
 };

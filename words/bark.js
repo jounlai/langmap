@@ -556,6 +556,9 @@ WORDS.bark = {
     ctu: "plain",
     toj: "plain",
     huv: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1071,5 +1074,8 @@ WORDS.bark = {
     ctu: ["i pat teʼ", "i pat teʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), archive.org choldiccionarioed3 "• i pat te' cáscara, corteza; Español–Ch'ol: corteza / i pat te'" https://archive.org/details/choldiccionarioed3; IPA: row orthography read regularly (ʼ=ʔ)
     toj: ["pat", "pat"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "corteza, pat. — Corteza del árbol, pat te'" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row orthography read regularly
     huv: ["mipang xiül", "mipaŋ ʃiɨl"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "corteza f mipang xiül, opang (Español–huave); opang s mi-A la cáscara, la corteza" https://archive.org/details/huavesanmateodiccionario; IPA: xiül = the row's tree /ʃiɨl/; ng=ŋ
+    aau: ["ohi", "ohi"],  // Abau Dictionary (SIL PNG, Webonary) "ohi 2 n skin, bark; now-owhi bark of tree; 'Hakwe now-ohi se loksanop keyn. I remove the bark of the tree'" https://www.webonary.org/abau/; IPA: row orthography = IPA; same word as row skin=ohi (source lists skin, bark as one sense)
+    mus: ["eto-hvrpe", "ito hə́ɬpi"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "eto-hvrpe (i)to-háɬpi noun tree bark" https://www.webonary.org/muscogee/; IPA: source phonemic; row v→ə, hyphen→space (cf. ekvn-nekeyet /ikan nikijit)
+    osa: ["ną́ha", "nã́ha"],  // Osage Dictionary (Webonary 'osage') "𐓁𐒰͘𐒹𐒰 / 𐓁𐒰́͘𐒹𐒰 noun bark of a tree, outer bark of a tree" https://www.webonary.org/osage/; IPA: script transliteration (͘ nasal)
   }
 };

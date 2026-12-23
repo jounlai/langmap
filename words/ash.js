@@ -729,6 +729,8 @@ WORDS.ash = {
     toj: "plain",
     huv: "plain",
     kgp: "plain",
+    tiw: "plain",
+    wmt: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1433,5 +1435,7 @@ WORDS.ash = {
     toj: ["taʼan", "taʔan"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "ceniza, ta'an. — Sacó la ceniza, slub'u ja ta'ani" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (’=ʼ=ʔ)
     huv: ["ngwiat", "ŋʷiat"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "ngwiat s la ceniza: Iwün a ngwiat ticamüy. Saca la ceniza del fogón (p. 146)" https://archive.org/details/huavesanmateodiccionario; IPA: read from the page image; like the row's ngwiats /ŋʷiats/ 'night'
     kgp: ["mrẽj", "mɾẽj"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "mrẽj sub. cinza. Mrẽj ki ẽg tóg … Assamos o pão de milho na cinza; Mrẽj nũkãn ẽg tĩ … Tiramos a cinza (quente) (p. 68)" https://archive.org/details/kaingangdicionario; IPA: Wiesemann orthography as the row uses it (r=ɾ, tilde = nasal); tilde read from the page image
+    tiw: ["pumutinga", "pumutiŋa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "pumutinga Variant: pumwutinga; pumutunga. feminine noun. ashes. Syn: yarikatinga" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention ng=ŋ
+    wmt: ["jurnpul", "ˈɟuɳpul"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "jurnpul Variant: kawurn. nom. ashes. Category: fire, cooking." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: row convention j=ɟ, rn=ɳ
   }
 };

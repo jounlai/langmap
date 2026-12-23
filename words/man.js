@@ -771,6 +771,12 @@ WORDS.man = {
     dru: "plain",
     tvl: "plain",
     wls: "plain",
+    pyu: "plain",
+    szy: "plain",
+    enf: "plain",
+    ale: "plain",
+    ckt: "plain",
+    yux: "plain",
   },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
@@ -1517,5 +1523,11 @@ WORDS.man = {
     dru: ["sawvalay", "sawvalai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 魯凱語 霧台魯凱語 "sawvalay 男生；男性; pasawvaladhane 有男性個性" https://e-dictionary.ilrdf.org.tw/; IPA: row's Rukai convention final -ay = /ai/ (cf. ababay /ababai/, apoy /aˈpoi/)
     tvl: ["tagata", "taŋata"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "man — tagata" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: Tuvaluan g = /ŋ/ as in row (avaga /avaŋa/)
     wls: ["tagata", "taŋata"],  // fr.wiktionary 'tagata' (wallisien), citing the Wallisian Swadesh list "tagata (nom, wls) — Homme. Du proto-polynésien *taŋata." https://fr.wiktionary.org/wiki/tagata; IPA: Wallisian g = /ŋ/ (regular orthography)
+    pyu: ["mainayan", "mainajan"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 (南王卑南語) "mainayan | root mainay | 男性 (the only hit for 男人); walrak na mainayan 男孩" https://e-dictionary.ilrdf.org.tw/; IPA: Row orthography y=j; pairs with the row's woman babayan /babajan/
+    szy: ["tatama", "tatama"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "tatama | root tatama | 男性" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography; pairs with the row's woman tatayna
+    enf: ["kasa", "kasa"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 193_man "enf 193_man: каса [k a s a]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised as in the row
+    ale: ["tayaĝux̂", "tɛjɑʁoχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 193_man "ale 193_man: tayaǵu-x́ [t ɛ j ɑ ʁ o χ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; written in the row's orthography
+    ckt: ["ӄԓявыԓ", "qɬaβəɬ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Chukchi 193_man "ckt 193_man: к’лявыл [q ɬ a β ə ɬ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA. к’ → ӄ and л → ԓ as in the row (back к’эптин → ӄэптин)
+    yux: ["шоромо", "ʃoromə"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 193_man "yux 193_man: šoromə [ʃ o r o m ə]" https://github.com/lexibank/northeuralex; IPA: Same word and spelling as the row's person шоромо /ʃoromə/. The definition counts a man/person word
   }
 };

@@ -716,6 +716,8 @@ WORDS.soap = {
     djr: "sabun",
     osx: "wash",
     tvl: "sapo",
+    tiw: "plain",
+    sma: "sapo",
   },
   family2: {
     zh_jn: "other",
@@ -1441,5 +1443,7 @@ WORDS.soap = {
     djr: ["djäbu", "ɟaːbu"],  // Yolŋu Matha Dictionary (Charles Darwin University), Word search "djäbu soap (Etymology: Mkr, Bug saäbuŋ, Mal sabun)" https://yolngudictionary.cdu.edu.au/Word_search.php; IPA: Yolŋu practical orthography read by the row's regular rule (dh=d̪, th=t̪, dj=ɟ, rr=r, ä=aː, '=ʔ)
     osx: ["lothar", "ˈlɔθar"],  // en.wiktionary lothar (Old Saxon) "lothar, noun (neuter): nitre used as soap, soap; foam, lather. From Proto-West Germanic *lauþr, from Proto-Germanic *lauþrą ('that which is used for washing, lye soap'). /ˈlɔ.θar/" https://en.wiktionary.org/wiki/lothar; IPA: Wiktionary /ˈlɔ.θar/ written in the row's style (short o as o, th = θ as in ertha /ˈerθa/) [verifier: Wiktionary confirms '# nitre used as soap, soap' with IPA /ˈlɔ.θar/. The source's ɔ should be kept, as the row keeps ɔ in hōrian /ˈhɔːrjan/, so the IPA becomes ]
     tvl: ["sopu", "sopu"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "soap — sopu" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
+    tiw: ["jikiringini", "dʒikiɾiŋini"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "jikiringini masculine noun. 1 • soap tree. Alphitonia excelsa. When people rub the leaves together in water it produces a lather like soap ... 2 • soap. See: jikira; jikiringa. Category: Introduced items." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (j→dʒ, r→ɾ, ng→ŋ). Related to jikira 'froth' and jikiringa 'foam'.
+    sma: ["såapa", "ˈsoɒpa"],  // Norwegian–Southern Sámi dictionary (Giellatekno), giellalt dict-nob-sma, N_nobsma.xml "<l pos="N">såpe</l> → <t>såapa</t> / <t>såapoe</t> (also tjoele, tjåale)" https://github.com/giellalt/dict-nob-sma/blob/main/src/N_nobsma.xml; IPA: Row convention: åa = /oɒ/ (måaroe /ˈmoɒruʌ/, jåarta /ˈjoɒrta/)
   },
 };

@@ -414,6 +414,13 @@ WORDS.fart = {
     twm: "plain",
     tsu: "plain",
     toj: "plain",
+    ckv: "plain",
+    pyu: "plain",
+    vot: "plain",
+    ik: "plain",
+    mus: "plain",
+    osa: "plain",
+    bm: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -776,5 +783,12 @@ WORDS.fart = {
     twm: ["phɛʔ53", "pʰɛʔ˥˧"],  // lexibank suntb (Sun Hongkai et al. 1991, Zangmianyu yuyin he cihui) CLDF forms.csv, Tshona (Mama) = the row's list "MamaTshona 284_fart 屁 phɛʔ⁵³" https://github.com/lexibank/suntb; IPA: row water tshi53 = Sun tshi⁵³; tone 53 ˥˧, ph→pʰ as row
     tsu: ["beʉbcʉ", "beɨbtsɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "beʉbcʉ | root beʉbcʉ | 屁" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography as the row reads it (ʉ = ɨ, c = ts, as acʉhʉ /atsɨhɨ/, bʉyo /bɨjo/)
     toj: ["tsis", "tsis"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "pedo. 1 - tsis, tsisal. — Los pedos le dan vergüenza, wa xk'ixwi yuj ja stsisi" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row orthography read regularly
+    ckv: ["ʼttut", "ʔttut"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 噶瑪蘭語 "ʼttut | 屁 (older spelling ʼtut | 屁 （舊的寫法）)" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ʼ→ʔ (cf. row zuʼ /zuʔ/), doubled consonant kept as written (cf. sessen /səssən/)
+    pyu: ["bawang", "bawaŋ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "bawang | 屁 (verb bawangay / benawang | 放屁)" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule ng→ŋ
+    vot: ["peeru", "ˈpeːru"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "peeru Lu J-Tsv. pieru P , g peeruu Lu J peer , peeretus | vn пердотня" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=peer&F=V&C06=et; IPA: row rule: initial stress, doubled vowel = long (cf. row koori /ˈkoːri/)
+    ik: ["niliq", "niliq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "niliq n. flatus (gas generated in or expelled from the digestive tract). ... flatus n. niliq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography read as written (cf. row imiq /imiq/)
+    mus: ["hokcetv", "hoktʃitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "hokcetv hokc-itá 1 verb to pass wind, fart 2 noun flatulence" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=fart; IPA: row rules c→tʃ, e→i, final v→ə; the source lists the noun sense 'flatulence'
+    osa: ["xpi", "xpi"],  // Osage dictionary (Webonary, slug 'osage') "𐓐𐓄𐒻 𐓐𐓄𐒻 1 flatulence, fart noun 2 expel gas from the body intransitive verb" https://cloud-api.webonary.org/v1/search/entry/osage?text=fart; IPA: script KHA PA I = xpi; source prints no accent (cf. unstressed row ho /ho/)
+    bm: ["boci", "botʃi"],  // Bambara dictionary (Webonary, slug 'bambara') "boci n Frn pet Eng fart Ger Furz Synonyme bofiɲɛ bo-ci" https://cloud-api.webonary.org/v1/search/entry/bambara?text=fart; IPA: regular orthography, c→tʃ (cf. row jakuma /dʒakuma/ for j)
   },
 };

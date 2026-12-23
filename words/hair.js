@@ -767,6 +767,9 @@ WORDS.hair = {
     sm: "plain",
     pis: "hera",
     toj: "plain",
+    tiw: "plain",
+    pot: "plain",
+    cak: "plain",
   },
   family2: {
     fi: "hibus",
@@ -1518,5 +1521,8 @@ WORDS.hair = {
     sm: ["lauulu", "lauulu"],  // G. Pratt, A Grammar and Dictionary of the Samoan Language (1893 ed.) ""Lauulu, s. the hair of the head."" https://archive.org/details/agrammaranddict00pratgoog; IPA: row orthography phonemic, toneless, letters = IPA (as ulu /ulu/)
     pis: ["hea", "hea"],  // Jourdan & Maebiru, Pijin: A trilingual cultural dictionary (2002) ""hea n. hair; cheveux. Hea blong hem blak." (gras 'hair' marked archaic, older speakers)" https://archive.org/details/pijindictionary; IPA: letters = IPA, as row bea /bea/
     toj: ["tsoʼots", "tsoʔots"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "pelo. 1 - tso'ots. - Pelo axilar, stso'otsil jtumistik. - Tengo pelo crespo. tsunkul jtso'otsil." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule ts = ts, ʼ = ʔ (note: the same source gives 'olom for 'cabello', which is the row's head word; tsoʼots covers head and body hair)
+    tiw: ["kayimwaga", "kajimʷaɡa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "kayimwaga Variant: ... Modern_Tiwi: kayimoga. noun, hair (of head), foliage, leaves. Syn: murrula." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (y→j; Cw→Cʷ as in tokʷampini, pʷadʒa)
+    pot: ["winses", "winsəs"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "winses | hair (single strand) | Noun In. (cf. nékdosha winsesen | horse hair)" https://www.potawatomidictionary.com/; IPA: Regular row orthography (e→ə). The gloss is a single hair strand; no other plain hair noun is listed.
+    cak: ["wiʼaj", "wiʔax"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011) "cabello rismal wi'aj, wi'aj | rismal wi'aj, wi'aj cabello" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (ʼ→ʔ, j→x)
   }
 };

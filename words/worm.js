@@ -634,6 +634,7 @@ WORDS.worm = {
     jiu: "plain",
     cng: "plain",
     tsj: "plain",
+    fkv: "mato",
   },
   family2: {
     pt_br: "wrmis",
@@ -1238,5 +1239,6 @@ WORDS.worm = {
     jiu: ["pu33tɯ33", "pu˧˧tɯ˧˧"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 166_earthworm: pu³³tɯ³³" https://github.com/lexibank/suntb; IPA: Source IPA; tone numbers to letters as in row (mi33 /mi˧˧)
     cng: ["qhsɑ bu lu", "qʰsɑ bu lu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Mawo Qiang = Northern Qiang) "MawoQiang 166_earthworm: qhsɑ bu lu (insect-worm 169: bu lu)" https://github.com/lexibank/suntb; IPA: Source IPA; row surfaces equal Sun's Mawo forms (water tsə, eat dzə, grass dʐu), h→ʰ in IPA as in row khuə→kʰuə
     tsj: ["jiŋbu", "jiŋbu"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo/Medog Tsangla) "MotuoTsangla 166_earthworm: jiŋbu (insect-worm 169: bu)" https://github.com/lexibank/suntb; IPA: Source IPA; row already matches Sun's Motuo forms (sky ŋam, water ri, fire mi) and has IPA-form surfaces (pʰabaŋ, roŋɕambu)
+    fkv: ["mato", "ˈmɑto"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "mark — f.eks. metemark: mato" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: a=ɑ, initial stress (kaikki /ˈkɑikːi/)
   }
 };

@@ -621,6 +621,11 @@ WORDS.grease = {
     lhu: "plain",
     toj: "plain",
     rar: "plain",
+    ik: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
+    cak: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1216,5 +1221,10 @@ WORDS.grease = {
     lhu: ["ɔ̀-chu", "ɔ̀tsʰu"],  // Matisoff 78 MLBM #31 and Matisoff 74 TJLB #83 via STEDT; Sun 1991 "ɔ̀-cʰu (n.) | fat | Lahu (Black) | Matisoff 78 MLBM; chu | fat | Matisoff 74 TJLB; tshu³³ | fat (meat) | Sun H 91" https://stedt.berkeley.edu/; IPA: row converts ch→tsʰ
     toj: ["yetsel", "jetsel"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. (2010), archive.org "grasa, yetsel. ... manteca, yetsel, manteka. grasiento,-a. 'ay yetsel." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules y = j (yajkʼachil /jahkʼatʃil/)
     rar: ["ʻinu", "ʔinu"],  // Buse & Taringa, Cook Islands Maori Dictionary with English Finderlist (Pacific Linguistics C-123, 1995/1996), archive.org "'inu, n. Oil, dripping, fat. ... You cut the fish up while I melt the dripping ... 'Inu puaka [pork fat]" https://archive.org/details/20240614_20240614_1606; IPA: row rule ʻ = ʔ (aʻi /aʔi/)
+    ik: ["uqsruġutaat", "uqʂuʁutaːt"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "uqsruġutaat n. 1) grease. 2) engine oil. ... grease n. uqsruġutaat (1)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row rules sr→ʂ (saviksraq /savikʂaq/), ġ→ʁ, aa→aː
+    aau: ["won", "won"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "won 1 n grease, fat, taste" https://cloud-api.webonary.org/v1/search/entry/abau?text=grease; IPA: regular orthography (cf. row kamon /kamon/); homonym of won 2 'lie down' already in the row
+    mus: ["neha", "niha"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "neha nihá: noun fat, grease, lard, oil, gasoline" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=grease; IPA: stated form nihá:; row rule e→i (row leaves final length/stress unmarked, cf. ehe /ihi/)
+    osa: ["wéli", "wéli"],  // Osage dictionary (Webonary, slug 'osage') "𐓏𐒷𐒿𐒻 𐓏𐒷́𐒿𐒻 noun 1 oil 2 lard 3 grease 4 grease or similar substance (such as shoe polish) 5 gasoline" https://cloud-api.webonary.org/v1/search/entry/osage?text=grease; IPA: script WA E(acute) LA I = wéli, read as written
+    cak: ["qʼanal", "qʼanal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'grasa k'anal (adj:s) grease' "q'anal grasa ; saqq'anal manteca grasa" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: ALMG orthography read as written (cf. row qʼeq /qʼeq/)
   }
 };

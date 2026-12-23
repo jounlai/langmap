@@ -637,6 +637,10 @@ WORDS.seed = {
     esu: "plain",
     toj: "plain",
     rar: "plain",
+    dsh: "plain",
+    pqm: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   family2: {
     fr_class: "sehmn",
@@ -1241,5 +1245,9 @@ WORDS.seed = {
     esu: ["iiqupak", "iːqupak"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "iiqupak seed; by extension single fish egg; single bead; any other seed-like thing" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rule ii = iː, q = q
     toj: ["ʼinat", "ʔinat"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "semilla. 1 - 'inat, 'intilal, b'ak'. - No hay semilla, mey 'inat." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row writes initial glottal stop ʼ = ʔ (ʼolom /ʔolom/)
     rar: ["ʻua", "ʔua"],  // Buse & Taringa, Cook Islands Maori Dictionary 1995 (s.v. nga'a) "Germinate, sprout (of seeds). Kua nga'a taku 'ua kapati. My cabbage seeds have germinated; 'E 'ua tōmati nga'a meitaki ta kōtou. Your tomato seeds have sprouted nicely" https://archive.org/details/20240614_20240614_1606; IPA: row rule ʻ = ʔ; same form as row's fruit/egg ʻua (homonym lock)
+    dsh: ["herte", "herte"],  // Daasanach Dictionary (Webonary) "herte N seed mbegu F SG; heerte N calabash seed; seed generic" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
+    pqm: ["skonimin", "skonimin"],  // Peskotomuhkati-Wolastoqey Language Portal "skonimin — seed, grain; (corn) kernel; 'I will have to buy seeds so I can plant a garden.'" https://pmportal.org/dictionary/s/skonimin; IPA: row orthography = IPA
+    mus: ["nērkv", "níːɬkə"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "nērkv ní:ɬka noun seed" https://www.webonary.org/muscogee/; IPA: source phonemic ní:ɬka; row v→ə
+    osa: ["súu", "súː"],  // Osage Dictionary (Webonary 'osage') "𐓆𐓎 / 𐓆𐓎̋ noun seed, pit, kernel" https://www.webonary.org/osage/; IPA: script ̋ = long accented vowel (cf. 𐓅𐒷̋𐓊𐒷 = row fire hpéece)
   }
 };

@@ -737,6 +737,9 @@ WORDS.grass = {
     trv: "plain",
     dtp_kzj: "plain",
     jiu: "plain",
+    vot: "plain",
+    aau: "plain",
+    kos: "plain",
   },
   family2: {
     pt: "plain",
@@ -1444,5 +1447,8 @@ WORDS.grass = {
     trv: ["spriq", "spɾiq"],  // 原住民族語言線上詞典 (ILRDF), 太魯閣語 (Truku) "spriq = 草" https://e-dictionary.ilrdf.org.tw; IPA: Row rule r→ɾ
     dtp_kzj: ["sakot", "sakot"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "sakot grass, weeds rumput; sakot-sakot all sorts of grass; 'Ihikon no o sakot diho'. Please cut the grass.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
     jiu: ["a33nɛ44", "a˧˧nɛ˦˦"],  // Sun Hongkai et al. 1991, via lexibank suntb (Jinuo) "Jinuo 218_grass: a³³nɛ⁴⁴" https://github.com/lexibank/suntb; IPA: Source IPA with tone letters
+    vot: ["roho", "ˈroho"],  // Vadja keele sõnaraamat (EKI, Votic dictionary) "roho ... 1. rohi (taimestik) | трава (растительность) — roho lüüvvää, a ruiss niitetää" https://eki.ee/dict/vadja/index.cgi?Q=rohi; IPA: regular Votic orthography as in row (ˈ initial stress; tuhka /ˈtuhka/)
+    aau: ["pan", "pan"],  // Abau dictionary (Lock / SIL PNG), Webonary "pan — grass" https://www.webonary.org/abau/; IPA: Abau orthography phonemic as in row
+    kos: ["mah", "mæ"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "mah1 N. grass. Mah soko kapack pa nga fuhsack." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ah [æ] (lah 'branch'); row ahtro /ætro/
   }
 };

@@ -1037,6 +1037,8 @@ WORDS.wife = {
     pkar: "own",
     dru: "own",
     pwn: "spouse",
+    enf: "own",
+    ale: "woman",
   },
   family2: {
     ht: "own",
@@ -2039,5 +2041,7 @@ WORDS.wife = {
     pkar: ["*c₁ol-", "tsol"],  // English Wiktionary Reconstruction:Proto-Kartvelian/c₁olʿ- (alt. *c₁ol-), citing Klimov 1998, Fähnrich & Sarǯvelaʒe 2000, Fähnrich 2007 "*c₁olʿ- noun: wife. Descendants: Georgian ცოლი (coli), Old Georgian; Laz ჩილი (çili), Mingrelian ჩილი (čili) … References: Fähnrich & Sarǯvelaʒe 2000; Fähnrich 2007; Klimov 1998" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/c₁olʿ-; IPA: Row uses the variant without ʿ (daughter *asul-, not *asulʿ-); c₁ → ts and hyphen dropped as in the row's *ʒec₁xl- /dzetsxl, *ḳac₁- /kʼats
     dru: ["labaibay", "labaibai"],  // 原住民族語言線上詞典 (ILRDF), 霧台魯凱語 "labaibay [霧台魯凱語] = 妻子" https://e-dictionary.ilrdf.org.tw; IPA: Row rule: final ay written ai (acilay→aˈtsilai)
     pwn: ["madju", "maɟu"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "madju [北排灣語] = 先生；太太 (one word for either spouse)" https://e-dictionary.ilrdf.org.tw; IPA: Row rule dj→ɟ
+    enf: ["mensi", "mʲɛnsi"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 211_wife "enf 211_wife: менси [mʲ ɛ n s i]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised as in the row (husband буси → busi)
+    ale: ["ayagax̂", "ajaɣaχ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Aleut 211_wife; row woman cell (Bergsland: ayaga-x̂ woman, wife) "ale 211_wife: ayaga-x́ [a j a g ɑ χ]" https://github.com/lexibank/northeuralex; IPA: Same word as the row's woman ayagax̂ /ajaɣaχ/; that cell's IPA is reused
   },
 };

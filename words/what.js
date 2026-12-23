@@ -740,6 +740,12 @@ WORDS.what = {
     esu: "plain",
     toj: "plain",
     ctu: "plain",
+    ckv: "plain",
+    djr: "plain",
+    yur: "plain",
+    pqm: "plain",
+    mus: "plain",
+    osa: "plain",
   },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
@@ -1445,5 +1451,11 @@ WORDS.what = {
     esu: ["ca", "tʃa"],  // Jacobson, Yup'ik Eskimo Dictionary, 2nd ed. (ANLC 2012), archive.org yupikeskimodictionaryvol1 "ca in interrogative contexts: what?, in non-interrogative contexts: something ... 'what is approaching?'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rule c = tʃ (ciku /tʃiku/)
     toj: ["jas", "has"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "¿qué?, jas, jask'a junk'a, jasjunk'a ... - ¿Qué color? jas yelaw." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule j = h (jaʼ /haʔ/)
     ctu: ["chuki", "tʃuki"],  // Aulie & Aulie, Diccionario ch'ol 3rd ed. "chuqui part 1. lo que ... 2. ¿qué? ¿Chuqui tsa' mele sajmʌl? ¿Qué hiciste hoy?" https://archive.org/details/choldiccionarioed3; IPA: old qu respelled k as in row's majki (who); ch = tʃ
+    ckv: ["niana", "niana"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 噶瑪蘭語 "niana | 噶瑪蘭語 | 什麼 (also nianiana 什麼)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography = IPA; stress left unmarked as in many row cells (bark /rubuŋ, new /tasu)
+    djr: ["nhä", "n̪aː"],  // Yolŋu Matha Dictionary (CDU), entry 6578 "nhä — Meaning: what?; Qp-n-NOM/ABS; both moieties; derived nhämirri how? (row hello Nhämirri nhe?)" https://yolngudictionary.cdu.edu.au/word_details.php?id=6578; IPA: row rule nh→n̪, ä→aː (cf. Nhämirri /n̪aːmiri)
+    yur: ["teeʼn", "tiʔn"],  // Yurok Language Project online dictionary (UC Berkeley) "tee'n what?; also teesh what?, tee'nee' what?" https://linguistics.berkeley.edu/~yurok/; IPA: row rules ee→i, ʼ→ʔ (cf. paʼah /paʔah)
+    pqm: ["keq", "kekʷ"],  // Peskotomuhkati-Wolastoqey Language Portal "keq, keqoss, keqsey — what; something; 'What is that?'" https://pmportal.org/search?query=what; IPA: row rule q→kʷ (cf. ktahkomiq /ktahkomikʷ)
+    mus: ["nake", "naːki"],  // Muscogee (Creek) Dictionary, Martin & Mauldin (Webonary) "nake nak' nâ:k(i) noun what — Naken ceyaca? What do you want?" https://www.webonary.org/muscogee/; IPA: source phonemic nâ:k(i)
+    osa: ["táatą", "táːtã"],  // Osage Dictionary (Webonary 'osage') "𐓈𐒰𐓈𐒰͘ / 𐓈𐒰̋𐓈𐒰͘ what (interrogative) — What clan are you?" https://www.webonary.org/osage/; IPA: script transliteration (̋ long accented, ͘ nasal)
   }
 };

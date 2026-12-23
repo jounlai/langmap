@@ -598,6 +598,7 @@ WORDS.ice = {
     gwc: "plain",
     dtp_kzj: "isa",
     tkr: "plain",
+    fkv: "jane",
   },
   family2: {
     dta: "molsun",
@@ -1166,5 +1167,6 @@ WORDS.ice = {
     gwc: ["اوش", "oːɕ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "اوش H(L) nfem برف ice" https://cloud-api.webonary.org/v1/search/entry/gawri?text=ice; IPA: Plain و = /oː/ (چور /tɕoːr/, گھور /ɡoːr/); ش = /ɕ/ (شمہ /ɕɑmɑ/).
     dtp_kzj: ["ais", "ais"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "ais English ice air batu (also: vaig pinokodou ice air batu)" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=ais; IPA: Transparent orthography. The source marks it as an English loan.
     tkr: ["мык", "mɨk"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "mık isim IV (-bı) Az buz лёд Eng ice" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=ice; IPA: The source writes Azerbaijani-based Latin. ı = /ɨ/ = Cyrillic ы, as in the row's гыргын /ɡɨrɡɨn/. Surface transliterated letter for letter into the row's Cyrillic.
+    fkv: ["jää", "jæː"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob, N_fkvnob.xml "<l>jää</l> → <t>is</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular Kven/Finnish orthography as the row uses it (ä→æ, doubled vowel long; monosyllables unmarked like luː, mɑː)
   }
 };

@@ -678,6 +678,8 @@ WORDS.dry = {
     gwc: "suskas",
     pwn: "plain",
     tay: "plain",
+    aau: "plain",
+    kos: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1325,5 +1327,7 @@ WORDS.dry = {
     gwc: ["شوک", "ɕoːk"],  // SIL Webonary Gawri dictionary, entry شوک 2 "شوک 2 adj خشک dry (feminine شِیک adj 'dry (fem.)')" https://www.webonary.org/gawri/; IPA: row rules ش=ɕ (row مِیش /miːɕ/), unmarked و=oː (row گھور /ɡoːr/)
     pwn: ["metad", "mətad"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 北排灣語 "metad | 北排灣語 | 乾燥；乾 (causative papetad 使..乾)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə (row temekel /təməkəɭ/)
     tay: ["mkzyay", "mkzjaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 賽考利克泰雅語 "mkzyay | 賽考利克泰雅語 | 乾 (root kzyay 乾; also mkizyay)" https://e-dictionary.ilrdf.org.tw/; IPA: row rule y=j; m- stative like row mtalah red, mqalux black
+    aau: ["ahahay", "ahahaj"],  // Abau dictionary (Lock / SIL PNG), Webonary "ahahay ADJ dry — Hakwe hu hawr lowpway menkin, hakwe ey mon lorok ahahay. 'When I had washed myself, I stood in the sun to get myself dry.'" https://www.webonary.org/abau/; IPA: row convention ay→aj (nonkay /nonkaj/)
+    kos: ["paho", "pæo"],  // Lee, Kusaiean-English Dictionary (1976), s.v. paho2; pronunciation guide "paho2 ADJ. dry. (i, yak, lah) Nuknuk nga ollah paholah." https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide (a [a], o [o]) [verifier: The word is confirmed: 'paho2 ADJ. dry. Nuknuk nga ollah paholah.' The drafted IPA is wrong. In Lee's guide h is never a consonant; it only marks a vowel (ah = ]
   }
 };

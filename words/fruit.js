@@ -653,6 +653,10 @@ WORDS.fruit = {
     mdh: "plain",
     akl: "buna",
     vro: "plain",
+    ssf: "plain",
+    tao: "plain",
+    tiw: "plain",
+    ik: "plain",
   },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
@@ -1273,5 +1277,9 @@ WORDS.fruit = {
     mdh: ["unga", "ˈʔuŋa"],  // ABVD Maguindanaon (language 685) via lexibank abvd "fruit: únga" https://abvd.eva.mpg.de/austronesian/language.php?id=685; IPA: ABVD marks stress on the first syllable; initial ʔ as row ina ˈʔina, apuy ˈʔapuj
     akl: ["bunga", "ˈbuŋa"],  // ABVD Aklanon (language 43); de la Cruz & Zorc 1969 Aklanon dictionary (ERIC ED145704) "ABVD fruit: bú:ŋah; dictionary búnga(h) (n) fruit; magbúnga to bear fruit" https://abvd.eva.mpg.de/austronesian/language.php?id=43; IPA: Stress on first syllable per ABVD/dictionary; optional final h left out with the surface
     vro: ["puuvili", "ˈpuːvili"],  // Võro–Estonian dictionary synaq.org "puuvili → puu|vili -vi(l)lä (Rõugõ)" https://synaq.org/dict/index.php?vaade=raamat&syna=puuvili&suund=ev; IPA: uu=/uː/, initial stress as in row
+    ssf: ["bunlhaz", "bunɬað"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "bunlhaz | 肉；果實 ; makabunlhaz | 果實" https://e-dictionary.ilrdf.org.tw/; IPA: same word as row's meat=bunlhaz /bunɬað/ (one word for meat and fruit)
+    tao: ["asi no kayo", "asi no kajo"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "asi no kayo | 水果 ; asi no kayo | （植物的）果實 ; asi | 果實，果肉" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography y=j (koyta /kojta/)
+    tiw: ["kiruti", "kiɾuti"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "kiruti Variant: kuruti. noun. fruit. Plural: kurutuwi" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: row convention r=ɾ
+    ik: ["asiaq", "asiaq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "asiaq n. 1) berry. 2) fruit. Variant: asriaq. asiaq saunaalik n. prune. Lit: 'fruit with a bone'." https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
   }
 };

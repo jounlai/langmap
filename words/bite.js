@@ -643,6 +643,13 @@ WORDS.bite = {
     toj: "plain",
     cab: "plain",
     ctu: "plain",
+    pyu: "plain",
+    ssf: "plain",
+    ik: "plain",
+    sma: "plain",
+    enf: "plain",
+    sel: "plain",
+    yux: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1243,5 +1250,12 @@ WORDS.bite = {
     toj: ["kʼuxu", "kʼuʃu"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "morder. 1 - k'uxu, kena, k'omo, nesa, wolo. - Me mordió el perro, sk'uxuwon ja ts'i'i." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rules kʼ, x = ʃ; verb root form like row's drink ukʼ
     cab: ["ágúra", "aɡuɾa"],  // Garüdia: Garifuna Trilingual Dictionary, 2012 "bite, tr.v. ágúra (á-gú-ra), tr.v. picar, v." https://archive.org/details/garudia; IPA: row rules g = ɡ, r = ɾ; accents left unmarked in IPA as in row's éiga /eiɡa/
     ctu: ["kʼux", "kʼuʃ"],  // Aulie & Aulie, Diccionario ch'ol (SIL, Vocabularios indígenas 121, 3rd ed.), archive.org choldiccionarioed3 "c'ux vt 1. comer (tortillas, frijol, carne) 2. morder Mi caj i c'uxet jini ts'i'. El perro te va a morder. / morder vt c'ux" https://archive.org/details/choldiccionarioed3; IPA: old c' respelled kʼ as in row; x = ʃ; same form as row's eat kʼux (source lists both senses; homonym lock)
+    pyu: ["kemaratr", "kəmaraʈ"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 (南王卑南語), root karatr "kemaratr | root karatr | 咬了; kemakaratr | 會咬; karatru | 咬（命令）" https://e-dictionary.ilrdf.org.tw/; IPA: Row orthography: e=ə, tr=ʈ (tremekel /ʈəməkəɭ/). k-em-aratr is the -em- actor-focus form, like the row's mekan/tremekel. An r45 negative said no actor form was given; this entry is that form
+    ssf: ["qmirqir", "qmiɾqiɾ"],  // 原住民族語言線上詞典 (ILRDF), 邵語, root qirqir "qmirqir | root qirqir | 咬（進行貌）; qirqiri 咬（命令）; qminirqir 咬過（完成貌）" https://e-dictionary.ilrdf.org.tw/; IPA: Row orthography r=ɾ (mrikaz /mɾikað/). The -m- actor form matches the row's kman
+    ik: ["kigiruq", "kiɣiʐuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "kigi- vt. to bite. Syn: kiġmaq-; maġiaq-; ugiaq. … bite, to ~ vt. kigi-" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Row's 3sg citation form: vowel stem + -ruq, as tuqu- → tuquruq /tuquʐuq/. g=ɣ (aggiqtuq /aɣːiqtuq/), r=ʐ
+    sma: ["gaektjedh", "ˈkæːktʃɛdh"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern Sami 854_bite; Giellatekno Norwegian–South Sámi dictionary (dict-nob-sma V_nobsma.xml) "NEL sma 854_bite: gaektjedh [k æː k tʃ ɛ d h]; Giellatekno 'bite (V) → bestedh; gaetskedh; gaektjedh; …'" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA, with stress marked in the row's style (jovkedh /ˈjuβkɛdh/)
+    enf: ["sekruguɕ", "sækruɡuɕʲ"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Forest Enets 854_bite "enf 854_bite: сԑкругуҫь [s æ k r u g u ɕʲ]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; romanised like the row's drink ihruguɕ /ihruɡuɕʲ/ and four tet /tæt/ (ԑ → e)
+    sel: ["сөтыӄа", "søtɨqa"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Northern Selkup 854_bite "sel 854_bite: сөтыӄа [s ø t ɨ q a]" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; -ӄа infinitive like the row
+    yux: ["тодээ-", "todeː"],  // NorthEuraLex 0.9 (Dellert et al. 2020), Southern (Kolyma) Yukaghir 854_bite "yux 854_bite: todē- [t o d eː]; keriləš-" https://github.com/lexibank/northeuralex; IPA: NorthEuraLex IPA; stem with a hyphen like the row's drink ӧгэйи-; long vowel doubled (мээмээ /meːmeː/)
   }
 };

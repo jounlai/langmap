@@ -681,6 +681,11 @@ WORDS.give = {
     hac: "deh",
     gsw_als: "geb",
     toj: "plain",
+    ik: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
+    cak: "plain",
   },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
@@ -1335,5 +1340,10 @@ WORDS.give = {
     hac: ["day", "daːj"],  // MacKenzie 1966, The Dialect of Awroman, glossary p. 94 (page scan checked) "dāy, da-, v. t. (pres. mɪda-). give; ~ pan'ay (dāy+pana ...), give to" https://archive.org/details/The_Dialect_of_Awroman; IPA: MacKenzie's ā = long a, which the row writes 'a' /aː/ (nan /naːn/). The infinitive is the citation form, as in the row's ward̂ey 'Infinitive'.
     gsw_als: ["gën", "ɡæn"],  // Martin & Lienhart, ElsWB I 194a, entry gëben, via Trier Wörterbuchnetz API (lemid G00116) "gëben [ká Olti. ... ; kán und kan Hf.; ... kæn Str. Lobs. Tieffenb.; †káwə Hf.; ... kǽwə Str.; ...]; 'kæn Str. (neben kǽwə)'" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=G00116; IPA: Strasbourg infinitive kæn. ElsWB k is the unaspirated lenis, which the row writes as a voiced stop (Dunner /dunər/ from ElsWB Tùnər). The spelling ë = æ follows the row's Hërz /hærts/ and ësse /æsə/, and the infinitive drops -n like ësse.
     toj: ["ʼaʼa", "ʔaʔa"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "dar. 1 - 'a'a, 'ak'uni. - Me lo dio. ya'a ki'." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row writes glottal stops with ʼ = ʔ
+    ik: ["aatchuiruq", "aːtːʃuiʐuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "aatchuq- vt. to give. ... Putu aatchuiruq qaluŋnik iḷannaġmiñun. Putu gave some fish to his friend." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: 3sg -ruq form as printed in the source example, like row niġiruq; row rules tch→tːʃ (nautchiaq /nautːʃiaq/), r→ʐ (nakuuruq /nakuːʐuq/)
+    aau: ["kow", "kow"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "kow v give, benefactory. Hakwe hne puraw kow. I give it free to you. ... hane me hane kow e give it to me" https://cloud-api.webonary.org/v1/search/entry/abau?text=give; IPA: regular orthography read as written
+    mus: ["emetv", "imitə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "emetv im-íta verb 1 to give (something) to (someone) ... Vmes. Give it to me." https://cloud-api.webonary.org/v1/search/entry/muscogee?text=give; IPA: row rules e→i, final v→ə (cf. row hompetv /hompitə/)
+    osa: ["kʼú", "kʔú"],  // Osage dictionary (Webonary, slug 'osage') "𐒼'𐓎 𐒼'𐓎́ transitive verb 1 give Bob ... 𐒼'𐓎́𐓄𐒷 Bob gave Joe a blanket" https://cloud-api.webonary.org/v1/search/entry/osage?text=give; IPA: script KA+ʼ+U(acute) = kʼú; row rule ʼ→ʔ (cf. mihkákʼe /mihkákʔe/)
+    cak: ["yaʼïk", "jaʔɪk"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011), Spanish–Kaqchikel section "dar ya'ik ; ya’ïk dar" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: -ïk infinitive like row drink qumunïk; y→j, ʼ→ʔ, ï→ɪ
   }
 };

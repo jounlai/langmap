@@ -665,6 +665,11 @@ WORDS.breast = {
     ho: "plain",
     esu: "plain",
     toj: "plain",
+    tao: "susu",
+    tiw: "plain",
+    wmt: "plain",
+    piu: "plain",
+    ik: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1304,5 +1309,10 @@ WORDS.breast = {
     ho: ["rata", "rata"],  // Brett, Brown, Brown & Foreman, A Dictionary of Police Motu (SIL / Dept. of Information, Port Moresby, 1961), archive.org police-motu "breast, woman's: rata ... rata: breast, breast milk" https://archive.org/details/police-motu; IPA: row writes plain orthography as IPA (sina /sina/); r, t, a regular
     esu: ["aamaq", "aːmaq"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "aamaq female breast # and aamar- to suckle; to suck on breast or bottle ... aamak 'breasts'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rule doubled vowel = long (aana /aːna/), q = q
     toj: ["mix", "miʃ"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "seno. 1 - mix. - El seno de su mamá, ja smix ja snani. / pecho, mix, sni' yaltsil." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row rule x = ʃ
+    tao: ["soso", "soso"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "soso | 乳房" https://e-dictionary.ilrdf.org.tw/; IPA: Yami orthography regular
+    tiw: ["pularti", "pulaɾti"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "pularti ... masculine noun. 1 • milk. 2 • breast." https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: same word and IPA as row's milk=pularti /pulaɾti/
+    wmt: ["ngamarna", "ˈŋamaɳa"],  // Walmajarri Dictionary (AuSIL Lexique Pro edition) "ngamarna Variant: ngapurlu (E); nyumu (E). nom. breast; breast milk; milk." https://ausil.org.au/Dictionary/Walmajarri/lexicon/index.htm; IPA: same word and IPA as row's milk=ngamarna /ˈŋamaɳa/
+    piu: ["yama", "jama"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yama n. breast; breast milk. Used of human and animal breast milk. (Variant ama)" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention y=j
+    ik: ["miluk", "miluk"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "miluk n. 1) nipple of a breast; whole breast. Syn: mulu; qipmiuraq. 2) milk (from breast or udder)." https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
   }
 };

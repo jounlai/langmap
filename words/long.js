@@ -706,6 +706,8 @@ WORDS.long = {
     dru: "plain",
     tay: "plain",
     esu: "plain",
+    bm: "plain",
+    pqm: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1386,5 +1388,7 @@ WORDS.long = {
     dru: ["malragi", "maɭaɡi"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 魯凱語 霧台魯凱語 "malragi (root lragi) 長; kalragi 長的; lragiane 長度; malraylragi 較長或高" https://e-dictionary.ilrdf.org.tw/; IPA: row's Rukai rule lr=ɭ (cf. lre /ɭə/, alrima /aˈɭima/); ma- adjective like mathariri good
     tay: ["qruyux", "qrujux"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 泰雅語 賽考利克泰雅語 "kinqruyux (root qruyux) 長的程度" https://e-dictionary.ilrdf.org.tw/; IPA: row's orthography y=j (cf. qsyaʼ /qsjaʔ/); bare adjective like blaq good
     esu: ["takʼuq", "takːuq"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984) "take- to be long x tak'uq it is long / taktauq uutun it is as long as this one" https://archive.org/details/micro_IA41153349_0993; IPA: apostrophe marks gemination as in row's nerʼuq /nəʁːuq/; 3sg like assirtuq good
+    bm: ["ka jan", "ka dʒã"],  // An ka taa Bambara/Jula dictionary (Coleman Donaldson), dictionary.ankataa.com "jǎn vq/adj. 1 • tall, long; grand, long. Cɛ̀ jan ̀ bɛ yàn. There's a tall man here." https://dictionary.ankataa.com/search.php?input=long&search=english; IPA: Quality verb with ka, as in the row's good 'ka ɲi' and big 'ka bon'; j = dʒ (ji /dʒi/); final n = nasal vowel
+    pqm: ["pittokot", "pittokot"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "pittokot, pihtatokot ⇒ (something string-like, story, etc.) it is long; pittoksu ⇒ (rope, string, snake) s/he is long" https://pmportal.org/search?query=%22is+long%22; IPA: Regular orthography; double letters kept, as in the row's lossomu /lossomu/
   }
 };

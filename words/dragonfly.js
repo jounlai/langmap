@@ -582,6 +582,8 @@ WORDS.dragonfly = {
     ie: "libellula",
     ach: "plain",
     gag: "plain",
+    dsh: "plain",
+    mus: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1119,5 +1121,7 @@ WORDS.dragonfly = {
     ie: ["libellul", "liˈbelul"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "DRAGON-FLY#n.#libellul#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: -ul does not take stress, double l simplified (cf. pedicul /peˈdikul/)
     ach: ["atubu", "atubu"],  // Blackings 2009, Acholi-English / English-Acholi Dictionary (LINCOM) "atubu [atúbú] noun dragonfly ALSO latubutuba" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Source bracket pronunciation, tones dropped as in row
     gag: ["kır böcaa", "kɯr bøˈdʒaː"],  // fr.wiktionary entry 'kır böcaa' (gagaouze, nom: entomologie, libellule) "'''kır böcaa''' # (Entomologie) Libellule." https://fr.wiktionary.org/wiki/kır_böcaa; IPA: Gagauz orthography rule as in row (ı=ɯ, c=dʒ, aa=aː, final stress: yanmaa /janˈmaː)
+    dsh: ["bierich", "bieritʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "bierich N 1 dragonfly kereng'ende 2 firesticks ... M SG 3 Pl bierim" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=dragonfly; IPA: row rule ch→tʃ (cf. row farich /faritʃ/)
+    mus: ["tvpvsvnv", "təpəsənə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "tvpvsvnv tvpvssvnv tapa(s)saná noun dragonfly" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=dragonfly; IPA: row rule v→ə throughout (cf. row tvklike /təkliki/)
   },
 };

@@ -724,6 +724,9 @@ WORDS.kill = {
     enq: "plain",
     ty: "plain",
     kfa: "plain",
+    djr: "plain",
+    wbp: "plain",
+    piu: "plain",
   },
   family2: {
     enm: "kill",
@@ -1427,5 +1430,8 @@ WORDS.kill = {
     enq: ["pingi", "piŋɡi"],  // Adrienne Lang, Enga Dictionary with English Index (Pacific Linguistics C-20, 1973), ANU Open Research "pingi 1 V to hit, to kill ; mambingi, takingi." https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Enga orthography as the row uses it: ng=/ŋɡ/ (row hear singi siŋɡi, mother endangi endaŋɡi). The -ngi citation form is the dictionary's, like the row's singi. This entry has no dialect mark, so it is the standard form.
     ty: ["haʻamate", "haʔamate"],  // John Davies, A Tahitian and English Dictionary (1851), archive.org tahitianenglishd00davirich ""Haamate, v. a. to cause death ; see mate ; to kill, cause illness ; also to feign illness."" https://archive.org/details/tahitianenglishd00davirich; IPA: This is the causative of the row's die mate. Davies did not write the glottal stop. The causative prefix is haʻa- in standard Tahitian spelling, and the row writes ʻ as /ʔ/ (maitaʻi maitaʔi).
     kfa: ["ಕೊಲ್ಲ್", "kollɨ"],  // Burrow & Emeneau, A Dravidian Etymological Dictionary (2nd ed.), DED 2132, p.192 (DSAL) "2132 Ta. kol (kolv-, koṉṟ-) to kill ... Koḍ. koll- (kolluv-, kond-) to kill." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=192; IPA: DED Kodagu stem koll- is written in Kannada script with a final virama and /ɨ/, as in the row's eat ತಿನ್ನ್ tinnɨ.
+    djr: ["buma", "buma"],  // Yolŋu Matha Dictionary, Charles Darwin University, entry id 905 "buma | hit (hard), beat kill gather, pick, collect (wild foods, honey, shellfish)" https://yolngudictionary.cdu.edu.au/; IPA: orthography = IPA; two-syllable verb, so no final-vowel drop
+    wbp: ["pinyi", "piɲi"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "pinyi vs3t. ... strike, hit, affect, attack, knock, kill, hunt, bite, sting ..." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: row convention ny=ɲ; non-past form like row's nyanyi 'see'
+    piu: ["iluntananyi", "iluntanaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "iluntananyi 1 tv. kill; cause death. Variant: yiluntananyi. Iluntara itarrinu purikutu kaḻaya. After killing it (by shooting) he dragged the emu to the shade." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat=ngalkuni; ny=ɲ
   }
 };

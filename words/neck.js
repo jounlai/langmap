@@ -753,6 +753,10 @@ WORDS.neck = {
     maw: "plain",
     ets: "plain",
     sc: "plain",
+    tiw: "plain",
+    pot: "plain",
+    fkv: "kaklas",
+    cak: "plain",
   },
   family2: {
     zh_jiao: "keng",
@@ -1486,5 +1490,9 @@ WORDS.neck = {
     maw: ["nangoori", "naŋɡoːri"],  // Mampruli–English dictionary (William Haun, SIL Ghana), Webonary "nangoori cf kɔri 3 nangɔkɔriga n neck Vi yi bu kuura, amaa ka kabri nangoori." https://cloud-api.webonary.org/v1/search/entry/mampruli?text=neck; IPA: Row rules: ng = ŋɡ (lungɔ'a /luŋɡɔʔa/), double vowel = ː
     ets: ["aali", "aali"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "Aali /aali/ n Neck (Uyai /ujai/ n Nape of Neck)" https://cloud-api.webonary.org/v1/search/entry/etsako?text=neck; IPA: Dictionary IPA
     sc: ["tzugu", "ˈtsuɡu"],  // Mario Puddu, Ditzionàriu de sa limba e de sa cultura sarda (online), entry tzúciu "tzúciu, nm: ciugu, itzugu, sugu, tzucru, ... tzugru, tzugu Definition parte de sa carena, su tretu de su gúturu, tra is codhos e sa conca ... a parte de asegus mola de su tzugu" https://ditzionariu.nor-web.eu/en/faeddu/tz%C3%BAciu; IPA: Regular Sardinian spelling: tz = ts (rivolutzione /rivolutˈtsjone/), g = ɡ, penultimate stress; the Logudorese variant matching the row (abba, fogu)
+    tiw: ["muluwa", "muluwa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "muluwa noun. neck. Syn: miritiga, tiliwini." https://archive.org/details/tiwidictionary; IPA: Regular orthography, letters map one to one. miritiga is marked as possibly 'nape' in Old Tiwi; tiliwini is archaic.
+    pot: ["kwégen", "kweɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "kwégen | neck | Noun" https://www.potawatomidictionary.com/; IPA: Regular row orthography (é→e, e→ə, g→ɡ, as in pkweʃɡən)
+    fkv: ["kaula", "ˈkɑulɑ"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>kaula</l> → <t>hals</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography (a→ɑ as in ˈkɑlɑ)
+    cak: ["qulaj", "qulax"],  // Kaqchikel choltzij, kolon chuqa' k'ak'a taq tzij (Kaqchikel Cholchi' / ALMG, 2011), archive.org; cross-checked in Blair et al., Diccionario Español-Cakchiquel-Inglés (BYU 1981) "qulaj cuello, garganta | Blair 1981: "cuello kulaj (sg) ... ru-kul ... neck"" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular ALMG orthography as the row uses it (j→x, as in xolom)
   }
 };

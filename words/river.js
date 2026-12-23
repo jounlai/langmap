@@ -674,6 +674,9 @@ WORDS.river = {
     gwc: "plain",
     dtp_kzj: "plain",
     tkr: "plain",
+    fkv: "joke",
+    yur: "plain",
+    cak: "plain",
   },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
@@ -1317,5 +1320,8 @@ WORDS.river = {
     gwc: ["نٞن", "nan"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "نٞن Hy nfem دریا river" https://cloud-api.webonary.org/v1/search/entry/gawri?text=river; IPA: ٞ = /a/ (row نٞم /nam/).
     dtp_kzj: ["bavang", "bavaŋ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "bavang 1 river sungai" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=river; IPA: Row orthography: v = /v/, ng = /ŋ/ (bouvang /bouvaŋ/). bavang 2 'onion' is a separate entry.
     tkr: ["дама", "dama"],  // Tsakhur–Azerbaijani–Russian–English dictionary, SIL Webonary (tsakhur) "dama isim III (-bı) Az çay река Eng river" https://cloud-api.webonary.org/v1/search/entry/tsakhur?text=river; IPA: Plain letters, transliterated directly from Latin dama to Cyrillic.
+    fkv: ["joki", "ˈjoki"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>joki</l> → <t>elv</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography, initial stress as in the row's other cells
+    yur: ["raayoy", "ɹaːjɔj"],  // Yurok Language Project dictionary (UC Berkeley), lexicon record #2792 "raayoy • n • river, stream ... Nuemee plok's k'ee wee' 'we-raayoy. The river is really wide." https://linguistics.berkeley.edu/~yurok/lexicon.php?style=query&writing=default&lx-id=2792; IPA: The row's orthography mapping (r→ɹ, aa→aː, o→ɔ, y→j, as in ɹeʔnɔh, ʔahtemaɹ)
+    cak: ["raqän yaʼ", "raqən jaʔ"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "raqän ya' río | Blair 1981: "Ese río es muy pequeño ... La jun ti r-aken ya' la' ..."" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (ä→ə as in aqən, y→j, ʼ→ʔ as in jaʔ)
   }
 };

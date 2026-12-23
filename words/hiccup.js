@@ -562,6 +562,7 @@ WORDS.hiccup = {
     din: "plain",
     ar_sy: "other",
     cab: "plain",
+    vot: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1074,5 +1075,6 @@ WORDS.hiccup = {
     din: ["tiktik", "tiktik"],  // SIL English–Dinka dictionary (Brisco, from Duerksen 2005), English index "hiccough — tiktik SWr n. hiccough. Yen anek tiktik. I have hiccough." https://archive.org/details/englishdinkadictionary; IPA: Row orthography rule
     ar_sy: ["حزّوقة", "ħazzuːʔa"],  // Crow, Arabic Manual … Syrian dialect (1901) "hiccup, n. hazzu"a (hazza")." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = ʔ for qaf
     cab: ["áhügühaní", "ahɨɡɨhani"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 44 "áhügühaní (á-hü-gü-ha-ní), n. — hiccup, n. — hipo, n.; áhügüha intr.v. hiccup" https://archive.org/details/garudia; IPA: ü = ɨ as in the row; no stress mark because the source marks two syllables (the row has unmarked cells like ábu /abu). The page image confirms ü
+    vot: ["ikossaa", "ˈikosːaː"],  // Vadja keele sõnaraamat (EKI, Votic dictionary), s.v. ikossaa "ikossaassa : ikossass J-Tsv., pr ikossaan J ... luksuda | икать, икнуть — tšen ikossaaʙ, jutõlla: tšenle mainiʙ" https://eki.ee/dict/vadja/index.cgi?Q=luksu; IPA: row orthography: doubled letters = length (kõikki /ˈkɤikːi/, airplane samaĺotti /samaˈʎotːi/); verb citation like other row verbs [verifier: The drafted headword ikossaassa is a minor entry recorded only for the J dialect. The main EKI entry is 'ikossaa P Lu Li ikossa Lu J-Tsv. … 1. luksuda | икать',]
   },
 };

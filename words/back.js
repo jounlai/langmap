@@ -692,6 +692,11 @@ WORDS.back = {
     fan: "plain",
     dtp_kzj: "plain",
     tsj: "plain",
+    kdt: "plain",
+    aau: "plain",
+    dsh: "plain",
+    osa: "plain",
+    crx: "plain",
   },
   family2: {
     it_dan: "skina",
@@ -1357,5 +1362,10 @@ WORDS.back = {
     fan: ["mvus", "mvus"],  // Largeau, Encyclopédie pahouine (1901), French-Pahouin dictionary "Dos (partie postérieure de la poitrine), Mvous : dans le dos, e mvuus" https://archive.org/details/encyclopdiepaho00larggoog; IPA: French spelling ou = /u/, written u in the row's modern orthography
     dtp_kzj: ["hikud", "hikud"],  // Kadazan Dictionary (SIL, Webonary, kadazan) "hikud (the) back belakang; 'Au' po kadansaan zosido do miikau tu' oluahan do hikud dau. She couldn't sit comfortably yet because her back hurts.'" https://www.webonary.org/kadazan/; IPA: Regular orthography
     tsj: ["tshiŋ", "tsʰiŋ"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 258_backofbody: tshiŋ" https://github.com/lexibank/suntb; IPA: Source IPA; h→ʰ like row's phom→pʰom
+    kdt: ["naŋkrɔɔj", "naŋkrɔːj"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 "back (person) naŋkrɔɔj Kui Huf1971:C:670-82-7" http://sealang.net/monkhmer/database/; IPA: doubled vowel written as ː, as the row does
+    aau: ["sumow", "sumow"],  // SIL PNG Abau dictionary (Webonary, abau) "sumow [n] back, (bodypart) | ex: Hano sumow hokwe yia non nakoum. = My back hurts." https://www.webonary.org/abau/; IPA: regular orthography
+    dsh: ["kerich", "keritʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary) "kerich [N] back; spine | ex: /kerich hé ʼbíl gaa ijo./ = The back is in the house." https://www.webonary.org/daasanach/; IPA: row rule ch=tʃ (icho /itʃo/)
+    osa: ["ną́hka", "nã́hka"],  // Osage dictionary (Webonary, osage) "𐓁𐒰͘𐒼𐒰 (pron. 𐓁𐒰́͘𐒽𐒰) [noun] back (of a human or animal's body); back" https://www.webonary.org/osage/; IPA: pronunciation field transliterated (EHKA = hk), as in the row's mihkákʼe
+    crx: ["ʼutʼa", "ʔutʼa"],  // Poser, Nak'albun Carrier Dictionary (online), entry 003697 "-t'a N back (of body) ... Areal ind 'ut'a ... St'a hoonts̲'ut. Scratch my back." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/003697.html; IPA: indefinite-possessor form, as the row cites body parts (ʼuke /ʔuke/); ' = ʔ word-initially and ʼ for ejectives
   }
 };

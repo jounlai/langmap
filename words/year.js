@@ -793,6 +793,9 @@ WORDS.year = {
     pwn: "plain",
     tsj: "sning",
     pon: "plain",
+    kdt: "plain",
+    aau: "jera",
+    crx: "plain",
   },
   family2: {
     arq: "sanat",
@@ -1567,5 +1570,8 @@ WORDS.year = {
     pwn: ["cavilj", "tsaviʎ"],  // 原住民族語言線上詞典 (ILRDF), 北排灣語 "cavilj [北排灣語] = 年" https://e-dictionary.ilrdf.org.tw; IPA: Row rules: c→ts, lj→ʎ
     tsj: ["ȵiŋ", "ɲiŋ"],  // Sun Hongkai et al. 1991, via lexibank suntb (Motuo Tsangla) "MotuoTsangla 63_year: ȵiŋ" https://github.com/lexibank/suntb; IPA: Source IPA; ȵ written ɲ in IPA as in row (laɲiŋam)
     pon: ["sounpar", "sounpar"],  // Rehg, Sohl & Andreas, New Pohnpeian-English Online Dictionary (pnp-s page, Wayback 2024) "sounpar 1. n. year. 2. n. (3sg. sounpere) age." https://web.archive.org/web/2024/https://www2.hawaii.edu/~rehg/pnp-s.htm; IPA: Row writes ou as ou (toutou→toutou, kopou→kopou), other letters as is
+    kdt: ["tmɑː", "tmɑː"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Sidwell 2005 set) "year tmɑɑ Kui Pra1978:C:Sid2005~887-1; year tmɑː Kui Pra1978:C:2638" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription
+    aau: ["yia", "jia"],  // SIL PNG Abau dictionary (Webonary, abau) "yia [n] year | ex: yia kiy-kin kiy-kin = year after year" https://www.webonary.org/abau/; IPA: row rule y→j
+    crx: ["nawhudiz̲ut", "naxʷudizut"],  // Poser, Nak'albun Carrier Dictionary, entry 048122 "nawhudiz̲ut N year ... 'Ilhoh nawdiz̲ut. One year." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/048122.html; IPA: dictionary IPA [naxʷʌdiz̪ʌt]; row wh = xʷ (whunizyat /xʷunizjat/), u = u
   }
 };

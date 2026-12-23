@@ -349,6 +349,7 @@ WORDS.jellyfish = {
     tvl: "plain",
     esu: "other",
     ie: "medusa",
+    vot: "medusa",
   },
   family2: {
     pt: "medusa",
@@ -654,5 +655,6 @@ WORDS.jellyfish = {
     tvl: ["kapikapi", "kapikapi"],  // Besnier 1981, Tuvaluan Lexicon (archive.org) "KAPIKAPI N, jellyfish; CF: kalikali <NGA>." https://archive.org/details/micro_IA41155169_0253; IPA: row orthography letters read as written
     esu: ["nuayaaq", "nuajaːq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "nuayaaq, nuassaaq jellyfish # literally: 'small saliva'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography y→j, double vowel long
     ie: ["meduse", "meˈduze"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue j) "JELLY-FISH -- meduse" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_j; IPA: regular orthography; intervocalic s = z (row nase /ˈnaze/); stress before last consonant
+    vot: ["meduza", "ˈmeduza"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "meduza Lu , g meduzaa meduus , millimallikas | vn медуза" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=meduus&F=V&C06=et; IPA: row rule: initial stress also on Russian loans (cf. row verbluuda /ˈverbluːda/); letters read as written
   },
 };

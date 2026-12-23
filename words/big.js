@@ -799,6 +799,9 @@ WORDS.big = {
     akl: "plain",
     esu: "plain",
     toj: "plain",
+    aau: "plain",
+    kos: "plain",
+    pqm: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1575,5 +1578,8 @@ WORDS.big = {
     akl: ["mabahóe", "mabaˈhoɣ"],  // de la Cruz & Zorc, A Study of the Aklanon Dialect, Vol. 2: Dictionary (1969, ERIC ED145704, archive.org); ABVD Aklanon bahúɣ "bahóe (RV6) to get bigger ... kabahóe (n) size, largeness ... mabahóe (adj) large, big, huge, immense; 'Mabahóe ro bintana' ku baeay. / The window of the house is large.'" https://archive.org/details/ERIC_ED145704; IPA: Dictionary accent marks final stress; e after vowel = ɣ by the row's rule (kaeayo kaˈɣajo); ABVD bahúɣ confirms; ma- adjective like row mayad
     esu: ["angʼuq", "aŋːuq"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "ange- to be big, large # ang'uq 'it is big'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row writes adjectives as 3sg verbs (assirtuq); ng = ŋ, apostrophe = gemination as in row's nerʼuq /nəʁːuq/
     toj: ["niwan", "niwan"],  // Lenkersdorf, Diccionario español–tojolabal 2010 "grande, najat, niwan, niwak. ... Es muy grande, jel niwan." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: row orthography = IPA; same word as in row's sea niwan jaʼ
+    aau: ["aiopey / apway", "aiopej / apwaj"],  // Abau dictionary (Lock / SIL PNG), Webonary "aiopey ADJ big — a aiopey hay 'a very big house'; apway 1 ADJ big — now apway 'big tree'" https://www.webonary.org/abau/; IPA: row conventions ey→ej, ay→aj
+    kos: ["yohk", "jɔk"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "yohk ADJ. big, large. (lac, ack, elihk)" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: pronunciation guide: oh [ɔ]; row fohk /fɔk/
+    pqm: ["kinkihqon", "kinkihkʷon"],  // Passamaquoddy-Maliseet Language Portal dictionary (pmportal.org) "kinkihqon — big, bulky — it is big, is bulky" https://pmportal.org/dictionary/search/advanced?definition=it%20is%20big; IPA: row convention q→kʷ (tkiqon /tkikʷon/, same II-verb type as heavy)
   }
 };

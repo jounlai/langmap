@@ -719,6 +719,9 @@ WORDS.laugh = {
     nhx: "plain",
     toj: "plain",
     kgp: "plain",
+    ssf: "cawa",
+    bm: "plain",
+    kos: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1401,5 +1404,8 @@ WORDS.laugh = {
     nhx: ["huetzca", "wetska"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "huetzca v. i. reír (p. 47)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, ꞌ = ʔ, hu=w, cu=kʷ, x=ʃ, j=h); vowel length read from the page image
     toj: ["tseʼni", "tseʔni"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "reír, tse'ni. — Está riendo, wan tse'nel" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography as the row uses it (’=ʼ=ʔ)
     kgp: ["ny", "nɨ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario "ny v.i. rir. Ã mỹ ny vãnh nĩ? Você não gosta de rir? v3: nyg (p. 68)" https://archive.org/details/kaingangdicionario; IPA: Wiesemann orthography as the row uses it (y=ɨ, as in the row's kuty /kutɨ/); no tilde, checked on the page image
+    ssf: ["mathathawa", "maθaθawa"],  // 原住民族語言線上詞典 (ILRDF), 邵語 "mathathawa | root thaua- | 笑" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: th→θ (rithkuy /ɾiθkuj/)
+    bm: ["yɛlɛ", "jɛlɛ"],  // Bamadaba Bambara–French dictionary (Corpus Bambara de Référence, maslinych/bamadaba) "\lx yɛ́lɛ \ps v \gf rire" https://github.com/maslinych/bamadaba; IPA: Bambara orthography phonemic; y→j as row (tasuma etc.); row writes surfaces without tone marks
+    kos: ["ngihs", "ŋɨs"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "ngihs N., Vi. laugh, giggle, guffaw, hee-haw, chuckle" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ng [ŋ], ih [ɨ]; row same (mihsrihsr /mɨʂɨʂ/)
   }
 };

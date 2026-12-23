@@ -997,6 +997,9 @@ WORDS.left = {
     sog: "plain",
     arq: "compass",
     crk: "plain",
+    yur: "plain",
+    dsh: "plain",
+    osa: "plain",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1949,5 +1952,8 @@ WORDS.left = {
     sog: ["sʾpt", "saːpt"],  // IE-CoR (Heggarty et al. 2023), Sogdian 'left' "sāpt | saːpt | sʾpt" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     arq: ["شمال", "ʃəmaːl"],  // Ben Sedira 1910, Algerian French-Arabic dictionary "Gauche (subst.), شمال chemal, — يسار isar. A gauche, على الشمال âla echchemal" https://archive.org/details/dictionnairefran00abaluoft; IPA: Ben Sedira transliteration chemal; long ā from the alif
     crk: ["ᓇᒪᐦᒌᕽ", "namahtʃiːhk"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey Cree: Words 2001 "namahcîhk IPC — left (RapidWords: Right, left 8.5.2.3); also namahtinihk 'the left side (of the body)' MD" https://itwewina.altlab.app/search?q=left; IPA: SRO c=/tʃ/, î=/iː/; locative -hk written ᕽ like row right ᑭᐦᒋᓂᐢᑫᕽ /kihtʃiniskeːhk/
+    yur: ["kesomewet", "keʂɔmewet"],  // Yurok Language Project online dictionary (UC Berkeley) "kesomewet on the left; 'ne-kesomewet my left (hand, side, etc.); kesomewetek' I am left-handed" https://linguistics.berkeley.edu/~yurok/; IPA: row rules s→ʂ, o→ɔ (cf. totos /tɔtɔʂ, skoyom /ʂkɔjɔm)
+    dsh: ["ʄibach", "ʄibatʃ"],  // Daasanach Dictionary (Webonary) "ʼjíbach ADJ left; left hand kushoto; ʼdaa ʼjíbach DIRL left side" https://www.webonary.org/daasanach/; IPA: dictionary ʼj = ʄ (its own IPA: ʼjiete ʄìɛ̀t̪ɛ̀), written ʄ in row (fire ʄiet); ch→tʃ
+    osa: ["ðáhta", "ðáhta"],  // Osage Dictionary (Webonary 'osage') "𐓍𐒰𐓈𐒰 / 𐓍𐒰́𐓉𐒰 adverb left, leftward, lefthand, on the left" https://www.webonary.org/osage/; IPA: script transliteration (𐓉 = ht)
   },
 };

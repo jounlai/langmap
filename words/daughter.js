@@ -1139,6 +1139,7 @@ WORDS.daughter = {
     alq: "tana",
     rbb: "plain",
     p_kor: "ttal",
+    kdt: "plain",
   },
   routes: {
     dhugh2ter: {"color":"#2563eb","emoji":"👧","en":"Proto-Indo-European *dʰugh₂tḗr (daughter, дочь, دختر)","ja":"印欧祖語 *dʰugh₂tḗr (daughter, дочь, دختر)","ko":"인도유럽 조어 *dʰugh₂tḗr (daughter, дочь, دختر)","zh":"原始印欧语 *dʰugh₂tḗr (daughter, дочь, دختر)","yue":"原始印歐語 *dʰugh₂tḗr (daughter, дочь, دختر)","vi":"tiếng Ấn-Âu nguyên thủy *dʰugh₂tḗr (daughter, дочь, دختر)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰugh₂tḗr (daughter, дочь, دختر)","id":"Proto-Indo-Eropa *dʰugh₂tḗr (daughter, дочь, دختر)","hi":"आदि-भारोपीय *dʰugh₂tḗr (daughter, дочь, دختر)","de":"urindogermanisch *dʰugh₂tḗr (daughter, дочь, دختر)","fr":"le proto-indo-européen *dʰugh₂tḗr (daughter, дочь, دختر)","it":"il protoindoeuropeo *dʰugh₂tḗr (daughter, дочь, دختر)","es":"el protoindoeuropeo *dʰugh₂tḗr (daughter, дочь, دختر)","pt":"o proto-indo-europeu *dʰugh₂tḗr (daughter, дочь, دختر)","ru":"праиндоевропейское *dʰugh₂tḗr (daughter, дочь, دختر)","uk":"праіндоєвропейське *dʰugh₂tḗr (daughter, дочь, دختر)","ar":"الهندو-أوروبية الأم *dʰugh₂tḗr (daughter، дочь، دختر)","he":"הפרוטו-הודו-אירופית *dʰugh₂tḗr (daughter, дочь, دختر)","sw":"Kihindi-Kiulaya asilia *dʰugh₂tḗr (daughter, дочь, دختر)"},
@@ -2338,5 +2339,6 @@ WORDS.daughter = {
     alq: ["dʼànis", "daːnis"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     rbb: ["kɔn i pan", "kɔn i pan"],  // Lexibank IDS, Rumai Palaung list by Ilya Peiros (ruma1248), item 2.420 'daughter' "Rumai | daughter | kɔn.51 i.55 pan.51"; IPA: Phonetic transcription from the dataset, tones dropped to match the row. kɔn means 'child' and matches the row's child kɔːn.
     p_kor: ["*stʌr", "stʌr"],  // StarLing koret (EDAL), citing Nam 142, KED 401 "Proto-Korean: *stắr Meaning: girl, daughter Russian meaning: девочка, дочь Modern Korean: t:al Middle Korean: stắr" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=daughter&method_meaning=substring; IPA: ă = ʌ, accent dropped; initial cluster kept as in the row's *spyə
+    kdt: ["kɔɔn kəpaj", "kɔːn kəpaj"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 "daughter kɔɔn kəpaj Kui Huf1971:C:85-17-7" http://sealang.net/monkhmer/database/; IPA: doubled vowel written as ː (literally 'child female', given by the source as the word for daughter)
   },
 };

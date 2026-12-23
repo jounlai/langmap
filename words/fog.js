@@ -636,6 +636,9 @@ WORDS.fog = {
     nhx: "plain",
     toj: "plain",
     tsz: "plain",
+    tiw: "plain",
+    piu: "plain",
+    ik: "plain",
   },
   routes: {
     h3meygh: {"color":"#2563eb","emoji":"🌫️","en":"Proto-Indo-European *h₃meygʰ- (mgła, ὀμίχλη, mist)","ja":"印欧祖語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","ko":"인도유럽 조어 *h₃meygʰ- (mgła, ὀμίχλη, mist)","zh":"原始印欧语 *h₃meygʰ- (mgła, ὀμίχλη, mist)","yue":"原始印歐語 *h₃meygʰ- (mgła, ὀμίχλη, mist)","vi":"tiếng Ấn-Âu nguyên thủy *h₃meygʰ- (mgła, ὀμίχλη, mist)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃meygʰ- (mgła, ὀμίχλη, mist)","id":"Proto-Indo-Eropa *h₃meygʰ- (mgła, ὀμίχλη, mist)","hi":"आदि-भारोपीय *h₃meygʰ- (mgła, ὀμίχλη, mist)","de":"urindogermanisch *h₃meygʰ- (mgła, ὀμίχλη, mist)","fr":"le proto-indo-européen *h₃meygʰ- (mgła, ὀμίχλη, mist)","it":"il protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","es":"el protoindoeuropeo *h₃meygʰ- (mgła, ὀμίχλη, mist)","pt":"o proto-indo-europeu *h₃meygʰ- (mgła, ὀμίχλη, mist)","ru":"праиндоевропейское *h₃meygʰ- (mgła, ὀμίχλη, mist)","uk":"праіндоєвропейське *h₃meygʰ- (mgła, ὀμίχλη, mist)","ar":"الهندو-أوروبية الأم *h₃meygʰ- (mgła، ὀμίχλη، mist)","he":"הפרוטו-הודו-אירופית *h₃meygʰ- (mgła, ὀμίχλη, mist)","sw":"Kihindi-Kiulaya asilia *h₃meygʰ- (mgła, ὀμίχλη, mist)"},
@@ -1237,5 +1240,8 @@ WORDS.fog = {
     nhx: ["a̱po̱ꞌ", "aːpoːʔ"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "po̱cti s. humo … a̱po̱' s. neblina; taa̱po̱ctaj adj. haber neblina (p. 111)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, ꞌ = ʔ); the row has po̱cti /poːkti/ for smoke
     toj: ["ʼason", "ʔason"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "neblina, ‘ason. — Entramos en la neblina, ‘ochtik ti b'a ‘ason; niebla, ‘ason" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography; initial ‘ written ʼ like the row's ʼolom /ʔolom/
     tsz: ["xumu", "ʃumu"],  // Diccionario purépecha–español / español–purépecha (ILV), archive.org purepechadiccionario "xumu [sumu] neblina (Purépecha–Español); Español–Purépecha: neblina xumu [sumu]" https://archive.org/details/purepechadiccionario; IPA: Purépecha practical orthography (x=ʃ); stress left unmarked like the row's uarhini
+    tiw: ["kuma", "kuma"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "kuma feminine noun. fog. See: kumurrupuni. Category: Weather" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: orthography = IPA
+    piu: ["yaarrka", "jaːɾka"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yaarrka n. fog; mist after rain; rainless cloud type. Comes from the south in winter. Variant: aarrka. Ngayulu pakara nyangu yaarrka ... I got up and I saw the fog around" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention y=j, aa=aː, rr=ɾ
+    ik: ["taktuk", "taktuk"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012), archive.org inupiatuneskimodictionary "taktuk n. fog. / taktuk- vi. to be foggy." https://archive.org/details/inupiatuneskimodictionary; IPA: Inupiaq orthography regular; letters = IPA here
   }
 };

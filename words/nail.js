@@ -671,6 +671,9 @@ WORDS.nail = {
     tvl: "plain",
     bxr: "kimusun",
     esu: "plain",
+    tiw: "plain",
+    pot: "plain",
+    fkv: "kunce",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1311,5 +1314,8 @@ WORDS.nail = {
     tvl: ["mania", "mania"],  // Tuvaluan Dictionary (English–Tuvaluan wordlist, archive.org item 722866356-tuvaluan-dictionary, .xls) "claw — mania; fingernails — mania lima; toenails — mania vae" https://archive.org/details/722866356-tuvaluan-dictionary; IPA: regular Tuvaluan orthography as in row
     bxr: ["хюмһан", "xʲumhaŋ"],  // burlang.ru Buryat–Russian / Russian–Buryat dictionary (Бурятский язык онлайн) "ноготь → хюмһан; хюмһан: 1) ноготь; коготь; 2) перен. накипь (в котле)" IPA: row's Buryat reading: final (cf. үһэн /yheŋ/, хүн /xyŋ/)
     esu: ["cetuk", "tʃətuk"],  // Jacobson, Yup'ik Eskimo Dictionary (ANLC 1984), archive.org micro_IA41153349_0993 "cetuk (also cituk) fingernail, toenail, claw" https://archive.org/details/micro_IA41153349_0993; IPA: row's Yup'ik orthography c=tʃ, e=ə (cf. ciku /tʃiku/, keneq /kənəq/)
+    tiw: ["munaga", "munaɡa"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "munaga Variant: ... Modern_Tiwi: munanga. noun, nail (finger or toe), claw (of animal). See: kirimunaga; milimunaga." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (g→ɡ as in puŋintaɡa). Kirimunaga 'fingernail' is built on it (kiri- 'hand' + munaga 'nail').
+    pot: ["shkesh", "ʃkəʃ"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation), potawatomidictionary.com "shkesh | finger nail | Noun An. (also: nshkesh | fingernail mine)" https://www.potawatomidictionary.com/; IPA: The row's regular orthography mapping (sh→ʃ, e→ə, as in mskwə, ʃtəɡwan)
+    fkv: ["kynsi", "ˈkynsi"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob "<l>kynsi</l> → <t>negl</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular orthography
   }
 };

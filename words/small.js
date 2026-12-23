@@ -715,6 +715,13 @@ WORDS.small = {
     kek: "plain",
     koi: "plain",
     jiu: "plain",
+    ssf: "plain",
+    rtm: "plain",
+    aau: "plain",
+    mus: "plain",
+    osa: "plain",
+    bm: "plain",
+    cak: "plain",
   },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
@@ -1402,5 +1409,12 @@ WORDS.small = {
     kek: ["kachʼin", "katʃʼin"],  // WOLD, Q'eqchi' vocabulary, meaning 'small' (lexibank/wold CLDF) "Qeqchi | small | kach'in | k a tʃʼ i n | 5. no evidence for borrowing (also listed: ch'in, kok', b'ab'ay, mitz)" https://wold.clld.org/language/34; IPA: WOLD segments; apostrophe written ʼ as in the row (haʼ, saqʼe)
     koi: ["учӧт", "utʃɘt"],  // Russian Wiktionary, Komi-Permyak entry учӧт (kaikki.org ruwiktionary Коми-пермяцкий extract) "учӧт — прилагательное — маленький, малый" IPA: Komi-Permyak Cyrillic: ӧ=/ɘ/ as in the row (тӧв tɘv, тӧлісь tɘˈliɕ). Stress is left unmarked, as in several row cells.
     jiu: ["a33ne55", "a˧˧ne˥˥"],  // STEDT lexicon: Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui (ZMYY), Jinuo "Jinuo | a³³ne⁵⁵ | small | Sun H 91 ZMYY (also Huang & Dai 92: a⁴⁴ni⁵⁵; Gai 86 Youle mi⁴²~ɑ³³ni⁵⁵)" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=small&lg=Jinuo; IPA: Sun 1991's IPA with tone numbers. Surface and tone letters follow the row's convention (ji31tʃho55, la33xɯ33 / la˧˧xɯ˧˧). Sun 1991 is the row's own source.
+    ssf: ["langqisusay", "laŋqisusaj"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 邵語 "langqisusay | 小 ; langqaqisusay | 小的" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules ng→ŋ, y→j (cf. row maqitan /maqitan/, mara'in)
+    rtm: ["meaʻmeʻa", "meaʔmeʔa"],  // Howard et al., English–Rotuman Wordlist (companion to Churchward's A New Rotuman Dictionary), rotuma.net "small | mea'me'a | mea‘me‘a ; small child | le‘ mea‘me‘at" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row rule ʻ→ʔ (cf. row tiʻu /tiʔu/)
+    aau: ["paswaw", "paswaw"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "paswaw ADJ small Ney paswaw lwak ankin, yeyk liy meio ley. When a child is small, he can not make a canoe." https://cloud-api.webonary.org/v1/search/entry/abau?text=small; IPA: regular orthography read as written (cf. row kasaw /kasaw/)
+    mus: ["cutkē", "tʃotkiː"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "cutkē cótk-i: pl. lopockē adjective 1 small (of one), little ... cvrke tate tat cutkē tok. My late father was small." https://cloud-api.webonary.org/v1/search/entry/muscogee?text=small; IPA: stated form cótk-i:; row rules c→tʃ, u→o, ē→iː (cf. row cuko /tʃoko/, fēke /fiːki/)
+    osa: ["xóhtą", "xóhtã"],  // Osage dictionary (Webonary, slug 'osage') "𐓐𐓂𐓈𐒰͘ 𐓐𐓂́𐓉𐒰͘ adjective 1 small 2 little 3 fine (e.g., fine raindrops)" https://cloud-api.webonary.org/v1/search/entry/osage?text=small; IPA: script KHA O(acute) EHTA A(nasal) = xóhtą; row rules ą→ã, ht kept (cf. sáhtą /sáhtã/)
+    bm: ["ka dɔgɔ", "ka dɔɡɔ"],  // Bambara dictionary (Webonary, slug 'bambara') "dɔgɔ 1 ɔ́-ɔ́ adj.pred Frn être petit, peu, étroit ... Eng to be small ... Dugusɛjɛ tɛ tɛmɛ dugu kunna, k'a ka dɔgɔ." https://cloud-api.webonary.org/v1/search/entry/bambara?text=dɔgɔ; IPA: quality-verb form with ka like row big 'ka bon'; regular orthography, g→ɡ, tones dropped
+    cak: ["koʼöl", "koʔʊl"],  // Kaqchikel choltzij, kolon chuqa' k'ak'a taq tzij (Kaqchikel Cholchi' / ALMG, 2011), archive.org "ko’öl pequeño" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: ALMG orthography: ʼ→ʔ, ö = lax /ɔ/ (row treats ä/ï/ü as lax ə/ɪ/ʊ) [verifier: Choltzij text confirms 'ko’öl pequeño'. The cak row writes ö as ʊ (köj /kʊx/), not ɔ]
   }
 };

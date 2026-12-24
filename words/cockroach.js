@@ -648,7 +648,7 @@ WORDS.cockroach = {
     pt_br: ["barata", "baˈɾatɐ"],  // Of uncertain origin, perhaps from Latin blatta.
     ru: ["таракан", "tərɐˈkan"],  // Borrowed from a Turkic source.
     ar: ["صرصور", "sˤurˈsˤuːr"],  // Native Arabic reduplicated formation.
-    he: ["ג׳וק", "dʒuk"],  // From Russian жук "beetle" (Wiktionary).
+    he: ["ג׳וק / תיקן", "dʒuk / tiˈkan"],  // From Russian жук "beetle" (Wiktionary).; Second word תיקן: he.wiktionary תיקן (pronunciation ti'''kan''', synonyms ג'וק, מקק); he.wiktionary ג'וק; en.wiktionary 'cockroach' Hebrew translations
     tr: ["hamam böceği", "haˈmam bœdʒeˈi"],  // hamam 'bathhouse' + böcek 'bug', compound.
     fa: ["سوسک", "suːsk"],  // Persian word of uncertain origin.
     sw: ["mende / kombamwiko", "ˈmende / kombaˈmwiko"],  // Native Swahili word.; second word kombamwiko: English Wiktionary, 'kombamwiko' (Swahili) https://en.wiktionary.org/wiki/kombamwiko (2026-12-17)

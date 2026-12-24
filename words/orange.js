@@ -1336,7 +1336,7 @@ WORDS.orange = {
     cs: ["pomeranč", "ˈpomɛrantʃ"],
     sk: ["pomaranč", "ˈpomarantʃ"],
     sl: ["pomaranča", "pɔmaˈraːntʃa"], // was ["pomaranča", "pɔmaˈɾaːntʃa"] (vi dialect rules 2026-10-06)
-    sr: ["наранџа", "nǎraːndʒa"], // was ["наранџа", "ˈnarandʒa"] (vi dialect rules 2026-10-06)
+    sr: ["наранџа / поморанџа", "nǎraːndʒa / pomǒraːndʒa"], // was ["наранџа", "ˈnarandʒa"] (vi dialect rules 2026-10-06); Second word поморанџа: en.wiktionary 'поморанџа' (Serbo-Croatian, sh-IPA помо̀ра̄нџа, labelled Bosnia, Serbia; synonyms на̀ра̄нџа)
     bg: ["портокал", "portoˈkal"], // was ["портокал", "pɔrtoˈkal"] (vi dialect rules 2026-10-06)
     lt: ["apelsinas", "ɐpʲɛlʲˈsʲɪnɐs"], // was ["apelsinas", "apɛlʲˈsʲinɐs"] (vi dialect rules 2026-10-06)
     lv: ["apelsīns", "apɛlˈsiːns"],

@@ -1006,6 +1006,7 @@ WORDS.money = {
     crx: "plain",
   },
   family2: {
+    km: "coin",
     ms: "coin",
   },
   routes: {
@@ -1062,7 +1063,7 @@ WORDS.money = {
     lld: ["muneida", "muˈnɛida"],
     mg: ["vola", "ˈvula"],  // No opened source supports the route.
     nog: ["акша", "aqˈʃa"],  // Route by resemblance to the neighbouring forms (kk,ba,ky); no etymology of its own.
-    om: ["qarshii", "kʼarʃiː"],
+    om: ["qarshii / maallaqa", "kʼarʃiː / maːlːakʼa"],  // Second word maallaqa: Tilahun Gamta, Comprehensive Oromo-English Dictionary (COED) 2004 (archive.org oromoo-coed), s.v. maallaqa; Mawadza & Ayanso, Oromo-English/English-Oromo Dictionary & Phrasebook 2017 (archive.org english-oromo); IPA from the Qubee table in en.wikipedia 'Oromo language' (q=kʼ, doubled letters = length/gemination, as in the row's kʼarʃiː)
     pap: ["plaka / sèn", "plaka / sɛn"],  // second word sèn: English Wiktionary, 'sèn' and 'plaka' (Papiamentu) https://en.wiktionary.org/wiki/sèn (2026-12-17)
     pcm: ["mọní", "mɔni"],
     rcf: ["larzan", "larzã"],  // Route by resemblance to the neighbouring forms (mfe); no etymology of its own.
@@ -1087,7 +1088,7 @@ WORDS.money = {
     ko_jeju: ["돈", "ton"],
     lo: ["ເງິນ", "ŋɤn˧˥"],  // Also 'silver'; from Proto-Southwestern Tai *ŋɯənᴬ, from Old Chinese 銀 'silver' — cognate with Sino-Vietnamese ngân (as in ngân hàng 銀行 'bank') and Japanese 銀 gin (Wiktionary เงิน).
     th: ["เงิน", "ŋɤn˧"],  // Also 'silver'; from Proto-Southwestern Tai *ŋɯənᴬ, from Old Chinese 銀 'silver' — cognate with Sino-Vietnamese ngân (as in ngân hàng 銀行 'bank') and Japanese 銀 gin (Wiktionary เงิน).
-    km: ["ប្រាក់", "prak"],
+    km: ["ប្រាក់ / លុយ", "prak / luj"],  // Second word លុយ: en.wiktionary.org: លុយ (Khmer, Etymology 2) and 'money' translation table
     hi: ["पैसा", "pɛːsaː"],
     kk: ["ақша", "ɑqˈʃɑ"],  // Ultimately from Proto-Turkic *āk 'white'.
     zh: ["钱", "tɕʰjɛn˧˥"],  // Originally a coin.

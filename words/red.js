@@ -1521,7 +1521,7 @@ WORDS.red = {
     mg: ["mena", "ˈmena"],
     ain: ["フレ", "hure"],
     fi: ["punainen", "ˈpunɑinen"],
-    hu: ["piros", "ˈpiroʃ"],
+    hu: ["piros / vörös", "ˈpiroʃ / ˈvørøʃ"],  // Second word vörös: English Wiktionary 'vörös' (Hungarian) and 'piros'; wordfreq Hungarian Zipf frequencies
     ohu: ["veres", "ˈvereʃ"],
     el: ["κόκκινο", "ˈkocino"],
     nl: ["rood", "roːt"],

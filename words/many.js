@@ -641,6 +641,7 @@ WORDS.many = {
     egy_dem: "plain",
   },
   family2: {
+    cs: "plain",
     gu: "plain",
     sk: "managaz",
     yi: "polhus",
@@ -716,7 +717,7 @@ WORDS.many = {
     crh: ["çoq", "tʃoq"],  // Wiktionary çoq "much, many"; Savelyev Turkic (lexibank) čoḳ [tɕoq]
     crk: ["ᒥᐦᒉᐟ", "mihtʃeːt"],  // itwêwina Plains Cree dictionary (Wolvengrey CW / Maskwacîs MD), syllabics as given by itwêwina: mihcêt 'many, much, lots' (CW), 'Many, a good number' (MD)
     crt: ["lox", "lox"],  // IDS (lexibank ids) lox (Chorote, much, many; countable — asaʔa non-countable)
-    cs: ["mnoho", "ˈmnoɦo"],  // Wiktionary mnoho [ˈmnoɦo] "many, much"; IDS mnoho; moc
+    cs: ["mnoho / hodně", "ˈmnoɦo / ˈɦodɲɛ"],  // Wiktionary mnoho [ˈmnoɦo] "many, much"; IDS mnoho; moc; Second word hodně: English Wiktionary 'hodně' and 'mnoho' (Czech; further reading PSJČ/SSJČ/IJP); wordfreq Czech
     cu: ["мъногъ", "mŭnoɡŭ"],  // Wiktionary (Old Church Slavonic) мъногъ mŭnogŭ "many, great"; IDS/DiACL mŭnogŭ
     cy: ["llawer", "ˈɬauɛr"],  // en.Wiktionary llawer "a lot; much; many" /ˈɬau̯.ɛr/; IDS
     da: ["mange", "ˈmɑŋə"],  // Wiktionary Danish 'mange' [ˈmɑŋə] (plural of mangen); diacl MANY 'mange'; Danish Swadesh list
@@ -1052,7 +1053,7 @@ WORDS.many = {
     eu: ["asko", "as̺ko"],  // Euskaltzaindiaren Hiztegia (Basque Academy dictionary), s.v. asko; IPA fr.wiktionary asko "asko zenbtz. 'Kopuru handi zehaztugabea adierazten duen hitza.' Irakasle asko bildu zen. — fr.wikt: asko {{pron|as̺.ko|eu}} Beaucoup" https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&task=bilaketa&Itemid=410&lang=eu&query=asko; IPA: fr.wiktionary pronunciation as̺.ko; apical s̺ as in row (s̺abel)
     mi: ["maha", "maha"],  // Te Aka Māori Dictionary, s.v. maha "maha (stative) be many, numerous, abundant - usually takes the prefix toko- when referring to people" https://maoridictionary.co.nz/search?keywords=maha; IPA: regular Māori orthography (h=/h/, short vowels), as row samples (wai /wai)
     gd: ["mòran", "ˈmoːɾan"],  // Am Faclair Beag (faclair.com), s.v. mòran; en.wiktionary mòran (IPA ref. Oftedal, Borgstrøm 1937) "Faclair Beag: '1 a lot, many (followed by the gen. pl.) 2 a great deal of, much 3 multitude', pron. /moːran/; Wiktionary IPA /ˈmoːɾan/" https://www.faclair.com/?txtSearch=mòran; IPA: Wiktionary IPA citing Oftedal/Borgstrøm; matches row mòr /moːɾ
-    mg: ["maro", "ˈmaru"],  // Tenymalagasy (Malagasy dictionary and encyclopedia), s.v. maro "maro — mpamaritra; English: many; French: beaucoup, nombreux" https://tenymalagasy.org/bins/teny2/maro; IPA: regular Malagasy orthography: final o = /u/, penultimate stress, as row (rano /ˈranu)
+    mg: ["maro / betsaka", "ˈmaru / ˈbetsaka"],  // Tenymalagasy (Malagasy dictionary and encyclopedia), s.v. maro "maro — mpamaritra; English: many; French: beaucoup, nombreux" https://tenymalagasy.org/bins/teny2/maro; IPA: regular Malagasy orthography: final o = /u/, penultimate stress, as row (rano /ˈranu); Second word betsaka: Tenymalagasy.org (Rakibolana sy Rakipahalalana malagasy), entries betsaka and maro; mg.wiktionary betsaka; en.wiktionary betsaka
     sah: ["элбэх", "elˈbex"],  // Sakha–Russian dictionary (sakhatyla.ru), s.v. элбэх "элбэх даҕ. многочисленный; обильный; много — элбэх сүөһү многочисленный скот, много скота" IPA: regular Sakha orthography final stress as in row улахан /ulaˈxan
     cv: ["нумай", "nuˈmaj"],  // ru.wiktionary нумай (Chuvash), example from the Chuvash bilingual corpus (ru.corpus.chv.su) "нумай {{transcription|nuˈmaj}} # много — 'Кӗслине лайӑх кала, нумай юрӑ юрла' (Играй складно, пой много песен)" IPA: ru.wiktionary transcription nuˈmaj
     mhr: ["шуко", "ʃuˈko"],  // ru.wiktionary шуко (Meadow Mari) "шуко {{transcriptions|ʃuko}} # многие # много" IPA: ru.wiktionary transcription ʃuko; stress on the last full vowel (Meadow Mari rule), as row кугу /kuˈɡu

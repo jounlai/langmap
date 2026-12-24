@@ -1016,7 +1016,7 @@ WORDS.know = {
     mdh: ["amad", "ʔaˈmad"],  // ABVD.
     mdr: ["wissang", "wisːaŋ"],  // Wiktionary.
     meu: ["diba", "diba"],  // ABVD.
-    mg: ["mahalala", "mahaˈlala"],  // WOLD.
+    mg: ["mahalala / mahafantatra", "mahaˈlala / mahaˈfantaʈʂa"],  // WOLD.; Second word mahafantatra: Tenymalagasy.org, entry mahafantatra; mg.wiktionary mahafantatra
     mi: ["mōhio", "moːhio"],  // Wiktionary.
     mk: ["знае", "ˈznaɛ"],  // Wiktionary.
     mkz: ["maene", "maene"],  // ABVD (lexibank abvd).

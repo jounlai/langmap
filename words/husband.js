@@ -1036,6 +1036,7 @@ WORDS.husband = {
     ar_ye: "zawj",
   },
   family2: {
+    om: "house",
     my: "man",
     kn: "own",
     no: "man",
@@ -1147,7 +1148,7 @@ WORDS.husband = {
     orh: ["ətirkən", "ətirkən"],  // The word for man is ɲɪray (Wiktionary, WOLD).
     ceb: ["bana", "ˈbana"],
     ilo: ["asawa", "ʔaˈsawa"],
-    sd: ["گھوٽ", "ɡʱoːʈʊ"],
+    sd: ["گھوٽ / مڙس", "ɡʱoːʈʊ / mʊɽsʊ"],  // Second word مڙس: SLA online dictionaries, entry 'husband'; Wiktionary 'مڙس' (Sindhi)
     pa: ["ਪਤੀ", "pət̪iː"],
     mr: ["नवरा", "nəʋɾa"],
     gu: ["પતિ", "ˈpəti"],
@@ -1785,7 +1786,7 @@ WORDS.husband = {
     ksb: ["mghoshi", "mɣoʃi"],  // The same word as "man" (TLS male: mghoshi).
     lua: ["mulume", "mulume"],  // The same word means man.
     nyo: ["iba", "iba"],
-    om: ["dhirsa", "ɗirsa"],  // The word for man is dhiira (Wiktionary).
+    om: ["dhirsa / abbaa manaa", "ɗirsa / abːaː manaː"],  // The word for man is dhiira (Wiktionary).; Second word abbaa manaa: Tilahun Gamta COED 2004 s.v. abbaa manaa, abbaa warraa; Mawadza & Ayanso Phrasebook 2017; IPA from the Qubee table and the row's own abbaa = abːaː (father cell), mana (house cell)
     rim: ["mughosia", "muɣosia"],  // Mughosia is the person noun of -ghosia 'male'.
     rn: ["umugabo", "umuɡabo"],  // Umugabo is also the word for 'man'.
     sbp: ["mgosi", "mɡosi"],  // The same word as "man" (male: uwugosi).

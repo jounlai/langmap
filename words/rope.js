@@ -669,6 +669,7 @@ WORDS.rope = {
     vi_mid: "day",
   },
   family2: {
+    sr: "plain",
     tl: "calis",
     es_mx: "chorda",
     es_ve: "chorda",
@@ -1009,7 +1010,7 @@ WORDS.rope = {
     sm: ["maea", "maea"],  // ABVD Samoan (#118) maea 'rope'; DiACL maea
     so: ["xarig", "ħariɡ"],  // en.wiktionary xarig (Somali noun: rope)
     sq: ["litar", "liˈtaɾ"],  // Wiktionary Albanian litar (rope) /liˈtaɾ/
-    sr: ["уже", "ûʒe"],  // Wiktionary Serbo-Croatian uže/уже (rope, cord) /ûʒe/
+    sr: ["уже / конопац", "ûʒe / kǒnopats"],  // Wiktionary Serbo-Croatian uže/уже (rope, cord) /ûʒe/; Second word конопац: en.wiktionary 'конопац' (Serbo-Croatian, sh-IPA ко̀нопац): rope, cord
     srm: ["tatái", "tatái"],  // WOLD Saramaccan 'tatái' [t a t á i] 'the rope'. Row writes surface = IPA
     ssf: ["qlhiw", "qɬiw"],  // ABVD Thao B96 (#241) qlhiw 'rope'
     ssw: ["intsambo", "intsambo"],  // Wiktionary entry intsambo (Swazi; rope, string) via kaikki.org Swazi dump
@@ -1083,7 +1084,7 @@ WORDS.rope = {
     ceb: ["lubid", "ˈlubid"],  // en.wiktionary Cebuano lubid "rope" (< Proto-Philippine *lúbid); rope translations lubid; ABVD Cebuano (#153) písi "rope" (string, not taken)
     pl: ["lina", "ˈlina"],  // en.Wiktionary 'rope' translations (thick, strong string: lina, sznur) + Polish entry lina /ˈli.na/ 'line, rope, cord', borrowed from Middle High German līne
     uk: ["мотузка", "moˈtuzkɐ"],  // en.Wiktionary 'rope' translations (вірьовка, мотузка, шворка, верве́чка) + Ukrainian entry мотузка [moˈtuzkɐ] 'rope', from Proto-Slavic *motovǫzъ; chosen over вірьовка, which Wiktionary marks as borrowed from Russian верёвка
-    cs: ["lano", "ˈlano"],  // en.Wiktionary 'rope' translations (thick, strong string: lano) + Czech entry lano [ˈlano] 'rope, cable', from Middle High German lanne; provaz [ˈprovas] 'rope, cord' is the thinner cord
+    cs: ["lano / provaz", "ˈlano / ˈprovas"],  // en.Wiktionary 'rope' translations (thick, strong string: lano) + Czech entry lano [ˈlano] 'rope, cable', from Middle High German lanne; provaz [ˈprovas] 'rope, cord' is the thinner cord; Second word provaz: English Wiktionary 'provaz' and 'lano' (Czech); wordfreq Czech
     sk: ["lano", "ˈlanɔ"],  // en.Wiktionary 'rope' translations (thick, strong string: lano) + Slovak entry lano /ˈɫanɔ/ 'rope, cable', from Middle High German lanne; l as in the row's popol
     da: ["tov", "tˢɒw"],  // en.Wiktionary 'rope' translations (tov, reb) + Danish entry tov /tɔv/ [tˢɒw] 'rope', from Old Norse tog, taug (Proto-Germanic *taugō); reb has no Danish entry to give its pronunciation
     no: ["tau", "tæʉ̯"],  // en.Wiktionary 'rope' translations (Bokmål tau, rep, reip) + Bokmål entry tau /tæʉ̯/ 'a rope', from Danish toug, Old Norse tog; rep has no pronunciation in its entry

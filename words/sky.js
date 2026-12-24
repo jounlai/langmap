@@ -783,6 +783,7 @@ WORDS.sky = {
     kwk: "plain",
   },
   family2: {
+    cs: "plain",
     nl: "plain",
     hi: "akasa",
   },
@@ -891,7 +892,7 @@ WORDS.sky = {
     crh: ["kök", "køk"],  // Wiktionary entry kök (1. sky); Savelyev Turkic kok
     crs: ["lesyel", "lesjel"],  // WOLD Seychelles Creole lesyel [lesjel]
     crt: ["poleʔ", "poleʔ"],  // IDS (lexibank ids) Chorote SKY poleʔ (also HEAVEN)
-    cs: ["nebe", "ˈnɛbɛ"],  // Wiktionary nebe (sky) IPA; IDS nebe (first), IE-CoR, NorthEuraLex
+    cs: ["nebe / obloha", "ˈnɛbɛ / ˈobloɦa"],  // Wiktionary nebe (sky) IPA; IDS nebe (first), IE-CoR, NorthEuraLex; Second word obloha: English Wiktionary 'obloha' and 'nebe' (Czech; further reading PSJČ/SSJČ/IJP); wordfreq Czech
     csb: ["niebò", "ˈɲɛbwɛ"],  // Wiktionary Kashubian niebò (sky) IPA; IE-CoR niebò
     cu: ["небо", "nebo"],  // Wiktionary OCS небо (heaven; sky) — sky-word that is also heaven; IDS nebo, IE-CoR nebo (sky); IPA after IE-CoR [nɛbɔ] in row style
     da: ["himmel", "ˈheml̩"],  // Wiktionary Danish 'himmel' /heməl/ [ˈheml̩] 'sky' (first sense); Danish Swadesh list; IDS/IE-CoR/NorthEuraLex himmel

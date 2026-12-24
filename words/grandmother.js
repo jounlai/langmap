@@ -909,7 +909,7 @@ WORDS.grandmother = {
     vi_c: ["bà nội", "ɓaː˦˨ noj˧˩"],  // Literally 'inside grandmother'; mother's mother: bà ngoại, 'outside grandmother'.
     vi_s: ["bà nội", "ɓaː˨˩ noj˨˩˨"],  // Literally 'inside grandmother'; mother's mother: bà ngoại, 'outside grandmother'.
     th: ["ย่า", "jaː˥˩"],  // Father's mother; mother's mother: ยาย yaai, two unrelated words.
-    km: ["ជីដូន", "ciː ˈɗoun"],  // One word for either grandmother; in everyday speech យាយ yiey is also common.
+    km: ["ជីដូន / យាយ", "ciː ˈɗoun / jiəj"],  // One word for either grandmother; in everyday speech យាយ yiey is also common.; Second word យាយ: en.wiktionary.org: យាយ (Khmer) and 'grandmother' translation table
     my: ["အဘွား", "ʔəpʰwá"],  // One word for either grandmother (ဘွားဘွား is the affectionate form).
     id: ["nenek", "ˈnɛnɛʔ"],  // One word for either grandmother; the Dutch loan oma is also common in cities.
     ms: ["nenek", "ˈneneʔ"],  // One word for either grandmother; it once meant a grandparent of either sex.

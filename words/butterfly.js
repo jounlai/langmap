@@ -994,6 +994,9 @@ WORDS.butterfly = {
     khq: "plain",
     ts: "plain",
   },
+  family2: {
+    hu: "plain",
+  },
   routes: {
     fifalda: {"color":"#2563eb","emoji":"🦋","en":"Proto-Germanic *fifaldǭ (fiðrildi, fjäril, fifaltra)","ja":"ゲルマン祖語 *fifaldǭ (fiðrildi, fjäril, fifaltra)","ko":"게르만 조어 *fifaldǭ (fiðrildi, fjäril, fifaltra)","zh":"原始日耳曼语 *fifaldǭ (fiðrildi, fjäril, fifaltra)","yue":"原始日耳曼語 *fifaldǭ (fiðrildi, fjäril, fifaltra)","vi":"tiếng German nguyên thủy *fifaldǭ (fiðrildi, fjäril, fifaltra)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fifaldǭ (fiðrildi, fjäril, fifaltra)","id":"Proto-Jermanik *fifaldǭ (fiðrildi, fjäril, fifaltra)","hi":"आदि-जर्मनिक *fifaldǭ (fiðrildi, fjäril, fifaltra)","de":"urgermanisch *fifaldǭ (fiðrildi, fjäril, fifaltra)","fr":"le proto-germanique *fifaldǭ (fiðrildi, fjäril, fifaltra)","it":"il protogermanico *fifaldǭ (fiðrildi, fjäril, fifaltra)","es":"el protogermánico *fifaldǭ (fiðrildi, fjäril, fifaltra)","pt":"o protogermânico *fifaldǭ (fiðrildi, fjäril, fifaltra)","ru":"прагерманское *fifaldǭ (fiðrildi, fjäril, fifaltra)","uk":"прагерманське *fifaldǭ (fiðrildi, fjäril, fifaltra)","ar":"الجرمانية الأم *fifaldǭ (fiðrildi، fjäril، fifaltra)","he":"הפרוטו-גרמאנית *fifaldǭ (fiðrildi, fjäril, fifaltra)","sw":"Kijerumani asilia *fifaldǭ (fiðrildi, fjäril, fifaltra)"},
     butorfleoge: {"color":"#d97706","emoji":"🧈","en":"Old English butorflēoge (butterfly, butterflee, bataflae)","ja":"古英語 butorflēoge (butterfly, butterflee, bataflae)","ko":"고대 영어 butorflēoge (butterfly, butterflee, bataflae)","zh":"古英语 butorflēoge (butterfly, butterflee, bataflae)","yue":"古英語 butorflēoge (butterfly, butterflee, bataflae)","vi":"tiếng Anh cổ butorflēoge (butterfly, butterflee, bataflae)","th":"ภาษาอังกฤษเก่า butorflēoge (butterfly, butterflee, bataflae)","id":"bahasa Inggris Kuno butorflēoge (butterfly, butterflee, bataflae)","hi":"पुरानी अंग्रेज़ी butorflēoge (butterfly, butterflee, bataflae)","de":"altenglisch butorflēoge (butterfly, butterflee, bataflae)","fr":"le vieil anglais butorflēoge (butterfly, butterflee, bataflae)","it":"l'inglese antico butorflēoge (butterfly, butterflee, bataflae)","es":"el inglés antiguo butorflēoge (butterfly, butterflee, bataflae)","pt":"o inglês antigo butorflēoge (butterfly, butterflee, bataflae)","ru":"древнеанглийское butorflēoge (butterfly, butterflee, bataflae)","uk":"давньоанглійське butorflēoge (butterfly, butterflee, bataflae)","ar":"الإنجليزية القديمة butorflēoge (butterfly، butterflee، bataflae)","he":"האנגלית העתיקה butorflēoge (butterfly, butterflee, bataflae)","sw":"Kiingereza cha Kale butorflēoge (butterfly, butterflee, bataflae)"},
@@ -1147,7 +1150,7 @@ WORDS.butterfly = {
     xal: ["эрвәкә", "erwækæ"],  // Same Mongolic root as Khalkha эрвээхэй.
     fi: ["perhonen", "ˈperhonen"],
     et: ["liblikas", "ˈliblikɑs"],
-    hu: ["lepke", "ˈlɛpkɛ"],  // pillangó is the common alternative, also recorded by IDS.
+    hu: ["lepke / pillangó", "ˈlɛpkɛ / ˈpilːɒŋɡoː"],  // pillangó is the common alternative, also recorded by IDS.; Second word pillangó: English Wiktionary 'pillangó' and 'lepke' (Hungarian); wordfreq Hungarian
     krl: ["liipukkaini", "ˈliːpukːɑini"],
     olo: ["liipukku", "ˈliːpukːu"],
     vep: ["lipkaine", "ˈlipkaine"],

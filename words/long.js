@@ -1124,7 +1124,7 @@ WORDS.long = {
     sms: ["kuʹǩǩ", "ˈkucːçʲɘ"],  // UraLex + NorthEuraLex.
     so: ["dheer", "ɖeːr"],  // Wiktionary.
     sq: ["i gjatë", "i ˈɟatə"],  // Wiktionary + IDS.
-    sr: ["дуг", "dûɡ"],  // Wiktionary + DiACL.
+    sr: ["дуг / дугачак", "dûɡ / duɡǎtʃak"],  // Wiktionary + DiACL.; Second word дугачак: en.wiktionary 'дугачак' (Serbo-Croatian adjective, sh-IPA дуга̀чак): long
     srh: ["daruz", "daɾuz"],  // IE-CoR.
     srm: ["lánga", "láŋɡa"],  // lexibank wold (Saramaccan).
     ssf: ["makuliush", "makuliuʃ"],  // ABVD.

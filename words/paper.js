@@ -845,6 +845,9 @@ WORDS.paper = {
     atj: "plain",
     nrf_gg: "papyrus",
   },
+  family2: {
+    sd: "kaghaz",
+  },
   routes: {
     papyrus: {"color":"#2563eb","emoji":"📜","en":"from Latin papyrus (papier, papel, Papier)","ja":"ラテン語 papyrus から（papier, papel, Papier）","ko":"라틴어 papyrus에서 (papier, papel, Papier)","zh":"源自拉丁语 papyrus（papier, papel, Papier）","yue":"源自拉丁文 papyrus（papier, papel, Papier）","vi":"từ tiếng Latinh papyrus (papier, papel, Papier)","th":"จากภาษาละติน papyrus (papier, papel, Papier)","id":"dari bahasa Latin papyrus (papier, papel, Papier)","hi":"लैटिन papyrus से (papier, papel, Papier)","de":"aus lateinisch papyrus (papier, papel, Papier)","fr":"du latin papyrus (papier, papel, Papier)","it":"dal latino papyrus (papier, papel, Papier)","es":"del latín papyrus (papier, papel, Papier)","pt":"do latim papyrus (papier, papel, Papier)","ru":"из латинского papyrus (papier, papel, Papier)","uk":"з латинського papyrus (papier, papel, Papier)","ar":"من اللاتينية papyrus (papier, papel, Papier)","he":"מ-papyrus הלטינית (papier, papel, Papier)","sw":"kutoka Kilatini papyrus (papier, papel, Papier)"},
     charta: {"color":"#0891b2","emoji":"🗺️","en":"from Greek chartēs (χαρτί, carta, kertas)","ja":"ギリシャ語 chartēs から（χαρτί, carta, kertas）","ko":"그리스어 chartēs에서 (χαρτί, carta, kertas)","zh":"源自希腊语 chartēs（χαρτί, carta, kertas）","yue":"源自希臘文 chartēs（χαρτί, carta, kertas）","vi":"từ tiếng Hy Lạp chartēs (χαρτί, carta, kertas)","th":"จากภาษากรีก chartēs (χαρτί, carta, kertas)","id":"dari bahasa Yunani chartēs (χαρτί, carta, kertas)","hi":"यूनानी chartēs से (χαρτί, carta, kertas)","de":"aus griechisch chartēs (χαρτί, carta, kertas)","fr":"du grec chartēs (χαρτί, carta, kertas)","it":"dal greco chartēs (χαρτί, carta, kertas)","es":"del griego chartēs (χαρτί, carta, kertas)","pt":"do grego chartēs (χαρτί, carta, kertas)","ru":"из греческого chartēs (χαρτί, carta, kertas)","uk":"з грецького chartēs (χαρτί, carta, kertas)","ar":"من اليونانية chartēs (χαρτί, carta, kertas)","he":"מ-chartēs היוונית (χαρτί, carta, kertas)","sw":"kutoka Kigiriki chartēs (χαρτί, carta, kertas)"},
@@ -1096,7 +1099,7 @@ WORDS.paper = {
     ro: ["hârtie", "hɨrˈtije"],
     ru: ["бумага", "bʊˈmaɡə"],  // Of uncertain origin; Vasmer proposes a source in a word for cotton.
     gd: ["pàipear", "ˈpʰɛːʰpəɾ"],
-    sd: ["پنو", "pənoː"],
+    sd: ["پنو / ڪاغذ", "pənoː / kaːɣazʊ"],  // Second word ڪاغذ: Wiktionary 'ڪاغذ' (Sindhi), citing CLE and Stack p.117; Wiktionary 'paper' translation table; SLA online dictionaries, entry 'paper'
     es: ["papel", "paˈpel"],  // From Old Catalan paper, from Latin papȳrus.
     srn: ["papira", "papira"],
     tl: ["papel", "paˈpel"],

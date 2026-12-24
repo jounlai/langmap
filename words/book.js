@@ -1137,6 +1137,7 @@ WORDS.book = {
     cjm: "plain",
   },
   family2: {
+    ne: "pustaka",
     tl: "liber",
     ku: "kitab",
   },
@@ -1234,7 +1235,7 @@ WORDS.book = {
     pa: ["ਕਿਤਾਬ", "kɪˈtaːb"],
     gu: ["પુસ્તક", "ˈpustək"],
     mr: ["पुस्तक", "ˈpustək"],
-    ne: ["किताब", "kitaːb"],
+    ne: ["किताब / पुस्तक", "kitaːb / pustʌk"],  // Second word पुस्तक: Wiktionary 'किताब' and 'पुस्तक' (Nepali); Wiktionary 'book' translation table
     si: ["පොත", "potə"],
     or: ["ବହି", "bɔhi"],
     as: ["কিতাপ", "kitap"],

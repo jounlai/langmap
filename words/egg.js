@@ -1186,6 +1186,9 @@ WORDS.egg = {
     alq: "wawali",
     fai: "plain",
   },
+  family2: {
+    ne: "plain",
+  },
   routes: {
     owyom: {"color":"#2563eb","emoji":"🥚","en":"Proto-Indo-European *h₂ōwyóm (αυγό, ձու, vezë)","ja":"印欧祖語 *h₂ōwyóm (αυγό, ձու, vezë)","ko":"인도유럽 조어 *h₂ōwyóm (αυγό, ձու, vezë)","zh":"原始印欧语 *h₂ōwyóm (αυγό, ձու, vezë)","yue":"原始印歐語 *h₂ōwyóm (αυγό, ձու, vezë)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ōwyóm (αυγό, ձու, vezë)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ōwyóm (αυγό, ձու, vezë)","id":"Proto-Indo-Eropa *h₂ōwyóm (αυγό, ձու, vezë)","hi":"आदि-भारोपीय *h₂ōwyóm (αυγό, ձու, vezë)","de":"urindogermanisch *h₂ōwyóm (αυγό, ձու, vezë)","fr":"le proto-indo-européen *h₂ōwyóm (αυγό, ձու, vezë)","it":"il protoindoeuropeo *h₂ōwyóm (αυγό, ձու, vezë)","es":"el protoindoeuropeo *h₂ōwyóm (αυγό, ձու, vezë)","pt":"o proto-indo-europeu *h₂ōwyóm (αυγό, ձու, vezë)","ru":"праиндоевропейское *h₂ōwyóm (αυγό, ձու, vezë)","uk":"праіндоєвропейське *h₂ōwyóm (αυγό, ձու, vezë)","ar":"الهندو-أوروبية الأم *h₂ōwyóm (αυγό، ձու، vezë)","he":"הפרוטו-הודו-אירופית *h₂ōwyóm (αυγό, ձու, vezë)","sw":"Kihindi-Kiulaya asilia *h₂ōwyóm (αυγό, ձու, vezë)"},
     ajja: {"color":"#d97706","emoji":"🐣","en":"Proto-Germanic *ajją (egg, Ei, ägg)","ja":"ゲルマン祖語 *ajją (egg, Ei, ägg)","ko":"게르만 조어 *ajją (egg, Ei, ägg)","zh":"原始日耳曼语 *ajją (egg, Ei, ägg)","yue":"原始日耳曼語 *ajją (egg, Ei, ägg)","vi":"tiếng German nguyên thủy *ajją (egg, Ei, ägg)","th":"ภาษาเจอร์แมนิกดั้งเดิม *ajją (egg, Ei, ägg)","id":"Proto-Jermanik *ajją (egg, Ei, ägg)","hi":"आदि-जर्मेनिक *ajją (egg, Ei, ägg)","de":"urgermanisch *ajją (egg, Ei, ägg)","fr":"le proto-germanique *ajją (egg, Ei, ägg)","it":"il protogermanico *ajją (egg, Ei, ägg)","es":"el protogermánico *ajją (egg, Ei, ägg)","pt":"o protogermânico *ajją (egg, Ei, ägg)","ru":"прагерманское *ajją (egg, Ei, ägg)","uk":"прагерманське *ajją (egg, Ei, ägg)","ar":"الجرمانية الأم *ajją (egg، Ei، ägg)","he":"הפרוטו-גרמאנית *ajją (egg, Ei, ägg)","sw":"Kijerumani asilia *ajją (egg, Ei, ägg)"},
@@ -1387,7 +1390,7 @@ WORDS.egg = {
     to: ["foʻi manu", "foʔi manu"],
     pa: ["ਆਂਡਾ", "aːɳɖaː"],
     pnb: ["آنڈا", "aːɳɖaː"],
-    ne: ["अण्डा", "ʌɳɖaː"],
+    ne: ["अण्डा / फुल", "ʌɳɖaː / pʰul"],  // Second word फुल: Turner, A Comparative and Etymological Dictionary of the Nepali Language (DSAL), entries अण्डा p.10 and फुल् p.408; Wiktionary 'फुल' (Nepali)
     mr: ["अंडे", "əɳɖe"],
     gu: ["ઈંડું", "iɳɖũ"],
     si: ["බිත්තරය", "bittərəjə"],
@@ -1422,7 +1425,7 @@ WORDS.egg = {
     ha: ["ƙwai", "kʼʷái"],
     wo: ["nen", "nɛn"],
     so: ["ukun", "ukun"],
-    om: ["hanqaaquu", "hankʼaːkʼuː"],
+    om: ["hanqaaquu / killee", "hankʼaːkʼuː / kilːeː"],  // Second word killee: Mawadza & Ayanso, Oromo-English Dictionary & Phrasebook 2017; Tilahun Gamta COED 2004 s.v. killee, kallee, anqaaquu; IPA from the Qubee table
     rw: ["igi", "iɡi"],
     rn: ["igi", "iɡi"],
     xh: ["iqanda", "iǃaːnda"],

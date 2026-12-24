@@ -1203,6 +1203,9 @@ WORDS.person = {
     tcs: "mann",
   },
   family2: {
+    sr: "plain",
+    sv: "persona",
+    az: "adamar",
     ml: "plain",
     gu: "manusa",
   },
@@ -1250,7 +1253,7 @@ WORDS.person = {
     en: ["person", "ˈpɜːsən"],
     de: ["Mensch", "mɛnʃ"],
     nl: ["mens", "mɛns"],
-    sv: ["människa", "ˈmɛnːɪɧa"],
+    sv: ["människa / person", "ˈmɛnːɪɧa / pɛˈʂuːn"],  // Second word person: en.wiktionary 'person' (Swedish), IPA /pɛrˈsuːn/ [pɛˈʂuːn]; sv.wiktionary 'person' = 'en människa'; Lexin 'person — människa, individ'
     da: ["menneske", "ˈmɛnəsɡə"],
     no: ["menneske", "ˈmɛnːəskə"],
     fr: ["personne", "pɛʁsɔn"],
@@ -1265,7 +1268,7 @@ WORDS.person = {
     cs: ["člověk", "ˈtʃlovjɛk"],
     sk: ["človek", "ˈtʃlovek"],
     bg: ["човек", "tʃoˈvɛk"],
-    sr: ["човек", "tʃôʋek"],
+    sr: ["човек / особа", "tʃôʋek / ôsoba"],  // Second word особа: en.wiktionary 'особа' (Serbo-Croatian, IPA /ôsoba/): person
     hr: ["čovjek", "tʃǒʋjek"],
     sl: ["človek", "ˈtʃlɔːʋɛk"],
     el: ["άνθρωπος", "ˈanθɾopos"],
@@ -1313,7 +1316,7 @@ WORDS.person = {
     gd: ["duine", "ˈt̪ɯɲə"],
     br: ["den", "deːn"],
     mn: ["хүн", "xuŋ"],
-    az: ["insan", "inˈsɑn"],
+    az: ["insan / adam", "inˈsɑn / ɑˈdɑm"],  // Second word adam: en.wiktionary.org/wiki/adam (Azerbaijani noun 'human, person', IPA [ɑˈdɑm]); en.wiktionary 'person' translation table (az: adam, insan); obastan.com/soz/az/adam
     kk: ["адам", "ɑˈdɑm"],
     ky: ["адам", "ɑˈdɑm"],
     uz: ["odam", "ɒˈdam"],

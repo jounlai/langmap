@@ -498,6 +498,7 @@ WORDS.airplane = {
     osa: "flyer",
   },
   family2: {
+    km: "ship",
     ch: "flat",
     ky: "flyer",
     bn: "chariot",
@@ -1599,7 +1600,7 @@ WORDS.airplane = {
     ki: ["ndege", "ndɛɣɛ"],  // Wiktionary: borrowed from Swahili ndege bird, airplane
     kk: ["ұшақ", "ʊˈʃɑq"],  // Wiktionary: ұш- fly + -ақ, calque of Turkish uçak
     kl: ["timmisartoq", "timːisaʁtoq"],  // Wiktionary timmisartoq
-    km: ["យន្តហោះ", "jŭən hɑh"],  // Wiktionary: យន្ត (yantra, machine) + ហោះ fly
+    km: ["យន្តហោះ / កប៉ាល់ហោះ", "jŭən hɑh / kaʔˈpal hɑh"],  // Wiktionary: យន្ត (yantra, machine) + ហោះ fly; Second word កប៉ាល់ហោះ: en.wiktionary.org: កប៉ាល់ហោះ (Khmer) and 'airplane' translation table
     kn: ["ವಿಮಾನ", "ʋimaːna"],  // Wiktionary: from Sanskrit vimāna, the flying chariot of the gods
     ko: ["비행기", "pihɛŋɡi"],  // Wiktionary: from Japanese 飛行機
     kok: ["विमान", "ʋimaːn"],  // Wiktionary: from Sanskrit vimāna, the flying chariot of the gods

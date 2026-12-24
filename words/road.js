@@ -796,6 +796,7 @@ WORDS.road = {
     pkar: "plain",
   },
   family2: {
+    ne: "sadak",
     tl: "plain",
     kn: "rasta",
     te: "raido",
@@ -1204,7 +1205,7 @@ WORDS.road = {
     nch: ["ojtli", "ˈohtɬi"],  // Wiktionary.
     nci: ["ohtli", "ˈoʔtɬi"],  // Wiktionary.
     nd: ["indlela", "indɮela"],  // en.wiktionary indlela (Northern Ndebele).
-    ne: ["बाटो", "baːʈo"],  // Wiktionary.
+    ne: ["बाटो / सडक", "baːʈo / sʌɽʌk"],  // Wiktionary.; Second word सडक: Wiktionary 'सडक' and 'बाटो' (Nepali), both citing Nepal Academy dictionary and Schmidt
     nej: ["arapuk", "arapuk"],  // transnewguinea.org (lexibank).
     new: ["लँ", "lɔ̃"],  // Wiktionary; Liu Newari.
     ng: ["ondjila", "ondʒila"],  // grollemundbantu R22_Ndonga.
@@ -1233,7 +1234,7 @@ WORDS.road = {
     oj: ["miikana", "miːkana"],  // Wiktionary.
     ojp: ["道", "miti"],  // Wiktionary (Proto-Japonic).
     olo: ["dorogu", "ˈdoroɡu"],  // NorthEuraLex.
-    om: ["karaa", "karaː"],  // en.wiktionary karaa (Oromo); road translations.
+    om: ["karaa / daandii", "karaː / daːndiː"],  // en.wiktionary karaa (Oromo); road translations.; Second word daandii: Mawadza & Ayanso, Oromo-English Dictionary & Phrasebook 2017; Tilahun Gamta COED 2004 s.v. daandii; IPA from the Qubee table (en.wikipedia 'Oromo language'), long vowels doubled → ː
     or: ["ରାସ୍ତା", "ɾaːstaː"],  // Wiktionary.
     orh: ["ɔktɔ", "ɔktɔ"],  // WOLD + Johansson.
     os: ["фӕндаг", "fændaɡ"],  // IDS; Wiktionary.
@@ -1320,7 +1321,7 @@ WORDS.road = {
     sm: ["ala", "ala"],  // ABVD (lexibank abvd); Walworth Polynesian (lexibank walworthpolynesian).
     sma: ["geajnoe", "ˈkeæjnuʌ"],  // NorthEuraLex + uralex also joene.
     sn: ["nzira", "nzira"],  // en.wiktionary nzira (Shona); grollemundbantu S11.
-    so: ["jid", "dʒid"],  // en.wiktionary jid (Somali).
+    so: ["jid / waddo", "dʒid / wadːo"],  // en.wiktionary jid (Somali).; Second word waddo: Zorc, Osman & Luling, Somali-English Dictionary, 2nd rev. ed. 1991 (archive.org somali-english-dictionary-revised), s.v. waddo and jid; IPA from the Somali Latin alphabet letter table (en.wikipedia 'Somali Latin alphabet': DD=geminate d, O=o), written in the row's style with ː for gemination (kalːuːn)
     sq: ["rrugë", "ˈruɡə"],  // Wiktionary.
     sr: ["пут", "pûːt"],  // Wiktionary.
     srm: ["pási", "pási"],  // lexibank WOLD.

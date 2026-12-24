@@ -1541,7 +1541,7 @@ WORDS.mountain = {
     nv: ["dził", "tsìɬ"],
     ny: ["phiri", "ˈpʰiɾi"],
     olo: ["mägi", "ˈmæɡi"],
-    om: ["tulluu", "tulːuː"],
+    om: ["tulluu / gaara", "tulːuː / ɡaːra"],  // Second word gaara: Mawadza & Ayanso, Oromo-English Dictionary & Phrasebook 2017; Tilahun Gamta COED 2004 s.v. gaara and tulluu; IPA from the Qubee table
     or: ["ପର୍ବତ", "pɔrbɔtɔ"],
     orh: ["urə", "urə"],
     orv: ["гора", "ɡoˈra"],

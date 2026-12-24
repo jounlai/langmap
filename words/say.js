@@ -704,6 +704,7 @@ WORDS.say = {
     juc: "gon",
   },
   family2: {
+    kk: "te",
     uz: "te",
     tr: "plain",
     rup: "dicere",
@@ -949,7 +950,7 @@ WORDS.say = {
     khb: ["ᦞᦱᧈ", "vaː˧"],  // Wiktionary (via kaikki.org).
     khv: ["илӏа", "itɬa"],  // lexibank IDS.
     kjj: ["чӏири", "tʃʼiri"],  // lexibank IDS.
-    kk: ["айту", "ɑjˈtuw"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + ABVD.
+    kk: ["айту / деу", "ɑjˈtuw / dew"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + ABVD.; Second word деу: en.wiktionary.org/wiki/деу (Kazakh verb 'to say, to tell', syn. айту, from Proto-Turkic *tē-; IPA /dew/); en.wiktionary 'say' translation table (kk: айту, деу)
     kl: ["oqarpoq", "oqaʁpoq"],  // Wiktionary entry (kaikki.org) + NorthEuraLex.
     km: ["ថា", "tʰaː"],  // Wiktionary.
     kn: ["ಹೇಳು", "heːɭu"],  // Wiktionary; NorthEuraLex.

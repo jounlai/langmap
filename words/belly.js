@@ -760,6 +760,7 @@ WORDS.belly = {
     p_dra: "plain",
   },
   family2: {
+    sr: "plain",
     ja: "plain",
     fkv: "mago",
     es: "plain",
@@ -1178,7 +1179,7 @@ WORDS.belly = {
     snk: ["kuuse", "kuːse"],  // baf2 (Soninke, BELLY)
     so: ["calool", "ʕaloːl"],  // Wiktionary calool "belly"
     sq: ["bark", "baɾk"],  // Wiktionary bark "belly" (IPA); IE-CoR, NEL, DiACL
-    sr: ["трбух", "tř̩bux"],  // Wiktionary трбух "abdomen, belly" (IPA); IE-CoR trbuh
+    sr: ["трбух / стомак", "tř̩bux / stômaːk"],  // Wiktionary трбух "abdomen, belly" (IPA); IE-CoR trbuh; Second word стомак: en.wiktionary 'стомак' (Serbo-Croatian, sh-IPA сто̏ма̄к): 1. stomach 2. belly
     srm: ["bë́ë", "bɛ́ɛ"],  // WOLD Saramaccan 'bë́ë' (the belly); ë = [ɛ] per WOLD segments
     srn: ["bere", "ˈbere"],  // Wiktionary Sranan Tongo 'bere' /ˈbeɾe/ 'belly, stomach'; 'belly' translation table (srn bere)
     ssf: ["tiaz", "tiað"],  // ABVD Thao B96 tiaz (belly)

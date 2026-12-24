@@ -881,6 +881,7 @@ WORDS.woman = {
     ja_edo: "plain",
   },
   family2: {
+    sd: "awrat",
     pa: "gwen",
     vi: "nu",
     fkv: "nainen",
@@ -1415,7 +1416,7 @@ WORDS.woman = {
     sbp: ["umdala", "umdala"],  // lexibank grollemundbantu G61; tls.
     sc: ["fémina", "ˈfemina"],  // Wiktionary; DiACL.
     scn: ["fìmmina", "ˈfimmina"],  // Wiktionary.
-    sd: ["زال", "zaːl"],  // Wiktionary.
+    sd: ["زال / عورت", "zaːl / ɔːɾət̪"],  // Wiktionary.; Second word عورت: Wiktionary 'عورت' (Sindhi), citing Mewaram and Baloch; SLA online dictionaries, entry 'woman'
     sda: ["baine", "baine"],  // ABVD (lexibank abvd).
     sdh: ["ژن", "ʒɪn"],  // Wiktionary (translation table); IE-CoR.
     se: ["nisu", "ˈnisu"],  // NorthEuraLex + Wiktionary.

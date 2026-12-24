@@ -1077,7 +1077,7 @@ WORDS.who = {
     kjj: ["кла", "kʰla"],  // IDS Khinalug кла 'who?' (к=kʰ as in row кул)
     kk: ["кім", "kɪm"],  // Wiktionary кім; Wiktionary translation table; NorthEuraLex кім; Robbeets Altaic (lexibank) kĭm
     kky: ["wanhu", "wan̪u"],  // lexibank bowernpny (Bowern 2012 Pama-Nyungan): Guugu-Yimidhirr who = wanhu
-    km: ["អ្នកណា", "nĕəʔ ˈnaː"],  // English Wiktionary Khmer "អ្នកណា" who, /nĕəʔ ˈnaː/; "who" translation table lists អ្នកណា first (also នរណា); ABVD Khmer neak naa (who?)
+    km: ["អ្នកណា / នរណា", "nĕəʔ ˈnaː / nɔː ˈnaː"],  // English Wiktionary Khmer "អ្នកណា" who, /nĕəʔ ˈnaː/; "who" translation table lists អ្នកណា first (also នរណា); ABVD Khmer neak naa (who?); Second word នរណា: en.wiktionary.org: នរណា (Khmer) and 'who' translation table
     kmb: ["mukuanhi", "mukuaɲi"],  // Wiktionary Appendix:Bantu Swadesh lists Kimbundu 'who' mukuanhi
     kmc: ["nɐu212", "nɐu˨˩˨"],  // ABVD Dong, Southern: nɐu212 (who?); IDS Southern Kam nâu.212 (who?, marked "?")
     kmh: ["an", "an"],  // lexibank transnewguineaorg: Kalam who? = an (singular; anan plural), Pawley 2013

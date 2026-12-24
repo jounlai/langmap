@@ -992,6 +992,9 @@ WORDS.yellow = {
     bnn: "plain",
     szy: "plain",
   },
+  family2: {
+    sd: "pita",
+  },
   routes: {
     turmeric: {"color":"#d97706","emoji":"🫚","en":"turmeric","ja":"ウコン","ko":"강황","zh":"姜黄","yue":"黃薑","vi":"nghệ","th":"ขมิ้น","id":"kunyit","hi":"हल्दी","de":"Kurkuma","fr":"le curcuma","it":"la curcuma","es":"la cúrcuma","pt":"a curcuma","ru":"куркума","uk":"куркума","ar":"الكركم","he":"כורכום","sw":"manjano"},
     gold: {"color":"#ca8a04","emoji":"🪙","en":"gold","ja":"金","ko":"금","zh":"黄金","yue":"黃金","vi":"vàng kim","th":"ทองคำ","id":"emas","hi":"सोना","de":"Gold","fr":"l'or","it":"l'oro","es":"el oro","pt":"o ouro","ru":"золото","uk":"золото","ar":"الذهب","he":"זהב","sw":"dhahabu"},
@@ -1318,7 +1321,7 @@ WORDS.yellow = {
     goh: ["gelo", "ˈɡelo"],  // From Proto-West Germanic *gelu, the old root for yellow and green; cognate with Old English geolu.
     apw: ["łitsog", "ɬitsoɡ"],  // Ultimately from Proto-Athabaskan *tsu̓ɢ 'yellow'; compare Navajo łitso.
     lus: ["eng", "eŋ"],  // From Proto-Kuki-Chin *ʔeŋ.
-    sd: ["زرد", "zərdu"],  // Borrowed from Persian زرد zard (the old yellow-green root; related to زر 'gold').
+    sd: ["زرد / پيلو", "zərdu / piːlo"],  // Borrowed from Persian زرد zard (the old yellow-green root; related to زر 'gold').; Second word پيلو: Sindhi Language Authority online dictionaries (dic.sindhila.edu.pk), entry 'yellow'; Wiktionary 'پيلو' (Sindhi), citing Baloch p.636, Mewaram p.159, Stack p.229, CDIAL pītala
     egl: ["śal", "zal"],  // From Old French jalne, from Latin galbinus; compare Italian giallo.
     pdc: ["gehl", "ɡeːl"],  // Compare German gelb, Dutch geel, English yellow.
     nrf: ["jaûne", "ʒoːn"],  // From Latin galbinus 'yellowish', through Old French jaune.

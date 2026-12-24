@@ -295,7 +295,7 @@ WORDS.hangover = {
     hu: ["másnaposság", "ˈmaːʃnɒpoʃːaːɡ"],  // Literally "next-day-ness", from másnapos "of the next day".
     nl: ["kater", "ˈkaːtər"],  // Borrowed from German Kater, which looks like "tomcat" (as Dutch kater does) but is a reshaping of Katarrh.
     pl: ["kac", "kats"],  // Clipped from kacenjamer, from German Katzenjammer "cats' wailing".
-    sv: ["bakfylla", "ˈbɑːkfʏlːa"],  // Literally "back-drunkenness" (bak + fylla); baksmälla is a common synonym.
+    sv: ["bakfylla / baksmälla", "ˈbɑːkfʏlːa / ˈbɑːksmɛlːa"],  // Literally "back-drunkenness" (bak + fylla); baksmälla is a common synonym.; Second word baksmälla: Lexin (ISOF svenska-svenska, lexin.nada.kth.se) baksmälla, pronunciation ²bạ:ksmel:a; en.wiktionary 'baksmälla' = hangover; sv.wiktionary baksmälla lists bakfylla as synonym
     da: ["tømmermænd", "ˈtˢœmɐˌmɛnˀ"],  // Literally "carpenters", for the hammering headache.
     ro: ["mahmureală", "mahmuˈre̯alə"],  // From mahmur "groggy, hungover" + -eală.
     ga: ["póit", "pˠoːtʲ"],  // Also means a drinking bout; possibly from Latin pōtiō "a drink".

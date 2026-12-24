@@ -1188,7 +1188,7 @@ WORDS.year = {
     ofs: ["jēr", "jɛːr"],  // Wiktionary Old Frisian jēr (year); IE-CoR iēr [j ɛː r]
     ojp: ["登斯", "təsi"],  // 精選版 日本国語大辞典 (kotobank.jp) とし【年】①(イ): 古事記 (712) 歌謡 'あらたまの 登斯(トシ)が来経れば'; robbeetsaltaic (lexibank) Old Japanese tosi (otsu-rui to); en.wiktionary 年 < Proto-Japonic *təsi
     olo: ["vuozi", "ˈvuozi"],  // Wiktionary entry vuozi (Livvi: year); NorthEuraLex vuozi
-    om: ["waggaa", "waɡːaː"],  // en.wiktionary waggaa (Oromo noun: year)
+    om: ["waggaa / bara", "waɡːaː / bara"],  // en.wiktionary waggaa (Oromo noun: year); Second word bara: Mawadza & Ayanso Phrasebook 2017; Tilahun Gamta COED 2004 s.v. bara; IPA from the Qubee table
     or: ["ବର୍ଷ", "bɔɾsɔ"],  // Wiktionary entry ବର୍ଷ (year)
     orh: ["aŋŋanɪ", "aŋŋanɪ"],  // WOLD aŋŋanɪ (Oroqen, the year); Johansson aŋŋanɪ; Robbeets Altaic (lexibank robbeetsaltaic) aŋŋane
     os: ["аз", "az"],  // Wiktionary Ossetian аз (year) [ä́z̠]; IDS аз; IE-CoR az

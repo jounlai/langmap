@@ -1044,6 +1044,10 @@ WORDS.wife = {
     frr_amr: "woman",
   },
   family2: {
+    om: "other",
+    sd: "woman",
+    ne: "own",
+    kk: "woman",
     bn: "woman",
     hi: "potni",
     ht: "own",
@@ -1076,7 +1080,7 @@ WORDS.wife = {
     unknown: {"color":"#b45309","emoji":"❓","en":"not yet determined · needs a source","ja":"未判定 · 出典待ち","ko":"미판정 · 출처 필요","zh":"尚未判定 · 待查证","yue":"重未判定 · 等考證","vi":"chưa xác định · cần nguồn","th":"ยังไม่ระบุ · รอแหล่งอ้างอิง","id":"belum ditentukan · perlu sumber","hi":"अनिर्धारित · स्रोत चाहिए","de":"noch offen · Beleg fehlt","fr":"non déterminé · source manquante","it":"non determinato · manca la fonte","es":"sin determinar · falta la fuente","pt":"por determinar · falta a fonte","ru":"не определено · нужен источник","uk":"не визначено · потрібне джерело","ar":"لم يُحدَّد بعد · بحاجة إلى مصدر","he":"טרם נקבע · דרוש מקור","sw":"haijabainishwa · chanzo kinahitajika"},
   },
   data: {
-    ne: ["पत्नी", "pʌtni"],  // translation table + Wikipedia article title ne: पत्नी.
+    ne: ["पत्नी / श्रीमती", "pʌtni / srimʌti"],  // translation table + Wikipedia article title ne: पत्नी.; Second word श्रीमती: Wiktionary 'श्रीमती' (Nepali), citing Nepal Academy dictionary and Schmidt
     rim: ["mukhema", "mukʰema"],  // From grollemundbantu, tls Nyaturu mukhema.
     myx: ["umukhasi", "umukʰasi"],  // From grollemundbantu, tls Lumasaaba umukhasi.
     jqr: ["warmi", "waɾmi"],  // From crossandean Jaqaru warmi.
@@ -1161,7 +1165,7 @@ WORDS.wife = {
     ro: ["soție", "soˈtsie"],
     tr: ["karı", "kaˈɾɯ"],
     uz: ["rafiqa", "rafiˈqa"],
-    kk: ["зайып", "zɑˈjəp"],
+    kk: ["зайып / әйел", "zɑˈjəp / æˈjel"],  // Second word әйел: en.wiktionary.org/wiki/әйел (Kazakh noun: 1. woman 2. wife); en.wiktionary 'wife' translation table (kk: әйел, жар, қатын). IPA is the row's own woman-cell value æˈjel (words/woman.js kk), because Wiktionary gives no IPA
     tt: ["хатын", "χaˈtɤn"],
     cv: ["арӑм", "ˈarəm"],
     sah: ["ойох", "oˈjox"],
@@ -1363,7 +1367,7 @@ WORDS.wife = {
     mnp: ["老妈", "se˥˥ ma˨˩"],  // Literally 'old mother'; in Northern Min this word means wife, elsewhere mum or an old woman, as Eastern Min 老妈.
     tpn: ["emirekó", "ɛ̃miɾɛˈkɔ"],  // Literally 'what someone has with oneself'; the word for woman is kunhã.
     th: ["ภรรยา", "pʰan˧ jaː˧"],  // From Sanskrit भार्या 'wife'; it is the formal word, and the word for woman is ผู้หญิง.
-    om: ["niitii", "niːtiː"],  // The word for woman is dubartii (Wiktionary).
+    om: ["niitii / haadha manaa", "niːtiː / haːɗa manaː"],  // The word for woman is dubartii (Wiktionary).; Second word haadha manaa: Tilahun Gamta COED 2004 (examples under araarfachuu, dallansiisuu, hiikuu, qarree); Mawadza & Ayanso Phrasebook 2017 ('wife haadha warraa'); IPA from the Qubee table and the row's own haadha = haːɗa (mother cell), mana = mana (house cell)
     ky: ["аял", "ɑˈjɑl"],  // The same word means woman; it comes through Persian from Arabic ʕayāl 'offspring'.
     nmn: ["tâa qáe", "taa qae"],  // The same phrase means woman: tâa 'person' plus qáe 'female'.
     hai: ["jáa", "dʒáː"],  // Wiktionary gives jáadaa for woman, a different word from jáa.
@@ -1482,7 +1486,7 @@ WORDS.wife = {
     nag: ["maiki", "maiki"],  // One word for woman and wife, from Assamese মাইকী.
     khw: ["بؤوک", "bɔˈʊk"],  // From Sanskrit vadhūkkā 'bride'; the word for woman is کمیری kimeri (Wiktionary).
     eve: ["аси", "asi"],  // One word for woman and wife, from Proto-Tungusic *asī.
-    sd: ["جوءِ", "dʒoːi"],  // Inherited from Prakrit juvaï, from Sanskrit युवति yuvatí 'young woman'; woman is عورت or زال (Wiktionary).
+    sd: ["جوءِ / زال", "dʒoːi / zaːl"],  // Inherited from Prakrit juvaï, from Sanskrit युवति yuvatí 'young woman'; woman is عورت or زال (Wiktionary).; Second word زال: Wiktionary 'زال' (Sindhi), citing Baloch p.1093, Mewaram p.299, Stack p.227, SLA; SLA online dictionaries, entry 'wife'
     xkz: ["’nêsang", "néːsaŋ"],  // Hyslop's Kurtöp grammar gives nésaŋ for wife and 'ama or moja for woman.
     txg: ["𗪰", "ɡji˧˥"],  // A word of its own; the word for woman is 𗶈 *dẹ¹.
     ett: ["puia", "ˈpuia"],  // Perhaps related somehow to Ancient Greek ὀπυίω 'to marry'; no Etruscan word for woman stands beside it.

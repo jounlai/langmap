@@ -2028,7 +2028,7 @@ WORDS.salt = {
     kln: ["munyuk", "muɲuk"],
     teo: ["abalang", "abalaŋ"],
     bfa: ["alang", "alaŋ"],
-    om: ["soogidda", "soːɡidːa"],
+    om: ["soogidda / ashaboo", "soːɡidːa / aʃaboː"],  // Second word ashaboo: Mawadza & Ayanso Phrasebook 2017; Tilahun Gamta COED 2004 s.v. ashaboo, soogidda; IPA from the Qubee table (sh=ʃ)
     wal: ["maxiniyaa", "matʼinijaː"],
     sid: ["maxine", "matʼine"],
     drs: ["maxine", "matʼine"],

@@ -1207,6 +1207,7 @@ WORDS.new = {
     egy_dem: "plain",
   },
   family2: {
+    az: "plain",
     fa: "newos",
   },
   routes: {
@@ -1448,7 +1449,7 @@ WORDS.new = {
     ku: ["nû", "nuː"],
     ckb: ["نوێ", "nweː"],
     ps: ["نوی", "ˈnəwaj"],
-    az: ["yeni", "jeˈni"],
+    az: ["yeni / təzə", "jeˈni / tæˈzæ"],  // Second word təzə: en.wiktionary.org/wiki/təzə (Azerbaijani adjective 'new', syn. yeni; IPA [tæˈzæ]; cites Azərbaycan dilinin izahlı lüğəti 2006 vol.4); obastan.com/soz/az/təzə
     azb: ["یئنی", "jeˈni"],
     gag: ["eni", "eˈni"],
     ug: ["يېڭى", "jeˈŋi"],

@@ -340,6 +340,7 @@ WORDS.economy = {
     vep: "household",
   },
   family2: {
+    sr: "household",
     cs: "master",
     mk: "master",
     ps: "plain",
@@ -1140,7 +1141,7 @@ WORDS.economy = {
     sl: ["gospodarstvo", "ɡɔspɔˈdaːrstʋɔ"],  // Wiktionary table + sl.wikipedia Gospodarstvo; gospodar 'master, lord'; ekonomija = the science
     so: ["dhaqaale", "ɖaqaːle"],  // so.wikipedia Dhaqaale, running text
     sq: ["ekonomi", "ɛkɔnɔˈmi"],  // Wiktionary Albanian ekonomi "economy"; < Greek oikonomia 'management of a household'
-    sr: ["привреда", "prîʋreda"],  // Wiktionary: pri- + vrijediti; Wikipedia title Привреда
+    sr: ["привреда / економија", "prîʋreda / ekonǒmija"],  // Wiktionary: pri- + vrijediti; Wikipedia title Привреда; Second word економија: en.wiktionary 'економија' (Serbo-Croatian noun, headword accent еконо̀мија) = economy
     sv: ["ekonomi", "ɛkɔnɔˈmiː"],  // Wiktionary Swedish ekonomi (eko- + -nomi); < Greek oikonomia 'management of a household'
     sw: ["uchumi", "uˈtʃumi"],  // Wiktionary: u- + -chuma 'make money, earn' + -i
     ta: ["பொருளாதாரம்", "poɾuɭaːdaːɾam"],  // Wiktionary: poruḷ 'possession, thing' + ātāram 'support, basis'

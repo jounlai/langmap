@@ -918,6 +918,9 @@ WORDS.wheel = {
     bxd: "plain",
     quc: "plain",
   },
+  family2: {
+    el: "plain",
+  },
   routes: {
     kwekwlos: {"color":"#2563eb","emoji":"🎡","en":"Proto-Indo-European *kʷékʷlos (wheel, चक्र, چرخ)","ja":"インド・ヨーロッパ祖語 *kʷékʷlos (wheel, चक्र, چرخ)","ko":"인도유럽 조어 *kʷékʷlos (wheel, चक्र, چرخ)","zh":"原始印欧语 *kʷékʷlos (wheel, चक्र, چرخ)","yue":"原始印歐語 *kʷékʷlos (wheel, चक्र, چرخ)","vi":"tiếng Ấn-Âu nguyên thủy *kʷékʷlos (wheel, चक्र, چرخ)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷékʷlos (wheel, चक्र, چرخ)","id":"Proto-Indo-Eropa *kʷékʷlos (wheel, चक्र, چرخ)","hi":"आदि-भारोपीय *kʷékʷlos (wheel, चक्र, چرخ)","de":"urindogermanisch *kʷékʷlos (wheel, चक्र, چرخ)","fr":"le proto-indo-européen *kʷékʷlos (wheel, चक्र, چرخ)","it":"il protoindoeuropeo *kʷékʷlos (wheel, चक्र, چرخ)","es":"el protoindoeuropeo *kʷékʷlos (wheel, चक्र, چرخ)","pt":"o proto-indo-europeu *kʷékʷlos (wheel, चक्र, چرخ)","ru":"праиндоевропейское *kʷékʷlos (wheel, चक्र, چرخ)","uk":"праіндоєвропейське *kʷékʷlos (wheel, चक्र, چرخ)","ar":"الهندية الأوروبية الأم *kʷékʷlos (wheel، चक्र، چرخ)","he":"הפרוטו-הודו-אירופית *kʷékʷlos (wheel, चक्र, چرخ)","sw":"Kiindo-Ulaya asilia *kʷékʷlos (wheel, चक्र, چرخ)"},
     rathan: {"color":"#d97706","emoji":"🛞","en":"Proto-Indo-European *Hroth₂ós (Rad, roth, ratas)","ja":"インド・ヨーロッパ祖語 *Hroth₂ós (Rad, roth, ratas)","ko":"인도유럽 조어 *Hroth₂ós (Rad, roth, ratas)","zh":"原始印欧语 *Hroth₂ós (Rad, roth, ratas)","yue":"原始印歐語 *Hroth₂ós (Rad, roth, ratas)","vi":"tiếng Ấn-Âu nguyên thủy *Hroth₂ós (Rad, roth, ratas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *Hroth₂ós (Rad, roth, ratas)","id":"Proto-Indo-Eropa *Hroth₂ós (Rad, roth, ratas)","hi":"आदि-भारोपीय *Hroth₂ós (Rad, roth, ratas)","de":"urindogermanisch *Hroth₂ós (Rad, roth, ratas)","fr":"le proto-indo-européen *Hroth₂ós (Rad, roth, ratas)","it":"il protoindoeuropeo *Hroth₂ós (Rad, roth, ratas)","es":"el protoindoeuropeo *Hroth₂ós (Rad, roth, ratas)","pt":"o proto-indo-europeu *Hroth₂ós (Rad, roth, ratas)","ru":"праиндоевропейское *Hroth₂ós (Rad, roth, ratas)","uk":"праіндоєвропейське *Hroth₂ós (Rad, roth, ratas)","ar":"الهندية الأوروبية الأم *Hroth₂ós (Rad، roth، ratas)","he":"הפרוטו-הודו-אירופית *Hroth₂ós (Rad, roth, ratas)","sw":"Kiindo-Ulaya asilia *Hroth₂ós (Rad, roth, ratas)"},
@@ -995,7 +998,7 @@ WORDS.wheel = {
     ar_qur: ["عجلة", "ʕadʒala"],
 
     // --- Modern Europe --------------------------------------------------
-    el: ["ρόδα", "ˈɾoða"],
+    el: ["ρόδα / τροχός", "ˈɾoða / tɾoˈxos"],  // Second word τροχός: el.wiktionary τροχός (https://el.wiktionary.org/wiki/τροχός), IPA {{ΔΦΑ|el|tɾoˈxos}}; el.wiktionary ρόδα defines ρόδα as 'ο τροχός'
     nl: ["wiel", "ʋil"],
     af: ["wiel", "vil"],
     sv: ["hjul", "jʉːl"],

@@ -855,6 +855,7 @@ WORDS.island = {
     nci: "plain",
   },
   family2: {
+    ceb: "insula",
     tl: "insula",
     hi: "tappu",
   },
@@ -922,7 +923,7 @@ WORDS.island = {
     car: ["pàwu", "paʔu"],
     cbk: ["isla", "ˈisla"],  // From Latin īnsula, directly or through a later language.
     ce: ["гӏайре", "ˈɡai̯riːe̯"],
-    ceb: ["pulo", "puˈloʔ"],
+    ceb: ["pulo / isla", "puˈloʔ / ˈʔisla"],  // Second word isla: Wiktionary (en) 'isla' Cebuano section and 'pulo' Cebuano section
     cgg: ["ekizinga", "ekizinɡa"],
     chk: ["fonu", "fonu"],
     ckt: ["иԓир", "iɬir"],
@@ -1133,7 +1134,7 @@ WORDS.island = {
     zu: ["isiqhingi", "isiǃʰiːŋɡi"],
     zza: ["ada", "ada"],
     ket: ["ей", "ɛj˧"],
-    om: ["baqqanaa", "bɐkʼːɐnaː"],
+    om: ["baqqanaa / odola", "bɐkʼːɐnaː / odola"],  // Second word odola: Mawadza & Ayanso, Oromo-English Dictionary & Phrasebook 2017; IPA from the Qubee table (plain letters)
     ki: ["gĩcigĩrĩra", "ɣeɕiɣeɾeɾaꜜ"],
     mh: ["aelōn̄", "ɑelʲɤŋ"],  // Possibly 'gathering above', of the clouds over an atoll.
     mch: ["yantadü", "ɟantaɾ̠ɨ"],

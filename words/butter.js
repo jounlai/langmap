@@ -688,6 +688,9 @@ WORDS.butter = {
     tn: "butyrum",
     xsr: "smar",
   },
+  family2: {
+    sr: "smear",
+  },
   routes: {
     butyrum: {"color":"#d97706","emoji":"🐄","en":"Greek βούτυρον 'cow cheese' (butter, beurre, バター)","ja":"ギリシャ語 βούτυρον「牛のチーズ」（butter, beurre, バター）","ko":"그리스어 βούτυρον '소의 치즈' (butter, beurre, バター)","zh":"希腊语 βούτυρον“牛的奶酪”（butter、beurre、バター）","yue":"希臘文 βούτυρον「牛嘅芝士」（butter、beurre、バター）","vi":"tiếng Hy Lạp βούτυρον 'pho mát bò' (butter, beurre, バター)","th":"กรีก βούτυρον 'ชีสวัว' (butter, beurre, バター)","id":"Yunani βούτυρον 'keju sapi' (butter, beurre, バター)","hi":"यूनानी βούτυρον 'गाय का पनीर' (butter, beurre, バター)","de":"griechisch βούτυρον „Kuhkäse“ (butter, beurre, バター)","fr":"le grec βούτυρον « fromage de vache » (butter, beurre, バター)","it":"il greco βούτυρον «formaggio di vacca» (butter, beurre, バター)","es":"el griego βούτυρον «queso de vaca» (butter, beurre, バター)","pt":"o grego βούτυρον «queijo de vaca» (butter, beurre, バター)","ru":"греческое βούτυρον «коровий сыр» (butter, beurre, バター)","uk":"грецьке βούτυρον «коров'ячий сир» (butter, beurre, バター)","ar":"اليونانية βούτυρον «جبن البقر» (butter, beurre, バター)","he":"היוונית βούτυρον „גבינת פרה” (butter, beurre, バター)","sw":"Kigiriki βούτυρον 'jibini la ng'ombe' (butter, beurre, バター)"},
     manteca: {"color":"#ca8a04","emoji":"🫙","en":"Iberian manteca, manteiga (mantequilla, mentega)","ja":"イベリアの manteca, manteiga（mantequilla, mentega）","ko":"이베리아의 manteca, manteiga (mantequilla, mentega)","zh":"伊比利亚的 manteca、manteiga（mantequilla、mentega）","yue":"伊比利亞嘅 manteca、manteiga（mantequilla、mentega）","vi":"manteca, manteiga của bán đảo Iberia (mantequilla, mentega)","th":"manteca, manteiga ของคาบสมุทรไอบีเรีย (mantequilla, mentega)","id":"manteca, manteiga dari Iberia (mantequilla, mentega)","hi":"इबेरियाई manteca, manteiga (mantequilla, mentega)","de":"iberisch manteca, manteiga (mantequilla, mentega)","fr":"l'ibérique manteca, manteiga (mantequilla, mentega)","it":"l'iberico manteca, manteiga (mantequilla, mentega)","es":"el ibérico manteca, manteiga (mantequilla, mentega)","pt":"o ibérico manteca, manteiga (mantequilla, mentega)","ru":"иберийское manteca, manteiga (mantequilla, mentega)","uk":"іберійське manteca, manteiga (mantequilla, mentega)","ar":"الإيبيرية manteca وmanteiga (mantequilla, mentega)","he":"האיברית manteca, manteiga (mantequilla, mentega)","sw":"manteca, manteiga za Iberia (mantequilla, mentega)"},
@@ -1066,7 +1069,7 @@ WORDS.butter = {
     ruq: ["unt", "unt"],  // From Latin ūnctum 'ointment'.
     cro: ["taláashiili", "taláːʃiːli"],  // taláa 'grease' + shíili 'yellow'.
     kfr: ["મખણ", "məkʰəɳ"],  // As Hindi मक्खन.
-    sr: ["путер", "pûter"],  // Borrowed from German Butter.
+    sr: ["путер / маслац", "pûter / mâslats"],  // Borrowed from German Butter.; Second word маслац: en.wiktionary 'маслац' (Serbo-Croatian, sh-IPA mȁslac, from ма̏сло + -ац): butter
     ja_hak: ["バター", "bataː"],
     ja_hir: ["バター", "bataː"],
     jvn: ["mertéga", "mərteɡɔ"],

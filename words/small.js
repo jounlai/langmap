@@ -728,6 +728,7 @@ WORDS.small = {
     xto: "plain",
   },
   family2: {
+    az: "plain",
     mr: "chotta",
     pa: "plain",
   },
@@ -783,7 +784,7 @@ WORDS.small = {
     ast: ["pequeñu", "peˈkeɲu"],  // Wiktionary (+lexibank).
     av: ["гьитӏинаб", "hitʼinab"],  // Wiktionary.
     ay: ["jiskʼa", "ˈxiskʼa"],  // Wiktionary translation table.
-    az: ["kiçik", "ciˈtʃic"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.
+    az: ["kiçik / balaca", "ciˈtʃic / bɑlɑˈdʒɑ"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.; Second word balaca: en.wiktionary.org/wiki/balaca (Azerbaijani adjective 'small, little', syn. kiçik; cites ADIL p.212; IPA [bɑɫɑˈd͡ʒɑ], tie bar dropped to match row's dʒ); obastan.com/soz/az/balaca
     azb: ["کیچیک", "kiˈtʃik"],  // Wiktionary az entry Arabic-script variant ({{az-variant}}) + Wiktionary (en) translation table.
     ba: ["бәләкәй", "bælæˈkæj"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + Savelyev Turkic (lexibank).
     ban: ["cenik", "tʃenik"],  // ABVD.
@@ -1153,7 +1154,7 @@ WORDS.small = {
     sga: ["bec", "bʲeɡ"],  // Wiktionary (kaikki) + IE-CoR.
     shn: ["လဵၵ်ႉ", "lek˦˨ˀ"],  // Wiktionary.
     shx: ["sɔŋ22", "sɔŋ˨˨"],  // ABVD (lexibank/abvd CLDF).
-    si: ["කුඩා", "kuɖaː"],  // Wiktionary; IE-CoR.
+    si: ["කුඩා / පොඩි", "kuɖaː / poɖi"],  // Wiktionary; IE-CoR.; Second word පොඩි: en.wiktionary.org: පොඩි (Sinhalese), citing Carter's Sinhalese–English dictionary; Madura English–Sinhala Dictionary (maduraonline.com, 'small')
     sid: ["shiima", "ʃiːma"],  // en.wiktionary shiima (Sidamo); small translations.
     sjd: ["уцць", "utɕː"],  // NorthEuraLex + WOLD.
     sk: ["malý", "ˈmaliː"],  // Wiktionary.

@@ -786,6 +786,9 @@ WORDS.man = {
     xct: "plain",
     pkar: "plain",
   },
+  family2: {
+    he: "plain",
+  },
   routes: {
     mann: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *mann- (man, Mann, maður)","ja":"ゲルマン祖語 *mann- (man, Mann, maður)","ko":"게르만 조어 *mann- (man, Mann, maður)","zh":"原始日耳曼语 *mann- (man, Mann, maður)","yue":"原始日耳曼語 *mann- (man, Mann, maður)","vi":"tiếng German nguyên thủy *mann- (man, Mann, maður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *mann- (man, Mann, maður)","id":"Proto-Jermanik *mann- (man, Mann, maður)","hi":"आदि-जर्मेनिक *mann- (man, Mann, maður)","de":"urgermanisch *mann- (man, Mann, maður)","fr":"le proto-germanique *mann- (man, Mann, maður)","it":"il protogermanico *mann- (man, Mann, maður)","es":"el protogermánico *mann- (man, Mann, maður)","pt":"o protogermânico *mann- (man, Mann, maður)","ru":"прагерманское *mann- (man, Mann, maður)","uk":"прагерманське *mann- (man, Mann, maður)","ar":"الجرمانية الأم *mann- (man، Mann، maður)","he":"הפרוטו-גרמאנית *mann- (man, Mann, maður)","sw":"Kijerumani asilia *mann- (man, Mann, maður)"},
     wiros: {"color":"#d97706","emoji":"⚔️","en":"Proto-Indo-European *wiHrós (vir, fear, vyras)","ja":"印欧祖語 *wiHrós (vir, fear, vyras)","ko":"인도유럽 조어 *wiHrós (vir, fear, vyras)","zh":"原始印欧语 *wiHrós (vir, fear, vyras)","yue":"原始印歐語 *wiHrós (vir, fear, vyras)","vi":"tiếng Ấn-Âu nguyên thủy *wiHrós (vir, fear, vyras)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wiHrós (vir, fear, vyras)","id":"Proto-Indo-Eropa *wiHrós (vir, fear, vyras)","hi":"आदि-भारोपीय *wiHrós (vir, fear, vyras)","de":"urindogermanisch *wiHrós (vir, fear, vyras)","fr":"le proto-indo-européen *wiHrós (vir, fear, vyras)","it":"il protoindoeuropeo *wiHrós (vir, fear, vyras)","es":"el protoindoeuropeo *wiHrós (vir, fear, vyras)","pt":"o proto-indo-europeu *wiHrós (vir, fear, vyras)","ru":"праиндоевропейское *wiHrós (vir, fear, vyras)","uk":"праіндоєвропейське *wiHrós (vir, fear, vyras)","ar":"الهندو-أوروبية الأم *wiHrós (vir، fear، vyras)","he":"הפרוטו-הודו-אירופית *wiHrós (vir, fear, vyras)","sw":"Kihindi-Kiulaya asilia *wiHrós (vir, fear, vyras)"},
@@ -1010,7 +1013,7 @@ WORDS.man = {
     haw: ["kāne", "kaːne"],  // en.wiktionary translation table; ABVD (lexibank abvd); Walworth Polynesian (lexibank walworthpolynesian).
     hbo: ["איש", "ʔiːʃ"],  // Wiktionary.
     hch: ["ʼuki", "ʔuki"],  // Wiktionary Swadesh appendix + lexibank.
-    he: ["גבר", "ˈɡeveʁ"],  // Wiktionary.
+    he: ["גבר / איש", "ˈɡeveʁ / iʃ"],  // Wiktionary.; Second word איש: en.wiktionary איש (Hebrew), pronunciation IL /(ʔ)iʃ/
     her: ["omurumendu", "omurumendu"],  // Grollemund Bantu (lexibank).
     hi: ["आदमी", "aːdmiː"],  // Wiktionary; NorthEuraLex.
     hil: ["lalaki", "laˈlaki"],  // en.wiktionary translation table; Wiktionary entry (kaikki); ABVD (lexibank abvd); ACD (Blust & Trussel, lexiba.

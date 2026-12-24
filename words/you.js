@@ -1515,7 +1515,7 @@ WORDS.you = {
       niv: ["чи", "tʃʰi"],
       ket: ["у", "ʊ"],
       my: ["နင်", "nɪ̀ɴ"],
-      km: ["ឯង", "ʔaeŋ"],
+      km: ["ឯង / អ្នក", "ʔaeŋ / nĕəʔ"],  // Second word អ្នក: en.wiktionary.org: អ្នក (Khmer) and you/translations
       lo: ["ເຈົ້າ", "tɕaw˥˨"],
       soa: ["มึง", "mɯŋ˧˥˦"],
       yo: ["ìwọ", "ìwɔ"],

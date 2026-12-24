@@ -1250,6 +1250,7 @@ WORDS.sun = {
     sxn: "qalejaw",
   },
   family2: {
+    km: "tngiq",
     ja: "taiyang",
     fa: "aftab",
   },
@@ -1522,7 +1523,7 @@ WORDS.sun = {
     niv: ["кʼеӈ", "kʰeŋ"],
     ket: ["и", "ji"],
     my: ["နေ", "nè"],
-    km: ["ព្រះអាទិត្យ", "prĕəh ʔaːtɨt"],
+    km: ["ព្រះអាទិត្យ / ថ្ងៃ", "prĕəh ʔaːtɨt / tʰŋaj"],  // Second word ថ្ងៃ: en.wiktionary.org: ថ្ងៃ (Khmer) and sun/translations
     lo: ["ຕາເວັນ", "taː˩˧ ʋen˧˥"],
     soa: ["ตะวัน", "ta˨˦ wan˧˥˦"],
     yo: ["oòrùn", "oòɾũ̀"],

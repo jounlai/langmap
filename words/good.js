@@ -1642,7 +1642,7 @@ WORDS.good = {
     dbq: ["ninek", "ninek"],
     wo: ["baax", "baːx"],
     srr: ["fax", "fax"],
-    so: ["wanaagsan", "wanaːɡsan"],
+    so: ["wanaagsan / fiican", "wanaːɡsan / fiːʕan"],  // Second word fiican: Zorc, Osman & Luling, Somali-English Dictionary 1991, s.v. fiican; en.wiktionary 'fiican' (Somali, adjective: fine, proficient); IPA from the Somali Latin alphabet table (II=iː, C=ʕ)
     om: ["gaarii", "ɡaːriː"],
     kxc: ["paxaara", "paχaːra"],
     drs: ["elo", "elo"],

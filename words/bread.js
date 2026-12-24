@@ -1532,7 +1532,7 @@ WORDS.bread = {
     luo: ["mikate", "mikate"],  // From Swahili mkate.
     mas: ["ɛmukatɛ", "ɛmʊkatɛ"],
     nym: ["mgaate", "mɡaːte"],
-    om: ["buddeena", "budːeːna"],
+    om: ["buddeena / daabboo", "budːeːna / daːbːoː"],  // Second word daabboo: Tilahun Gamta COED 2004 s.v. daabboo, buddeena; Mawadza & Ayanso Phrasebook 2017; IPA from the Qubee table
     rn: ["umukate", "umukate"],  // From Swahili mkate.
     rwk: ["nkate", "nkate"],  // Like Swahili mkate.
     sbp: ["umkhate", "umxate"],  // Like Swahili mkate.

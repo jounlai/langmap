@@ -459,6 +459,7 @@ WORDS.newspaper = {
     tsi: "plain",
   },
   family2: {
+    so: "other",
     ar: "leaf",
     crs: "daily",
     gu: "news",
@@ -1673,7 +1674,7 @@ WORDS.newspaper = {
     ar_gulf: ["جريدة", "dʒariːda"],  // Feghali, Gulf Arabic (2008), lexicon ""jariidah جريده f.n. (pl. jaraayid) newspaper"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jariidah; j = dʒ as in row (dʒidiːd)
     afb: ["جريدة", "dʒariːda"],  // Feghali, Gulf Arabic (2008), lexicon (covers Qatar) ""jariidah جريده f.n. (pl. jaraayid) newspaper"" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription jariidah; j = dʒ as in row (dʒidiːd)
     ar_iq: ["جريدة", "dʒariːda"],  // Alkalesi, Modern Iraqi Arabic: A Textbook ""The newspaper (F) is new; ij-jariida jidiida"" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription jariida; j = dʒ as in row (dʒidiːd)
-    so: ["jariido", "dʒariːdo"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jariido (/da) n6-f newspaper"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ (row farmaajo /farmaːdʒo), ii = iː
+    so: ["jariido / wargeys", "dʒariːdo / warɡejs"],  // Zorc & Osman, Somali-English Dictionary (rev. ed.) ""jariido (/da) n6-f newspaper"" https://archive.org/details/somali-english-dictionary-revised; IPA: Orthography rule: j = dʒ (row farmaajo /farmaːdʒo), ii = iː; Second word wargeys: Zorc, Osman & Luling, Somali-English Dictionary 1991, s.v. wargeys and jariido; IPA from the Somali Latin alphabet table (G=ɡ, EY=ej)
     ee: ["nyadzɔdzɔgbalẽ", "ɲadzɔdzɔɡbalẽ"],  // Westermann, Gbesela Yeye English-Ewe Dictionary (1930) "'newspaper n. nyadzɔdzɔ-gbalẽ' (OCR 'nyadzodzo- gbalé')" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: row ny → ɲ, g → ɡ (agbalẽ /aɡbalẽ)
     luo: ["gaset", "ɡaset"],  // Odaga, English-Dholuo Dictionary (1997) "'newspaper (n) gaset.'" https://archive.org/details/eng-dho; IPA: g → ɡ (row got /ɡɔt)
     ksh: ["Zeidung", "ˈtsaɪdʊŋ"],  // koelsch-woerterbuch.de 'Zeidung' ""Zeidung Kölsch – Zeitung Hochdeutsch"" https://www.koelsch-woerterbuch.de/; IPA: row orthography rules: Z = ts (Zucker /ˈtsʊkɐ/), ei = aɪ (Stein /ʃtaɪn/, Schnei /ʃnaɪ/), u before ng = ʊ, ng = ŋ

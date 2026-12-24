@@ -1164,6 +1164,9 @@ WORDS.love = {
     mkz: "plain",
   },
   family2: {
+    sd: "mahabba",
+    ne: "preman",
+    az: "mahabba",
     ro: "plain",
     ur: "piyara",
     hi: "preman",
@@ -1492,10 +1495,10 @@ WORDS.love = {
     sm: ["alofa", "alofa"],
     to: ["ʻofa", "ʔofa"],
     pau: ["bltikerreng", "bltikɛrːɛŋ"],
-    sd: ["پيار", "pjaːrʊ"],
+    sd: ["پيار / محبت", "pjaːrʊ / mɔɦɔbət̪"],  // Second word محبت: Wiktionary 'محبت' (Sindhi), citing SLA; SLA online dictionaries, entry 'love'
     pa: ["ਪਿਆਰ", "pɪaːɾ"],
     pnb: ["عشق", "ɪʃq"],
-    ne: ["माया", "maːjaː"],
+    ne: ["माया / प्रेम", "maːjaː / pɾem"],  // Second word प्रेम: Wiktionary 'प्रेम' (Nepali), citing Nepal Academy dictionary and Schmidt
     dty: ["प्रेम", "preːm"],
     kfx: ["प्यार", "pjaːɾ"],
     mr: ["प्रेम", "pɾem"],
@@ -1511,7 +1514,7 @@ WORDS.love = {
     ckb: ["خۆشەویستی", "xoʃawiːstiː"],
     sdh: ["عەشق", "æʃq"],
     ps: ["مینه", "miːna"],
-    az: ["sevgi", "sevˈɟi"],
+    az: ["sevgi / məhəbbət", "sevˈɟi / mæhæˈbːæt"],  // Second word məhəbbət: en.wiktionary.org/wiki/məhəbbət (Azerbaijani noun 'love', syn. sevgi, eşq; IPA [mæhæˈbːæt]; cites ADIL); obastan.com/soz/az/məhəbbət
     azb: ["سئوگی", "sevˈɡi"],
     gag: ["sevgi", "sevˈɟi"],
     ug: ["مۇھەببەت", "muhɛbˈbɛt"],

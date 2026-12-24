@@ -768,6 +768,7 @@ WORDS.child = {
     pmng: "plain",
   },
   family2: {
+    zu: "plain",
     en_geordie: "barna",
     ar_lev: "plain",
     krc: "bala",
@@ -1325,7 +1326,7 @@ WORDS.child = {
     zh_tw: ["小孩 / 孩子", "ɕi̯ɑʊ̯˨˩˦ xaɪ̯˧˥ / xaɪ̯˧˥ tsɨ"],  // Wiktionary 小孩 + dial-syn + WOLD/NorthEuraLex.; second word 孩子: MOE 重編國語辭典修訂本 (moedict) https://www.moedict.tw/%E5%AD%A9%E5%AD%90 (2026-12-17)
     zh_wenyan_edu: ["兒", "jiː˨˩"],  // Wiktionary Cantonese reading.
     zh_xa: ["娃", "ua˨˦"],  // dial-syn 小孩 (Xi'an) + MCPDict 西安.
-    zu: ["umntwana", "umˈntwaːna"],  // en.wiktionary umntwana (Zulu); Zulu Swadesh list.
+    zu: ["umntwana / ingane", "umˈntwaːna / inˈɡaːne"],  // en.wiktionary umntwana (Zulu); Zulu Swadesh list.; Second word ingane: English Wiktionary 'child' translation table and Zulu entry 'ingane' (ref. Zulu-English Dictionary, Doke & Vilakazi, -ngane)
     jv: ["bocah", "bɔtʃah"],  // en.wiktionary Javanese ꦧꦺꦴꦕꦃ (romanization bocah; ngoko) "child" (< Old Javanese boñcah); child translations bocah (also anak, putra, laré); ABVD Javanese Yogyakarta (#1532) bocah "child"
     jvn: ["bocah", "bɔtʃah"],  // Kitab Sutyi Prejanjian Anyar ing Basa Jawa Suriname (ebible.org jvnNT) botyah 'child' (111×, e.g. Matt 2:16 matèni botyah kabèh 'kill all the children'); the Bible spells c as ty (sutyi = suci), the row writes c as in cangkem; same word as the jv row's bocah
     he_mis: ["תינוק", "tinoq"],  // Jastrow, Dictionary of the Targumim, Talmud Bavli, Yerushalmi and Midrashic Literature (via Sefaria lexicon API) "תִּינוֹק (יָנַק) child, boy. Sabb. 151b ... Yoma VIII, 4" https://www.sefaria.org/api/words/תינוק; IPA: Jastrow's pointing תִּינוֹק gives tinoq. Written in the row's simple phonemic style, with q for ק, as in קרקע /ˈqarqaʕ/.

@@ -794,6 +794,7 @@ WORDS.sky = {
     pmay: "plain",
   },
   family2: {
+    rw: "plain",
     cs: "plain",
     nl: "plain",
     hi: "akasa",
@@ -1435,7 +1436,7 @@ WORDS.sky = {
     bar: ["Himme", "ˈhime"],  // en.wiktionary Himme (Bavarian), via kaikki.org "Himme /ˈhime/ — sky" https://en.wiktionary.org/wiki/Himme; IPA: Wiktionary IPA
     wo: ["asamaan", "asamaːn"],  // fr.wiktionary asamaan (wolof) "'''asamaan''' # Le ciel." https://fr.wiktionary.org/wiki/asamaan; IPA: Regular Wolof spelling: a doubled vowel is long, as in the row (naan /naːn)
     tn: ["legodimo", "leχodimo"],  // en.wiktionary legodimo (Tswana) "{{tn-noun|5}} # sky, heaven" https://en.wiktionary.org/wiki/legodimo; IPA: Regular Tswana spelling: g = χ, as in the row (go /χo, bosigo /bosiχo)
-    rw: ["ijuru", "iʒuɾu"],  // en.wiktionary ijuru (Rwanda-Rundi), via kaikki.org "ijuru — heavens, sky; heaven" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kinyarwanda spelling: j = ʒ, r = ɾ, as in the row (ijoro /iʒoɾo)
+    rw: ["ijuru / ikirere", "iʒuɾu / ikiɾeɾe"],  // en.wiktionary ijuru (Rwanda-Rundi), via kaikki.org "ijuru — heavens, sky; heaven" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kinyarwanda spelling: j = ʒ, r = ɾ, as in the row (ijoro /iʒoɾo); Second word ikirere: en.wiktionary Appendix:Bantu_Swadesh_lists, List 2, Rwanda column; Glosbe en→rw 'sky' (ikirere, source kinyarwanda.net)
     hsn: ["天", "tʰiẽ˧˧"],  // en.wiktionary 天空 dialectal synonyms (Changsha: 天); reading from MCPDict 長沙, as already used in the row's 星期天 and 天河 "Changsha: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiẽ˧˧ xo˩˧; 星期天 … tʰiẽ˧˧)
     gan: ["天", "tʰiɛn˦˨"],  // en.wiktionary 天空 dialectal synonyms (Nanchang: 天) "Nanchang: 天" https://en.wiktionary.org/wiki/天空; IPA: Taken from the row's own 天 syllable (天河 tʰiɛn˦˨ ho˨˦)
     zh_jn: ["天空", "tʰiɛ̃˨˩˧ kʰuŋ˨˩"],  // Lexibank liusinitic (Liu 2007), Jinan, concept 136_sky "Jinan 136_sky: tʰiæ̃²¹⁴⁻²³ kʰuŋ³¹ 天空" https://github.com/lexibank/liusinitic; IPA: source tones mapped to the row's values (yinping ˨˩˧ as 山 /ʂã˨˩˧; 31 = row ˨˩ as 树 /ʂu˨˩); -ian rime written iɛ̃ as row 眼 /iɛ̃˥˥

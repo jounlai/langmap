@@ -1542,7 +1542,7 @@ WORDS.wind = {
     sw: ["upepo", "uˈpepo"],
     ha: ["iska", "ískàː"],
     yo: ["afẹ́fẹ́", "afɛ́fɛ́"],
-    ig: ["ifufe", "ifufe"],
+    ig: ["ifufe / ikuku", "ifufe / ìkùkù"],  // Second word ikuku: Nkọwa okwu / IgboAPI dictionary, https://nkowaokwu.com/word?word=ikuku (headword ìkùkù)
     zu: ["umoya", "umoːja"],
     xh: ["umoya", "umoːja"],
     st: ["moya", "mɔja"],

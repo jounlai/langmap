@@ -978,7 +978,7 @@ WORDS.small = {
     ia: ["parve", "ˈparve"],  // Wiktionary.
     iba: ["mit", "mit"],  // ABVD.
     id: ["kecil", "kəˈtʃil"],  // Wiktionary.
-    ig: ["nta", "ńtá"],  // en.wiktionary nta; small translations.
+    ig: ["nta / obere", "ńtá / óbéɾē"],  // en.wiktionary nta; small translations.; Second word obere: Nkọwa okwu / IgboAPI dictionary, https://nkowaokwu.com/word?word=obere (headword oberē). Also en.wiktionary 'small' translations, which list Igbo ọbele (sense 'young').
     ilo: ["bassit", "basˈsit"],  // Wiktionary.
     inh: ["зӏамига", "zˤamiɡa"],  // Wiktionary.
     is: ["lítill", "ˈliːtɪtl̥"],  // Wiktionary (kaikki) + NorthEuraLex + IE-CoR.

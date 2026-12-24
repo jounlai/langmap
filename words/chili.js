@@ -637,6 +637,7 @@ WORDS.chili = {
     ast: "plain",
   },
   family2: {
+    rw: "plain",
     zh_jh: "pepper",
   },
   routes: {
@@ -1041,7 +1042,7 @@ WORDS.chili = {
     tpn: ["kyʼynha", "kɨˈʔɨ̃ɲa"],
     pmay: ["*ʔiik", "ʔiːk"],
     lg: ["kaamulali", "kaːmulali"],
-    rw: ["pilipili", "pilipili"],  // Like Swahili pilipili.
+    rw: ["pilipili / urusenda", "pilipili / uɾusenda"],  // Like Swahili pilipili.; Second word urusenda: Glosbe en→rw 'pepper' (urusenda, top translation, contributor dictionary) and 'chilli pepper' phrase (ipiripiri, piripiri, senda, urusenda); matana.de (Kirundi, the same Rwanda-Rundi language) 'pepper ▶ ipiripiri, ipilipili ... urusenda (chilli)'
     xed: ["krámásá", "krámásá"],
     mg: ["sakay", "saˈkaj"],
     fra_jer: ["piment", "piˈmɑ̃"],

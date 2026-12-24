@@ -706,6 +706,7 @@ WORDS.give = {
     p_ryu: "plain",
   },
   family2: {
+    rw: "plain",
     ja: "plain",
   },
   routes: {
@@ -1099,7 +1100,7 @@ WORDS.give = {
     rup: ["dau", "daw"],  // Wiktionary.
     ruq: ["dari", "ˈdari"],  // IE-CoR.
     rut: ["вын", "wɨn"],  // IDS (lexibank ids).
-    rw: ["guha", "ɡuha"],  // Bantu Swadesh (Rwanda); en.wiktionary ha.
+    rw: ["guha / gutanga", "ɡuha / ɡutaŋɡa"],  // Bantu Swadesh (Rwanda); en.wiktionary ha.; Second word gutanga: en.wiktionary Appendix:Bantu_Swadesh_lists, List 2, Rwanda column; Glosbe en→rw 'give' (tanga, Kinyarwanda–English Dictionary; gutanga, kinyarwanda.net)
     sa: ["ददाति", "dɐdaːti"],  // Wiktionary; IDS.
     sa_edu: ["ददाति", "dɐdaːti"],  // Wiktionary.
     sah: ["биэр", "bier"],  // Wiktionary.

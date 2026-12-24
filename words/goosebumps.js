@@ -299,6 +299,7 @@ WORDS.goosebumps = {
     rtm: "plain",
   },
   family2: {
+    ko_jeju: "bird",
     ko: "bird",
   },
   routes: {
@@ -496,7 +497,7 @@ WORDS.goosebumps = {
     pt_mo: ["pele de galinha", "ˈpɛlɨ ðɨ ɣɐˈliɲɐ"],
     pam: ["kaligkig", "kaliɡkiɡ"],
     ar_qur: ["قشعريرة", "quʃaʕriːra"],
-    ko_jeju: ["소름", "soɾɯm"],
+    ko_jeju: ["소름 / ᄃᆞᆨᄉᆞᆯ", "soɾɯm / tɒksɒl"],  // Second word ᄃᆞᆨᄉᆞᆯ: en.wiktionary Jeju entry 소름 (cites 개정 증보 제주어 사전, 제주특별자치도 2009, p.524); IPA from Wiktionary {{jje-IPA|ᄃᆞᆨᄉᆞᆯ}}
     sa_edu: ["रोमाञ्चः", "ɾoːmaːɲtɕɐh"],
     kpv: ["пупыш", "ˈpupɨʃ"],
     myv: ["зуйть", "zujtʲ"],

@@ -1141,6 +1141,9 @@ WORDS.daughter = {
     p_kor: "ttal",
     kdt: "plain",
   },
+  family2: {
+    zh_tj: "guinu",
+  },
   routes: {
     dhugh2ter: {"color":"#2563eb","emoji":"👧","en":"Proto-Indo-European *dʰugh₂tḗr (daughter, дочь, دختر)","ja":"印欧祖語 *dʰugh₂tḗr (daughter, дочь, دختر)","ko":"인도유럽 조어 *dʰugh₂tḗr (daughter, дочь, دختر)","zh":"原始印欧语 *dʰugh₂tḗr (daughter, дочь, دختر)","yue":"原始印歐語 *dʰugh₂tḗr (daughter, дочь, دختر)","vi":"tiếng Ấn-Âu nguyên thủy *dʰugh₂tḗr (daughter, дочь, دختر)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰugh₂tḗr (daughter, дочь, دختر)","id":"Proto-Indo-Eropa *dʰugh₂tḗr (daughter, дочь, دختر)","hi":"आदि-भारोपीय *dʰugh₂tḗr (daughter, дочь, دختر)","de":"urindogermanisch *dʰugh₂tḗr (daughter, дочь, دختر)","fr":"le proto-indo-européen *dʰugh₂tḗr (daughter, дочь, دختر)","it":"il protoindoeuropeo *dʰugh₂tḗr (daughter, дочь, دختر)","es":"el protoindoeuropeo *dʰugh₂tḗr (daughter, дочь, دختر)","pt":"o proto-indo-europeu *dʰugh₂tḗr (daughter, дочь, دختر)","ru":"праиндоевропейское *dʰugh₂tḗr (daughter, дочь, دختر)","uk":"праіндоєвропейське *dʰugh₂tḗr (daughter, дочь, دختر)","ar":"الهندو-أوروبية الأم *dʰugh₂tḗr (daughter، дочь، دختر)","he":"הפרוטו-הודו-אירופית *dʰugh₂tḗr (daughter, дочь, دختر)","sw":"Kihindi-Kiulaya asilia *dʰugh₂tḗr (daughter, дочь, دختر)"},
     filia: {"color":"#d97706","emoji":"🏛️","en":"Latin fīlia (hija, fille, figlia)","ja":"ラテン語 fīlia (hija, fille, figlia)","ko":"라틴어 fīlia (hija, fille, figlia)","zh":"拉丁语 fīlia (hija, fille, figlia)","yue":"拉丁語 fīlia (hija, fille, figlia)","vi":"tiếng Latinh fīlia (hija, fille, figlia)","th":"ภาษาละติน fīlia (hija, fille, figlia)","id":"bahasa Latin fīlia (hija, fille, figlia)","hi":"लातिन fīlia (hija, fille, figlia)","de":"lateinisch fīlia (hija, fille, figlia)","fr":"le latin fīlia (hija, fille, figlia)","it":"il latino fīlia (hija, fille, figlia)","es":"el latín fīlia (hija, fille, figlia)","pt":"o latim fīlia (hija, fille, figlia)","ru":"латинское fīlia (hija, fille, figlia)","uk":"латинське fīlia (hija, fille, figlia)","ar":"اللاتينية fīlia (hija، fille، figlia)","he":"הלטינית fīlia (hija, fille, figlia)","sw":"Kilatini fīlia (hija, fille, figlia)"},
@@ -1760,7 +1763,7 @@ WORDS.daughter = {
     zh_zz: ["闺女", "kuei˨˦ ny"],
     cjy: ["闺女", "kuei˩ ny"],
     cjy_xz: ["闺女", "kuei˧˩˧ ny˧˩˧"],
-    zh_tj: ["女儿", "ny˩˧ ər˦˥"],
+    zh_tj: ["女儿 / 闺女", "ny˩˧ ər˦˥ / kuei˨˩ ny"],  // Second word 闺女: en.wiktionary 閨女 + Dialectal synonyms of 女兒 (Tianjin); IPA MCPDict 天津话音档 (闺 kuei[1]) https://en.wiktionary.org/wiki/閨女
     zh_lz: ["女儿", "ny˦˦˨ ɚ˥˧"],
     zh_wh: ["姑娘", "ku˥˥ niaŋ"],
     zh_km: ["姑娘", "ku˦˦ niᴀ̃"],

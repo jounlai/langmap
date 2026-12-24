@@ -886,6 +886,8 @@ WORDS.window = {
     kwk: "plain",
   },
   family2: {
+    nl_be: "fenestra",
+    ar_ma: "other",
     wuu_jh: "chuang",
   },
   routes: {
@@ -1172,7 +1174,7 @@ WORDS.window = {
     fr_ci: ["fenêtre", "fənɛtʁ"],
     fr_ht: ["fenêtre", "fənɛtʁ"],
     pt_mz: ["janela", "ʒaˈnɛlɐ"],
-    nl_be: ["raam", "raːm"],
+    nl_be: ["raam / venster", "raːm / ˈvɛnstər"],  // Second word venster: nl.wiktionary 'venster' (IPA ˈvɛnstər) and 'raam'; en.wiktionary 'venster' (Dutch) usage note
     en_za: ["window", "ˈwɪndəʊ"],
     pt_ao: ["janela", "ʒaˈnɛlɐ"],
     ca_va: ["finestra", "fiˈnestɾa"],
@@ -1537,7 +1539,7 @@ WORDS.window = {
     tue: ["ventana", "benˈtana"],  // From Spanish ventana.
     yap: ["winda", "winda"],  // From English window.
     ar_lev: ["شباك", "ʃubˈbaːk"],
-    ar_ma: ["طاقة", "ˈtˤaːqa"],
+    ar_ma: ["طاقة / شرجم", "ˈtˤaːqa / ʃarʒam"],  // Second word شرجم: Wiktionary, شرجم and شرجب, Moroccan Arabic sections (refs Dozy 1:742, Fleischer); en 'window' translation table, Moroccan Arabic line
     ar_tn: ["شباك", "ʃibˈbeːk"],
     arq: ["طاقة", "ˈtˤaːqa"],
     kxv: ["kiṛki", "kiɽki"],
@@ -1687,7 +1689,7 @@ WORDS.window = {
     zh_jn: ["窗子", "tʂʰuɑŋ˨˩˧ tsɿ"],  // lexibank beidasinitic Jinan 252_window "Jinan,252_window,tʂʰuaŋ²¹³tsɿ⁰,窗 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida tʂʰuaŋ²¹³ is yinping, which the row writes ˨˩˧ (星 ɕiŋ˨˩˧). The row writes this rhyme as ɑŋ (太阳 iɑŋ). Neutral 子 is untoned as in the row
     zh_hf: ["窗子", "tʂʰuɑ̃˨˩˨ tə"],  // lexibank beidasinitic Hefei 252_window "Hefei,252_window,tʂʰuɑ̃²¹²tsə⁰,窗 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida tʂʰuɑ̃²¹² is yinping, which the row writes ˨˩˨ (山 ʂɐ̃˨˩˨). Neutral 子 is tə as elsewhere in the row
     zh_xa: ["窗户", "pfʰaŋ˨˩ xu"],  // lexibank beidasinitic Xi'an 252_window "XiAn,252_window,pfʰɑŋ²¹xu⁰,窗 戶" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: Yinping ˨˩ as the row writes it (山 sã˨˩). The row writes this rhyme as aŋ (房子 faŋ˨˦). Neutral 户 is untoned
-    zh_jh: ["窗子", "tsʰuaŋ˧˩ tsɿ"],  // lexibank beidasinitic Yangzhou-252_window-1 tsʰuɑŋ³¹tsɛ⁰ 窗子 "Yangzhou 252_window 窗子 tsʰuɑŋ³¹tsɛ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Word confirmed at Yangzhou. The row writes the suffix 子 as tsɿ everywhere (房子, 镜子, 金子) and writes -aŋ, not -ɑŋ (房 faŋ, 洋 iaŋ). Yangzhou tsɛ would be the only su]
+    zh_jh: ["窗子 / 窗户", "tsʰuaŋ˧˩ tsɿ / tsʰuaŋ˧˩ xu˦˦"],  // lexibank beidasinitic Yangzhou-252_window-1 tsʰuɑŋ³¹tsɛ⁰ 窗子 "Yangzhou 252_window 窗子 tsʰuɑŋ³¹tsɛ⁰"; IPA: source tone digits to Chao letters; neutral tone unmarked [verifier: Word confirmed at Yangzhou. The row writes the suffix 子 as tsɿ everywhere (房子, 镜子, 金子) and writes -aŋ, not -ɑŋ (房 faŋ, 洋 iaŋ). Yangzhou tsɛ would be the only su]; Second word 窗户: en.wiktionary Module:dialect_synonyms/zh/窗戶 (Nanjing, Yangzhou); IPA: MCPDict 南京新派字表 窗 tsʰuaŋ 阴平, 户 xu 去
     zh_db: ["窗户", "tʂʰuaŋ˦ xu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Harbin) + MCPDict 哈尔滨.tsv; lexibank beidasinitic Shenyang 252_window "["Harbin"] = { "窗戶" }; MCPDict 哈尔滨: uaŋ tʂʰ[1]窗疮 … x[5]户护沪; beidasinitic Shenyang 252_window tsʰuaŋ³³su⁰ 窗 戶" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Harbin readings: 窗 tʂʰuaŋ yinping (row ˦, as 飞 feɪ̯˦), 户 xu qusheng (row ˥˧, as 大象 ta˥˧). Citation tones kept for 户 (no Harbin source for a neutral tone).
     zh_tj: ["窗户", "tsʰuɑŋ˨˩ xu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Tianjin) + MCPDict 天津话音档.tsv "["Tianjin"] = { "窗戶" }; MCPDict 天津: uɑŋ tsʰ [1]疮窗; u x [5]互户护沪" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Tianjin: 窗 tsʰuɑŋ yinping = row ˨˩ (金 tɕin˨˩); 户 xu qusheng = row ˥˧ (大 tɑ˥˧). Citation tones.
     zh_zz: ["窗户", "tʂʰuaŋ˨˦ xu˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/窗戶 (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "窗戶", "窗" }; MCPDict 郑州: tʂʰ uaŋ 1 瘡窗; x u 5 戽戶滬互護" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/窗戶; IPA: MCPDict Zhengzhou: 窗 tone 1 = row ˨˦ (狮 ʂʅ˨˦); 戶 tone 5 = row ˧˩˨ (大 ta˧˩˨). Citation tones.

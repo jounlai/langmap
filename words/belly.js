@@ -1280,7 +1280,7 @@ WORDS.belly = {
     zh_cd: ["肚子", "tu˨˩˧ tsɿ˥˧"],  // Wiktionary 肚子 Chengdu /tu²¹³ t͡sɹ̩⁵³⁻²¹/ (citation); liusinitic Chengdu tu²¹³ tsɿ⁵³; dial-syn Chengdu 肚皮/肚子; Swadesh Sichuanese
     zh_jn: ["肚子", "tu˥˥ tsɿ"],  // Swadesh Jinanese 肚子 tu⁵⁵ tsɿ⁰; dial-syn Jinan 肚子; liusinitic Jinan 肚子
     zh_nj: ["肚子", "tu˦ tsɿ"],  // Swadesh Nanjingnese tu⁴⁴ tsɿ⁰; liusinitic Nanjing tu⁴⁴ tsɿ⁰; dial-syn Nanjing 肚子
-    zh_sc: ["肚子", "tu˨˩˧ tsɹ̩˥˧"],  // Wiktionary 肚子 Chengdu /tu²¹³ t͡sɹ̩⁵³⁻²¹/ (citation); liusinitic Chengdu tu²¹³ tsɿ⁵³; dial-syn Chengdu 肚皮/肚子; Swadesh Sichuanese
+    zh_sc: ["肚子 / 肚皮", "tu˨˩˧ tsɹ̩˥˧ / tu˨˩˧ pʰi˨˩"],  // Wiktionary 肚子 Chengdu /tu²¹³ t͡sɹ̩⁵³⁻²¹/ (citation); liusinitic Chengdu tu²¹³ tsɿ⁵³; dial-syn Chengdu 肚皮/肚子; Swadesh Sichuanese; Second word 肚皮: en.wiktionary 肚皮 (Chengdu Sichuanese IPA) + Dialectal synonyms of 肚子 (Chengdu row) https://en.wiktionary.org/wiki/肚皮
     zh_tang: ["腹", "puwk"],  // word: dial-syn Classical 腹; Pulleyblank EMC via MCPDict 廣韻 方六切
     zh_tw: ["肚子", "tu˥˩ tsɨ"],  // Wiktionary 肚子 (dùzi); dial-syn 肚子 (Taiwan); NorthEuraLex/WOLD
     zh_wenyan_edu: ["腹", "fʊk˥"],  // word: dial-syn Classical 腹; Wiktionary 腹 Cantonese /fʊk̚⁵/

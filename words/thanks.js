@@ -1082,6 +1082,9 @@ WORDS.thanks = {
     wic: "plain",
   },
   family2: {
+    nl_be: "merces",
+    en_em: "thank",
+    de_ch: "merces",
     pa: "shukr",
     az: "sagol",
   },
@@ -1230,11 +1233,11 @@ WORDS.thanks = {
       fr_ht: ["merci", "mɛʁsi"],
       pt_mz: ["obrigado", "ɔbɾiˈɡadu"],
       pt_cv: ["obrigado", "ɔbɾiˈɡadu"],
-      nl_be: ["dank je", "dɑŋk jə"],
+      nl_be: ["dank je / merci", "dɑŋk jə / mɛrˈsi"],  // Second word merci: en.wiktionary 'merci' (Dutch interjection); nl.wiktionary 'merci' (Dutch, IPA mɛrˈsi, known-by figures {{crr13|N=93|V=92}})
       en_us: ["thank you", "θæŋk ju"],
       en_ca: ["thank you", "θæŋk juː"],
       en_za: ["thanks", "θæŋks"],
-      de_ch: ["danke", "ˈdaŋkə"],
+      de_ch: ["danke / merci", "ˈdaŋkə / ˈmɛrsi"],  // Second word merci: Duden online s.v. merci (https://www.duden.de/rechtschreibung/merci); de.wiktionary s.v. merci
       pt_ao: ["obrigado", "obɾiˈɡadu"],
       es_ve: ["gracias", "ˈɡɾasjah"],
       ca_va: ["gràcies", "ˈɡɾasies"],
@@ -1675,7 +1678,7 @@ WORDS.thanks = {
     egy: ["—", "—"],
     egy_dem: ["—", "—"],
     enm: ["thank", "θank"],
-    en_em: ["gramercy", "ɡraˈmɛrsi"],
+    en_em: ["gramercy / thanks", "ɡraˈmɛrsi / θaŋks"],  // Second word thanks: Shakespeare's complete works (Project Gutenberg #100), used as an Early Modern English corpus, word counts; Wiktionary 'thank' (IPA SSB /ˈθaŋk/), 'thanks'
     ang: ["þanc", "θɑŋk"],
     ofs: ["thank", "θank"],
     non: ["þǫkk", "θɔkː"],

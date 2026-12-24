@@ -755,6 +755,8 @@ WORDS.child = {
     arc: "plain",
   },
   family2: {
+    en_geordie: "barna",
+    ar_lev: "plain",
     krc: "bala",
     fit: "lapci",
     fkv: "lapci",
@@ -805,7 +807,7 @@ WORDS.child = {
     ar_eg: ["عيل", "ʕajjil"],  // Wiktionary.
     ar_gulf: ["ياهل", "jɑːhɪl"],  // Wiktionary.
     ar_iq: ["جاهل", "dʒaːhil"],  // Wiktionary.
-    ar_lev: ["طفل", "tˤifl"],  // Wiktionary.
+    ar_lev: ["طفل / ولد", "tˤifl / ˈwalad"],  // Wiktionary.; Second word ولد: English Wiktionary, ولد, South Levantine Arabic Etymology 2 (https://en.wiktionary.org/wiki/ولد)
     ar_ma: ["عايل / دري", "ʕaːjil / darri"],  // Wiktionary.; second word دري: English Wiktionary, دري (Moroccan Arabic) https://en.wiktionary.org/wiki/دري#Moroccan_Arabic (2026-12-17)
     ar_qur: ["طفل", "tˤifl"],  // Wiktionary.
     ast: ["neñu", "ˈneɲu"],  // Wiktionary (+lexibank).
@@ -886,7 +888,7 @@ WORDS.child = {
     en_ca: ["child", "tʃaɪld"],  // Wiktionary (+lexibank).
     en_ck: ["child", "tʃɑːld"],  // Wiktionary (+lexibank).
     en_est: ["child", "tʃɑɪld"],  // Wiktionary (+lexibank).
-    en_geordie: ["child", "tʃaɪld"],  // Wiktionary (+lexibank).
+    en_geordie: ["child / bairn", "tʃaɪld / bɛːn"],  // Wiktionary (+lexibank).; Second word bairn: Wiktionary 'bairn' (https://en.wiktionary.org/wiki/bairn), noun sense labelled (Scotland and parts of Northern England) 'A child or baby'. The entry cites the New Geordie Dictionary (1987), Dobson & Irwin's Newcastle glossary (1970), Todd's Geordie Words (1977) and the North East Dialect reference.
     en_ie: ["child", "tʃɑɪld"],  // Wiktionary (+lexibank).
     en_in: ["child", "tʃaɪlɖ"],  // Wiktionary (+lexibank).
     en_jam: ["child", "tʃaɪld"],  // Wiktionary (+lexibank).
@@ -1385,7 +1387,7 @@ WORDS.child = {
     eve: ["куӈакан", "kuŋaːkaːn"],  // en.wiktionary Even куӈакан "куӈа̄ка̄н, kuŋākān 'child'; akin to Evenki куңакан"; IPA: Wiktionary romanisation with macron length; row maps ā→aː
     lzz: ["ბერე", "bere"],  // en.wiktionary Laz ბერე "ბერე (bere) /ˈbɛɾɛ/ 'kid, child; underage person'"; IPA: Wiktionary IPA, row style without stress (ნანა /nana)
     ltg: ["bārns", "baːrnts"],  // en.wiktionary Latgalian bārns "bārns [ˈbàːrnt͡s] 'child'; from Proto-Baltic *bernas"; IPA: Wiktionary IPA, tone and stress dropped as row monosyllables (kolns kɔlnts)
-    ja_oki: ["っくゎ", "kkʷa"],  // en.wiktionary Okinawan っくゎ "っくゎ (kkwa) [ˀkʷa~kkʷa] '子, 小: child, children'"; IPA: Wiktionary IPA, geminate written double as row (ʔammaː)
+    ja_oki: ["っくゎ / わらび", "kkʷa / waɾabi"],  // en.wiktionary Okinawan っくゎ "っくゎ (kkwa) [ˀkʷa~kkʷa] '子, 小: child, children'"; IPA: Wiktionary IPA, geminate written double as row (ʔammaː); Second word わらび: JLect entry 44 'わらび【童】 warabi', Region: Ryukyu (Okinawa), https://www.jlect.com/entry/44/warabi/ ; English Wiktionary 'child' translation table, Okinawan line
     ko_jeju: ["아의", "aɰi"],  // en.wiktionary Jeju 아의 "아의 [a̠ɰi] 'child'; cognate with Korean 아이"; IPA: Wiktionary IPA
     quc: ["akʼal", "akʼal"],  // en.wiktionary Kʼicheʼ akʼal "akʼal /aːˈkʼaːl/ 'boy, child'"; IPA: Wiktionary IPA, row style without length/stress (jaʼ xaʔ)
     tly: ["balə", "balə"],  // en.wiktionary Talysh balə "balə (noun) 'child'"; IPA: regular Latin orthography as row (ə=ə)

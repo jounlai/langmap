@@ -176,6 +176,9 @@ WORDS.usbstick = {
     lv: "flash",
     gd: "stick",
   },
+  family2: {
+    en_my: "pen",
+  },
   routes: {
     stick: {"color":"#2563eb","emoji":"🪵","en":"a stick (USB-Stick, muistitikku, minnepinne)","ja":"棒 (USB-Stick, muistitikku, minnepinne)","ko":"막대 (USB-Stick, muistitikku, minnepinne)","zh":"棒 (USB-Stick, muistitikku, minnepinne)","yue":"棒 (USB-Stick, muistitikku, minnepinne)","vi":"cái que (USB-Stick, muistitikku, minnepinne)","th":"แท่ง (USB-Stick, muistitikku, minnepinne)","id":"batang (USB-Stick, muistitikku, minnepinne)","hi":"छड़ी (USB-Stick, muistitikku, minnepinne)","de":"ein Stab (USB-Stick, muistitikku, minnepinne)","fr":"un bâton (USB-Stick, muistitikku, minnepinne)","it":"un bastoncino (USB-Stick, muistitikku, minnepinne)","es":"un palo (USB-Stick, muistitikku, minnepinne)","pt":"um bastão (USB-Stick, muistitikku, minnepinne)","ru":"палочка (USB-Stick, muistitikku, minnepinne)","uk":"паличка (USB-Stick, muistitikku, minnepinne)","ar":"عصا (USB-Stick, muistitikku, minnepinne)","he":"מקל (USB-Stick, muistitikku, minnepinne)","sw":"fimbo (USB-Stick, muistitikku, minnepinne)"},
     key: {"color":"#d97706","emoji":"🔑","en":"a key (clé USB, chiavetta, minnislykill)","ja":"鍵 (clé USB, chiavetta, minnislykill)","ko":"열쇠 (clé USB, chiavetta, minnislykill)","zh":"钥匙 (clé USB, chiavetta, minnislykill)","yue":"鎖匙 (clé USB, chiavetta, minnislykill)","vi":"chìa khóa (clé USB, chiavetta, minnislykill)","th":"กุญแจ (clé USB, chiavetta, minnislykill)","id":"kunci (clé USB, chiavetta, minnislykill)","hi":"चाबी (clé USB, chiavetta, minnislykill)","de":"ein Schlüssel (clé USB, chiavetta, minnislykill)","fr":"une clé (clé USB, chiavetta, minnislykill)","it":"una chiave (clé USB, chiavetta, minnislykill)","es":"una llave (clé USB, chiavetta, minnislykill)","pt":"uma chave (clé USB, chiavetta, minnislykill)","ru":"ключ (clé USB, chiavetta, minnislykill)","uk":"ключ (clé USB, chiavetta, minnislykill)","ar":"مفتاح (clé USB, chiavetta, minnislykill)","he":"מפתח (clé USB, chiavetta, minnislykill)","sw":"ufunguo (clé USB, chiavetta, minnislykill)"},
@@ -239,7 +242,7 @@ WORDS.usbstick = {
     en_us: ["flash drive", "flæʃ dɹaɪv"],  // So called because it is a storage drive that uses flash memory.
     en_in: ["pen drive", "pɛn ɖraɪʋ"],  // pen + drive, from a trademark owned by Phison.
     en_sg: ["flash disk", "flɛʃ disk"],  // flash + disk.
-    en_my: ["flash disk", "flɛʃ disk"],  // flash + disk.
+    en_my: ["flash disk / pendrive", "flɛʃ disk / ˈpɛndɹaɪv"],  // flash + disk.; Second word pendrive: English Wiktionary 'pen drive' (alt. form 'pendrive'): '(computing, chiefly Asia) ... a flash drive', with a Malaysian citation: Aminuddin Mahmud (ed.), New Malaysian Essays 1, 2nd ed., Kuala Lumpur: Mata Hari, 2008, p. 60. Malaysian media use the word for the object itself, e.g. NewsWav '#EiTahuTak | The Malaysian who invented the USB or pendrive' and SAYS (says.com/my) 'Malaysians Claim The Pendrive Was Invented By A Boy From Sekinchan', and Lazada Malaysia lists 'USB pendrive'. IPA comes from Wiktionary 'pen' /pɛn/ and 'drive' /dɹaɪv/, matching the row's ɛ and ɹ (bread bɹɛd).
     de_lu: ["USB-Stick", "uːʔɛsˈbeːˌstɪk"],  // The same word as in German.
     de_ch: ["USB-Stick", "uːʔɛsˈbeːˌstɪk"],  // The same word as in German.
     de_at: ["USB-Stick", "uːʔɛsˈbeːˌstɪk"],  // The same word as in German.

@@ -778,6 +778,7 @@ WORDS.hair = {
     arc: "sar",
   },
   family2: {
+    es_an: "pilus",
     fi: "hibus",
     es: "pilus",
   },
@@ -948,7 +949,7 @@ WORDS.hair = {
     enq: ["iti", "iti"],  // Wiktionary translation table.
     eo: ["hararo", "ˈhararo"],  // Wiktionary.
     es: ["cabello / pelo", "kaˈβeʝo / ˈpelo"],  // Wiktionary (+lexibank).; second word pelo: Wiktionary (Spanish) https://en.wiktionary.org/wiki/pelo#Spanish (2026-12-17)
-    es_an: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).
+    es_an: ["cabello / pelo", "kaˈβeʝo / ˈpelo"],  // Wiktionary (+lexibank).; Second word pelo: Wiktionary 'cabello' (Spanish), https://en.wiktionary.org/wiki/cabello#Spanish, and 'pelo' (Spanish), https://en.wiktionary.org/wiki/pelo#Spanish; IPA from Wiktionary's pelo pronunciation template. The pelo IPA has no /s/, /x/ or /ʝ/, so the Andalusian convention does not change it.
     es_ar: ["cabello", "kaˈβeʃo"],  // Wiktionary (+lexibank).
     es_cl: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).
     es_co: ["cabello", "kaˈβeʝo"],  // Wiktionary (+lexibank).

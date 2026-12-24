@@ -853,6 +853,7 @@ WORDS.week = {
     bnn: "plain",
   },
   family2: {
+    ar_lev: "friday",
     sw: "friday",
     id: "market",
     yue: "libai",
@@ -1495,7 +1496,7 @@ WORDS.week = {
     ar_eg: ["أسبوع", "ʔesˈbuːʕ"],
     ar_gulf: ["إسبوع", "ʔɪsˈbuːʕ"],
     ar_lb: ["جمعة", "ˈʒimʕa"],
-    ar_lev: ["أسبوع", "ʔusˈbuːʕ"],
+    ar_lev: ["أسبوع / جمعة", "ʔusˈbuːʕ / ˈʒimʕa"],  // Second word جمعة: English Wiktionary, جمعة, South Levantine Arabic section with the Galilee 'Regional synonyms of جمعة (week)' table (https://en.wiktionary.org/wiki/جمعة); English Wiktionary 'week' translations (North Levantine)
     ar_sy: ["جمعة", "ˈʒimʕa"],
     arq: ["جمعة", "ˈʒamʕa"],
     cab: ["dimáasu", "diˈmaːsu"],  // The same word names Sunday.

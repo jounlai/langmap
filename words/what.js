@@ -754,6 +754,8 @@ WORDS.what = {
     okz: "plain",
   },
   family2: {
+    zh_km: "plain",
+    zh_db: "sha",
     it: "plain",
   },
   routes: {
@@ -806,8 +808,8 @@ WORDS.what = {
     ar_jo: ["شو", "ʃu"],  // en.Wiktionary شو (South Levantine Arabic) what? (ajp-IPA ʃu)
     ar_lb: ["شو", "ʃu"],  // en.Wiktionary شو (North Levantine Arabic) interrogative what? /ʃu(ː)/
     ar_lev: ["شو", "ʃu"],  // en.Wiktionary شو (North Levantine Arabic) interrogative what? /ʃu(ː)/
-    ar_ma: ["شنو", "ʃnuː"],  // en.Wiktionary شنو (Moroccan Arabic) interrogative what? (šnū)
-    ar_ps: ["شو", "ʃu"],  // en.Wiktionary شو (South Levantine Arabic) what? (ajp-IPA ʃu)
+    ar_ma: ["شنو / آش", "ʃnuː / ʔaːʃ"],  // en.Wiktionary شنو (Moroccan Arabic) interrogative what? (šnū); Second word آش: Wiktionary, آش, Moroccan Arabic section; also the en 'what' translation table, Moroccan Arabic line (أشنو, شنو, آش …)
+    ar_ps: ["شو / أيش", "ʃu / ʔeːʃ"],  // en.Wiktionary شو (South Levantine Arabic) what? (ajp-IPA ʃu); Second word أيش: Wiktionary, أيش, South Levantine Arabic section (audio Birzeit; ref Fischer 1905); en 'what' table, South Levantine line (أيش ʔēš)
     ar_qur: ["ما", "maː"],  // en.Wiktionary ما (Arabic, en "what" table)
     ar_sd: ["شنو", "ˈʃinu"],  // en.Wiktionary شنو (Sudanese Arabic) /ʃi.nu/ what?
     ar_sy: ["شو", "ʃu"],  // en.Wiktionary شو (North Levantine Arabic) interrogative what? /ʃu(ː)/
@@ -1312,10 +1314,10 @@ WORDS.what = {
     za: ["gijmaz", "ki˥ ma˧˩"],  // English Wiktionary Zhuang "gijmaz" pron. what (interrogative), /ki˥.ma˧˩/ (Standard Zhuang)
     zh: ["什么", "ʂən˧˥ mə"],  // Wiktionary Module:dialect synonyms/zh/什麼 Beijing 什麼; NorthEuraLex 什么, WOLD shen2me, liusinitic/beidasinitic Beijing; IPA Wiktionary 什麼 /ʂən³⁵ mə³/ (neutral 2nd syllable toneless as row 们)
     zh_cd: ["啥子", "sa˨˩˧ tsɿ˥˧"],  // Wiktionary Module:dialect synonyms/zh/什麼 Chengdu 啥子; liusinitic Chengdu sa²¹³ tsɿ⁵³; IPA Wiktionary 啥子 Chengdu /sa²¹³ t͡sɹ̩⁵³/
-    zh_db: ["什么", "ʂən˨˦ mɤ"],  // Wiktionary Module:dialect synonyms/zh/什麼 Harbin 什麼 (first); liusinitic Harbin WHAT 什麼 ʂən²⁴ mɤ⁰
+    zh_db: ["什么 / 啥", "ʂən˨˦ mɤ / ʂa˨˦"],  // Wiktionary Module:dialect synonyms/zh/什麼 Harbin 什麼 (first); liusinitic Harbin WHAT 什麼 ʂən²⁴ mɤ⁰; Second word 啥: en.wiktionary.org/wiki/啥 (colloquial, dialectal Mandarin: what; Standard IPA /ʂä³⁵/) + Module:dialect synonyms/zh/什麼
     zh_jh: ["什么", "ʂən˩˧ moʔ˥˥"],  // Wiktionary Module:dialect synonyms/zh/什麼 Nanjing 什麼; liusinitic Nanjing WHAT ʂən¹³ moʔ⁵
     zh_jn: ["什么", "ʂəŋ˦˨ mə"],  // Wiktionary Module:dialect synonyms/zh/什麼 Jinan 什麼; beidasinitic Jinan 什麽 ʂəŋ⁴²mə⁰; liusinitic Jinan 什麼
-    zh_km: ["什么", "ʂʅ˧˩ mə˦˦"],  // Wiktionary Module:dialect synonyms/zh/什麼 Kunming 什麼 (first); beidasinitic Kunming 什麽 ʂʅ³¹mə⁴⁴
+    zh_km: ["什么 / 哪样", "ʂʅ˧˩ mə˦˦ / nᴀ˥˧ iᴀ̃˨˩˨"],  // Wiktionary Module:dialect synonyms/zh/什麼 Kunming 什麼 (first); beidasinitic Kunming 什麽 ʂʅ³¹mə⁴⁴; Second word 哪样: en.wiktionary Module:dialect synonyms/zh/什麼 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/什麼; IPA MCPDict 昆明 哪 nᴀ3, 樣 iᴀ̃4 (row 哪个 nᴀ˥˧; tone 4 = ˨˩˨)
     zh_sc: ["啥子", "sa˨˩˧ tsɿ˥˧"],  // Wiktionary Module:dialect synonyms/zh/什麼 Chengdu 啥子; liusinitic Chengdu sa²¹³ tsɿ⁵³; IPA Wiktionary 啥子 Chengdu /sa²¹³ t͡sɹ̩⁵³/
     zh_tw: ["什麼", "ʂən˧˥ mə"],  // Wiktionary Module:dialect synonyms/zh/什麼 Taiwan 什麼; IPA Wiktionary 什麼 /ʂən³⁵ mə³/ (Mainland & Taiwan)
     zh_wenyan_edu: ["何", "hɔː˨˩"],  // Wiktionary Module:dialect synonyms/zh/什麼 Classical 何; Cantonese reading Wiktionary 何 /hɔː²¹/

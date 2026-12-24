@@ -700,6 +700,9 @@ WORDS.knee = {
     tsi: "plain",
     pkar: "plain",
   },
+  family2: {
+    zh_db: "plain",
+  },
   routes: {
     gonu: {"color":"#2563eb","emoji":"🦵","en":"Proto-Indo-European *ǵónu (γόνυ, ծունկ, gju)","ja":"インド・ヨーロッパ祖語 *ǵónu (γόνυ, ծունկ, gju)","ko":"인도유럽 조어 *ǵónu (γόνυ, ծունկ, gju)","zh":"原始印欧语 *ǵónu (γόνυ, ծունկ, gju)","yue":"原始印歐語 *ǵónu (γόνυ, ծունկ, gju)","vi":"tiếng Ấn-Âu nguyên thủy *ǵónu (γόνυ, ծունկ, gju)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵónu (γόνυ, ծունկ, gju)","id":"Proto-Indo-Eropa *ǵónu (γόνυ, ծունկ, gju)","hi":"आदि-भारोपीय *ǵónu (γόνυ, ծունկ, gju)","de":"urindogermanisch *ǵónu (γόνυ, ծունկ, gju)","fr":"le proto-indo-européen *ǵónu (γόνυ, ծունկ, gju)","it":"il protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","es":"el protoindoeuropeo *ǵónu (γόνυ, ծունկ, gju)","pt":"o proto-indo-europeu *ǵónu (γόνυ, ծունկ, gju)","ru":"праиндоевропейское *ǵónu (γόνυ, ծունկ, gju)","uk":"праіндоєвропейське *ǵónu (γόνυ, ծունկ, gju)","ar":"الهندية الأوروبية الأم *ǵónu (γόνυ، ծունկ، gju)","he":"הפרוטו-הודו-אירופית *ǵónu (γόνυ, ծունկ, gju)","sw":"Kihindi-Ulaya asilia *ǵónu (γόνυ, ծունկ, gju)"},
     knewa: {"color":"#d97706","emoji":"🧦","en":"Proto-Germanic *knewą (knee, Knie, kné)","ja":"ゲルマン祖語 *knewą (knee, Knie, kné)","ko":"게르만 조어 *knewą (knee, Knie, kné)","zh":"原始日耳曼语 *knewą (knee, Knie, kné)","yue":"原始日耳曼語 *knewą (knee, Knie, kné)","vi":"tiếng German nguyên thủy *knewą (knee, Knie, kné)","th":"ภาษาเจอร์แมนิกดั้งเดิม *knewą (knee, Knie, kné)","id":"Proto-Jermanik *knewą (knee, Knie, kné)","hi":"आदि-जर्मनिक *knewą (knee, Knie, kné)","de":"urgermanisch *knewą (knee, Knie, kné)","fr":"le proto-germanique *knewą (knee, Knie, kné)","it":"il protogermanico *knewą (knee, Knie, kné)","es":"el protogermánico *knewą (knee, Knie, kné)","pt":"o protogermânico *knewą (knee, Knie, kné)","ru":"прагерманское *knewą (knee, Knie, kné)","uk":"прагерманське *knewą (knee, Knie, kné)","ar":"الجرمانية الأم *knewą (knee، Knie، kné)","he":"הפרוטו-גרמאנית *knewą (knee, Knie, kné)","sw":"Kijerumani asilia *knewą (knee, Knie, kné)"},
@@ -1181,8 +1184,8 @@ WORDS.knee = {
     yur: ["ʼerrkerhl", "ʔɚːkɚɬ"],  // Wiktionary.
     za: ["gyaeujhoq", "kʲau˥ ho˧˥"],  // Wiktionary.
     zh: ["膝盖", "ɕi˥ kaɪ̯˥˩"],  // Wiktionary dial-syn 膝蓋 (Formal/Taiwan) + WOLD Mandarin.
-    zh_cd: ["膝盖", "ɕi˨˩ kai˨˩˧"],  // Wiktionary dial-syn 膝蓋 + MCPDict 成都.
-    zh_db: ["膝盖", "ɕi˨˩˧ kaɪ̯˥˧"],  // Wiktionary dial-syn 膝蓋 + MCPDict 哈爾濱.
+    zh_cd: ["膝盖 / 磕膝头儿", "ɕi˨˩ kai˨˩˧ / kʰɛ˨˩ ɕi˥˥ tʰɚ˨˩"],  // Wiktionary dial-syn 膝蓋 + MCPDict 成都.; Second word 磕膝头儿: en.wiktionary 膝蓋 / 磕膝頭兒, Dialectal synonyms of 膝蓋 (Southwestern Mandarin, Chengdu) + 磕膝頭兒 zh-pron (Chengdu)
+    zh_db: ["膝盖 / 波棱盖儿", "ɕi˨˩˧ kaɪ̯˥˧ / pwo˦ lɤŋ kaɻ˥˧"],  // Wiktionary dial-syn 膝蓋 + MCPDict 哈爾濱.; Second word 波棱盖儿: en.wiktionary.org/wiki/波稜蓋兒 (dialectal Mandarin: knee; kneecap; IPA /pu̯ɔ⁵⁵ lɤŋ² kɑɻ⁵¹/) + Module:dialect synonyms/zh/膝蓋
     zh_han: ["膝", "sjǝt"],  // Starling Chinese characters (Eastern Han).
     zh_hf: ["膝盖", "ɕiəʔ˦ kᴇ˥˩"],  // Wiktionary dial-syn 膝蓋 + MCPDict 合肥.
     zh_sc: ["膝盖", "ɕi˨˩ kai˨˩˧"],  // Wiktionary dial-syn 膝蓋 + MCPDict 成都.
@@ -1190,7 +1193,7 @@ WORDS.knee = {
     zh_tw: ["膝蓋", "ɕi˥ kaɪ̯˥˩"],  // Wiktionary dial-syn 膝蓋 (Formal/Taiwan) + WOLD Mandarin.
     zh_wenyan_edu: ["膝", "sɐt˥"],  // Wiktionary (Cantonese reading).
     zh_wh: ["膝盖", "tɕʰi˨˩˧ kai˧˥"],  // Wiktionary dial-syn 膝蓋 + MCPDict 武漢.
-    zh_xa: ["膝盖", "tɕʰi˨˩ kæ˥˥"],  // Wiktionary dial-syn 膝蓋 + MCPDict 西安.
+    zh_xa: ["膝盖 / 磕膝盖", "tɕʰi˨˩ kæ˥˥ / kʰɤ˨˩ tɕʰi˨˩ kæ˥˥"],  // Wiktionary dial-syn 膝蓋 + MCPDict 西安.; Second word 磕膝盖: Wiktionary entry 磕膝蓋 (Xi'an Guanzhong Pinyin kěqǐgāi, IPA /kʰɤ²¹ t͡ɕʰi²¹ kæ⁵⁵/); Wiktionary 膝蓋 'Dialectal synonyms' table, Xi'an row: 膝蓋, 磕膝蓋, 腿膝蓋兒
     zh_zz: ["膝盖", "tsʰi˨˦ kai˧˩˨"],  // Wiktionary dial-syn 膝蓋 + MCPDict 鄭州.
     zu: ["idolo", "idolo"],  // en.wiktionary idolo (Zulu); grollemundbantu S42.
     zza: ["çoq", "tʃoq"],  // Wiktionary.

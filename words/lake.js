@@ -696,6 +696,7 @@ WORDS.lake = {
     p_tun: "plain",
   },
   family2: {
+    en_sco: "loku",
     ruq: "lacus",
   },
   routes: {
@@ -827,7 +828,7 @@ WORDS.lake = {
     en_ng2: ["lake", "leːk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
     en_nz: ["lake", "læɪk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
     en_ph: ["lake", "leɪk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
-    en_sco: ["lake", "lek"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
+    en_sco: ["lake / loch", "lek / lɔx"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's; Second word loch: Wiktionary 'loch' (English, Noun): labelled Ireland|Scotland, 'A lake'; pronunciation /lɔx/ marked Scottish. Wikipedia 'Scottish English', Phonology section, on /x/ in 'loch'.
     en_scouse: ["lake", "leɪk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
     en_sg: ["lake", "leːk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's
     en_south: ["lake", "læɪk"],  // Wiktionary 'lake' noun 1 (large landlocked stretch of water) /leɪk/ (GA, RP), /læɪk/ (AU, NZ), /lek/ (Scotland), /leːk/ (Wales); IDS/IE-CoR/NorthEuraLex/WOLD English lake. Accent vowel as in the row's

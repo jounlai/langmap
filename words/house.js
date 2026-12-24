@@ -1246,6 +1246,10 @@ WORDS.house = {
     sxn: "balay",
     aiw: "plain",
   },
+  family2: {
+    zh_jn: "fangzi",
+    zh_hf: "fangzi",
+  },
   routes: {
     dom: {"color":"#2563eb","emoji":"🏛️","en":"Proto-Indo-European *dṓm (domus, дом, տուն)","ja":"印欧祖語 *dṓm (domus, дом, տուն)","ko":"인도유럽 조어 *dṓm (domus, дом, տուն)","zh":"原始印欧语 *dṓm (domus, дом, տուն)","yue":"原始印歐語 *dṓm (domus, дом, տուն)","vi":"tiếng Ấn-Âu nguyên thủy *dṓm (domus, дом, տուն)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dṓm (domus, дом, տուն)","id":"Proto-Indo-Eropa *dṓm (domus, дом, տուն)","hi":"आदि-भारोपीय *dṓm (domus, дом, տուն)","de":"urindogermanisch *dṓm (domus, дом, տուն)","fr":"le proto-indo-européen *dṓm (domus, дом, տուն)","it":"il protoindoeuropeo *dṓm (domus, дом, տուն)","es":"el protoindoeuropeo *dṓm (domus, дом, տուն)","pt":"o proto-indo-europeu *dṓm (domus, дом, տուն)","ru":"праиндоевропейское *dṓm (domus, дом, տուն)","uk":"праіндоєвропейське *dṓm (domus, дом, տուն)","ar":"الهندو-أوروبية الأم *dṓm (domus، дом، տուն)","he":"הפרוטו-הודו-אירופית *dṓm (domus, дом, տուն)","sw":"Kihindi-Kiulaya asilia *dṓm (domus, дом, տուն)"},
     woikos: {"color":"#d97706","emoji":"🏺","en":"Proto-Indo-European *wóyḱos (οἶκος, 𐀺𐀂𐀒)","ja":"印欧祖語 *wóyḱos (οἶκος, 𐀺𐀂𐀒)","ko":"인도유럽 조어 *wóyḱos (οἶκος, 𐀺𐀂𐀒)","zh":"原始印欧语 *wóyḱos (οἶκος, 𐀺𐀂𐀒)","yue":"原始印歐語 *wóyḱos (οἶκος, 𐀺𐀂𐀒)","vi":"tiếng Ấn-Âu nguyên thủy *wóyḱos (οἶκος, 𐀺𐀂𐀒)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wóyḱos (οἶκος, 𐀺𐀂𐀒)","id":"Proto-Indo-Eropa *wóyḱos (οἶκος, 𐀺𐀂𐀒)","hi":"आदि-भारोपीय *wóyḱos (οἶκος, 𐀺𐀂𐀒)","de":"urindogermanisch *wóyḱos (οἶκος, 𐀺𐀂𐀒)","fr":"le proto-indo-européen *wóyḱos (οἶκος, 𐀺𐀂𐀒)","it":"il protoindoeuropeo *wóyḱos (οἶκος, 𐀺𐀂𐀒)","es":"el protoindoeuropeo *wóyḱos (οἶκος, 𐀺𐀂𐀒)","pt":"o proto-indo-europeu *wóyḱos (οἶκος, 𐀺𐀂𐀒)","ru":"праиндоевропейское *wóyḱos (οἶκος, 𐀺𐀂𐀒)","uk":"праіндоєвропейське *wóyḱos (οἶκος, 𐀺𐀂𐀒)","ar":"الهندو-أوروبية الأم *wóyḱos (οἶκος، 𐀺𐀂𐀒)","he":"הפרוטו-הודו-אירופית *wóyḱos (οἶκος, 𐀺𐀂𐀒)","sw":"Kihindi-Kiulaya asilia *wóyḱos (οἶκος, 𐀺𐀂𐀒)"},
@@ -1726,7 +1730,7 @@ WORDS.house = {
     wuu_jx: ["屋里", "oʔ˥ li˨˩˨"],
     yue_zs: ['屋', 'ʊk˥'],
     zh_cd: ['屋头', 'u˨˩ tʰəu˨˩'],
-    zh_hf: ["屋", "uəʔ˦"],
+    zh_hf: ["屋 / 房子", "uəʔ˦ / fɑ̃˦˥ tə"],  // Second word 房子: en.wiktionary Module:dialect_synonyms/zh/房子 (Hefei); IPA: MCPDict 合肥11.18.tsv 房 fɑ̃ ②, 子 as the row's neutral-tone tə
     zh_kf: ['屋', 'u˨˦'],
     zh_nj: ["房子", "faŋ˨˦ tsɿ"],
     bbl: ["წა", "tsʼa"],
@@ -1781,7 +1785,7 @@ WORDS.house = {
     yue_dg: ["屋", "ŋok˥"],
     yue_nn: ["屋", "ʊk˥"],
     zh_cq: ["房子", "faŋ˨˩ tsɿ˦˨"],
-    zh_jn: ['屋', 'u˨˩˧'],
+    zh_jn: ["屋 / 房子", "u˨˩˧ / fɑŋ˦˨ tsɿ"],  // Second word 房子: en.wiktionary 'Dialectal synonyms of 房子 (house)' table (Jinan); MCPDict 濟南 table 房 fɑŋ2 (42); 子 toneless per row convention
     zh_km: ["房子", "fᴀ̃˧˩ tsɿ"],
     zh_xa: ['房子', 'faŋ˨˦ tsɿ'],
     kmu: ["no", "no"],

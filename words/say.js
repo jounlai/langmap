@@ -704,6 +704,10 @@ WORDS.say = {
     juc: "gon",
   },
   family2: {
+    zh_tw: "jiang",
+    zh_nj: "jiang",
+    zh_jh: "jiang",
+    ar_jo: "qala",
     kk: "te",
     uz: "te",
     tr: "plain",
@@ -1203,13 +1207,13 @@ WORDS.say = {
     zh_cd: ["说", "so˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_han: ["曰", "wat"],  // Starling bigchina.
     zh_hf: ["讲", "tɕiɑ̃˨˦"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
-    zh_jh: ["说", "ʂoʔ˥˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
+    zh_jh: ["说 / 讲", "ʂoʔ˥˥ / tɕiaŋ˨˩˨"],  // Wiktionary dial-syn + Wiktionary + MCPDict.; Second word 讲: en.wiktionary Module:dialect_synonyms/zh/說 (Nanjing); IPA: MCPDict 南京新派字表 讲 tɕiaŋ 上
     zh_jiao: ["说", "ʃuə˥˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_jn: ["说", "ʂuə˨˩˧"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
-    zh_nj: ["说", "ʂoʔ˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
+    zh_nj: ["说 / 讲", "ʂoʔ˥ / tɕiã˨˩˨"],  // Wiktionary dial-syn + Wiktionary + MCPDict.; Second word 讲: Wiktionary Module:dialect_synonyms/zh/說 (Nanjing); IPA: MCPDict 南京 講 tɕiã3
     zh_sc: ["说", "so˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zh_tang: ["曰", "ɦuat"],  // Wiktionary (Pulleyblank EMC).
-    zh_tw: ["說", "ʂwɔ˥"],  // Wiktionary dial-syn 說 + Wiktionary 說 + WOLD.
+    zh_tw: ["說 / 講", "ʂwɔ˥ / tɕjɑŋ˨˩˦"],  // Wiktionary dial-syn 說 + Wiktionary 說 + WOLD.; Second word 講: en.wiktionary Module:dialect synonyms/zh/說 (dial syn table for 說, Mandarin, Taiwan row); en.wiktionary 講 entry (Mandarin jiǎng, Sinological IPA /t͡ɕi̯ɑŋ²¹⁴/)
     zh_wenyan_edu: ["曰", "jyːt˨"],  // Wiktionary 曰 (Cantonese).
     zh_xa: ["说", "ʂɤ˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zu: ["ukuthi", "ukutʰi"],  // en.Wiktionary Zulu thi "(intransitive) to say; to think" (< Proto-Bantu *-tɪ̀ "say, quote"); infinitive uku- as the row's ukudla
@@ -1256,7 +1260,7 @@ WORDS.say = {
     om: ["jedhuu", "dʒeɗuː"],  // en.wiktionary jedhuu (Oromo); say translations list 'Oromo: jechuu' "Oromo Verb jedhuu to say" https://en.wiktionary.org/wiki/jedhuu; IPA: regular Oromo orthography as row (j = dʒ as jirbii dʒirbiː; dh = ɗ as dhiiga ɗiːɡa; uu = uː)
     zh_km: ["说", "ʂuo˧˩"],  // lexibank beidasinitic Kunming SPEAK (說) "Kunming,610_speak,ʂuo³¹ 說"; IPA: beida ʂuo³¹. ˧˩ is the row's tone for old entering-tone syllables (黑 xə˧˩, 血 ɕie˧˩)
     hsn_hy: ["讲", "kuan˧˧"],  // en.wiktionary Module:dialect synonyms/zh/說 ('to say, to speak'); en.wiktionary 講 zh-pron (Xiang, Hengyang) "dial-syn ["Hengyang"] = { "講" }; (Hengyang) Wiktionary: guan3 / jian3, Sinological IPA /ku̯an³³/, /t͡ɕi̯an³³/; Note: guan3 - vernacular; jian3 - literary"; IPA: Vernacular reading /ku̯an³³/, with the non-syllabic mark dropped as the row does (鼠 sui˧˧); shang ˧˧ as row 水 ɕy˧˧
-    ar_jo: ["حكى", "ˈħaka"],  // en.wiktionary حكى (South Levantine Arabic) "{{ajp-IPA|ḥaka<p:ˈħa.ka>}} … # to talk, to speak # to say"; IPA: Wiktionary South Levantine IPA ˈħa.ka. South Levantine covers Jordan. Stress is dropped as in the row (maːj, ʔumː) [verifier: Wiktionary South Levantine gives حكى (ḥaka) /ħa.ka/, [ˈħa.ka], meaning 'to talk, to speak; to say'. But ar_jo verb cells carry stress marks (أكل ˈʔakal, شرب ˈʃi]
+    ar_jo: ["حكى / قال", "ˈħaka / ʔaːl"],  // en.wiktionary حكى (South Levantine Arabic) "{{ajp-IPA|ḥaka<p:ˈħa.ka>}} … # to talk, to speak # to say"; IPA: Wiktionary South Levantine IPA ˈħa.ka. South Levantine covers Jordan. Stress is dropped as in the row (maːj, ʔumː) [verifier: Wiktionary South Levantine gives حكى (ḥaka) /ħa.ka/, [ˈħa.ka], meaning 'to talk, to speak; to say'. But ar_jo verb cells carry stress marks (أكل ˈʔakal, شرب ˈʃi]; Second word قال: English Wiktionary, قال, South Levantine Arabic section (ajp). Pronunciation ʔāl [ʔæːl] (urban); gāl (Bedouin).
     ja_osa: ["言う", "jɯː"],  // Kansai Dialect Self-study Site (MIT), Ch3 Basic Grammar, た form "言う is usually pronounced ゆう in Kansai, therefore, its た form is ゆうた" https://web.mit.edu/kansai/3.BasicGrammar/1a.Verb/2.Grammar/3G.html; IPA: Source gives the Kansai pronunciation ゆう; kana ゆう = jɯː in the row's ɯ notation (水 mizɯ)
     ja_kyo: ["言う", "jɯː"],  // Kansai Dialect Self-study Site (MIT), Ch3 Basic Grammar, た form "言う is usually pronounced ゆう in Kansai, therefore, its た form is ゆうた" https://web.mit.edu/kansai/3.BasicGrammar/1a.Verb/2.Grammar/3G.html; IPA: Source covers Kansai, which includes Kyoto: ゆう = jɯː
     it_dan: ["dire", "ˈdire"],  // Dante, Divina Commedia, Inferno I 4 (Project Gutenberg #1000) "Ahi quanto a dir qual era è cosa dura" https://www.gutenberg.org/cache/epub/1000/pg1000.txt; IPA: Regular Tuscan orthography, in the row's style (madre ˈmadre)

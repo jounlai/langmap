@@ -1036,6 +1036,9 @@ WORDS.husband = {
     ar_ye: "zawj",
   },
   family2: {
+    zh_tw: "other",
+    zh_lz: "man",
+    zh_hf: "man",
     om: "house",
     my: "man",
     kn: "own",
@@ -1578,16 +1581,16 @@ WORDS.husband = {
     zh_cd: ["男的", "nan˨˩ ni˥˥"],  // Literally 'the male one'. Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.
     zh_cq: ["男人", "lan˨˩ zən˨˩"],  // Literally 'man'. Word from Wiktionary's dialect table for Chongqing; reading from MCPDict 重慶.
     zh_db: ["丈夫", "tʂaŋ˥˧ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Shenyang; reading as the zh row's own cell (Northeastern Mandarin reads these words as the standard does).
-    zh_hf: ["丈夫", "tʂɑ̃˥˩ fʉ"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Hefei; reading from MCPDict 合肥.
+    zh_hf: ["丈夫 / 男人", "tʂɑ̃˥˩ fʉ / næ̃˦˥ ʐən"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Hefei; reading from MCPDict 合肥.; Second word 男人: en.wiktionary Module:dialect_synonyms/zh/丈夫 (Hefei) + zh.wikipedia 合肥话 轻声 section
     zh_jiao: ["外头人", "vɛ˦˨ tʰou˦˨ iə̃˦˨"],  // Literally 'the person outside', the one who works outside the home; 当家的 is also said. Word from Wiktionary's dialect table for Qingdao; reading from MCPDict 青島.
     zh_jn: ["男的", "nã˦˨ ti"],  // Literally 'the male one'. Word from Wiktionary's dialect table for Jinan; reading from MCPDict 濟南.
     zh_kf: ["男人", "nan˥˧ ʐən˥˧"],  // Literally 'man'. Word from Wiktionary's dialect table for Kaifeng; reading from MCPDict 開封.
     zh_km: ["当家的", "tᴀ̃˦˦ tɕiᴀ˦˦ ti"],  // Literally 'the one who runs the household'. Word from Wiktionary's dialect table for Kunming; reading from MCPDict 昆明.
-    zh_lz: ["丈夫", "tʂaŋ˩˧ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Lanzhou; reading from MCPDict 蘭州.
+    zh_lz: ["丈夫 / 男人", "tʂaŋ˩˧ fu / nɛ̃˥˧ ʐən˥˧"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Lanzhou; reading from MCPDict 蘭州.; Second word 男人: Wiktionary Module:dialect_synonyms/zh/丈夫 (Lanzhou); IPA = row's own man cell 男人
     zh_nj: ["丈夫", "tʂã˦ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Nanjing; reading from MCPDict 南京.
-    zh_sc: ["男的", "nan˨˩ ni˥"],  // Literally 'the male one'. Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.
+    zh_sc: ["男的 / 男人", "nan˨˩ ni˥ / nan˨˩ ɹən˨˩"],  // Literally 'the male one'. Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.; Second word 男人: en.wiktionary 男人 (Chengdu IPA) + Dialectal synonyms of 丈夫 (Chengdu, Chongqing) https://en.wiktionary.org/wiki/男人
     zh_tj: ["丈夫", "tʂɑŋ˥˧ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Tianjin; reading from MCPDict 天津.
-    zh_tw: ["老公", "lɑʊ̯˨˩˦ kʊŋ˥"],  // 老公, the everyday word for husband; 先生 is also said. Word from Wiktionary's dialect table for Taiwan; reading in the row's notation, syllables as in the row's and the zh row's own cells.
+    zh_tw: ["老公 / 先生", "lɑʊ̯˨˩˦ kʊŋ˥ / ɕjɛn˥ ʂɤŋ˥"],  // 老公, the everyday word for husband; 先生 is also said. Word from Wiktionary's dialect table for Taiwan; reading in the row's notation, syllables as in the row's and the zh row's own cells.; Second word 先生: en.wiktionary Module:dialect synonyms/zh/丈夫 (Taiwan row); en.wiktionary 先生 entry (sense 'husband'; Sinological IPA /ɕi̯ɛn⁵⁵ ʂɤŋ⁵⁵/, the full-tone reading)
     zh_wh: ["丈夫", "tsaŋ˧˥ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Wuhan; reading from MCPDict 武漢.
     zh_xa: ["丈夫", "tʂaŋ˥˥ fu"],  // 丈夫, 'husband'. Word from Wiktionary's dialect table for Xi'an; reading from MCPDict 西安.
     zh_zz: ["男人", "nan˦˨ ʐən˦˨"],  // Literally 'man'. Word from Wiktionary's dialect table for Zhengzhou; reading from MCPDict 開封 (no Zhengzhou table; the row matches Kaifeng).
@@ -1731,7 +1734,7 @@ WORDS.husband = {
     ko_em: ["남편", "nampʰjən"],
     agx: ["шуй", "ʃuj"],
     ar_jo: ["جوز", "ʒoːz"],
-    ar_ps: ["زوج", "zoːʒ"],
+    ar_ps: ["زوج / جوز", "zoːʒ / ʒoːz"],  // Second word جوز: Wiktionary, جوز, South Levantine Arabic section (audio al-Lidd); en 'husband' table, South Levantine line (جوز jōz, زوج zōj)
     azb: ["ار", "æɾ"],  // The same word as 'man' (ər, 'man; husband').
     bdk: ["фури", "furi"],
     jpr: ["שוהר", "ʃowhær"],

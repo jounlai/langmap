@@ -582,7 +582,7 @@ WORDS.milkyway = {
     zh_jn: ["天河", "tʰiɛ̃˨˩˧ xə˦˨"],  // Literally 'sky river', the Jinan name for the Milky Way.
     zh_xa: ["天河", "tʰiã˨˩ xuo˨˦"],  // Literally 'sky river', the Xi'an name for the Milky Way.
     zh_cd: ["天河", "tʰiɛn˥˥ xo˨˩"],  // Literally 'sky river'; Chengdu also uses 银河.
-    zh_cq: ["银河", "in˨˩ xo˨˩"],  // Literally 'silver river'; Chongqing also says 天河 'sky river'.
+    zh_cq: ["银河 / 天河", "in˨˩ xo˨˩ / tʰiɛn˥ xo˨˩"],  // Literally 'silver river'; Chongqing also says 天河 'sky river'.; Second word 天河: en.wiktionary.org/wiki/天河 (Chengdu Sichuanese Pinyin tian1 ho2, IPA /tʰiɛn⁵⁵ xo²¹/) + Module:dialect synonyms/zh/銀河
     zh_wh: ["银河", "in˨˩˧ xo˨˩˧"],  // Literally 'silver river'; Wuhan also says 天河 'sky river'.
     zh_km: ["银河", "ĩ˧˩ xo˧˩"],  // Literally 'silver river', the Kunming name for the Milky Way.
     zh_hf: ["天河", "tʰĩ˨˩˨ xu˦˥"],  // Literally 'sky river', the Hefei name for the Milky Way.
@@ -879,7 +879,7 @@ WORDS.milkyway = {
     wuu_sz: ["天河", "tʰi˦˦ ɦəu˨˨˧"],  // 'The heavenly river'.
     wuu_wz: ["横河", "viɛ˧˩ vu˧˩"],  // Literally 'crosswise river'.
     zh_jh: ["天河", "tʰian˧˩ xo˩˧"],  // Literally 'sky river'.
-    zh_lz: ["银河", "iə̃˥˧ xɤ˥˧"],  // Lanzhou also says 天河 'heavenly river'.
+    zh_lz: ["银河 / 天河", "iə̃˥˧ xɤ˥˧ / tʰiɛn˧˩ xɤ˥˧"],  // Lanzhou also says 天河 'heavenly river'.; Second word 天河: Wiktionary Module:dialect_synonyms/zh/銀河 (Lanzhou); IPA: row's 天 tʰiɛn˧˩ (tomorrow) and 河 xɤ˥˧ (milkyway); MCPDict 蘭州 天 tʰiɛ̃陰平, 河 xɤ陽平
     zh_nj: ["天河", "tʰẽ˧˩ xo˨˦"],  // Literally 'sky river'.
     zh_zz: ["银河", "in˦˨ xɤ˦˨"],
     ko_em: ["은하슈", "ɯnhasju"],

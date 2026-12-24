@@ -1223,6 +1223,7 @@ WORDS.rain = {
     pura: "plain",
   },
   family2: {
+    ar_ps: "plain",
     te: "plain",
   },
   routes: {
@@ -1514,7 +1515,7 @@ WORDS.rain = {
     ar_sy: ["مطر", "matˤar"],
     ar_lb: ["مطر", "matˤaɾ"],
     ar_jo: ["مطر", "matˤar"],
-    ar_ps: ["مطر", "ˈmatˤar"],
+    ar_ps: ["مطر / شتا", "ˈmatˤar / ˈʃita"],  // Second word شتا: Wiktionary, شتا, South Levantine Arabic section (audio Ramallah); en 'rain' table, South Levantine line (شتا šita)
     ar_iq: ["مطر", "matˤaɾ"],
     ar_gulf: ["مطر", "mutˤar"],
     ar_sa: ["مطر", "matˤar"],

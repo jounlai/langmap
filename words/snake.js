@@ -1132,6 +1132,9 @@ WORDS.snake = {
     osa: "plain",
     dbl: "plain",
   },
+  family2: {
+    zh_xa: "other",
+  },
   routes: {
     crawl: {"color":"#059669","emoji":"🐾","en":"a \"crawler\" (serpent, सर्प, yılan, snake)","ja":"「這うもの」 (serpent, सर्प, yılan, snake)","ko":"'기는 것' (serpent, सर्प, yılan, snake)","zh":"“爬行者” (serpent, सर्प, yılan, snake)","yue":"「爬嘅嘢」 (serpent, सर्प, yılan, snake)","vi":"\"kẻ bò\" (serpent, सर्प, yılan, snake)","th":"\"ตัวที่เลื้อย\" (serpent, सर्प, yılan, snake)","id":"\"si perayap\" (serpent, सर्प, yılan, snake)","hi":"\"रेंगने वाला\" (serpent, सर्प, yılan, snake)","de":"„der Kriechende“ (serpent, सर्प, yılan, snake)","fr":"« celui qui rampe » (serpent, सर्प, yılan, snake)","it":"«quello che striscia» (serpent, सर्प, yılan, snake)","es":"«el que se arrastra» (serpent, सर्प, yılan, snake)","pt":"«o que rasteja» (serpent, सर्प, yılan, snake)","ru":"«ползущий» (serpent, सर्प, yılan, snake)","uk":"«повзучий» (serpent, सर्प, yılan, snake)","ar":"«الزاحف» (serpent, सर्प, yılan, snake)","he":"\"הזוחל\" (serpent, सर्प, yılan, snake)","sw":"\"mtambaaji\" (serpent, सर्प, yılan, snake)"},
     colubra: {"color":"#d97706","emoji":"🏛️","en":"from Latin colubra (culebra, cobra)","ja":"ラテン語 colubra から (culebra, cobra)","ko":"라틴어 colubra에서 (culebra, cobra)","zh":"来自拉丁语 colubra (culebra, cobra)","yue":"嚟自拉丁語 colubra (culebra, cobra)","vi":"từ tiếng Latinh colubra (culebra, cobra)","th":"จากภาษาละติน colubra (culebra, cobra)","id":"dari colubra Latin (culebra, cobra)","hi":"लैटिन colubra से (culebra, cobra)","de":"aus lateinisch colubra (culebra, cobra)","fr":"du latin colubra (culebra, cobra)","it":"dal latino colubra (culebra, cobra)","es":"del latín colubra (culebra, cobra)","pt":"do latim colubra (culebra, cobra)","ru":"от латинского colubra (culebra, cobra)","uk":"від латинського colubra (culebra, cobra)","ar":"من اللاتينية colubra (culebra, cobra)","he":"מהלטינית colubra (culebra, cobra)","sw":"kutoka Kilatini colubra (culebra, cobra)"},
@@ -1621,7 +1624,7 @@ WORDS.snake = {
     es_pe: ["serpiente", "seɾˈpjente"],
     es_an: ["serpiente", "seɾˈpjente"],
     ko_hg: ["뱀", "pɛːm"],
-    ko_jl: ["뱀", "pɛːm"],
+    ko_jl: ["뱀 / 배얌", "pɛːm / pɛjam"],  // Second word 배얌: Robbeets et al. 2021, lexibank robbeetsaltaic forms.csv (https://github.com/lexibank/robbeetsaltaic); 우리말샘 배얌「001」 (https://opendict.korean.go.kr/search/searchResult?query=배얌); Wiktionary ko-IPA for 배얌 [pɛja̠m]
     dtp_kzj: ["tulanut", "tulanut"],
     es_pr: ["serpiente", "seɾˈpjente"],
     es_do: ["serpiente", "seɾˈpjente"],
@@ -1785,7 +1788,7 @@ WORDS.snake = {
     zh_tj: ["长虫", "tʂʰɑŋ˦˥ tsʰuŋ˦˥"],  // Literally 'long creature'; 虫 is any small creature, worm or insect. Word from Wiktionary's dialect table for Tianjin; reading from MCPDict 天津.
     zh_tw: ["蛇", "ʂɤ˧˥"],  // 蛇, the Chinese word for the snake. Word from Wiktionary's dialect table for Taiwan; reading in the row's notation, syllables as in the row's and the zh row's own cells.
     zh_wh: ["蛇", "sɤ˨˩˧"],  // 蛇, the Chinese word for the snake. Word from Wiktionary's dialect table for Wuhan; reading from MCPDict 武漢.
-    zh_xa: ["蛇", "ʂɤ˨˦"],  // 蛇, the Chinese word for the snake. Word from Wiktionary's dialect table for Xi'an; reading from MCPDict 西安.
+    zh_xa: ["蛇 / 长虫", "ʂɤ˨˦ / tʂʰaŋ˨˦ pfʰəŋ"],  // 蛇, the Chinese word for the snake. Word from Wiktionary's dialect table for Xi'an; reading from MCPDict 西安.; Second word 长虫: Wiktionary 蛇 'Dialectal synonyms' table, Xi'an row: 蛇, 長蟲; Wiktionary entry 長蟲 (Xi'an chángpfeng /ʈ͡ʂʰaŋ²⁴ p͡fʰəŋ/)
     zh_zz: ["长虫", "tʂʰaŋ˦˨ tʂʰuŋ˦˨"],  // Literally 'long creature'; 虫 is any small creature, worm or insect. Word from Wiktionary's dialect table for Zhengzhou; reading from MCPDict 開封 (no Zhengzhou table).
     en_nz: ["snake", "snæek"],  // Same word as standard English; IPA with the row's FACE vowel æe (rain ɹæen, name næem).
     el_koi: ["ὄφις", "ˈopʰis"],

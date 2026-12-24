@@ -1837,7 +1837,7 @@ WORDS.sleep = {
     zh_kf: ["睡觉", "ʂuei˧˩˨ tɕiaɔ˧˩˨"],
     zh_zz: ["睡觉", "ʂuei˧˩˨ tɕiau˧˩˨"],
     zh_xa: ["睡觉", "fei˥˥ tɕiau˥˥"],
-    zh_sc: ["睡觉", "suei˨˩˧ tɕiau˨˩˧"],
+    zh_sc: ["睡觉 / 睡瞌睡", "suei˨˩˧ tɕiau˨˩˧ / suei˨˩˧ kʰo˨˩ suei˨˩˧"],  // Second word 睡瞌睡: en.wiktionary 睡瞌睡 (Chengdu IPA) + Dialectal synonyms of 睡覺 (Chengdu) https://en.wiktionary.org/wiki/睡瞌睡
     zh_cd: ["睡觉", "suei˨˩˧ tɕiau˨˩˧"],
     zh_cq: ["睡觉", "suei˨˩˧ tɕiau˨˩˧"],
     zh_km: ["睡觉", "ʂuəe˨˩˨ tɕiʌo˨˩˨"],

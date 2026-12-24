@@ -2425,7 +2425,7 @@ WORDS.night = {
     yle: ["mgîdî", "mɡɨʈɨ"],
     yue_dg: ["夜晚", "jœ˦˦˧ mɛŋ˧˦"],
     yue_nn: ["夜晚", "jɛ˨˨ man˨˦"],
-    zh_cq: ["晚上", "wan˦˨ saŋ"],
+    zh_cq: ["晚上 / 晚黑", "wan˦˨ saŋ / wan˦˨ xe˨˩"],  // Second word 晚黑: Module:dialect synonyms/zh/晚上 (en.wiktionary.org, Chongqing row). The night word file's 'wan' route already lists 晚黑. IPA from the row's own 晚 (晚上 cell) and 黑 (black cell).
     zh_jn: ["晚上", "vã˥˥ ʂɑŋ"],
     zh_jiao: ["—", "—"],
     zh_km: ["晚辰", "uᴀ̃˥˧ tʂʰə̃ĩ"],

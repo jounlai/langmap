@@ -1241,6 +1241,9 @@ WORDS.eat = {
     mqy: "kaen",
     sxn: "kaen",
   },
+  family2: {
+    fr_ci: "plain",
+  },
   routes: {
     hed: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *h₁ed- (eat, есть, edere)","ja":"印欧祖語 *h₁ed- (eat, есть, edere)","ko":"인도유럽 조어 *h₁ed- (eat, есть, edere)","zh":"原始印欧语 *h₁ed- (eat, есть, edere)","yue":"原始印歐語 *h₁ed- (eat, есть, edere)","vi":"tiếng Ấn-Âu nguyên thủy *h₁ed- (eat, есть, edere)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁ed- (eat, есть, edere)","id":"Proto-Indo-Eropa *h₁ed- (eat, есть, edere)","hi":"आदि-भारोपीय *h₁ed- (eat, есть, edere)","de":"urindogermanisch *h₁ed- (eat, есть, edere)","fr":"le proto-indo-européen *h₁ed- (eat, есть, edere)","it":"il protoindoeuropeo *h₁ed- (eat, есть, edere)","es":"el protoindoeuropeo *h₁ed- (eat, есть, edere)","pt":"o proto-indo-europeu *h₁ed- (eat, есть, edere)","ru":"праиндоевропейское *h₁ed- (eat, есть, edere)","uk":"праіндоєвропейське *h₁ed- (eat, есть, edere)","ar":"الهندو-أوروبية الأم *h₁ed- (eat، есть، edere)","he":"הפרוטו-הודו-אירופית *h₁ed- (eat, есть, edere)","sw":"Kihindi-Kiulaya asilia *h₁ed- (eat, есть, edere)"},
     manducare: {"color":"#d97706","emoji":"🍴","en":"Latin mandūcāre (manger, mangiare, menjar)","ja":"ラテン語 mandūcāre (manger, mangiare, menjar)","ko":"라틴어 mandūcāre (manger, mangiare, menjar)","zh":"拉丁语 mandūcāre (manger, mangiare, menjar)","yue":"拉丁語 mandūcāre (manger, mangiare, menjar)","vi":"tiếng Latinh mandūcāre (manger, mangiare, menjar)","th":"ภาษาละติน mandūcāre (manger, mangiare, menjar)","id":"Latin mandūcāre (manger, mangiare, menjar)","hi":"लैटिन mandūcāre (manger, mangiare, menjar)","de":"lateinisch mandūcāre (manger, mangiare, menjar)","fr":"le latin mandūcāre (manger, mangiare, menjar)","it":"il latino mandūcāre (manger, mangiare, menjar)","es":"el latín mandūcāre (manger, mangiare, menjar)","pt":"o latim mandūcāre (manger, mangiare, menjar)","ru":"латинское mandūcāre (manger, mangiare, menjar)","uk":"латинське mandūcāre (manger, mangiare, menjar)","ar":"اللاتينية mandūcāre (manger، mangiare، menjar)","he":"הלטינית mandūcāre (manger, mangiare, menjar)","sw":"Kilatini mandūcāre (manger, mangiare, menjar)"},
@@ -1388,7 +1391,7 @@ WORDS.eat = {
       en_ph: ["eat", "it"],
       en_ke: ["eat", "iːt"],
       fr_sn: ["manger", "mɑ̃ʒe"],
-      fr_ci: ["manger", "mɑ̃ʒe"],
+      fr_ci: ["manger / bouffer", "mɑ̃ʒe / bufe"],  // Second word bouffer: Suzanne Lafage, Le lexique français de Côte d'Ivoire: appropriation et créativité (Le Français en Afrique 16, Univ. Nice / CNRS, 2002), entry 'bouffer' (online B.htm, archived unice.fr/bcl/ofcaf/16/B.htm). IPA from fr.wiktionary 'bouffer' /bu.fe/
       fr_ht: ["manger", "mɑ̃ʒe"],
       pt_mz: ["comer", "kuˈmeɾ"],
       pt_cv: ["comer", "kuˈmeɾ"],

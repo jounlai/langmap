@@ -796,6 +796,7 @@ WORDS.road = {
     pkar: "plain",
   },
   family2: {
+    zh_jn: "lu",
     ne: "sadak",
     tl: "plain",
     kn: "rasta",
@@ -1434,7 +1435,7 @@ WORDS.road = {
     zh_hf: ["路", "lʉ˥˩"],  // Wiktionary dial-syn 路 + MCPDict 合肥.
     zh_jh: ["路", "lu˦˦"],  // Wiktionary dial-syn 路 + Wiktionary 路 (Nanjing).
     zh_jiao: ["路", "lu˦˨"],  // Wiktionary dial-syn 路 + MCPDict 青島.
-    zh_jn: ["道", "tɔ˨˩"],  // Wiktionary dial-syn 路 + MCPDict 濟南.
+    zh_jn: ["道 / 路", "tɔ˨˩ / lu˨˩"],  // Wiktionary dial-syn 路 + MCPDict 濟南.; Second word 路: en.wiktionary 'Dialectal synonyms of 路 (road; path)' table (Jinan); MCPDict 濟南 table 路 lu5 (去聲 21)
     zh_km: ["路", "lu˨˩˨"],  // Wiktionary dial-syn 路 + MCPDict 昆明.
     zh_lz: ["路", "nu˩˧"],  // Wiktionary dial-syn 路 + MCPDict 蘭州.
     zh_nj: ["路", "lu˦"],  // Wiktionary dial-syn 路 + Wiktionary 路 (Nanjing).

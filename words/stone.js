@@ -1238,6 +1238,11 @@ WORDS.stone = {
     nan_hai: "isoi",
     elx: "plain",
   },
+  family2: {
+    fr_qc: "plain",
+    en_south: "plain",
+    en_us: "plain",
+  },
   routes: {
     akmo: {"color":"#2563eb","emoji":"🗿","en":"Proto-Indo-European *h₂éḱmō (akmuo, камень, kamień)","ja":"印欧祖語 *h₂éḱmō (akmuo, камень, kamień)","ko":"인도유럽 조어 *h₂éḱmō (akmuo, камень, kamień)","zh":"原始印欧语 *h₂éḱmō (akmuo, камень, kamień)","yue":"原始印歐語 *h₂éḱmō (akmuo, камень, kamień)","vi":"tiếng Ấn-Âu nguyên thủy *h₂éḱmō (akmuo, камень, kamień)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂éḱmō (akmuo, камень, kamień)","id":"Proto-Indo-Eropa *h₂éḱmō (akmuo, камень, kamień)","hi":"आदि-भारोपीय *h₂éḱmō (akmuo, камень, kamień)","de":"urindogermanisch *h₂éḱmō (akmuo, камень, kamień)","fr":"le proto-indo-européen *h₂éḱmō (akmuo, камень, kamień)","it":"il protoindoeuropeo *h₂éḱmō (akmuo, камень, kamień)","es":"el protoindoeuropeo *h₂éḱmō (akmuo, камень, kamień)","pt":"o proto-indo-europeu *h₂éḱmō (akmuo, камень, kamień)","ru":"праиндоевропейское *h₂éḱmō (akmuo, камень, kamień)","uk":"праіндоєвропейське *h₂éḱmō (akmuo, камень, kamień)","ar":"الهندو-أوروبية الأم *h₂éḱmō (akmuo، камень، kamień)","he":"הפרוטו-הודו-אירופית *h₂éḱmō (akmuo, камень, kamień)","sw":"Kihindi-Kiulaya asilia *h₂éḱmō (akmuo, камень, kamień)"},
     stainaz: {"color":"#d97706","emoji":"🧱","en":"Proto-Germanic *stainaz (stone, Stein, sten)","ja":"ゲルマン祖語 *stainaz (stone, Stein, sten)","ko":"게르만 조어 *stainaz (stone, Stein, sten)","zh":"原始日耳曼语 *stainaz (stone, Stein, sten)","yue":"原始日耳曼語 *stainaz (stone, Stein, sten)","vi":"tiếng German nguyên thủy *stainaz (stone, Stein, sten)","th":"ภาษาเจอร์แมนิกดั้งเดิม *stainaz (stone, Stein, sten)","id":"Proto-Jermanik *stainaz (stone, Stein, sten)","hi":"आदि-जर्मेनिक *stainaz (stone, Stein, sten)","de":"urgermanisch *stainaz (stone, Stein, sten)","fr":"le proto-germanique *stainaz (stone, Stein, sten)","it":"il protogermanico *stainaz (stone, Stein, sten)","es":"el protogermánico *stainaz (stone, Stein, sten)","pt":"o protogermânico *stainaz (stone, Stein, sten)","ru":"прагерманское *stainaz (stone, Stein, sten)","uk":"прагерманське *stainaz (stone, Stein, sten)","ar":"الجرمانية الأم *stainaz (stone، Stein، sten)","he":"הפרוטו-גרמאנית *stainaz (stone, Stein, sten)","sw":"Kijerumani asilia *stainaz (stone, Stein, sten)"},
@@ -1332,7 +1337,7 @@ WORDS.stone = {
     pt_mz: ["pedra", "ˈpɛdɾɐ"],
     pt_cv: ["pedra", "ˈpɛdɾɐ"],
     nl_be: ["steen", "steːn"],
-    en_us: ["stone", "stoʊn"],
+    en_us: ["stone / rock", "stoʊn / ɹɑk"],  // Second word rock: Oxford Advanced Learner's Dictionary 'rock' (noun 1) https://www.oxfordlearnersdictionaries.com/definition/english/rock_1 ; en.wiktionary 'rock' (English, Etymology 1, noun); IPA GA /ɹɑk/ from en.wiktionary 'rock'
     en_ca: ["stone", "stoʊn"],
     en_za: ["stone", "stəʊn"],
     de_ch: ["Stein", "ʃtaɪn"],
@@ -1601,7 +1606,7 @@ WORDS.stone = {
     as: ["পাথৰ", "patʰɔɹ"],
     or: ["ପଥର", "ˈpɔtʰɔɾɔ"],
     bho: ["पाथर", "paːtʰər"],
-    en_south: ["stone", "stoʊn"],
+    en_south: ["stone / rock", "stoʊn / ɹɑːk"],  // Second word rock: Oxford Advanced Learner's Dictionary 'rock' (noun 1) https://www.oxfordlearnersdictionaries.com/definition/english/rock_1 ; en.wiktionary 'rock'; IPA GA /ɹɑk/ (Wiktionary) written with this row's long [ɑː] as in its cells hot hɑːt, octopus ˈɑːktəpəs
     en_app: ["stone", "stoʊn"],
     en_in: ["stone", "stoːn"],
     en_ie: ["stone", "stoːn"],
@@ -1621,7 +1626,7 @@ WORDS.stone = {
     li: ["sjtein", "ʃtɛin"],
     nn: ["stein", "stɛɪn"],
     fo: ["steinur", "ˈstaiːnʊɹ"],
-    fr_qc: ["pierre", "pjaɛ̯ʁ"],
+    fr_qc: ["pierre / roche", "pjaɛ̯ʁ / ʁɔʃ"],  // Second word roche: fr.wiktionary 'roche' https://fr.wiktionary.org/wiki/roche ; Suzelle Blais, Québec français n°162 (2011) https://www.erudit.org/en/culture/qf1076656/qf1809955/64309ac.pdf
     fr_af: ["pierre", "pjɛʁ"],
     fr_be: ["pierre", "pjɛʁ"],
     fr_ch: ["pierre", "pjɛʁ"],

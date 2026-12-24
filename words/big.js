@@ -1356,7 +1356,7 @@ WORDS.big = {
     vi_c: ["lớn", "ləːŋ˨˦"],  // Wiktionary.
     vi_han: ["大", "ɗaːj˨˩˨"],  // Wiktionary 大 (Vietnamese).
     vi_nom: ["𡘯", "ləːn˧˥"],  // Wiktionary.
-    vi_s: ["lớn", "ləːŋ˧˥"],  // Wiktionary.
+    vi_s: ["lớn / bự", "ləːŋ˧˥ / ɓɨ˨˩˨"],  // Wiktionary.; Second word bự: en.wiktionary bự (Vietnamese); also lớn (Synonyms: to, bự)
     vmw: ["yuulupale", "juːlupale"],  // Bantu Swadesh (Makhuwa).
     vo: ["gretik", "ɡreˈtik"],  // Wiktionary.
     vot: ["suuri", "ˈsuːri"],  // Wiktionary.

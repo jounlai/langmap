@@ -1412,7 +1412,7 @@ WORDS.spider = {
     zh_jn: ["阿郎蛛子", "a˨˩˧ lɑŋ˦˨ tʂu˨˩˧ tsɿ"],  // Word from Wiktionary's dialect table for Jinan; reading from MCPDict 濟南.
     zh_lz: ["蛛蛛", "pfu˧˩ pfu˧˩"],  // Reduplicated 蛛 'spider'. Word from Wiktionary's dialect table for Lanzhou; reading from MCPDict 蘭州.
     zh_nj: ["蜘蛛", "tʂʅ˧˩ tʂu˧˩"],  // 蜘蛛, the Chinese word for the spider. Word from Wiktionary's dialect table for Nanjing; reading from Wiktionary (Nanjing).
-    zh_sc: ["蜘蛛", "tsɹ̩˥ tsu˥"],  // 蜘蛛, the Chinese word for the spider. Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.
+    zh_sc: ["蜘蛛 / 蜇蛛", "tsɹ̩˥ tsu˥ / tsɛ˨˩ tsu˥"],  // 蜘蛛, the Chinese word for the spider. Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.; Second word 蜇蛛: en.wiktionary 蜇蛛 (Chengdu IPA) + Dialectal synonyms of 蜘蛛 (Chengdu, Chongqing) https://en.wiktionary.org/wiki/蜇蛛
     zh_tj: ["蛛蛛", "tʂu˨˩ tʂu˨˩"],  // Reduplicated 蛛 'spider'. Word from Wiktionary's dialect table for Tianjin; reading from MCPDict 天津.
     zh_tw: ["蜘蛛", "ʈʂɨ˥ ʈʂu˥"],  // 蜘蛛, the Chinese word for the spider. Word from Wiktionary's dialect table for Taiwan; reading in the row's notation, syllables as in the row's and the zh row's own cells.
     zh_wh: ["蜘蛛", "tsɿ˥˥ tɕy˥˥"],  // 蜘蛛, the Chinese word for the spider. Word from Wiktionary's dialect table for Wuhan; reading from MCPDict 武漢.

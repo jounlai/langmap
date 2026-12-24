@@ -534,6 +534,7 @@ WORDS.mobilephone = {
     mwl: "carry",
   },
   family2: {
+    de_ch: "other",
     id: "hand",
   },
   routes: {
@@ -547,7 +548,7 @@ WORDS.mobilephone = {
     krl: ["mopikka", "ˈmopikːɑ"],  // North Karelian (VepKar).
     lb: ["Handy", "ˈhændi"],  // Borrowed from German Handy, a pseudo-English word built on 'hand'; it is also the title of the Luxembourgish Wikipedia article.
     acw: ["جوال", "dʒawwaːl"],  // Literally 'roamer, wanderer', from the root ج و ل 'to wander'.
-    de_ch: ["Handy", "ˈhɛndi"],  // Swiss usage is split between Handy and the older Swiss term Natel (from Nationales Autotelefon); Handy is the same word as in Germany.
+    de_ch: ["Handy / Natel", "ˈhɛndi / ˈnaːtl̩"],  // Swiss usage is split between Handy and the older Swiss term Natel (from Nationales Autotelefon); Handy is the same word as in Germany.; Second word Natel: Duden online s.v. Natel (https://www.duden.de/rechtschreibung/Natel); de.wiktionary s.v. Natel
     ca_va: ["mòbil", "ˈmɔβil"],  // Short for telèfon mòbil 'mobile telephone'; listed in the Valencian Academy's normative dictionary.
     ja: ["携帯", "keːtai"],  // Colloquial short form of 携帯電話 'portable telephone', often written ケータイ; for smartphones people now mostly say スマホ.
     ko: ["휴대폰 / 핸드폰", "hjudɛpʰon / hɛndɯpʰon"],  // From 휴대(携帶) 'carrying, portable' + 폰 'phone'; 핸드폰 'hand phone' is an equally common colloquial synonym.; second word 핸드폰: 표준국어대사전 https://stdict.korean.go.kr/search/searchResult.do?searchKeyword=%ED%95%B8%EB%93%9C%ED%8F%B0 (2026-12-17)

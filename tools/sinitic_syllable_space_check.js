@@ -99,6 +99,15 @@ for (const [id, w] of Object.entries(WORDS)) {
                 const last = iParts[k].trim().split(/\s+/).pop() || '';
                 if (/[\u025A\u0279\u027B\u02DE]/.test(last)) continue;
             }
+            // Medial erhua (2026-12-24): Northeastern 明儿个 / 昨儿个 merge a
+            // NON-final 儿 into the syllable before it (miɤ̃ɻ kə). Same rule as
+            // above: each merged 儿 must be matched by a rhotic-bearing syllable.
+            const er = chars.slice(1).filter((c) => c === '儿' || c === '兒').length;
+            if (er && pieces === chars.length - er) {
+                const rhotic = iParts[k].trim().split(/\s+/)
+                    .filter((p) => /[\u025A\u0279\u027B\u02DE]/.test(p)).length;
+                if (rhotic >= er) continue;
+            }
             violations.push({ code, id, surface, ipa, chars: chars.length, pieces });
         }
     }

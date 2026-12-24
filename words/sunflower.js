@@ -439,6 +439,13 @@ WORDS.sunflower = {
     nhw: "sun",
     tly: "turn",
   },
+  family2: {
+    zh_lz: "other",
+    zh_km: "other",
+    zh_jh: "other",
+    zh_cq: "other",
+    zh_db: "other",
+  },
   routes: {
     turn: {"color":"#ea580c","emoji":"🔄","en":"turns to the sun","ja":"太陽に向く","ko":"해를 향함","zh":"朝向太阳","yue":"向住太陽","vi":"hướng về mặt trời","th":"หันตามดวงอาทิตย์","id":"menghadap matahari","hi":"सूरज की ओर मुड़ता","de":"dreht sich zur Sonne","fr":"se tourne vers le soleil","it":"si volta verso il sole","es":"se gira al sol","pt":"volta-se para o sol","ru":"поворачивается к солнцу","uk":"повертається до сонця","ar":"يتّجه نحو الشمس","he":"פונה אל השמש","sw":"hugeuka kuelekea jua"},
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's flower","ja":"太陽の花","ko":"해의 꽃","zh":"太阳的花","yue":"太陽嘅花","vi":"hoa của mặt trời","th":"ดอกไม้แห่งดวงอาทิตย์","id":"bunga matahari","hi":"सूरज का फूल","de":"Blume der Sonne","fr":"fleur du soleil","it":"fiore del sole","es":"flor del sol","pt":"flor do sol","ru":"солнечный цветок","uk":"сонячна квітка","ar":"زهرة الشمس","he":"פרח השמש","sw":"ua la jua"},
@@ -516,12 +523,12 @@ WORDS.sunflower = {
     cjy_xz: ["葵花花", "kʰuei˧˩˧ xuɑ˧˩˧ xuɑ˧˩˧"],  // Xinzhou says 葵花花, the plain 葵花 'kui flower' with 花 doubled.
     hsn_hy: ["望日莲", "man˨˩˧ ɕi˩˩˨ tien˩˩˨"],  // Literally 'sun-gazing lotus': 望 'gaze at' + 日 'sun' + 莲 'lotus'.
     zh_tw: ["向日葵", "ɕjɑŋ˥˩ ʐɨ˥˩ kʰweɪ̯˧˥"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
-    zh_db: ["向日葵", "ɕjɑŋ˥˧ ʐɨ˥˧ kʰweɪ̯˨˦"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun. Harbin also says 葵花 and 毛嗑儿.
+    zh_db: ["向日葵 / 葵花", "ɕjɑŋ˥˧ ʐɨ˥˧ kʰweɪ̯˨˦ / kʰweɪ̯˨˦ xwa˦"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun. Harbin also says 葵花 and 毛嗑儿.; Second word 葵花: en.wiktionary.org/wiki/葵花 (sunflower; Standard IPA /kʰu̯eɪ̯³⁵ xu̯ä⁵⁵/) + Module:dialect synonyms/zh/向日葵
     zh_cd: ["向耳葵", "ɕiaŋ˨˩˧ ɚ˥˧ kʰuei˨˩"],  // Chengdu's spelling of 向日葵 'facing the sun', with 日 heard as 耳 er; 向日葵 is also written.
     zh_sc: ["向耳葵", "ɕiaŋ˨˩˧ ɚ˥˧ kʰuei˨˩"],  // The Sichuanese spelling of 向日葵 'facing the sun', with 日 heard as 耳 er.
     yue_ts: ["向日葵", "hiaŋ˧˧ ŋit˧˨ kʰei˨˩˥"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
-    zh_jh: ["向日葵", "ɕiaŋ˦˦ ʐʅʔ˥˥ kʰuei˩˧"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
-    zh_lz: ["向日葵", "ɕiaŋ˩˧ ʐɨ˩˧ kʰwei˥˧"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
+    zh_jh: ["向日葵 / 葵花", "ɕiaŋ˦˦ ʐʅʔ˥˥ kʰuei˩˧ / kʰuei˩˧ xua˧˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.; Second word 葵花: en.wiktionary Module:dialect_synonyms/zh/向日葵 (Nanjing, Yangzhou, Hefei); IPA: MCPDict 南京新派字表 葵 kʰuei 阳平, 花 xua 阴平
+    zh_lz: ["向日葵 / 葵花", "ɕiaŋ˩˧ ʐɨ˩˧ kʰwei˥˧ / kʰwei˥˧ xua˧˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.; Second word 葵花: Wiktionary Module:dialect_synonyms/zh/向日葵 (Lanzhou); IPA: MCPDict 蘭州 葵 kʰuei陽平, 花 xua陰平 (row's flower cell xua˧˩)
     wuu_nb: ["朝日头花", "dʑio˧˩˧ ȵiɪʔ˩˨ dœʏ˧˩˧ huo˥˨"],  // Literally 'flower facing the sun': 朝 'face' + 日头 'sun' + 花 'flower'.
     wuu_sz: ["向日葵", "ɕiã˥˩˧ zəʔ˧ ɡuᴇ˨˨˧"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
     wuu_wz: ["太阳佛花", "tʰa˥˨ ɦi˧˩ vai˨˩˧ ho˧˧"],  // Literally 'sun-Buddha flower': 太阳 'sun' + 佛 'Buddha' + 花 'flower'.
@@ -529,9 +536,9 @@ WORDS.sunflower = {
     wuu_hz: ["葵花", "ɡuei˨˩˧ huɑ˧˧"],  // Hangzhou says 葵花 'kui flower', naming it after the kui plant.
     yue_dg: ["向日葵", "hœŋ˦˦˧ jak˧ kʰʷɔi˧˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
     yue_nn: ["向日葵", "hœŋ˧˧ jɐt˨ kʷʰɐi˨˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
-    zh_cq: ["向日葵", "ɕiaŋ˨˩˧ zɿ˨˩ kʰuei˨˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
+    zh_cq: ["向日葵 / 葵花", "ɕiaŋ˨˩˧ zɿ˨˩ kʰuei˨˩ / kʰuei˨˩ xua˥"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.; Second word 葵花: Module:dialect synonyms/zh/向日葵 (en.wiktionary.org, Chongqing row); IPA from the row's own 葵 (向日葵 cell) plus Wiktionary 花 Chengdu /xua⁵⁵/
     zh_jn: ["向日葵", "ɕiɑŋ˨˩ ʐʅ˨˩ kʰuei˦˨"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun. Jinan also says 朝阳花 'sun-facing flower'.
-    zh_km: ["向日葵", "ɕiᴀ̃˨˩˨ ʐʅ˧˩ kʰuəe˧˩"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.
+    zh_km: ["向日葵 / 葵花", "ɕiᴀ̃˨˩˨ ʐʅ˧˩ kʰuəe˧˩ / kʰuəe˧˩ xuᴀ˦˦"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun.; Second word 葵花: en.wiktionary Module:dialect synonyms/zh/向日葵 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/向日葵; IPA MCPDict 昆明 葵 kʰuəe2, 花 xuᴀ1 (row 向日葵 kʰuəe˧˩, 花 xuᴀ˦˦)
     zh_xa: ["向日葵", "ɕiaŋ˥˥ əɻ˨˩ kʰuei˨˦"],  // 向 'to face' + 日 'sun' + 葵 'kui plant': the plant that faces the sun. In Xi'an 日 is read er, so it is also written 向儿葵.
     wuu_jh: ["朝日葵", "dʑiɑu˧˩˧ ȵiəʔ˨˩˨ dʑy˧˩˧"],  // Literally 'sun-facing kui': 朝 'face' + 日 'sun' + 葵 'kui plant'.
     zh_nj: ["葵花", "kʰuəi˨˦ xua˧˩"],  // Nanjing lists 葵花 'kui flower' first; 向日葵 is also used.

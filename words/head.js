@@ -1229,6 +1229,11 @@ WORDS.head = {
     yug: "plain",
     elx: "plain",
   },
+  family2: {
+    zh_kf: "nao",
+    zh_jiao: "nao",
+    zh_jn: "tou",
+  },
   routes: {
     kaput: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *káput (head, hoofd, cabeza)","ja":"印欧祖語 *káput (head, hoofd, cabeza)","ko":"인도유럽 조어 *káput (head, hoofd, cabeza)","zh":"原始印欧语 *káput (head, hoofd, cabeza)","yue":"原始印歐語 *káput (head, hoofd, cabeza)","vi":"tiếng Ấn-Âu nguyên thủy *káput (head, hoofd, cabeza)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *káput (head, hoofd, cabeza)","id":"Proto-Indo-Eropa *káput (head, hoofd, cabeza)","hi":"आदि-भारोपीय *káput (head, hoofd, cabeza)","de":"urindogermanisch *káput (head, hoofd, cabeza)","fr":"le proto-indo-européen *káput (head, hoofd, cabeza)","it":"il protoindoeuropeo *káput (head, hoofd, cabeza)","es":"el protoindoeuropeo *káput (head, hoofd, cabeza)","pt":"o proto-indo-europeu *káput (head, hoofd, cabeza)","ru":"праиндоевропейское *káput (head, hoofd, cabeza)","uk":"праіндоєвропейське *káput (head, hoofd, cabeza)","ar":"الهندو-أوروبية الأم *káput (head، hoofd، cabeza)","he":"הפרוטו-הודו-אירופית *káput (head, hoofd, cabeza)","sw":"Kihindi-Kiulaya asilia *káput (head, hoofd, cabeza)"},
     kuppaz: {"color":"#d97706","emoji":"🍵","en":"Proto-Germanic *kuppaz (Kopf, kop, קאָפּ)","ja":"ゲルマン祖語 *kuppaz (Kopf, kop, קאָפּ)","ko":"게르만 조어 *kuppaz (Kopf, kop, קאָפּ)","zh":"原始日耳曼语 *kuppaz (Kopf, kop, קאָפּ)","yue":"原始日耳曼語 *kuppaz (Kopf, kop, קאָפּ)","vi":"tiếng German nguyên thủy *kuppaz (Kopf, kop, קאָפּ)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kuppaz (Kopf, kop, קאָפּ)","id":"Proto-Jermanik *kuppaz (Kopf, kop, קאָפּ)","hi":"आदि-जर्मेनिक *kuppaz (Kopf, kop, קאָפּ)","de":"urgermanisch *kuppaz (Kopf, kop, קאָפּ)","fr":"le proto-germanique *kuppaz (Kopf, kop, קאָפּ)","it":"il protogermanico *kuppaz (Kopf, kop, קאָפּ)","es":"el protogermánico *kuppaz (Kopf, kop, קאָפּ)","pt":"o protogermânico *kuppaz (Kopf, kop, קאָפּ)","ru":"прагерманское *kuppaz (Kopf, kop, קאָפּ)","uk":"прагерманське *kuppaz (Kopf, kop, קאָפּ)","ar":"الجرمانية الأم *kuppaz (Kopf، kop، קאָפּ)","he":"הפרוטו-גרמאנית *kuppaz (Kopf, kop, קאָפּ)","sw":"Kijerumani asilia *kuppaz (Kopf, kop, קאָפּ)"},
@@ -1738,7 +1743,7 @@ WORDS.head = {
     rut: ["кьул", "qʼul"],
     tpn: ["akanga", "aˈkãŋa"],
     zh_cq: ["脑壳", "lau˦˨ kʰo˨˩"],  // Literally "brain shell", the Chongqing word (Wiktionary dialect table).
-    zh_jn: ["脑袋", "nɔ˥˥ tɛ"],
+    zh_jn: ["脑袋 / 头", "nɔ˥˥ tɛ / tʰou˦˨"],  // Second word 头: en.wiktionary 'Dialectal synonyms of 頭 (head)' table (Jinan); en.wiktionary 頭 zh-pron (Jinan /tʰou⁴²/); MCPDict 濟南 頭 tʰou2
     zh_km: ["脑壳", "nʌo˥˧ kʰo˧˩"],
     zh_xa: ["头", "tʰɤu˨˦"],
     bzg: ["oeno", "uno"],
@@ -2253,7 +2258,7 @@ WORDS.head = {
     ja_mvi: ["かなまイ", "kanamaɨ"],
     zh_hf: ["头", "tʰɤɯ˦˥"],
     zh_jh: ["头", "tʰəu˩˧"],
-    zh_kf: ["头", "tʰou˥˧"],
+    zh_kf: ["头 / 脑袋", "tʰou˥˧ / naɔ˦˦ tai˧˩˨"],  // Second word 脑袋: en.wiktionary Module:dialect synonyms/zh/頭 (Kaifeng row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭; IPA MCPDict 開封 腦 naɔ3, 袋 tai5 (row 电脑 naɔ˦˦; tone 5 = ˧˩˨)
     kry: ["qʼıl", "qʼɨl"],
     nys: ["kaat", "kaːt"],
     adt: ["vapardla", "vapaɖla"],  // review 872.
@@ -2429,7 +2434,7 @@ WORDS.head = {
     gha: ["ị̄ɣef", "ˈeɣɐf"],
     auj: ["tgìli", "ˈtɡili"],
     siz: ["axfí", "aχˈfi"],  // Laoust notes that only Siwi adds a final i to the Berber word for 'head'.
-    zh_jiao: ["头", "tʰou˦˨"],  // Qingdao also says 脑袋.
+    zh_jiao: ["头 / 脑袋", "tʰou˦˨ / nɔ˥˥ tɛ˦˨"],  // Qingdao also says 脑袋.; Second word 脑袋: en.wiktionary 'Dialectal synonyms of 頭 (head)' table (Qingdao); MCPDict 青島 table 腦 nɔ3 (55), 袋 tɛ2 (42)
     dbl: ["dinggal", "ˈdiŋɡal"],  // Dyirbal diŋgal 'head' (Dixon), in the row's practical spelling.
     omx: ["ဍိုပ်", "kɗøp"],  // Shorto 1971 (Dictionary of the Mon Inscriptions) kḍip, 'head', phonemic form as SEAlang prints it, respelled in the row's symbols. Surface copied from the mnw cell, as the row uses modern spelling.
     el_koi: ["κεφαλή", "kepʰaˈle̝"],

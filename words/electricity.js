@@ -470,6 +470,7 @@ WORDS.electricity = {
     arp: "plain",
   },
   family2: {
+    fr_ci: "flow",
     fkv: "spark",
     am: "flow",
     de: "flow",
@@ -1498,7 +1499,7 @@ WORDS.electricity = {
     fr_af: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
     fr_be: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
     fr_ch: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
-    fr_ci: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
+    fr_ci: ["électricité / courant", "elɛktʁisite / kuʁɑ̃"],  // standard French word (en.wiktionary: from English electricity); Second word courant: Lafage, Le lexique français de Côte d'Ivoire (Le Français en Afrique 16, 2002), entry 'courant' (archived unice.fr/bcl/ofcaf/16/C.htm). IPA from fr.wiktionary 'courant' \ku.ʁɑ̃\
     fr_cm: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
     fr_ht: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)
     fr_lu: ["électricité", "elɛktʁisite"],  // standard French word (en.wiktionary: from English electricity)

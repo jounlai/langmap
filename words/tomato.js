@@ -635,6 +635,10 @@ WORDS.tomato = {
     ets: "nahuatl",
     cak: "other",
   },
+  family2: {
+    de_at: "nahuatl",
+    ar_eg: "nahuatl",
+  },
   routes: {
     nahuatl: {"color":"#dc2626","emoji":"🌽","en":"from Nahuatl tomatl","ja":"ナワトル語 tomatl から","ko":"나우아틀어 tomatl에서","zh":"源自纳瓦特尔语 tomatl","yue":"源自納瓦特爾語 tomatl","vi":"từ tiếng Nahuatl tomatl","th":"จากภาษานาวาตล์ tomatl","id":"dari bahasa Nahuatl tomatl","hi":"नाहुआत्ल tomatl से","de":"aus Nahuatl tomatl","fr":"du nahuatl tomatl","it":"dal nahuatl tomatl","es":"del náhuatl tomatl","pt":"do náuatle tomatl","ru":"из науатль tomatl","uk":"з науатль tomatl","ar":"من الناواتلية tomatl","he":"מנאוואטל tomatl","sw":"kutoka Kinahuatl tomatl"},
     apple: {"color":"#eab308","emoji":"🍎","en":"an apple (golden, love, paradise)","ja":"りんご（金・愛・楽園）","ko":"사과(황금·사랑·낙원)","zh":"苹果（金、爱情、天堂）","yue":"蘋果（金、愛情、天堂）","vi":"táo (vàng, tình yêu, thiên đường)","th":"แอปเปิล (ทอง รัก สวรรค์)","id":"apel (emas, cinta, surga)","hi":"सेब (सोना, प्रेम, स्वर्ग)","de":"ein Apfel (Gold-, Liebes-, Paradies-)","fr":"une pomme (d'or, d'amour, du paradis)","it":"un pomo (d'oro, d'amore, del paradiso)","es":"una manzana (de oro, del amor, del paraíso)","pt":"uma maçã (de ouro, do amor, do paraíso)","ru":"яблоко (золотое, любви, райское)","uk":"яблуко (золоте, кохання, райське)","ar":"تفاحة (ذهبية، حب، جنة)","he":"תפוח (זהב, אהבה, גן עדן)","sw":"tufaha (dhahabu, upendo, peponi)"},
@@ -801,14 +805,14 @@ WORDS.tomato = {
     cjy_lv: ["西红柿", "sɿ˨˦ xuʌŋ˦˦ sɿ˥˨"],  // Lishi lists 西红柿 first: 西 'west' + 红 'red' + 柿 'persimmon': the 'western red persimmon'.
     cjy_xz: ["西番柿", "ɕi˧˩˧ fɑ̃˧˩ sɿ˥˨"],  // 西 'west' + 番 'foreign' + 柿 'persimmon', the old Jin name.
     hsn_hy: ["洋班椒", "ian˩˩˨ pan˦˦˥ tɕiau˦˦˥"],  // 洋 'foreign' + 班椒 'chili pepper': the 'foreign pepper'.
-    zh_db: ["西红柿", "ɕi˦ xʊŋ˨˦ ʂɨ˥˧"],  // Harbin lists 西红柿 first: 西 'west' + 红 'red' + 柿 'persimmon': the 'western red persimmon'.
+    zh_db: ["西红柿 / 洋柿子", "ɕi˦ xʊŋ˨˦ ʂɨ˥˧ / jɑŋ˨˦ ʂɨ˥˧ tsɨ"],  // Harbin lists 西红柿 first: 西 'west' + 红 'red' + 柿 'persimmon': the 'western red persimmon'.; Second word 洋柿子: en.wiktionary.org/wiki/洋柿子 (dialectal Mandarin: tomato; Standard IPA /jɑŋ³⁵ ʂɻ̩⁵¹ d͡z̥ɹ̩¹/) + Module:dialect synonyms/zh/番茄
     zh_sc: ["番茄", "fan˥ tɕʰiɛ˨˩"],  // Chengdu lists 番茄 first: 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     zh_cd: ["番茄", "fan˥˥ tɕʰie˨˩"],  // Chengdu lists 番茄 first: 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     zh_cq: ["番茄", "fan˦˥ tɕʰye˨˩"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     zh_jh: ["洋柿子", "iaŋ˩˧ ʂʅ˦˦ tsɿ"],  // Nanjing lists 洋柿子 first: 洋 'foreign, overseas' + 柿子 'persimmon': the 'foreign persimmon'.
-    zh_nj: ["洋柿子", "iaŋ˨˦ sɿ˦ tsɿ"],  // Nanjing lists 洋柿子 first: 洋 'foreign, overseas' + 柿子 'persimmon': the 'foreign persimmon'.
+    zh_nj: ["洋柿子 / 番茄", "iaŋ˨˦ sɿ˦ tsɿ / fã˧˩ tɕʰye˨˦"],  // Nanjing lists 洋柿子 first: 洋 'foreign, overseas' + 柿子 'persimmon': the 'foreign persimmon'.; Second word 番茄: Wiktionary Module:dialect_synonyms/zh/番茄 (Nanjing); IPA: MCPDict 南京 番 fã1, 茄 tɕʰye2
     zh_tj: ["西红柿", "ɕi˨˩ xuŋ˦˥ sɿ˥˧"],  // Tianjin lists 西红柿 first: 西 'west' + 红 'red' + 柿 'persimmon': the 'western red persimmon'.
-    zh_lz: ["洋柿子", "jaŋ˥˧ ʂɨ˩˧ tsɨ"],  // Lanzhou lists 洋柿子 first: 洋 'foreign, overseas' + 柿子 'persimmon': the 'foreign persimmon'.
+    zh_lz: ["洋柿子 / 西红柿", "jaŋ˥˧ ʂɨ˩˧ tsɨ / ɕi˧˩ xuŋ˥˧ ʂɨ˩˧"],  // Lanzhou lists 洋柿子 first: 洋 'foreign, overseas' + 柿子 'persimmon': the 'foreign persimmon'.; Second word 西红柿: Wiktionary Module:dialect_synonyms/zh/番茄 (Lanzhou); IPA: MCPDict 蘭州 西 ɕi1, 紅 xuə̃2, 柿 ʂʅ5, written with the row's 红 xuŋ˥˧ and 柿 ʂɨ˩˧
     wuu_nb: ["番茄", "fɛ˥˨ ɡa˧˩˧"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     wuu_sz: ["番茄", "fᴇ˦˦ ɡɑ˨˨˧"],  // 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
     zh_wh: ["番茄", "fan˥˥ tɕʰie˨˩˧"],  // Wuhan lists 番茄 first: 番 'foreign' + 茄 'eggplant': the 'foreign eggplant'.
@@ -844,7 +848,7 @@ WORDS.tomato = {
     fr_ch: ["tomate", "tɔmat"],  // From Spanish tomate, from Nahuatl tomatl.
     de_lu: ["Tomate", "toˈmaːtə"],  // From Spanish or French tomate, from Nahuatl tomatl.
     de_ch: ["Tomate", "toˈmaːtə"],  // From Spanish or French tomate, from Nahuatl tomatl.
-    de_at: ["Paradeiser", "paraˈdaɪ̯sɐ"],  // From Paradeisapfel 'paradise apple'; Tomate is also used.
+    de_at: ["Paradeiser / Tomate", "paraˈdaɪ̯sɐ / toˈmaːtə"],  // From Paradeisapfel 'paradise apple'; Tomate is also used.; Second word Tomate: Atlas zur deutschen Alltagssprache (AdA), map 'Tomate/Paradeiser' (https://www.atlas-alltagssprache.de/r12-f1d/); de.wiktionary 'Tomate' (IPA [toˈmaːtə], synonyms Paradeiser (österr.)); en.wiktionary 'Paradeiser' (Austria, synonym Tomate)
     gsw: ["Tomate", "toˈmaːtə"],  // From Spanish tomate, from Nahuatl tomatl.
     en_ng2: ["tomato", "təˈmaːtoː"],  // From Spanish tomate, from Nahuatl tomatl.
     en_my: ["tomato", "təˈmaːtoː"],  // From Spanish tomate, from Nahuatl tomatl.
@@ -962,7 +966,7 @@ WORDS.tomato = {
     ar_jo: ["بندورة", "banˈdoːra"],  // Borrowed from Italian pomodoro, the 'golden apple'.
     ar_ps: ["بندورة", "banˈdoːra"],  // Borrowed from Italian pomodoro, the 'golden apple'.
     ar_lev: ["بندورة", "banaˈdoːɾa"],  // Borrowed from Italian pomodoro, the 'golden apple'; Beirut says banadūra.
-    ar_eg: ["قوطة", "ˈʔuːtˤa"],  // Borrowed from Ottoman Turkish kavata, a green bitter tomato; طماطم is also used.
+    ar_eg: ["قوطة / طماطم", "ˈʔuːtˤa / tˤaˈmaːtˤim"],  // Borrowed from Ottoman Turkish kavata, a green bitter tomato; طماطم is also used.; Second word طماطم: English Wiktionary, Egyptian Arabic entries طماطم and قوطة, plus the Egyptian Arabic lines in the translation table at 'tomato' (en.wiktionary.org)
     ar_gulf: ["طماط", "tˤuˈmaːtˤ"],  // From a European tomato word, ultimately from Nahuatl tomatl.
     ar_iq: ["طماطة", "tˤaˈmaːtˤa"],  // From Spanish tomate, from Nahuatl tomatl.
     ar_ma: ["ماطيشة", "maːtˤiːʃa"],  // From Spanish tomates, with the first syllable dropped.

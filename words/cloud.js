@@ -1394,7 +1394,7 @@ WORDS.cloud = {
     zh: ["云", "yn˧˥"],  // Wiktionary 雲 + dial-syn + WOLD.
     zh_cd: ["云", "yn˨˩"],  // dial-syn 雲 + Wiktionary 雲 (Chengdu).
     zh_cq: ["彩云", "tsʰai˦˨ yn˨˩"],  // dial-syn 雲 (Chongqing) + MCPDict 重慶.
-    zh_db: ["云", "yn˨˦"],  // dial-syn 雲 (Harbin) + Wiktionary dialectal data.
+    zh_db: ["云 / 云彩", "yn˨˦ / yn˨˦ tsʰaɪ̯"],  // dial-syn 雲 (Harbin) + Wiktionary dialectal data.; Second word 云彩: en.wiktionary.org/wiki/雲彩 (Standard IPA /yn³⁵ t͡sʰaɪ̯³/) + Module:dialect synonyms/zh/雲
     zh_hf: ["云", "jyən˦˥"],  // dial-syn 雲 (Hefei) + MCPDict 合肥.
     zh_jh: ["云", "yŋ˩˧"],  // dial-syn 雲 + Wiktionary 雲 (Nanjing).
     zh_km: ["云", "ĩ˧˩"],  // dial-syn 雲 (Kunming) + Wiktionary dialectal data.

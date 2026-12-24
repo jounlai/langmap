@@ -762,6 +762,8 @@ WORDS.neck = {
     juc: "plain",
   },
   family2: {
+    zh_nj: "keng",
+    zh_jh: "plain",
     zh_jiao: "keng",
     fax: "collum",
   },
@@ -1317,7 +1319,7 @@ WORDS.neck = {
     zh: ["脖子", "pwo˧˥ tsɨ"],  // Wiktionary 脖子 + dial-syn + WOLD.
     zh_cd: ["颈项", "tɕin˥˧ xaŋ˨˩˧"],  // Wiktionary 頸項 (Chengdu) + dial-syn.
     zh_han: ["頸", "kjéŋ"],  // Starling Chinese characters (Eastern Han).
-    zh_sc: ["颈项", "tɕin˥˧ xaŋ˨˩˧"],  // Wiktionary 頸項 (Chengdu) + dial-syn.
+    zh_sc: ["颈项 / 颈子", "tɕin˥˧ xaŋ˨˩˧ / tɕin˥˧ tsɹ̩˥˧"],  // Wiktionary 頸項 (Chengdu) + dial-syn.; Second word 颈子: en.wiktionary 頸子 (Chengdu IPA) + Dialectal synonyms of 脖子 (Chengdu, Chongqing) https://en.wiktionary.org/wiki/頸子
     zh_tang: ["頸", "kiajŋ"],  // Wiktionary Middle Chinese (Pulleyblank).
     zh_tw: ["脖子", "pwo˧˥ tsɨ"],  // Wiktionary 脖子 + dial-syn + WOLD.
     zh_wenyan_edu: ["頸", "kɛːŋ˧˥"],  // Wiktionary Cantonese reading.
@@ -1380,7 +1382,7 @@ WORDS.neck = {
     zh_jn: ["脖子", "pə˦˨ tsɿ"],  // lexibank beidasinitic (北京大学 汉语方言词汇) Jinan 389_neck; lexibank liusinitic Jinan 5_neck "Jinan,389_neck,pə⁴²tsɿ⁰,脖 子 (also 脖梗 pər⁴²kəŋ⁵⁵); liusinitic Jinan,5_neck,pɤ⁵³⁻⁴⁵ tsɿ⁰" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: beida segments pə tsɿ. The row uses ə for this rhyme (河 xə˦˨), writes yangping as ˦˨ and leaves neutral 子 untoned (叶子 iə˨˩ tsɿ)
     zh_km: ["脖子", "po˧˩ tsɿ"],  // lexibank beidasinitic Kunming 389_neck "Kunming,389_neck,po³¹tsɿ⁵³,脖 子" https://raw.githubusercontent.com/lexibank/beidasinitic/master/cldf/forms.csv; IPA: po³¹ is yangping, which the row writes ˧˩. The row has beida's 鼻子 pi³¹tsɿ⁵³ as 鼻子 pi˧˩ tsɿ (untoned 子), so the same pattern is used here
     zh_db: ["脖子", "pɤ˨˦ tsɨ"],  // lexibank liusinitic Harbin (Haerbin) 5_neck "Haerbin,5_neck,pɤ²⁴ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Harbin stands for Northeastern Mandarin. 24 is yangping, which the row writes ˨˦ (白 pai˨˦). The row writes neutral 子 as tsɨ (房子 fɑŋ˨˦ tsɨ)
-    zh_nj: ["脖子", "poʔ˥ tsɿ"],  // lexibank liusinitic Nanjing 5_neck "Nanjing,5_neck,poʔ⁵ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Entering tone ʔ˥ as the row writes it (脚 tɕioʔ˥, 鼻子 piʔ˥ tsɿ). Neutral 子 is untoned
+    zh_nj: ["脖子 / 颈子", "poʔ˥ tsɿ / tɕiŋ˨˩˨ tsɿ"],  // lexibank liusinitic Nanjing 5_neck "Nanjing,5_neck,poʔ⁵ tsɿ⁰" https://raw.githubusercontent.com/lexibank/liusinitic/master/cldf/forms.csv; IPA: Entering tone ʔ˥ as the row writes it (脚 tɕioʔ˥, 鼻子 piʔ˥ tsɿ). Neutral 子 is untoned; Second word 颈子: Wiktionary Module:dialect_synonyms/zh/脖子 (Nanjing); IPA: MCPDict 南京 頸 tɕiŋ3 (上聲), 子 neutral as in row
     ko_bus: ["모간지", "moɡandʑi"],  // 국립국어원 우리말샘 (opendict.korean.go.kr), 지역어 entry 모간지 "모간지 「001」 「명사」 「방언」 ‘목’의 방언(경상)." https://opendict.korean.go.kr/search/searchResult?query=모간지; IPA: Regular Korean spelling-to-sound reading in the style of the dialect rows (ko_jl 모가지 moɡadʑi; ko_bus voices medial stops, as in 파다 pʰada and 달걀 talɡjal)
     ja_kg: ["首っ", "kɯʔ"],  // JLect: Japonic Languages and Dialects Database (Z. Read), entry くっ【首】, Kyushu (Kagoshima) "Region(s): Kyushu (Kagoshima) くっ【首】 : kuq · ku' Pronunciation: /kuQ/ [kuʔ] Definition Noun Neck Etymology Cognate to standard Japanese くび【首】" https://www.jlect.com/entry/5416/kuq-ku'/; IPA: JLect gives [kuʔ]. The row writes u as ɯ (月 tsɯki). Surface 首っ is written like the row's 火っ çiʔ
     it_dan: ["collo", "ˈkɔllo"],  // Dante, Divina Commedia (Project Gutenberg #1012), Inferno VIII 43 and others "Lo collo poi con le braccia mi cinse; ... né mosse collo, né piegò sua costa; ... là dove ’l collo a le spalle s’annoda." https://www.gutenberg.org/cache/epub/1012/pg1012.txt; IPA: Tuscan/Italian collo has open ɔ and a geminate ll ([ˈkɔllo] in standard Italian dictionaries). Stress is marked as in the row (foco ˈfɔko, cavallo kaˈvallo)
@@ -1392,7 +1394,7 @@ WORDS.neck = {
     mag: ["घेची", "ɡʱẽːtʃiː"],  // IE-CoR Magahi NECK ghechī घेची, phon_form ɡʰẽci "Magahi | neck | ghechī | घेची" https://iecor.clld.org/; IPA: Regular Devanagari reading (row घोड़ा ɡʱoːɽaː, चार tʃaːr) [verifier: Word confirmed, but IE-CoR's phonetic form has a nasalised vowel (ɡʰẽci) that the drafted IPA left out]
     mai: ["गर्दन", "ɡərdən"],  // IE-CoR Maithili NECK "Maithili | neck | gardan | गर्दन" https://iecor.clld.org/; IPA: Regular Devanagari reading
     ts: ["nkolo", "ŋkolo"],  // en.wiktionary nkolo (Tsonga) "nkolo (class 9/10, pl. tinkolo) — neck" https://en.wiktionary.org/wiki/nkolo; IPA: Velar nasal before k as row xinkwa ʃiŋkwa
-    zh_jh: ["颈子", "tɕiŋ˨˩˨ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Nanjing, first form) + MCPDict 南京新派字表.tsv "["Nanjing"] = { "頸子", "脖子" }; MCPDict 南京 上声212: tɕiŋ … 景颈警" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: 颈 上声 = row ˨˩˨ (水 suei˨˩˨); suffix 子 toneless tsɿ as the row's 金子/房子/孩子.
+    zh_jh: ["颈子 / 脖子", "tɕiŋ˨˩˨ tsɿ / poʔ˥˥ tsɿ"],  // en.wiktionary Module:dialect synonyms/zh/脖子 (Nanjing, first form) + MCPDict 南京新派字表.tsv "["Nanjing"] = { "頸子", "脖子" }; MCPDict 南京 上声212: tɕiŋ … 景颈警" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/脖子; IPA: 颈 上声 = row ˨˩˨ (水 suei˨˩˨); suffix 子 toneless tsɿ as the row's 金子/房子/孩子.; Second word 脖子: en.wiktionary Module:dialect_synonyms/zh/脖子 (Nanjing); IPA: MCPDict 南京新派字表 脖 poʔ 入, 子 neutral as in row 颈子 tɕiŋ˨˩˨ tsɿ
     th_isan: ["คอ", "kʰɔː˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "คอ แปลว่า ส่วนแห่งร่างกายที่ต่อลำตัวเข้ากับศรีษะ เรียก คอ … ภาษาอังกฤษ : neck; Typhoon: คอ kʰ ɔː ˧˥˨" https://esan108.com/dict/view/คอ; IPA: Typhoon dictionary IPA.
     ko_kp: ["모가지", "moɡadʑi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Northern + Southern Pyongan "NorthernPyongan-23_neckn mokaci ; SouthernPyongan-23_neckn mokaci" https://github.com/lexibank/robbeetsaltaic; IPA: Yale mokaci = 모가지; Hangul reading in the row's style (intervocalic voicing as 잠자리 tɕamdʑaɾi, 고양이 kojaŋi). The source gives 모가지, not 목.
     dje: ["jinde", "dʒinde"],  // French Wiktionary 'jinde' (Zarma) "jinde nom 'Cou.'; 'La voix.'" https://fr.wiktionary.org/wiki/jinde; IPA: Row rule: j = dʒ (jirbi /dʒirbi/, danji /dandʒi/)

@@ -1044,6 +1044,8 @@ WORDS.wife = {
     frr_amr: "woman",
   },
   family2: {
+    zh_db: "other",
+    ar_ps: "woman",
     om: "other",
     sd: "woman",
     ne: "own",
@@ -1684,7 +1686,7 @@ WORDS.wife = {
     agx: ["хьир", "xir"],  // The same word means woman.
     aii: ["ܒܟܬܐ", "baxtɑː"],  // Also the word for woman.
     ar_jo: ["مرة", "ˈmara"],  // The same word means woman.
-    ar_ps: ["زوجة", "ˈzoːʒe"],  // Also مرة mara, the word for woman.
+    ar_ps: ["زوجة / مرة", "ˈzoːʒe / ˈmarˤa"],  // Also مرة mara, the word for woman.; Second word مرة: Wiktionary, مرة, South Levantine Arabic section (audio Jerusalem); en 'wife' table, South Levantine line (مرا mara, زوجة zōje)
     azb: ["آرواد", "ɑɾˈvɑd"],  // The same word as 'woman'.
     bdk: ["гьедж", "hedʒ"],
     bqi: ["زینه", "zejne"],  // The same word means woman.
@@ -2025,7 +2027,7 @@ WORDS.wife = {
     zh_lz: ["女人", "ny˦˦˨ ʐən˥˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Lanyin Mandarin, Lanzhou) "["Lanzhou"] = { "女人", "媳婦", "屋裡的", "家裡的" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Both syllables are the row's own readings: 女 ny˦˦˨ (女儿, daughter) and 人 ʐən˥˧ (男人, man)
     zh_jh: ["女人", "ly˨˩˨ ʐəŋ˩˧"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Jianghuai Mandarin, Nanjing, which is the row's point) "["Nanjing"] = { "女的", "女人", "老婆", "媽媽" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: Both syllables are the row's own readings: 女 ly˨˩˨ and 人 ʐəŋ˩˧ (from its daughter and man cells)
     zh_km: ["婆娘", "pʰo˧˩ niᴀ̃"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Southwestern Mandarin, Kunming) "["Kunming"] = { "婆娘", "老婆", "媳婦", "女人", "家首" }" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: The row's own readings: 婆 pʰo˧˩ (偷油婆, cockroach) and unstressed 娘 niᴀ̃ (姑娘, daughter)
-    zh_db: ["老婆", "laʊ̯˨˩˧ pʰwo"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Northeastern Mandarin, Harbin) + 老婆 zh-pron (lǎopo) "["Harbin"] = { "老婆", "媳婦兒", "屋裡的", ... }; 老婆 Mandarin Pinyin lǎopo" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: The row follows Standard Mandarin: 老 like row 好 xaʊ̯˨˩˧; 婆 is neutral and untoned, with the row's -wo (火 xwo, 多 two)
+    zh_db: ["老婆 / 媳妇儿", "laʊ̯˨˩˧ pʰwo / ɕi˨˦ fuɻ"],  // en.wiktionary Module:dialect synonyms/zh/妻子 (Northeastern Mandarin, Harbin) + 老婆 zh-pron (lǎopo) "["Harbin"] = { "老婆", "媳婦兒", "屋裡的", ... }; 老婆 Mandarin Pinyin lǎopo" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/妻子; IPA: The row follows Standard Mandarin: 老 like row 好 xaʊ̯˨˩˧; 婆 is neutral and untoned, with the row's -wo (火 xwo, 多 two); Second word 媳妇儿: en.wiktionary.org/wiki/媳婦兒 ((Mandarin) erhua form of 媳婦 'wife'; Standard IPA /ɕi³⁵ fuɻʷ³/) + Module:dialect synonyms/zh/妻子
     gv: ["ben", "ben"],  // Cregeen, A Dictionary of the Manks Language (1835), s.v. Ben; IPA from English Wiktionary 'ben' (Manx) "Ben, s.f. a woman, a wife. (also: Ben-phoo'st, s.f. a married woman, a wife.)" https://archive.org/download/dictionaryofmank01creg/dictionaryofmank01creg_djvu.txt; IPA: Wiktionary Manx 'ben' IPA /ben/; matches the row's woman=ben /ben/
     ptrk: ["*kiši", "kiʃi"],  // Wiktionary Proto-Turkic reconstruction '*kiši' (via kaikki.org) "kiši — a husband or a wife, partner (addressed so by their other partner)"; IPA: reconstruction notation read the usual way (š = ʃ); one word for either spouse, which the meaning note allows
     pal: ["𐭦𐭭", "zan"],  // MacKenzie, A Concise Pahlavi Dictionary (1971) "zan [NYŠE < A nšh; zn | = M, N ~] (pl. -ān, -īn) woman, wife. … English index: wife narīg, zan" https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription zan; phonetic spelling zn (row avoids heterograms for most words)

@@ -1258,6 +1258,11 @@ WORDS.i = {
     sxn: "aku",
     hac: "h1me",
   },
+  family2: {
+    zh_kf: "plain",
+    zh_jiao: "plain",
+    zh_jn: "plain",
+  },
   routes: {
     egh2: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *éǵh₂ (I, yo, अहम्)","ja":"印欧祖語 *éǵh₂ (I, yo, अहम्)","ko":"인도유럽 조어 *éǵh₂ (I, yo, अहम्)","zh":"原始印欧语 *éǵh₂ (I, yo, अहम्)","yue":"原始印歐語 *éǵh₂ (I, yo, अहम्)","vi":"tiếng Ấn-Âu nguyên thủy *éǵh₂ (I, yo, अहम्)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *éǵh₂ (I, yo, अहम्)","id":"Proto-Indo-Eropa *éǵh₂ (I, yo, अहम्)","hi":"आदि-भारोपीय *éǵh₂ (I, yo, अहम्)","de":"urindogermanisch *éǵh₂ (I, yo, अहम्)","fr":"le proto-indo-européen *éǵh₂ (I, yo, अहम्)","it":"il protoindoeuropeo *éǵh₂ (I, yo, अहम्)","es":"el protoindoeuropeo *éǵh₂ (I, yo, अहम्)","pt":"o proto-indo-europeu *éǵh₂ (I, yo, अहम्)","ru":"праиндоевропейское *éǵh₂ (I, yo, अहम्)","uk":"праіндоєвропейське *éǵh₂ (I, yo, अहम्)","ar":"الهندو-أوروبية الأم *éǵh₂ (I، yo، अहम्)","he":"הפרוטו-הודו-אירופית *éǵh₂ (I, yo, अहम्)","sw":"Kihindi-Kiulaya asilia *éǵh₂ (I, yo, अहम्)"},
     h1me: {"color":"#d97706","emoji":"👤","en":"Proto-Indo-European *h₁me (mé, मैं, من)","ja":"印欧祖語 *h₁me (mé, मैं, من)","ko":"인도유럽 조어 *h₁me (mé, मैं, من)","zh":"原始印欧语 *h₁me (mé, मैं, من)","yue":"原始印歐語 *h₁me (mé, मैं, من)","vi":"tiếng Ấn-Âu nguyên thủy *h₁me (mé, मैं, من)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁me (mé, मैं, من)","id":"Proto-Indo-Eropa *h₁me (mé, मैं, من)","hi":"आदि-भारोपीय *h₁me (mé, मैं, من)","de":"urindogermanisch *h₁me (mé, मैं, من)","fr":"le proto-indo-européen *h₁me (mé, मैं, من)","it":"il protoindoeuropeo *h₁me (mé, मैं, من)","es":"el protoindoeuropeo *h₁me (mé, मैं, من)","pt":"o proto-indo-europeu *h₁me (mé, मैं, من)","ru":"праиндоевропейское *h₁me (mé, मैं, من)","uk":"праіндоєвропейське *h₁me (mé, मैं, من)","ar":"الهندو-أوروبية الأم *h₁me (mé، मैं، من)","he":"הפרוטו-הודו-אירופית *h₁me (mé, मैं, من)","sw":"Kihindi-Kiulaya asilia *h₁me (mé, मैं, من)"},
@@ -1741,7 +1746,7 @@ WORDS.i = {
       yue_zs: ["我", "ŋɔ˨˩˧"],
       zh_cd: ["我", "ŋo˥˧"],
       zh_hf: ["我", "u˨˦"],
-      zh_kf: ["我", "uo˦˦"],
+      zh_kf: ["我 / 俺", "uo˦˦ / an˦˦"],  // Second word 俺: en.wiktionary Module:dialect synonyms/zh/我 (Kaifeng row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/我; IPA MCPDict 開封 俺 an3 (tone 3 = ˦˦ as row 我 uo˦˦), matching the row's own we-cell 咱 / 俺 [an˦˦]
       zh_nj: ["我", "o˨˩˨"],
       bbl: ["სო", "so"],
       bzg: ["ka-ina", "kaina"],
@@ -1795,7 +1800,7 @@ WORDS.i = {
       yue_dg: ["我", "ŋɔ˧˦"],
       yue_nn: ["我", "ŋɔ˨˦"],
       zh_cq: ["我", "ŋo˦˨"],
-      zh_jn: ["我", "vuə˥˥"],
+      zh_jn: ["我 / 俺", "vuə˥˥ / ŋã˥˥"],  // Second word 俺: en.wiktionary 'Dialectal synonyms of 我 (I)' table (Jinan); MCPDict 濟南 table 俺 ŋã3 (上聲 55); the row's own we cell has 俺们 ŋã˥˥ mən
       zh_km: ["我", "o˥˧"],
       zh_xa: ["我", "ŋɤ˥˧"],
       kmu: ["nagaya", "naɡaja"],
@@ -2496,7 +2501,7 @@ WORDS.i = {
     gha: ["nešš", "nɐʃː"],  // Also neššən.
     auj: ["nək", "nək"],
     siz: ["niʃ", "niʃ"],
-    zh_jiao: ["我", "və˥˥"],  // Qingdao also says 俺.
+    zh_jiao: ["我 / 俺", "və˥˥ / ɣã˥˥"],  // Qingdao also says 俺.; Second word 俺: en.wiktionary 'Dialectal synonyms of 我 (I)' table (Jiaoliao Mandarin, Qingdao); MCPDict 青島 table 俺 ɣã3 (55)
     el_koi: ["ἐγώ", "eˈɡo"],
     la_late: ["ego", "ˈɛɡo"],
     egy_dem: ["jnk", "aˈnok"],

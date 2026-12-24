@@ -1237,6 +1237,12 @@ WORDS.drink = {
     sxn: "inum",
     hac: "hwar",
   },
+  family2: {
+    zh_nj: "chi",
+    es_cl: "plain",
+    es_bo: "plain",
+    es_ar: "plain",
+  },
   routes: {
     peh: {"color":"#2563eb","emoji":"🍷","en":"Proto-Indo-European *peh₃- (beber, пить, पीना)","ja":"印欧祖語 *peh₃- (beber, пить, पीना)","ko":"인도유럽 조어 *peh₃- (beber, пить, पीना)","zh":"原始印欧语 *peh₃- (beber, пить, पीना)","yue":"原始印歐語 *peh₃- (beber, пить, पीना)","vi":"tiếng Ấn-Âu nguyên thủy *peh₃- (beber, пить, पीना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *peh₃- (beber, пить, पीना)","id":"Proto-Indo-Eropa *peh₃- (beber, пить, पीना)","hi":"आदि-हिंद-यूरोपीय *peh₃- (beber, пить, पीना)","de":"urindogermanisch *peh₃- (beber, пить, पीना)","fr":"le proto-indo-européen *peh₃- (beber, пить, पीना)","it":"il protoindoeuropeo *peh₃- (beber, пить, पीना)","es":"el protoindoeuropeo *peh₃- (beber, пить, पीना)","pt":"o proto-indo-europeu *peh₃- (beber, пить, पीना)","ru":"праиндоевропейское *peh₃- (beber, пить, पीना)","uk":"праіндоєвропейське *peh₃- (beber, пить, पीना)","ar":"الهندية الأوروبية الأم *peh₃- (beber، пить، पीना)","he":"הפרוטו-הודו-אירופית *peh₃- (beber, пить, पीना)","sw":"Kihindi-Kiulaya asilia *peh₃- (beber, пить, पीना)"},
     egwh: {"color":"#d97706","emoji":"🏺","en":"Proto-Indo-European *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","ja":"印欧祖語 *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","ko":"인도유럽 조어 *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","zh":"原始印欧语 *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","yue":"原始印歐語 *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","vi":"tiếng Ấn-Âu nguyên thủy *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","id":"Proto-Indo-Eropa *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","hi":"आदि-हिंद-यूरोपीय *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","de":"urindogermanisch *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","fr":"le proto-indo-européen *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","it":"il protoindoeuropeo *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","es":"el protoindoeuropeo *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","pt":"o proto-indo-europeu *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","ru":"праиндоевропейское *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","uk":"праіндоєвропейське *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","ar":"الهندية الأوروبية الأم *h₁egʷʰ- (𒂊𒆪𒍣، 𔐇𔐤، 𑀬𑁄𑀓𑁆)","he":"הפרוטו-הודו-אירופית *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)","sw":"Kihindi-Kiulaya asilia *h₁egʷʰ- (𒂊𒆪𒍣, 𔐇𔐤, 𑀬𑁄𑀓𑁆)"},
@@ -1319,7 +1325,7 @@ WORDS.drink = {
       cic: ["ishko", "iʃko"],
       ik: ["imiqtuq", "imiqtuq"],
       na: ["eren", "eren"],
-      es_bo: ["beber", "beˈβeɾ"],
+      es_bo: ["beber / tomar", "beˈβeɾ / toˈmaɾ"],  // Second word tomar: en.Wiktionary beber (Spanish), Usage notes https://en.wiktionary.org/wiki/beber#Spanish ; en.Wiktionary tomar https://en.wiktionary.org/wiki/tomar#Spanish
       es_py: ["beber", "beˈβeɾ"],
       es_pa: ["beber", "beˈβeɾ"],
       en_my: ["drink", "dɹɪŋk"],
@@ -1721,7 +1727,7 @@ WORDS.drink = {
     zh_cd: ["喝", "xo˥˥"],
     zh_hf: ["喝", "xɐʔ˦"],
     zh_kf: ['喝', 'xɤ˨˦'],
-    zh_nj: ['喝', 'xəʔ˥'],
+    zh_nj: ["喝 / 吃", "xəʔ˥ / tʂʰʅʔ˥"],  // Second word 吃: Wiktionary Module:dialect_synonyms/zh/喝 (meaning 'to drink', Nanjing); IPA: MCPDict 南京 喫 tʂʰʅʔ5 = row's eat cell
     bbl: ["მალʻაჼ", "maɬã"],
     bzg: ["micham", "mitʃam"],
     dru: ["waongolo", "waoŋolo"],
@@ -1820,8 +1826,8 @@ WORDS.drink = {
     fr_be: ["boire", "bwaʁ"],
     fr_ch: ["boire", "bwaʁ"],
     es_co: ["beber", "beˈβeɾ"],
-    es_cl: ["beber", "beˈβeɾ"],
-    es_ar: ["beber", "beˈβeɾ"],
+    es_cl: ["beber / tomar", "beˈβeɾ / toˈmaɾ"],  // Second word tomar: en.Wiktionary beber (Spanish), Usage notes https://en.wiktionary.org/wiki/beber#Spanish ; en.Wiktionary tomar https://en.wiktionary.org/wiki/tomar#Spanish
+    es_ar: ["beber / tomar", "beˈβeɾ / toˈmaɾ"],  // Second word tomar: Wiktionary 'beber' (Spanish) usage note and 'tomar' (Spanish) entry, https://en.wiktionary.org/wiki/beber#Spanish, https://en.wiktionary.org/wiki/tomar#Spanish; IPA from the tomar entry's pronunciation template, written in the row's convention (beˈβeɾ). The Diccionario de americanismos (ASALE) also lists tomar for Ar and Ur, but only in the narrower sense 'to drink alcohol'.
     es_cu: ["beber", "beˈβeɾ"],
     es_pe: ["beber", "beˈβeɾ"],
     es_an: ["beber", "beˈβɛh"],

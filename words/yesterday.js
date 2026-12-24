@@ -1185,7 +1185,7 @@ WORDS.yesterday = {
     haw: ["nehinei", "nehinei"],  // tomorrow: ʻapōpō; nehinei goes back to Polynesian *i-nanafi, like Māori inanahi.
     mi: ["inanahi", "inanahi"],  // tomorrow: āpōpō.
     qu: ["qayna", "ˈqajna"],  // tomorrow: paqarin, which also means 'morning'; qayna also means 'previous'.
-    zh_db: ["昨天", "tswo˨˦ tʰjɛn˦"],  // tomorrow: 明天; in Harbin and Shenyang 昨儿个 is a common colloquial alternative.
+    zh_db: ["昨天 / 昨儿个", "tswo˨˦ tʰjɛn˦ / tswɔɻ˨˦ kə"],  // tomorrow: 明天; in Harbin and Shenyang 昨儿个 is a common colloquial alternative.; Second word 昨儿个: en.wiktionary.org/wiki/昨兒個 (Mandarin, colloquial: yesterday; Standard IPA /t͡su̯ɔɻ³⁵ g̊ə³/) + Module:dialect synonyms/zh/昨天
     zh_sc: ["昨天", "tso˨˩ tʰiɛn˥"],  // tomorrow: 明天; Chongqing speakers often add -儿 (昨天儿).
     cdo: ["昨暝", "soʔ˥ maŋ˥˧"],  // tomorrow: 明旦; literally 'last night', the same characters mean 'last night' in Hokkien.
     orh: ["tiinəwə", "tiinəwə"],  // tomorrow: tɪmaana.
@@ -1411,12 +1411,12 @@ WORDS.yesterday = {
     wuu_sz: ["昨日", "zoʔ˧ ȵiəʔ˧"],  // tomorrow: 明朝.
     wuu_wz: ["昨夜", "zo˧˩ ɦi˨˨"],  // tomorrow: 明朝; Wenzhou's word for yesterday is literally 'last night'.
     wuu_hz: ["昨日子", "dzoʔ˨ zəʔ˨ tsɿ˥˧"],  // tomorrow: 明朝; 上夜日子 and 昨天子 are also used.
-    zh_wh: ["昨日", "tso˨˩˧ ɯ˨˩˧"],  // tomorrow: 明天 or 明日; 昨天 is also used.
-    zh_jn: ["昨天", "tsuə˦˨ tʰiɛ̃˨˩˧"],  // tomorrow: 明天; Jinan also says 夜来 for yesterday.
+    zh_wh: ["昨日 / 昨天", "tso˨˩˧ ɯ˨˩˧ / tso˨˩˧ tʰiɛn˥˥"],  // tomorrow: 明天 or 明日; 昨天 is also used.; Second word 昨天: en.wiktionary Module:dialect synonyms/zh/昨天 (Southwestern Mandarin, Wuhan row); readings from MCPDict 武漢 table (osfans/MCPDict tools/tables/output/武漢.tsv: 昨 tso2, 天 tʰiɛn1; tone values [1]55 [2]213)
+    zh_jn: ["昨天 / 夜来", "tsuə˦˨ tʰiɛ̃˨˩˧ / iə˨˩ lɛ˦˨"],  // tomorrow: 明天; Jinan also says 夜来 for yesterday.; Second word 夜来: en.wiktionary 'Dialectal synonyms of 昨天 (yesterday)' table (Jinan); MCPDict 濟南 table 夜 iə5 (21), 來 lɛ2 (42)
     zh_km: ["昨日", "tso˧˩ ʐʅ˧˩"],  // tomorrow: 明天; 昨天 is also used.
     zh_xa: ["昨天", "tsuo˨˦ tʰiã˨˩"],  // tomorrow: 明天; colloquial Xi'an also says 夜儿个.
     zh_cd: ["昨天", "tso˨˩ tʰiɛn˥˥"],  // tomorrow: 明天.
-    zh_hf: ["昨天", "tsʰu˦˥ tʰĩ˨˩˨"],  // tomorrow: 明天; 昨个 is also used.
+    zh_hf: ["昨天 / 昨个", "tsʰu˦˥ tʰĩ˨˩˨ / tsʰu˦˥ kə"],  // tomorrow: 明天; 昨个 is also used.; Second word 昨个: en.wiktionary Module:dialect_synonyms/zh/昨天 (Hefei) + zh.wikipedia 合肥话 辭彙 (合肥市志: 昨个 /tsʰʊ55 kə·/ = 昨天); IPA: MCPDict 合肥 昨 tsʰu ②, 个 neutral kə
     zh_nj: ["昨天", "tsʰo˨˦ tʰẽ˧˩"],  // tomorrow: 明天; 昨儿个 is common in speech.
     yue_dg: ["昨日", "tʃɔ˦˦˧ jak˧"],  // tomorrow: 听日.
     yue_nn: ["琴日", "kʰɐm˨˩ jɐt˨"],  // tomorrow: 听日.
@@ -1923,7 +1923,7 @@ WORDS.yesterday = {
     ko_bus: ["어제", "ʌdʑe"],  // tomorrow: 내일; 어제 is the national word.
     ko_yb: ["어제", "ʌdʑe"],  // tomorrow: 내일; 어제 is the national word.
     ko_hg: ["어제", "ʌdʑe"],  // tomorrow: 내일; 어제 is the national word.
-    ko_jl: ["어제", "ədʑe"],  // tomorrow: 내일; 어제 is the national word.
+    ko_jl: ["어제 / 어저께", "ədʑe / ədʑək͈e"],  // tomorrow: 내일; 어제 is the national word.; Second word 어저께: Robbeets et al. 2021, lexibank robbeetsaltaic forms.csv (https://github.com/lexibank/robbeetsaltaic); Wiktionary 어저께 (noun/adverb 'yesterday', ko-IPA [ʌ̹d͡ʑʌ̹k͈e̞]), with ㅓ written ə as in this row
     el_koi: ["ἐχθές", "ekʰˈtʰes"],
     la_late: ["heri", "ˈɛri"],
     egy_dem: ["sf", "saf"],

@@ -1250,6 +1250,14 @@ WORDS.sun = {
     sxn: "qalejaw",
   },
   family2: {
+    zh_tj: "taiyang",
+    zh_nj: "nik",
+    zh_lz: "taiyang",
+    zh_km: "nik",
+    zh_kf: "taiyang",
+    zh_jiao: "nik",
+    zh_jh: "taiyang",
+    zh_hf: "taiyang",
     km: "tngiq",
     ja: "taiyang",
     fa: "aftab",
@@ -1734,9 +1742,9 @@ WORDS.sun = {
     wuu_jx: ["日头", "ȵieʔ˥ de˧˩"],
     yue_zs: ["熱頭", "ŋit˧ tʰɐu˥˩"],
     zh_cd: ['太阳', 'tʰai˨˩˧ iaŋ˨˩'],
-    zh_hf: ["日头", "ʐəʔ˦ tʰɤɯ˦˥"],
-    zh_kf: ["日头", "ʐʅ˨˦ tʰou˥˧"],
-    zh_nj: ["太阳", "tʰɛ˦ iaŋ˨˦"],
+    zh_hf: ["日头 / 太阳", "ʐəʔ˦ tʰɤɯ˦˥ / tʰᴇ˥˩ jiɑ̃˦˥"],  // Second word 太阳: en.wiktionary Module:dialect_synonyms/zh/太陽 (Hefei); IPA: MCPDict 合肥11.18.tsv (太 #ᴇ tʰ ⑤; 陽 #iɑ̃ ②)
+    zh_kf: ["日头 / 太阳", "ʐʅ˨˦ tʰou˥˧ / tʰai˧˩˨ iaŋ˥˧"],  // Second word 太阳: en.wiktionary Module:dialect synonyms/zh/太陽 (Kaifeng row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/太陽; IPA MCPDict 開封 太 tʰai5, 陽 iaŋ2 (tone 5 = ˧˩˨ as row 四 sɿ˧˩˨, tone 2 = ˥˧ as row 来 lai˥˧)
+    zh_nj: ["太阳 / 日头", "tʰɛ˦ iaŋ˨˦ / ɻʅʔ˥ tʰəu˨˦"],  // Second word 日头: Wiktionary Module:dialect_synonyms/zh/太陽 (Nanjing); IPA: MCPDict 南京 日 ɻʅʔ5, 頭 tʰəu2 (row's 日 and 头 cells)
     bbl: ["მათხ", "matx"],
     bzg: ["sisa", "sisa"],
     dru: ['vai', 'vai'],
@@ -1790,7 +1798,7 @@ WORDS.sun = {
     yue_nn: ['日头', 'jɐt˨ tʰɐu˨˩'],
     zh_cq: ['太阳', 'tʰai˨˩˧ iaŋ˨˩'],
     zh_jn: ["太阳", "tʰɛ˨˩ iɑŋ˦˨"],
-    zh_km: ["太阳", "tʰæ˨˩˨ iᴀ̃˧˩"],
+    zh_km: ["太阳 / 热头", "tʰæ˨˩˨ iᴀ̃˧˩ / ʐə˧˩ tʰəu˧˩"],  // Second word 热头: en.wiktionary Module:dialect synonyms/zh/太陽 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/太陽; IPA MCPDict 昆明 熱 ʐə2, 頭 tʰəu2 (tone 2 = ˧˩, as row 热 ʐə˧˩, 骨头 tʰəu˧˩)
     zh_xa: ["日头", "əɻ˨˩ tʰɤu"],
     kmu: ["yage", "jaɡe"],
     emi: ["sinaka", "sinaka"],
@@ -2102,9 +2110,9 @@ WORDS.sun = {
     yue_ts: ["日头", "ŋit˧˨ heu˨˩"],
     czh: ["日头", "ȵie˩˩ tʰiu˦˦"],
     cnp: ["日头", "ȵɐt˨˦ tɐu˨˩"],
-    zh_jh: ["日头", "ʐʅʔ˥˥ tʰəu˩˧"],
-    zh_tj: ["日头", "ʐʅ˥˧ tʰou˦˥"],
-    zh_lz: ["日头", "ʐɨ˩˧ tʰəu˥˧"],
+    zh_jh: ["日头 / 太阳", "ʐʅʔ˥˥ tʰəu˩˧ / tʰɛ˦˦ iaŋ˩˧"],  // Second word 太阳: en.wiktionary Module:dialect_synonyms/zh/太陽 (Nanjing, Yangzhou, Hefei); IPA: MCPDict 南京新派字表 太 tʰɛ 去, 阳 iaŋ 阳平
+    zh_tj: ["日头 / 太阳", "ʐʅ˥˧ tʰou˦˥ / tʰai˥˧ iɑŋ˦˥"],  // Second word 太阳: en.wiktionary Dialectal synonyms of 太陽 (Tianjin); IPA MCPDict 天津话音档 https://en.wiktionary.org/wiki/太陽
+    zh_lz: ["日头 / 太阳", "ʐɨ˩˧ tʰəu˥˧ / tʰɛ˩˧ jaŋ˥˧"],  // Second word 太阳: Wiktionary Module:dialect_synonyms/zh/太陽 (Lanzhou); IPA: MCPDict 蘭州 table (高葆泰《蘭州方言音系》) 太 tʰɛ去, 陽 iɑ̃陽平, written in row's tone letters and the row's own 洋 jaŋ˥˧ spelling
     dng: ["жәту", "ɻə˨˦tʰou˨˦"],
     hsb: ["słónco", "ˈswʊntsɔ"],
     csb: ["słuńce", "ˈswuɲtsɛ"],
@@ -2503,7 +2511,7 @@ WORDS.sun = {
     gha: ["ị̄sị", "ˈese"],  // The disc of the sun; Lanfry says the light of the sun is tụ̄fət, which also means "the sun".
     auj: ["tafùt", "taˈfut"],  // It has lost the final k of the Berber word (Tuareg tə́fukk).
     siz: ["tfúkt", "tfukt"],
-    zh_jiao: ["太阳", "tʰɛ˨˩˧ iaŋ˦˨"],  // Qingdao also says 日头 'sun-head'.
+    zh_jiao: ["太阳 / 日头", "tʰɛ˨˩˧ iaŋ˦˨ / i˦˨ tʰou˦˨"],  // Qingdao also says 日头 'sun-head'.; Second word 日头: en.wiktionary 'Dialectal synonyms of 太陽 (sun)' table (Qingdao); MCPDict 青島 table 日 i2 (42), 頭 tʰou2 (42)
     el_koi: ["ἥλιος", "ˈe̝lios"],
     la_late: ["sol", "sol"],
     egy_dem: ["rꜥ", "reː"],

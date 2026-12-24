@@ -774,6 +774,9 @@ WORDS.orange = {
     crx: "naranj",
     arp: "local",
   },
+  family2: {
+    es_do: "china",
+  },
   routes: {
     naranj: {"color":"#ea580c","emoji":"🐪","en":"overland · Sanskrit नारङ्ग → نارنج","ja":"陸路・サンスクリット नारङ्ग → نارنج","ko":"육로 · 산스크리트 नारङ्ग → نارنج","zh":"陆路 · 梵语 नारङ्ग → نارنج","yue":"陸路 · 梵文 नारङ्ग → نارنج","vi":"đường bộ · tiếng Phạn नारङ्ग → نارنج","th":"ทางบก · สันสกฤต नारङ्ग → نارنج","id":"jalur darat · Sanskerta नारङ्ग → نارنج","hi":"स्थल मार्ग · संस्कृत नारङ्ग → نارنج","de":"Landweg · Sanskrit नारङ्ग → نارنج","fr":"voie terrestre · sanskrit नारङ्ग → نارنج","it":"via terrestre · sanscrito नारङ्ग → نارنج","es":"ruta terrestre · sánscrito नारङ्ग → نارنج","pt":"rota terrestre · sânscrito नारङ्ग → نارنج","ru":"по суше · санскрит नारङ्ग → نارنج","uk":"суходолом · санскрит नारङ्ग → نارنج","ar":"برًّا · سنسكريتية नारङ्ग ← نارنج","he":"ביבשה · סנסקריט नारङ्ग → نارنج","sw":"nchi kavu · Kisanskriti नारङ्ग → نارنج"},
     portakal: {"color":"#b91c1c","emoji":"🚢","en":"by sea · named for Portugal","ja":"海路・ポルトガルの名で","ko":"해로 · 포르투갈의 이름으로","zh":"海路 · 以葡萄牙为名","yue":"海路 · 以葡萄牙為名","vi":"đường biển · gọi theo tên Bồ Đào Nha","th":"ทางเรือ · ตั้งชื่อตามโปรตุเกส","id":"jalur laut · dinamai dari Portugal","hi":"समुद्री मार्ग · पुर्तगाल के नाम पर","de":"Seeweg · nach Portugal benannt","fr":"voie maritime · nommée d'après le Portugal","it":"via marittima · dal nome del Portogallo","es":"ruta marítima · llamada por Portugal","pt":"rota marítima · com o nome de Portugal","ru":"по морю · названо по Португалии","uk":"морем · названо за Португалією","ar":"بحرًا · تسمية على اسم البرتغال","he":"בים · על שם פורטוגל","sw":"baharini · kwa jina la Ureno"},
@@ -1147,7 +1150,7 @@ WORDS.orange = {
     ayl: ["برتقال", "burtuˈɡaːl"],
     swb: ["trundra", "ʈuɳɖa"], // was ["trundra", "tɾundɾa"] (vi dialect rules 2026-10-06)
     es_pr: ["china", "ˈtʃina"],
-    es_do: ["naranja", "naˈɾaŋha"],
+    es_do: ["naranja / china", "naˈɾaŋha / ˈtʃina"],  // Second word china: ASALE Diccionario de americanismos, s.v. china (IV.2), https://www.asale.org/damer/china; en.wiktionary 'china' (Spanish, IPA /ˈt͡ʃina/); dominicancooking.com/why-call-oranges-chinas
     es_gt: ["naranja", "naˈɾaŋha"],
     es_ec: ["naranja", "naˈɾaŋxa"],
     es_uy: ["naranja", "naˈɾaŋxa"],
@@ -1165,7 +1168,7 @@ WORDS.orange = {
     fr_ht: ["orange", "ɔʁɑ̃ʒ"],
     pt_mz: ["laranja", "lɐˈɾɐ̃ʒɐ"],
     pt_cv: ["laranja", "lɐˈɾɐ̃ʒɐ"],
-    nl_be: ["sinaasappel", "ˈsinaːsɑpəl"],
+    nl_be: ["sinaasappel / appelsien", "ˈsinaːsɑpəl / ˌɑpəlˈsin"],  // Second word appelsien: taaladvies.net 'Appelsien / sinaasappel' (2021); en.wiktionary 'appelsien' (Dutch, IPA /ˌɑpəlˈsin/); nl.wiktionary 'appelsien' (IPA /ˌɑpəlˈsin/, label België, Limburg)
     en_us: ["orange", "ˈɔɹɪndʒ"],
     en_ca: ["orange", "ˈɔɹɪndʒ"],
     en_za: ["orange", "ˈɒɹɪndʒ"], // was ["orange", "ˈɔːɹɪndʒ"] (vi dialect rules 2026-10-06)

@@ -1247,7 +1247,7 @@ WORDS.tomorrow = {
     to: ["ʻapongipongi", "ʔapoŋipoŋi"],  // ʻApongipongi is ʻa- + pongipongi 'morning' (IDS; Wiktionary).
     sm: ["taeao", "taeao"],  // Taeao means 'morning' as well as 'tomorrow' (Pollex).
     qu: ["paqarin", "paˈqaɾin"],  // Paqarin means both 'morning' and 'tomorrow' (Wiktionary).
-    zh_db: ["明天", "miŋ˨˦ tʰjɛn˦"],  // 明天 is 明 'next, following' + 天 'day'; Harbin and Shenyang also say 明兒個 (Wiktionary dialect synonyms).
+    zh_db: ["明天 / 明儿个", "miŋ˨˦ tʰjɛn˦ / miɤ̃ɻ˨˦ kə"],  // 明天 is 明 'next, following' + 天 'day'; Harbin and Shenyang also say 明兒個 (Wiktionary dialect synonyms).; Second word 明儿个: en.wiktionary.org/wiki/明兒個 (Mandarin, colloquial: tomorrow; Standard IPA /miɤ̯̃ɻ³⁵ g̊ə³/) + Module:dialect synonyms/zh/明天
     zh_sc: ["明天", "min˨˩ tʰiɛn˥"],  // 明天 is 明 'next, following' + 天 'day'; Chongqing says 明天兒 (Wiktionary dialect synonyms).
     cdo: ["明旦", "miŋ˥˧ taŋ˨˩˧"],  // 明旦 is literally 'next dawn' and in literary Chinese also means 'dawn' or 'tomorrow morning' (Wiktionary).
     bo: ["སང་ཉིན", "saŋ˥ɲĩ˩˨"],  // སང་ཉིན is the ordinary Lhasa word for 'tomorrow' (Wiktionary). Sang 'tomorrow' plus nyin 'day'.
@@ -1713,8 +1713,8 @@ WORDS.tomorrow = {
     tpn: ["oîrã", "ojˈɾã"],  // Oîrã 'tomorrow'; oîrandé is a longer form. No image is recorded for it, so it counts as a word of its own.
     och: ["明", "*mraŋ"],  // Literally 'bright'; Classical Chinese also says 明日 'bright day'.
     zh_nj: ["明天", "miŋ˨˦ tʰẽ˧˩"],  // Literally 'bright day'; Nanjing also says 明兒 and 明個.
-    zh_wh: ["明天", "min˨˩˧ tʰiɛn˥˥"],  // Literally 'bright day'; 明日 is also used.
-    zh_hf: ["明天", "miən˦˥ tʰĩ˨˩˨"],  // Literally 'bright day'; Hefei also says 明個 and 麻天.
+    zh_wh: ["明天 / 明日", "min˨˩˧ tʰiɛn˥˥ / min˨˩˧ ɯ˨˩˧"],  // Literally 'bright day'; 明日 is also used.; Second word 明日: en.wiktionary Module:dialect synonyms/zh/明天 (Wuhan row); MCPDict 武漢 table (明 min2 正, 日 ɯ2; tone [2]=213)
+    zh_hf: ["明天 / 明个", "miən˦˥ tʰĩ˨˩˨ / miən˦˥ kə"],  // Literally 'bright day'; Hefei also says 明個 and 麻天.; Second word 明个: en.wiktionary Module:dialect_synonyms/zh/明天 (Hefei) + zh.wikipedia 合肥话 辭彙 (合肥市志: 明个 /min55 kə·/ = 明天); IPA: MCPDict 合肥 明 miən ②, 个 neutral kə per 市志
     zh_cd: ["明天", "min˨˩ tʰiɛn˥˥"],  // Literally 'bright day'.
     zh_km: ["明天", "mĩ˦˨ tʰiɛ˦˦"],  // Literally 'bright day'; 明兒日 is also used.
     zh_jn: ["明天", "miŋ˦˨ tʰiɛ̃˨˩˧"],  // Literally 'bright day'; Jinan also says 明兒.
@@ -1802,7 +1802,7 @@ WORDS.tomorrow = {
     gha: ["azakka", "azakːa"],  // Not the word for "morning" (əṣṣāla); Lanfry gives no make-up. No image is recorded for it, so it counts as a word of its own.
     auj: ["ṣbə̀ḥ", "sˤbəħ"],  // Borrowed from Arabic ṣabāḥ 'morning' (van Putten).
     siz: ["tafji", "tafji"],  // Not the word for 'morning' (asru); Laoust, after Basset, links it to a Berber root F without giving its meaning.
-    zh_jiao: ["明天", "miəŋ˦˨ tʰiã˨˩˧"],  // Literally 'bright day'; Qingdao also says 明日.
+    zh_jiao: ["明天 / 明日", "miəŋ˦˨ tʰiã˨˩˧ / miəŋ˦˨ i˦˨"],  // Literally 'bright day'; Qingdao also says 明日.; Second word 明日: en.wiktionary 'Dialectal synonyms of 明天 (tomorrow)' table (Qingdao); MCPDict 青島 table 明 miəŋ2, 日 i2 (42)
     bho: ["काल्ह", "kaːlʱ"],  // One word for both yesterday and tomorrow, from Sanskrit kalya 'dawn; at dawn, tomorrow' (Turner).
     skr: ["کلھ", "kəlʰ"],  // The same word means 'yesterday'; Saraiki Bibles use it for both days (Matthew 6:34, Hebrews 13:8), and it comes from Sanskrit kalya 'dawn' (Wiktionary).
     mag: ["कल्हे", "kəlʱe"],  // One word for both yesterday and tomorrow, from Sanskrit kalya 'dawn' (Wiktionary).

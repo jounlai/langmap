@@ -1563,16 +1563,16 @@ WORDS.woman = {
     zh_cq: ["女人", "ly˦˨ zən˨˩"],  // dial-syn 女人 (Chongqing) + MCPDict 重慶.
     zh_db: ["女人", "ny˨˩˧ ʐən˨˦"],  // dial-syn 女人 (Harbin) + MCPDict 哈爾濱.
     zh_han: ["女", "ṇá"],  // Starling Chinese characters (Eastern Han).
-    zh_hf: ["女人", "ȵy˨˦ ʐən˦˥"],  // dial-syn 女人 (Hefei) + MCPDict 合肥.
+    zh_hf: ["女人 / 女的", "ȵy˨˦ ʐən˦˥ / ȵy˨˦ tə"],  // dial-syn 女人 (Hefei) + MCPDict 合肥.; Second word 女的: en.wiktionary Module:dialect_synonyms/zh/女人 (Hefei); IPA: MCPDict 合肥 女 ȵy ③ (主城), 的 as the row's neutral tə (cf. row 男的 næ̃˦˥ tə)
     zh_jh: ["女人", "ly˨˩˨ ʐəŋ˩˧"],  // dial-syn 女人 (Nanjing) + MCPDict 南京.
     zh_jiao: ["女人", "ny˥˥ iə̃˦˨"],  // dial-syn 女人 (Qingdao) + MCPDict 青島.
     zh_jn: ["女人", "ny˥˥ ʐẽ˦˨"],  // dial-syn 女人 (Jinan) + MCPDict 濟南.
     zh_km: ["女人", "ni˥˧ ʐə̃ĩ˧˩"],  // dial-syn 女人 (Kunming) + MCPDict 昆明.
     zh_lz: ["女人", "ny˦˦˨ ʐən˥˧"],  // dial-syn 女人 (Lanzhou) + MCPDict 蘭州.
     zh_nj: ["女人", "ly˨˩˨ ɻəŋ˨˦"],  // dial-syn 女人 (Nanjing) + MCPDict 南京.
-    zh_sc: ["女人", "ny˥˧ ɹən˨˩"],  // dial-syn 女人 (Chengdu) + Wiktionary 女人 (Chengdu).
+    zh_sc: ["女人 / 女的", "ny˥˧ ɹən˨˩ / ny˥˧ ni˥"],  // dial-syn 女人 (Chengdu) + Wiktionary 女人 (Chengdu).; Second word 女的: en.wiktionary 女的 (Chengdu IPA) + Dialectal synonyms of 女人 (Chengdu) https://en.wiktionary.org/wiki/女的
     zh_tang: ["女", "ɳɨə̆"],  // Wiktionary Middle Chinese (Pulleyblank).
-    zh_tw: ["女人", "ny˨˩˦ ʐən˧˥"],  // Wiktionary 女人 + dial-syn + WOLD.
+    zh_tw: ["女人 / 女生", "ny˨˩˦ ʐən˧˥ / ny˨˩˦ ʂɤŋ˥"],  // Wiktionary 女人 + dial-syn + WOLD.; Second word 女生: en.wiktionary 女生 entry; en.wiktionary Module:dialect synonyms/zh/女人 (Taiwan row)
     zh_wenyan_edu: ["女", "nɵy˩˧"],  // Wiktionary Cantonese reading.
     zh_xa: ["女人", "ny˥˧ ɻẽ˨˦"],  // dial-syn 女人 (Xi'an) + MCPDict 西安.
     zne: ["de", "de"],  // en.wiktionary de (Zande); woman translations; ASJP.

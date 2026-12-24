@@ -733,6 +733,7 @@ WORDS.computer = {
     crk: "plain",
   },
   family2: {
+    ar_tn: "ordinateur",
     ro: "english",
     ar: "english",
     sr: "english",
@@ -1180,7 +1181,7 @@ WORDS.computer = {
     pt_mo: ["computador", "kõputɐˈðoɾ"],
 
     ar_ma: ["حاسوب", "ħaːsuːb"],
-    ar_tn: ["حاسوب", "ħaːsuːb"],
+    ar_tn: ["حاسوب / أورديناتور", "ħaːsuːb / ʔurdiːnaːtuːr"],  // Second word أورديناتور: Derja Ninja Tunisian dictionary (derja.ninja/search?search=computer&script=english)
     arq: ["حاسوب", "ħaːsuːb"],
 
     en_scouse: ["computer", "kəmˈpjuːtə"],

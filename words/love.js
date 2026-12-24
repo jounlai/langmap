@@ -1164,6 +1164,7 @@ WORDS.love = {
     mkz: "plain",
   },
   family2: {
+    ar_sd: "plain",
     sd: "mahabba",
     ne: "preman",
     az: "mahabba",
@@ -1533,7 +1534,7 @@ WORDS.love = {
     arq: ["حب", "ħəbb"],
     mey: ["حب", "ħabb"],
     ar_tn: ["حب", "ħubb"],
-    ar_sd: ["حب", "ħubb"],
+    ar_sd: ["حب / ريدة", "ħubb / reːda"],  // Second word ريدة: en.wiktionary.org: 'ريدة' (Sudanese Arabic section, refs: song quotations; inherited from Arabic رَيْدَة) + 'love/translations' table, sense 'strong affection'
     ti: ["ፍቕሪ", "fɨxʼri"],
     mt: ["imħabba", "ɪmˈħabba"],
     ig: ["ịhụnanya", "ɪ́hʊ̄nǎɲá"],

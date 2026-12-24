@@ -1485,7 +1485,7 @@ WORDS.airplane = {
     en_brum: ["aeroplane", "ˈɛːɹəplʌɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_ca: ["airplane", "ˈɛɹˌpleɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air
     en_ck: ["aeroplane", "ˈɛəɹəplæɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
-    en_est: ["aeroplane", "ˈɛəɹəplɛɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
+    en_est: ["aeroplane / plane", "ˈɛəɹəplɛɪn / plɛɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane; Second word plane: Wiktionary 'plane' Etymology 3 (clipping of aeroplane), with UK audio [pʰlɛɪ̯n]; BNC lemma list (Kilgarriff, British National Corpus)
     en_geordie: ["aeroplane", "ˈɛːɹəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_ie: ["aeroplane", "ˈɛɹəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_in: ["aeroplane", "ˈɛrəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
@@ -1500,8 +1500,8 @@ WORDS.airplane = {
     en_sco: ["aeroplane", "ˈɛɹəplen"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_scouse: ["aeroplane", "ˈɛəɹəpleɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_sg: ["aeroplane", "ˈɛəɹəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
-    en_south: ["airplane", "ˈɛɹˌplæɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air
-    en_us: ["airplane", "ˈɛɹˌpleɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air
+    en_south: ["airplane / plane", "ˈɛɹˌplæɪn / plæɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air; Second word plane: Oxford Advanced Learner's Dictionary, entry 'plane' (noun 1), https://www.oxfordlearnersdictionaries.com/definition/english/plane_1 ; Cambridge Dictionary 'plane'; IPA /pleɪn/ en.wiktionary 'plane', with this row's /eɪ/ written [æɪ] as in its own cell 'airplane' ˈɛɹˌplæɪn
+    en_us: ["airplane / plane", "ˈɛɹˌpleɪn / pleɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air; Second word plane: Oxford Advanced Learner's Dictionary, entry 'plane' (noun 1), https://www.oxfordlearnersdictionaries.com/definition/english/plane_1 ; Cambridge Dictionary 'plane' (AIRCRAFT); IPA /pleɪn/ en.wiktionary 'plane'
     en_wc: ["aeroplane", "ˈɛɹəpleɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_wls: ["aeroplane", "ˈɛːɾəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
     en_yk: ["aeroplane", "ˈɛəɹəpleːn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane

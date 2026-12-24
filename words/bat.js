@@ -863,6 +863,9 @@ WORDS.bat = {
     ar_sy: "plain",
     nhx: "mouse",
   },
+  family2: {
+    zh_hf: "mouse",
+  },
   routes: {
     mouse: {"color":"#ea580c","emoji":"🐭","en":"a mouse or rat","ja":"ネズミ","ko":"쥐","zh":"老鼠","yue":"老鼠","vi":"con chuột","th":"หนู","id":"tikus","hi":"चूहा","de":"Maus · Ratte","fr":"souris · rat","it":"topo · ratto","es":"ratón · rata","pt":"rato","ru":"мышь · крыса","uk":"миша · щур","ar":"فأر · جرذ","he":"עכבר · חולדה","sw":"panya"},
     bird: {"color":"#2563eb","emoji":"🐦","en":"a bird · night bird","ja":"鳥・夜の鳥","ko":"새 · 밤새","zh":"鸟 · 夜鸟","yue":"雀鳥 · 夜雀","vi":"chim · chim đêm","th":"นก · นกกลางคืน","id":"burung · burung malam","hi":"पक्षी · रात का पक्षी","de":"Vogel · Nachtvogel","fr":"oiseau · oiseau de nuit","it":"uccello · uccello notturno","es":"ave · ave nocturna","pt":"ave · ave noturna","ru":"птица · ночная птица","uk":"птах · нічний птах","ar":"طائر · طائر الليل","he":"ציפור · ציפור לילה","sw":"ndege · ndege wa usiku"},
@@ -1081,7 +1084,7 @@ WORDS.bat = {
     yue_zs: ["飛鼠", "fi˥˥ sy˨˩˧"],  // Literally 'flying rat': 飛 'fly' plus 鼠 'rat, mouse'.
     hak_tw: ["蝠婆仔", "pʰit˥ pʰo˩˩ e˧˩"],  // Built on 蝠 'bat' with 婆 'old woman' and the diminutive 仔; the same word appears in the Taiwan Hakka Bible. Route by resemblance to the neighbouring forms (Hakka 蝠婆 of Hailu); no etymology of its own.
     hak_hl: ["蝠婆", "pʰit˨ pʰo˥˥"],  // Built on 蝠 'bat' with 婆 'old woman'; Hailu speakers also say 蝙蝠. Route by resemblance to the neighbouring forms (Northern Min 比婆); no etymology of its own.
-    zh_hf: ["蝙蝠", "pĩ˨˩˨ fəʔ˦"],  // An expanded form of Old Chinese 蝠 'bat'; Hefei also says 壁蝠 and 檐老鼠 'eaves mouse'.
+    zh_hf: ["蝙蝠 / 檐老鼠", "pĩ˨˩˨ fəʔ˦ / jĩ˦˥ lɔ˨˦ tʂʰuəʔ˦"],  // An expanded form of Old Chinese 蝠 'bat'; Hefei also says 壁蝠 and 檐老鼠 'eaves mouse'.; Second word 檐老鼠: en.wiktionary Module:dialect_synonyms/zh/蝙蝠 (Hefei) + zh.wikipedia 合肥话 辭彙 (合肥市志: 盐老鼠 /iə̃55 lɔ24 tʂʰuəʔ4/ = 蝙蝠); IPA: MCPDict 合肥 檐 jĩ ②, 老 lɔ ③, 鼠 tʂʰuəʔ ⑦ (俗/促化)
     zh_wh: ["檐老鼠", "iɛn˨˩˧ nau˦˨ ɕy˦˨"],  // Literally 'eaves mouse': 檐 'eaves' plus 老鼠 'mouse'; Wuhan also uses standard 蝙蝠.
     zh_cd: ["檐老鼠儿", "iɛn˨˩ nau˥˧ suɚ˥˧"],  // Literally 'eaves mouse': 檐 'eaves' plus 老鼠 'mouse' with the diminutive 儿.
     zh_cq: ["檐老鼠儿", "iɛn˨˩ lau˦˨ suɚ˦˨"],  // Literally 'eaves mouse': 檐 'eaves' plus 老鼠 'mouse' with the diminutive 儿.

@@ -1118,6 +1118,10 @@ WORDS.honey = {
     dtp_kzj: "plain",
     gwc: "makshika",
   },
+  family2: {
+    zh_sc: "plain",
+    zh_km: "plain",
+  },
   routes: {
     melit: {"color":"#2563eb","emoji":"🍯","en":"Proto-Indo-European *mélit (mel, miel, μέλι)","ja":"印欧祖語 *mélit (mel, miel, μέλι)","ko":"인도유럽 조어 *mélit (mel, miel, μέλι)","zh":"原始印欧语 *mélit (mel, miel, μέλι)","yue":"原始印歐語 *mélit (mel, miel, μέλι)","vi":"tiếng Ấn-Âu nguyên thủy *mélit (mel, miel, μέλι)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mélit (mel, miel, μέλι)","id":"Proto-Indo-Eropa *mélit (mel, miel, μέλι)","hi":"आदि-भारोपीय *mélit (mel, miel, μέλι)","de":"urindogermanisch *mélit (mel, miel, μέλι)","fr":"le proto-indo-européen *mélit (mel, miel, μέλι)","it":"il protoindoeuropeo *mélit (mel, miel, μέλι)","es":"el protoindoeuropeo *mélit (mel, miel, μέλι)","pt":"o proto-indo-europeu *mélit (mel, miel, μέλι)","ru":"праиндоевропейское *mélit (mel, miel, μέλι)","uk":"праіндоєвропейське *mélit (mel, miel, μέλι)","ar":"الهندو-أوروبية الأم *mélit (mel، miel، μέλι)","he":"הפרוטו-הודו-אירופית *mélit (mel, miel, μέλι)","sw":"Kihindi-Kiulaya asilia *mélit (mel, miel, μέλι)"},
     medhu: {"color":"#d97706","emoji":"🍶","en":"Proto-Indo-European *médʰu (мёд, medus, मधु)","ja":"印欧祖語 *médʰu (мёд, medus, मधु)","ko":"인도유럽 조어 *médʰu (мёд, medus, मधु)","zh":"原始印欧语 *médʰu (мёд, medus, मधु)","yue":"原始印歐語 *médʰu (мёд, medus, मधु)","vi":"tiếng Ấn-Âu nguyên thủy *médʰu (мёд, medus, मधु)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *médʰu (мёд, medus, मधु)","id":"Proto-Indo-Eropa *médʰu (мёд, medus, मधु)","hi":"आदि-भारोपीय *médʰu (мёд, medus, मधु)","de":"urindogermanisch *médʰu (мёд, medus, मधु)","fr":"le proto-indo-européen *médʰu (мёд, medus, मधु)","it":"il protoindoeuropeo *médʰu (мёд, medus, मधु)","es":"el protoindoeuropeo *médʰu (мёд, medus, मधु)","pt":"o proto-indo-europeu *médʰu (мёд, medus, मधु)","ru":"праиндоевропейское *médʰu (мёд, medus, मधु)","uk":"праіндоєвропейське *médʰu (мёд, medus, मधु)","ar":"الهندو-أوروبية الأم *médʰu (мёд، medus، मधु)","he":"הפרוטו-הודו-אירופית *médʰu (мёд, medus, मधु)","sw":"Kihindi-Kiulaya asilia *médʰu (мёд, medus, मधु)"},
@@ -1616,9 +1620,9 @@ WORDS.honey = {
     zh_jh: ["蜂蜜", "fəŋ˧˩ miʔ˥˥"],
     zh_cq: ["蜂糖", "foŋ˥ tʰaŋ˨˩"],  // Literally "bee sugar" or "honey sugar", the town's word (Wiktionary dialect table).
     zh_cd: ["蜂蜜", "foŋ˥˥ mi˨˩"],
-    zh_sc: ["蜂蜜", "foŋ˥ mi˨˩"],
+    zh_sc: ["蜂蜜 / 蜂糖", "foŋ˥ mi˨˩ / foŋ˥ tʰaŋ˨˩"],  // Second word 蜂糖: en.wiktionary 蜂糖 (Chengdu IPA) + Dialectal synonyms of 蜂蜜 (Chengdu, Chongqing) https://en.wiktionary.org/wiki/蜂糖
     zh_wh: ["蜂蜜", "foŋ˥˥ mi˨˩˧"],
-    zh_km: ["蜂蜜", "foŋ˦˦ mi˧˩"],
+    zh_km: ["蜂蜜 / 蜂糖", "foŋ˦˦ mi˧˩ / foŋ˦˦ tʰᴀ̃˧˩"],  // Second word 蜂糖: en.wiktionary Module:dialect synonyms/zh/蜂蜜 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/蜂蜜; IPA MCPDict 昆明 蜂 foŋ1, 糖 tʰᴀ̃2 (row 蜂蜜 foŋ˦˦, 糖 tʰᴀ̃˧˩)
     zh_kf: ["蜂蜜", "fəŋ˨˦ mi˨˦"],
     zh_zz: ["蜂蜜", "fəŋ˨˦ mi˨˦"],
     zh_xa: ["蜂蜜", "fəŋ˨˩ mi"],

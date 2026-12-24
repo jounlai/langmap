@@ -1254,6 +1254,9 @@ WORDS.mother = {
     mqy: "plain",
     sxn: "ina",
   },
+  family2: {
+    zh_zz: "niang",
+  },
   routes: {
     meter: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *méh₂tēr (mother, madre, माता)","ja":"印欧祖語 *méh₂tēr (mother, madre, माता)","ko":"인도유럽 조어 *méh₂tēr (mother, madre, माता)","zh":"原始印欧语 *méh₂tēr (mother, madre, माता)","yue":"原始印歐語 *méh₂tēr (mother, madre, माता)","vi":"tiếng Ấn-Âu nguyên thủy *méh₂tēr (mother, madre, माता)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *méh₂tēr (mother, madre, माता)","id":"Proto-Indo-Eropa *méh₂tēr (mother, madre, माता)","hi":"आदि-हिंद-यूरोपीय *méh₂tēr (mother, madre, माता)","de":"urindogermanisch *méh₂tēr (mother, madre, माता)","fr":"le proto-indo-européen *méh₂tēr (mother, madre, माता)","it":"il protoindoeuropeo *méh₂tēr (mother, madre, माता)","es":"el protoindoeuropeo *méh₂tēr (mother, madre, माता)","pt":"o proto-indo-europeu *méh₂tēr (mother, madre, माता)","ru":"праиндоевропейское *méh₂tēr (mother, madre, माता)","uk":"праіндоєвропейське *méh₂tēr (mother, madre, माता)","ar":"الهندية الأوروبية الأم *méh₂tēr (mother، madre، माता)","he":"הפרוטו-הודו-אירופית *méh₂tēr (mother, madre, माता)","sw":"Kihindi-Kiulaya asilia *méh₂tēr (mother, madre, माता)"},
     mamma: {"color":"#d97706","emoji":"🏛️","en":"Latin mamma (mamă, mamma, manman)","ja":"ラテン語 mamma (mamă, mamma, manman)","ko":"라틴어 mamma (mamă, mamma, manman)","zh":"拉丁语 mamma (mamă, mamma, manman)","yue":"拉丁語 mamma (mamă, mamma, manman)","vi":"tiếng Latinh mamma (mamă, mamma, manman)","th":"ภาษาละติน mamma (mamă, mamma, manman)","id":"bahasa Latin mamma (mamă, mamma, manman)","hi":"लैटिन mamma (mamă, mamma, manman)","de":"lateinisch mamma (mamă, mamma, manman)","fr":"le latin mamma (mamă, mamma, manman)","it":"il latino mamma (mamă, mamma, manman)","es":"el latín mamma (mamă, mamma, manman)","pt":"o latim mamma (mamă, mamma, manman)","ru":"латинское mamma (mamă, mamma, manman)","uk":"латинське mamma (mamă, mamma, manman)","ar":"اللاتينية mamma (mamă، mamma، manman)","he":"הלטינית mamma (mamă, mamma, manman)","sw":"Kilatini mamma (mamă, mamma, manman)"},
@@ -2411,7 +2414,7 @@ WORDS.mother = {
     nan_qz: ["老母", "lau˨˨ bu˥˥˦"],
     nan_hai: ["母", "mai˨˩˧"],
     zh_wh: ["妈妈", "ma˥˥ ma"],
-    zh_zz: ["妈", "ma˨˦"],
+    zh_zz: ["妈 / 娘", "ma˨˦ / niaŋ˦˨"],  // Second word 娘: Wiktionary 媽媽 / 母親 'Dialectal synonyms' table, Zhengzhou row: 媽, 娘; Wiktionary 娘 dialect pronunciation (Zhengzhou /niaŋ⁴²/)
     hak_hl: ["阿姆", "a˧˧ me˥˧"],
     cpx: ["娘妳", "nieu˩˧ le˦˥˧"],
     mfa: ["emak", "əmaʔ"],

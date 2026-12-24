@@ -728,6 +728,7 @@ WORDS.small = {
     xto: "plain",
   },
   family2: {
+    en_sco: "plain",
     az: "plain",
     mr: "chotta",
     pa: "plain",
@@ -866,7 +867,7 @@ WORDS.small = {
     en_ng: ["small", "smɔːl"],  // Wiktionary (+lexibank).
     en_nz: ["small", "smoːl"],  // Wiktionary (+lexibank).
     en_ph: ["small", "smɔl"],  // Wiktionary (+lexibank).
-    en_sco: ["small", "smɔl"],  // Wiktionary (+lexibank).
+    en_sco: ["small / wee", "smɔl / wiː"],  // Wiktionary (+lexibank).; Second word wee: Wiktionary 'wee' (English, Adjective): labelled Scotland|Ireland|North England|NZ, 'Small, little', IPA /wiː/. Wikipedia 'Scottish English', Vocabulary section, citing Aitken 1979 ('Scottish Speech', Languages of Scotland, pp. 106–107).
     en_scouse: ["small", "smɔːl"],  // Wiktionary (+lexibank).
     en_sg: ["small", "smɔːl"],  // Wiktionary (+lexibank).
     en_south: ["small", "smɔːl"],  // Wiktionary (+lexibank).

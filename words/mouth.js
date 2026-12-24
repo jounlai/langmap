@@ -2249,7 +2249,7 @@ WORDS.mouth = {
     sce: ["aman", "ɑˈmɑŋ"],
     zgh: ["ⵉⵎⵉ", "imi"],
     zh_cd: ["嘴巴", "tsuei˥˧ pa˥˥"],
-    zh_km: ["嘴", "tsuəe˥˧"],
+    zh_km: ["嘴 / 嘴巴", "tsuəe˥˧ / tsuəe˥˧ pᴀ˦˦"],  // Second word 嘴巴: en.wiktionary Module:dialect synonyms/zh/嘴 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/嘴; IPA MCPDict 昆明 嘴 tsuəe3, 巴 pᴀ1 (row 嘴 tsuəe˥˧, 尾巴 pᴀ˦˦)
     sma: ["njaelmie", "ˈɲæːlmiɛ"],
     rut: ["гъал", "ʁal"],
     kgg: ["ata", "ata"],

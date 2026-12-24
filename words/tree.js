@@ -2337,7 +2337,7 @@ WORDS.tree = {
     ja_kg: ["木", "ki"],
     ja_sd: ["木", "ki"],
     ko_hg: ["낭기", "naŋɡi"],  // Hamgyong form of 나무 (Ogura 1944 map at Hamhung; Kwak 1998).
-    ko_jl: ["나무", "namu"],
+    ko_jl: ["나무 / 낭구", "namu / naŋɡu"],  // Second word 낭구: Robbeets et al. 2021, lexibank robbeetsaltaic forms.csv (https://github.com/lexibank/robbeetsaltaic); 우리말샘 낭구「001」 (https://opendict.korean.go.kr/search/searchResult?query=낭구); Wiktionary 낭구 (IPA [na̠ŋɡu])
     nan_pn: ["樹", "tsʰiu˨˩"],
     mra: ["lam", "lam"],
     wuu_nb: ["树", "zɿ˩˩˧"],

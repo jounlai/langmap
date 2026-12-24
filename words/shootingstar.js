@@ -403,6 +403,10 @@ WORDS.shootingstar = {
     ie: "moving",
     ar_tn: "falling",
   },
+  family2: {
+    zh_nj: "moving",
+    zh_jiao: "other",
+  },
   routes: {
     falling: {"color":"#2563eb","emoji":"⬇️","en":"a falling star","ja":"落ちる星","ko":"떨어지는 별","zh":"落下的星","yue":"跌落嘅星","vi":"sao rơi","th":"ดาวที่ตก","id":"bintang jatuh","hi":"गिरता तारा","de":"fallender Stern","fr":"étoile qui tombe","it":"stella che cade","es":"estrella que cae","pt":"estrela que cai","ru":"падающая звезда","uk":"зірка, що падає","ar":"نجم يسقط","he":"כוכב שנופל","sw":"nyota inayoanguka"},
     moving: {"color":"#ea580c","emoji":"💫","en":"a flowing or fleeting star","ja":"流れる星","ko":"흐르는 별","zh":"流走的星","yue":"流走嘅星","vi":"sao trôi đi","th":"ดาวที่ไหลไป","id":"bintang yang mengalir","hi":"बहता तारा","de":"fließender Stern","fr":"étoile qui file","it":"stella che scorre","es":"estrella que huye","pt":"estrela que foge","ru":"текущая звезда","uk":"зірка, що пливе","ar":"نجم ينساب","he":"כוכב שזורם","sw":"nyota inayotiririka"},
@@ -477,7 +481,7 @@ WORDS.shootingstar = {
     zh_xa: ["流星", "liɤu˨˦ ɕiŋ˨˩"],  // 流 'flow' + 星 'star': the flowing star. Xi'an also says 贼星 'thief star'.
     zh_cd: ["流星", "niəu˨˩ ɕin˥˥"],  // 流 'flow' + 星 'star': the flowing star. Chengdu also says 星宿儿屙屎 'the stars are pooping'.
     zh_sc: ["流星", "niəu˨˩ ɕin˥"],  // 流 'flow' + 星 'star': the flowing star. Sichuanese also says 星宿儿屙屎 or 星星儿屙屎 'the stars are pooping'.
-    zh_nj: ["跐星", "tʂʰʅ˧˩ ɕiŋ˧˩"],  // Nanjing's own word, also written 嗤星; Nanjing also says 流星.
+    zh_nj: ["跐星 / 流星", "tʂʰʅ˧˩ ɕiŋ˧˩ / liəu˨˦ ɕiŋ˧˩"],  // Nanjing's own word, also written 嗤星; Nanjing also says 流星.; Second word 流星: Wiktionary Module:dialect_synonyms/zh/流星 (Nanjing); IPA: MCPDict 南京 流 liəu2; 星 as the row's star cell ɕiŋ˧˩
     wuu_nb: ["流星", "liʏ˧˩˧ ɕiŋ˥˨"],  // 流 'flow' + 星 'star': the flowing star. Ningbo also says 离星.
     wuu_sz: ["流星", "løʏ˨˨˧ sin˦˦"],  // 流 'flow' + 星 'star': the flowing star. Suzhou also says 移星 'moving star'.
     wuu_wz: ["星过渡", "seŋ˧˧ ku˥˨ døy˨˨"],  // Literally 'the star crosses over': 星 'star' + 过渡 'cross (a river) by ferry'; Wenzhou also says 流星.
@@ -552,7 +556,7 @@ WORDS.shootingstar = {
     vi_s: ["sao băng", "ʂaːw˧ ɓaŋ˧"],  // Sao 'star' + băng 'to collapse' (Sino-Vietnamese 崩): a falling star.
     prs: ["شهاب", "ʃaˈhɑːb"],  // A loan of Arabic شهاب 'blazing firebrand'.
     ko_kp: ["별찌", "pjʌlt͈ɕi"],  // Literally 'star dung': 별 'star' + 찌 'droppings', the North Korean word for 별똥별.
-    zh_jiao: ["流星", "liou˦˨ siəŋ˨˩˧"],  // Literally 'flowing star'; Qingdao also says 贼星 'thief star'.
+    zh_jiao: ["流星 / 贼星", "liou˦˨ siəŋ˨˩˧ / tse˦˨ siəŋ˨˩˧"],  // Literally 'flowing star'; Qingdao also says 贼星 'thief star'.; Second word 贼星: en.wiktionary 'Dialectal synonyms of 流星 (meteor; shooting star)' table (Qingdao); en.wiktionary 賊 zh-pron (Qingdao /t͡se⁴²/); MCPDict 青島 賊 tse2, 星 siəŋ1
     bn: ["উল্কা", "ulka"],  // A word of its own, from Sanskrit ulkā; Samsad glosses it 'a shooting star, a meteor', and the event is called উল্কাপাত or তারা-খসা 'star-falling'.
     as: ["পপীয়া তৰা", "pɔpia tɔɹa"],  // Literally 'sinful star', from পপীয়া 'sinful' (Sanskrit pāpa); উল্কা is the learned word.
     te: ["ఉల్క", "ulka"],  // A word of its own, from Sanskrit ulkā, which also means 'torch'; Telugu Wikipedia adds the descriptive రాలుతున్న తారలు 'falling stars'.

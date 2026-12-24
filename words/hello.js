@@ -1070,6 +1070,10 @@ WORDS.hello = {
     akl: "kumusta",
     shu: "salam",
   },
+  family2: {
+    en_au: "hello",
+    de_at: "god",
+  },
   routes: {
     salam: {"color":"#2563eb","emoji":"🕊️","en":"Semitic root š-l-m 'peace, wholeness' (سلام, שלום, ሰላም)","ja":"セム語根 š-l-m「平安・無事」 (سلام, שלום, ሰላም)","ko":"셈어 어근 š-l-m ‘평안’ (سلام, שלום, ሰላም)","zh":"闪米特词根 š-l-m“平安” (سلام, שלום, ሰላም)","yue":"閃米特詞根 š-l-m「平安」 (سلام, שלום, ሰላም)","vi":"gốc Semit š-l-m 'bình an' (سلام, שלום, ሰላም)","th":"รากศัพท์เซมิติก š-l-m 'สันติ ความสมบูรณ์' (سلام, שלום, ሰላም)","id":"akar Semit š-l-m 'damai, selamat' (سلام, שלום, ሰላም)","hi":"सामी धातु š-l-m 'शांति, कुशल' (سلام, שלום, ሰላም)","de":"semitische Wurzel š-l-m „Frieden, Heil“ (سلام, שלום, ሰላም)","fr":"la racine sémitique š-l-m « paix, intégrité » (سلام, שלום, ሰላም)","it":"la radice semitica š-l-m 'pace, integrità' (سلام, שלום, ሰላም)","es":"la raíz semítica š-l-m 'paz, integridad' (سلام, שלום, ሰላም)","pt":"a raiz semítica š-l-m 'paz, integridade' (سلام, שלום, ሰላም)","ru":"семитский корень š-l-m «мир, целость» (سلام, שלום, ሰላም)","uk":"семітський корінь š-l-m «мир, цілість» (سلام, שלום, ሰላም)","ar":"الجذر السامي š-l-m «السلام» (سلام، שלום، ሰላም)","he":"השורש השמי ש-ל-ם 'שלום, שלמות' (سلام, שלום, ሰላም)","sw":"mzizi wa Kisemiti š-l-m 'amani, uzima' (سلام, שלום, ሰላም)"},
     hello: {"color":"#d97706","emoji":"📞","en":"English hello / hallo (hello, allô, halo)","ja":"英語 hello / hallo (hello, allô, halo)","ko":"영어 hello / hallo (hello, allô, halo)","zh":"英语 hello / hallo (hello, allô, halo)","yue":"英語 hello / hallo (hello, allô, halo)","vi":"tiếng Anh hello / hallo (hello, allô, halo)","th":"ภาษาอังกฤษ hello / hallo (hello, allô, halo)","id":"bahasa Inggris hello / hallo (hello, allô, halo)","hi":"अंग्रेज़ी hello / hallo (hello, allô, halo)","de":"englisch hello / hallo (hello, allô, halo)","fr":"l’anglais hello / hallo (hello, allô, halo)","it":"l'inglese hello / hallo (hello, allô, halo)","es":"el inglés hello / hallo (hello, allô, halo)","pt":"o inglês hello / hallo (hello, allô, halo)","ru":"английское hello / hallo (hello, allô, halo)","uk":"англійське hello / hallo (hello, allô, halo)","ar":"الإنجليزية hello / hallo (hello، allô، halo)","he":"אנגלית hello / hallo (hello, allô, halo)","sw":"Kiingereza hello / hallo (hello, allô, halo)"},
@@ -1471,10 +1475,10 @@ WORDS.hello = {
     yao: ["salama", "salama"],
     en_aave: ["what's up", "wʌts ʌp"],
     en_nz: ["kia ora", "kiːa oːɾa"],
-    en_au: ["g'day", "ɡəˈdæɪ"],
+    en_au: ["g'day / hello", "ɡəˈdæɪ / həˈləʉ"],  // Second word hello: en.wiktionary.org/wiki/g'day (English, Interjection, usage notes); en.wiktionary.org/wiki/hello (pronunciation, a=AU)
     sco: ["hullo", "hʌˈlo"],
     af: ["hallo", "ɦaˈləu"],
-    de_at: ["Servus", "ˈsɛɐ̯vʊs"],
+    de_at: ["Servus / Grüß Gott", "ˈsɛɐ̯vʊs / ɡryːs ɡɔt"],  // Second word Grüß Gott: Atlas zur deutschen Alltagssprache (AdA), map 'Gruß am Nachmittag' (https://www.atlas-alltagssprache.de/runde-2/f01/); en.wiktionary 'grüß Gott' (labels: southern Germany, Austria; 'hello'; IPA /ɡʁyːs ɡɔt/)
     gsw: ["Grüezi", "ˈɡryə̯tsi"],
     swg: ["Grüß Gott", "ɡryːs ɡɔt"],
     bar: ["Servus", "sɛɐvʊs"],

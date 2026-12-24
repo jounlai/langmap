@@ -1159,6 +1159,9 @@ WORDS.cat = {
     sxn: "plain",
     mkz: "plain",
   },
+  family2: {
+    ar_jo: "bissa",
+  },
   routes: {
     cattus: {"color":"#2563eb","emoji":"🐈","en":"Late Latin cattus (gatto, chat, katu)","ja":"後期ラテン語 cattus (gatto, chat, katu)","ko":"후기 라틴어 cattus (gatto, chat, katu)","zh":"晚期拉丁语 cattus (gatto, chat, katu)","yue":"晚期拉丁語 cattus (gatto, chat, katu)","vi":"tiếng Latinh muộn cattus (gatto, chat, katu)","th":"ภาษาละตินยุคหลัง cattus (gatto, chat, katu)","id":"Latin Akhir cattus (gatto, chat, katu)","hi":"उत्तर लैटिन cattus (gatto, chat, katu)","de":"spätlateinisch cattus (gatto, chat, katu)","fr":"le latin tardif cattus (gatto, chat, katu)","it":"il latino tardo cattus (gatto, chat, katu)","es":"el latín tardío cattus (gatto, chat, katu)","pt":"o latim tardio cattus (gatto, chat, katu)","ru":"позднелатинское cattus (gatto, chat, katu)","uk":"пізньолатинське cattus (gatto, chat, katu)","ar":"اللاتينية المتأخرة cattus (gatto، chat، katu)","he":"הלטינית המאוחרת cattus (gatto, chat, katu)","sw":"Kilatini cha baadaye cattus (gatto, chat, katu)"},
     kattuz: {"color":"#d97706","emoji":"🐱","en":"Proto-Germanic *kattuz (cat, Katze, katt)","ja":"ゲルマン祖語 *kattuz (cat, Katze, katt)","ko":"게르만 조어 *kattuz (cat, Katze, katt)","zh":"原始日耳曼语 *kattuz (cat, Katze, katt)","yue":"原始日耳曼語 *kattuz (cat, Katze, katt)","vi":"tiếng German nguyên thủy *kattuz (cat, Katze, katt)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kattuz (cat, Katze, katt)","id":"Proto-Jermanik *kattuz (cat, Katze, katt)","hi":"आदि-जर्मनिक *kattuz (cat, Katze, katt)","de":"urgermanisch *kattuz (cat, Katze, katt)","fr":"le proto-germanique *kattuz (cat, Katze, katt)","it":"il protogermanico *kattuz (cat, Katze, katt)","es":"el protogermánico *kattuz (cat, Katze, katt)","pt":"o protogermânico *kattuz (cat, Katze, katt)","ru":"прагерманское *kattuz (cat, Katze, katt)","uk":"прагерманське *kattuz (cat, Katze, katt)","ar":"الجرمانية الأم *kattuz (cat، Katze، katt)","he":"הפרוטו-גרמאנית *kattuz (cat, Katze, katt)","sw":"Kijerumani asilia *kattuz (cat, Katze, katt)"},
@@ -1206,7 +1209,7 @@ WORDS.cat = {
       es_hn: ["gato", "ˈɡato"],
       es_ni: ["gato", "ˈɡato"],
       es_sv: ["gato", "ˈɡato"],
-      ar_jo: ["قطّة", "ɡitːa"],
+      ar_jo: ["قطّة / بسّة", "ɡitːa / ˈbisse"],  // Second word بسّة: English Wiktionary, بسة, South Levantine Arabic section (ajp). Pronunciation bisse /ˈbɪsːe/.
       ar_ps: ["بسّة", "ˈbissa"],
       fr_lu: ["chat", "ʃa"],
       fr_cm: ["chat", "ʃa"],

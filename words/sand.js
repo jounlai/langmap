@@ -1029,7 +1029,7 @@ WORDS.sand = {
     ko: ["모래", "moɾɛ"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + NorthEuraLex.
     ko_bus: ["모새", "mosɛ"],  // 우리말샘 (opendict.korean.go.kr) + Robbeets et al. triangulation (S. Gyeongsang).
     ko_em: ["모래", "moɾɛ"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history).
-    ko_jeju: ["모살", "mosal"],  // Wiktionary entry (kaikki.org) + 우리말샘 (opendict.korean.go.kr) + Robbeets et al. triangulation (Jeju).
+    ko_jeju: ["모살 / 몰레", "mosal / molle"],  // Wiktionary entry (kaikki.org) + 우리말샘 (opendict.korean.go.kr) + Robbeets et al. triangulation (Jeju).; Second word 몰레: en.wiktionary Module:dialect synonyms/ko/모래 (Jeju points, citing 小倉進平 and 개정증보 제주어사전 2009); Wiktionary Jeju entries 모살 and 몰레; IPA from Wiktionary {{jje-IPA|몰레}}
     ko_jl: ["모래", "moɾɛ"],  // Robbeets et al. triangulation (Jeolla).
     kok: ["रेंव", "ɾɛ̃ʋ"],  // Wiktionary.
     kos: ["puhk", "pʌk"],  // ABVD (lexibank abvd); ABVD Oceanic (lexibank abvdoceanic).
@@ -1372,7 +1372,7 @@ WORDS.sand = {
     ig: ["aja", "ádʒá"],  // English Wiktionary, Igbo 'aja' "IPA /ád͡ʒá/ # earth, sand, mud (vs /àd͡ʒà/ sacrifice)" https://en.wiktionary.org/wiki/aja; IPA: Wiktionary tonal IPA; tie bar dropped to match row (ojii /odʒiː)
     pal: ["𐭫𐭩𐭪", "reːɡ"],  // English Wiktionary, Persian ریگ, etymology "Middle Persian lyk' (/rēg/, “sand”) [Book Pahlavi needed]" https://en.wiktionary.org/wiki/ریگ; IPA: Phonemic /rēg/ stated; spelling lyk' letter-by-letter (l=r, y=ē, k=final g as in row 𐭫𐭩𐭱𐭪 reːʃaɡ)
     egy: ["𓈙𓂝𓈓", "ʃaːiː"],  // English Wiktionary, Egyptian šꜥy (noun 'sand'); refs Wb 4, 419.23–420.9 "šꜥy, masculine noun, 'sand'; modern Egyptological /ʃɑːiː/, 'shay'; alt. form 𓈙𓂝𓈓" https://en.wiktionary.org/wiki/šꜥy; IPA: Egyptological convention as in row: ꜥ→aː (ꜥb aːb, ꜥnḫ aːnx), y→i (ḥtj heti) [verifier: Confirmed: šꜥy m. 'sand'. The rendered page gives modern Egyptological /ʃɑːiː/. 𓈙𓂝𓈓 (S:a:N33A) is listed among its alternative hieroglyphic writings. IPA correc]
-    ko_hg: ["몰개", "molɡɛ"],  // 우리말샘, 지역어(방언) entry 몰개 「002」 "몰개 「002」 「명사」 「방언」 ‘모래’의 방언(강원, 경기, 경상, 충북, 평북, 함경, 황해)." https://opendict.korean.go.kr/search/searchResult?query=몰개; IPA: Regular hangul reading in row style (ㅐ=ɛ as row 재 /tɕɛ/; ㄱ after ㄹ voiced ɡ as row 흘기 /hɯlɡi/)
+    ko_hg: ["몰개 / 모새", "molɡɛ / mosɛ"],  // 우리말샘, 지역어(방언) entry 몰개 「002」 "몰개 「002」 「명사」 「방언」 ‘모래’의 방언(강원, 경기, 경상, 충북, 평북, 함경, 황해)." https://opendict.korean.go.kr/search/searchResult?query=몰개; IPA: Regular hangul reading in row style (ㅐ=ɛ as row 재 /tɕɛ/; ㄱ after ㄹ voiced ɡ as row 흘기 /hɯlɡi/); Second word 모새: en.wiktionary Module:dialect synonyms/ko/모래 (Northeastern: North Hamgyong / Yukjin points, from 小倉進平); Wiktionary Korean entry 모새 ('dialectal: sand'); IPA from Wiktionary {{ko-IPA|모새}}
     ja_kg: ["ずな", "zɯna"],  // JLect, entry ずな【砂】 (Kagoshima) "Region(s): Kyushu (Kagoshima) ずな【砂】 zuna Pronunciation: /zuna/ [zuna] Definition Noun Sand. Cognate with standard Japanese すな【砂】" https://www.jlect.com/entry/6202/zuna/; IPA: Source IPA /zuna/, u written ɯ per row convention (水 /midzɯ̥/)
     ar_tn: ["رمل", "rmal"],  // Derja Ninja Tunisian Arabic dictionary, entry sand "Sand — رْمَلْ rmal. The boy is playing in the sand. الطفل يلعب بالرمل" https://derja.ninja/search?search=sand&script=english; IPA: Fully vocalised source spelling رْمَلْ (sukun on r, fatha on m)
     zh_db: ["沙子", "ʂa˦ tsɨ"],  // lexibank liusinitic Harbin 107_sand "Haerbin,107_sand,ʂa⁴⁴ tsɿ⁰,沙 子" https://github.com/lexibank/liusinitic; IPA: 44→˦; neutral 子 tsɨ as row 狮子

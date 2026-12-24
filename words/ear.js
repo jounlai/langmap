@@ -2106,7 +2106,7 @@ WORDS.ear = {
     czh: ["—", "—"],
     czh_wy: ["耳朵", "ø˧˩ to˨"],
     zh_jh: ["耳朵", "ɚ˨˩˨ to"],
-    zh_tj: ["耳朵", "ər˩˧ tuo˨˩"],
+    zh_tj: ["耳朵 / 耳头", "ər˩˧ tuo˨˩ / ər˩˧ tʰou"],  // Second word 耳头: en.wiktionary 耳頭 + Dialectal synonyms of 耳朵 (Tianjin); IPA MCPDict 天津话音档 https://en.wiktionary.org/wiki/耳頭
     zh_lz: ["耳朵", "ɚ twɔ"],
     zh_cq: ["耳朵", "ɚ˦˨ to"],
     zh_jn: ["耳朵", "ɚ˥˥ tuə"],

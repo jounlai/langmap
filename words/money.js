@@ -1006,6 +1006,12 @@ WORDS.money = {
     crx: "plain",
   },
   family2: {
+    zh_jh: "other",
+    es_uy: "silver",
+    es_cr: "silver",
+    es_cl: "silver",
+    es_bo: "silver",
+    es_ar: "silver",
     km: "coin",
     ms: "coin",
   },
@@ -1271,7 +1277,7 @@ WORDS.money = {
     lbe: ["арцу", "artsu"],
     dar: ["арц", "arts"],
     dsb: ["pjenjeze", "ˈpʲɛnʲɛzɛ"],
-    es_cr: ["dinero", "diˈneɾo"],
+    es_cr: ["dinero / plata", "diˈneɾo / ˈplata"],  // Second word plata: Revista Herencia (Universidad de Costa Rica) Vol. 22(1), 15-42, 2009, '…por UNA PESETA se arrempujaron… Uso y desuso de una moneda en Costa Rica' (abstract), https://revistas.ucr.ac.cr/index.php/herencia/article/download/10325/9714/14685; en.wiktionary 'plata' (Spanish Noun sense 2)
     es_hn: ["dinero", "diˈneɾo"],
     es_ni: ["dinero", "diˈneɾo"],
     es_sv: ["dinero", "diˈneɾo"],
@@ -1279,7 +1285,7 @@ WORDS.money = {
     fr_cm: ["argent", "aʁʒɑ̃"],
     de_lu: ["Geld", "ɡɛlt"],
     en_ng2: ["money", "ˈmʌnɪ"],
-    es_bo: ["dinero", "diˈneɾo"],
+    es_bo: ["dinero / plata", "diˈneɾo / ˈplata"],  // Second word plata: en.Wiktionary plata (Spanish) https://en.wiktionary.org/wiki/plata#Spanish ; Diccionario de americanismos (ASALE) plata https://www.asale.org/damer/plata
     es_py: ["dinero", "diˈneɾo"],
     es_pa: ["dinero", "diˈneɾo"],
     en_my: ["money", "ˈmanɪ"],
@@ -1320,8 +1326,8 @@ WORDS.money = {
     en_sg: ["money", "ˈmanɪ"],
     fr_af: ["argent", "aʁʒɑ̃"],
     es_co: ["dinero", "diˈneɾo"],
-    es_cl: ["dinero", "diˈneɾo"],
-    es_ar: ["dinero", "diˈneɾo"],
+    es_cl: ["dinero / plata", "diˈneɾo / ˈplata"],  // Second word plata: en.Wiktionary plata (Spanish) https://en.wiktionary.org/wiki/plata#Spanish ; Diccionario de americanismos (ASALE) plata https://www.asale.org/damer/plata
+    es_ar: ["dinero / plata", "diˈneɾo / ˈplata"],  // Second word plata: Wiktionary 'plata' (Spanish), noun sense 2, https://en.wiktionary.org/wiki/plata#Spanish; Wiktionary Thesaurus:dinero, https://en.wiktionary.org/wiki/Thesaurus:dinero; IPA from Wiktionary's plata pronunciation template. The Diccionario de americanismos entry for plata (asale.org/damer/plata) has many Argentine and Uruguayan phrases built on plata = money (plata chica, plata dulce, la plata llama la plata).
     es_cu: ["dinero", "diˈneɾo"],
     es_pe: ["dinero", "diˈneɾo"],
     es_an: ["dinero", "diˈneɾo"],
@@ -1332,7 +1338,7 @@ WORDS.money = {
     es_do: ["dinero", "diˈneɾo"],
     es_gt: ["dinero", "diˈneɾo"],
     es_ec: ["dinero", "diˈneɾo"],
-    es_uy: ["dinero", "diˈneɾo"],
+    es_uy: ["dinero / plata", "diˈneɾo / ˈplata"],  // Second word plata: Wiktionary 'plata' (Spanish noun sense 3) and Wiktionary Thesaurus:dinero; Diccionario de americanismos (ASALE), s.v. plata, https://www.asale.org/damer/plata
     es_ve: ["dinero", "diˈneɾo"],
     la: ["pecūnia", "peˈkuːnia"],  // From pecū 'cattle': money as 'having cattle'.
     ota: ["پاره", "paˈɾa"],  // Borrowed from Persian پاره 'piece'; also the name of a coin.
@@ -1474,7 +1480,7 @@ WORDS.money = {
     ar_iq: ["فلوس", "fluːs"],  // Plural of fils, a small coin, from Byzantine Greek follis.
     ar_ma: ["فلوس", "fluːs"],  // Plural of fals, a small coin, from Byzantine Greek follis.
     ar_tn: ["فلوس", "fluːs"],  // Plural of fals, a small coin, from Byzantine Greek follis.
-    ar_jo: ["مصاري", "masˤaːri"],  // Plural of maṣri 'Egyptian': first the Egyptian coins.
+    ar_jo: ["مصاري / فلوس", "masˤaːri / fluːs"],  // Plural of maṣri 'Egyptian': first the Egyptian coins.; Second word فلوس: English Wiktionary, فلوس, South Levantine Arabic section (ajp). Pronunciation flūs /fluːs/.
     ar_ps: ["مصاري", "masˤaːri"],  // Plural of maṣri 'Egyptian': first the Egyptian coins.
     ar_lev: ["مصاري", "masˤaːɾi"],  // Plural of maṣri 'Egyptian': first the Egyptian coins.
     ar_sy: ["مصاري", "masˤaːri"],  // Plural of maṣri 'Egyptian': first the Egyptian coins.
@@ -1852,7 +1858,7 @@ WORDS.money = {
     nan_te: ["镭", "lui˥˥"],  // Originally 'copper cash'.
     wuu_hz: ["钞票", "tsʰɔ˥˧ pʰiɔ˦˦˥"],  // Literally 'banknote'.
     wuu_wz: ["钞票", "tsʰuɔ˧˧ pʰiɛ˥˨"],  // Literally 'banknote'.
-    zh_jh: ["钱", "tɕʰian˩˧"],
+    zh_jh: ["钱 / 钞票", "tɕʰian˩˧ / tsʰaɔ˧˩ pʰiaɔ˦˦"],  // Second word 钞票: en.wiktionary Module:dialect_synonyms/zh/錢 (Nanjing, Yangzhou); IPA: MCPDict 南京新派字表 钞 tsʰaɔ 阴平 (~票), 票 pʰiaɔ 去
     zh_nj: ["钞票", "tʂʰɔ˧˩ pʰiɔ˦"],  // Literally 'banknote'.
     mix: ["xuʼun", "ʃũ̌ʔũ̄"],
     mixtec: ["xuʼun", "ʃuʔũ"],

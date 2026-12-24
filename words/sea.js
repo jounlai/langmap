@@ -1161,6 +1161,8 @@ WORDS.sea = {
     tsi: "plain",
   },
   family2: {
+    en_south: "plain",
+    en_us: "plain",
     gu: "jrayas",
     bn: "sagara",
   },
@@ -1575,7 +1577,7 @@ WORDS.sea = {
     ug: ["دېڭىز", "deˈŋiz"],
     en_in: ["sea", "siː"],
     en_au: ["sea", "siː"],
-    en_south: ["sea", "siː"],
+    en_south: ["sea / ocean", "siː / ˈoʊʃən"],  // Second word ocean: Oxford Advanced Learner's Dictionary 'ocean', usage box 'British/American: sea / ocean' https://www.oxfordlearnersdictionaries.com/definition/english/ocean ; IPA US /ˈoʊ.ʃən/ en.wiktionary 'ocean' (row writes /oʊ/ as oʊ, e.g. bone boʊn)
     en_aave: ["sea", "siː"],
     prs: ["بحر", "bahr"],
     hne: ["समुंदर", "səmundər"],
@@ -2000,7 +2002,7 @@ WORDS.sea = {
     blc: ["sulut", "sulut"],
     ude: ["наму", "namu"],
     pt_gw: ["mar", "mar"],
-    en_us: ["sea", "si"],
+    en_us: ["sea / ocean", "si / ˈoʊʃən"],  // Second word ocean: Oxford Advanced Learner's Dictionary 'ocean', sense 1 and usage box 'British/American: sea / ocean' https://www.oxfordlearnersdictionaries.com/definition/english/ocean ; IPA US /ˈoʊ.ʃən/ en.wiktionary 'ocean'
     en_ke: ["sea", "siː"],
     en_ng2: ["sea", "siː"],
     en_za: ["sea", "siː"],

@@ -787,6 +787,12 @@ WORDS.man = {
     pkar: "plain",
   },
   family2: {
+    ar_sd: "rajul",
+    ar_ps: "rajul",
+    ar_lb: "plain",
+    ar_lev: "plain",
+    ar_iq: "plain",
+    ar_jo: "rajul",
     he: "plain",
   },
   routes: {
@@ -837,12 +843,12 @@ WORDS.man = {
     ar: ["رجل", "radʒul"],  // Wiktionary.
     ar_eg: ["راجل", "raːɡil"],  // Wiktionary.
     ar_gulf: ["ريال", "rəjːɑːl"],  // Wiktionary.
-    ar_iq: ["رجال", "ridʒˈdʒaːl"],  // Wiktionary.
-    ar_lev: ["رجال", "riʒˈʒaːl"],  // Wiktionary.
+    ar_iq: ["رجال / زلمة", "ridʒˈdʒaːl / ˈzilma"],  // Wiktionary.; Second word زلمة: English Wiktionary, زلمة, Iraqi Arabic section (acm). Pronunciation /zil.ma/ [ˈzɪl.mɐ].
+    ar_lev: ["رجال / زلمة", "riʒˈʒaːl / ˈzalame"],  // Wiktionary.; Second word زلمة: English Wiktionary, زلمة, South Levantine Arabic section (https://en.wiktionary.org/wiki/زلمة); English Wiktionary 'man' translations
     ar_ma: ["راجل", "raːʒil"],  // Wiktionary.
     ar_qur: ["رجل", "radʒul"],  // Wiktionary.
     ar_sa: ["رجال", "ridʒˈdʒaːl"],  // Wiktionary.
-    ar_sd: ["زول", "zoːl"],  // Wiktionary.
+    ar_sd: ["زول / راجل", "zoːl / ˈraːɟil"],  // Wiktionary.; Second word راجل: en.wiktionary.org 'man/translations' (sense 'adult male human'); also Wiktionary 'زول' Sudanese Arabic entry (sense split); IPA as in this row's own husband cell راجل ˈraːɟil
     arc: ["גַּבְרָא", "ɡavraː"],  // Wiktionary.
     arn: ["wentru", "wenʈʂu"],  // Wiktionary.
     as: ["মতা মানুহ", "mɔta manuɦ"],  // Wiktionary.
@@ -1378,7 +1384,7 @@ WORDS.man = {
     zh_km: ["男人", "nᴀ̃˧˩ ʐə̃ĩ˧˩"],  // dial-syn 男人 (Kunming) + MCPDict 昆明.
     zh_lz: ["男人", "nɛ̃˥˧ ʐən˥˧"],  // dial-syn 男人 (Lanzhou) + MCPDict 蘭州.
     zh_nj: ["男人", "lã˨˦ ɻəŋ˨˦"],  // dial-syn 男人 (Nanjing) + MCPDict 南京.
-    zh_sc: ["男人", "nan˨˩ ɹən˨˩"],  // dial-syn 男人 (Chengdu) + Wiktionary 男人 (Chengdu).
+    zh_sc: ["男人 / 男的", "nan˨˩ ɹən˨˩ / nan˨˩ ni˥"],  // dial-syn 男人 (Chengdu) + Wiktionary 男人 (Chengdu).; Second word 男的: en.wiktionary 男的 (Chengdu IPA) + Dialectal synonyms of 男人 (Chengdu) https://en.wiktionary.org/wiki/男的
     zh_tang: ["男", "nəm"],  // Wiktionary Middle Chinese (Pulleyblank).
     zh_tj: ["男的", "nan˦˥ ti"],  // dial-syn 男人 (Tianjin) + MCPDict 天津.
     zh_tw: ["男人", "nan˧˥ ʐən˧˥"],  // Wiktionary 男人 + dial-syn + WOLD.
@@ -1428,7 +1434,7 @@ WORDS.man = {
     cjy_lv: ["男人", "næ˦˦ zʌŋ˦˦"],  // en.wiktionary 男人 dial-syn (Lüliang (Lishi) 男人) + MCPDict 离石 "Lüliang (Lishi) | 男人, 男人家, 男的, 男子漢; MCPDict 离石 #æ n ［2］男南; #ʌŋ z ［2］壬任人仁; #调值 ［2］44" https://en.wiktionary.org/wiki/男人; IPA: MCPDict tone ［2］=44
     wuu_hz: ["男人家", "nᴇ̃˨˩˧ zəŋ˨˩˧ tɕiɑ˧˧"],  // en.wiktionary 男人 dial-syn (Hangzhou 男人家, 男人, 男的) + MCPDict 杭州 "Hangzhou | 男人家, 男人, 男的; MCPDict 杭州 #ᴇ̃ n [2] 南男; #iɑ tɕ [1] 家" https://en.wiktionary.org/wiki/男人; IPA: MCPDict segments; row tones [2]=˨˩˧ (人 zəŋ˨˩˧), [1]=˧˧ (金 tɕiŋ˧˧)
     wuu_jh: ["男个", "nɤ˧˩˧ kəʔ˦"],  // en.wiktionary 男人 dial-syn (Jinhua 男個, 男子人, 男人) + MCPDict 金华 + Wiktionary 男 (Jinhua /nɤ³¹³/) "Jinhua | 男個; MCPDict 金华: n ɤ [2] 男; k əʔ [7] 個 (的)" https://en.wiktionary.org/wiki/男人; IPA: Wiktionary Jinhua 男 /nɤ³¹³/; MCPDict 個 kəʔ [7] (row 阿 əʔ˦)
-    ar_ps: ["زلمة", "zalame"],  // en.wiktionary زلمة (South Levantine Arabic = Palestinian/Jordanian) "South Levantine Arabic ... IPA /za.la.me/ Noun زلمة (zalame) man, guy, dude" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary /za.la.me/
+    ar_ps: ["زلمة / رجّال", "zalame / rɪʒˈʒæːl"],  // en.wiktionary زلمة (South Levantine Arabic = Palestinian/Jordanian) "South Levantine Arabic ... IPA /za.la.me/ Noun زلمة (zalame) man, guy, dude" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary /za.la.me/; Second word رجّال: Wiktionary, رجال, South Levantine Arabic section (audio Ramallah); en 'man/translations' South Levantine line
     xag: ["išu", "iʃu"],  // en.wiktionary 𐔼𐕐𐕒𐕡 (Aghwan), citing Gippert et al. 2009, CAP "From Proto-Lezghian *(i)łʷə-. 𐔼𐕐𐕒𐕡 (išu) man, human, person, someone … Udi: ишу. Compound 𐕀𐔼𐔽𐕒𐕡 (xiˁu) 'wife', literally 'female man'" https://en.wiktionary.org/wiki/𐔼𐕐𐕒𐕡; IPA: Same form and IPA as the row's existing person cell (išu /iʃu). The brief says a word meaning both man and person counts for man. Glossed 'man' first, and the compound 'female man' = wife shows its male default.
     kbp: ["abalʋ", "abalʊ"],  // SIL Webonary, Dictionnaire kabiye–français "abalʋ abalaa [ abalʋ́, abaláa ] n.E, pA • homme n.m. ; mâle n.m." https://www.webonary.work/kabiye/?s=m%C3%A2le; IPA: orthography ʋ=/ʊ/
     saq: ["lee", "lɛː"],  // SIL Webonary, Samburu dictionary "lee lɛ̩́ɛ̩ pl. lewa lɛ́wa ... n. m. 1 male human being 2 gentleman" https://www.webonary.work/samburu/?s=lewa; IPA: the dictionary's transcription lɛ̩́ɛ̩: the vowel is ɛ, the doubled vowel is long, and tone/ATR marks are left out
@@ -1453,12 +1459,12 @@ WORDS.man = {
     ko_hg: ["스나", "sɯna"],  // 우리말샘, entry 스나 「002」 "스나 「002」 ‘사내’의 방언(함경)." https://opendict.korean.go.kr/search/searchResult?query=사내; IPA: Regular Hangul reading (ㅡ = ɯ as in ko_hg 흘기 hɯlɡi)
     ko_bus: ["사나", "sana"],  // 우리말샘, entry 사나 "사나 「001」 ‘사나이’의 방언(강원, 경상, 제주)." https://opendict.korean.go.kr/search/searchResult?query=사나이; IPA: Regular Hangul reading
     ko_jl: ["사나그", "sanaɡɯ"],  // 우리말샘, entry 사나그 "사나그 「001」 ‘사나이’의 방언(전남)." https://opendict.korean.go.kr/search/searchResult?query=사나이; IPA: Regular Hangul reading, intervocalic ㄱ voiced as in the row's samples
-    ar_jo: ["زلمة", "ˈzalame"],  // English Wiktionary, زلمة, South Levantine Arabic section "{{ajp-IPA|zalame<p:ˈza.la.me>}} ... # [[man]], [[guy]], [[dude]]; syn رجّال" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary South Levantine IPA ˈza.la.me. The sibling ar_ps row already has زلمة zalame.
+    ar_jo: ["زلمة / رجّال", "ˈzalame / riʒˈʒaːl"],  // English Wiktionary, زلمة, South Levantine Arabic section "{{ajp-IPA|zalame<p:ˈza.la.me>}} ... # [[man]], [[guy]], [[dude]]; syn رجّال" https://en.wiktionary.org/wiki/زلمة; IPA: Wiktionary South Levantine IPA ˈza.la.me. The sibling ar_ps row already has زلمة zalame.; Second word رجّال: English Wiktionary, رجال, South Levantine Arabic section (ajp). Pronunciation rijjāl /rɪʒˈʒæːl/, normalized here to the row's i/aː.
     ja_kanbun: ["男", "otoko"],  // 普及版 字通 (kotobank), 男 "[字訓] おとこ・きみ ... [訓義] 1. おとこ、おとこのこ、むすこ、わかもの。" https://kotobank.jp/word/男; IPA: Standard kun reading おとこ, as the row's kun-read cells (母 haha, 頭 kaɕiɾa)
     acw: ["رجال", "ridʒdʒaːl"],  // English Wiktionary, Hijazi Arabic entry رجال (kaikki Hijazi Arabic dump) "رِجَّال (rijjāl) m (plural رِجَال (rijāl)) /rid͡ʒ.d͡ʒaːl/ — man" https://en.wiktionary.org/wiki/%D8%B1%D8%AC%D8%A7%D9%84; IPA: Wiktionary IPA without tie bars/syllable dots, as row's يجي /jidʒi/
     syl: ["বেটা", "beʈa"],  // English Wiktionary, Sylheti entry ꠛꠦꠐꠣ (kaikki Sylheti dump), rewritten in Bengali script "ꠛꠦꠐꠣ (beṭa) /beʈa/ — man. Inherited from Prakrit 𑀩𑀺𑀝𑁆𑀝" https://en.wiktionary.org/wiki/%EA%A0%9B%EA%A0%A6%EA%A0%90%EA%A0%A3; IPA: Wiktionary IPA /beʈa/
     luo: ["dichuo", "ditʃuo"],  // Odaga, English-Dholuo Dictionary (Lake Publishers, Kisumu 1997) "man, men (n) dhano; dichuo, chuo." https://archive.org/details/eng-dho; IPA: Regular Dholuo spelling as in the row (ch = tʃ, as in chiemo /tʃiemo/). dhano means 'person', so dichuo is the adult-male word.
-    zh_hf: ["男的", "næ̃˦˥ tə"],  // lexibank beidasinitic, Hefei 401_man "Hefei man næ̃⁵⁵tə⁰ 男 的" https://github.com/lexibank/beidasinitic; IPA: The row writes beida 55 as ˦˥ (猴 xɤɯ˦˥) and leaves the neutral-tone syllable unmarked (猴子 xɤɯ˦˥ tə).
+    zh_hf: ["男的 / 男人", "næ̃˦˥ tə / næ̃˦˥ ʐən˦˥"],  // lexibank beidasinitic, Hefei 401_man "Hefei man næ̃⁵⁵tə⁰ 男 的" https://github.com/lexibank/beidasinitic; IPA: The row writes beida 55 as ˦˥ (猴 xɤɯ˦˥) and leaves the neutral-tone syllable unmarked (猴子 xɤɯ˦˥ tə).; Second word 男人: en.wiktionary Module:dialect_synonyms/zh/男人 (Hefei) + zh.wikipedia 合肥话 轻声 section
     bew: ["laki", "ˈlaki"],  // ABVD, Betawi Malay (Tengahan dialect) "Betawi Malay (Tengahan) man: laki" https://abvd.eva.mpg.de/; IPA: ABVD form. Penultimate stress as in the row (makan /ˈmakan/).
     bjn: ["lalakian", "lalakian"],  // ABVD, Banjarese Malay "Banjarese Malay man: lalakian" https://abvd.eva.mpg.de/; IPA: ABVD form, read as spelled (row style: samuaan /samuaan/).
     kea: ["ómi", "ˈɔmi"],  // en.wiktionary ómi (Kabuverdianu), via kaikki.org Kabuverdianu dump "ómi noun — man (adult male). Derived from Portuguese homem." https://en.wiktionary.org/wiki/ómi; IPA: ALUPEC spelling: ó = stressed ɔ, as in the row (ósu /ˈɔsu)
@@ -1483,7 +1489,7 @@ WORDS.man = {
     p_hmx: ["*ɟi̯aŋᴴ", "ɟi̯aŋ"],  // Ratliff 2010 via ABVD Proto-Hmong-Mien (lexibank abvd 739) "Proto-Hmong-Mien | man/male | *ɟi̯aŋH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: tone H written ᴴ and dropped from IPA as the row (*hməŋᴴ hməŋ)
     ave: ["𐬥𐬀𐬭", "nar"],  // IE-CoR, Avestan: Younger, 'man' "nar | nar | 𐬥𐬀𐬭 | "man" in contrast to "woman" or "child"" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
     sog: ["mrty", "marteː"],  // IE-CoR, Sogdian, 'man' "martē | marteː | mrty" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic
-    ar_lb: ["رجّال", "reʒˈʒeːl"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "rejjēl ġanē aktar menno 'a man richer than him'; hayda el-rejjēl 'this man'" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani rejjēl (Beirut imāla ē); the Beirut row writes the short vowel i (إجر ʔiʒr) and ج as ʒ [verifier: The word is confirmed: Hourani has 'rejjēl ġanē aktar menno a man richer than him' and 'hayda el-rejjel this man'. Hourani's vowel is e, and the Lebanese row ke]
+    ar_lb: ["رجّال / زلمة", "reʒˈʒeːl / ˈzalame"],  // Alexander Hourani, Grammar of the Beirutian Language, 2005 (archive.org) "rejjēl ġanē aktar menno 'a man richer than him'; hayda el-rejjēl 'this man'" https://archive.org/details/grammar-of-the-beirutian-language-alexander-hourani_202303; IPA: Hourani rejjēl (Beirut imāla ē); the Beirut row writes the short vowel i (إجر ʔiʒr) and ج as ʒ [verifier: The word is confirmed: Hourani has 'rejjēl ġanē aktar menno a man richer than him' and 'hayda el-rejjel this man'. Hourani's vowel is e, and the Lebanese row ke]; Second word زلمة: Roman Bushuiev, Lebanese Arabic Manual (PDF, p.10 'General information about Lebanese Arabic'), https://asset.turboweb.co.nz/149/file/6f2x68v5n2276tq2hvag/Lebanese%20Arabic%20Manual%20-%20Roman%20Bushuiev.pdf; IPA from en.wiktionary زلمة
     bem: ["umwaume", "umwaːume"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (M42 Bemba) "m42bemba | man | umwà:ume" https://github.com/lexibank/grollemundbantu; IPA: Source transcription umwà:ume, colon = long vowel
     suk: ["ngoshi", "ŋɡoʃi"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (F21 Sukuma) "f21sukuma | man | ngoʃi (segments ⁿg o ʃ i)" https://github.com/lexibank/grollemundbantu; IPA: Source IPA segments ŋɡ o ʃ i; spelled sh
     nyn: ["omushaija", "omuʃaija"],  // Grollemund et al. 2015 via Lexibank grollemundbantu (JE13 Runyankore); UNESCO Runyankore-Rukiga English Dictionary (2009, Scribd copy) "je13runyankore | man | -ʃaija ; dictionary example: 'Omushaija yaashitama kabogye. The man is seated with his legs tucked in.'" https://github.com/lexibank/grollemundbantu; IPA: Stem -ʃaija from Grollemund IPA; full form with class-1 omu- as in the row's omukazi, omuntu

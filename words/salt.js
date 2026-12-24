@@ -1554,15 +1554,15 @@ WORDS.salt = {
     // --- Sinitic — 鹽 is 陽平 everywhere -------------------------------
     zh_tw: ["鹽", "jɛn˧˥"],
     zh_db: ["盐", "jɛn˨˦"],
-    zh_tj: ["盐", "ian˦˥"],
-    zh_sc: ["盐", "iɛn˨˩"],
+    zh_tj: ["盐 / 咸盐", "ian˦˥ / ɕian˦˥ ian˦˥"],  // Second word 咸盐: en.wiktionary 鹹鹽 + Dialectal synonyms of 鹽 (Tianjin); IPA MCPDict 天津话音档 https://en.wiktionary.org/wiki/鹹鹽
+    zh_sc: ["盐 / 盐巴", "iɛn˨˩ / iɛn˨˩ pa˥"],  // Second word 盐巴: en.wiktionary 鹽巴 + Dialectal synonyms of 鹽 (Chengdu, Chongqing rows) https://en.wiktionary.org/wiki/鹽巴
     zh_cd: ["盐", "iɛn˨˩"],
     zh_cq: ["盐", "iɛn˨˩"],
     zh_wh: ["盐", "iɛn˨˩˧"],
     zh_zz: ["盐", "ian˦˨"],
     zh_kf: ["盐", "ian˥˧"],
-    zh_jn: ["盐", "iɛ̃˦˨"],
-    zh_km: ["盐", "iɛ̃˧˩"],
+    zh_jn: ["盐 / 咸盐", "iɛ̃˦˨ / ɕiɛ̃˦˨ iɛ̃˦˨"],  // Second word 咸盐: en.wiktionary 'Dialectal synonyms of 鹽 (table salt)' table (Jinan); MCPDict 濟南 table 鹹 ɕiɛ̃2, 鹽 iɛ̃2 (陽平 42)
+    zh_km: ["盐 / 盐巴", "iɛ̃˧˩ / iɛ̃˧˩ pᴀ˦˦"],  // Second word 盐巴: en.wiktionary Module:dialect synonyms/zh/鹽 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/鹽; IPA MCPDict 昆明 鹽 iɛ̃2, 巴 pᴀ1 (row 盐 iɛ̃˧˩, 尾巴 pᴀ˦˦)
     zh_xa: ["盐", "iã˨˦"],
     cjy: ["盐", "iɛ˩"],
     cjy_lv: ["咸盐", "xæ˦˦ iɪ˦˦"],  // Lishi Jin 咸盐 'salty salt', the everyday word (Wiktionary dialect table); zh_jiao has 咸盐 too.
@@ -2465,7 +2465,7 @@ WORDS.salt = {
     gha: ["tịsənt", "tesənt"],  // To have eaten "water and salt" together is a pact of friendship (Lanfry).
     auj: ["tisə̀nt", "tiˈsənt"],
     siz: ["tisə́nt", "tiˈsənt"],
-    zh_jiao: ["咸盐", "ɕiã˦˨ iã˦˨"],  // Literally 'salty salt'; plain 盐 is also used.
+    zh_jiao: ["咸盐 / 盐", "ɕiã˦˨ iã˦˨ / iã˦˨"],  // Literally 'salty salt'; plain 盐 is also used.; Second word 盐: en.wiktionary 'Dialectal synonyms of 鹽 (table salt)' table (Qingdao); MCPDict 青島 table 鹽 iã2 (42)
     adt: ["irkili", "iɹkili"],  // Adnyamathanha irkili 'salt'.
     wbt: ["jurlu", "ɟuɭu"],  // Warnman jurlu 'salt'.
     nio: ["сыр", "sɨr"],  // From Proto-Samoyedic *sër; the same word means ice.

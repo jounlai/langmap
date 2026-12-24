@@ -1250,6 +1250,12 @@ WORDS.you = {
     hac: "tuh",
     chy: "plain",
   },
+  family2: {
+    ja_aom: "plain",
+    es_co: "plain",
+    es_cr: "plain",
+    en_em: "juz",
+  },
   routes: {
     tuh: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *túh₂ (tū, ты, त्वम्)","ja":"印欧祖語 *túh₂ (tū, ты, त्वम्)","ko":"인도유럽 조어 *túh₂ (tū, ты, त्वम्)","zh":"原始印欧语 *túh₂ (tū, ты, त्वम्)","yue":"原始印歐語 *túh₂ (tū, ты, त्वम्)","vi":"tiếng Ấn-Âu nguyên thủy *túh₂ (tū, ты, त्वम्)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *túh₂ (tū, ты, त्वम्)","id":"Proto-Indo-Eropa *túh₂ (tū, ты, त्वम्)","hi":"आदि-हिन्द-यूरोपीय *túh₂ (tū, ты, त्वम्)","de":"urindogermanisch *túh₂ (tū, ты, त्वम्)","fr":"le proto-indo-européen *túh₂ (tū, ты, त्वम्)","it":"il protoindoeuropeo *túh₂ (tū, ты, त्वम्)","es":"el protoindoeuropeo *túh₂ (tū, ты, त्वम्)","pt":"o proto-indo-europeu *túh₂ (tū, ты, त्वम्)","ru":"праиндоевропейское *túh₂ (tū, ты, त्वम्)","uk":"праіндоєвропейське *túh₂ (tū, ты, त्वम्)","ar":"الهندية الأوروبية الأم *túh₂ (tū، ты، त्वम्)","he":"הפרוטו-הודו-אירופית *túh₂ (tū, ты, त्वम्)","sw":"Kihindi-Kiulaya asilia *túh₂ (tū, ты, त्वम्)"},
     juz: {"color":"#d97706","emoji":"🛡️","en":"Proto-Germanic plural *jūz (you, jij, ye)","ja":"ゲルマン祖語(複数) *jūz (you, jij, ye)","ko":"게르만 조어(복수) *jūz (you, jij, ye)","zh":"原始日耳曼语(复数) *jūz (you, jij, ye)","yue":"原始日耳曼語(眾數) *jūz (you, jij, ye)","vi":"tiếng German nguyên thủy (số nhiều) *jūz (you, jij, ye)","th":"ภาษาเจอร์แมนิกดั้งเดิม (พหูพจน์) *jūz (you, jij, ye)","id":"Proto-Jermanik (jamak) *jūz (you, jij, ye)","hi":"आदि-जर्मेनिक (बहुवचन) *jūz (you, jij, ye)","de":"urgermanisch (Plural) *jūz (you, jij, ye)","fr":"le proto-germanique (pluriel) *jūz (you, jij, ye)","it":"il protogermanico (plurale) *jūz (you, jij, ye)","es":"el protogermánico (plural) *jūz (you, jij, ye)","pt":"o proto-germânico (plural) *jūz (you, jij, ye)","ru":"прагерманское (мн. ч.) *jūz (you, jij, ye)","uk":"прагерманське (мн.) *jūz (you, jij, ye)","ar":"الجرمانية الأم (جمع) *jūz (you، jij، ye)","he":"הפרוטו-גרמאנית (רבים) *jūz (you, jij, ye)","sw":"Kijerumani asilia (wingi) *jūz (you, jij, ye)"},
@@ -1301,7 +1307,7 @@ WORDS.you = {
       plg: ["ʔam","ʔam"],
       tob: ["ʔam","ʔam"],
       kgp: ["ã","ʔã"],
-      es_cr: ["vos", "bos"],
+      es_cr: ["vos / usted", "bos / usˈteð"],  // Second word usted: en.wiktionary 'usted' (Spanish, Pronoun sense 2); es.wikipedia 'Español costarricense' (Morfología > Usted)
       es_hn: ["vos", "bos"],
       es_ni: ["vos", "bos"],
       es_sv: ["vos", "bos"],
@@ -1411,7 +1417,7 @@ WORDS.you = {
       ca_va: ["tu", "tu"],
       ja: ["あなた", "anata"],
       ja_osa: ["あんた", "anta"],
-      ja_aom: ["な", "na"],
+      ja_aom: ["な / おめ", "na / ome"],  // Second word おめ: Japanese Wikipedia, article 津軽弁, section 体言, citing 平山輝男・佐藤和之ほか編『青森県のことば』(日本のことばシリーズ2, 明治書院 2003) p.37; JLect entry 4670 おめ (second-person pronoun, cognate to おまえ) for the form; the same form おめ / ome is already in the Sendai row (ja_sd) and is routed to plain in words/you.js
       ja_oki: ["やー", "ʔjaː"],
       ja_hak: ["あんた", "anta"],
       ja_kyo: ["あんた", "anta"],
@@ -1834,7 +1840,7 @@ WORDS.you = {
       fr_af: ["tu", "ty"],
       fr_be: ["tu", "ty"],
       fr_ch: ["tu", "ty"],
-      es_co: ["tú", "tu"],
+      es_co: ["tú / usted", "tu / usˈteð"],  // Second word usted: en.wiktionary 'usted' (Spanish, Pronoun sense 2); es.wikipedia 'Español colombiano' (dialect sections)
       es_cl: ["tú", "tu"],
       es_ar: ["vos", "bos"],
       es_cu: ["tú", "tu"],
@@ -1849,7 +1855,7 @@ WORDS.you = {
       el_kath: ["σύ", "si"],
       egy: ["𓈖𓏏𓎡", "netek"],
       enm: ["thou", "θuː"],
-      en_em: ["thou", "ðou"],
+      en_em: ["thou / you", "ðou / juː"],  // Second word you: Shakespeare's complete works (Project Gutenberg #100), used as an Early Modern English corpus; Wiktionary 'you' (IPA /juː/ RP)
       ang: ["þū", "θuː"],
       ofs: ["thū", "θuː"],
       non: ["þú", "θuː"],

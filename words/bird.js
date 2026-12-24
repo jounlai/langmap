@@ -1217,6 +1217,9 @@ WORDS.bird = {
     p_kor: "sae",
   },
   family2: {
+    zh_sc: "que",
+    ar_lev: "tayr",
+    ar_jo: "tayr",
     hi: "cataka",
     xh: "njuni",
   },
@@ -1270,7 +1273,7 @@ WORDS.bird = {
     es_hn: ["pájaro", "ˈpahaɾo"],
     es_ni: ["pájaro", "ˈpahaɾo"],
     es_sv: ["pájaro", "ˈpahaɾo"],
-    ar_jo: ["عصفور", "ʕasˤfuːr"],
+    ar_jo: ["عصفور / طير", "ʕasˤfuːr / tˤiːr"],  // Second word طير: English Wiktionary, عصفور and طير, South Levantine Arabic sections (ajp). Pronunciation ṭīr /tˤiːrˤ/.
     ar_ps: ["عصفور", "ʕasˤˈfuːr"],
     fr_lu: ["oiseau", "wazo"],
     fr_cm: ["oiseau", "wazo"],
@@ -1425,7 +1428,7 @@ WORDS.bird = {
     mi: ["manu", "manu"],
     qu: ["pisqu", "ˈpisqu"],
     zh_db: ["鸟", "niau˨˩˧"],
-    zh_sc: ["鸟", "ȵiau˥˧"],
+    zh_sc: ["鸟 / 雀儿", "ȵiau˥˧ / tɕʰyo˨˩ ɚ˥"],  // Second word 雀儿: en.wiktionary 雀兒 (Chengdu IPA) + Dialectal synonyms of 鳥 (Chengdu, Chongqing) https://en.wiktionary.org/wiki/雀兒
     cdo: ["鸟", "tsɛu˧˧"],
     bo: ["བྱ", "tɕʰa˩˧"],
     bft: ["བྱ", "bja"],
@@ -1487,7 +1490,7 @@ WORDS.bird = {
     mnc: ["ᡤᠠᠰᡥᠠ", "ɡasxa"],
     sjo: ["ᠴᡝᠴᡞᡣᡝ", "ʨitʂkʰɘ"],
     ar_eg: ["عصفور", "ʕasˤfuːr"],
-    ar_lev: ["عصفور", "ʕasˤfuːr"],
+    ar_lev: ["عصفور / طير", "ʕasˤfuːr / tˤiːr"],  // Second word طير: English Wiktionary, طير, South Levantine Arabic section (https://en.wiktionary.org/wiki/طير); English Wiktionary 'bird' translations
     ar_gulf: ["طير", "tˤeːr"],
     ar_iq: ["طير", "tˤeːr"],
     ar_ma: ["طير", "tˤiːr"],

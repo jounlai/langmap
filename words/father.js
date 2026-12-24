@@ -1258,6 +1258,9 @@ WORDS.father = {
     sxn: "amax",
   },
   family2: {
+    zh_nj: "fu",
+    zh_lz: "die",
+    en_app: "plain",
     mi: "papa",
     ms: "bapa",
     id: "bapa",
@@ -1749,7 +1752,7 @@ WORDS.father = {
     zh_cd: ["爸爸", "pa˨˩ pa˥˥"],
     zh_hf: ["爹", "ta˨˩˨"],
     zh_kf: ['爹', 'tiɛ˨˦'],
-    zh_nj: ['爹', 'tie˧˩'],
+    zh_nj: ["爹 / 爸爸", "tie˧˩ / pa˦ pa"],  // Second word 爸爸: Wiktionary Module:dialect_synonyms/zh/爸爸 (Nanjing); IPA: MCPDict 南京 爸 pɒ4 (去聲), written as the row's a; reduplicated syllable neutral
     bbl: ["დად", "dad"],
     bzg: ["mau", "mau"],
     dru: ["tama", "tama"],
@@ -1830,7 +1833,7 @@ WORDS.father = {
     or: ["ବାପା", "baːpaː"],
     bho: ["बाप", "baːp"],
     en_south: ["father", "ˈfɑːðɚ"],
-    en_app: ["father", "ˈfɑːðɚ"],
+    en_app: ["father / pap", "ˈfɑːðɚ / pæp"],  // Second word pap: Dictionary of Smoky Mountain (and Southern Appalachian) English, Montgomery & Hall, glossary entry 'pap' (https://appalachian-english.library.sc.edu/node/593.html); Wiktionary 'pap' Etymology 6 (informal: Pa; father), IPA /pæp/
     en_in: ["father", "ˈfɑːd̪ər"],
     en_ie: ["father", "ˈfɑːðəɹ"],
     en_sco: ["father", "ˈfaðəɹ"],
@@ -2117,7 +2120,7 @@ WORDS.father = {
     cnp: ["阿爸", "a˥˥ pa˥˥"],
     zh_jh: ["爸", "pa˦˦"],
     zh_tj: ["爸", "pɑ˥˧"],
-    zh_lz: ["爸", "pa˥˧"],
+    zh_lz: ["爸 / 爹", "pa˥˧ / tie˧˩"],  // Second word 爹: Wiktionary Module:dialect_synonyms/zh/爸爸 (Lanzhou); IPA: MCPDict 蘭州 爹 tie1 (陰平)
     dng: ["дада", "ta˦ta"],
     hsb: ["nan", "nan"],
     csb: ["tatk", "tatk"],

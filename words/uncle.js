@@ -951,7 +951,7 @@ WORDS.uncle = {
     fr_ci: ["oncle", "ɔ̃kl"],
     fr_ht: ["oncle", "ɔ̃kl"],
     pt_mz: ["tio", "ˈtiu"],
-    nl_be: ["oom", "oːm"],
+    nl_be: ["oom / nonkel", "oːm / ˈnɔŋkəl"],  // Second word nonkel: taaladvies.net 'Nonkel / oom' (2021), which cites Grote Van Dale, Van Dale Hedendaags Nederlands and Prisma; en.wiktionary 'nonkel' (label Belgium); nl.wiktionary 'nonkel' (IPA ˈnɔŋkəl)
     en_za: ["uncle", "ˈʌŋkəl"],
     de_ch: ["Onkel", "ˈɔŋkl̩"],
     pt_ao: ["tio", "ˈtiu"],

@@ -1239,6 +1239,11 @@ WORDS.good = {
     mqy: "plain",
     sxn: "pia",
   },
+  family2: {
+    ar_ps: "kayyis",
+    ar_iq: "plain",
+    ar_jo: "malih",
+  },
   routes: {
     goda: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *gōdaz (good, gut, góður)","ja":"ゲルマン祖語 *gōdaz (good, gut, góður)","ko":"게르만 조어 *gōdaz (good, gut, góður)","zh":"原始日耳曼语 *gōdaz (good, gut, góður)","yue":"原始日耳曼語 *gōdaz (good, gut, góður)","vi":"tiếng German nguyên thủy *gōdaz (good, gut, góður)","th":"ภาษาเจอร์แมนิกดั้งเดิม *gōdaz (good, gut, góður)","id":"Proto-Jermanik *gōdaz (good, gut, góður)","hi":"आदि-जर्मनिक *gōdaz (good, gut, góður)","de":"urgermanisch *gōdaz (good, gut, góður)","fr":"le proto-germanique *gōdaz (good, gut, góður)","it":"il protogermanico *gōdaz (good, gut, góður)","es":"el protogermánico *gōdaz (good, gut, góður)","pt":"o protogermânico *gōdaz (good, gut, góður)","ru":"прагерманское *gōdaz (good, gut, góður)","uk":"прагерманське *gōdaz (good, gut, góður)","ar":"الجرمانية الأم *gōdaz (good، gut، góður)","he":"הפרוטו-גרמאנית *gōdaz (good, gut, góður)","sw":"Kijerumani asilia *gōdaz (good, gut, góður)"},
     dwenos: {"color":"#d97706","emoji":"🏛️","en":"Proto-Italic *dwenos (bonus, bueno, bun)","ja":"イタリック祖語 *dwenos (bonus, bueno, bun)","ko":"이탈리아어파 조어 *dwenos (bonus, bueno, bun)","zh":"原始意大利语族 *dwenos (bonus, bueno, bun)","yue":"原始意大利語族 *dwenos (bonus, bueno, bun)","vi":"tiếng Italic nguyên thủy *dwenos (bonus, bueno, bun)","th":"ภาษาอิตาลิกดั้งเดิม *dwenos (bonus, bueno, bun)","id":"Proto-Italik *dwenos (bonus, bueno, bun)","hi":"आदि-इटैलिक *dwenos (bonus, bueno, bun)","de":"uritalisch *dwenos (bonus, bueno, bun)","fr":"le proto-italique *dwenos (bonus, bueno, bun)","it":"il protoitalico *dwenos (bonus, bueno, bun)","es":"el protoitálico *dwenos (bonus, bueno, bun)","pt":"o protoitálico *dwenos (bonus, bueno, bun)","ru":"праиталийское *dwenos (bonus, bueno, bun)","uk":"праіталійське *dwenos (bonus, bueno, bun)","ar":"الإيطاليقية الأم *dwenos (bonus، bueno، bun)","he":"הפרוטו-איטלית *dwenos (bonus, bueno, bun)","sw":"Kiitaliki asilia *dwenos (bonus, bueno, bun)"},
@@ -1298,8 +1303,8 @@ WORDS.good = {
       es_hn: ["bueno", "ˈbweno"],
       es_ni: ["bueno", "ˈbweno"],
       es_sv: ["bueno", "ˈbweno"],
-      ar_jo: ["كويّس", "kwajˈjis"],
-      ar_ps: ["منيح", "mniːħ"],
+      ar_jo: ["كويّس / منيح", "kwajˈjis / mniːħ"],  // Second word منيح: English Wiktionary, منيح, South Levantine Arabic section (ajp). Pronunciation mnīḥ /mniːħ/.
+      ar_ps: ["منيح / كويس", "mniːħ / kwajˈjɪs"],  // Second word كويس: Wiktionary, كويس, South Levantine Arabic section (audio Jerusalem); en 'good' table, South Levantine line (طيب, كويس, منيح)
       fr_lu: ["bon", "bɔ̃"],
       fr_cm: ["bon", "bɔ̃"],
       de_lu: ["gut", "ɡuːt"],
@@ -1617,7 +1622,7 @@ WORDS.good = {
     ar_eg: ["كويّس", "kwajːes"],
     ar_lev: ["منيح", "mniːħ"],
     ar_gulf: ["زين", "zeːn"],
-    ar_iq: ["زين", "zeːn"],
+    ar_iq: ["زين / خوش", "zeːn / xoːʃ"],  // Second word خوش: English Wiktionary, خوش, Iraqi Arabic section (acm). The source gives /χoːʃ/; written here with the row's x for خ (compare xaʃim).
     ar_ma: ["مزيان", "mzjaːn"],
     arq: ["مليح", "mliħ"],
     mey: ["زين", "zeːn"],

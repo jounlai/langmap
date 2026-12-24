@@ -898,14 +898,14 @@ WORDS.chili = {
     zh_hf: ["辣椒", "lɐʔ˦ tɕiɔ˨˩˨"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Hefei; reading from MCPDict 合肥.
     zh_jiao: ["辣椒", "la˦˨ tsiɔ˨˩˧"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Qingdao; reading from MCPDict 青島.
     zh_jn: ["辣椒", "la˨˩ tɕiɔ˨˩˧"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Jinan; reading from MCPDict 濟南.
-    zh_km: ["辣椒", "lᴀ˧˩ tɕiʌo˦˦"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Kunming; reading from MCPDict 昆明.
-    zh_lz: ["辣椒", "na˩˧ tɕiau˧˩"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Lanzhou; reading from MCPDict 蘭州.
+    zh_km: ["辣椒 / 辣子", "lᴀ˧˩ tɕiʌo˦˦ / lᴀ˧˩ tsɿ"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Kunming; reading from MCPDict 昆明.; Second word 辣子: en.wiktionary Module:dialect synonyms/zh/辣椒 (Kunming row) https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/辣椒; IPA MCPDict 昆明 辣 lᴀ2 (row 辣椒 lᴀ˧˩); suffix 子 neutral as in row 猴子/房子 tsɿ
+    zh_lz: ["辣椒 / 辣子", "na˩˧ tɕiau˧˩ / na˩˧ tsɨ"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Lanzhou; reading from MCPDict 蘭州.; Second word 辣子: Wiktionary Module:dialect_synonyms/zh/辣椒 (Lanzhou); IPA from row's 辣 na˩˧ (MCPDict 蘭州 辣 na去) + row's suffix 子 tsɨ
     zh_nj: ["辣椒", "laʔ˥ tsiɔ˧˩"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Nanjing; reading from Wiktionary (Nanjing).
     zh_sc: ["海椒", "xai˥˧ tɕiau˥"],  // 'Sea pepper': the chili came from overseas (Wiktionary). Word from Wiktionary's dialect table for Chengdu; reading from MCPDict 成都.
     zh_tj: ["辣子", "lɑ˥˧ tsɿ"],  // 辣 'hot, spicy' with the noun suffix 子. Word from Wiktionary's dialect table for Tianjin; reading from MCPDict 天津.
     zh_tw: ["辣椒", "la˥˩ tɕjau˥"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Taiwan; reading in the row's notation, syllables as in the row's and the zh row's own cells.
     zh_wh: ["辣椒", "na˨˩˧ tɕiau˥˥"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Wuhan; reading from MCPDict 武漢.
-    zh_xa: ["辣椒", "la˨˩ tɕiau˨˩"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Xi'an; reading from MCPDict 西安.
+    zh_xa: ["辣椒 / 辣子", "la˨˩ tɕiau˨˩ / la˨˩ tsɿ"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Xi'an; reading from MCPDict 西安.; Second word 辣子: Wiktionary 辣椒 / 番茄 'Dialectal synonyms' table, Xi'an row: 辣椒, 辣子; Wiktionary entry 辣子 (Xi'an Guanzhong Pinyin lǎzi, Sinological IPA /la²¹ t͡sɹ̩/)
     zh_zz: ["辣椒", "la˨˦ tɕiau˨˦"],  // 辣 'hot, spicy' + 椒 'pepper'. Word from Wiktionary's dialect table for Zhengzhou; reading from MCPDict 開封 (no Zhengzhou table; the row matches Kaifeng).
     hr: ["čili", "tʃîli"],  // From English chili, ultimately Nahuatl chīlli; ljuta papričica 'hot little pepper' and feferon are also said.
     sr: ["љута паприка", "ʎûːta pǎprika"],  // Literally 'hot pepper'; паприка comes from папар 'pepper'. Чили is also used, mostly for the spice and in чили папричица.

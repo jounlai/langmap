@@ -1235,6 +1235,10 @@ WORDS.earth = {
     har: "plain",
     dzg: "plain",
   },
+  family2: {
+    en_south: "plain",
+    en_us: "plain",
+  },
   routes: {
     dheghom: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *dʰéǵʰōm (земля, žemė, dhe)","ja":"インド・ヨーロッパ祖語 *dʰéǵʰōm (земля, žemė, dhe)","ko":"인도유럽 조어 *dʰéǵʰōm (земля, žemė, dhe)","zh":"原始印欧语 *dʰéǵʰōm (земля, žemė, dhe)","yue":"原始印歐語 *dʰéǵʰōm (земля, žemė, dhe)","vi":"tiếng Ấn-Âu nguyên thủy *dʰéǵʰōm (земля, žemė, dhe)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰéǵʰōm (земля, žemė, dhe)","id":"Proto-Indo-Eropa *dʰéǵʰōm (земля, žemė, dhe)","hi":"आदि-भारोपीय *dʰéǵʰōm (земля, žemė, dhe)","de":"urindogermanisch *dʰéǵʰōm (земля, žemė, dhe)","fr":"le proto-indo-européen *dʰéǵʰōm (земля, žemė, dhe)","it":"il protoindoeuropeo *dʰéǵʰōm (земля, žemė, dhe)","es":"el protoindoeuropeo *dʰéǵʰōm (земля, žemė, dhe)","pt":"o proto-indo-europeu *dʰéǵʰōm (земля, žemė, dhe)","ru":"праиндоевропейское *dʰéǵʰōm (земля, žemė, dhe)","uk":"праіндоєвропейське *dʰéǵʰōm (земля, žemė, dhe)","ar":"الهندية الأوروبية الأم *dʰéǵʰōm (земля، žemė، dhe)","he":"הפרוטו-הודו-אירופית *dʰéǵʰōm (земля, žemė, dhe)","sw":"Kihindi-Ulaya asilia *dʰéǵʰōm (земля, žemė, dhe)"},
     ertho: {"color":"#d97706","emoji":"🌱","en":"Proto-Germanic *erþō (earth, Erde, jord)","ja":"ゲルマン祖語 *erþō (earth, Erde, jord)","ko":"게르만 조어 *erþō (earth, Erde, jord)","zh":"原始日耳曼语 *erþō (earth, Erde, jord)","yue":"原始日耳曼語 *erþō (earth, Erde, jord)","vi":"tiếng German nguyên thủy *erþō (earth, Erde, jord)","th":"ภาษาเจอร์แมนิกดั้งเดิม *erþō (earth, Erde, jord)","id":"Proto-Jermanik *erþō (earth, Erde, jord)","hi":"आदि-जर्मनिक *erþō (earth, Erde, jord)","de":"urgermanisch *erþō (earth, Erde, jord)","fr":"le proto-germanique *erþō (earth, Erde, jord)","it":"il protogermanico *erþō (earth, Erde, jord)","es":"el protogermánico *erþō (earth, Erde, jord)","pt":"o protogermânico *erþō (earth, Erde, jord)","ru":"прагерманское *erþō (earth, Erde, jord)","uk":"прагерманське *erþō (earth, Erde, jord)","ar":"الجرمانية الأم *erþō (earth، Erde، jord)","he":"הפרוטו-גרמאנית *erþō (earth, Erde, jord)","sw":"Kijerumani asilia *erþō (earth, Erde, jord)"},
@@ -1509,7 +1513,7 @@ WORDS.earth = {
     fy: ["ierde", "ˈiədə"],
     yi: ["ערד", "ɛrd"],
     en: ["earth", "ɜːθ"],
-    en_us: ["earth", "ɝθ"],
+    en_us: ["earth / dirt", "ɝθ / dɝt"],  // Second word dirt: Oxford Advanced Learner's Dictionary 'dirt' sense 2 and synonym box 'soil' https://www.oxfordlearnersdictionaries.com/definition/english/dirt ; en.wiktionary 'dirt' (English noun sense 2); IPA GenAm /dɝt/ en.wiktionary 'dirt'
     sv: ["jord", "juːrd"],
     no: ["jord", "juːr"],
     nn: ["jord", "juːr"],
@@ -1694,7 +1698,7 @@ WORDS.earth = {
     en_aave: ["earth", "ɝθ"],
     en_nz: ["earth", "øːθ"],
     en_au: ["earth", "ɜːθ"],
-    en_south: ["earth", "ɝθ"],
+    en_south: ["earth / dirt", "ɝθ / dɝt"],  // Second word dirt: Oxford Advanced Learner's Dictionary 'dirt' sense 2 https://www.oxfordlearnersdictionaries.com/definition/english/dirt ; en.wiktionary 'dirt'; IPA GenAm /dɝt/ en.wiktionary (row uses ɝ: earth ɝθ, bird bɝd)
     en_app: ["earth", "ɝθ"],
     en_in: ["earth", "ərt̪ʰ"],
     en_ie: ["earth", "ɜːɹθ"],

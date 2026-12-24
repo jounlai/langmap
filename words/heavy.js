@@ -678,6 +678,7 @@ WORDS.heavy = {
     vi_mid: "nang",
   },
   family2: {
+    zh_jn: "plain",
     zh_xa: "zhong",
     fr_class: "lurdus",
   },
@@ -1173,7 +1174,7 @@ WORDS.heavy = {
     zh: ["重", "ʈʂʊŋ˥˩"],  // NorthEuraLex 重; WOLD zhong4 'heavy'; lexibank liusinitic Beijing 重 tʂuŋ51; sagartst Beijing 重 (first); en.wiktionary Module:dialect synonyms/zh/重 (Beijing 沉, 重); en.wiktionary 重 zh-pron (Standard /ʈ͡ʂ
     zh_cd: ["重", "tsoŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/重 (Chengdu 重); lexibank beidasinitic & lexibank liusinitic Chengdu 重 tsoŋ; en.wiktionary 重 zh-pron (Chengdu /t͡soŋ²¹³/)
     zh_db: ["重", "tsuŋ˥˧"],  // lexibank liusinitic Harbin 重 tsuŋ53
-    zh_jn: ["重", "tʂuŋ˨˩"],  // en.wiktionary Module:dialect synonyms/zh/重 (Jinan 沉, 重); lexibank beidasinitic Jinan 重 tʂuŋ21; lexibank liusinitic Jinan 重
+    zh_jn: ["重 / 沉", "tʂuŋ˨˩ / tʂʰẽ˦˨"],  // en.wiktionary Module:dialect synonyms/zh/重 (Jinan 沉, 重); lexibank beidasinitic Jinan 重 tʂuŋ21; lexibank liusinitic Jinan 重; Second word 沉: en.wiktionary 'Dialectal synonyms of 重 (heavy)' table (Jilu Mandarin, Jinan); en.wiktionary 沉 zh-pron (Jinan /ʈ͡ʂʰẽ⁴²/); MCPDict 濟南 table 沉 tʂʰẽ2 (陽平 42)
     zh_nj: ["重", "tsoŋ˦"],  // lexibank liusinitic Nanjing 重 tsoŋ44
     zh_sc: ["重", "tsoŋ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/重 (Chengdu 重); lexibank beidasinitic & lexibank liusinitic Chengdu 重 tsoŋ; en.wiktionary 重 zh-pron (Chengdu /t͡soŋ²¹³/)
     zh_tang: ["重", "ɖuawŋ"],  // en.wiktionary Module:dialect synonyms/zh/重 (Classical 重); en.wiktionary 重 zh-pron (Middle Chinese, Pulleyblank /ɖuawŋX/ (Pron. 1 'heavy'))

@@ -686,6 +686,14 @@ WORDS.cotton = {
     ruq: "pambak",
     wym: "treewool",
     gez: "plain",
+    zh_jh: "mian",
+    hak_tw: "mian",
+    sco: "qutn",
+    rue: "treewool",
+    myv: "plain",
+    wls: "plain",
+    chy: "plain",
+    p_sit: "plain",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1360,5 +1368,13 @@ WORDS.cotton = {
     ruq: ["bumbac", "bumˈbak"],  // Th. Capidan, Dicționar meglenoromân "Bumbác n. Bumbac. Culcă-ti ... dn bumbac. [Derivate: bumbăchişti ...; bumbătsină id.]" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Bumbác); regular orthography as in row (c = k)
     wym: ["baumwułł", "ˈbaumvuw"],  // pl.wiktionary, baumwułł (język wilamowski); variant baumvułł (Mojmir 1930, A-R p. 37) "baumwułł ... rzeczownik, rodzaj żeński (1.1) Gossypium, bawełna (1.2) bawełna (włókno)" https://pl.wiktionary.org/wiki/baumwułł; IPA: row convention: w = v, ł = w, doubled consonant single (dyrr /dɪr/), initial stress
     gez: ["ጥጥ", "tʼətʼ"],  // Leslau, Comparative Dictionary of Geʿez (1987), p. 598, s.v. ṭəṭ (archive.org text) "ṭəṭ, ṭuṭ ጥጥ፡ ጡጥ 'cotton'; SEMITIC: Ar. ṭuṭ 'cotton'. ETHIOPIC: Tna. ṭuṭ, Amh.Arg.Gur. ṭəṭ, Har. ṭuṭ" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: ṭ = tʼ as the row's ጢስ tʼiːs; ə as the row's ሕምሥ ħəms
+    zh_jh: ["棉花", "mian˩˧ xua˧˩"],  // Wiktionary Module:dialect synonyms/zh/棉花 (Nanjing row) + MCPDict 南京總合.tsv "["Nanjing"] = { "棉花" }; 南京: m②綿棉眠 (陽平13); x①花嘩 (陰平31)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/棉花; IPA: Nanjing syllabary tones 13/31; row spellings 面 mian, 花 xua˧˩ (ladybird 花和尚)
+    hak_tw: ["棉花", "mien˩˩ fa˨˦"],  // 教育部臺灣客家語常用詞辭典 entry 08543 棉花 (via moedict.tw Hakka API) "棉樹的果實成熟綻裂後，會脹出絮狀的種毛，即稱「棉花」。可供紡織使用。 四縣 mien¹¹fa²⁴" https://www.moedict.tw/:棉花; IPA: Dictionary's Sixian romanisation and tone values mien¹¹ fa²⁴, matching the row's 花 /fa˨˦/ and yangping ˩˩
+    sco: ["cotton", "ˈkɔtən"],  // Scots-Online English–Scots dictionary "cotton [ˈkɔtən] n. Cotton." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA
+    rue: ["бавовна", "baˈvovna"],  // Rusyn Wikipedia, article 'Бавовна' "Бавовна (латиньскы Gossypium hirsutum) є найважнїша із вшыткых рослин про выробу текстілного волокна." https://rue.wikipedia.org/wiki/Бавовна; IPA: Rusyn Cyrillic letter for letter, penultimate stress as row
+    myv: ["хлопок", "ˈxlopok"],  // GiellaLT dict-myv-eng (N_myveng.xml) "<l pos="N">хлопок</l> <t pos="N">cotton</t>" https://github.com/giellalt/dict-myv-eng; IPA: regular Erzya Cyrillic reading, initial stress as in the row's samples
+    wls: ["vavae", "vavae"],  // Rensch 1984, Dictionnaire wallisien-français, p. 434 "vavae — s. Coton, cotonnier, kapok, Gossypium; fu'u vavae kapokier." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography; Rensch marks length in brackets for neighbours (vava [va:va:]) but none for vavae
+    chy: ["vóhpeeva", "vóhpeeva"],  // Cheyenne Dictionary (Leman et al.), cheyennelanguage.org lexicon "vóhpeeva na. cotton. vóhpeévaho cotton (gramm. pl.) Category: material. Lit: white-rope" https://www.cheyennelanguage.org/dictionary/index.html; IPA: Row orthography: ee = eː (cf. row náhkoʼéehe náhkoʔéːhe) [verifier: Confirmed 'vóhpeeva na. cotton', so the word stands. Only the IPA changes: Cheyenne has no long vowels, and the row's only ː (náhkoʼéehe → éːh) comes after an a]
+    p_sit: ["*b-la", "b-la"],  // STEDT (Matisoff), etymon #2387, PTB "'2387 | 61 records | b-la | COTTON | PTB | KEEP'" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=cotton; IPA: Reconstruction notation, kept as printed, like the row's other STEDT cells (*ta-y, *g-wa-t)
   },
 };

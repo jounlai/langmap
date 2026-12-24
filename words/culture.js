@@ -398,6 +398,16 @@ WORDS.culture = {
     cbk: "till",
     cab: "plain",
     tlh: "plain",
+    mtq: "letters",
+    hyw: "till",
+    myv: "till",
+    mdf: "till",
+    kpv: "till",
+    gag: "till",
+    fax: "till",
+    krl: "till",
+    chy: "plain",
+    ar_ps: "sharp",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -746,6 +756,16 @@ WORDS.culture = {
         cbk: "loan",
         cab: "plain",
         tlh: "plain",
+        mtq: "loan",
+        hyw: "own",
+        myv: "loan",
+        mdf: "loan",
+        kpv: "loan",
+        gag: "loan",
+        fax: "loan",
+        krl: "loan",
+        chy: "plain",
+        ar_ps: "loan",
       },
       family2: {
         tl: "own",
@@ -1091,6 +1111,16 @@ WORDS.culture = {
         cbk: "kultur",
         cab: "plain",
         tlh: "plain",
+        mtq: "wenhua",
+        hyw: "plain",
+        myv: "kultur",
+        mdf: "kultur",
+        kpv: "kultur",
+        gag: "kultur",
+        fax: "kultur",
+        krl: "kultur",
+        chy: "plain",
+        ar_ps: "thaqafa",
       },
       family2: {
         tl: "plain",
@@ -1438,5 +1468,15 @@ WORDS.culture = {
     cbk: ["cultura", "kulˈtuɾa"],  // English Wiktionary cultura (Chavacano), via kaikki.org "cultura (Chavacano, noun) — culture (tradition of values in human societies)" https://en.wiktionary.org/wiki/cultura; IPA: Spanish-based orthography as the row writes it (agua ˈaɡwa, fuego ˈfweɡo); penultimate stress
     cab: ["anichigu", "anitʃiɡu"],  // Ramos (coord.) 2014, Diccionario de las lenguas de Honduras: CULTURA 'G. anichigu. I. culture'; also CIVILIZACIÓN 'G. anichigu' "CULTURA Conocimientos y costumbres de un grupo humano. Ch. twa'chir. G. anichigu. I. culture. / Garüdia: anichigu (a-ni-chi-gu), n." https://archive.org/details/diccionario-de-las-lenguas-de-honduras; IPA: regular orthography; ch = tʃ as row (úguchu /uɡutʃu) [verifier: The Honduras dictionary confirms anichigu under CULTURA and CIVILIZACIÓN. The draft's claim that Garüdia supports it is wrong: Garüdia glosses anichigu as 'wisd]
     tlh: ["meHghem", "mɛxɣɛm"],  // boQwI' data (klingon-assistant-data mem-08-m.xml), Saarbrücken qepHom'a' 2016 "meHghem | n | arts, the arts, culture" https://github.com/De7vID/klingon-assistant-data; IPA: row mapping H→x, gh→ɣ, e→ɛ (Hoch /xotʃ)
+    mtq: ["văn hwả", "van hwaː"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry văn hwả "văn hwả — noun — văn hóa." https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: ă = /a/ (măt /mat/), a = /aː/ (cả /kaː/), w = /w/ (woi /wɔj/); no tone
+    hyw: ["մշակոյթ", "məʃɑˈɡujtʰ"],  // English Wiktionary, entry մշակույթ (Armenian), alternative form մշակոյթ (traditional orthography); hy.wiktionary մշակույթ 'culture' "Alternative forms: մշակոյթ (TAO). Noun: culture (the customs, arts, background, and habits that characterize a particular society or nation)" https://en.wiktionary.org/wiki/մշակույթ; IPA: Western Armenian reading of the classical spelling as in the row: epenthetic ə in մշ- (շնիկ /ʃəˈniɡ/), կ = /ɡ/, թ = /tʰ/, ոյ before a consonant = /uj/, final stress
+    myv: ["культура", "kulʲˈtura"],  // GiellaLT dict-myv-eng and dict-myv-mul; dict-rus-myv "<l pos="N">культура</l> <t pos="N">culture</t>; myv-mul: культура → kulttuuri, sivistys" https://github.com/giellalt/dict-myv-eng; IPA: regular Cyrillic reading of the Russian loan (ль = lʲ), with the Russian stress kept
+    mdf: ["культура", "kulʲˈtura"],  // GiellaLT dict-mdf-rus (N_mdfrus.xml) "культура → 'культура - 1) совокупность человеческих достижений в различных областях жизни'" https://github.com/giellalt/dict-mdf-rus; IPA: regular Cyrillic reading of the Russian loan, with the Russian stress kept
+    kpv: ["культура", "kulʲˈtura"],  // GiellaLT dict-kpv-rus (N_kpvrus.xml) and dict-rus-kpv "культура → 'в разн.знач. культура'; rus-kpv культура → 'культура'" https://github.com/giellalt/dict-kpv-rus; IPA: regular Cyrillic reading of the Russian loan, with the Russian stress kept
+    gag: ["kultura", "kultuˈra"],  // en.wiktionary 'kultura' (Gagauz), quoting Ana Sözü 2026 "# culture — 'Bu kulturayı yaradan bütün gagauz halkını hem Gagauziyanın hepsi kultura zaametçilerini...' (Ana Sözü)" https://en.wiktionary.org/wiki/kultura; IPA: regular Gagauz Latin orthography, final stress like the row's ateş /aˈteʃ, ana /aˈna
+    fax: ["cultura", "kulˈtuɾa"],  // Valeš, Diccionariu de A Fala (2022), archive.org "cultura f. [LMV] cultura. | cultura f. cultura [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling; penultimate stress; no mid vowels
+    krl: ["kulttuuri", "ˈkultːuːri"],  // English Wiktionary (via kaikki.org Karelian dump) "kulttuuri noun: culture; IPA /ˈkultːuːri/; Borrowed from Finnish kulttuuri. (also kulʹtura /kulʲˈturɑ/ from Russian)" https://kaikki.org/dictionary/Karelian/; IPA: Wiktionary IPA, already in the row's style (vesi /ˈvesʲi/)
+    chy: ["amanēōʼo", "amaneoʔo"],  // Cheyenne Dictionary (Chief Dull Knife College / Leman et al.), cheyennelanguage.org online dictionary "amanēō'o ni. culture, ceremonial culture. This may especially refer to ceremonial ways. Tsėhéseamanēō'o Cheyenne culture." https://www.cheyennelanguage.org/dictionary/index.html; IPA: Row orthography: ʼ=ʔ, macron vowels written plain in IPA (cf. row hoʼēsta hoʔesta)
+    ar_ps: ["ثقافة", "saˈqɑːfe"],  // English Wiktionary, ثقافة, South Levantine Arabic section ({{ajp-IPA|saqāfe<p:saˈqɑː.fe>}}, audio from Ramallah) "South Levantine Arabic ... {{ajp-IPA|saqāfe<p:saˈqɑː.fe>}} ... # culture (civilization)" https://en.wiktionary.org/wiki/ثقافة; IPA: Wiktionary pronunciation saˈqɑː.fe, written in the row's plain style without stress marks [verifier: The word and its Wiktionary pronunciation are confirmed. But this row does mark stress (السبت isˈsabt, بارد ˈbaːrid), so the IPA keeps the stress mark as the so]
   }
 };

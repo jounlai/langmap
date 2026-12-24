@@ -253,6 +253,15 @@ WORDS.hangover = {
     rup: "mahmur",
     ain: "plain",
     crk: "plain",
+    ny: "plain",
+    el: "hangover",
+    sn: "plain",
+    kpv: "plain",
+    gag: "plain",
+    gd: "plain",
+    fax: "resaca",
+    vot: "pohmel",
+    dsb: "plain",
   },
   routes: {
     hangover: {"color":"#2563eb","emoji":"🥴","en":"English hangover","ja":"英語 hangover","ko":"영어 hangover","zh":"英语 hangover","yue":"英語 hangover","vi":"tiếng Anh hangover","th":"ภาษาอังกฤษ hangover","id":"bahasa Inggris hangover","hi":"अंग्रेज़ी hangover","de":"englisch hangover","fr":"l’anglais hangover","it":"l’inglese hangover","es":"el inglés hangover","pt":"o inglês hangover","ru":"английское hangover","uk":"англійське hangover","ar":"الإنجليزية hangover","he":"אנגלית hangover","sw":"Kiingereza hangover"},
@@ -459,5 +468,14 @@ WORDS.hangover = {
     rup: ["mahmurlãche", "mahmurˈlɨce"],  // T. Cunia, An English-Aromanian (Macedo-Romanian) Dictionary, entry HANGOVER (page image checked) ""HANGOVER s. (after consumption of alcohol) mahmurlâche, muhmurlâche"" https://archive.org/details/an-english-aromanian-macedo-romanian-dictionary; IPA: stress on lâ- (circumflex vowel, as dictionary); row writes â as ã = ɨ (pãni /ˈpɨni/), che = ce (cheali /ˈce̯ali/), h = h (hilje /ˈhiʎe/)
     ain: ["トリイヨㇱキ", "toriijoski"],  // 萱野茂『萱野茂のアイヌ語辞典』 via アイヌ語アーカイブ (Saru) "toriiyoski トリイヨㇱキ【tori-iyoski】二日酔（する）．▷トリ＝滞在する イヨㇱキ＝酔う ホッノ イヨーハイ スイ トリイヨㇱキ ワ ネスン．" https://ainugo.nam.go.jp/search/word; IPA: Romanization tori-iyoski, with y written j as in the row (オッカヨ okkajo). Kayano glosses it both as the noun and as the verb (二日酔（する）).
     crk: ["ᐋᐦᑯᓯᐯᐏᐣ", "aːhkosipeːwin"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "âhkosipêwin NI-1 — hangover, being hungover; WordNet hangover#1" https://itwewina.altlab.app/search?q=hangover; IPA: regular SRO→IPA; identical to the existing cr cell
+    ny: ["matsire", "matsiɾe"],  // Paas, Chichewa-English / English-Chichewa Dictionary (online edition, translate.chichewadictionary.org) "hangover: 1.matsire; drinking too much wine causes a hangover = kumwa vinyo koposa kumabweretsa matsire | matsire: hangover" https://translate.chichewadictionary.org/; IPA: Regular Chichewa orthography, r after i written ɾ as in the row (chilimira tʃilimiɾa, kumanzere kumanzeɾe)
+    el: ["χανγκόβερ", "xaŋˈɡoveɾ"],  // el.wiktionary 'hangover' (English entry, Greek gloss); en.wiktionary 'hangover' translation table "el.wiktionary hangover: 'ο πονοκέφαλος από μεθύσι, το χανγκόβερ' | en.wiktionary: Greek: {{t|el|χανγκόβερ|n}}" https://el.wiktionary.org/wiki/hangover; IPA: Regular Modern Greek spelling: χ = x, νγκ = ŋɡ, β = v, ρ = ɾ, stress on the accented ό; row style (νερό neˈɾo)
+    sn: ["bhabharasi", "bʱabʱarasi"],  // VaShona English-Shona dictionary, 'hangover' "bhabharasi /ɓ̤aɓ̤arasi/ noun, class(5) synonyms: mamutsamwoyo, masanhu variant: bhabharazi dialects/origins: Karanga, Manyika, Nguni, Zezuru English translation hangover" https://vashona.com/en/dictionary/en/hangover; IPA: Row rule bh = bʱ (bhuku bʱuku, kubhururuka kubʱururuka)
+    kpv: ["пӧкмелля", "pɘkmeʎːa"],  // Большой русско-коми словарь (FU-Lab), entry 'похмелье' "похмелье с. 1) пӧкмелитчӧм 2) пӧкмелля; болеть с похмелья пӧкмелляысь висьны"; IPA: Regular Komi orthography: ӧ = ɘ; л before я is palatal ʎ (Kaikki Komi convention, cf. телефон /ceʎeˈfon/); лл is a geminate.
+    gag: ["maamurluk", "maːmurˈluk"],  // Гагаузско-русско-румынский словарь (FU-Lab dict.fu-lab.ru), entry 'maamurluk' "maamurluk нетрезвое состояние, опьянение, похмелье / stare de ebrietate, îmbătare, mahmurie; maamurluu bozmaa опохмелиться"; IPA: Regular Gagauz Latin spelling: aa = aː. Final stress as in the row's ana /aˈna and ateş /aˈteʃ.
+    gd: ["ceann-daoraich", "kʲaun̪ˠ ˈt̪ɯːɾɪç"],  // Am Faclair Beag, ceann-daoraich; pronunciations from AFB ceann and daoraich "ceann-daoraich fir. gin. ⁊ iol. cinn-dhaoraich — hangover; ceann /kʲauN/; daoraich /dɯːrɪç/" https://www.faclair.com/?txtSearch=hangover; IPA: AFB transcriptions of the two parts, written in the row's IPA (N = n̪ˠ, broad d = t̪, r = ɾ)
+    fax: ["resaca", "reˈsaka"],  // DICCIONARIU A FALA (2021) "resaca f. [LMV] resaca." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography (initial r trilled)
+    vot: ["pohmelo", "ˈpohmelo"],  // Vadja keele sõnaraamat (EKI Votic dictionary), s.v. pohmelo "pohmelo M Lu J-Tsv. pohmõlo (P), g pohmeloo J pohmelus | vn похмелье J suurõõ juumizõõ perält oŋ kõva pohmelo" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=pohmelus&F=V&C06=et; IPA: Votic orthography is phonemic; initial stress like the row (tuhka ˈtuhka)
+    dsb: ["barcata głowa", "ˈbartsata ˈɡwɔwa"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), entry Kater (2) 'Unwohlsein' "Kater Unwohlsein — barcata głowa f 1; Er hat einen Kater: Wón ma barcatu głowu." https://www.dolnoserbski.de/dnw/woerterbuch/kater2; IPA: Row's head cell głowa /ˈɡwɔwa/; c = /ts/ by regular Sorbian orthography; stress on the first syllable
   },
 };

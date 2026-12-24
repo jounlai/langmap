@@ -593,6 +593,33 @@ WORDS.hot = {
     kaw: "plain",
     pmh: "plain",
     p_tun: "plain",
+    zh_db: "re",
+    zh_zz: "re",
+    lmo: "calidus",
+    tpi: "haitaz",
+    es_cr: "calens",
+    es_hn: "calens",
+    es_ni: "calens",
+    es_sv: "calens",
+    es_bo: "calens",
+    es_py: "calens",
+    fr_sn: "calidus",
+    pt_mz: "calens",
+    shy: "plain",
+    os: "plain",
+    pap: "calens",
+    fur: "calidus",
+    bxr: "plain",
+    ia: "calidus",
+    izh: "kuuma",
+    udi: "plain",
+    io: "plain",
+    ket: "plain",
+    slr: "isig",
+    otk: "isig",
+    psem: "plain",
+    pafa: "plain",
+    paus: "plain",
   },
   family2: {
     pa: "taptas",
@@ -1156,5 +1183,32 @@ WORDS.hot = {
     kaw: ["ꦄꦥꦤꦱ꧀", "apanas"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry panas 1250:6 "panas 1250:6 heat ... apanas 1250:6.3 hot" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=panas; IPA: Phonemic romanization as the row writes it (amati, aɡni); Zoetmulder gives the a- form for the adjective 'hot'
     pmh: ["उण्ह", "uɳha"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 153 (DSAL) "उण्ह uṇha पुं उष्ण १ आतप, गरमी (णाया १, १) २. वि. गरम, तप्त (कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=उण्ह&searchhws=yes; IPA: Adjective sense 2 (वि. गरम, तप्त); ṇ = ɳ, h = h as the row's सीह /siːha
     p_tun: ["*peku-", "peku"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *peku- Meaning: hot ... Evenki: heku Even: hök Negidal: xeku-gdi ... Nanai: peku 'hot' ... Oroch: xeku, xekusi Udighe: xekuhi Comments: ТМС 2, 362, 322" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=hot&method_meaning=substring; IPA: EDAL notation as the row's other cells (*palgan /palɡan); hyphen dropped
+    zh_db: ["热", "ʐɤ˥˧"],  // en.wiktionary 熱, Dialectal data table (Harbin) + Dialectal synonyms of 熱 'hot' "Dialectal data 熱: Mandarin ... Harbin /ʐɤ⁵³/; dial-syn: Northeastern Mandarin Beijing 熱" https://en.wiktionary.org/wiki/熱; IPA: Harbin city reading from Wiktionary Dialectal data, tone 53 written ˥˧; same method as the row's existing cold cell 冷 /ləŋ˨˩˧/ (Harbin)
+    zh_zz: ["热", "ʐʅɛ˨˦"],  // en.wiktionary Module:zh/data/dial-pron/熱 (Zhengzhou ʐʐ̩ɛ24) "Dialectal data 熱: Zhengzhou /ʐʐ̩ɛ²⁴/" https://en.wiktionary.org/wiki/熱; IPA: Zhengzhou reading copied from the Wiktionary data, tone 24 written ˨˦. The row already writes this vowel as ʅɛ (自行车 tʂʰʅɛ); same method as the row's cold cell 冷 (Zhengzhou) [verifier: Confirmed: Zhengzhou ʐʐ̩ɛ24. The row writes this syllabic retroflex vowel as ʅ (车 tʂʰʅɛ˨˦, 舌 ʂʅɛ˦˨, 日 ʐʅ˨˦), so the IPA is changed to ʐʅɛ˨˦ to match the row.]
+    lmo: ["cold", "kɔːlt"],  // lmo.wiktionary 'cold' (NOL; Classical Milanese variant 'cald') "cold m (pl: cold, colcc) # che l'è ligad al calor ... sing/pl (1): {{IPA|/kɔːlt/}} (dialet: MI)" https://lmo.wiktionary.org/wiki/cold; IPA: Lombard Wiktionary IPA (Milanese); final devoicing as in row fœg /føːk
+    tpi: ["hat", "hat"],  // en.wiktionary 'hat' (Tok Pisin, Etymology 3, ref. Volker et al. 2008 Oxford Tok Pisin dictionary p.25) "Etymology 3: From English hot. Adjective: # hot. Related: hatim, hatwara" https://en.wiktionary.org/wiki/hat; IPA: regular Tok Pisin orthography, same as row kol /kol
+    es_cr: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish); same as existing es_* cells "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA /kaˈljente/ as used in the other Spanish variety rows
+    es_hn: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish) "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA, same as other es_* rows
+    es_ni: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish) "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA, same as other es_* rows
+    es_sv: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish) "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA, same as other es_* rows
+    es_bo: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish) "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA, same as other es_* rows
+    es_py: ["caliente", "kaˈljente"],  // en.wiktionary 'caliente' (Spanish) "# hot, warm (emitting heat or warmth)" https://en.wiktionary.org/wiki/caliente; IPA: Wiktionary IPA, same as other es_* rows
+    fr_sn: ["chaud", "ʃo"],  // fr.wiktionary 'chaud' "'''chaud''' {{pron|ʃo|fr}}" https://fr.wiktionary.org/wiki/chaud; IPA: Wiktionary IPA; same as the other fr_* rows
+    pt_mz: ["quente", "ˈkẽtɨ"],  // en.wiktionary 'quente' (Portuguese, pt-IPA European) "# hot, warm" https://en.wiktionary.org/wiki/quente; IPA: European Portuguese pt-IPA; row uses final ɨ (saúde /sɐˈudɨ) and ẽ (pimenta /piˈmẽtɐ)
+    shy: ["yezɣel / yeḥma", "jəzɣəl / jəħma"],  // French Wiktionary, adjective entries 'yezɣel' and 'yeḥma' (chaoui), each listing the other as a synonym, Lingua Libre audio from Batna "yezɣel (adjectif) # Chaud. Synonymes: yeḥma, yerreẓ / yeḥma (adjectif) # Chaud. Synonymes: yezɣel, yerreẓ" https://fr.wiktionary.org/wiki/yez%C9%A3el; IPA: Row rules: y = j, e = ə, ḥ = ħ (row yeḥla /jəħla); 3sg stative adjective form, as the row gives adjectives (yeqqur, yiẓay)
+    os: ["тӕвд", "tævd"],  // English Wiktionary, 'тӕвд' (Ossetian) "тӕвд — # hot" https://en.wiktionary.org/wiki/тӕвд; IPA: Regular Iron Ossetian orthography: ӕ = /æ/, letter for letter (as in the row's мӕй /mæj/)
+    pap: ["kayente", "kaˈjente"],  // English Wiktionary, 'kayente' (Papiamentu); Russian Wiktionary 'горячий' translation table "kayente: # warm # hot ; ru.wiktionary горячий: |pap=[[kayente]]" https://en.wiktionary.org/wiki/kayente; IPA: Regular Papiamentu orthography: y = /j/. Penultimate stress follows the row's style (djente /ˈdʒente/).
+    fur: ["cjalt", "calt"],  // English Wiktionary, 'cjalt' (Friulian; from Latin calidus) "cjalt (alt. spelling čhald) — # warm # hot; antonym frêt" https://en.wiktionary.org/wiki/cjalt; IPA: Regular Friulian orthography: cj = /c/ (as in the row's cjan /caŋ/, cjâr /caːr/, cjantâ /canˈtaː/)
+    bxr: ["халуун", "xaluːŋ"],  // burlang.ru Russian–Buryat dictionary (API russian-word/translate) "горячий → {"translations":[{"value":"халуун"}]}" https://burlang.ru/api/v1/russian-word/translate?q=горячий; IPA: row orthography rule: уу = uː, final н = ŋ (as уһан /uhaŋ/, шубуун /ʃubuːŋ/)
+    ia: ["calide", "ˈkalide"],  // Japanese Wiktionary, 'calide' (Interlingua section); kaikki.org Interlingua dictionary (wiktextract) "=={{ia}}== ==={{adjective}}=== #温かい。暖かい。 #熱い。暑い。 (kaikki: 'calide adj | warm ; hot')" https://ja.wiktionary.org/wiki/calide; IPA: Regular Interlingua orthography with penultimate stress, matching the row's frigide /ˈfriɡide/ and grande /ˈɡrande/
+    izh: ["kuuma / vari", "ˈkuːmɑ / ˈʋɑri"],  // English Wiktionary, Ingrian 'kuuma' (cites Nirvi 1971, p. 226) and Ingrian 'vari', via the kaikki.org Ingrian dump "kuuma adj | hot | /ˈkuːmɑ/ ... Synonyms: vari; vari adj | hot | /ˈʋɑri/" https://en.wiktionary.org/wiki/kuuma; IPA: Phonemic IPA given in the entries (izh-p template), in the same style as the row's vesi /ˈʋesi/
+    udi: ["гам", "ɡam"],  // English Wiktionary, Udi 'гам' "==Udi== ===Adjective=== # hot, warm" https://en.wiktionary.org/wiki/гам; IPA: Regular Udi Cyrillic letter-to-sound, as in the row's кала /kala/ and буй /buj/
+    io: ["varmega", "varˈmeɡa"],  // French Wiktionary (kaikki.org frwiktionary, Ido) + English Wiktionary "varmega adj :: Chaud. \var.ˈmɛ.ɡa\ ; en: varmega :: very hot /varˈmeɡa/"; IPA: Source IPA (en.wiktionary), row style e/o
+    ket: ["ааӈ", "aːŋ"],  // English Wiktionary via kaikki (Ket) "ааӈ adj :: hot, warm :: [aː˩˥˧ŋ]"; IPA: Source IPA, tone letters dropped to match row style (no tones in row)
+    slr: ["issi", "issi"],  // English Wiktionary via kaikki (Salar) "issi adj :: hot, warm /is(s)i/; from Proto-Turkic *isi-g"; IPA: Source IPA
+    otk: ["𐰃𐰾𐰃𐰏", "isiɡ"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. isig (archive.org full text) "D isig N./A.S. fr. isi:-; 'hot, heat'. S.i.a.m.l.g. ... Türkü viii ff. ... Civ. isig suv 'hot water' ... isig ne: 'anything hot', hence one says isig kü:n 'a hot day' Kaş. I 72" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling with front-series s² and g², medial i written as in the row (qızıl 𐰴𐰃𐰕𐰃𐰞)
+    psem: ["*ḥamm-", "ħamm"],  // Starostin, Tower of Babel: Semitic etymology (semet) #816 "Proto-Semitic: *ḥamm- Meaning: 'be hot' 1, 'warm' 2 Akkadian: emēmu 1 ... Hebrew: ḥam 2 Syrian Aramaic: ḥam 1 Arabic: ḥmm [-u-] 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=hot&method_meaning=substring; IPA: reconstruction notation as printed; ḥ→ħ as in the row's *ḥabl- /ħabl
+    pafa: ["*ḥam-", "ħam"],  // English Wiktionary, Reconstruction:Proto-Afroasiatic/ḥam- (citing Ehret 1995 p. 371; Orel & Stolbova HSED pp. 273, 326) "# to be hot, burnt ... Descendants: Egyptian hm 'to burn; to be hot'; Proto-Semitic *ḥam-; Hebrew חַם 'hot'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Afroasiatic/ḥam-; IPA: reconstruction notation; ḥ→ħ as the row's style (*maʔ- /maʔ)
+    paus: ["*lasuq", "lasuq"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online), cognateset 33038 (*lasuq₁) "PAN *lasuq₁ hot; blistered by heat — Puyuma lasuʔ 'burn (badly)'; Ifugaw lāhu 'heat, of the sun, fire ... a hot object or substance'" https://acd.clld.org/cognatesets/33038; IPA: reconstruction notation as printed, homonym subscript dropped
   }
 };

@@ -628,6 +628,11 @@ WORDS.cheese = {
     koi: "syr",
     mic: "formaticum",
     sux: "plain",
+    nan_te: "caseus",
+    pnt: "tyros",
+    sah: "plain",
+    kaa: "plain",
+    krl: "ost",
   },
   routes: {
     caseus: {"color":"#d97706","emoji":"🧀","en":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","ja":"ラテン語 cāseus（Käse, cheese, queso, keju, チーズ）","ko":"라틴어 cāseus (Käse, cheese, queso, keju, チーズ)","zh":"拉丁语 cāseus（Käse、cheese、queso、keju、チーズ）","yue":"拉丁文 cāseus（Käse、cheese、queso、keju、チーズ）","vi":"tiếng Latin cāseus (Käse, cheese, queso, keju, チーズ)","th":"ละติน cāseus (Käse, cheese, queso, keju, チーズ)","id":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","hi":"लैटिन cāseus (Käse, cheese, queso, keju, チーズ)","de":"lateinisch cāseus (Käse, cheese, queso, keju, チーズ)","fr":"le latin cāseus (Käse, cheese, queso, keju, チーズ)","it":"il latino cāseus (Käse, cheese, queso, keju, チーズ)","es":"el latín cāseus (Käse, cheese, queso, keju, チーズ)","pt":"o latim cāseus (Käse, cheese, queso, keju, チーズ)","ru":"латинское cāseus (Käse, cheese, queso, keju, チーズ)","uk":"латинське cāseus (Käse, cheese, queso, keju, チーズ)","ar":"اللاتينية cāseus (Käse, cheese, queso, keju, チーズ)","he":"הלטינית cāseus (Käse, cheese, queso, keju, チーズ)","sw":"Kilatini cāseus (Käse, cheese, queso, keju, チーズ)"},
@@ -1198,5 +1203,10 @@ WORDS.cheese = {
     koi: ["сыр", "sɨr"],  // Перем коми кывкуд (Komi-Permyak–Russian dictionary) on dict.fu-lab.ru "сыр [сыр] I сыр II бахрома" IPA: ы=/ɨ/ as in row кымӧр /kɨmər/
     mic: ["teʼplmaʼsewei", "deːbəlmaːsewej"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry te'plma'sewei "te'plma'sewei — Translation: Cheese; noun inanimate ... Pronunciation Guide: dee·bêl·maa·se·wey ... Borrowed Word: from French, des fromages"; IPA: From the pronunciation guide dee·bêl·maa·se·wey: ee/e' = eː, ê = ə, aa = aː, initial t voiced as in the row.
     sux: ["𒂵𒄯", "ɡaʔar"],  // ePSD2 (electronic Pennsylvania Sumerian Dictionary, 2nd ed.), search 'cheese' "gaʾar [CHEESE] N (1647x) Early Dynastic IIIa ... Ur III, Old Babylonian ... wr. ga-ar₃; LAK490; ga-murₓ(UD g); ga-ra ... "cheese"" https://oracc.museum.upenn.edu/epsd2/sux?q=cheese; IPA: ePSD2 citation form gaʾar; surface is the main spelling ga-ar₃ (GA 𒂵 + ar₃ = ḪAR sign 𒄯); row writes simple phonemic citation forms (𒄭 /duɡ, 𒆜 /kaskal)
+    nan_te: ["芝士", "tsɯ˧˧ sɯ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/奶酪 (Chaozhou) + MCPDict 方言调查字表（汕头） "["Chaozhou"] = { "芝士" }; 汕头字表: 芝 tsur1 ze1 tsɯ˧˧; 士 sur6 se6 sɯ˧˥" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/奶酪; IPA: IPA column of the Shantou table, the Teochew tone values the row uses (車 tsʰia˧˧)
+    pnt: ["τυρίν", "tiˈrin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 17402 "τυρίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: τυρίν Προφορά: τυρίν — τυρί" https://linguapontica.gr/word/?id=17402; IPA: Regular Greek orthography (υ = i), neuter -ίν as row's ωτίν
+    sah: ["сыыр", "sɯːr"],  // SakhaTyla.Ru Russian-Yakut dictionary 'сыр' "Русский → Якутский: сыр сущ (мн. ч. нет) сыыр" https://sakhatyla.ru/translate?q=сыр; IPA: Regular Sakha orthography (ыы = ɯː), as the row's уу uː
+    kaa: ["sır", "sɯr"],  // Russian Wiktionary 'сыр' translation table (Каракалпакский: sır; qurt) "|kaa=[[sır]]; [[qurt]]" https://ru.wiktionary.org/wiki/сыр; IPA: Regular Karakalpak Latin (ı = ɯ)
+    krl: ["juusto", "ˈjuːsto"],  // ru.wiktionary сыр translation table (Karelian) ""|krl=[[juusto]]"" https://ru.wiktionary.org/wiki/сыр; IPA: Regular Karelian Latin orthography: a double vowel is long, initial stress, as in the row (juuvva /ˈjuːvːa/)
   },
 };

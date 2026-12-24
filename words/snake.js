@@ -1131,6 +1131,9 @@ WORDS.snake = {
     kfa: "pampu",
     osa: "plain",
     dbl: "plain",
+    cay: "plain",
+    pkar: "plain",
+    p_kor: "pojam",
   },
   family2: {
     zh_xa: "other",
@@ -2224,5 +2227,8 @@ WORDS.snake = {
     kfa: ["ಪಾಂಬ್", "paːmbɨ"],  // Burrow & Emeneau, DED 4085, p.362 (DSAL) "4085 Ta. pāmpu snake ... Ka. pāvu id. Koḍ. pa·mbï id." https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=362; IPA: DED pa·mbï has a long a (·) and final ï=/ɨ/, written with a virama like the row's ನೀರ್ niːrɨ and ಕಾಲ್ kaːl.
     osa: ["wécʼa", "wétsʔa"],  // Osage Dictionary (Osage Nation Language Dept., Webonary 'osage'; incl. Quintero 2009) "𐓏𐒷𐓊'𐒰 / 𐓏𐒷́𐓊'𐒰 noun snake, serpent, viper" https://www.webonary.org/osage/; IPA: Osage script transliterated to row Latin (𐓊=c /ts/, ' = ʼ /ʔ/, cf. ðaacʼé /ðaːtsʔé)
     dbl: ["wadam", "ˈwadam"],  // Rosetta Project Dyirbal Swadesh List "snake: wadam (listed three times)" https://archive.org/download/rosettaproject_dbl_swadesh-1/dbl.txt; IPA: source transcription, initial stress as row
+    cay: ["osháihsdaʼ", "osháihsdaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[shaihsda] osháihsdaˀ ‘snake’ (also: ohsháihsdaˀ, sháihsdaˀ ‘snake’)" https://langsci-press.org/catalog/book/398; IPA: modified Henry orthography; book's Table 2.1: <sh> = [sʰ] (s + h), not ʃ
+    pkar: ["*gwel-", "ɡwel"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 61-62 and EWK 83-84 "Proto-Kartvelian: *gwel- Russian meaning: змея English meaning: snake Georgian: gvel- Megrel: gver-, ngver- Svan: hiǯw, wiǯ (?) Laz: mgver- Notes and references: ЭСКЯ 61-62, EWK 83-84." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=snake&method_meaning=substring; IPA: g written ɡ as in the row's *gugul- / ɡuɡul
+    p_kor: ["*payam", "pajam"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pắjàm Meaning: snake Modern Korean: pǟm Middle Korean: pắjàm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=snake&method_meaning=substring; IPA: Accents dropped; glide written y in surface, j in IPA as the row (*sjǝ̄m → *syəm /sjəm)
   },
 };

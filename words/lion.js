@@ -862,6 +862,9 @@ WORDS.lion = {
     mev: "plain",
     zh_han: "shi",
     azb: "arslan",
+    shy: "plain",
+    kaa: "plain",
+    sgs: "other",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1672,5 +1675,8 @@ WORDS.lion = {
     mev: ["wɔ̀ɔ́ɔ̀", "wɔ̀ɔ́ɔ̀"],  // Khachaturyan, Carbo & Mamy, Dictionnaire mano-français (2022/2024), p.176 "wɔ̀ɔ́ɔ̀ n 1 lion Syn. yàlā 1 2 propriétaire de la Forêt Sacrée" https://helda.helsinki.fi/server/api/core/bitstreams/f4ba920a-4aec-42c6-8427-f60621a63ac9/content; IPA: phonemic tone-marked orthography copied (vowels differ in tone, so not merged)
     zh_han: ["師子", "ṣǝj cjǝ́"],  // StarLing bigchina for 師 and 子. Han-period spelling 師子, as in the zh_tang cell: 後漢書 章帝紀 章和元年 「月氏國遣使獻扶拔、師子」; 漢書 西域傳 (烏弋山離) 「有桃拔、師子、犀牛」 "師: Eastern Han Chinese: ṣǝj ... Middle Chinese: ṣi; 子: Eastern Han Chinese: cjǝ́ ... Middle Chinese: cjɨ́" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=師; IPA: Starostin's Eastern Han readings of each character, joined with a space as in 胡蝶 ɣā l(h)iāp
     azb: ["آسلان", "ɑsˈlɑn"],  // South Azerbaijani Wikipedia article 'آسلان' (Panthera leo) "{{Speciesbox | name = آسلان ... A male Southern African lion photographed in Kruger National Park" https://azb.wikipedia.org/wiki/آسلان; IPA: Same word as North Azerbaijani aslan /ɑsˈlɑn/ (az row); azb row writes a as ɑ with stress (آنا ɑˈnɑ); arslan route
+    shy: ["izem", "izəm"],  // French Wiktionary, entry 'izem' (chaoui), plural izmawen, Lingua Libre audio from Batna; synonym 'ar' "izem (au pluriel : izmawen) # Lion. Synonymes: ar" https://fr.wiktionary.org/wiki/izem; IPA: Row rule e = ə (isem /isəm)
+    kaa: ["arıslan", "arɯsˈlan"],  // Russian Wiktionary 'лев', translation table (kaa=arıslan) "|kaa=[[arıslan]]" https://ru.wiktionary.org/wiki/лев; IPA: Row orthography: ı = /ɯ/ (murın /muˈrɯn, balıq /bɑˈlɯq), with final stress as in the row
+    sgs: ["liūts", "lʲuːts"],  // Russian Wiktionary 'лев', translation table (sgs=liūts) "|sgs=[[liūts]]" https://ru.wiktionary.org/wiki/лев; IPA: Row orthography: ū = /uː/ (jūra /juːra, šūds /ʃuːds), i before a vowel marks palatalization /lʲ/ as in the row's own transcriptions (lėižovis /ˈlʲeːiʒɔvɪs)
   },
 };

@@ -960,6 +960,10 @@ WORDS.thousand = {
     dsh: "plain",
     osa: "plain",
     dak: "plain",
+    nds: "strong",
+    nl_be: "strong",
+    wuu_jh: "qian",
+    yue_gz: "qian",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1872,5 +1876,9 @@ WORDS.thousand = {
     dsh: ["elufono", "elufono"],  // Daasanach Dictionary (Webonary) "elufono N thousand elfu" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
     osa: ["žą́ąhkoke", "ʒã́ːhkoke"],  // Osage Dictionary (Webonary 'osage') "𐓓𐒰͘𐒼𐓂𐒼𐒷 / 𐓓𐒰̋͘𐒽𐓂𐒼𐒷 box noun, wooden box, coffer, trunk; thousand adjective" https://www.webonary.org/osage/; IPA: script transliteration (𐓓 = ž, 𐒽 = hk as in row hkáwa)
     dak: ["kektópawiŋǧe", "kektópawĩɣe"],  // S. R. Riggs, A Dakota-English Dictionary (1890), archive.org adakotaenglishd00rigggoog "ke-kto'-pa-wiŋ-ge, adj. a thousand: kektopawiŋge wikcemna, ten thousand. See koktopawiŋge and opawiŋge." https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs accent on second syllable; opawiŋǧe written as the row's hundred opáwiŋǧe /opáwĩɣe
+    nds: ["dusend", "ˈduːzn̩t"],  // de.wiktionary 'tausend' translation table; nds.wiktionary 'dusend' (Tall = 1.000) "{{Ü|nds|dusend}}; nds.wiktionary: '#Tall = 1.000'" https://nds.wiktionary.org/wiki/dusend; IPA: row rules: final -d devoiced (Blood /bloːt), unstressed -en → syllabic n (hören /ˈhøːrn̩), intervocalic s → z (Gooshuut /ˈɡɔu̯zhuːt)
+    nl_be: ["duizend", "ˈdœy̯zənt"],  // nl.wiktionary 'duizend'; en.wiktionary 'duizend' "nl: {{IPA-nl-standaard|ˈdœyzənt}}; en: {{IPA|nl|/ˈdœy̯.zənt/}}" https://nl.wiktionary.org/wiki/duizend; IPA: Wiktionary IPA; Belgian Dutch uses the standard word (row convention)
+    wuu_jh: ["千", "tsʰia˥˥"],  // en.wiktionary 千 zh-pron (Wu, Jinhua) via kaikki.org + MCPDict 金華 "千 (Jinhua) Sinological IPA /t͡sʰia⁵⁵/, /t͡sʰiã⁵⁵/; MCPDict 金華: 千 tsʰia5 (1) / tsʰiã5 (2)" https://en.wiktionary.org/wiki/千; IPA: Colloquial reading tsʰia (note 1, first in Wiktionary); tone 55 = ˥˥; t͡s written ts as in row
+    yue_gz: ["千", "tʰin˥˨"],  // MCPDict 化州 output table (《粤西湛茂地区粤语语音研究》) "化州: 千 tʰin1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/化州.tsv; IPA: MCPDict point reading; tone 1 = ˥˨ as in row 灰 fʋ̩j˥˨, 东 ɗuŋʷ˥˨; 千 is the only Chinese word for 1000
   },
 };

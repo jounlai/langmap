@@ -359,6 +359,15 @@ WORDS.revolution = {
     smn: "plain",
     fkv: "roll",
     tlh: "plain",
+    ar_sd: "rise",
+    ko_kp: "mandate",
+    ln: "plain",
+    tn: "plain",
+    rif: "plain",
+    mfe: "roll",
+    hak_hl: "mandate",
+    rar: "plain",
+    wls: "plain",
   },
   family2: {
     fkv: "overturn",
@@ -671,6 +680,15 @@ WORDS.revolution = {
         smn: "plain",
         fkv: "loan",
         tlh: "plain",
+        ar_sd: "own",
+        ko_kp: "shift",
+        ln: "plain",
+        tn: "plain",
+        rif: "plain",
+        mfe: "loan",
+        hak_hl: "shift",
+        rar: "plain",
+        wls: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -974,6 +992,15 @@ WORDS.revolution = {
         smn: "plain",
         fkv: "revolutio",
         tlh: "plain",
+        ar_sd: "plain",
+        ko_kp: "geming",
+        ln: "plain",
+        tn: "plain",
+        rif: "plain",
+        mfe: "revolutio",
+        hak_hl: "geming",
+        rar: "plain",
+        wls: "plain",
       },
       family2: {
         lez: "inqilab",
@@ -1281,5 +1308,14 @@ WORDS.revolution = {
     smn: ["vääldikomettem", "ˈvæːldikometːem"],  // Giellatekno Finnish–Inari Sámi dictionary (gtfinsmn) via Sátni.org "vallankumous → vääldikomettem (smn, N)" https://satni.org/; IPA: row rules: ää=/æː/, tt=/tː/ (cf. vääri /ˈvæːri/, itten /ˈitːen/)
     fkv: ["revolusuuni / vallankummous", "ˈreʋolusuːni / ˈʋɑlːɑnˌkumːous"],  // Kven–Norwegian dictionary (Nettidigisanat), lookup revolusjon "revolusjon (subst.) (subst.) revolusuuni, (subst.) vallankummous" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=revolusjon; IPA: Row orthography: v = ʋ, geminates = ː, initial stress, compound secondary stress
     tlh: ["Daw'", "ɖɑwʔ"],  // The Klingon Dictionary (TKD) via boQwI' data "Daw' | n | revolt, revolution | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: row rule (D→ɖ, a→ɑ, '→ʔ)
+    ar_sd: ["ثورة", "sawra"],  // Dickins, Sudanese Arabic dictionary (xlsx) "revolution\upheaval?\uprising?\revolt?\riot? | saWra | –aat (also: ingilaab 'revolution, coup d'etat')" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization saWra, Sudanese s for ث (as ar_eg ˈsawɾa)
+    ko_kp: ["혁명", "hjʌŋmjʌŋ"],  // 국립국어원 우리말샘 혁명 + 북한어 compounds "혁명 (革命) [형명] … 혁명가극 「명사」 「북한어」 『문학』 피바다식 가극의 … 북한식 가극 작품. 혁명가요 「북한어」" https://opendict.korean.go.kr/search/searchResult?query=혁명; IPA: 우리말샘 pronunciation [형명]; same as ko row hjʌŋmjʌŋ
+    ln: ["mbóngwáná", "mbóŋɡwáná"],  // Lingala Wikipedia article Mbóngwáná (the ln sitelink of Wikidata Q10931 'revolution') "'''Mbóngwáná''', '''bobóngwani''' tǒ '''bobóngoli bokonzi''' ezalí bobóngoli ya mbálákáká." https://ln.wikipedia.org/wiki/Mbóngwáná; IPA: Tone-marked spelling read as the row does (mɔ́tɔ mɔ́tɔ); ng before a vowel = ŋɡ
+    tn: ["tsuololo", "tsuololo"],  // Matumo, Setswana-English-Setswana Dictionary (1993), English-Setswana part "revolution N., tsuololo; borukhutlho; a revolving, ... / revolt v.i., tsuolola; rebellion N., tsuololo (OCR 'tsuololé')" https://archive.org/details/setswana-en; IPA: Row reads Tswana letters directly
+    rif: ["ⵜⴰⵏⴻⵛⵔⴰ", "θanəʃɾa"],  // fr.wiktionary 'révolution', translation table (Tarifit): tanecra (f), tinecriwin (fp) "{{T|rif}} : tanecra (f), tinecriwin (fp)" https://fr.wiktionary.org/wiki/r%C3%A9volution; IPA: Latin tanecra put into the row's Tifinagh, with e=ⴻ/ə, c=ⵛ/ʃ and r=ɾ, as in the row's ⵙⵙⴻⴽⴽⵯⴰⵔ /sːəkːʷaɾ/ [verifier: The word is confirmed in fr.wiktionary. The IPA needs one fix: the Tarifit row always writes ⵜ as spirantized θ (ⵜⵎⵙⵙⵉ θmesːi, ⵜⴰⵎⵎⵏⵜ θamːənt, ⵜⴰⴷⴷⴰⵔⵜ θadːaɾt),]
+    mfe: ["revolisyon", "ʁevolisjɔ̃"],  // LALIT Mauritian Creole–English dictionary "revolisyon (n) revolution" https://www.lalitmauritius.org/en/dictionary.html?letter=r; IPA: Phonemic orthography; -yon = /jɔ̃/ as in row papiyon /papijɔ̃/, r = ʁ
+    hak_hl: ["革命", "kiet˥ min˧˧"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw Hakka data), entry 革命 "以武力來推翻舊有之政權或勢力，且建立新有的政權或秩序。 p: 四⃞gied²min⁵⁵ 海⃞gied⁵min³³" https://www.moedict.tw/h/革命.json; IPA: Dictionary Hailu (海) reading gied⁵ min³³, converted with the row's conventions: g = /k/; entering tone 5 = ˥ (as in 雪 siet˥); 33 = ˧˧ (as in 象 sioŋ˧˧)
+    rar: ["ʻōrureʻau", "ʔoːɾuɾeʔau"],  // Dictionary of Cook Islands Languages, Rarotonga(n) (Buse & Taringa) "‘ōrure‘au ... 1. Rebel(lion), revolt, mutiny, riot, revolution ... Nāna i ‘akatupu i te ‘ōrure‘au ki taua ‘enua. He brought about the revolution in that country" https://rarotonga.cookislandsdictionary.com/search?keywords=revolution; IPA: regular orthography; row writes ʻ as ʔ and r as ɾ (rā /ɾaː, ʻētū /ʔeːtuː)
+    wls: ["maveu", "maveu"],  // Rensch 1984, Dictionnaire wallisien-français, p. 277 "maveu, maveuveu — s. Révolution, révolte, désordre, émeute, trouble. v. stat. Être en désordre, en émoi, confus, agité" https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography. Note: in the PDF text the headwords and definitions sit in separate columns. I matched them by order and checked against Tongan maveu 'uproar, commotion'. A reviewer should confirm on the page image.
   }
 };

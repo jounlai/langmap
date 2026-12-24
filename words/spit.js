@@ -546,6 +546,16 @@ WORDS.spit = {
     tkl: "plain",
     kwk: "plain",
     p_dra: "plain",
+    mfe: "craccare",
+    eu: "plain",
+    wa: "plain",
+    csb: "plivati",
+    bxr: "plain",
+    esu: "plain",
+    wls: "plain",
+    rar: "plain",
+    liv: "plain",
+    slr: "tupkur",
   },
   family2: {
     pdc: "spiwan",
@@ -1055,5 +1065,15 @@ WORDS.spit = {
     tkl: ["anu", "anu"],  // POLLEX-Online, entry OC.QANU.3 (Tokelau, Simona 1986 Tokelau Dictionary) "Tokelau | Anu | Spit, spittoon" https://pollex.org.nz/entry/qanu.3/; IPA: regular orthography read as written
     kwk: ["kwisʼid", "kʷisʔid"],  // FirstVoices Kwak'wala dictionary "kwis'id | spit, to (also kwisa | spitting)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=spit&domain=translation&types=word; IPA: U'mista orthography: kw→kʷ, '→ʔ
     p_dra: ["*tup-", "tup"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *tup- Meaning : to spit : Proto-South Dravidian: *tup- Proto-Telugu : *tupp- Proto-Gondi-Kui : *sū̆p- Proto-North Dravidian : *tup-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=spit&method_meaning=substring; IPA: Reconstruction notation read as written, like the row's *uṇ /uɳ
+    mfe: ["krase", "kʁase"],  // LALIT Mauritian Creole–English dictionary (lalitmauritius.org/en/dictionary.html?letter=k) "kras (v) Variation(s): krase 1. to spit 2. to disrespect" https://www.lalitmauritius.org/en/dictionary.html?letter=k; IPA: Phonemic Kreol Morisien orthography as the row uses it (long verb form like morde; r written ʁ as in nwaʁ, fʁomaz)
+    eu: ["listua bota / tu egin", "lis̺tua bota / tu eɣin"],  // Elhuyar hiztegia en>eu 'spit (to)'; Elhuyar eu>en 'listu' "spit (to) vi./vt. [expel saliva] listua bota, txistua bota, tu egin; listu: listua bota : to spit" https://hiztegiak.elhuyar.eus/en_eu/spit%20(to); IPA: Basque spelling is regular. Matches the row's style: s→s̺ (abestu /abes̺tu), egin→eɣin (lo egin /lo eɣin)
+    wa: ["raetchî", "ʀɛtʃiː"],  // en.wiktionary 'raetchî' (Walloon); fr.wiktionary 'cracher' translations "raetchî /ʀɛ.t͡ʃiː/ — to spit; fr: {{trad+|wa|raetchî}}" https://en.wiktionary.org/wiki/raetch%C3%AE; IPA: Dictionary IPA from the Wiktionary pronunciation
+    csb: ["plëwac", "ˈplɜvats"],  // Polish Wiktionary, Kashubian entry plëwac (kaikki plwiktionary) "plëwac (czasownik): pluć" https://pl.wiktionary.org/wiki/plëwac; IPA: regular Kashubian orthography as used in the row (ë=/ɜ/, w=/v/, c=/ts/, cf. spiéwac /ˈspjevats/)
+    bxr: ["нёлбохо", "nʲɔlbɔxɔ"],  // Russian Wiktionary, Buryat entry нёлбохо; ru.wiktionary 'плевать' translations "нёлбохо (гл bua): # плевать ; плевать: bua=[[нёлбохо]]" https://ru.wiktionary.org/wiki/нёлбохо; IPA: regular Buryat Cyrillic orthography as used in row (о=/ɔ/ as бороо /bɔrɔː/, х=/x/, -хо infinitive like ууха /uːxa/)
+    esu: ["qecirtuq", "qətʃiʁtuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 (archive.org) "qeciq spittle # and qecir- to spit # qecirtuq 'he spit'; qeciraa 'he spit at it'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Row orthography: e = ə, c = tʃ (ciun /tʃiun/), r = ʁ (mertuq /məʁtuq/); 3sg intransitive as row nerʼuq
+    wls: ["puʻaki", "puʔaki"],  // POLLEX-Online, East Uvea reflex of PN *pu-qaki (Rensch) "PN.PU-QAKI | Puʔaki | Spit out | (Rch)" https://pollex.org.nz/language/east-uvea/; IPA: Row orthography; ʻ = ʔ as in row faʻē /faʔeː/
+    rar: ["tutuʻa", "tutuʔa"],  // POLLEX-Online, Rarotongan reflex of CE *tufa (Savage 1962 Dictionary of the Maori Language of Rarotonga) "CE.TUFA.2 | Tu/tuʔa/ | Spit | (Sve)" https://pollex.org.nz/language/rarotongan/; IPA: Row orthography ʻ = ʔ (row aʻi /aʔi/)
+    liv: ["siļgõ", "ˈsiʎɡə"],  // English Wiktionary via kaikki (Livonian) "siļgõ verb :: to spit (expectorate) /ˈsiʎɡə/"; IPA: Source IPA; infinitive -õ like sīedõ 'eat'
+    slr: ["tüxürğüsi", "tʰyxurɣysi"],  // English Wiktionary via kaikki (Salar) "tüxürğüsi verb :: to spit /tʰyxur(ɣysi)/ (present tüxürer, past tükürci); from Proto-Turkic *tüpkür-"; IPA: Source IPA; -ğüsi infinitive like row's yiğüsi /jiɣysi/
   }
 };

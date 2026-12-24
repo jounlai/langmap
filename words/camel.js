@@ -826,6 +826,11 @@ WORDS.camel = {
     nxq: "luotuo",
     dzg: "plain",
     ets: "alghem",
+    st: "gamal",
+    zgh: "alghem",
+    tyz: "plain",
+    mtq: "luotuo",
+    ltg: "gamal",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1596,5 +1601,10 @@ WORDS.camel = {
     nxq: ["loqto", "lø˨˩tʰø˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "loqto lø²¹tʰø³³ COM 名 n 骆驼 camel" https://cloud-api.webonary.org/v1/search/entry/naxi?text=camel; IPA: Dictionary IPA, tones converted to tone letters
     dzg: ["goni", "ɡʷɔ̀nɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "goni ɡʷɔ̀nɪ́ n. chameau dromedary, camel Yîni goni ŋa cussu. La viande du chameau a un bon goût." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=chameau; IPA: Dictionary transcription
     ets: ["lakumi", "lakumi"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "lakumi [lakumi] n Camel" https://cloud-api.webonary.org/v1/search/entry/etsako?text=camel; IPA: Dictionary IPA
+    st: ["kamele", "kamele"],  // Freelang English-Sesotho online dictionary; Casalis, English-Sotho Vocabulary (1905), archive.org "Freelang: camel dikamele; camel kamele | Casalis: Dromedary, n. kamele ea ..." https://www.freelang.net/online/sesotho.php; IPA: Regular Sesotho orthography, as the row
+    zgh: ["ⴰⵍⵖⵎ", "alʁəm"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "2098. [alɣm] var. [arem] n. — chameau, dromadaire (the OCR shows ɣ as y); also 3738. [aram] var. [alɣm, arem] — dromadaire, chameau" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; ɣ = ʁ and schwa before the final consonant as the row writes them (ⵉⵖⵙ iʁəs, ⴰⵙⵍⵎ asləm)
+    tyz: ["đà đà", "ɗaː˧˨ ɗaː˧˨"],  // Vietnamese Wiktionary, Tày entry 'đà đà' (via kaikki.org viwiktionary dump) "đà đà [ɗaː˧˨ ɗaː˧˨] (Thạch An – Tràng Định) — danh từ: lạc đà." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20T%C3%A0y/index.html; IPA: Wiktionary IPA, Thạch An – Tràng Định variety as in the row
+    mtq: ["lac đà", "laːk ɗaː"],  // Vietnamese Wiktionary, Mường entry 'lac đà' (via kaikki.org viwiktionary dump) "lac đà (danh từ) — lạc đà." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: a = aː, đ = ɗ (đác /ɗaːk/)
+    ltg: ["kameļs", "ˈkamʲælʲs"],  // Russian Wiktionary entry kameļs (Latgalian) "kameļs: # зоол. верблюд" https://ru.wiktionary.org/wiki/kameļs; IPA: row's Latgalian orthography rule (e=/æ/, ļ=/lʲ/, cf. dzeļvērte /ˈdzʲælʲvʲæːrtʲæ/)
   },
 };

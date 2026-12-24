@@ -182,6 +182,14 @@ WORDS.durian = {
     min: "duri",
     bjn: "duri",
     hil: "duri",
+    el: "other",
+    lv: "other",
+    sl: "duri",
+    eu: "duri",
+    udm: "english",
+    is: "other",
+    lbe: "english",
+    gd: "duri",
   },
   family2: {
     su: "duri",
@@ -310,5 +318,13 @@ WORDS.durian = {
     min: ["durian", "durian"],  // min.wiktionary durian (Indonesian entry glossed with Minangkabau durian) "durian: {{bahasa|id}} {{-n-|id}} # {{l|min|durian}}" https://min.wiktionary.org/wiki/durian; IPA: Regular Minangkabau spelling
     bjn: ["durian", "durian"],  // bjn.wiktionary durian (Banjar) "=={{bahasa|bjn}}== durian {{-n-|bjn}} # Durian # buah nang baduri kulitnya" https://bjn.wiktionary.org/wiki/durian; IPA: Regular Banjar spelling (row: banyu /baɲu, api /api)
     hil: ["durian", "duɾiˈan"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon, 1934; 2009 reprint) "durián, A tropical tree and its fruit, which is very enticing to eat, but has an offensive smell." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent marks final stress; r = /ɾ/ as in the row's libɾo
+    el: ["ντούριαν", "ˈduɾian"],  // el.wiktionary ντούριαν "{{ΔΦΑ|el|ˈdu.ɾi.an}} ... αγκαθωτό φρούτο με έντονη μυρωδιά και γεύση που φύεται στη Νοτιοανατολική Ασία" https://el.wiktionary.org/wiki/ντούριαν; IPA: Greek Wiktionary IPA, syllable dots dropped as in the row (νερό neˈɾo)
+    lv: ["duriāns", "ˈduriaːns"],  // Tēzaurs.lv (Latvian thesaurus dictionary), entry duriāns, source LPE "duriāns, vīriešu dzimtes 1. deklinācijas lietvārds — Kapoku dzimtas koku suga, ko kultivē DA Āzijā, tā lielajos dzeloņainajos augļos ..." https://tezaurs.lv/duri%C4%81ns; IPA: Regular Latvian orthography (ā = aː, fixed initial stress) as row ūdens /ˈuːdɛns/
+    sl: ["durian", "ˈduːrian"],  // Sprotni slovar slovenskega jezika (Fran.si), entry dúrian "dúrian samostalnik moškega spola 1. drevo z velikimi plodovi močnega vonja in okusa z bodečim ovojem ... 1.1 plod tega drevesa" https://fran.si/iskanje?View=1&Query=durian; IPA: Dictionary accent mark ú = long stressed u (row style ˈʋɔːda)
+    eu: ["durian", "duɾian"],  // Basque Wikipedia, article Durian "Durian Durio generoko zenbait zuhaitz-espezieren fruitu jangarria da." https://eu.wikipedia.org/wiki/Durian; IPA: Regular Basque orthography (single intervocalic r = tap)
+    udm: ["дуриан", "durian"],  // Udmurt Wikipedia, article Дуриан "Дуриан (лат. Durio) — Malvaceae семьяысь Азилэн эмъюм емышо куаро писпу." https://udm.wikipedia.org/wiki/Дуриан; IPA: Regular Udmurt Cyrillic orthography, as in the row's ву /vu
+    is: ["dáraaldin", "ˈtauːraˌaltɪn"],  // Icelandic Wikipedia, article Dáraaldin "Dáraaldin er ávöxtur trjáa af ættkvíslinni Durio sem vaxa í Suðaustur-Asíu ... þyrnóttu hýði." https://is.wikipedia.org/wiki/Dáraaldin; IPA: Regular Icelandic orthography as used in the row (d=/t/, á=/au/, long vowel in an open stressed syllable, ld=/lt/ as in eldur /ˈɛltʏr/)
+    lbe: ["дуриан", "durian"],  // Russian Wiktionary 'дуриан', Lak section (kaikki.org ruwiktionary Lak extract) "дуриан — сущ. (лакский) — дуриан (аналогично русскому слову)" https://ru.wiktionary.org/wiki/дуриан; IPA: Russian loan written as in Russian; row writes Russian loans phonemically without stress (самолет samalʲot, Китай kitaj)
+    gd: ["durian", "ˈd̪uɾian"],  // Am Faclair Beag (faclair.com), entry durian "durian /durian/ fir. iol. -aichean durian (genus durio); có dhibh a dh'ith an durian? which of you two ate the durian?" https://www.faclair.com/?txtSearch=durian; IPA: Source IPA /durian/ (Faclair d = unaspirated dental, r = tap), written in the row's en.wiktionary-style notation with initial stress
   },
 };

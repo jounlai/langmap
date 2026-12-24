@@ -676,6 +676,25 @@ WORDS.horn = {
     deg: "plain",
     abe: "plain",
     pkar: "plain",
+    nds: "kerh",
+    nl_be: "kerh",
+    es_cr: "cacho",
+    es_hn: "cacho",
+    es_ni: "cacho",
+    es_sv: "cacho",
+    es_bo: "cacho",
+    es_py: "kerh",
+    fr_sn: "kerh",
+    pt_mz: "kerh",
+    mfe: "kerh",
+    ltg: "ragas",
+    rar: "plain",
+    wls: "plain",
+    fit: "sarwe",
+    ia: "kerh",
+    tlh: "plain",
+    ptai: "qaw",
+    pmay: "plain",
   },
   family2: {
     pt: "kerh",
@@ -1332,5 +1351,24 @@ WORDS.horn = {
     deg: ["ụkpan", "ʊkpan"],  // Rosetta Project Degema Swadesh List (archive.org rosettaproject_deg_swadesh-1) "horn: ʊkpán" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped as row (utóm → utom); ʊ written ụ
     abe: ["askan", "askan"],  // Rosetta Project Western Abenaki Swadesh List (archive.org rosettaproject_abe_swadesh-1) "horn: askan" https://archive.org/download/rosettaproject_abe_swadesh-1/abe.txt; IPA: orthography read as written, as row oskan /oskan
     pkar: ["*kra-", "kra"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 157-158 gives *rka-) "Proto-Kartvelian: *kra- / Russian meaning: рог / English meaning: horn / Georgian: rka- / Laz: kra-, kia- / ЭСКЯ 157-158 (*rka-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=horn&method_meaning=substring; IPA: reconstruction notation as the database gives it; row style
+    nds: ["Hoorn", "hoːɐn"],  // de.wiktionary 'Horn' translation table "{{Ü|nds|Hoorn}}" https://de.wiktionary.org/wiki/Horn; IPA: row orthography rules: oo → oː, postvocalic r → ɐ (Hoor /hoːɐ, Eer /eːɐ)
+    nl_be: ["hoorn", "ɦoːrn"],  // nl.wiktionary 'hoorn'; en.wiktionary 'hoorn' "nl: 'hard en meestal gebogen uitsteeksel aan de kop van verschillende dieren'; en: {{IPA|nl|/ɦoːrn/}}" https://nl.wiktionary.org/wiki/hoorn; IPA: en.wiktionary IPA; row uses ɦ (gezondheid /ɣəˈzɔntɦɛit)
+    es_cr: ["cacho", "ˈkatʃo"],  // ASALE Diccionario de americanismos 'cacho' I.1 "cacho I. 1. m. Mx:SE, Gu, Ho, ES, Ni, CR, Pa, RD, Co, Ve, Ec, Pe, Bo, Ch, Ar:O. Cuerno de animal, en especial el del ganado vacuno." https://www.asale.org/damer/cacho; IPA: regular Spanish orthography; matches es_gt/es_pe cacho /ˈkatʃo/
+    es_hn: ["cacho", "ˈkatʃo"],  // ASALE Diccionario de americanismos 'cacho' I.1 (Ho) "cacho I. 1. m. ... Gu, Ho, ES, Ni, CR ... Cuerno de animal, en especial el del ganado vacuno." https://www.asale.org/damer/cacho; IPA: regular Spanish orthography; as es_gt cacho /ˈkatʃo/
+    es_ni: ["cacho", "ˈkatʃo"],  // ASALE Diccionario de americanismos 'cacho' I.1 (Ni) "cacho I. 1. m. ... Gu, Ho, ES, Ni, CR ... Cuerno de animal, en especial el del ganado vacuno." https://www.asale.org/damer/cacho; IPA: regular Spanish orthography; as es_gt cacho /ˈkatʃo/
+    es_sv: ["cacho", "ˈkatʃo"],  // ASALE Diccionario de americanismos 'cacho' I.1 (ES) "cacho I. 1. m. ... Gu, Ho, ES, Ni, CR ... Cuerno de animal, en especial el del ganado vacuno." https://www.asale.org/damer/cacho; IPA: regular Spanish orthography; as es_gt cacho /ˈkatʃo/
+    es_bo: ["cacho", "ˈkatʃo"],  // ASALE Diccionario de americanismos 'cacho' I.1 (Bo) "cacho I. 1. m. ... Ec, Pe, Bo, Ch, Ar:O. Cuerno de animal, en especial el del ganado vacuno." https://www.asale.org/damer/cacho; IPA: regular Spanish orthography; as es_pe cacho /ˈkatʃo/
+    es_py: ["cuerno", "ˈkweɾno"],  // en.wiktionary 'cuerno' (Spanish); DAmer 'cacho' I.1 does not list Py, so the general word is used "cuerno: horn (of an animal); DAmer cacho country list: 'Mx:SE, Gu, Ho, ES, Ni, CR, Pa, RD, Co, Ve, Ec, Pe, Bo, Ch, Ar:O' (no Py)" https://en.wiktionary.org/wiki/cuerno; IPA: Wiktionary IPA /ˈkweɾno/ as in es_ar/es_uy rows
+    fr_sn: ["corne", "kɔʁn"],  // fr.wiktionary 'corne' "'''corne''' {{pron|kɔʁn|fr}} {{f}}" https://fr.wiktionary.org/wiki/corne; IPA: Wiktionary IPA; same as fr_af/fr_ci rows
+    pt_mz: ["corno", "ˈkoɾnu"],  // en.wiktionary 'corno' (Portuguese, pt-IPA|côrno) "# horn (growth on the heads of certain animals)" https://en.wiktionary.org/wiki/corno; IPA: pt-IPA from côrno, European style; row final -o → u (fogo /ˈfoɡu)
+    mfe: ["korn", "kɔʁn"],  // LALIT Mauritian Creole–English dictionary "korn (n) horn, horns, pu enn serf" https://www.lalitmauritius.org/en/dictionary.html?letter=k; IPA: Phonemic orthography; r = ʁ as in row nwar /nwaʁ/; closed-syllable o as ɔ
+    ltg: ["rogs", "rɔks"],  // Russian Wiktionary 'rogs' (Latgalian), via kaikki.org ruwiktionary Latgalian extract "rogs — сущ. — рог, рожок | горн | острая скала, утёс" https://ru.wiktionary.org/wiki/rogs; IPA: Latgalian orthography rule the row uses: o = ɔ, final obstruent devoicing before -s (gods ɡɔts, lads lats)
+    rar: ["kō", "koː"],  // Dictionary of Cook Islands Languages, Rarotonga(n) (Buse & Taringa) "kō ... Rarotonga(n) 1. Horn. Kua tāpekā'ia te taura ki runga i te kō o te puakatoro. The rope was tied to the cow's horns." https://rarotonga.cookislandsdictionary.com/search?keywords=horn; IPA: regular orthography; macron = long vowel as in row samples
+    wls: ["nifo", "nifo"],  // Rensch 1984, Dictionnaire wallisien-français, p. 295 "nifo — s. Dent; kau nifo mâchoire; toketa nifo dentiste. Corne; nifo 'i tao corne de chèvre." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography
+    fit: ["sarvi", "ˈsɑrʋi"],  // Isof Meänkieli–svenska–meänkieli ordbok, h_swefit.xml "<l pos="s">horn</l> → sarvi, torvi" https://sprakresurser.isof.se/meankieli/h_swefit.xml; IPA: row orthography rules (vesi /ˈʋesi, kaikki /ˈkɑikːi)
+    ia: ["corno", "ˈkorno"],  // Interlingua-English Dictionary (Gode 1951), online search at interlingua.com/ied/cerca "corno n horn (1. "horn of cattle, sheep, goats, etc."; 2. material of which horns are composed ...)" https://interlingua.com/ied/cerca/?edit%5Bkeys%5D=corno; IPA: Regular Interlingua orthography, the same rule the row already uses (foco /ˈfoko/, cortice /ˈkortitse/); stress on the penult
+    tlh: ["pu'", "pʰuʔ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-11-p.xml), sources KLI mailing list 2018.08.31 and The Little Prince "pu' | n:3,body | horn — This refers to the horn of an animal. ... It takes the plural suffix -Du'." https://github.com/De7vID/klingon-assistant-data; IPA: Row's regular Klingon mapping: p→pʰ (cf. puq /pʰuqʰ/), ' → ʔ
+    ptai: ["*qaw", "qaw"],  // English Wiktionary Reconstruction:Proto-Tai/qawᴬ (Pittayaporn notation) "Proto-Tai *qawᴬ Noun # horn; Descendants: Proto-Southwestern Tai *qawᴬ² > Thai เขา, Lao ເຂົາ, Shan ၶဝ်; Northern Tai Zhuang gaeu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tai/qawᴬ; IPA: Reconstruction notation; tone letter dropped as in the row's other cells
+    pmay: ["*ʔuukʼaaʔ", "ʔuːkʼaːʔ"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), HORN section p. 363 "HORN — pM *7uuk'aa7 — WASw 7itx'aam s cuernos; QAN uk'a7 s cuerno, cacho // horn; AKA yuk'a7 cuerno, cacho" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 = ʔ and k' = kʼ, as in the row (fire *qʼaʔqʼ, drink *ʔukʼ); doubled vowels long
   }
 };

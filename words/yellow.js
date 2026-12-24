@@ -991,6 +991,8 @@ WORDS.yellow = {
     enq: "plain",
     bnn: "plain",
     szy: "plain",
+    yur: "plain",
+    p_kor: "nor",
   },
   family2: {
     sd: "pita",
@@ -1939,5 +1941,7 @@ WORDS.yellow = {
     enq: ["salyepae", "saʎepae"],  // Lang, Adrianne (1973) Enga Dictionary with English Index, Pacific Linguistics C-20, ANU "salyepae (M) at yellow; satenge, talyepae (T). [M = Mai (Mae) dialect]; English index: yellow; salyepae" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: row rule ly=ʎ (row kambilyo /kambiʎo/, lyaa /ʎaː/); -pae adjective like row green sakapae
     bnn: ["madiav", "madiav"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 郡群布農語 "madiav | 郡群布農語 | 黃色" https://e-dictionary.ilrdf.org.tw/; IPA: regular orthography; ma- colour adjective like row madanghas red
     szy: ["takuliyaw", "takulijaw"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "takuliyaw | 黃色" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: y→j (ayam /ajam/)
+    yur: ["teeʼnpʼeloy", "tiʔnpʼelɔj"],  // Yurok Language Project online dictionary (UC Berkeley) "tee'np'eloy be yellow" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row rules ee = i (kopeen /kɔpin/), o = ɔ, y = j, ' = ʔ, p' = pʼ; same -oy colour stative as pekoyoh 'red'
+    p_kor: ["*nurɨ-", "nurɨ"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 114, KED 357 "Proto-Korean: *nùrɨ́- Meaning: yellow Russian meaning: желтый Modern Korean: nurɨ-, norɨ- Middle Korean: nùrɨ́-" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=yellow&method_meaning=substring; IPA: Tone marks dropped as the row does; stem hyphen kept in the surface only (*kɨh- / kɨh)
   },
 };

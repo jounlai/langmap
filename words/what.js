@@ -752,6 +752,16 @@ WORDS.what = {
     p_sit: "plain",
     ohu: "mi",
     okz: "plain",
+    ki: "plain",
+    sgs: "kwid",
+    wls: "haa",
+    fkv: "mi",
+    yrl: "plain",
+    hai: "plain",
+    p_tun: "plain",
+    pkar: "plain",
+    pban: "plain",
+    psem: "ma",
   },
   family2: {
     zh_km: "plain",
@@ -1474,5 +1484,15 @@ WORDS.what = {
     p_sit: ["*(b/m)a-y", "(b/m)a-j"],  // STEDT etymon #167 (Matisoff HPTB p.488) "#167 PTB *(b/m)a-y WHAT. This high-frequency morpheme shows alternation between labial stop and labial nasal." https://stedtdb.johnblowe.com/etymon/167; IPA: Row's STEDT notation, y → j
     ohu: ["mi", "mi"],  // Új magyar etimológiai szótár (ÚESz), entry mi² "mi² A: 12. sz. vége/ meret [r.]; mic (HB.) ... J: 1. 12. sz. vége/ 'miféle dolog, tárgy? | was?' (HB.)" https://uesz.nytud.hu/files/uesz-M.pdf; IPA: Hungarian orthography; Halotti beszéd (12th c.) mic 'what (pl.)'
     okz: ["អវិ", "wiː"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. ʼavi "ʼavi /wiː/. [Mod. អ្វី ʼvī ~ អី ʼī] 1. pro., interr. What? 2. pro., indef. Whatever; something, anything. K.76:5 (A.D. 578-677); K.562B:12" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
+    ki: ["kĩ", "ke"],  // fr.wiktionary 'kĩ' (kikuyu), pronom interrogatif; listed in fr.wiktionary 'quoi' translations "=== pronom interrogatif ki === '''kĩ''' # Quoi." https://fr.wiktionary.org/wiki/kĩ; IPA: row rule ĩ → e (ihĩndĩ /ihende, itumbĩ /itumbe)
+    sgs: ["kas", "kas"],  // Czech Wiktionary, Samogitian 'kas' "kas — pron — 1. kdo 2. co" https://cs.wiktionary.org/wiki/kas; IPA: Regular orthography, letter by letter (the row writes balts /balts/)
+    wls: ["koteā", "koteaː"],  // Rensch 1984, Dictionnaire wallisien-français, p. 206 "kotea [kotea:] — pron. inter. Quoi? (also under 'a: "Quoi, que; kotea? qu'est-ce que c'est? quoi?")" https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: Rensch's pronunciation bracket [kotea:] marks final long a; row writes length with macron/ː (faʻē /faʔeː)
+    fkv: ["mikä", "ˈmikæ"],  // Kven–Norwegian dictionary source, giellalt/dict-fkv-nob Pron_fkvnob.xml "<l>mikä</l> … <t>hva</t> <t>hvilken</t> <t>som</t>; example 'Mikä oon sinun favorittifäri?'" https://github.com/giellalt/dict-fkv-nob; IPA: row orthography rule (ä→æ)
+    yrl: ["maã", "maˈã"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "maã 1 (pron. interr.) - 1. que? o que? 2. qual?" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: row orthography; final stressed nasal vowel
+    hai: ["gúus", "ɡúːs"],  // Lachler, Dictionary of Alaskan Haida (2010) "gúus interrogative. what? ·Gúus g̱idéed uu dúujaay ḵángaang? What is the cat dreaming about?" https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: g=ɡ, úu=úː
+    p_tun: ["*xia", "xia"],  // EDAL Tungus-Manchu etymology (starlingdb.org /data/alt/tunget) "Proto-Tungus-Manchu: *xia (*xai) Meaning: 1 what 2 who ... Spoken Manchu: ai 1; Ulcha: χaj 1; Orok: xai 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=what&method_meaning=substring; IPA: Starred form taken as written, like the row's other cells (*amban → amban)
+    pkar: ["*ma-", "ma"],  // Starostin, Kartvelian etymology database (starlingdb.org /data/kart/kartet; ЭСКЯ 124, EWK 226-227) "Proto-Kartvelian: *ma- Russian meaning: что English meaning: what ... Megrel: mu- Svan: mä-j, ma-j Laz: mu-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=what&method_meaning=substring; IPA: Row writes the root without asterisk and hyphen (*deda- → deda)
+    pban: ["*-í", "-í"],  // Bantu Lexical Reconstructions 3 (BLR3, RMCA Tervuren), main reconstruction 6432 "6432 | í | H (N 7) | what ?" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR notation as in the row; glyph iA = í (high tone), cited as a stem with hyphen like other pban cells
+    psem: ["*ma(h)", "ma(h)"],  // StarLing Tower of Babel, Semitic etymology (semet) no. 3094 "Proto-Semitic: *ma(h) ... Meaning: what? Akkadian: mā 'what!' Ugaritic: mh Phoenician: m Hebrew: mā" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=what; IPA: Reconstruction notation as printed, optional h kept in brackets
   }
 };

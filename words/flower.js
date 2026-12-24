@@ -762,6 +762,23 @@ WORDS.flower = {
     vi_mid: "hua",
     pban: "dubaa",
     otk: "cecek",
+    ln: "flos",
+    mai: "phulla",
+    awa: "phulla",
+    kab: "plain",
+    sah: "plain",
+    zdj: "plain",
+    yua: "plain",
+    nmf: "plain",
+    tsj: "mentog",
+    swb: "plain",
+    wbp: "plain",
+    liv: "plain",
+    frr_amr: "blomo",
+    cic: "plain",
+    rsk: "kvetu",
+    psem: "plain",
+    p_kor: "plain",
   },
   family2: {
     ku: "gul",
@@ -1313,7 +1330,7 @@ WORDS.flower = {
     zh: ["花", "xwa˥"],  // Wiktionary Module:dialect synonyms/zh/花朵 Formal (花朵/花) 花; NorthEuraLex 花, WOLD hua1; IPA Wiktionary 花 /xu̯ä⁵⁵/ (row writes 花 as xwa, cf. 棉花)
     zh_cd: ["花", "xua˥˥"],  // Wiktionary Module:dialect synonyms/zh/花朵 Chengdu 花; liusinitic Chengdu FLOWER 花; IPA Wiktionary 花 Chengdu /xua⁵⁵/
     zh_hf: ["花", "xua˨˩˨"],  // Wiktionary Module:dialect synonyms/zh/花朵 Hefei 花; reading MCPDict 合肥 花 xua ① (212)
-    zh_jh: ["花", "xuɑ˧˩"],  // Wiktionary Module:dialect synonyms/zh/花朵 Nanjing 花; liusinitic Nanjing FLOWER 花 xuɑ³¹
+    zh_jh: ["花", "xua˧˩"],  // IPA written with the row's MCPDict a (棉花, 葵花 xua˧˩); Wiktionary Module:dialect synonyms/zh/花朵 Nanjing 花; liusinitic Nanjing FLOWER 花 xuɑ³¹
     zh_jn: ["花", "xua˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/花朵 Jinan 花; reading MCPDict 济南 花 xua 陰平213 (liusinitic Jinan gives erhua xuar²¹⁴)
     zh_nj: ["花", "xua˧˩"],  // Wiktionary Module:dialect synonyms/zh/花朵 Nanjing 花; liusinitic Nanjing 花 xuɑ³¹; IPA Wiktionary 花 Nanjing /xua³¹/
     zh_sc: ["花", "xua˥"],  // Wiktionary Module:dialect synonyms/zh/花朵 Chengdu 花; liusinitic Chengdu FLOWER 花; IPA Wiktionary 花 Chengdu /xua⁵⁵/
@@ -1494,5 +1511,22 @@ WORDS.flower = {
     vi_mid: ["hoa", "hwaː˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "hoa: flor: flos, oris; hoè, idem; hoa nở: a flor abrirse: florem aperiri (translation: HOA : Hoa, bông)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: oa = waː (as the vi row hoa hwaː˧), ngang ˧
     pban: ["*-dʊ̀bà", "-dʊ̀bà"],  // Bastin et al., Bantu Lexical Reconstructions 3 (RMCA online), no. 1158 "MAIN 1158 *dʊ̀bà LL (N 5/6, (7/8), 14/6) English flower French fleur — Regions 4: SW Ce NE SE; Zones 10: D E G J K L M N P S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=flower; IPA: BLR form with tones (LL; image codes uMG = ʊ̀, aG = à), stem with hyphen as the row
     otk: ["𐰲𐰲𐰚", "tʃetʃek"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. çeçek (archive.org) "çeçek 'flower', hence metaph. 'a skin eruption' ... Uyğ. viii ff. Bud. çeçek is used as the equivalent of Sanskrit Puṣpa; Chinese hua 'flower' TT V 20, Suv. 137, 18" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; č = tʃ as the row's tabɣatʃ; runic č + č + k² with unwritten front e, as the row writes Uyghur-attested words in runic (jæmiʃ 𐰘𐰢𐰃𐱁)
+    ln: ["fololo", "fololo"],  // en.wiktionary fololo (Lingala), via the kaikki.org Lingala extract "fololo (noun) — flower" https://en.wiktionary.org/wiki/fololo; IPA: Regular Lingala spelling; the row writes IPA the same as the spelling (ndeke /ndeke, makila /makila)
+    mai: ["फूल", "pʰuːl"],  // IE-CoR (lexibank/iecor), Maithili, meaning FLOWER "Maithili | flower | phūl | pʰul | फूल" https://iecor.clld.org/; IPA: IE-CoR phon pʰul; ू = uː in the row's Devanagari style (as bho/mag फूल pʰuːl)
+    awa: ["फूल", "pʰuːl"],  // Awadhi Wikipedia, article फूल (lead sentence) "'''फूल''' फूल वाला पौधन में मिलय जाए वाला एक अइसन संरचना होय जवने परागण कय खातिर बना अहै" https://awa.wikipedia.org/wiki/फूल; IPA: Regular Devanagari reading: फ = pʰ, ू = uː (the same as hi/bho/mag फूल pʰuːl)
+    kab: ["tajeǧǧigt", "taʒədʒːiɡt"],  // French Wiktionary, fleur, translations (kabyle) "* {{T|kab}} : {{trad|kab|tajeǧǧigt|f}}, {{trad|kab|tijeǧǧigin|fp}}" https://fr.wiktionary.org/wiki/fleur; IPA: Kabyle Latin orthography (j=ʒ, ǧ=dʒ, doubled = long, e=ə), row style without spirantisation (times /timəs)
+    sah: ["чэчик", "tʃeˈtʃik"],  // English Wiktionary (kaikki) Yakut чэчик; fr.wiktionary fleur translations; ru.wiktionary цветок translations "чэчик noun 'flower'; fr: sah:чэчик; ru: sah: чэчик, сибэкки"; IPA: regular Sakha orthography (ч=tʃ, э=e) with final stress as in row (ийэ /iˈje, толору /toloˈru)
+    zdj: ["ɓaua", "ɓaua"],  // fr.wiktionary fleur, translation table "zdj: ɓaua|tr=baua"; IPA: regular orthography with implosive ɓ as row (ɓingu /ɓiŋɡu)
+    yua: ["lool", "loːl"],  // es.wiktionary (kaikki eswiktionary) Maya yucateco lool "lool (noun) /lòːl/ :: Flor"; IPA: es.wiktionary IPA /lòːl/; row omits tone marks (sunflower=lool kʼiin /loːl kʼiːn)
+    nmf: ["won", "won"],  // STEDT (Bhat 1969; Brown 1837 'Tangkhul (Standard)'; Marrison 1967 a◦won) "won | flower | Tangkhul | Bhat 69 TNV; won | flower | Tangkhul (Standard) | Brown 37 Indo"; IPA: Bhat 1969 phonetic transcription
+    tsj: ["meto", "meto"],  // STEDT (Andvik 1993), Tsangla (Central) "meto | flower | Tsangla (Central) | Andvik 93"; IPA: Andvik's phonemic transcription
+    swb: ["fulera", "fulera"],  // French Wiktionary (via kaikki.org frwiktionary Shimaoré), fulera "fulera — Nom commun: Fleur." https://fr.wiktionary.org/wiki/fulera; IPA: Phonemic spelling; the row writes IPA identical to the surface
+    wbp: ["jinjirla", "ɟiɲɟiɭa"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "jinjirla nm. 1 • flower, bloom, blossom." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: j=ɟ and nj=ɲɟ as in the row's linji /liɲɟi/; rl=ɭ as in warlu /waɭu/
+    liv: ["puțkõz / ēdrõm", "ˈpuckəz / ˈeːdrəm"],  // English Wiktionary via kaikki (Livonian) "puțkõz noun :: flower /ˈpuckəz/ (From Proto-Finnic *pucki); ēdrõm noun :: flower /ˈeːdrəm/ (From Proto-Finnic *häidermä)"; IPA: Source IPA
+    frr_amr: ["bluum", "bluːm"],  // English Wiktionary via kaikki (North Frisian, tagged Föhr-Amrum) "bluum noun ['flower'] (Föhr-Amrum, feminine; plural blööme)"; IPA: Row orthography uu=uː (cf. buum buːm, muun muːn, struum struːm)
+    cic: ["paka̱liʼ", "pakãːliʔ"],  // English Wiktionary via kaikki (Chickasaw) "paka̱liꞌ noun :: flower /pa.kãː.liʔ/"; IPA: Source IPA (syllable dots removed)
+    rsk: ["квет", "kvɛt"],  // English Wiktionary via kaikki (Pannonian Rusyn) "квет noun :: flower :: [ˈkvɛt]"; IPA: Source IPA (monosyllable, no stress mark as in мац /mats/)
+    psem: ["*piraḫ-", "piraχ"],  // Starostin, Tower of Babel: Semitic etymology (semet) #1861 "Proto-Semitic: *piraḫ- Meaning: 'sprout' 1, 'flower' 2 ... Hebrew: peraḥ 2 Syrian Aramaic: parḥ- 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=flower&method_meaning=substring; IPA: reconstruction notation; ḫ→χ as in the row's *ḫamš- /χamʃ
+    p_kor: ["*koc", "kotʃ"],  // Starostin, Tower of Babel: Korean etymology (koret), *kòč 'flower' (Nam 54, KED 174) "Proto-Korean: *kòč Meaning: flower ... Modern Korean: k:ot [k:očh] Middle Korean: kòč Comments: Nam 54, KED 174" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=flower&method_meaning=substring; IPA: reconstruction notation; pitch marks dropped [verifier: The word is confirmed. Pitch mark dropped and č→c to match the row's notation.]
   }
 };

@@ -691,6 +691,19 @@ WORDS.give = {
     dbl: "plain",
     deg: "plain",
     rap: "plain",
+    ar_sd: "plain",
+    iba: "plain",
+    cnh: "bey",
+    njo: "plain",
+    adi: "plain",
+    lep: "plain",
+    swb: "plain",
+    wbp: "plain",
+    sms: "plain",
+    ptai: "haw",
+    p_kor: "cwu",
+    p_jpn: "plain",
+    p_ryu: "plain",
   },
   family2: {
     ja: "plain",
@@ -1358,5 +1371,18 @@ WORDS.give = {
     dbl: ["wugal", "ˈwuɡal"],  // Rosetta Project Dyirbal Swadesh List "give: wugal (listed three times)" https://archive.org/download/rosettaproject_dbl_swadesh-1/dbl.txt; IPA: source; -l conjugation form as row drink gunyjal
     deg: ["kịyẹ", "kɪjɛ"],  // Rosetta Project Degema Swadesh List "give: kɪjɛ́" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source IPA, tones dropped; row letters ị = ɪ, ẹ = ɛ; bare stem as row eat ḍi
     rap: ["vaʻai", "vaʔai"],  // Rosetta Project Rapanui Swadesh List (archive.org rosettaproject_rap_swadesh-1) "give: vaʔai" https://archive.org/download/rosettaproject_rap_swadesh-1/rap.txt; IPA: row writes glottal as ʻ (vaʻe /vaʔe)
+    ar_sd: ["يدي", "jaddi"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Give, v. Adda. 'Ata ... Addahu kiswa (he gave him a robe)' "give; may God give you serenity | aLLa yaddiy-k al-yagiyn; accord | adda | yaddiy" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins imperfect yaddiy; row cites imperfect 3sg; spelling as ar_eg يدي
+    iba: ["meri", "məri"],  // Malay Wiktionary, Iban verb 'meri' (via kaikki.org mswiktionary dump) "meri (kata kerja) — memberi. Contoh: 'Monica meri numbur telifon iya ngagai Cici.'" https://kaikki.org/mswiktionary/Bahasa%20Iban/index.html; IPA: Iban spelling as the row reads it (e = /ə/, as in penoh /pənoh/); active verb form like the row's ngirup
+    cnh: ["pe", "pe"],  // STEDT lexicon, Van Bik 2009 PKC, Lai (Hakha) "pèe-I, peek-II | give, offer | Lai (Hakha) | VanBik 09 PKC (rn=442225)" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=give&lg=Lai%20(Hakha); IPA: Van Bik transcription, stem I (the row cites stem I: eat ei, drink din). Tone and length dropped to match the row's plain IPA style.
+    njo: ["agütsü", "akətsə"],  // en.wiktionary 'agütsü' (Chungli Ao) via kaikki.org; STEDT Marrison 1967 and Weidert 1987 "agütsü verb: to give (Wiktionary); agütsü | give | Ao (Chungli) | Marrison 67; ³a³kɯt³tsɯʔ | give | Ao (Chungli) | Weidert 87 TBTo" https://kaikki.org/dictionary/Chungli%20Ao/; IPA: From the orthography rules in Chungli Ao Wiktionary entries: g = /k/ (agi /a.ki/), and the row writes ü as ə (tzü /tsə/). Weidert's a-kɯt-tsɯʔ confirms the k. Tones dropped as in the row.
+    adi: ["bi", "bi"],  // STEDT lexicon: Sun 1993 HCST (Padam-Mishing [Abor-Miri]) "bi | give | Padam-Mishing [Abor-Miri] | Sun J 93 HCST" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=give&lg=Padam; IPA: Phonemic transcription in the source. The row gives bare verb roots (eat dod, sleep ip).
+    lep: ["ᰓᰧ", "bi"],  // French Wiktionary ᰓᰧ (lepcha), ref. Plaisier 2007 "'''ᰓᰧ''' ''bi'' {{pron|bi|lep}} # Donner. variantes: ᰓᰧᰰᰶ; synonymes: ᰓᰨ, ᰓᰩᰰ" https://fr.wiktionary.org/wiki/ᰓᰧ; IPA: Source IPA /bi/
+    swb: ["uva", "uva"],  // French Wiktionary (via kaikki.org frwiktionary Shimaoré), uva "uva — Verbe: Donner." https://fr.wiktionary.org/wiki/uva; IPA: Phonemic spelling; u- infinitive like the row's unwa 'drink'
+    wbp: ["yinyi", "jiɲi"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "yinyi vs3b. 1 • give, donate, grant." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: y=j and ny=ɲ, as in the row's nyanyi /ɲaɲi/
+    sms: ["uʹvdded", "ˈuvʲdːʲɛd"],  // Giellatekno dict-fin-sms, src/V_finsms.xml "<l>antaa</l> → ... 'uʹvdded', ... 'uʹvdded proʹsttjõõzz' (give forgiveness)" https://github.com/giellalt/dict-fin-sms/blob/main/src/V_finsms.xml; IPA: The row's infinitive pattern: -ʹCCed → ˈ...Cːʲɛd (pueʹtted ˈpuɛtːʲɛd, käʹcǩǩed)
+    ptai: ["*haɰ", "haɰ"],  // en.Wiktionary Thai ให้ etymology (Pittayaporn 2009 Proto-Tai) "'Inherited from {{inh|th|tai-pro|*haɰꟲ||to give}}, from Late Middle Chinese 許 (to allow)'" https://en.wiktionary.org/wiki/ให้; IPA: Reconstruction notation with the tone letter dropped, as the row does (*ɓaɰ)
+    p_kor: ["*cu-", "tʃu"],  // Starostin, Tower of Babel: Korean etymology (koret), *čú- 'to give' (Liu 670, 673, HMCH 332, KED 435) "Proto-Korean: *čú- Meaning: to give ... Modern Korean: ču- Middle Korean: čù- 'give' Comments: Liu 670, 673, HMCH 332, KED 435" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=give&method_meaning=substring; IPA: verb in the row's *mek- form; pitch marks dropped [verifier: The word is confirmed. Pitch mark dropped and č→c to match the row (sleep *ca-). The verb hyphen follows eat *mek-.]
+    p_jpn: ["*kur-", "kur"],  // English Wiktionary, Reconstruction:Proto-Japonic/kur- "Verb (infinitive *kuri) # to give — Descendants: Old Japanese 呉 kuru > Japanese 呉れる kureru; Proto-Ryukyuan *kure" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kur-; IPA: reconstruction notation; verb stem with hyphen as in the row's *kupa- / *nəm-
+    p_ryu: ["*kure", "kure"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/kure "From Proto-Japonic *kuru 'to give'. Verb # to give — Descendants: Okinawan 呉ゆん kwiyun, Miyako 呉ーㇲ゙ fīz, Yaeyama 呉ーるん hīrun" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kure; IPA: reconstruction notation as printed (row style *midu /midu)
   }
 };

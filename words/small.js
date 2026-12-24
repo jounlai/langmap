@@ -726,6 +726,32 @@ WORDS.small = {
     pkp: "plain",
     pmay: "plain",
     xto: "plain",
+    es_cr: "plain",
+    es_hn: "plain",
+    es_ni: "plain",
+    es_sv: "plain",
+    es_bo: "plain",
+    es_py: "plain",
+    fr_sn: "pittus",
+    nl_be: "klaini",
+    pt_mz: "plain",
+    ar_lb: "saghir",
+    hsn_hy: "xiao",
+    bdq: "plain",
+    sa_edu: "plain",
+    huv: "plain",
+    toj: "plain",
+    chf: "plain",
+    pqm: "plain",
+    yur: "plain",
+    cjs: "plain",
+    myp: "plain",
+    frr_amr: "lutil",
+    p_sit: "plain",
+    p_tun: "plain",
+    pban: "plain",
+    p_dra: "plain",
+    pmng: "plain",
   },
   family2: {
     en_sco: "plain",
@@ -1430,5 +1456,31 @@ WORDS.small = {
     pkp: ["liki", "liki"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (AN.RIKI) "AN.RIKI | Li(li)ki/(liki) | Small, tiny | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography as in row
     pmay: ["*tyʼiin", "tʲʼiːn"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section LITTLE "pM *ty'iin `small' [contains a suffix] [TK 1978 13.2] — TZE ch'in aj pequeño, chico; TOJ ch'in aj pequeño, chico; TUZ ch'in // small" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's ty = tʲ, as in the row's *tyaq.iinh /tʲaqiːŋ/; ' = ejective; a double vowel is long, as in *paat /paːt/.
     xto: ["𑀮𑁆𑀬𑁆𑀓𑀮𑁆𑀬𑁆", "ljkəlj"],  // IE-CoR (Indo-European Cognate Relationships), Tocharian A, meaning 'small' "small | lykäly | phonetic lʲkɨlʲ | phonemic lʲklʲ | cognate set *h₃lei̯ǵ- [Proto-Indo-European]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: The transliteration lykäly is read in the row's style: ly = lj as in 𑀮𑁆𑀬𑀫𑁆 /ljəm/, and ä = ə is the inherent vowel. The Brahmi is spelled from the transliteration the way the row's other cells are. [verifier: IE-CoR 81-147-1 (Tocharian A) has lykäly, phonetic lʲkɨlʲ, phonemic lʲklʲ. The drafted Brahmi 𑀮𑁆𑀬𑀓𑀮𑁆𑀬𑁆 leaves YA without a virama, so it reads lyä-kä-ly. The ro]
+    es_cr: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    es_hn: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    es_ni: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    es_sv: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    es_bo: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    es_py: ["pequeño", "peˈkeɲo"],  // en.Wiktionary pequeño (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "pequeño … adj … small; little; IPA /peˈkeɲo/" https://en.wiktionary.org/wiki/pequeño; IPA: Wiktionary IPA; no regionally variable segment
+    fr_sn: ["petit", "pəti"],  // en.Wiktionary petit (French), via kaikki.org; standard French word as in fr_ci/fr_af "petit … adj … small; little; IPA /pə.ti/" https://en.wiktionary.org/wiki/petit; IPA: Wiktionary IPA, dots removed
+    nl_be: ["klein", "klɛi̯n"],  // en.Wiktionary klein (Dutch), via kaikki.org "klein … adj … small, little; IPA /klɛi̯n/" https://en.wiktionary.org/wiki/klein; IPA: Wiktionary IPA
+    pt_mz: ["pequeno", "pɨˈkenu"],  // en.Wiktionary pequeno (Portuguese), via kaikki.org "pequeno … adj … small; IPA (Portugal) /pɨˈke.nu/" https://en.wiktionary.org/wiki/pequeno; IPA: Wiktionary Portugal IPA, dots removed
+    ar_lb: ["زغير", "zɣiːɾ"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary (Beirut pronunciation) "small, a. zghir p. zghar c. azghar sup. al-azghar." https://archive.org/details/cu31924026888903; IPA: Crow transcription (gh = ɣ); same reading as the existing ar_sy cell [verifier: Crow confirms 'small, a. zghir'. The ar_lb row uses ɾ for r (naːɾ, beːɾid), so the IPA is zɣiːɾ; the ar_sy cell zɣiːr follows the r convention of a different ro]
+    hsn_hy: ["小", "ɕiau˧˧"],  // en.wiktionary Module:dialect synonyms/zh/小 (Hengyang) + en.wiktionary 小 zh-pron (Xiang, Hengyang) + MCPDict 衡陽 "["Hengyang"] = { "小" }; 小 (Hengyang) Sinological IPA /ɕi̯ɑʊ̯³³/; MCPDict 衡陽: 小 ɕiau3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/小; IPA: MCPDict form as row (鸟 tiau˧˧); tone 33 = ˧˧
+    bdq: ["iĕ", "ʔjɛʔ"],  // Banker et al. 1979 Bahnar dictionary (Ban1979:C:1094-1), SEAlang MKCD "Ban1979:C:1094-1 | ʔjɛʔ | iĕ | little, small | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form stated in the source
+    sa_edu: ["अल्पः", "ɐlpɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), alpa; de.wiktionary 'klein' translation {{Üt|sa|अल्प|alpa}} "alpa mf(A)n. ... small, minute, trifling, little, AV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=alpa&input=slp1&output=iast; IPA: Masc. nom. sg. with visarga like the row's पूर्णः /puːɾɳɐh; a=ɐ
+    huv: ["kicheech", "kitʃeːtʃ"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "quicheech adj pequeño Xecual quicheech que aaga nine nench quiaj. Mi hijo es más pequeño que ese niño.; index: pequeño adj nine, napateay, quicheech" https://archive.org/details/huavesanmateodiccionario; IPA: The 1981 spelling qu is written k as in the row's modern spelling (dictionary quiec → row kiek 'bird'); ch = tʃ, doubled vowel long
+    toj: ["chʼin", "tʃʼin"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "pequeño,-a. 1 - ch’in, nux. - Es un pequeño aún. ch’into ye’na." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: chʼ = tʃʼ; regular orthography
+    chf: ["pʼiʼ", "pʼiʔ"],  // Diccionario Chontal de Tabasco (SIL) "p'i' adj chico, pequeño Ca mani ca yoc p'i' alas. Compré un juguete chiquito. [plural: biq'uit]" https://archive.org/details/chontaltabascodiccionario; IPA: ' = ʔ / ejective mark as in the row's pitzʼ /pitsʼ/, joʼ /hoʔ/
+    pqm: ["apsokihqon", "apsokihkʷon"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "apsokihqon small … This car of yours is very small. … it is small, is little" https://pmportal.org/dictionary/search?query=small; IPA: parallel to row big kinkihqon /kinkihkʷon/; q = kʷ
+    yur: ["chey", "tʃej"],  // Yurok Language Project online dictionary (UC Berkeley) "chey be small (human beings, animals, birds, tools, etc., trees, etc., body parts, utensils, clothes ...)" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row rules ch = tʃ, y = j (muenchey /muntʃej/)
+    cjs: ["кичиг", "kitʃiɡ"],  // Russian Wiktionary (via kaikki.org ruwiktionary Shor extract) "кичиг | adj | маленький, малый (Шорский)" https://kaikki.org/ruwiktionary/; IPA: regular Shor Cyrillic: к=k, и=i, ч=tʃ, г=ɡ (row style таш /taʃ/)
+    myp: ["bihíhi", "bihíhi"],  // French Wiktionary, Pirahã (kaikki frwiktionary) "bihíhi adj :: Petit."; IPA: Row orthography = phonemic (no x/g)
+    frr_amr: ["letj", "lɛtʲ"],  // English Wiktionary via kaikki (North Frisian, Föhr-Amrum) "letj adj ['little, small'] (Föhr-Amrum)"; IPA: Row orthography short e=ɛ (kem kɛm), tj=tʲ (bitj bɪtʲ, aatj aːtʲ)
+    p_sit: ["*z(y)əy", "z(j)əj"],  // STEDT (Matisoff), etymon #2806, PTB; also ABVD Proto-Tibeto-Burman 'small' *z(y)əy "2806 | 16 records | z(y)əy | LITTLE / SMALL / TINY | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/2806; IPA: Matisoff y written j in IPA, as in the row (*ti(y) / ti(j), *mey / mej)
+    p_tun: ["*ŋüši-", "ŋyʃi"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 1, 589-590 "Proto-Tungus-Manchu: *ŋüši- (*ŋujši-) Meaning: small Russian meaning: маленький Evenki: nitkūn (dial.) Negidal: ńitkūn Literary Manchu: isuxun 'tiny' ... Nanai: nūči Oroch: ŋīči Comments: ТМС 1, 589-590." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=small; IPA: Reconstruction notation; ü = y, š = ʃ, stem hyphen dropped as in the row (*xel- / xel, *ińe- / iɲe)
+    pban: ["*-kéè", "-kéè"],  // BLR2 (Bastin, Coupez & Mann 1999) as quoted in Bostoen 2019; Schadeberg 2003; via English Wiktionary Appendix:Proto-Bantu Swadesh list "Bostoen (2019): '74 || *kéè || little, small || 3'; Schadeberg (2003): '[[small]] || *=(kée)kée || Adj. || –BCD––GHJ–LM–P––'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation with tone marks kept, stem hyphen as in the row (*-nénè big)
+    p_dra: ["*čin-", "tʃin"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *čin- Meaning: small; Proto-South Dravidian *čin-, Proto-Telugu *cinn-, Proto-Kolami-Gadba *ćin-, Brahui cun-ak" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=small&method_meaning=substring; IPA: Reconstruction notation; č = tʃ
+    pmng: ["*baga", "baɡa"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *baga Meaning: young, small; Written Mongolian: baɣa (L 67); Khalkha: baga" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=small&method_meaning=substring; IPA: Reconstruction notation; g = ɡ as in row's fire *gal /ɡal
   }
 };

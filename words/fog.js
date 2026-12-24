@@ -642,6 +642,26 @@ WORDS.fog = {
     pmng: "plain",
     p_dra: "plain",
     akk: "plain",
+    rn: "plain",
+    ne: "kuha",
+    zh_jh: "wu",
+    hak_cn: "wu",
+    lmo: "plain",
+    nds: "plain",
+    ckb: "plain",
+    li: "h3meygh",
+    szl: "h3meygh",
+    sm: "plain",
+    bxr: "plain",
+    pdc: "nebhos",
+    cab: "plain",
+    gil: "plain",
+    br: "plain",
+    rar: "kabut",
+    tvl: "plain",
+    smj: "plain",
+    liv: "plain",
+    psem: "dabab",
   },
   family2: {
     zh_km: "plain",
@@ -1252,5 +1272,25 @@ WORDS.fog = {
     pmng: ["*budaŋ", "budaŋ"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *budaŋ Meaning: fog ... Written Mongolian: budaŋ ... Middle Mongolian: budan (SH, MA) ... Khalkha: budan" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=fog&method_meaning=substring; IPA: Reconstruction notation read as written
     p_dra: ["*mūḍ-", "muːɖ"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *mūḍ- (*-ō-) Meaning : fog : Proto-South Dravidian: *mōḍ- Proto-Telugu : *mōḍ- Proto-Kolami-Gadba : *mūḍ- Proto-Gondi-Kui : *mūḍ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=fog&method_meaning=substring; IPA: ū = uː, ḍ = ɖ as the row's *mīn /miːn, *cuṭV /tʃuʈV
     akk: ["𒅁𒁀𒊒𒌝", "ibbarum"],  // Supplement to the Akkadian Dictionaries (Univ. Leipzig, Altorientalisches Institut), letter I, s.v. imbaru, ibbaru "imbaru, ibbaru 'fog' ... OB lit.: īḫuz ib-ba-ru-um īn šamši 'a fog seized the eye of the sun' (CUSAS 32, 94: 26)" https://gkr.uni-leipzig.de/fileadmin/Fakult%C3%A4t_GKR/Altorientalisches_Institut/Dokumente/Forschung/Supplement_Dateien/I.pdf; IPA: The attested syllabic spelling ib-ba-ru-um (IB.BA.RU.UM) read as written; mimated form like the row's alaːkum / rabuːm
+    rn: ["igipfungu", "iɡipfuːŋɡu"],  // matana.de Kirundi–English dictionary "fog ▶ igipfūngu ... igi pfūngu (ibi-) class 4 ... fog, mist" https://www.matana.de/index1.php?deep&q=fog; IPA: macron ū → uː as in the row; ng = ŋɡ
+    ne: ["कुइरो", "kuiro"],  // Turner, A Comparative and Etymological Dictionary of the Nepali Language (DSAL), p. 94 "कुइरो kuirō (p. 94) ... Fog, mist, haze. [Ku. kwīṛo, kohṛo ...]" https://dsal.uchicago.edu/cgi-bin/app/turnernepali_query.py?qs=fog; IPA: Turner's romanisation kuiro read directly (no a vowel, so the row's ʌ question does not arise); ru.wiktionary туман lists the modern spelling कुहिरो (kuhiro)
+    zh_jh: ["雾", "u˦˦"],  // en.wiktionary Module:dialect synonyms/zh/霧 (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "霧" }; MCPDict 南京 u, zero initial: ④誤悟焐晤寤戊兀杌務霧" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/霧; IPA: Nanjing 去聲 44, as the row's 部 pu˦˦ and 肚子 tu˦˦
+    hak_cn: ["雾", "vu˥˧"],  // en.wiktionary Module:dialect synonyms/zh/霧 (Meixian) + MCPDict 梅县 table + en.wiktionary 霧 zh-pron (Hakka gd=vu4) "["Meixian"] = { "霧", "濛沙", "濛霧" }; MCPDict 梅县 #u v [5]务雾鹜骛婺" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/霧; IPA: Meixian 去聲 [5] = 53, as the row's 背 poi˥˧ and 树 su˥˧
+    lmo: ["scighera", "ʃiˈɡeːra"],  // it.wiktionary 'scighera' (lombardo; ref. Franco Nicoli, Grammatica milanese 1983); lmo.wiktionary 'scighera' (dialet MI) "scighera f sing # nebbia ... {{-pron-}} {{IPA|/ʃiˈɡeːra/}}" https://it.wiktionary.org/wiki/scighera; IPA: it.wiktionary IPA (Milanese)
+    nds: ["Daak", "daːk"],  // de.wiktionary 'Nebel' translation table "{{Ü|nds|Daak}}, {{Ü|nds|Nevel}}" https://de.wiktionary.org/wiki/Nebel; IPA: row rule aa → aː (Kääs, Schokolaad /ʃokoˈlaːt)
+    ckb: ["تەم", "tam"],  // ku.wiktionary 'تەم' (ckb section) "== {{ziman|ckb}} == === Navdêr === # tem, mij" https://ku.wiktionary.org/wiki/تەم; IPA: row rule ە → a (ڕەش /raʃ, گەورە /ɡawɾa)
+    li: ["mis", "mɪs"],  // Limburgish Wiktionary, entry mis "AGL: '''mis''' m (Nederlands: mist); Mofers: '''mis''' /mɪs/ (liaison: /mɪz/)" https://li.wiktionary.org/wiki/mis; IPA: The source's IPA /mɪs/ belongs to the Mofers homograph (adjective) of the same spelling. The noun is spelled identically, so the IPA is taken as the same
+    szl: ["mgła", "ˈmɡwa"],  // ru.wiktionary туман, translation table "szl: [[mgła]]"; IPA: regular Silesian orthography, ł=w as in row słōńce /ˈswoɲtsɛ, initial stress
+    sm: ["puao", "puao"],  // de.wiktionary Nebel, translation table "{{Ü|sm|puao}}"; IPA: Samoan orthography is phonemic; row writes surface=IPA (vai /vai)
+    bxr: ["манан", "manaŋ"],  // burlang.ru Russian–Buryat dictionary (API russian-word/translate) "туман → {"translations":[{"value":"манан"}]}" https://burlang.ru/api/v1/russian-word/translate?q=туман; IPA: row orthography rule: final н = ŋ (as уһан /uhaŋ/)
+    pdc: ["Newwel", "ˈnɛvəl"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), archive.org dictionaryofnone00lamb; also Lins, Common Sense Pennsylvania German Dictionary (1887) 'Nevel, fog, mist, vapor' "newwel[*~], m, fog. G Nebel. / newwle ... to be foggy" https://archive.org/details/dictionaryofnone00lamb; IPA: row orthography rule: ww = v, short e = ɛ, unstressed e = ə, initial stress (as Voggel /fɔɡəl/, Budder /ˈbʊdər/)
+    cab: ["hemeredu", "hemeɾedu"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "fog, n. hemeredu (he-me-re-du), n. niebla, n. / mist, n. hemeredu ... bruma" https://archive.org/details/garudia; IPA: row orthography rule: r = ɾ (as dúrari /ˈduɾaɾi/), other letters as written
+    gil: ["mabubu", "mabubu"],  // Bingham, A Gilbertese-English Dictionary (1908), archive.org agilberteseengl00binggoog (M section) "Ma'bubu, a. misty; hazy; foggy. / Ma'bubu, n. mist; haze; fog." https://archive.org/details/agilberteseengl00binggoog; IPA: row orthography rule: letters as written (as bubura /bubuɾa/)
+    br: ["latar", "ˈlatːar"],  // French Wiktionary, latar (Breton) "latar {{pron|ˈla.tːar|br}} m ou collectif — 1. Humidité (du temps). 2. (météorologie) Brume (humide)." https://fr.wiktionary.org/wiki/latar; IPA: dictionary IPA (fr.wiktionary), stress mark as in the row
+    rar: ["koʻu", "koʔu"],  // POLLEX-Online, Rarotongan reflex of OC *kofu (Buse 1995) "OC.KOFU.2 | Koʔu | Mist, fog; form a pall (of smoke). | (Bse)" https://pollex.org.nz/language/rarotongan/; IPA: Row orthography ʻ = ʔ (row aʻi /aʔi/)
+    tvl: ["puao", "puao"],  // POLLEX-Online, Tuvalu reflex of SO *puqao (Jackson 2001 Tuvaluan dictionary) "SO.PUQAO | Puao | Mist | (Jsn)" https://pollex.org.nz/language/tuvalu/; IPA: Row orthography, letters read as written
+    smj: ["murkko", "ˈmurkːuɔ"],  // Giellatekno Norwegian–Lule Sámi dictionary (giellalt/dict-nob-smj) "tåke => murkko" https://github.com/giellalt/dict-nob-smj; IPA: row style geminate as Cː (giergge /ˈkierɡːe/, vuoppta /ˈvuɔpːta/), initial stress [verifier: giellalt dict-nob-smj src/N_nobsmj.xml re-fetched: 'tåke' → 'murkko' is confirmed. The row writes final -o as /uɔ/ (bárkko /ˈparkːuɔ/, mánno /ˈmanːuɔ/, gáhtto /]
+    liv: ["u’d", "uˀd"],  // Wiktionary Livonian entry ud/u’d via kaikki.org (the declension comes from the Livonian dictionary template) "u’d (noun) — fog, mist; pronunciation /ˈuˀd/ [ˈuˀd̥]; nom. pl. udūd, part. sg. u’ddõ" https://kaikki.org/dictionary/Livonian/; IPA: pronunciation given in the source /ˈuˀd/; written like the row's one-syllable ve’ž /vɛˀʒ (no stress mark)
+    psem: ["*ṣ̂abāb-", "ɬˤabaːb"],  // StarLing Tower of Babel, Semitic etymology (semet) no. 910 "Proto-Semitic: *ṣ̂abāb- ... Meaning: 'fog'. Arabic: ḍabāb-at-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=fog; IPA: Reconstruction as printed; ṣ̂ is the emphatic lateral, which the row writes ɬˤ (egg *bayṣ́at- /bajɬˤat); ā = aː
   }
 };

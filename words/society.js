@@ -415,6 +415,10 @@ WORDS.society = {
     la_late: "companion",
     el_grc: "common",
     ofs: "housemate",
+    shy: "plain",
+    gag: "gather",
+    dsb: "plain",
+    tlh: "plain",
   },
   family2: {
     nl_be: "companion",
@@ -785,6 +789,10 @@ WORDS.society = {
         la_late: "own",
         el_grc: "own",
         ofs: "plain",
+        shy: "plain",
+        gag: "loan",
+        dsb: "plain",
+        tlh: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1144,6 +1152,10 @@ WORDS.society = {
         la_late: "societ",
         el_grc: "plain",
         ofs: "gesell",
+        shy: "plain",
+        gag: "plain",
+        dsb: "plain",
+        tlh: "plain",
       },
       routes: {
         societ: {"color":"#dc2626","emoji":"🏛️","en":"Latin societās or its base socius 'companion' (society, sociedad, sòisealtas)","ja":"ラテン語 societās、またはそのもとの socius「仲間」（society、sociedad、sòisealtas）","ko":"라틴어 societās 또는 그 바탕인 socius '동료' (society, sociedad, sòisealtas)","zh":"拉丁语 societās 或其词根 socius“同伴”（society、sociedad、sòisealtas）","yue":"拉丁文 societās，或者佢嘅詞根 socius「同伴」（society、sociedad、sòisealtas）","vi":"tiếng Latin societās hoặc gốc của nó, socius 'bạn đồng hành' (society, sociedad, sòisealtas)","th":"ละติน societās หรือคำต้นทาง socius 'เพื่อนพ้อง' (society, sociedad, sòisealtas)","id":"Latin societās atau kata dasarnya socius 'kawan' (society, sociedad, sòisealtas)","hi":"लैटिन societās या उसका मूल socius 'साथी' (society, sociedad, sòisealtas)","de":"lateinisch societās oder dessen Grundwort socius „Gefährte“ (society, sociedad, sòisealtas)","fr":"latin societās ou sa base socius « compagnon » (society, sociedad, sòisealtas)","it":"latino societās o la sua base socius «compagno» (society, sociedad, sòisealtas)","es":"latín societās o su base socius «compañero» (society, sociedad, sòisealtas)","pt":"latim societās ou a sua base socius «companheiro» (society, sociedad, sòisealtas)","ru":"латинское societās или его основа socius «товарищ» (society, sociedad, sòisealtas)","uk":"латинське societās або його основа socius «товариш» (society, sociedad, sòisealtas)","ar":"اللاتينية societās أو أصلها socius «رفيق» (society، sociedad، sòisealtas)","he":"societās הלטינית או הבסיס שלה socius „חבר” (society, sociedad, sòisealtas)","sw":"Kilatini societās au shina lake socius 'mwenzi' (society, sociedad, sòisealtas)"},
@@ -1508,5 +1520,9 @@ WORDS.society = {
     la_late: ["societas", "sɔˈkjɛtas"],  // Lewis & Short, A Latin Dictionary (Perseus), s.v. societas; Vulgate 1 Cor 1:9 "sŏcĭĕtas, ātis, f. ... I. fellowship, association, union, community, society (implying union for a common purpose ...)" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0059:entry=societas; IPA: Row's Late Latin rules: short o = ɔ (bonus ˈbɔnos), ci before vowel = kj (Graecia ˈɡrɛkja, glacies ˈɡlakjes), stress moves to the vowel after the glide [verifier: The word is confirmed (L&S sŏcĭĕtas 'fellowship, association ... society'). The IPA needs a fix: the row writes short ĕ as ɛ (ventus ˈβɛntos, nebula ˈnɛβola, le]
     el_grc: ["κοινωνία", "koi̯nɔːníaː"],  // Liddell–Scott–Jones, Greek-English Lexicon (Perseus), s.v. κοινωνία "κοινωνία, ἡ, A. communion, association, partnership ... ἀνθρωπίνη κ. human society, Pl. Plt. 276b; ἡ κ. ἡ πολιτική Arist. Pol. 1252a7" https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.04.0057:entry=koinwni/a; IPA: Row's Attic reconstruction: οι = oi̯ (φλοιός pʰloi̯ós), ω = ɔː, acute on ί, final -ία long as in ἐλευθερία eleu̯tʰeríaː
     ofs: ["selskip", "ˈselskip"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de), s.v. selskip "selskip 7, afries., st. M. (i): nhd. Gesellschaft, Gemeinschaft; ne. society; ... W.: nfries. selschap, silschip; L.: Hh 91a, Rh 1006b, AA 219" https://www.koeblergerhard.de/afries/afries_s.html; IPA: Regular Old Frisian orthography as the row reads it (wetir ˈwetir, eta ˈeta): sk = sk, initial stress
+    shy: ["timetti", "timətːi"],  // French Wiktionary, entry 'timetti' (chaoui), Lingua Libre audio from Batna; Catégorie:Lexique en chaoui de la société "timetti (au pluriel : timettiwin) # Société." https://fr.wiktionary.org/wiki/timetti; IPA: Row spelling rules: e = ə, doubled consonant = ː (yemma /jəmːa)
+    gag: ["toplum", "topˈlum"],  // French Wiktionary 'société' translation table (gagaouze: toplum) + 'toplum' Gagauz entry (kaikki frwiktionary Gagaouze) "toplum — Nom commun (gagaouze) — Société." https://fr.wiktionary.org/wiki/toplum; IPA: Regular Gagauz Latin orthography; final stress as the row (bulut buˈlut, kemik keˈmik)
+    dsb: ["towarišnosć", "ˈtɔwariʃnɔstɕ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), entry Gesellschaft "Gesellschaft 1. sozial-ökonomisch towarišnosć f ... die bürgerliche Gesellschaft bergaŕska towarišnosć" https://www.dolnoserbski.de/dnw/woerterbuch/gesellschaft; IPA: regular Lower Sorbian orthography, initial stress; matches the row's style (kósć /kɛstɕ/) and the Upper Sorbian cognate already in the map (towaršnosć /ˈtɔwarʃnɔstɕ/)
+    tlh: ["nugh", "nuɣ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data, based on Okrand's The Klingon Dictionary) "nugh | n | society (group of people with shared culture)" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon romanisation: gh = /ɣ/ (row style: qul /qʰul, bIQ /bɪqχ)
   }
 };

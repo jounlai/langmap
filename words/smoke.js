@@ -760,6 +760,35 @@ WORDS.smoke = {
     mic: "plain",
     cro: "plain",
     xqa: "tutun",
+    pt_ao: "dhuhmos",
+    fr_cm: "dhuhmos",
+    es_cr: "dhuhmos",
+    es_hn: "dhuhmos",
+    es_ni: "dhuhmos",
+    es_sv: "dhuhmos",
+    es_bo: "dhuhmos",
+    es_py: "dhuhmos",
+    fr_sn: "dhuhmos",
+    nl_be: "raukiz",
+    pt_mz: "dhuhmos",
+    en_ke: "smuko",
+    ar_lb: "plain",
+    li: "plain",
+    nus: "plain",
+    srr: "plain",
+    sas: "asep",
+    pag: "plain",
+    tem: "plain",
+    lb: "plain",
+    crh: "tutun",
+    frp: "dhuhmos",
+    fkv: "sauvu",
+    win: "plain",
+    liv: "sauvu",
+    ptai: "ghwan",
+    p_aav: "plain",
+    pban: "mujiki",
+    pmng: "hutuga",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1487,5 +1516,34 @@ WORDS.smoke = {
     mic: ["mtluʼtew", "əmdəluːdew"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mtlu'tew "mtlu'tew — Translation: Smoke; noun inanimate ... Maqtawe'g mtlu'tew wettuoq'mig ala mulin. 'Black smoke is coming out of that mill.' Pronunciation Guide: êm·dê·luu·dew"; IPA: From the pronunciation guide êm·dê·luu·dew: ê = ə, uu = uː, t voiced between vowels as in the row.
     cro: ["púaee", "púaeː"],  // Comparative Siouan Dictionary, Crow, set 'fog (2) > smoke' (Graczyk; Gordon & Graczyk) "fog (2) > smoke — Crow púaee 'smoke, steam' (RG; GG: 54; RGG: 49)"; IPA: Row orthography: a doubled vowel is long (bilée /biléː/), accent kept.
     xqa: ["tütün", "tytyn"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. tütün "D tütün Dev. N. fr. tüte:-, 'smoke'. ... Xak. xı tütün al-duxān 'smoke' Kaş. I 400 (prov.); o.o., spelt tütü:n ...; KB kişiler evinde bu koprur tütün 'this man raises smoke in people's houses' 341" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: ü = y, as in the row's süŋük /syŋyk/.
+    pt_ao: ["fumo", "ˈfumu"],  // Dicionário Priberam fumo + en.wiktionary fumo "fumo: 1. Mistura gasosa ... que se desprende dos corpos em combustão (ex.: fumo da fogueira) = FUMAÇA" https://dicionario.priberam.org/fumo; IPA: European-norm IPA as the pt row's fumo ˈfumu, which this row follows (costas ˈkɔʃtɐʃ)
+    fr_cm: ["fumée", "fyme"],  // fr.wiktionary fumée "'''fumée''' {{pron|fy.me|fr}}" https://fr.wiktionary.org/wiki/fumée; IPA: Wiktionary IPA, syllable dot dropped, as fr / fr_ci fumée fyme
+    es_cr: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    es_hn: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    es_ni: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    es_sv: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    es_bo: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    es_py: ["humo", "ˈumo"],  // en.Wiktionary humo (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "humo … noun … smoke; steam; IPA /ˈumo/ [ˈu.mo]" https://en.wiktionary.org/wiki/humo; IPA: Wiktionary IPA; no regionally variable segment
+    fr_sn: ["fumée", "fyme"],  // en.Wiktionary fumée (French), via kaikki.org; standard French word as in fr_ci/fr_af "fumée … noun … smoke; steam; IPA /fy.me/" https://en.wiktionary.org/wiki/fumée; IPA: Wiktionary IPA, dots removed
+    nl_be: ["rook", "roːk"],  // en.Wiktionary rook (Dutch), via kaikki.org "rook … noun … smoke; IPA /roːk/" https://en.wiktionary.org/wiki/rook; IPA: Wiktionary IPA
+    pt_mz: ["fumo", "ˈfumu"],  // en.Wiktionary fumo (Portuguese), via kaikki.org; European-norm word as in the pt row "fumo … noun … smoke; fume; IPA (Portugal) /ˈfu.mu/" https://en.wiktionary.org/wiki/fumo; IPA: Wiktionary Portugal IPA, dots removed
+    en_ke: ["smoke", "smoːk"],  // en.Wiktionary smoke (English), via kaikki.org "smoke … noun … The visible vapor/vapour, gases, and fine particles given off by burning or smoldering material; IPA /sməʊk/ (RP), /smoʊk/ (GA), /smoːk/ (Wales)" https://en.wiktionary.org/wiki/smoke; IPA: Wiktionary /smoːk/ variant = the row's GOAT vowel (snow snoː, know noː, window ˈwɪndoː)
+    ar_lb: ["دخّان", "duxxaːn"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary in Beirut pronunciation "smoke, n. dukhkhan" https://archive.org/details/cu31924026888903; IPA: Crow transcription (kh = x, doubled = geminate); same reading as the existing ar_sy cell
+    li: ["rouk", "rɒu̯k"],  // Limburgish Wiktionary (li.wiktionary), 'rouk', Mofers section (AGL lemma rouk = Dutch rook) "rouk m /rɒ́u̯k/ # e zichbaar mingsel van gaas, damp en fien, vaste deilkes die bie verbranjing ómhoeag kómme" https://li.wiktionary.org/wiki/rouk; IPA: li.wiktionary IPA with the tone accent dropped, as the row does (wolk /wɒ́l̥k/ → wɒlk)
+    nus: ["tol", "tʊːl"],  // Nuer Lexicon, entry tol 'smoke (gas)'; Rosetta Nuer Swadesh List 'smoke: tol' "tol /tʊ̌ʊl/ noun 'smoke (gas)', pl. tuɔl — Cä tol guɔ̱ɔ̱r pan. 'I followed (a single) smoke yesterday.'" https://nuerlexicon.com/search.php?id=26; IPA: Lexicon IPA, tone dropped, length shown as ː
+    srr: ["sun", "sun"],  // Rosetta Project, Serer-Sine Swadesh List "smoke: sun" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Source phonetic form
+    sas: ["asep", "asəp"],  // Rosetta Project, Sasak Swadesh List "smoke: asəp" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: Source transcription; ə written e as in the row
+    pag: ["asewek", "ʔaˈsəwək"],  // Rosetta Project, Pangasinan Swadesh List "smoke: aséwek" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: Stress from the source accent; e = ə and initial ʔ per row
+    tem: ["kima", "kima"],  // Rosetta Project, Temne Swadesh List "smoke: k\imɑ; smoke: kiːma" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: Both list forms agree on the segments; ɑ written a as in the row
+    lb: ["Damp", "dɑmp"],  // Lëtzebuerger Online Dictionnaire (LOD), entry DAMP1 "Damp SUBST+M, ipa "dɑmp"; meaning 1: de Rauch / fr fumée / en smoke, fumes; ex. 'et kënnt décke schwaarzen Damp aus dem Schaarschtech eraus'" https://lod.lu/api/lb/entry/DAMP1; IPA: LOD dictionary IPA field
+    crh: ["tütün", "tyˈtyn"],  // Russian Wiktionary, Crimean Tatar 'tütün' (kaikki ruwiktionary extract) "tütün (крымскотатарский, сущ.): 1. дым" https://ru.wiktionary.org/wiki/tütün; IPA: regular Crimean Tatar Latin orthography (ü=/y/); final stress as in the row's aşamaq /aʃaˈmaq/, öpüş /øˈpyʃ/
+    frp: ["fum", "fym"],  // French Wiktionary (Francoprovençal), via kaikki.org/frwiktionary extract "fum (nom masculin) \fym\ — Fumée." https://fr.wiktionary.org/wiki/fum; IPA: Pronunciation as given in the entry: \fym\
+    fkv: ["savvu", "ˈsɑʋːu"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (N_nobfkv.xml) "røyk -> savvu, sauvu" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular spelling; a double consonant is long
+    win: ["xii", "xiː"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "xíi n. cloudy vapors, smoke. physical mass Ciiporokera xii hopox homįnąkire. 'Wigwams all had a smoke hole.' / smoke n. xíi" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular Hocąk orthography
+    liv: ["so’v", "soˀv"],  // GiellaLT dict-fin-liv (N_finliv.xml) + English Wiktionary 'sov' (Livonian) pronunciation "fin-liv: savu → soʼv; Wiktionary: so’v, noun, smoke, /ˈsoˀv/, From Proto-Finnic *sauvu" https://github.com/giellalt/dict-fin-liv; IPA: Wiktionary pronunciation /ˈsoˀv/
+    ptai: ["*ɣwan", "ɣwan"],  // Pittayaporn 2009, Appendix gloss table 202–220 (D. Nature); ABVD Proto-Tai (lang 698) "206 water 207 fire 208 flame 209 smoke … PT *C̬ .namC *wɤjA *ple:wA *ɣwanA … Siamese na:mC2 fajA2 ple:wA2 kʰwanA2; ABVD '698-145_smoke *ɣwan A'" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; tone letter dropped as in row
+    p_aav: ["*ptoʔ", "ptoʔ"],  // Sidwell & Rau 2015, 'Austroasiatic Comparative-Historical Reconstruction: An Overview' (Handbook of Austroasiatic Languages), via ABVD Proto-Austroasiatic (lang 1561, source 315) "1561 145_smoke *ptoʔ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation as printed
+    pban: ["*-jíkì", "-jíkì"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 3442 "MAIN 3442 *jíkì HL (N 3) English smoke — French fumée — Regions 5, Zones 16: A B C D E F G H J K L M N P R S (Gt 2054)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=smoke; IPA: BLR notation, stem with hyphen as in row
+    pmng: ["*hutuɣa", "hutuɣa"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *hutuɣa ... Meaning: 1 smoke 2 to smoke, fumigate ... Written Mongolian: utuɣa(n) ... Khalkha: utā(n) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=smoke; IPA: reconstruction notation
   }
 };

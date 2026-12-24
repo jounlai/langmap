@@ -853,6 +853,12 @@ WORDS.island = {
     kha: "plain",
     tao: "plain",
     nci: "plain",
+    azb: "ada",
+    ff: "plain",
+    zgh: "jazira",
+    bdq: "plain",
+    lld: "insula",
+    yur: "plain",
   },
   family2: {
     ceb: "insula",
@@ -1666,5 +1672,11 @@ WORDS.island = {
     kha: ["ka 'dewlynnong", "ka dewlənːɔŋ"],  // Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary (1920) "'dewlynnong, ka, n. an island. / Island n. Ka 'dew-lynnong." https://archive.org/details/khasienglishdict00singrich; IPA: row conventions: y = /ə/, double consonant long (pylleng /pəlːeŋ/), o = /ɔ/ (tdong /t̪dɔŋ/)
     tao: ["pongso", "poŋso"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "pongso | 蘭嶼，島；國" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: ng→ŋ (ngongoy /ŋoŋoj/)
     nci: ["tlālhuāctli", "tɬaːlˈwaːktɬi"],  // Online Nahuatl Dictionary (Wired Humanities), entry tlalhuactli, citing Molina 1571 "tlalhuactli. an island, or dry land; Molina: tlalhuactli. ysla, o tierra seca. IPA spelling: tɬɑːlwɑːktɬi" https://nahuatl.wired-humanities.org/content/tlalhuactli; IPA: IPA from the dictionary, with the row's a and penultimate stress
+    azb: ["آدا", "ɑˈdɑ"],  // azb.wikipedia article آدا + en.wiktionary ada (Azerbaijani az-variant آدا) "آدا هر طرفی سو ایله ایحاطه اولان قورولوق پارچاسینا دئییلیر; Wiktionary: {{az-variant|ада|آدا}}" https://azb.wikipedia.org/wiki/آدا; IPA: Row rule a = ɑ (آنا ɑˈnɑ) with final stress; the same as the az row's ɑˈdɑ
+    ff: ["dujal", "dudʒal"],  // en.wiktionary dujal (Fula, tagged Pulaar), via the kaikki.org Fula extract "dujal (dujal ngal) noun — (Pulaar) island" https://en.wiktionary.org/wiki/dujal; IPA: Regular Fula orthography, j = dʒ (the row's daneejo daneːdʒo)
+    zgh: ["ⵜⴰⴳⵣⵉⵔⵜ", "taɡzirt"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "10568. [tagzirt] var. [tayzirt, tigzirt] n. — île" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription, regular Tifinagh letter values
+    bdq: ["bŏl đak", "bɔl ɗaːk"],  // Banker et al. 1979 Bahnar dictionary (Ban1979:C:993-1), SEAlang MKCD "Ban1979:C:993-1 | bɔl ɗaak | bŏl đak | island | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form in the source; ɗaak matches the row's water đak /ɗaːk
+    lld: ["isola", "ˈizola"],  // de.wiktionary 'Insel', translations (Ladinisch) "*{{lld}}: {{Ü|lld|isola}}" https://de.wiktionary.org/wiki/Insel; IPA: regular Ladin orthography: intervocalic s = z, stress on the first syllable (as in Italian isola ˈi.zo.la)
+    yur: ["pekwtehl", "pekʷteɬ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'island' "pekwtehl island" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Regular Yurok orthography as in the row: kw=kʷ, hl=ɬ
   },
 };

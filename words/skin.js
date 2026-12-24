@@ -700,8 +700,30 @@ WORDS.skin = {
     cak: "plain",
     auj: "plain",
     sog: "carma",
+    zgh: "plain",
+    sco: "skinn",
+    pnt: "plain",
+    rue: "skora",
+    crk: "plain",
+    cr: "plain",
+    oj: "plain",
+    vro: "plain",
+    kim: "plain",
+    cjs: "teri",
+    dlg: "teri",
+    atj: "plain",
+    tru: "gild",
+    khw: "pawastam",
+    hop: "plain",
+    pyu: "kulit",
+    yux: "plain",
+    lkt: "plain",
+    ptai: "nang",
+    p_sit: "plain",
+    pura: "plain",
   },
   family2: {
+    rue: "koza",
     ja: "plain",
     bn: "carma",
     tr: "teri",
@@ -1370,5 +1392,26 @@ WORDS.skin = {
     cak: ["tzʼumal", "tsʼumal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "tz'umal piel o cuero | Blair 1981: "piel tz'um (s) ... leather, skin ... tz'umal (s:s)"" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (tzʼ→tsʼ, as in tsʼikin)
     auj: ["glìm", "ɡlim"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root GLM1 "glìm [m.] pl. glìmən 'skin' — glîm, glīm-(énnes) [PT:XV] — P: pelle; M: peau" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; monosyllable without stress mark as in the row (tmùrt → tmurt)
     sog: ["crm", "tʃarm"],  // IE-CoR (lexibank/iecor CLDF), Sogdian, meaning 'skin' "skin | Sogdian | čarm | phonemic t͜ʃarm | native script crm" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic /t͜ʃarm/; row writes the affricate as tʃ (cšm /tʃaʃm/)
+    zgh: ["ⵉⵍⵎ", "iləm"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "7164. [ilm] n. — peau, cuir (between 7163 [illy] and 7165 [ilmm]; the OCR shows the bracket as [im])" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription ilm; schwa before the final consonant as the row writes it (ⵉⵖⵙ iʁəs, ⴰⵙⵍⵎ asləm)
+    sco: ["skin", "skɪn"],  // Dictionaries of the Scots Language, SND entry SKIN "SKIN, noun; verb. Also skean, sken, skane. Scots usages. [skɪn; Shetland sken]" https://dsl.ac.uk/entry/snd/skin; IPA: Pronunciation as stated in the SND bracket
+    pnt: ["πετσίν", "peˈtsin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4166 "πετσίν (το) [Ουσιαστικό] Προφορά: πετσίν — πετσί; Εγέντον στούδα̤ και πετσίν (έγινε πετσί και κόκκαλο)" https://linguapontica.gr/word/?id=4166; IPA: Regular Greek orthography; plain τσ (no háček) = ts; neuter -ίν
+    rue: ["скора / кожа", "ˈskora / ˈkoʒa"],  // Rusyn Wikipedia 'Список Сводеша' (skin (of a person) row: 'скора, кожа' (Закарпатя)) "|c=en| skin (of a person) ... |с=rue| скора, кожа<ref name="З"/> (Закарпатя)" https://rue.wikipedia.org/wiki/Список_Сводеша; IPA: Rusyn Cyrillic letter for letter (ж = ʒ), penultimate stress as row [verifier: The source lists two words, скора first and кожа (Zakarpattia) second. Under the multi-word rule the cell should hold both.]
+    crk: ["ᒪᓴᑲᕀ", "masakaj"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey Cree: Words 2001 (CW) and the Alberta Elders' Cree Dictionary (AECD) "masakay … -asakay- skin CW; human skin CW; human skin. (Plains). alt. wasakay (Northern) AECD; RapidWords: Skin (2.1.4)" https://itwewina.altlab.app/search?q=skin; IPA: SRO is phonemic; y=j as the row's ᒪᐢᑲᓯᕀ maskasij; syllabics ma-sa-ka + final y ᕀ
+    cr: ["ᒪᓴᑲᕀ", "masakaj"],  // itwêwina Plains Cree dictionary (CW 2001; AECD 2002) "masakay … -asakay- skin CW; human skin. (Plains). alt. wasakay (Northern) AECD" https://itwewina.altlab.app/search?q=skin; IPA: Same as the crk cell. The cr row uses the same Plains Cree SRO and syllabics (ᒪᐢᑲᓯᕀ maskasij for nail)
+    oj: ["ozhagaʼe", "oʒaɡaʔe"],  // Ojibwe People's Dictionary (Univ. of Minnesota), English search 'skin' "skin [body part] n — skin ozhaga'e nad [BL] h/ skin" https://ojibwe.lib.umn.edu/search?q=skin&type=english; IPA: Double-vowel orthography as the row uses it: zh=ʒ, '=ʔ. Possessed 3rd-person dependent noun like the row's wing oningwiigan. The dictionary marks the word as Border Lakes [BL]
+    vro: ["nahk", "nɑhk"],  // Võro–Estonian dictionary synaq.org (Jüvä Sullõv et al.), entry nahk "ihu → iho -o -ho; särk kleepub higise ihu külge – hamõq kliiṕ higidse iho külge | nahk: tal on hele nahk – täl om valgõ iho" https://synaq.org/dict/index.php?vaade=raamat&syna=ihu&suund=ev; IPA: Regular Võro spelling, read as the row reads it (vesi /vesi/, imä /imæ/) [verifier: In synaq, Estonian ihu maps to Võro iho, but ihu/iho mainly means body or flesh. The direct equivalent of Estonian nahk 'skin' is Võro nahk (naha, nahka 33). Th]
+    kim: ["кеъш", "keʔʃ"],  // fr.wiktionary 'кеъш' (tofalar); fr 'peau' translations (kim: кеъш) "кеъш (kim) — nom — (anatomie) Peau. Cuir, fourrure" https://fr.wiktionary.org/wiki/%D0%BA%D0%B5%D1%8A%D1%88; IPA: Row rule: ъ = ʔ (иъшті /iʔʃti/, иъжер /iʔʒer/), ш = ʃ
+    cjs: ["тере", "tere"],  // ru.wiktionary 'кожа' translations (cjs: тере); pl.wiktionary 'skóra' translations (szorski: тере (tere)) "ru: |cjs=[[тере]]; pl: * szorski: (1.1) [[тере]] (tere)" https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%B6%D0%B0; IPA: Plain Shor Cyrillic reading as in row (кӱн /kyn/); pl gives romanisation tere
+    dlg: ["тирии", "tiriː"],  // ru.wiktionary 'тирии' (долганский) and ru 'кожа' translations (dlg: тирии) "тирии {{-dlg-}} Значение: кожа" https://ru.wiktionary.org/wiki/%D1%82%D0%B8%D1%80%D0%B8%D0%B8; IPA: Row Dolgan Cyrillic rule: doubled vowel long (каан /kaːn/)
+    atj: ["ocakai", "oʃakaiʷ"],  // fr.wiktionary 'ocakai' (atikamekw), with Manawan audio "ocakai — nom — (anatomie) Peau. Prononciation: {{pron|ocakaiʷ|atj}}" https://fr.wiktionary.org/wiki/ocakai; IPA: Source pron (final ʷ, like row omisitai /omisitaiʷ/), with row rule c = ʃ (minoc /minoʃ/)
+    tru: ["ܓܠܕܐ", "ɡaldo"],  // English Wiktionary, Turoyo entry ܓܠܕܐ "{{tru-noun|ܓܰܠܕܳܐ|m}} # (anatomy) skin; from Aramaic גֶּלְדָּא geldā"; IPA: vowel-pointed headword ܓܰܠܕܳܐ (pthaha = a, zqapha = o), the row's convention (ܪܝܫܐ /riʃo)
+    khw: ["پھوست", "pʰost"],  // English Wiktionary, Khowar entry پھوست "{{khw-noun|tr=phost}} # skin, hide (human or animal)"; IPA: source transliteration phost (ph = pʰ, as in پھور [pʰur]); cf. the row's ہوست /host
+    hop: ["puukya", "pɨːkja"],  // English Wiktionary, Hopi entry puukya "{{head|hop|noun}} # skin, hide (epidermis of an animal)"; IPA: orthography rule the row uses (u = ɨ as in puuwi /pɨːwi; ky = kj as in suukyaʼ /sɨːkjaʔ)
+    pyu: ["kulitr", "kuɭiʈ"],  // English Wiktionary, Puyuma entry kulitr "{{head|pyu|noun}} # skin # exoskeleton of certain crustaceans"; IPA: orthography rule the row uses (l = ɭ as in lima /ɭima; tr = ʈ as in tranguru /ʈaŋuru)
+    yux: ["хаар", "qaːr"],  // English Wiktionary, Southern Yukaghir entry хаар (ref. Nikolaeva 2002 p.75) "{{yux-IPA}} # skin # bark # pelt, coat"; IPA: orthography rule the row uses (х = x, aa = aː) [verifier: Entry gives 'skin; bark; pelt'. yux-IPA expands to [ˈqaːr]: here х is q, as in the row's йахад /jaqad and атахии /ataqiː. The draft's x was wrong.]
+    lkt: ["há", "há"],  // French Wiktionary (via Kaikki frwiktionary), Lakota entry há "há noun \ˈha\ :: Peau, d’un être humain ou d’un animal."; IPA: Wiktionary pronunciation; the row marks stress with an acute in both columns (mní /mní)
+    ptai: ["*ʰnaŋ", "ʰnaŋ"],  // Wiktionary Thai หนัง etymology (Proto-Tai after Pittayaporn 2009) "From Proto-Tai *ʰnaŋᴬ (“skin”)" https://en.wiktionary.org/wiki/หนัง; IPA: Pittayaporn notation; row drops tone-category letters (*ʰmaːk, *ʰluəŋ)
+    p_sit: ["*m/s-k-rəy", "m/s-k-rəj"],  // STEDT etyma database (Matisoff), tag #596 "[596, 315 records, "Skin", 1.6.5, seq 1.0, "m/s-k-rəy", "SKIN", PTB]" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=skin; IPA: STEDT notation as used in the row (night *ya-n = STEDT #2784); row renders y as j (*ti(y) → ti(j))
+    pura: ["*kete", "kete"],  // Wiktionary Reconstruction:Proto-Uralic/kete (via the kaikki.org Proto-Uralic dump); also Starling Uralic database (UEW) record 279, *keδ́e 'skin' "Wiktionary: *kete 'skin, hide'; descendants Proto-Samoyedic *ket, Proto-Mordvinic *keď, Proto-Sami *këtë, Proto-Finnic *keci. UEW/Starling: 'Proto: *keδ́e English meaning: skin German meaning: Haut, Fell, Leder, Schale'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kete; IPA: Reconstruction notation in the same (Aikio/Wiktionary) style as the row's *wete /wete. The Samoyedic reflex makes it Proto-Uralic, not only Finno-Ugric
   }
 };

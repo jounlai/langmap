@@ -649,6 +649,25 @@ WORDS.cold = {
     auj: "plain",
     mic: "plain",
     sa_edu: "plain",
+    es_cr: "frigidus",
+    es_hn: "frigidus",
+    es_ni: "frigidus",
+    es_sv: "frigidus",
+    es_bo: "frigidus",
+    es_py: "frigidus",
+    fr_sn: "frigidus",
+    nl_be: "kaldaz",
+    pt_mz: "frigidus",
+    lij: "frigidus",
+    oc: "frigidus",
+    ty: "plain",
+    to: "plain",
+    win: "plain",
+    sjd: "plain",
+    cay: "plain",
+    psem: "plain",
+    paus: "plain",
+    p_kor: "plain",
   },
   family2: {
     mr: "plain",
@@ -1261,5 +1280,24 @@ WORDS.cold = {
     auj: ["ašəmmàṭ", "aʃəˈmːatˤ"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root ŠMṬ "ašəmmàṭ [adj.] pl. šəmmàṭən f. təšəmmàṭ 'cold' — m. sg. ašemmâṭ ... P: freddo" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; ṭ = tˤ, š = ʃ as in the row (azəlmàṭ → azəlˈmatˤ)
     mic: ["tegig", "deɡik"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry tegig "tegig — Translation: It is cold; verb inanimate intransitive; Meanings: cold; 'Me' tegig gisgug' = It is still cold today; Pronunciation Guide: de·gik" https://www.mikmaqonline.org/entries/t/tegig/tegig.html; IPA: dictionary pronunciation guide de·gik (initial stop voiced, as in the row's pugtew → buktew)
     sa_edu: ["शीतः", "ɕiːtɐh"],  // Monier-Williams Sanskrit-English Dictionary (Cologne digital edition), p. 1077 "śīta mf(ā)n. ... cold, cool, chilly, frigid ... RV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=SIta&input=slp1&output=iast; IPA: Masc. nom. sg. with visarga as the row's पूर्णः puːɾɳɐh; ś = ɕ, ī = iː as the sa row's शीत ɕiːtɐ
+    es_cr: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    es_hn: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    es_ni: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    es_sv: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    es_bo: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    es_py: ["frío", "ˈfɾio"],  // en.Wiktionary frío (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "frío … adj … cold (having a low temperature); IPA /ˈfɾio/ [ˈfɾi.o]" https://en.wiktionary.org/wiki/frío; IPA: Wiktionary IPA; word has no ll/y, c/z or s, so no regional variant
+    fr_sn: ["froid", "fʁwa"],  // en.Wiktionary froid (French), via kaikki.org; standard French word as in fr_ci/fr_af "froid … adj … cold (temperature); IPA /fʁwa/" https://en.wiktionary.org/wiki/froid; IPA: Wiktionary IPA
+    nl_be: ["koud", "kɑu̯t"],  // en.Wiktionary koud (Dutch), via kaikki.org "koud … adj … cold (temperature); IPA /kɑu̯t/" https://en.wiktionary.org/wiki/koud; IPA: Wiktionary IPA
+    pt_mz: ["frio", "ˈfɾiu"],  // en.Wiktionary frio (Portuguese), via kaikki.org "frio … adj … cold; IPA (Portugal) /ˈfɾi.u/" https://en.wiktionary.org/wiki/frio; IPA: Wiktionary Portugal IPA, dots removed
+    lij: ["freido", "ˈfrejdu"],  // G. Casaccia, Dizionario genovese-italiano (1876), archive.org dizionariogenove00casauoft "Freido add. Freddo e latinam. Frigido: Di qualità e di natura fredda. Privo di calore." https://archive.org/details/dizionariogenove00casauoft; IPA: Genoese orthography as the row uses it: ei=/ej/ (béive /ˈbejve/), unstressed final o=/u/ (fêugo /ˈføːɡu/)
+    oc: ["freg", "fɾetʃ"],  // French Wiktionary, 'freg' (Occitan adjective; Béarn audio) "=== adjectif|oc === '''freg''' {{pron|ˈfɾet͡ʃ|oc}} {{m}} # Froid."; IPA: Dictionary IPA /ˈfɾet͡ʃ/. Single syllable, so no stress mark.
+    ty: ["toʻetoʻe", "toʔetoʔe"],  // Polish Wiktionary 'zimny' (tahitański: toʻetoʻe); English Wiktionary 'toʻetoʻe' (Tahitian adjective 'cold', citing the Tahitian Academy dictionary) "pl.wiktionary zimny: "tahitański: (1.1) [[toʻetoʻe]]"; en.wiktionary: "Tahitian ... Adjective ... # cold ... From Proto-Central-Eastern Polynesian *toketoke""; IPA: Regular Tahitian spelling: ʻ = /ʔ/ and the vowels are read as written, as in the row's māmā /maːmaː.
+    to: ["momoko", "momoko"],  // POLLEX-Online entry PN *moko.3 (Tongan reflex from Martin/Mariner 1817; Churchward gives mokomoko 'cool') "Tongan | Mo/moko | Cold, bleak; a consumption, or wasting away | (Mar)"; IPA: Regular Tongan spelling: every letter is read as written, as in the row's vai /vai and afi /afi.
+    win: ["sįnį́", "sĩnĩ"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "sįnį́ v.inact. (3) (hį́sįnį́, nį́sįnį́) feel cold ... 'One of my legs is cold.'; Nįįšąą ’eegišge sįnįį. 'The water is too cold.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular Hocąk orthography; row drops accent in IPA (įįnį́ /ĩːnĩ)
+    sjd: ["кэ̄ллм", "keːlːm"],  // GiellaLT dict-sjd-rus gtdict_sjdrus.xml (Kildin Saami–Russian) "<l>кэ̄ллм</l> ... <t pos="прилаг." state="опред.">холодный</t> (predicative кэлмас 'холодно')" https://github.com/giellalt/dict-sjd-rus; IPA: regular Kildin Cyrillic as in row (vowel macron = long, doubled consonant = geminate; attributive form like row's шӯрр, о̄дт)
+    cay: ["onáʼno:ʼ", "onáʔnoːʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, verb-root dictionary "[naˀno:ˀ, +no:ˀ] ‘cold’ ... onáˀno:ˀ ‘it is cold, cool’; with ⌊inc n⌋ ohnégano: ‘cold water’" https://langsci-press.org/catalog/book/398; IPA: row orthography
+    psem: ["*ḳʷirr-", "qʷirr"],  // Starostin, Tower of Babel: Semitic etymology (semet) #1725 "Proto-Semitic: *ḳʷirr- Meaning: 'cold' Hebrew: qor Aramaic: qur- Arabic: qurr-, qirr- Geʕez (Ethiopian): qʷǝr Tigre: ḳǝrur" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=cold&method_meaning=substring; IPA: reconstruction notation; ḳ→q as in the row's *ḳarn- /qarn
+    paus: ["*ramig", "ramig"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online), cognateset 32370 "PAN *ramig cold (of weather) — Pazeh lamik 'cold (of weather, water)'; Casiguran Dumagat me-lamig 'cold (of an object which feels cold)'; Kalamian Tagbanwa lamig 'cold (as water)'" https://acd.clld.org/cognatesets/32370; IPA: reconstruction notation as printed (row style *daNum /daNum)
+    p_kor: ["*cʰʌ-", "tʃʰʌ"],  // Starostin, Tower of Babel: Korean etymology (koret), *čhắ- 'cold' (Nam 447, KED 1561) "Proto-Korean: *čhắ- Meaning: cold ... Modern Korean: čha- Middle Korean: čhắ- Comments: Nam 447, KED 1561" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=cold&method_meaning=substring; IPA: ă→ʌ as in the row's notation; pitch marks dropped [verifier: The word is confirmed. The surface is rewritten in the row's notation: pitch dropped, ă→ʌ, č→c, and aspiration written ʰ as in blood *pʰi.]
   }
 };

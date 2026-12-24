@@ -694,6 +694,18 @@ WORDS.lake = {
     tsu: "plain",
     ruq: "ezeran",
     p_tun: "plain",
+    bal: "plain",
+    ckb: "plain",
+    pnt: "leymo",
+    rue: "ezeran",
+    szl: "ezeran",
+    sgs: "ezeran",
+    tet: "plain",
+    lzz: "plain",
+    abq: "plain",
+    ale: "plain",
+    hai: "plain",
+    abe: "plain",
   },
   family2: {
     en_sco: "loku",
@@ -1358,5 +1370,17 @@ WORDS.lake = {
     tsu: ["topngu", "topŋu"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "topngu — 湖泊" https://e-dictionary.ilrdf.org.tw/; IPA: ILRDF Tsou orthography as used in the row (ng = ŋ, cf. fnguu /fŋuu/)
     ruq: ["iezer / lac", "ˈjezer / lak"],  // Th. Capidan, Dicționar meglenoromân "Iézer m. Lac. — Din bg. ezero. / Lac n. Lac. — Din lat. lacus, -um, (arom. lac)." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's stress mark (Iézer); regular orthography as in row
     p_tun: ["*āmu-", "aːmu"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL) "Proto-Tungus-Manchu: *āmu- Meaning: 1 lake 2 river ... Evenki: āmut 1 ... Literary Manchu: omo 1 Jurchen: omo (45) 1 Nanai: amoã 1 Oroch: amu 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=lake&method_meaning=substring; IPA: ā = aː as the row's *nā /naː
+    bal: ["هامون", "haːmuːn"],  // de.wiktionary 'See' translation table, Balochi "*{{bal}}: {{Ü|bal|هامون}}" https://de.wiktionary.org/wiki/See; IPA: Regular Balochi Arabic-script spelling: ا=aː, و=uː, as in the row's آپ /aːp/
+    ckb: ["دەریاچە", "daɾjaːtʃa"],  // ku.wiktionary 'gol' translation table "{{W|ckb|دەریاچە}}" https://ku.wiktionary.org/wiki/gol; IPA: row rules ە → a, ا → aː, ر → ɾ, ی before a vowel → j, چ → tʃ
+    pnt: ["λιμνίν", "limˈnin"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 16477; also pl.wiktionary 'jezioro' table (pontyjski λιμνίν) "λιμνίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: λιμνίν Προφορά: λιμνίν — λίμνη ... Προέλευση: από την αρχαία ελληνική λέξη λιμνίον" https://linguapontica.gr/word/?id=16477; IPA: Regular Greek orthography, accent marks stress; neuter -ίν like the row's ωτίν oˈtin
+    rue: ["озеро", "ˈozero"],  // Rusyn Wikipedia 'Список Сводеша' (lake row, rue озеро) and article 'Озеро' "Озеро є водоєм. Наповнёване є поверьхнёвов водов...; Swadesh list: lake — rue озеро" https://rue.wikipedia.org/wiki/Озеро; IPA: Rusyn Cyrillic read letter for letter with penultimate stress as the row does (вода ˈvoda, огень ˈohenʲ) [verifier: The word is confirmed in both sources. The row does not use fixed penultimate stress (звізда zvizˈda, молоко moloˈko). Its neuters of the same shape take initia]
+    szl: ["jeźoro", "jɛˈʑɔrɔ"],  // Russian Wiktionary 'озеро' translation table (Силезский) "|szl=[[jeźoro]]" https://ru.wiktionary.org/wiki/озеро; IPA: Regular Silesian (Steuer-type) orthography (ź = ʑ), penultimate stress as row (woda ˈvɔda, matka ˈmatka)
+    sgs: ["ežers", "ɛʒɛrs"],  // Russian Wiktionary 'озеро' translation table (Жемайтский) "|sgs=[[ežers]]" https://ru.wiktionary.org/wiki/озеро; IPA: Regular Samogitian orthography (ž = ʒ, e = ɛ) as row's ognės ɔɡneːs, no stress marks as row
+    tet: ["bee-lihun", "beːlihun"],  // Polish Wiktionary 'jezioro' translation table (tetum) "* tetum: (1.1) [[bee-lihun]]" https://pl.wiktionary.org/wiki/jezioro; IPA: Regular Tetum orthography; bee = beː as the row's water bee /beː
+    lzz: ["ტიბა", "tʼiba"],  // Russian Wiktionary, entry 'ტიბა' (Laz); also the Laz translation on ru 'озеро' "= {{-lzz-}} = ... # {{геогр.|lzz}} [[озеро]]; ozero: "|lzz=[[ტიბა]] (t’iba)""; IPA: Regular reading of Mkhedruli: ტ = tʼ (ejective), as in the row's წკარი /tsʼkʼari.
+    abq: ["гвал", "ɡʷal"],  // ru.wiktionary 'гвал' (абазинский); ru 'озеро' and pl 'jezioro' translations (abq/abazyński: гвал) "гвал {{-abq-}} Значение: (геогр.) озеро" https://ru.wiktionary.org/wiki/%D0%B3%D0%B2%D0%B0%D0%BB; IPA: Row Abaza rule: labialised гв = ɡʷ (бгӏвы /bʕʷə/, квыква /kʷəkʷa/)
+    ale: ["hanix̂", "haniχ"],  // fr.wiktionary 'hanix̂' (aléoute); fr 'lac' translations (ale: hanix̂) "hanix̂ — nom 1 — (géographie) Lac. atkan d'Alaska, attuan d'Alaska et oriental." https://fr.wiktionary.org/wiki/hanix%CC%82; IPA: Row rule x̂ = χ (sax̂ /saχ/); form stated for Eastern Aleut, the row's variety
+    hai: ["súu", "súː"],  // Lachler, Dictionary of Alaskan Haida (2010) "súu (2) nn. <g̱a> lake, pond, pool, puddle, body of water; English index: lake, pond, pool, puddle, body of water: súu (2)." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: úu = úː
+    abe: ["nebes", "nebes"],  // Joseph Laurent, New Familiar Abenakis and English Dialogues (1884), vocabulary (archive.org Ayer_PM551_L3_1884) "Nebes, (——ek) | A lake; (at, to the—.) Nebessis. A pond." https://archive.org/details/Ayer_PM551_L3_1884; IPA: Row orthography is phonemic and letter-for-letter (cf. nebi /nebi, nigawes /niɡawes)
   }
 };

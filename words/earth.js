@@ -1234,6 +1234,7 @@ WORDS.earth = {
     yug: "plain",
     har: "plain",
     dzg: "plain",
+    p_kor: "holk",
   },
   family2: {
     en_south: "plain",
@@ -2483,5 +2484,6 @@ WORDS.earth = {
     yug: ["баʼӈ", "baʔŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *baʔŋ "Proto-Yenisseian: *baʔŋ — Meaning: earth — Ket: baʔŋ; baŋŋus 5, pl. baŋŋuŋ 5 "dug-out" — Yug: baʔŋ — Kottish: paŋ, pl. -an "Erde, Land; Stelle; Thon"" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2Fdata%2Fyenisey%2Fyenet&text_meaning=earth&method_meaning=substring; IPA: IPA from the database transcription. Cyrillic by the row's rules: ʔ → ʼ, ŋ → ӈ (доӈ /doŋ/). This matches the ket row's баʼӈ /baʔŋ/.
     har: ["afer", "ɑfer"],  // Rosetta Project, Harari Swadesh List (archive.org rosettaproject_har_swadesh-1) "earth: afer (soil); earth: alem (earth, world)" https://archive.org/details/rosettaproject_har_swadesh-1; IPA: The list is in IPA-style transcription (same list: egg ʔakʼuːh = row aquḥ, black tʼɛy = row ṭäy). a is written ɑ to match the row's IPA style (e.g. af /ɑf/). The soil sense is chosen; alem means the world.
     dzg: ["bîde", "bídè"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "bîde bídè bîre 2 n. terre, sol floor, ground" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=ground; IPA: Dictionary transcription
+    p_kor: ["*hʌrk", "hʌrk"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *hằrk Meaning: earth Middle Korean: hằrk" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=earth&method_meaning=substring; IPA: StarLing ă = ʌ (arae-a) as the row writes it (*mằr → mʌr); accent dropped
   }
 };

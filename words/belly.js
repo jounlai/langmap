@@ -758,6 +758,19 @@ WORDS.belly = {
     tsi: "plain",
     pmng: "plain",
     p_dra: "plain",
+    ko_kp: "pae",
+    fon: "plain",
+    li: "bukaz",
+    nus: "plain",
+    srr: "plain",
+    guz: "plain",
+    tem: "plain",
+    yua: "plain",
+    nhw: "plain",
+    rar: "plain",
+    fit: "plain",
+    slr: "plain",
+    psem: "batn",
   },
   family2: {
     sr: "plain",
@@ -1506,5 +1519,18 @@ WORDS.belly = {
     tsi: ["ban", "ban"],  // FirstVoices Sm'algyax dictionary "ban | abdomen; belly; stomach (variant ben)" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=belly&domain=translation&types=word; IPA: read as written
     pmng: ["*keweli", "keweli"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *keweli Meaning: belly; pregnancy ... Written Mongolian: kegel, kebel ... Middle Mongolian: ke'eli (HY 47, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=belly&method_meaning=substring; IPA: Reconstruction notation read as written
     p_dra: ["*poṭ-", "poʈ"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *poṭ- (*pavṭ-) Meaning : belly : Proto-South Dravidian: *poṭ-ai Proto-Telugu : *poṭṭ- Proto-Kolami-Gadba : *poṭ- Proto-Gondi-Kui : *pavṭ- Proto-North Dravidian : *poṭ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=belly&method_meaning=substring; IPA: ṭ = ʈ as the row's *cuṭV- /tʃuʈV
+    ko_kp: ["배", "pɛ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-132_bellyn-1 pay ; SouthernPyongan-132_bellyn-1 pay" https://github.com/lexibank/robbeetsaltaic; IPA: Yale pay = 배; IPA as the row's 새 sɛ and the ko row's 배 pɛ
+    fon: ["adɔ̀gò", "adɔ̀ɡò"],  // French Wiktionary, entry 'adɔgo' (Fon), ref R:fon, Lingua Libre audio (Bénin) "adɔ̀gò # Ventre. — Adɔ̀gò tɔn cí bitiì : Son ventre est ballonné." https://fr.wiktionary.org/wiki/ad%C9%94go; IPA: Fon spelling with tones, as the row keeps tones (wémà /wémà)
+    li: ["boek", "buːk"],  // Limburgish Wiktionary, 'boek', Mofers section (= Dutch buik; pl. buuk) "boek m /bú:k/ # 't ungelste deil vanne veurkantj vanne rómp van 'ne miens of e bieës" https://li.wiktionary.org/wiki/boek; IPA: li.wiktionary IPA with the tone dropped
+    nus: ["bap", "baːp"],  // Nuer Lexicon (nuerlexicon.com, Surrey Morphology Group), entry bap; Rosetta Nuer Swadesh List 'belly: bap' "bap /bâap/ noun 'belly', plural bapni — Cä bap nɛn pan. 'I saw the belly yesterday.' (Jikany Gatjiok dialect)" https://nuerlexicon.com/search.php?id=298; IPA: Lexicon IPA with the tone dropped and the length shown as ː, as the row does (kɔl /kɔ̀ɔl/ → kɔːl)
+    srr: ["ɓem", "ɓɛm"],  // Rosetta Project, Serer-Sine Swadesh List "belly: ɓɛm" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Source phonetic form; the row writes ɓ in the surface (ɓal) and plain vowel letters
+    guz: ["egetore", "eɡetoɾe"],  // Rosetta Project, Gusii Swadesh List (archive.org rosettaproject_guz_swadesh-1, guz.txt) "belly: egetore" https://archive.org/download/rosettaproject_guz_swadesh-1/guz.txt; IPA: Regular Gusii spelling as the row reads it (r = ɾ: omorero /omoɾeɾo/)
+    tem: ["k-or", "kor"],  // Rosetta Project, Temne Swadesh List "belly: k˗or; belly: k˗oːr" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: List form; the row writes the noun-class prefix with a hyphen in the surface and joins it in the IPA (ra-fon /rafon/)
+    yua: ["nakʼ", "nakʼ"],  // Aulex español–maya 'barriga'; es.wiktionary 'barriga'/'vientre' translations "barriga : nak’; es: {{t|yua|t1=nak}}" https://aulex.org/es-myn/?busca=barriga; IPA: Yucatec spelling: kʼ is an ejective, as in the row's kʼáakʼ /kʼaːkʼ
+    nhw: ["ijtitl", "ˈihtitɬ"],  // es.wiktionary 'ijtitl' (nhw section) "== nhw == sustantivo: vientre, estómago." https://es.wiktionary.org/wiki/ijtitl; IPA: Modern Huasteca spelling: j = /h/ (row: tejquistli /tehˈkistɬi), tl = /tɬ/
+    rar: ["kōpū", "koːpuː"],  // Dictionary of Cook Islands Languages, Rarotonga(n) (Buse & Taringa), rarotonga.cookislandsdictionary.com "kōpū ... 2. (n.) Bulge, belly, womb ... Kua mamae tōku kōpū te kai'anga i te 'āpara. I had a stomach-ache after eating the apples" https://rarotonga.cookislandsdictionary.com/search?keywords=belly; IPA: regular Rarotongan orthography as in row (macron = length, as māmā /maːmaː)
+    fit: ["vatta / maha", "ˈʋɑtːɑ / ˈmɑhɑ"],  // Isof Meänkieli–svenska–meänkieli ordbok, m_swefit.xml and b_swefit.xml "<l pos="s">mage</l> → vatta, maha; <l pos="s">buk</l> → maha, vatta, kue (To)" https://sprakresurser.isof.se/meankieli/m_swefit.xml; IPA: row orthography rules (ʋ for v, ɑ for a, geminate ː)
+    slr: ["damaq", "tɑmɑχ"],  // English Wiktionary via kaikki (Salar) "damaq :: belly, stomach (including derogatory meaning) [tɑmɑχ]; inherited from Proto-Turkic *tāmgak"; IPA: Source IPA
+    psem: ["*baṭn-", "batˤn"],  // Starostin/Militarev, Tower of Babel Semitic etymology database (starling.rinet.ru /data/semham/semet), record 2024; based on SED "Proto-Semitic: *baṭn- ... Meaning: (big) belly ... Hebrew: bäṭän ... 'belly' [KB 121] ... Arabic: baṭn- 'ventre' [BK 1 138]" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=belly&method_meaning=substring; IPA: Reconstruction notation as printed. ṭ is written tˤ, as the row already does (*maṭar- /matˤar). Note: Militarev says it is attested 'Only C. SEM.'
   }
 };

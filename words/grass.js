@@ -746,6 +746,24 @@ WORDS.grass = {
     kho: "plain",
     egy_dem: "plain",
     vi_mid: "koh",
+    gn: "plain",
+    ki: "plain",
+    nds: "grasaz",
+    es_sv: "zacatl",
+    es_bo: "plain",
+    es_py: "plain",
+    en_ke: "grasaz",
+    ses: "plain",
+    yua: "plain",
+    cnh: "plain",
+    huv: "plain",
+    toj: "plain",
+    ia: "herba",
+    fkv: "plain",
+    mwl: "herba",
+    p_aav: "plain",
+    p_tun: "plain",
+    psem: "plain",
   },
   family2: {
     pt: "plain",
@@ -1462,5 +1480,23 @@ WORDS.grass = {
     kho: ["𑀕𑁆𑀕𑀻𑀲𑁃", "ɡiːsai"],  // IE-CoR (lexibank/iecor forms.csv), Khotanese, meaning 'grass' "Khotanese | grass | ggīsai | phon_form ɡiːsæi | Phonemic ɡiːsai̯ | comment: stem ggīsaa-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; final -ai written with the ai sign as the row's 𑀲𑁆𑀧𑀢𑁃 /spəðai/, gg as 𑀕𑁆𑀕 (row 𑀕𑁆𑀕𑀭𑁆𑀔)
     egy_dem: ["sm", "siːm"],  // Coptic Dictionary Online (KELLIA/TLA), entry C3525 ⲥⲓⲙ, etymology field (TLA Demotic lemma d5275) "C3525 ⲥⲓⲙ N 'grass, fodder, herbs (in general)'; etym: egy_lemma sm.w, demo_lemma 'sm' d5275, english 'plants; vegetables; pasture' (de 'Kraut; Futterkraut')" https://coptic-dictionary.org/entry.cgi?tla=C3525; IPA: Coptic reflex ⲥⲓⲙ /siːm/ as in the cop row's grass cell, the row's convention
     vi_mid: ["cỏ", "kɔ˧˩˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), Vietnamese translation (Từ điển Việt-Bồ-La), archive.org tu-dien-viet-bo-la "CỎ : Cỏ. Cắn cỏ lại : Cắn cỏ, để tỏ dấu khiêm tốn trước mặt ai ... dường như tự xưng mình là súc vật. Cây cỏ : Cây và cỏ." https://archive.org/details/tu-dien-viet-bo-la; IPA: Rhodes spelling cỏ is the modern spelling; hỏi tone ˧˩˧ and vowel as the row (cửa sổ /kɨə˧˩˧ ʂo˧˩˧/)
+    gn: ["kapiʼi", "kapiˈʔi"],  // es.wiktionary 'kapi'i' (guaraní) "{{pron-graf|leng=gn|fone=kapiˈʔi}} ... ;1 botánica: pasto. [Categoría:GN:Lista Swadesh]" https://es.wiktionary.org/wiki/kapi'i; IPA: Spanish Wiktionary phonemic transcription; ʼ for puso as in row (mitãʼi /mitãˈʔi/)
+    ki: ["thaara", "ðaːɾa"],  // fr.wiktionary 'thaara' (kikuyu) "=== nom ki === '''thaara''' # Herbe. [Lexique en kikuyu de la botanique]" https://fr.wiktionary.org/wiki/thaara; IPA: row rules th → ð (thakame /ðakamɛ), double vowel → long (riitho /ɾiːðɔ), r → ɾ
+    nds: ["Grass", "ɡras"],  // de.wiktionary 'Gras' translation table "{{Ü|nds|Grass}}" https://de.wiktionary.org/wiki/Gras; IPA: regular orthography; row uses ɡr (groot /ɡroːt)
+    es_sv: ["zacate", "saˈkate"],  // ASALE Diccionario de americanismos 'zacate' I.3 "zacate ... 3. Ho, ES, Ni, CR. Césped, hierba menuda." https://www.asale.org/damer/zacate; IPA: regular Spanish orthography with seseo; as es_hn/es_ni zacate /saˈkate/
+    es_bo: ["pasto", "ˈpasto"],  // ASALE Diccionario de americanismos 'pasto' I.1 (Bo) "pasto I. 1. m. Mx, Ni, Pa, PR, Co, Ec, Pe, Bo, Ch, Py, Ar, Ur. Césped." https://www.asale.org/damer/pasto; IPA: regular Spanish orthography; as es_pe pasto /ˈpasto/
+    es_py: ["pasto", "ˈpasto"],  // ASALE Diccionario de americanismos 'pasto' I.1 (Py) "pasto I. 1. m. ... Bo, Ch, Py, Ar, Ur. Césped." https://www.asale.org/damer/pasto; IPA: regular Spanish orthography; as es_ar pasto /ˈpasto/
+    en_ke: ["grass", "ɡɹɑːs"],  // en.wiktionary 'grass' (noun 1), as used for the other English variety rows "grass /ɡɹɑːs/ (RP) ... the plant" https://en.wiktionary.org/wiki/grass; IPA: non-rhotic RP-type value as in the row (father /ˈfɑːðə, mother /ˈmʌðə); no Kenya-specific source, standard word
+    ses: ["subbu", "subːu"],  // fr.wiktionary herbe, translation table "ses: subbu"; IPA: row convention double consonant = geminate (koddaa /kodːaː)
+    yua: ["suʼuk", "suʔuk"],  // es.wiktionary Maya yucateco suʼuk "suʼuk (noun) /súṵk/ :: Zacate, heno, paja."; IPA: row orthography ʼ=ʔ (luʼum /luʔum); es.wiktionary IPA /súṵk/ (rearticulated vowel)
+    cnh: ["ram", "ram"],  // STEDT (VanBik 2009 Proto-Kuki-Chin), Lai (Hakha) "râm | grass, weeds | Lai (Hakha) | VanBik 09 PKC"; IPA: STEDT phonetic form without tones (row writes no tones)
+    huv: ["soex", "soeʃ"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "soex s 1. la hierba, el pasto, el zacate, el forraje ...; index: hierba f soex" https://archive.org/details/huavesanmateodiccionario; IPA: x = ʃ as in the row's owix /owiʃ/
+    toj: ["ʼak", "ʔak"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "zacate, ‘ak. - Zacate seco, jel b’akb’el ja ‘aki.; zacatal, ‘akiltik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: ʼ = ʔ as in the row
+    ia: ["herba", "ˈherba"],  // Interlingua-English Dictionary (Gode 1951), Mulaik rev2 text file "herba = {n} 1. herb; 2. grass; mal herba weed" https://rudhar.com/lingtics/intrlnga/StanleyMulaik/IED-rev2/IED_REV2.txt; IPA: Regular Interlingua orthography; the row already writes h as /h/ (hepate /ˈhepate/, homine /ˈhomine/); stress on the vowel before the last consonant
+    fkv: ["nurmi", "ˈnurmi"],  // Giellatekno Kven–Norwegian dictionary (dict-fkv-nob N_fkvnob.xml) "<l pos="N">nurmi</l> <stem>nurme</stem> ... <t pos="N">gress</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic spelling, initial stress. Chosen over heinä and ruoho, which the dictionary glosses as 'høy, gress' (hay first)
+    mwl: ["yerba", "ˈjeɾβɐ"],  // pt.wiktionary 'yerba' (Mirandês) "{{paroxítona|yer|ba|língua=mwl}}, {{f}} # (planta) erva" https://pt.wiktionary.org/wiki/yerba; IPA: Stress given (paroxítona). Orthographic reading: y = j, r before a consonant = ɾ (urso /ˈuɾsu/), b after r = β (as in the row's lhibro/abion treatment), final a = ɐ. The stressed e is taken as /e/ by the row's practice (perro /ˈperu/); a reviewer may want to check e versus ɛ
+    p_aav: ["*(kn)ɓatʔ", "(kn)ɓatʔ"],  // Sidwell, Paul (2024), '500 Proto Austroasiatic Etyma: Version 1.0', JSEALS 17(1), #AA185, as cited in en.wiktionary Reconstruction:Proto-Austroasiatic/(kn)ɓatʔ (also Shorto 2006 #1034 PMK *kbat ~ ɓat) "Proto-Austroasiatic: *(kn)ɓatʔ (Sidwell, 2024, #AA185) Proto-Mon-Khmer: *kbat ~ ɓat (Shorto, 2006, #1034) ... Noun *(kn)ɓatʔ grass ... Old Mon: kambat" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/(kn)%C9%93at%CA%94; IPA: Reconstruction notation as printed; asterisk dropped in IPA as in the row (*ɗaːkʔ /ɗaːkʔ), optional prefix in brackets as p_sit *ti(y)
+    p_tun: ["*orākta", "oraːkta"],  // en.wiktionary Reconstruction:Proto-Tungusic/orākta, citing Benzing 1955 Die tungusischen Sprachen p. 72 and Cincius 1977 Сравнительный словарь тунгусо-маньчжурских языков vol. 2 p. 24 "Noun *orākta grass. Synonym: *payīkta dry grass, hay ... Evenki: орокто (orokto), Nanai: орокта (orokta), Manchu: ᠣᡵᡥᠣ (orho)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/or%C4%81kta; IPA: Reconstruction notation; macron → ː as in the row (*mū /muː)
+    psem: ["*daṯʔ-", "daθʔ"],  // Wiktionary Reconstruction:Proto-Semitic/daṯʔ- (cites Huehnergard 2019, p. 57); also Starling semet, which prints Militarev's *dit_ʔ- 'grass, new grass' "Proto-Semitic *daṯʔ- Noun: grass. Descendants: Akkadian dīšum; Hebrew דֶּשֶׁא déshe; Jewish Palestinian Aramaic דִּתְאָה diṯʾā" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/daṯʔ-; IPA: Reconstruction notation. ṯ is written θ, as in the row's *ṯalg- /θalɡ
   }
 };

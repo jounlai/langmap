@@ -687,6 +687,11 @@ WORDS.butter = {
     adx: "smar",
     tn: "butyrum",
     xsr: "smar",
+    arq: "zubda",
+    krc: "fat",
+    kjh: "plain",
+    cay: "plain",
+    xqa: "fat",
   },
   family2: {
     sr: "smear",
@@ -1318,5 +1323,10 @@ WORDS.butter = {
     adx: ["མར", "mar"],  // fr.wiktionary 'mar' (amdo, parlers arik et de Xiahe), from Huang Bufan et al., A Tibeto-Burman Lexicon (1992) "mar — Du tibétain mar. # Beurre. Forme des parlers arik et de Xiahe." https://fr.wiktionary.org/wiki/mar; IPA: Transcription mar, the same in both dialects. The spelling is the etymon mar.
     tn: ["botoro", "botoro"],  // Setswana.co.za online dictionary "Meaning of: BUTTER Botoro bo-to-ro Butter" https://setswana.co.za/dictionary/index.php; IPA: Regular Tswana spelling, letter for letter as row
     xsr: ["མར", "mar"],  // Tournadre, Lhakpa Norbu Sherpa, Gyurme Chodrak & Oisel, Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa part p.169 "butter མར། mar (also གསོལ་མར། sōlmar (H))" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: source phonetic transcription; row drops tone marks
+    arq: ["زبدة", "zəbda"],  // French Wiktionary beurre, translation table "'{{T|arq}} : {{trad|arq|زبدة|tr=zebda|f}}, {{trad|arq|دْهَان|tr=dhan|m}}'" https://fr.wiktionary.org/wiki/beurre; IPA: Source transliteration zebda; row writes e as ə (ʃrəb, rɡəd)
+    krc: ["джау", "dʒaw"],  // English Wiktionary 'джау' (Karachay-Balkar, citing QMOS dictionary p.235); French Wiktionary 'джау' (krc: Beurre) "Karachay-Balkar — Etymology 1: from Proto-Turkic *yāg. Noun: butter, oil; fat, grease; tallow. Ref: QMOS page 235." https://en.wiktionary.org/wiki/джау; IPA: Row orthography: дж = /dʒ/ (джел /dʒel), у after a vowel = /w/ (тау /taw, суу /suw)
+    kjh: ["хайах", "xaˈjax"],  // fr.wiktionary 'хайах' (Khakas); fr.wiktionary beurre translations "== {{langue|kjh}} == '''хайах''' # Beurre." https://fr.wiktionary.org/wiki/хайах; IPA: regular Khakas Cyrillic (х=x, й=j) with final stress, as in the row (чирге /tʃirˈɡe)
+    cay: ["owidrá:htaʼ", "owidráːhtaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, §dialects (citing Mithun 1989: 255) "(6) ‘butter’ a. drá:htaˀ (Oklahoma speaker) b. owidrá:htaˀ (Six Nations speakers)" https://langsci-press.org/catalog/book/398; IPA: row orthography; Six Nations form chosen (row is Ontario Cayuga)
+    xqa: ["yağ", "jaɣ"],  // StarLing turcet *jāg '1 fat n., butter', Karakhanid jaɣ (MK) "Proto-Turkic: *jāg Meaning: 1 fat n., butter 2 lard ... Karakhanid: jaɣ (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=butter; IPA: row writes j as y; the word covers fat and butter [verifier: Word confirmed. The row writes ɣ as ğ (yağmur, tağ, and grease = yağ /jaɣ for this same word), so the surface becomes yağ.]
   },
 };

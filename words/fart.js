@@ -429,6 +429,15 @@ WORDS.fart = {
     ang: "perd",
     qwc: "plain",
     kaw: "qetut",
+    ny: "plain",
+    kk: "plain",
+    sn: "plain",
+    st: "plain",
+    nl_be: "plain",
+    sah: "plain",
+    hak_hl: "pi",
+    an: "peditum",
+    fkv: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -806,5 +815,14 @@ WORDS.fart = {
     ang: ["feorting", "ˈfeortinɡ"],  // Bosworth-Toller Anglo-Saxon Dictionary, s.v. feorting "feorting, e; f. Crĕpĭtus ventris; Feorting pēdātio, Ælfc. Gl. 79; Wrt. Voc. 46, 22" https://bosworthtoller.com/search?q=feorting; IPA: Row's Old English reading: eo as in eorþe /ˈeorðe/, -ing as in cyning /ˈkyninɡ/
     qwc: ["supi", "supi"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org "Çupi. Ventosidades del vientre. Çupini. Ventosear." https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial ç = s; plain row orthography
     kaw: ["ꦲꦼꦤ꧀ꦠꦸꦠ꧀", "əntut"],  // Zoetmulder 1982, Old Javanese-English Dictionary, as cited in the Austronesian Comparative Dictionary (lexibank/acd forms, Old Javanese) "Old Javanese entut 'fart, wind'; aŋ-entut 'to fart, break wind' (zoetmulder1982)" https://github.com/lexibank/acd; IPA: ACD writes the pepet as e; Javanese script with pepet like the row's egg ꦲꦼꦟ꧀ꦝꦺꦴꦒ꧀ /əɳɖoɡ/
+    ny: ["chiphwisi", "tʃipʰwisi"],  // Paas, Chichewa-English / English-Chichewa Dictionary (online edition) "fart (n.): chiphwisi; | chiphwisi\zi-: 1.wind; 2.fart; 3.flatus" https://translate.chichewadictionary.org/; IPA: Row rules ch = tʃ (chilimira tʃilimiɾa), ph = pʰ like kh = kʰ (khungwa kʰuŋɡwa)
+    kk: ["осырық", "osɯˈrɯq"],  // fr.wiktionary осырық (kazakh); en.wiktionary осыру (Kazakh), Derived terms "fr: '''осырық''' (osırıq) # Pet. | en: осыру 'to fart' ... Derived terms: осырық t= fart" https://fr.wiktionary.org/wiki/осырық; IPA: Regular Kazakh Cyrillic spelling in the row's style (мысық mɯˈsɯq, қарын qɑˈrɯn), final stress
+    sn: ["musuri", "musuri"],  // VaShona English-Shona dictionary, 'fart' "musuri /musuri/ noun, class(3) synonyms: horo dialects/origins: Karanga, Manyika, Zezuru English translation fart A discharge of wind through the anus" https://vashona.com/en/dictionary/en/fart; IPA: Dictionary IPA /musuri/
+    st: ["tshwinya", "tsʰwiɲa"],  // Freelang English-Sesotho online dictionary "Searching for: fart (1 results) fart tshwinya" https://www.freelang.net/online/sesotho.php; IPA: Regular Sesotho orthography tsh = tsʰ (ntsho ntsʰɔ), ny = ɲ
+    nl_be: ["scheet", "sxeːt"],  // nl.wiktionary 'scheet' (Vlaanderen pronunciation listed) "(Vlaanderen) /sxet/; # gasontlading uit de darm" https://nl.wiktionary.org/wiki/scheet; IPA: nl.wiktionary Flemish IPA, row ː on long vowels
+    sah: ["утурук", "uturuk"],  // SakhaTyla.Ru Yakut dictionary (sakhatyla.ru/translate?q=утурук) "утурук аат. Киһи иһиттэн тахсар сыттаах гаас. ☉ Газы из кишечника ... др.-тюрк. осурух" https://sakhatyla.ru/translate?q=%D1%83%D1%82%D1%83%D1%80%D1%83%D0%BA; IPA: Regular Sakha Cyrillic orthography, as in the row's уу /uː, уот /uot
+    hak_hl: ["屁", "pʰi˩˩"],  // 教育部臺灣客語辭典 (hakkadict.moe.edu.tw), entries 打屁 (id 6965) and 臭屁, 海陸腔 "打屁 海 da ˊ pi ˇ / da 24 pi 11 — 釋義 1.放屁。例：番薯當好食，毋過食昶多會緊打屁。; 臭屁 海 chiu 11 pi 11" https://hakkadict.moe.edu.tw/search_result/?id=6965; IPA: Dictionary gives Hailu pitch values (pi 11); Taiwan Hakka romanization p = /pʰ/
+    an: ["pedo", "ˈpeðo"],  // Aragonario, Gobierno de Aragón dictionary, entry pedo "pedo sustantivo masculino: pedo; (sin ruido) bufa (f.)" https://aragonario.aragon.es/search/?q=pedo&l=es-ar; IPA: Regular Aragonese spelling with the row's intervocalic lenition d→ð
+    fkv: ["pieru", "ˈpieru"],  // Giellatekno Kven–Norwegian dictionary source (giellalt/dict-fkv-nob, src/N_fkvnob.xml) "<l pos="N">pieru</l> ... <t pos="N">fjert</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Row Finnic orthography, initial stress (tuli ˈtuli)
   },
 };

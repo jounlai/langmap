@@ -533,6 +533,9 @@ WORDS.korea = {
     shi: "goryeo",
     mai: "goryeo",
     awa: "goryeo",
+    ff: "other",
+    wo: "goryeo",
+    mtq: "other",
   },
   family2: {
     tlh: "hanguk",
@@ -1008,5 +1011,8 @@ WORDS.korea = {
     shi: ["ⴽⵓⵔⵢⴰ", "kurja"],  // Tashelhit Wikipedia article 'Kurya n iffus' (Latin-script), written in Tifinagh as the row does "'''Kurya n Iffus''', s ma igan amaddud: '''Tagduda n Kurya''' ... tdra iwtta nns d Kurya n iẓẓlmḍ" https://shi.wikipedia.org/wiki/Kurya_n_iffus; IPA: Latin Kurya → Tifinagh ⴽⵓⵔⵢⴰ letter for letter (identical to the zgh Wikipedia spelling); IPA from the one-to-one script
     mai: ["कोरिया", "koːrijaː"],  // Maithili Wikipedia article 'दक्षिण कोरिया' "दक्षिण कोरिया एकटा एसियाली देश अछि ।" https://mai.wikipedia.org/wiki/दक्षिण_कोरिया; IPA: Devanagari read as the row does (करिया kərijaː, रोटी roːʈiː); same as hi कोरिया
     awa: ["कोरिया", "koːrijaː"],  // Awadhi Wikipedia article 'उत्तर कोरिया' "common_name = उत्तर कोरिया ... गहिरा हरेर रंग से उत्तर कोरिया शासित इलाका" https://awa.wikipedia.org/wiki/उत्तर_कोरिया; IPA: Devanagari read as the row does (करिया kərijaː); same as hi कोरिया
+    ff: ["Koree", "koɾeː"],  // Unicode CLDR, Fula (ff) territory names, KR/KP "KR: Koree Worgo (South Korea); KP: Koree Rewo (North Korea)" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/ff/territories.json; IPA: Regular Fula orthography: r = ɾ, doubled vowel = length
+    wo: ["Kore", "kɔrɛ"],  // Unicode CLDR, Wolof (wo) territory names + wo.wikipedia article 'Kore gu Bëj-saalum' "KP: Kore Noor; wo.wikipedia title Kore gu Bëj-saalum (South Korea)" https://wo.wikipedia.org/wiki/Kore_gu_Bëj-saalum; IPA: Regular Wolof spelling: o = ɔ, e = ɛ (the row's dex dɛx, Sapoŋ sapɔŋ)
+    mtq: ["Hanh Kwuốc", "haɲ kwuək"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry Hanh Kwuốc "Hanh Kwuốc — name — Hàn Quốc." https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: -nh = /ɲ/ (bunh /buɲ/), uô = /uə/, k/w as written; no tone. Same name as the Vietnamese cell Hàn Quốc
   },
 };

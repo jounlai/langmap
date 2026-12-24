@@ -785,6 +785,20 @@ WORDS.man = {
     xpr: "mard",
     xct: "plain",
     pkar: "plain",
+    ar_sy: "rajul",
+    dyu: "plain",
+    ibb: "plain",
+    mey: "rajul",
+    kaa: "erkek",
+    kpv: "plain",
+    tab: "plain",
+    tsj: "plain",
+    koi: "plain",
+    ie: "mann",
+    p_tun: "plain",
+    p_sit: "plain",
+    pban: "dume",
+    p_dra: "plain",
   },
   family2: {
     ar_sd: "rajul",
@@ -1554,5 +1568,19 @@ WORDS.man = {
     xpr: ["mard", "mard"],  // IE-CoR (lexibank/iecor), Parthian, meaning MAN "Parthian mard (native script mrd), comment "man, person"; phonemic mard" https://github.com/lexibank/iecor; IPA: Phonemic form given by IE-CoR; same transliteration style as the row (āb /aːb/)
     xct: ["ཕོ", "pʰo"],  // Huang Bufan 1992 (Written Tibetan) in Sagart et al. 2019 Sino-Tibetan database (lexibank/sagartst); also en.Wiktionary ཕོ "OldTibetan 'the man (male human)': pʰo (Huang1992); Wiktionary Tibetan ཕོ: male, man, gentleman" https://github.com/lexibank/sagartst; IPA: Transliteration-style IPA as the row uses (མཐོང /mtʰoŋ/)
     pkar: ["*ḳac₁-", "kʼats"],  // G. A. Klimov, Etymological Dictionary of the Kartvelian Languages (1998), archive.org KlimovEtymological "CK *ḳac₁- 'man, male, husband': Georg. ḳac- 'man, male'; Megr. ḳoč- 'man, male'; Laz ḳoč-; Svan ḳač 'husband'" https://archive.org/details/KlimovEtymological; IPA: Same reconstruction and IPA as the row's person cell (*ḳac₁- /kʼats/)
+    ar_sy: ["رجّال", "rɪʒˈʒaːl"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course, unit 11, exercise 11 (listening dialogue) "شايف الرجال يلي لابس ... shaayef ér-réjjaal yalli laabes ...? ('Do you see the man who is wearing ...?')" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: The course transliteration is réjjaal, with é = the short vowel the row writes ɪ (ʔɪʒr). j = ʒ as in the row. Stress falls on the long final syllable.
+    dyu: ["cɛ", "tʃɛ"],  // M. Delafosse, Essai de manuel pratique de la langue mandé ou mandingue: étude grammaticale du dialecte dyoula; vocabulaire français-dyoula (1901) "homme (être humain, homme ou femme), morhà, morho. — (opposé à femme, vir), kyè. ; kyè « homme (vir), mari »" https://archive.org/details/essaidemanuelpra00delauoft; IPA: Delafosse's ky is the palatal stop of modern Jula c. The row already writes cɛ / tʃɛ for 'husband', and Delafosse glosses the same kyè as both 'man (vir)' and 'husband'.
+    ibb: ["awodeen", "awodeːn"],  // Kaufman, Ibibio Dictionary (1972, ERIC ED067960), page image checked (p. 26) "ádéèn pl ídéèn n man, male, used only in the following: áwódèèn (from áwó ádèèn) man (áwó person)" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic spelling with tones dropped. A doubled vowel = long, as in the row (eniin eniːn).
+    mey: ["راجل", "raːdʒil"],  // Basic English-Hassaniya Dictionary, page image checked "Man : Raajil راجل ; Men : Rajjala ; Husband : Zawj – raajil" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Raajil; the row writes j as dʒ.
+    kaa: ["erkek", "erˈkek"],  // ru.wiktionary мужчина, translation table "kaa: [[erkek]]; [[er adam]]"; IPA: regular Karakalpak Latin orthography, final stress as row (máyek /mæˈjek)
+    kpv: ["мужичӧй", "ˈmuʒitɕɘj"],  // Giellatekno dict-kpv-rus (N_kpvrus.xml) "мужичӧй :: мужчина || мужской; мужичӧй удж 'мужская работа'"; IPA: row orthography rule: ч=tɕ (лэбач ˈlebatɕ), ӧ=ɘ (тӧлысь ˈtɘlɨɕ), initial stress
+    tab: ["жилир", "ʒilir"],  // Russian Wiktionary (kaikki ruwiktionary Табасаранский) "жилир noun :: мужчина, муж"; IPA: row orthography rule: ж=ʒ (жиф ʒif, жакьв ʒaqʼʷ)
+    tsj: ["songo", "soŋo"],  // STEDT (Andvik 1993), Tsangla (Central) "songo | man / person | Tsangla (Central) | Andvik 93"; IPA: Andvik's phonemic transcription (ng=ŋ)
+    koi: ["мужичӧй", "ˈmuʒitɕəj"],  // English Wiktionary entry мужичӧй (Komi-Permyak); ru.wiktionary мужчина translation table (koi) "en.wikt: "* {{IPA|koi|/ˈmuʒit͡ɕəj/}} ... {{head|koi|noun}} # man # masculine"; ru.wikt мужчина: "|koi=[[мужичӧй]]; [[айморт]]"" https://en.wiktionary.org/wiki/мужичӧй; IPA: Wiktionary IPA /ˈmuʒit͡ɕəj/, tie bar dropped to match the row (кач /katɕ/)
+    ie: ["mann", "man"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "MAN#n.#hom; (male) mann; (at draughts) pion#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Monosyllable, regular orthography; double consonant single as in row (blatte /ˈblate/)
+    p_tun: ["*ń(i)ari", "ɲ(i)ari"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL), citing ТМС 1, 598-599 "Proto-Tungus-Manchu: *ń(i)ari Meaning: 1 man 2 person 3 young man Russian meaning: 1 мужчина 2 человек 3 юноша Evenki: nirawī 3 Even: ńarị 1, 3 ... Literary Manchu: ńalma 1, 2 ... Ulcha: ńī 1 Orok: nari 1 Nanai: naị 1, 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=man&method_meaning=substring; IPA: ń written ɲ as in the row's *eńi / eɲi and *tuńga / tuɲɡa; optional segment kept in parentheses as the row does for *ti(y)-style forms
+    p_sit: ["*pʷa", "pʷa"],  // STEDT etymon #2546 (Matisoff; cf. STC#024, HPTB pp. 165–175); cf. Wiktionary Reconstruction:Proto-Sino-Tibetan/pa 'male; man; husband' "2546 | PTB *pʷa | MAN / FATHER / HUSBAND / PERSON | cf. STC#024, HPTB pp. 165, 166, 170, 172, 173, 175 (37 records)" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=man&f=; IPA: The row's STEDT notation, letters read as IPA
+    pban: ["*-dʊ́mè", "-dʊ́mè"],  // English Wiktionary Reconstruction:Proto-Bantu/-dʊ́mè and mʊ̀dʊ́mè (via kaikki.org; BLR-based) "*-dʊ́mè adjective: male. *mʊ̀dʊ́mè class 1 (plural *bàdʊ́mè class 2): husband, male. From *mʊ̀- (Class 1 noun prefix) + *-dʊ́mè (male). Cognates outside Bantu include Proto-Grassfields *lúm` (husband)." https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/m%CA%8A%CC%80d%CA%8A%CC%81m%C3%A8; IPA: Stem with hyphen and tone marks as the row writes it (*-nyìná / -ɲìná, *-bʊ́ndá)
+    p_dra: ["*āḷ-", "aːɭ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *āḷ- Meaning: man" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=man&method_meaning=substring; IPA: Reconstruction notation; ḷ = ɭ as in row's person *āḷ /aːɭ
   }
 };

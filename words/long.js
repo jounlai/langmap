@@ -715,6 +715,24 @@ WORDS.long = {
     xct_litpr: "sring",
     pkar: "plain",
     p_dra: "plain",
+    ko_kp: "kil",
+    fr_cm: "dlongh",
+    en_in: "dlongh",
+    es_cr: "largus",
+    es_hn: "largus",
+    es_ni: "largus",
+    es_sv: "largus",
+    es_bo: "largus",
+    es_py: "largus",
+    fr_sn: "dlongh",
+    nl_be: "dlongh",
+    li: "dlongh",
+    yua: "plain",
+    fax: "largus",
+    fkv: "pitka",
+    p_aav: "plain",
+    xqa: "urin",
+    nmn: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1404,5 +1422,23 @@ WORDS.long = {
     xct_litpr: ["རིང་པོ", "riŋpo"],  // Rangjung Yeshe Tibetan-English Dictionary (02-RangjungYeshe file in the christiansteinert/tibetan-dictionary repository) "ring po|long, elongated" https://raw.githubusercontent.com/christiansteinert/tibetan-dictionary/master/_input/dictionaries/public/02-RangjungYeshe; IPA: same pattern as the row's ཡག་པོ /jakpo and ཤིང /ɕiŋ
     pkar: ["*gRʒ-", "ɡrdz"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 65, EWK 90-91) "Proto-Kartvelian: *gRʒ- / Russian meaning: быть длинным / English meaning: to be long / Georgian: grʒ- / Laz: ginʒ-, gunʒ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=long&method_meaning=substring; IPA: reconstruction notation; ʒ written dz as in the row's *ʒec₁xl- /dzetsxl; R (resonant) given as r. The source glosses it as a stem 'to be long' (Georgian grʒeli), and the row has no adjective form for good (— /—).
     p_dra: ["*nīḷ-", "niːɭ"],  // StarLing Dravidian etymology database (Starostin) "Proto-Dravidian: *nīḷ- / Meaning: long / Proto-South Dravidian: *nīḷ- / Proto-Telugu: *nīl- / Proto-Gondi-Kui: *nīl-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&text_meaning=long&method_meaning=substring; IPA: reconstruction notation; row style (*weḷ- /weɭ, *nīr /niːr)
+    ko_kp: ["길다", "kilda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan "NorthernPyongan-78_long-1 kil- ; SouthernPyongan-78_long-1 kil-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale kil- = 길-, dictionary -다 form; IPA as the ko row's 길다 kilda (표준국어대사전 [길ː다], length not marked in row)
+    fr_cm: ["long", "lɔ̃"],  // fr.wiktionary long "'''long''' {{pron|lɔ̃|fr}}" https://fr.wiktionary.org/wiki/long; IPA: standard French word and Wiktionary IPA, as this row's other cells (cendre sɑ̃dʁ, ventre vɑ̃tʁ)
+    en_in: ["long", "lɔːŋ"],  // en.wiktionary long (adjective) "long adj. 'having much distance from one terminating point on an object to another' /lɒŋ/ (RP), /lɔŋ/ (GA)" https://en.wiktionary.org/wiki/long; IPA: same word as standard English; vowel in this row's own accent style, as the row's all /ɔːl/ and water /ˈʋɔːʈər/
+    es_cr: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    es_hn: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    es_ni: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    es_sv: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    es_bo: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    es_py: ["largo", "ˈlaɾɣo"],  // es.wiktionary 'largo' (general Spanish) ";1: Que tiene una gran longitud." https://es.wiktionary.org/wiki/largo; IPA: es.wiktionary pron-graf [ˈlaɾ.ɣo]; same as sibling es_mx cell
+    fr_sn: ["long", "lɔ̃"],  // fr.wiktionary 'long' (standard French) "'''long''' {{pron|lɔ̃|fr}} # Qualifie des objets considérés dans leur dimension d'une extrémité à l'autre, par opposition à court." https://fr.wiktionary.org/wiki/long; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["lang", "lɑŋ"],  // nl.wiktionary 'lang' "IPA-nl-standaard lɑŋ; # van grote lengte" https://nl.wiktionary.org/wiki/lang; IPA: nl.wiktionary IPA
+    li: ["lank", "laŋk"],  // Limburgish Wiktionary, entry lank (Algemein Gesjreve Limburgs + Mofers) "'''lank''' (Nederlands: lang (in ruimtelijke zin)) ... Mofers: '''lank''' /láŋ̊k/ # van groeate lingdje of aafstandj" https://li.wiktionary.org/wiki/lank; IPA: Source IPA /láŋ̊k/ with the tone mark and voiceless diacritic dropped, because the row writes no tone (e.g. hóndj /hɔɲɟ/)
+    yua: ["chowak", "tʃowak"],  // Aulex español–maya 'largo'; fr.wiktionary 'chowak'; es.wiktionary 'largo' translations "largo : chowak; fr: chowak — Long.; es: {{t|yua|t1=chowak}}" https://aulex.org/es-myn/?busca=largo; IPA: Yucatec spelling is regular: ch = /tʃ/, w = /w/
+    fax: ["largu", "ˈlaɾɡu"],  // Valeš, Diccionariu de A Fala (2022), archive.org "largo, ga adj. lalgu, ga [L], largu, ga [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling; r before a consonant = ɾ, as the row's verdi ˈbeɾdi; masculine form as the row's adjectives (negru, verdi)
+    fkv: ["pitkä", "ˈpitkæ"],  // Giellatekno Kven–Norwegian dictionary source (giellalt/dict-fkv-nob, src/A_fkvnob.xml) "<l pos="A">pitkä</l> ... <t pos="A">lang</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/A_fkvnob.xml; IPA: Row Finnic orthography: ä = æ, initial stress (äiti ˈæiti)
+    p_aav: ["*ɟləːŋ", "ɟləːŋ"],  // Sidwell & Rau 2015 via ABVD Proto-Austroasiatic (lang 1561) "1561 155_long *ɟləːŋ ; 155_long *ɟliːŋ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; first of the two printed variants
+    xqa: ["uzun", "uzun"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *uŕɨ-n Meaning: 1 long ... Karakhanid: uzun 1 (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=long; IPA: transliteration, regular
+    nmn: ["ǃʔám", "ǃʔam"],  // StarLing Taa etymology database (xooet), Traill 1994 "Proto-Taa: *!ʔam / *!ʔã Meaning: tall, long, deep ... !Xoong: !ʔám (ń) -sà (sg.), !ʔã̄ (kā) (pl.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=long; IPA: singular form; click ǃ as in row, tone dropped
   }
 };

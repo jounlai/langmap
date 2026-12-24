@@ -1037,6 +1037,22 @@ WORDS.twenty = {
     vi_nom: "tens",
     csb: "tens",
     dru: "plain",
+    suk: "tens",
+    vmw: "plain",
+    myx: "tens",
+    xog: "tens",
+    nyn: "tens",
+    luy: "tens",
+    nso: "tens",
+    kln: "plain",
+    tiv: "plain",
+    ibb: "base",
+    dje: "plain",
+    sid: "plain",
+    sdh: "fused",
+    glk: "fused",
+    haz: "fused",
+    anp: "fused",
   },
   family2: {
     ho: "fused",
@@ -2016,5 +2032,21 @@ WORDS.twenty = {
     vi_nom: ["𠄩𨒒", "haːj˧ mɨəj˧"],  // English Wiktionary 'hai' and 'mươi' (Vietnamese), headword chữ Nôm lists "hai: {{vi-pos|numeral|𠄩, 咍, 台}}; mươi: {{vi-noun|邁, 𨒒, 𱑕, 辻, 𨑮}}" https://en.wiktionary.org/wiki/hai; IPA: Mirrors the vi row's hai mươi haːj˧ mɨəj˧. 𨒒 for mươi is the character the row already uses in 𠃩𨒒𠃩
     csb: ["dwadzesce", "ˈdvadzɛstsɛ"],  // Polish Wiktionary (język kaszubski), citing Gołąbek 2014, p. 73 "dwadzesce (język kaszubski) — liczebnik główny: (1.1) dwadzieścia" https://pl.wiktionary.org/wiki/dwadzesce; IPA: row orthography rules w=v, e=ɛ, c=ts, initial stress as in row (dwa /dva/, jeden /ˈjɛdɛn/, wòda /ˈwɛda/)
     dru: ["mapusale", "mapusalə"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 霧台魯凱語 "mapusale | 霧台魯凱語 | 二十" https://e-dictionary.ilrdf.org.tw/; IPA: row rule e=ə for Budai forms (row drelreke /ɖəɭəkə/, pange /paŋə/)
+    suk: ["makumi abili", "makʊmi aβili"],  // Eugene Chan, Numeral Systems of the World's Languages (MPI-EVA), Sukuma page, data by Prof. Herman M. Batibo "20. makʊmi aβilí" https://lingweb.eva.mpg.de/channumerals/Sukuma.htm; IPA: source phonetic transcription, tone marks dropped to match row style
+    vmw: ["miloko miili", "milɔkɔ miːli"],  // Eugene Chan, Numeral Systems of the World's Languages, Makhuwa (Central, Nampula) page, data by Dr. Jenneke van der Wal "20. milɔ́kɔ́ miːli / víńti" https://lingweb.eva.mpg.de/channumerals/Makhuwa.htm; IPA: source transcription, tones dropped
+    myx: ["makumi aabiri", "makumi aːβiɾi"],  // Eugene Chan, Numeral Systems of the World's Languages, Masaaba (Northern dialect) page, data by Richard Nzogi (SIL) "20. (mɑ̀kúmì) ɑ̀ːβíɾí" https://lingweb.eva.mpg.de/channumerals/Masaaba.htm; IPA: source transcription, tones dropped, ɑ written a as in row
+    xog: ["makumi abiri", "makumi aːβiɾi"],  // Eugene Chan, Numeral Systems of the World's Languages, Soga page, data by Richard Nzogi (SIL) "20. (mɑ́kùmì) ɑ̀ːβíɾí" https://lingweb.eva.mpg.de/channumerals/Soga.htm; IPA: source transcription, tones dropped
+    nyn: ["makumi abiri", "makumi aːβiɾi"],  // Eugene Chan, Numeral Systems of the World's Languages, Nyankole page (two datasets) "20. (mɑ̀kúmì) ɑ̀ːβìɾì ... 20. (makumi) abiri" https://lingweb.eva.mpg.de/channumerals/Nyankole.htm; IPA: source transcription, tones dropped
+    luy: ["amakhumi kabili", "amaxumi kaβili"],  // Eugene Chan, Numeral Systems of the World's Languages, Oluluyia page (data by Dr. Aurah Violet and a second contributor) "20. a maxumi kaβili ... 20. a makhumi kabili" https://lingweb.eva.mpg.de/channumerals/Oluluyia.htm; IPA: source transcription
+    nso: ["masomepedi", "masomepʼɛɹi"],  // Eugene Chan, Numeral Systems of the World's Languages, Northern Sotho page, data by Prof. Albert Kotzé and Dr. Lydia Mojapelo (UNISA) "20. masómépʼɛɹí" https://lingweb.eva.mpg.de/channumerals/Sotho%20Northern.htm; IPA: source transcription, tones dropped
+    kln: ["tiptem", "tiptem"],  // Eugene Chan, Numeral Systems of the World's Languages, Nandi (Kalenjin) page, data by Prof. Chet A. Creider "20. típtém" https://lingweb.eva.mpg.de/channumerals/Nandi.htm; IPA: source transcription (Nandi dialect of Kalenjin), tones dropped
+    tiv: ["ikyundu", "ikjundu"],  // Eugene Chan, Numeral Systems of the World's Languages, Tiv page, data by Terhema T. Tsee and Dr. Uwe Seibert "20. íkyúndu" https://lingweb.eva.mpg.de/channumerals/Tiv.htm; IPA: source form; Tiv orthographic ky = /kj/, tones dropped
+    ibb: ["edip", "edip"],  // Eugene Chan, Numeral Systems of the World's Languages, Ibibio page, data by Prof. Márcia Santos Duarte de Oliveira "20. édìp" https://lingweb.eva.mpg.de/channumerals/Ibibio.htm; IPA: source transcription, tones dropped
+    dje: ["waranka", "waraŋka"],  // Eugene Chan, Numeral Systems of the World's Languages, Zarma page, data by Younssa Nouhou Alzouma and Jetta E. Bachelder (SIL) "20. ˈwáɾàŋká" https://lingweb.eva.mpg.de/channumerals/Zarma.htm; IPA: source transcription, tones/stress dropped
+    sid: ["lemoo", "lemoː"],  // Eugene Chan, Numeral Systems of the World's Languages, Sidamo page, data by Dr. Anbessa Teferra "20. lemoo ... 21. lemiina mite" https://lingweb.eva.mpg.de/channumerals/Sidamo.htm; IPA: source form; Sidaama double vowel = long
+    sdh: ["بیس / بیست", "bis / bist"],  // Eugene Chan, Numeral Systems of the World's Languages, Southern Kurdish (Kalhori) page, data by Dr. Mehdi Fattahi "20. bis / bist" https://lingweb.eva.mpg.de/channumerals/Kurdish-Southern.htm; IPA: source transcription
+    glk: ["بیس / بیست", "bis / bist"],  // Eugene Chan, Numeral Systems of the World's Languages, Gilaki page (two datasets: Dr. Anoushe Sheybanifard; Prof. Abolghasem Esmailpour) "20. bis ... 20. bist" https://lingweb.eva.mpg.de/channumerals/Gilaki.htm; IPA: source transcription
+    haz: ["بیست", "bist"],  // Eugene Chan, Numeral Systems of the World's Languages, Hazaragi page, data by Roman Gehring (SIL) "20. bist" https://lingweb.eva.mpg.de/channumerals/Hazaragi.htm; IPA: source transcription
+    anp: ["बीस", "biːs"],  // Eugene Chan, Numeral Systems of the World's Languages, Angika page, data by Dr. Ritesh Singh (BHU) "20. bīs [bis]" https://lingweb.eva.mpg.de/channumerals/Angika.htm; IPA: source romanization bīs; ī written iː as in row's पानी /paːniː
   },
 };

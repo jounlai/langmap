@@ -683,6 +683,18 @@ WORDS.dry = {
     mic: "plain",
     tsi: "plain",
     orv: "sausos",
+    ibb: "plain",
+    mey: "plain",
+    wa: "siccus",
+    pdc: "drugiz",
+    tyv: "plain",
+    an: "plain",
+    iu: "plain",
+    myp: "plain",
+    pkar: "plain",
+    p_tun: "plain",
+    pmng: "plain",
+    pura: "kuska",
   },
   family2: {
     acw: "nashif",
@@ -1335,5 +1347,17 @@ WORDS.dry = {
     mic: ["gispateg", "ɡispadek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry gispateg "gispateg — Translation: It is dry; Part of Speech: verb inanimate intransitive; Meanings: dry ... Gi's gispategl gutapsunal? 'Is our clothing dry yet?' Pronunciation Guide: gis·pa·dek" https://www.mikmaqonline.org/entries/g/gispateg/gispateg.html; IPA: Row rules: intervocalic t = d, final g = k (gelu'lg /ɡeluːlk/). Matches the guide gis·pa·dek.
     tsi: ["güünks", "ɡɯːnks"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entries 471, 506, 1255) "güünks — dry; dried — Intransitive Verb" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/b7adae8a-1346-4218-85e0-e4a9d6e89589; IPA: Row rules: ü = ɯ, long üü = ɯː (ʼnüüyu /ʔnɯːju/), g = ɡ.
     orv: ["сухыи", "suxɨj"],  // IE-CoR (lexibank/iecor), Old Novgorod, meaning DRY: suxyi, native script сухыи "Old Novgorod suxyi, native script сухыи (meaning: dry)" https://github.com/lexibank/iecor; IPA: Row's Cyrillic reading: ы = ɨ (ꙗзыкъ /jazɨkŭ/), х = x [verifier: IE-CoR confirms Old Novgorod DRY suxyi, native script сухыи. Its phonemic form is suˈxɛjɪ, but the row reads final -ыи as ɨj (стрыи /strɨj/, чьрвленыи /tʃĭrvlen]
+    ibb: ["nsiip", "nsiːp"],  // Kaufman 1972, English–Ibibio index, page image checked "dry aj ńsíip, sát ; become — iv sát" https://archive.org/details/ERIC_ED067960; IPA: Adjective form (row good = eti, an adjective). Doubled vowel = long (row eniin eniːn). Initial n written plain as in the row's ntim, ndandat.
+    mey: ["يابس", "jaːbis"],  // Basic English-Hassaniya Dictionary, page 25, page image checked "Dry : Yaabis يابس ; Dry (to) : Iyabbas" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Yaabis (aa = long).
+    wa: ["setch", "sɛtʃ"],  // English Wiktionary (kaikki) Walloon setch "setch adj /sɛt͡ʃ/ 'dry'"; IPA: Wiktionary IPA /sɛt͡ʃ/
+    pdc: ["drucke", "ˈdrʊkə"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), archive.org dictionaryofnone00lamb "drucke[*~], dry. G trocken." https://archive.org/details/dictionaryofnone00lamb; IPA: row orthography rule: short u = ʊ, final e = ə, initial stress (as Budder /ˈbʊdər/, brenne /ˈbrɛnə/)
+    tyv: ["кургаг", "qurˈɡaɣ"],  // Тенишев Э. Р. (ред.), Тувинско-русский словарь (1968), archive.org tenishev_er_red_tuvinskorusskii_slovar "кургаг сухой, засохший, высохший // сухо; кургаг чөдүл сухой кашель ... кургаг чер суша" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row orthography rule: к before back vowel = q (кулак /quˈlaq/), final г = ɣ (улуг /uˈluɣ/), final stress
+    an: ["xuto", "ˈʃuto"],  // Aragonario, Gobierno de Aragón dictionary (castellano-aragonés), entry seco/a "seco/a adjetivo: (sin humedad) xuto /a — Ya no pleve: a carrera ye xuta." https://aragonario.aragon.es/search/?q=seco&l=es-ar; IPA: Regular Aragonese spelling, x = /ʃ/, penultimate stress; Spanish-style IPA as in the row (augua /ˈawɡwa/)
+    iu: ["ᐸᓂᖅᑐᖅ", "paniqtuq"],  // French Wiktionary, Inuktitut entry paniqtuq "paniqtuq \panɪqtʊq\ — adjectif — Sec. (De ᐸᓂᖅ- paniq- « être sec » et -ᔪᖅ -juq)" https://fr.wiktionary.org/wiki/paniqtuq; IPA: Source IPA, written with the row's vowel u (cf. ᐱᐅᔪᖅ /piujuq/, ᑕᑕᑦᑐᖅ /tatatːuq/)
+    myp: ["xaai", "ʔaai"],  // French Wiktionary, Pirahã (kaikki frwiktionary) "xaai adj :: Sec."; IPA: Row orthography rule x→ʔ
+    pkar: ["*qam-", "qam"],  // StarLing kartet, citing Klimov ЭСКЯ 263, 266, EWK 559-560 "'Proto-Kartvelian: *qam- Russian meaning: сохнуть English meaning: to be dry Georgian: Old Georg. qem-, qm- Megrel: xom-, xum- Laz: xom-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: q kept. Stative root as the row uses for adjectives (*gRʒ- 'to be long')
+    p_tun: ["*xolga", "xolɡa"],  // StarLing tunget (Proto-Tungus-Manchu) "'*xolga Meaning: 1 to dry 2 dry Russian meaning: 1 сохнуть 2 сухой Evenki: olgo- 1, olgokin 2 ... Literary Manchu: olGo- 1, olχon 2'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&text_meaning=dry&method_meaning=substring; IPA: Reconstruction notation, with g written ɡ as the row does (*toga → toɡa)
+    pmng: ["*kawra-", "kawra"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kawra- ... Meaning: dry. Russian meaning: сухой. Written Mongolian: qaɣurai, quɣurai (L 910), qawraj (МХТТТ)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=dry; IPA: Reconstruction as printed; plain segmental letters
+    pura: ["*kuśka", "kuɕka"],  // Rédei UEW via StarLing Uralic etymology (uralet); also Janhunen and Sammallahti *kos'ki "Proto: *kuśka (*kośka) ... English meaning: dry; to become dry ... Mordovian: kośke (E) 'trocken, dürr' ... Nenets: χāsūj (O) 'trocken' Enets: kasua 'trocken, dürr' Nganasan: kośụa 'trocken' ... Janhunen's version: (61) " https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=to%20become%20dry; IPA: Reconstruction as printed; row writes ś as ɕ (belly *śowja /ɕowja, hundred *śata /ɕata)
   }
 };

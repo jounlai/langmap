@@ -784,6 +784,16 @@ WORDS.leaf = {
     p_dra: "plain",
     ohu: "plain",
     okz: "sla",
+    gn: "plain",
+    srn: "plain",
+    cab: "plain",
+    kjh: "plain",
+    sma: "plain",
+    swb: "plain",
+    win: "plain",
+    cay: "plain",
+    pmng: "labci",
+    pura: "lehti",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1540,5 +1550,15 @@ WORDS.leaf = {
     p_dra: ["*ā(t)k-", "aː(t)k"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *ā(t)k- Meaning: leaf; Proto-South Dravidian: *āk-; Proto-Telugu: *āk-; Proto-Kolami-Gadba: *āk-; Proto-Gondi-Kui: *āk-; Proto-North Dravidian: *ātq-ā" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=leaf&method_meaning=substring; IPA: Row copies StarLing letters, ā = aː, hyphen dropped (*maɣ- → maɣ)
     ohu: ["levél", "lɛveːl"],  // Új magyar etimológiai szótár (ÚESz), entry levél "levél A: 1067 k./ Leveluky [sz.] [hn.]; 1372 u./ leuelet (JókK. 141) ... J: 2. 1395 k. 'növényeknek lapos, rendszerint zöld, lemezszerű része | Blatt einer Pflanze' (BesztSzj. 805.)" https://uesz.nytud.hu/files/uesz-L.pdf; IPA: Hungarian orthography read letter by letter as the row does (e = ɛ, é = eː); Besztercei Szójegyzék c.1395 attests the leaf sense
     okz: ["ស្លិក", "slɪk"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. slik "slik ~ slicc /slɪk/. [Ang. slik; mod. ស្លឹក slïk 'n. leaf; sheet'] 1. n. Leaf (of plant). 2. n., quantifier, four hundred units. slik: K.138:30 (A.D. 620); K.910:12 (A.D. 651) ..." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
+    gn: ["togue", "toˈɰʷe"],  // es.wiktionary 'togue' (Guaraní), via kaikki.org Spanish-edition extract; also ru.wiktionary 'лист' (gn=togue) "togue — IPA: [toˈɰʷe] — Hoja." https://kaikki.org/eswiktionary/Guaraní/meaning/t/to/togue.html; IPA: IPA stated in the es.wiktionary entry; it matches the row's tague /taˈɰʷe/
+    srn: ["wiwiri", "wiwiri"],  // fr.wiktionary 'wiwiri' and 'feuille' translations; en.wiktionary 'wiwiri' "wiwiri — 1 Cheveu, poil. 2 Feuille.; en: hair | feather | leaf" https://fr.wiktionary.org/wiki/wiwiri; IPA: Sranan spelling is phonemic (row: watra /ˈwatra)
+    cab: ["ubanaú", "ubanau"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "blade, n. ubanaú (u-ba-naú), n. hoja, n.; foil/sheet ubanaú 'hoja'; the ubanaú block glosses blade, foil, lamina, leaf, page, sheet" https://archive.org/details/garudia; IPA: row orthography rule, accent dropped in IPA as in ágúra /aɡuɾa/
+    kjh: ["пӱр", "pyr"],  // French Wiktionary, feuille, translations "{{T|kjh}} : {{trad|kjh|пӱр}}" https://fr.wiktionary.org/wiki/feuille; IPA: Regular Khakas Cyrillic spelling (ӱ = /y/); monosyllable, row style суғ /suɣ/
+    sma: ["laste", "ˈlastɛ"],  // Southern Sámi–Norwegian dictionary source, giellalt/dict-sma-mul (n_smanob, n_smamul) "<l pos="n" soggi="e" stem="2syll" translation="løv">laste</l>; n_smamul: laste — løv, blad" https://github.com/giellalt/dict-sma-mul; IPA: row orthography rule (final e→ɛ as in galme /ˈkalmɛ/)
+    swb: ["wani", "wani"],  // fr.wiktionary entry wani (shimaore), imported from Ylangue; 'feuille' translation table "wani (pluriel: mani) # Feuille." https://fr.wiktionary.org/wiki/wani; IPA: row orthography rule
+    win: ["ʼaap", "ʔaːp"],  // Helmbrecht & Lehmann (eds.) 2010, Hocąk Teaching Materials vol.1 / Learner's Dictionary Hocąk–English (christianlehmann.eu/publ/ASSidUE21.pdf) "’áap1 n. leaf. plant part Weeną ga ’aapra hağep jiinągire. 'In the spring the leaves start coming out.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Hocąk orthography as used in row (doubled vowel = long, ʼ = glottal stop)
+    cay: ["onráhdaʼ", "onráhdaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[nrahda] onráhdaˀ ‘leaf’" https://langsci-press.org/catalog/book/398; IPA: row orthography; matches row's green onráhda̱ʼę:ʼ /onráhdḁʔɛ̃ːʔ
+    pmng: ["*labči", "labtʃi"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *labči ... Meaning: leaf. Russian meaning: лист. Written Mongolian: nabči(n) (L 555) Middle Mongolian: nabučin" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=leaf; IPA: Reconstruction as printed; č = tʃ as in the row
+    pura: ["*lešte", "leʃte"],  // Rédei, Uralisches Etymologisches Wörterbuch, via StarLing Uralic etymology (uralet) "Proto: *lešte English meaning: leaf German meaning: Blatt Finnish: lehti (gen. lehden) 'Blatt' Estonian: leht Saam (Lapp): lâs'tâ 'Blatt, Laub' Mari (Cheremis): lǝštäš" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=leaf; IPA: Reconstruction as printed; row writes š as ʃ (green *wiša /wiʃa, star *täštä /tæʃtæ). Finno-Ugric-level item, as some other cells of this row are
   }
 };

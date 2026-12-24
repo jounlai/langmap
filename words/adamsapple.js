@@ -364,6 +364,15 @@ WORDS.adamsapple = {
     mos: "plain",
     kdt: "plain",
     arp: "plain",
+    ar_sd: "adam",
+    tn: "plain",
+    ay: "plain",
+    kea: "other",
+    kpv: "plain",
+    myv: "plain",
+    se: "plain",
+    an: "plain",
+    dsb: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -675,5 +684,14 @@ WORDS.adamsapple = {
     mos: ["koko-yodre", "kokojodre"],  // SIL Webonary Mooré dictionary "koko-yodre: pomme d'Adam | Adam's apple" https://cloud-api.webonary.org/v1/search/entry/moore?text=Adam%27s%20apple; IPA: Row orthography rule: y = j, hyphen joined, tones dropped.
     kdt: ["klɑːŋ faːj", "klɑːŋ faːj"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Prasert Srivises, Kuay–Thai–English dictionary) "Adam's apple klɑːŋ faːj Kui Pra1978:C:960" http://sealang.net/monkhmer/database/; IPA: source phonemic transcription, used as given
     arp: ["ceʼítoo", "tʃeʔítoː"],  // Arapaho Lexical Dictionary (Cowell et al., Univ. of Colorado online database), entry ce'itoo; also Dictionary of the Arapaho Language, 4th ed. 2012, s.v. ADAM'S APPLE (ce'iitooo) "ce'itoo (ni) "Adam's Apple" — underlying form: ce'íto.o; semantic domain: bod; sources: Gatschet 231:92" https://verbs.colorado.edu/arapaho/public/view_search; IPA: The accented form comes from the database's underlying form. Converted with the row's conventions: c = tʃ, ' = ʔ, doubled vowel = ː, accent kept. The 2012 print edition spells it ce'iitooo.
+    ar_sd: ["تفاحة آدم", "tuffaːħat ʔaːdam"],  // Dickins, Sudanese Arabic dictionary (Masaryk Univ., dickins-sudanese-arabic-dictionary.xlsx) "Adam; Adam's apple\apple; Adam's apple | tuffaaHat aadam | pl. –aat aadam" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization: aa = aː, H = ħ; initial hamza of aadam written ʔ as in the ar/ar_eg cells
+    tn: ["kodukoma", "kodukoma"],  // Matumo, Setswana-English-Setswana Dictionary (1993), English-Setswana part "apple n, apolê, Adam's __, kodukoma; kgogoja; __ of the eye, nyetse ya leitlho." https://archive.org/details/setswana-en; IPA: Row reads Tswana letters directly (molelo molelo)
+    ay: ["tʼullu", "ˈtʼuʎu"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""Nuez, parte prominente que forma el cartílago tiroide en el cuello anterior del hombre (12). s. T’ullu."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography, ll=ʎ as in the row's jallu /ˈxaʎu/
+    kea: ["banána", "bɐˈnanɐ"],  // French Wiktionary (Kaikki frwiktionary Créole du Cap-Vert dump), entry banána "banána noun: "Banane." (Badiais); "Pomme d’Adam."; pron. \bɐˈnanɐ\" https://kaikki.org/frwiktionary/Cr%C3%A9ole%20du%20Cap-Vert/index.html; IPA: IPA stated in the source; ɐ matches the row (strela /ˈstɾelɐ/)
+    kpv: ["гольган", "ˈɡoʎɡan"],  // Giellatekno dict-kpv-rus (N_kpvrus.xml) "гольган :: кадык, адамово яблоко; гольганыс чурвидзӧ 'у него кадык выступает'"; IPA: row orthography rule: ль=ʎ (Russian Wiktionary лёльӧ [ʎoʎɘ]), initial stress
+    myv: ["кирьгапакш", "ˈkirʲɡapakʃ"],  // Giellatekno dict-rus-myv (N_rusmyv.xml) "кадык (анат.) :: кирьгапакш, кирьгаал"; IPA: regular Erzya orthography: рь=rʲ, ш=ʃ; row style initial stress (ава ˈava)
+    se: ["guoggun", "ˈkuɔkːun"],  // fr.wiktionary guoggun (same du Nord), ref. sh.pedit.no "guoggun {{phono|ˈɡuo̯ɡːun|se}} — Larynx, glotte, pomme d’Adam." https://fr.wiktionary.org/wiki/guoggun; IPA: Source IPA ˈɡuo̯ɡːun, written in the row's convention (b/d/g as p/t/k, uo as uɔ: buorre /ˈpuɔrːe)
+    an: ["gallet", "ɡaˈʎet"],  // Aragonario, castellano→aragonés 'nuez' "nuez ... (nuez de la garganta) gallet , gargüello" https://aragonario.aragon.es/search/?q=nuez&l=es-ar; IPA: Regular Aragonese orthography (ll=ʎ), oxytone
+    dsb: ["jabłuško", "ˈjabwuʃkɔ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "Adamsapfel — jabłuško n 30" https://www.dolnoserbski.de/dnw/woerterbuch/adamsapfel; IPA: Row's orthography rules: ł = /w/, o = /ɔ/ (głowa /ˈɡwɔwa/), š = /ʃ/ (ptašk /ptaʃk/), stress on the first syllable
   },
 };

@@ -720,6 +720,17 @@ WORDS.know = {
     osa: "plain",
     pkp: "qiloa",
     rap: "plain",
+    ar_sd: "arafa",
+    mas: "plain",
+    lus: "plain",
+    esu: "plain",
+    frr_amr: "weyd",
+    khw: "plain",
+    hts: "plain",
+    yap: "plain",
+    yux: "plain",
+    slr: "plain",
+    p_dra: "plain",
   },
   family2: {
     zh_nj: "plain",
@@ -1421,5 +1432,16 @@ WORDS.know = {
     osa: ["ípahǫ", "ípahõ"],  // Osage Dictionary (Webonary 'osage') "𐒻𐓄𐒰𐒹𐓂͘ / 𐒻́𐓄𐒰𐒹𐓂͘ transitive verb know (e.g., a fact, the answer to a question)" https://www.webonary.org/osage/; IPA: script transliteration; ͘ = nasal (row ǫ /õ)
     pkp: ["iloa", "iloa"],  // POLLEX-Online, Pukapuka entries from Salisbury (Sby) (MP.QILO-A) "MP.QILO-A | Iloa | Know, understand | (Sby)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography, as row (loa /loa/)
     rap: ["ʻite", "ʔite"],  // POLLEX-Online, Easter Island entries from Weber (Wbr) (AN.KITE.A) "AN.KITE.A | ʔIte | Know Borrowed | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ (matuʻa /matuʔa/)
+    ar_sd: ["يعرف", "jaʕraf"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Know, v. Khibir. 'Irif' "know (passive: [in–], [it–]) | 9irif | ya9raf | [vt+]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins imperfect ya9raf (9 = ʕ); row cites verbs as imperfect 3sg
+    mas: ["ayiolo", "ajiolo"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry a-yioló "a-yioló [North]: yielo. v.s. 1 • To know s.o. or sth. Ɛkáyíólo ɛnkʉ́tʉ́k ɔɔ́ lMáásâɨ̂ I know (can speak) the language of the Maasai." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/32.htm; IPA: Dictionary orthography, tones dropped; y = /j/ as in the row (ayiog /ajioɡ/)
+    lus: ["hria", "r̥ia"],  // Lorrain, Dictionary of the Lushai Language (1940), p. 182, via DSAL "hria, (hre, hriat), v. to know, to hear, to feel, to understand, to comprehend, to perceive" https://dsal.uchicago.edu/cgi-bin/app/lorrain_query.py?qs=hria&searchhws=yes; IPA: Mizo hr = voiceless /r̥/, as in the row's hrik /r̥ik/ 'louse'
+    esu: ["nallunrituq", "naɬunʁituq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 (archive.org) "nallunrite- nallunrituq 'he knows'; nallunritaa 'he knows it or her' / maantelqa nallunritaa 'he knows I am here'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Row orthography: ll = ɬ (qamlleq /qamɬəq/), r = ʁ; 3sg intransitive as row nerʼuq
+    frr_amr: ["wed", "vɛd"],  // English Wiktionary (via Kaikki), North Frisian entry wed, tagged Föhr-Amrum "wed verb [vɛd] (Föhr-Amrum) :: to know"; IPA: Wiktionary pronunciation, Föhr-Amrum
+    khw: ["ژانک", "ʒaˈnik"],  // English Wiktionary, Khowar entry ژانک "{{head|khw|verb|tr=žaník}} # to know"; IPA: source transliteration žaník (ž = ʒ), as the row's ژبیک /ʒiˈbik
+    hts: ["zzahi / tethao", "tsʼaɦi / tetʰaʔo"],  // English Wiktionary, Hadza entries zzahi and tethao (each lists the other as a synonym) "zzahi {{IPA|hts|/tsʼaɦi/}} # to know #: {{syn|hts|tethao}}; tethao {{IPA|hts|/tetʰaʔo/}} # to know, to understand"; IPA: Wiktionary IPA for both
+    yap: ["nang", "naŋ"],  // English Wiktionary, Yapese entry nang "{{head|yap|verb}} # to know"; IPA: orthography rule the row uses (ng = ŋ, as in chitiningin /tʃitiniŋin)
+    yux: ["лэйдиим", "lejdiːm"],  // English Wiktionary, Southern Yukaghir entry лэйдиим "{{yux-IPA}} # know # can (know how to)"; IPA: orthography rule the row uses (doubled vowel = long as in оожии /oːʒiː; э = e)
+    slr: ["bilğüsi", "piɣysi"],  // English Wiktionary (via Kaikki), Salar entry bilğüsi "bilğüsi verb /pi(ː)ɣysi/ :: to know"; IPA: Wiktionary IPA (optional length dropped), same pattern as the row's yiğüsi /jiɣysi
+    p_dra: ["*aṯV-", "aʈV"],  // English Wiktionary Reconstruction:Proto-Dravidian/aṯV-, citing Krishnamurti, The Dravidian Languages p.14 and DEDR 314 "*aṯV- Verb: to know. Descendants: Malayalam അറിയുക, Tamil அறி, Kannada ಅರಿ, Telugu ఎఱుగు" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/a%E1%B9%AFV-; IPA: Row convention ṯ = ʈ (*niṯ- / niʈ) and V kept as V (*ellV / ellV)
   }
 };

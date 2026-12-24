@@ -1042,6 +1042,12 @@ WORDS.wife = {
     cay: "spouse",
     ar_ye: "zawja",
     frr_amr: "woman",
+    shy: "woman",
+    frp: "woman",
+    swb: "woman",
+    pura: "woman",
+    pmng: "woman",
+    p_ryu: "own",
   },
   family2: {
     zh_db: "other",
@@ -2057,5 +2063,11 @@ WORDS.wife = {
     cay: ["kegę́hjih", "keɡɛ̃́hdʒih"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, §23 kinship terms "kegę́hjih 'my wife', 'my old lady' (informal)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: j = dʒ, ę = ɛ̃
     ar_ye: ["زوجة", "ˈzawdʒa"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic "zawja wife (f.) ... Wife is either zawja or 9aa'ila" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription (j = dʒ as row رجل /ˈrɪdʒɪl/); first-syllable stress by Qafisheh's rule
     frr_amr: ["wüf", "vʏf"],  // English Wiktionary North Frisian wüf, labelled Föhr-Amrum and Mooring (kaikki.org dump) "wüf (Föhr-Amrum, Mooring) feminine: ... wife" https://en.wiktionary.org/wiki/wüf; IPA: Same as the woman cell; one word for woman and wife
+    shy: ["tameṭṭut", "tamətˤːut"],  // French Wiktionary (kaikki frwiktionary, Chaoui) 'tameṭṭut' "tameṭṭut | noun | Femme." https://kaikki.org/frwiktionary/Chaoui/index.html; IPA: row orthography rule: ṭṭ = tˤː (taseṭṭa /tasətˤːa), e = ə; 'woman' also used for wife
+    frp: ["fenna", "ˈfɛnna"],  // French Wiktionary 'fenna' (francoprovençal, Valdôtain), via kaikki.org frwiktionary Francoprovençal extract "fenna \ˈfɛn.na\ — (Valdôtain) Femme. | (Valdôtain, Famille) Épouse." https://fr.wiktionary.org/wiki/fenna; IPA: Source IPA, syllable dot dropped; the row already takes Valdôtain fr.wikt forms (nail ongla)
+    swb: ["mushe", "muʃe"],  // fr.wiktionary 'mushe' (shimaoré), imported from Ylangue; fr 'épouse' translations (swb: mushe) "mushe (pl : washe) — Épouse, femme. Vocabulaire: mume" https://fr.wiktionary.org/wiki/mushe; IPA: Row orthography: sh = ʃ (shio /ʃio/, shuma /ʃuma/); husband mume already in row
+    pura: ["*naje", "naje"],  // Starostin, Tower of Babel: Uralic etymology (uralet) #590 (UEW-based) "Proto: *naje English meaning: woman, wife; to marry ... Finnish: nainen 'Frau, Weib' ... Estonian: naine ... Khanty (Ostyak): näj" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/uralic/uralet&text_meaning=wife&method_meaning=substring; IPA: reconstruction notation as printed (row style *wete /wete). Note: the database's 'Proto' is Finno-Ugric level for this set
+    pmng: ["*eme", "eme"],  // Starostin, Tower of Babel: Mongolian etymology (monget) "Proto-Mongolian: *eme Meaning: 1 woman 2 wife ... Written Mongolian: eme ... Middle Mongolian: eme 1, emegu'un 2 (HY 30, SH) ... Khalkha: em 1, emgen 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=wife&method_meaning=substring; IPA: reconstruction notation as printed
+    p_ryu: ["*tozi", "tozi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/tozi "Cognate with Old Japanese 刀自 to₁zi 'matron'. Noun # wife — Okinawan 刀自 tuji, Miyako tuzï, Yonaguni tun" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/tozi; IPA: reconstruction notation as printed
   },
 };

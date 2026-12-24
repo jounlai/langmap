@@ -220,6 +220,14 @@ WORDS.cottoncandy = {
     en_ie: "thread",
     en_za: "thread",
     gu: "cotton",
+    ar_eg: "thread",
+    ku: "plain",
+    ar_sy: "thread",
+    de_ch: "cotton",
+    lt: "cotton",
+    sl: "cotton",
+    mt: "thread",
+    oc: "hair",
   },
   routes: {
     cotton: {"color":"#0ea5e9","emoji":"🌱","en":"cotton or cotton wool (棉花糖, algodón de azúcar, Zuckerwatte)","ja":"綿・脱脂綿（棉花糖、algodón de azúcar、Zuckerwatte）","ko":"목화·솜 (棉花糖, algodón de azúcar, Zuckerwatte)","zh":"棉花或棉絮（棉花糖、algodón de azúcar、Zuckerwatte）","yue":"棉花或者棉絮（棉花糖、algodón de azúcar、Zuckerwatte）","vi":"bông, bông gòn (棉花糖, algodón de azúcar, Zuckerwatte)","th":"ฝ้ายหรือสำลี (棉花糖, algodón de azúcar, Zuckerwatte)","id":"kapas (棉花糖, algodón de azúcar, Zuckerwatte)","hi":"कपास या रुई (棉花糖, algodón de azúcar, Zuckerwatte)","de":"Baumwolle oder Watte (棉花糖, algodón de azúcar, Zuckerwatte)","fr":"le coton ou l'ouate (棉花糖, algodón de azúcar, Zuckerwatte)","it":"il cotone o l'ovatta (棉花糖, algodón de azúcar, Zuckerwatte)","es":"el algodón (棉花糖, algodón de azúcar, Zuckerwatte)","pt":"o algodão (棉花糖, algodón de azúcar, Zuckerwatte)","ru":"хлопок или вата (棉花糖, algodón de azúcar, Zuckerwatte)","uk":"бавовна або вата (棉花糖, algodón de azúcar, Zuckerwatte)","ar":"القطن (棉花糖, algodón de azúcar, Zuckerwatte)","he":"כותנה או צמר גפן (棉花糖, algodón de azúcar, Zuckerwatte)","sw":"pamba (棉花糖, algodón de azúcar, Zuckerwatte)"},
@@ -377,5 +385,13 @@ WORDS.cottoncandy = {
     en_ie: ["candyfloss", "ˈkandiflɒs"],  // Wiktionary candy floss (/ˈkæn.di ˌflɒs/ UK) is labelled UK, Ireland, New Zealand; spun sugar likened to floss thread. IPA from the row's own cells (cat kat, dog dɒɡ).
     en_za: ["candyfloss", "ˈkændiflɒs"],  // en.Wikipedia Cotton candy: sold 'as candy floss in the United Kingdom, Ireland, India and South Africa, and as fairy floss in Australia'; Wiktionary candy floss /ˈkæn.di ˌflɒs/ (UK), spun sugar likened to floss thread. IPA from the row's own cells (black blæk, hot hɒt).
     gu: ["મીઠું રૂ", "miːʈʰũ ɾuː"],  // Wiktionary cotton candy (spun sugar confectionery) trans મીઠું રૂ, literally 'sweet cotton' (મીઠું 'sweet' + રૂ 'cotton'). IPA from spelling
+    ar_eg: ["غزل البنات", "ɣazl ilbanaːt"],  // de.wiktionary 'Zuckerwatte' translation table (Egyptian Arabic, citing Badawi & Hinds, A Dictionary of Egyptian Arabic) "{{arz}}: غَزْل أَلْبَنَات ... mundartnah: ġazl il-banāt" https://de.wiktionary.org/wiki/Zuckerwatte; IPA: Dialect transliteration ġazl il-banāt given in the source (Badawi & Hinds); ġ=ɣ, ā=aː, matching row style
+    ku: ["pirça kiçka", "pɪɾtʃɑː kɪtʃkɑː"],  // de.wiktionary 'Zuckerwatte' translation table, Kurdish "{{Ü|ku|pirça kiçka}}, {{Ü|ku|şerbenat}}" https://de.wiktionary.org/wiki/Zuckerwatte; IPA: Regular Kurmanji Latin orthography as the row already uses (a=ɑː, i=ɪ, r=ɾ, ç=tʃ, cf. agir /ɑːˈɡɪɾ/)
+    ar_sy: ["غزل البنات", "ɣazl əlbanaːt"],  // de.wiktionary 'Zuckerwatte' translation table, Syrian Arabic entry citing Barthélémy, Dictionnaire arabe-français: Dialectes de Syrie (1935), s.v. غزل, p. 574 "Syrisch-Arabisch: غزل البنات … mundartnah: ġazl ᵊl-banāt … das Garn/der Spinnfaden der Mädchen" https://de.wiktionary.org/wiki/Zuckerwatte; IPA: Barthélémy's dialect transcription ġazl ᵊl-banāt, put into the row's IPA style (article written l with no stress mark, as in الهند /lhind/)
+    de_ch: ["Zuckerwatte", "ˈtsʊkərvatə"],  // de.wiktionary 'Zuckerwatte', example sentence from a Swiss newspaper (U. Ammann, St. Galler Tagblatt no. 196, 25 Aug 2014, p. 26) "«Ausgerüstet mit ihren Glaces und Zuckerwatten stürmen sie das Karussell…» (St. Galler Tagblatt)" https://de.wiktionary.org/wiki/Zuckerwatte; IPA: Regular Standard German reading, matching the row's Zucker /ˈtsʊkər/ and Wasser /ˈvasər/
+    lt: ["cukraus vata", "ˈtsʊkrɐʊs vɐˈta"],  // ru.wiktionary 'сахарная вата' (lt=cukraus vata) and de.wiktionary 'Zuckerwatte' (lt: cukraus vata); accent from Wiktionary 'vata' (lt-pr vatà, listed derived term cukraus vata 'candy floss') "{{lt-pr|vatà}} … Derived terms: cukraus vata — candy floss" https://en.wiktionary.org/wiki/vata; IPA: Accent vatà (class 4) from the Wiktionary pronunciation template; cukraus is the genitive of the row's existing cukrus /ˈtsʊkrʊs/; unstressed a → ɐ as in the row
+    sl: ["sladkorna vata", "slatˈkoːrna ˈʋaːta"],  // Fran.si: SSKJ2 (entry vata) + Slovenski pravopis (sladkoren, vata) "SSKJ2 s.v. vata: "gastr. sladkorna vata sladkorne niti, na rahlo navite na paličici v obliki kepe; lasasti sladkor"; Pravopis: "sladkóren -rna (ọ́)", "váta -e ž (á)"" https://fran.si/iskanje?View=1&Query=vata; IPA: Pravopis accent marks: sladkórna = stressed long close ọ, váta = stressed long á; d before k is devoiced to t (regular Slovenian assimilation)
+    mt: ["zokkor magħżul", "ˈtsɔkkɔr maˈzuːl"],  // de.wiktionary 'Zuckerwatte' translations; en.wiktionary 'zokkor' and 'magħżul' pronunciation sections "{{mt}}: Kollektivum: zokkor magħżul {{m}} / Nomen unitatis: zokkra magħżula; zokkor IPA /ˈt͡sɔk.kɔr/; magħżul IPA /maˈzuːl/" https://de.wiktionary.org/wiki/Zuckerwatte; IPA: IPA for each part is from the en.wiktionary pronunciation sections, joined
+    oc: ["barba a papà", "ˈbaɾbɔ a paˈpa"],  // fr.wiktionary 'barbe à papa' translations (oc); de.wiktionary 'Zuckerwatte' translations (oc: barbapapà) "* {{T|oc}} : {{trad-|oc|barba a papà}} (fr.wikt); *{{oc}}: {{Ü|oc|barbapapà}} {{f}} (de.wikt)" https://fr.wiktionary.org/wiki/barbe_%C3%A0_papa; IPA: From the regular Lengadocian reading the row already uses: unstressed final -a = /ɔ/ (aiga /ˈajɡɔ/), written r before a consonant = /ɾ/ (maire /ˈmajɾe/), stressed final à = /a/.
   },
 };

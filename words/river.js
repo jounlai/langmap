@@ -681,6 +681,26 @@ WORDS.river = {
     ruq: "plain",
     ave: "plain",
     xlu: "plain",
+    sd: "nadi",
+    zgh: "plain",
+    gcf: "riparia",
+    wa: "riparia",
+    inh: "plain",
+    sgs: "ape",
+    hif: "nadi",
+    fj: "plain",
+    kaa: "plain",
+    krc: "plain",
+    dv: "plain",
+    gaa: "plain",
+    nmf: "plain",
+    kjh: "plain",
+    ptai: "plain",
+    pmng: "plain",
+    p_jpn: "kapa",
+    och: "plain",
+    zh_han: "plain",
+    zh_wenyan_edu: "plain",
   },
   family2: {
     ta: "nadi",
@@ -1335,5 +1355,25 @@ WORDS.river = {
     ruq: ["vali", "ˈvali"],  // IE-CoR (lexibank/iecor CLDF) Megleno-Romanian 'river'; Capidan, Dicționar meglenoromân (archive.org) usage example "IE-CoR river: váli; Capidan: 'Dindi di vali (dincolo de râu)'" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: IE-CoR stress accent on first syllable; regular row orthography
     ave: ["𐬛𐬁𐬥𐬎𐬱", "daːnuʃ"],  // IE-CoR (Indo-European Cognate Relationships), Avestan: Younger, meaning 'river' "river | dānuš | phonemic daːnuʃ | native script 𐬛𐬁𐬥𐬎𐬱 | cognate set *dānu- [Proto-Iranic] | "Probably the best candidate for the Swadesh term, since it is attested twice (as simplex and in a compound) and not just once."" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic transcription, as the row's other IE-CoR cells use (paršti /parʃti/).
     xlu: ["ḫāpa/i-", "ˈxaːpa"],  // IE-CoR (Indo-European Cognate Relationships), Luvian, meaning 'river' "river | ḫāpa/i- | native ḫa-a-pi-iš (CL) | cognate set *h₂ebʰ- [Proto-Indo-European]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Stem transliteration in the row's style (tanima/i- /ˈtanima/, āšḫar- /ˈaːsxar/): ḫ = x, ā = aː.
+    sd: ["ندي", "nədiː"],  // en.wiktionary نَدي (Sindhi), via the kaikki.org Sindhi extract "نَدي • (nadī) f (Devanagari नदी) — river. Borrowed from Sanskrit नदी (nadī)." https://en.wiktionary.org/wiki/ندي; IPA: Romanization nadī with short a = ə and ī = iː, as in the row's بجلي bɪdʒliː; the same as hi/bho nədiː
+    zgh: ["ⴰⵙⵉⴼ", "asif"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "4371. [asif] n. — rivière, fleuve" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription, regular Tifinagh letter values
+    gcf: ["rivyè", "ʁivjɛ"],  // French Wiktionary 'rivière', translations for 'Cours d’eau' "{{trad-début|Cours d’eau|1}} … * {{T|gcf}} : {{trad|gcf|rivyè}}" https://fr.wiktionary.org/wiki/rivi%C3%A8re; IPA: Row orthography: r=/ʁ/ (loraj /loʁaʒ/), y=/j/, è=/ɛ/ (syèl /sjɛl/)
+    wa: ["rivire", "ʁiviʁ"],  // Walloon Wiktionary 'rivire'; Polish Wiktionary 'rzeka' (waloński: rivîre) "{{pzc}} {{AFE|ʀi.viʀ}} … # corante aiwe pus grande k’ on rew" https://wa.wiktionary.org/wiki/rivire; IPA: Entry IPA ʀi.viʀ, with r written as ʁ to match the row
+    inh: ["хий", "xiː"],  // Russian Wiktionary, Ingush 'хий' (senses вода; река); also the inh translation on ru.wiktionary 'река' "хий: 1. вода 2. река ; река: |inh=[[хий]]" https://ru.wiktionary.org/wiki/%D1%85%D0%B8%D0%B9; IPA: Same word as the row's water cell хий /xiː/
+    sgs: ["opė", "ɔpeː"],  // Czech Wiktionary (via Kaikki cswiktionary), Samogitian 'opė'; German Wiktionary 'Fluss' (sgs: opė); Portuguese Wiktionary 'rio' (sgs: opė) "opė — noun — řeka" https://cs.wiktionary.org/wiki/op%C4%97; IPA: Row orthography: o=/ɔ/ (ondou /ɔndɔu/), ė=/eː/ (saulė /sauleː/)
+    hif: ["naddi", "nəddiː"],  // German Wiktionary 'Fluss', translations "*{{hif}}: {{Ü|hif|naddi}}" https://de.wiktionary.org/wiki/Fluss; IPA: Row romanisation rules: short a=/ə/, final i=/iː/, double consonant kept (haddi /ɦəɖɖiː/)
+    fj: ["uciwai", "uðiwai"],  // German Wiktionary 'Fluss' (fj: uciwai); Polish Wiktionary 'rzeka' (fidżyjski: uciwai) "*{{fj}}: {{Ü|fj|uciwai}} ; * fidżyjski: (1.1) [[uciwai]]" https://de.wiktionary.org/wiki/Fluss; IPA: Row orthography: c=/ð/ (uca /uða/)
+    kaa: ["dárya", "dærˈja"],  // German Wiktionary 'Fluss' (kaa: dárya); Russian Wiktionary 'река' (kaa: daʻrya) "*{{kaa}}: {{Ü|kaa|dárya}} ; |kaa=[[daʻrya]]" https://de.wiktionary.org/wiki/Fluss; IPA: Row orthography: á=/æ/, y=/j/, stress on the last syllable (máyek /mæˈjek/)
+    krc: ["черек", "tʃeˈrek"],  // Russian Wiktionary 'река', translations "|krc=[[черек]]; [[суу]]" https://ru.wiktionary.org/wiki/%D1%80%D0%B5%D0%BA%D0%B0; IPA: Regular Karachay-Balkar Cyrillic, stress on the last syllable as in the row (терек /teˈrek/)
+    dv: ["ކޯރު", "koːru"],  // Russian Wiktionary 'река', translations "|dv=[[ކޯރު]] (kōru)" https://ru.wiktionary.org/wiki/%D1%80%D0%B5%D0%BA%D0%B0; IPA: Transliteration kōru as given, read like the row (މޫދު /muːdu/)
+    gaa: ["faa", "faː"],  // Polish Wiktionary 'rzeka', translations "* ga: (1.1) [[faa]]" https://pl.wiktionary.org/wiki/rzeka; IPA: Regular Ga orthography: double vowel = long vowel
+    nmf: ["kong", "koŋ"],  // STEDT lexicon: Marrison 1967 Naga; Bhat 1969 Tangkhul Naga Vocabulary; Brown 1837; Mortensen 2012 *Tangkhulic "kong | river | Tangkhul | Marrison 67 Naga; koŋ | river | Tangkhul | Bhat 69 TNV; koŋ | river | Tangkhul (Standard) | Brown 37" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=river&lg=Tangkhul; IPA: Bhat 1969 gives the phonemic form koŋ. Spelling 'kong' as in Marrison, matching the row's ng = ŋ (thingrong /tʰiŋroŋ/).
+    kjh: ["суғ", "suɣ"],  // Russian Wiktionary река translation table (Khakas); French Wiktionary fleuve translation table (Khakas) "ru.wiktionary река: "|kjh=[[суғ]], [[ағын]]"; fr.wiktionary fleuve: "{{trad|kjh|суғ}}"" https://ru.wiktionary.org/wiki/река; IPA: Same word as the row's water суғ /suɣ/ (Khakas суғ = water; river)
+    ptai: ["*daː", "daː"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Appendix gloss table 221–241 "236 mountain stream 237 creek 238 river 239 river bank … PT … *qrwɤjC *ro:ŋB *da:B *ʰwaŋB … (Siamese tʰa:B2; cf. Zhuang dah 'river')" https://ecommons.cornell.edu (Pittayaporn 2009 dissertation PDF); IPA: Reconstruction notation; ':'→ː, tone letter B dropped as in row
+    pmng: ["*mören", "møren"],  // Starostin, Dybo & Mudrak, Etymological Dictionary of the Altaic Languages, Mongolian etymology database (StarLing monget) "Proto-Mongolian: *mören ... Meaning: river. Written Mongolian: mören (L 548) Middle Mongolian: muren (HY 2, SH) Khalkha: mörön Buriat: müre(n) Kalmuck: mörṇ" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=river; IPA: Reconstruction as printed; row writes ö as ø (blue *köke /køke, road *mör /mør)
+    p_jpn: ["*kapa", "kapa"],  // Martin 1987 (JLTT 445) via StarLing Japanese etymology database (japet); en.wiktionary Reconstruction:Proto-Japonic/kapa "Proto-Japanese: *kápà ... Meaning: river. Old Japanese: kapa Middle Japanese: káfà Tokyo: kawá Kyoto: káwà Comments: JLTT 445. (Wiktionary: *kapa > OJ 河 kapa 'river')" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\japet&text_meaning=river; IPA: Segmental reconstruction; this row writes no pitch-accent marks (e.g. *papa, *kuma), so Martin's accent marks are left out; Wiktionary prints *kapa
+    och: ["河", "*[C.ɡ]ˤaj"],  // Baxter & Sagart 2014 Old Chinese reconstruction, via en.wiktionary Module:zh/data/och-pron-BS/河 "{ "hé", "ha", "*[C.ɡ]ˤaj", "river" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/河; IPA: Baxter–Sagart notation, the row's system (lake 湖 *[ɡ]ˤa, sea 海 *m̥ˤəʔ)
+    zh_han: ["河", "ɣǟ"],  // StarLing bigchina (S. Starostin), character 河 "Character: 河 ... Western Han Chinese: ɣāj Eastern Han Chinese: ɣǟ ... Middle Chinese: ɣâ ... English meaning: river; the Yellow River" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=河; IPA: Starostin's Eastern Han reading, the field this row uses (湖 ɣā, 冰 prǝŋ)
+    zh_wenyan_edu: ["河", "hɔː˨˩"],  // en.wiktionary 河 (zh-pron Cantonese ho4; sense 'river') "|c=ho4,ho4-2 ... # (by extension) river, especially a smaller river" https://en.wiktionary.org/wiki/河; IPA: Jyutping ho4 = hɔː + tone 4 (21), written ˨˩ as the row writes tone 4 (湖 wuː˨˩)
   }
 };

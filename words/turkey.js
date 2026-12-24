@@ -500,6 +500,9 @@ WORDS.turkey = {
     ets: "local",
     bxr: "india",
     cay: "local",
+    csb: "unknown",
+    fax: "pavo",
+    huv: "unknown",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -946,5 +949,8 @@ WORDS.turkey = {
     ets: ["ototolo", "ototolo"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "ototolo [ototolo] n Turkey" https://cloud-api.webonary.org/v1/search/entry/etsako?text=turkey; IPA: Dictionary IPA
     bxr: ["энэдхэг галуун", "enedxeɡ ɡaluːŋ"],  // burlang.ru Russian–Buryat dictionary "индейка → энэдхэг галуун" IPA: row's Buryat reading: г=ɡ, final (cf. эхэнэр /exener/, гал /ɡal/)
     cay: ["sohǫ:t", "sohõːt"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, animal-name list "sohǫ:t 'turkey' (possibly ends with ⌊ǫ:t⌋ attached.stat)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: ǫ = õ, colon = length
+    csb: ["gùlôcz", "ˈɡwulɞtʃ"],  // Polish Wiktionary, Kashubian entry gùlôcz (ref. Drzeżdżon & Schramke 2012); pl.wiktionary 'indyk' translations "gùlôcz: rzeczownik, rodzaj męski (1.1) ornit. indyk; synonimy: gùlgôcz, gùlôk, gùlón, gùlôrz" https://pl.wiktionary.org/wiki/gùlôcz; IPA: row's Kashubian orthography (ù=/wu/ as kùsk /kwusk/, ô=/ɞ/ as gwiôzda /ˈɡvjɞzda/)
+    fax: ["pavu", "ˈpabu"],  // DICCIONARIU A FALA (2021) "pavu, va m. y f. [LMV] pavo, va." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: v = b as in the row's ovu /ˈobu/
+    huv: ["tel", "tel"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "tel s el guajolote, el pavo (ave); index: guajolote m 1. xey (macho) 2. tel" https://archive.org/details/huavesanmateodiccionario; IPA: Regular orthography
   },
 };

@@ -997,6 +997,8 @@ WORDS.poop = {
     nog: "bok",
     ts: "plain",
     vi_mid: "ic",
+    pban: "plain",
+    pkar: "plain",
   },
   routes: {
     caqi: {"color":"#2563eb","emoji":"🌴","en":"Proto-Austronesian *Caqi (tahi, tae, tai)","ja":"オーストロネシア祖語 *Caqi (tahi, tae, tai)","ko":"오스트로네시아 조어 *Caqi (tahi, tae, tai)","zh":"原始南岛语 *Caqi (tahi, tae, tai)","yue":"原始南島語 *Caqi (tahi, tae, tai)","vi":"tiếng Nam Đảo nguyên thủy *Caqi (tahi, tae, tai)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *Caqi (tahi, tae, tai)","id":"Proto-Austronesia *Caqi (tahi, tae, tai)","hi":"आदि-ऑस्ट्रोनेशियाई *Caqi (tahi, tae, tai)","de":"uraustronesisch *Caqi (tahi, tae, tai)","fr":"le proto-austronésien *Caqi (tahi, tae, tai)","it":"il protoaustronesiano *Caqi (tahi, tae, tai)","es":"el protoaustronesio *Caqi (tahi, tae, tai)","pt":"o proto-austronésio *Caqi (tahi, tae, tai)","ru":"праавстронезийское *Caqi (tahi, tae, tai)","uk":"праавстронезійське *Caqi (tahi, tae, tai)","ar":"الأسترونيزية الأم *Caqi (tahi، tae، tai)","he":"הפרוטו-אוסטרונזית *Caqi (tahi, tae, tai)","sw":"Kiaustronesia asilia *Caqi (tahi, tae, tai)"},
@@ -1990,5 +1992,7 @@ WORDS.poop = {
     nog: ["бок", "boq"],  // ru.wiktionary Ногайский 'бок' "бок (сущ.) – кал, экскременты, навоз, помёт" IPA: Regular Nogai Cyrillic, к after back vowel =/q/
     ts: ["mababa", "mababa"],  // ICULD-0022 Xitsonga: Words from Cuenod (2021) "TSON-0912 mababa 6 LLH 3 faeces (children's term)" https://archive.org/details/iculd-0022-xitsonga-cuenod; IPA: orthographic
     vi_mid: ["cứt", "kɨt˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "cứt: excremento de bestas e homens: excrementa hominum & animalium; cứt sắt: escoria (translation: CỨT SẮT : Cứt sắt)" https://archive.org/details/tu-dien-viet-bo-la; IPA: c = k, ư = ɨ, sắc ˧˥ (same as modern vi row cứt kɨt˧˥)
+    pban: ["*-bíì", "-bíì"],  // Bantu Lexical Reconstructions 3 (RMCA Tervuren), main reconstruction 6425 "'6425 | *-bíì | HL (N 13) | excreta | Regions: 5 | Zones: 14: A C D E F G H J K M N P R S'" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: Reconstruction notation with the BLR3 tones, as the row does
+    pkar: ["*ḳund-", "kʼund"],  // StarLing kartet, citing Klimov 1994, 185 "'Proto-Kartvelian: *ḳund- Russian meaning: экскременты, навоз English meaning: excrements, dung Megrel: ḳund- Svan: puš-gund-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: ḳ = kʼ
   },
 };

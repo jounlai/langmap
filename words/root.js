@@ -740,6 +740,17 @@ WORDS.root = {
     ter: "plain",
     auj: "plain",
     hai: "plain",
+    kab: "plain",
+    tyz: "plain",
+    mtq: "plain",
+    krc: "tamir",
+    ote: "plain",
+    swb: "plain",
+    pban: "mudi",
+    p_tun: "plain",
+    pmng: "plain",
+    pura: "jowre",
+    p_kor: "pulhwuy",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1450,5 +1461,16 @@ WORDS.root = {
     ter: ["poeheve", "poehewe"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "poeheve n. raiz. Pu'iti poeheve ra xuve tikoti. “A raiz dessa arvore e grande”, (→ ana)" https://archive.org/details/terenadicionario; IPA: Row orthography: v = w (as in vôʼu → ˈwoːʔu). Stress is unmarked in the source
     auj: ["twəržìt", "twərˈʒit"],  // van Putten, A Grammar of Awjila Berber (2014), glossary WRZ "twəržìt [f.] pl. twəržìn ‘root of a plant’ ... P: radice di pianta" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription with its stress (grave accent), in the row's style (ž = ʒ)
     hai: ["ḵʼúl", "qʼúl"],  // Lachler, Dictionary of Alaskan Haida (2010) "k̲'úl nn. roots. DEF: k̲'uláay. ·K̲'úl k'ujuwáay k̲'íigaagang. The stump is old." https://archive.org/details/haidadictionary; IPA: Row conventions: ḵʼ = qʼ. The English index also gives skusáangw 'root (non-tuberous)'
+    kab: ["aẓar", "azˤar"],  // J.-M. Dallet, Dictionnaire français-kabyle (1985) "Racine : aweggir, taweggirt WGR 855. aẓar, tazart ZR 954. leɛruq ERQ 1002. (the OCR drops the underdot)" https://archive.org/details/DictionnaireFrancaisKabyleDALLET; IPA: Kabyle orthography ẓ = zˤ, emphatic shown with ˤ as in the row (ṭṭes tˤtˤəs)
+    tyz: ["lạc", "laːk̚˧˨ʔ"],  // Vietnamese Wiktionary, Tày entry 'lạc' (via kaikki.org viwiktionary dump) "lạc [laːk̚˧˨ʔ] (Thạch An – Tràng Định), [laːk̚˩˧] (Trùng Khánh) — danh từ: rễ." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20T%C3%A0y/index.html; IPA: Wiktionary IPA for the Thạch An – Tràng Định variety, which the row uses (nặm [nam˧˨ʔ]); row writes final stops with ̚
+    mtq: ["hréch", "hrɛc"],  // Vietnamese Wiktionary, Mường entry 'hréch' (via kaikki.org viwiktionary dump) "hréch (danh từ) — rễ cây." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: e = ɛ (mèo /mɛw/), ch = c (chít /cit/)
+    krc: ["тамыр", "taˈmɯr"],  // Russian Wiktionary 'корень', translation table (krc=тамыр) "|krc=[[тамыр]]" https://ru.wiktionary.org/wiki/корень; IPA: Row orthography: ы = /ɯ/ (джылан /dʒɯˈlan), with the row's final-syllable stress (булут /buˈlut, терек /teˈrek)
+    ote: ["ʼyu̲", "ʔjɨ"],  // WOLD, Otomi (Mezquital) vocabulary (Hekking & Bakker), meaning 'the root' "the root | 'yu̲ | segments ˀ j u̲/u" https://wold.clld.org/language/35; IPA: WOLD segments + row's Otomi convention (ʼ=/ʔ/, u̲=/ɨ/ as tsʼu̲ /tsʼɨ/)
+    swb: ["mwizi", "mwizi"],  // French Wiktionary (via kaikki.org frwiktionary Shimaoré), mwizi "mwizi — Nom commun: Racine." https://fr.wiktionary.org/wiki/mwizi; IPA: Phonemic spelling; the row writes IPA identical to the surface
+    pban: ["*-dì", "-dì"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 1003 "MAIN 1003 *dì L (N 3/4) English root, fibre — French racine, fibre — Regions 5, Zones 12: A C D E F G H J K L R S (Mh, Gt 591)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=root; IPA: BLR notation, stem with hyphen as in row
+    p_tun: ["*daga / *ŋüikte", "daɡa / ŋyikte"],  // English Wiktionary Reconstruction:Proto-Tungusic/daga and /ŋüikte, citing Benzing 1955 pp. 30, 37 and TMC 1:188–189, 1:662 "*daga noun: root (syn. *ŋüikte) — Manchu ᡩᠠ, Evenki дагача̄н, Negidal да; *ŋüikte noun: root; origin — Even ӈиӈтэ, Nanai муиктэ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/daga; IPA: Reconstruction notation; ü = y, g = ɡ as in row (*tögükse /tøɡykse)
+    pmng: ["*ündü-sü", "yndysy"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *ündü-sü Meaning: root Russian meaning: корень Written Mongolian: ündüsü(n) (L 1007) ... Khalkha: ündes Buriat: ündehe(n)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=root&method_meaning=substring; IPA: Reconstruction notation, ü = y, hyphen dropped, as row *hüne-sü / hynesy
+    pura: ["*jure", "jure"],  // StarLing Uralic etymology database (uralet, after Rédei UEW), No. 1269 "Proto: *jure ... English meaning: root (end) German meaning: Wurzel(ende) Finnish: juuri (Gen. juuren) 'Wurzel ...' Estonian: juur (Gen. juure) 'Wurzel'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Curalic%5Curalet&first=1&text_meaning=root&method_meaning=substring; IPA: Reconstruction notation as printed
+    p_kor: ["*pɨrhʌi", "pɨrhʌi"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 268, 274, KED 814 "Proto-Korean: *pɨ̀rhắi Meaning: root Russian meaning: корень Modern Korean: p:uri Middle Korean: pɨrhăi, pɨrhɨi, pùrhói, pùrhúi" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=root&method_meaning=substring; IPA: Tone marks dropped and ă = ʌ, the row's usual way of writing koret forms (*stắr → *stʌr, *mằrằ- → *mʌrʌ-)
   }
 };

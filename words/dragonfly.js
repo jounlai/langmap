@@ -584,6 +584,10 @@ WORDS.dragonfly = {
     gag: "plain",
     dsh: "plain",
     mus: "plain",
+    fon: "plain",
+    pqm: "plain",
+    fkv: "plain",
+    tlh: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1123,5 +1127,9 @@ WORDS.dragonfly = {
     gag: ["kır böcaa", "kɯr bøˈdʒaː"],  // fr.wiktionary entry 'kır böcaa' (gagaouze, nom: entomologie, libellule) "'''kır böcaa''' # (Entomologie) Libellule." https://fr.wiktionary.org/wiki/kır_böcaa; IPA: Gagauz orthography rule as in row (ı=ɯ, c=dʒ, aa=aː, final stress: yanmaa /janˈmaː)
     dsh: ["bierich", "bieritʃ"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "bierich N 1 dragonfly kereng'ende 2 firesticks ... M SG 3 Pl bierim" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=dragonfly; IPA: row rule ch→tʃ (cf. row farich /faritʃ/)
     mus: ["tvpvsvnv", "təpəsənə"],  // Muskogee (Mvskoke) dictionary, Webonary (slug 'muscogee') "tvpvsvnv tvpvssvnv tapa(s)saná noun dragonfly" https://cloud-api.webonary.org/v1/search/entry/muscogee?text=dragonfly; IPA: row rule v→ə throughout (cf. row tvklike /təkliki/)
+    fon: ["jɔgle", "dʒɔɡle"],  // French Wiktionary (kaikki frwiktionary, Fon) 'jɔgle' "jɔgle | noun | Libellule." https://kaikki.org/frwiktionary/Fon/index.html; IPA: row orthography rule: j = dʒ (jì /dʒì), g = ɡ; tones unmarked in source
+    pqm: ["apuciqaha", "aputʃikʷaha"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "apuciqaha dragonfly, damselfly, darning needle … (insect) dragonfly, damselfly, darning needle" https://pmportal.org/dictionary/search?query=dragonfly; IPA: row rules c = tʃ, q = kʷ (samaqan /samakʷan/)
+    fkv: ["pitkäsenkorento", "ˈpitkæsenˌkorento"],  // Giellatekno Kven–Norwegian dictionary (giellalt) "øyenstikker => pitkäsenkorento, pitkänkorento" https://github.com/giellalt/dict-nob-fkv; IPA: regular Finnic orthography as row (ä = æ), initial stress [verifier: Giellatekno Kven N.xml: 'pitkäsenkorento' = 'øyenstikker' is confirmed. The row marks secondary stress in compounds (leppäkerttu /ˈlepːæˌkertːu/, päivälintu /ˈp]
+    tlh: ["jungwI' ghew", "dʒuŋwɪʔ ɣɛw"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source qep'a' 32 (2025) "jungwI' ghew | n:anim | dragonfly (Klingon insect) — For the Terran insect, add tera' to clarify when needed." https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: j→dʒ, ng→ŋ, I→ɪ, '→ʔ, gh→ɣ, e→ɛ (cf. Su'wan ghew /ʂuʔwɑn ɣɛw/)
   },
 };

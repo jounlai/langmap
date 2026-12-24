@@ -438,6 +438,9 @@ WORDS.sunflower = {
     yua: "sun",
     nhw: "sun",
     tly: "turn",
+    wym: "plain",
+    tlh: "plain",
+    ie: "turn",
   },
   family2: {
     zh_lz: "other",
@@ -829,5 +832,8 @@ WORDS.sunflower = {
     yua: ["lool kʼiin", "loːl kʼiːn"],  // Spanish Wiktionary (kaikki es extract), Maya yucateco lool kʼiin "lool kʼiin (noun) /lòːl kʼìːn/ — Girasol." https://es.wiktionary.org/wiki/lool_k%CA%BCiin; IPA: source IPA, tones dropped as in row
     nhw: ["tonatixochitl", "tonatiˈʃotʃitɬ"],  // Spanish Wiktionary (kaikki es extract), Western Huasteca Nahuatl tonatixochitl "tonatixochitl (noun) /to.na.tiˈʃo.t͡ʃit͡ɬ/ — Girasol." https://es.wiktionary.org/wiki/tonatixochitl; IPA: source IPA
     tly: ["həşigardış", "həʃiɡaɾdɨʃ"],  // Russian Wiktionary (kaikki ru extract), Talysh һәшигардыш "һәшигардыш (noun) — подсолнух" https://ru.wiktionary.org/wiki/%D2%BB%D3%99%D1%88%D0%B8%D0%B3%D0%B0%D1%80%D0%B4%D1%8B%D1%88; IPA: Soviet Talysh Cyrillic transliterated 1:1 to the row's Latin (һ h, ә ə, ш ş, ы ı); row rule ş→ʃ, ı→ɨ, r→ɾ (hıte hɨte, hardə haɾdə)
+    wym: ["słuənečnik", "ˈswuənɛtʃnik"],  // pl.wiktionary entry słuənečnik (Wymysorys) and 'słonecznik' translation table "słuənečnik ({{język wilamowski}}) … (1.2) Helianthus annuus, słonecznik zwyczajny" https://pl.wiktionary.org/wiki/słuənečnik; IPA: row orthography (ł→w, č→tʃ, e→ɛ)
+    tlh: ["Du'QamHom", "ɖuʔqχɑmxom"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source qep'a' 29 (2022) "Du'QamHom | n:deriv | type of flower, sunflower — This is the closest Klingon equivalent to a sunflower." https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: D→ɖ (Dub /ɖub/), Q→qχ (meQ /mɛqχ/), H→x (Hom /xom/), a→ɑ, '→ʔ
+    ie: ["tornasole", "tornaˈzole"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SUNFLOWER#n.#tornasole#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue stress on the vowel before the last consonant (cortice /korˈtitse/); single intervocalic s = /z/ as in row caseo /ˈkazeo/
   },
 };

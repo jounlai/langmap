@@ -350,6 +350,10 @@ WORDS.jellyfish = {
     esu: "other",
     ie: "medusa",
     vot: "medusa",
+    kn: "plain",
+    gcf: "plain",
+    hai: "plain",
+    rsk: "medusa",
   },
   family2: {
     pt: "medusa",
@@ -656,5 +660,9 @@ WORDS.jellyfish = {
     esu: ["nuayaaq", "nuajaːq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 "nuayaaq, nuassaaq jellyfish # literally: 'small saliva'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row orthography y→j, double vowel long
     ie: ["meduse", "meˈduze"],  // Haas, English–Occidental dictionary (ie.wiktionary Apéndice:anglés-interlingue j) "JELLY-FISH -- meduse" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_j; IPA: regular orthography; intervocalic s = z (row nase /ˈnaze/); stress before last consonant
     vot: ["meduza", "ˈmeduza"],  // Vadja keele sõnaraamat (EKI Votic dictionary) "meduza Lu , g meduzaa meduus , millimallikas | vn медуза" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=meduus&F=V&C06=et; IPA: row rule: initial stress also on Russian loans (cf. row verbluuda /ˈverbluːda/); letters read as written
+    kn: ["ಅಂಬಲಿಮೀನು", "ambalimiːnu"],  // Alar (V. Krishna's Kannada–English dictionary), entry ಅಂಬಲಿಮೀನು "ಅಂಬಲಿಮೀನು ambalimīnu — any of various free-swimming, mostly marine invertebrates, esp. of Scyphozoa class ... shaped like an umbrella; jelly-fish." https://alar.ink/; IPA: Alar's phonetic romanization ambalimīnu; regular Kannada spelling, ī = iː as in the row's ನೀರು niːɾu
+    gcf: ["brilan", "bʁilã"],  // fr.wiktionary méduse, translation table "gcf: brilan"; IPA: GEREC orthography as in row: r=ʁ (loraj /loʁaʒ), an=ã (van /vã)
+    hai: ["g̱áayuu tsʼahwáldaangaa", "ɢɑ́ːjuː tsʼahwáldaːŋaː"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute 2010), ANLA HAA004L2010, p.108 "g̱áayuu ts'ahwáldaangaa n-cpd. jellyfish DEF: g̱áayuu ts'ahwáldaangaa(gaa)y." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row's Alaskan Haida orthography: g̱=ɢ, áa=ɑ́ː, uu=uː, ng=ŋ, aa=aː (cf. row tsʼáanuu tsʼɑ́ːnuː, g̱ándl ɢándl)
+    rsk: ["медуза", "mɛˈduza"],  // English Wiktionary, jellyfish, translation table (Pannonian Rusyn) "* Pannonian Rusyn: {{t|rsk|медуза|f}}" https://en.wiktionary.org/wiki/jellyfish; IPA: Regular Pannonian Rusyn Cyrillic with fixed penultimate stress, as in row вода /ˈvɔda; е=ɛ
   },
 };

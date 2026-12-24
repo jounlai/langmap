@@ -590,6 +590,16 @@ WORDS.lie = {
     crx: "plain",
     tsu: "plain",
     vi_mid: "plain",
+    co: "plain",
+    gag: "yat",
+    ik: "plain",
+    fkv: "plain",
+    cjs: "plain",
+    abq: "plain",
+    juc: "plain",
+    uga: "plain",
+    xpu: "plain",
+    nmn: "plain",
   },
   routes: {
     legh: {"color":"#2563eb","emoji":"🛏️","en":"Proto-Indo-European *legʰ- (lie, лежать, luigh)","ja":"印欧祖語 *legʰ- (lie, лежать, luigh)","ko":"인도유럽 조어 *legʰ- (lie, лежать, luigh)","zh":"原始印欧语 *legʰ- (lie, лежать, luigh)","yue":"原始印歐語 *legʰ- (lie, лежать, luigh)","vi":"tiếng Ấn-Âu nguyên thủy *legʰ- (lie, лежать, luigh)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *legʰ- (lie, лежать, luigh)","id":"Proto-Indo-Eropa *legʰ- (lie, лежать, luigh)","hi":"आदि-हिंद-यूरोपीय *legʰ- (lie, лежать, luigh)","de":"urindogermanisch *legʰ- (lie, лежать, luigh)","fr":"le proto-indo-européen *legʰ- (lie, лежать, luigh)","it":"il protoindoeuropeo *legʰ- (lie, лежать, luigh)","es":"el protoindoeuropeo *legʰ- (lie, лежать, luigh)","pt":"o proto-indo-europeu *legʰ- (lie, лежать, luigh)","ru":"праиндоевропейское *legʰ- (lie, лежать, luigh)","uk":"праіндоєвропейське *legʰ- (lie, лежать, luigh)","ar":"الهندية الأوروبية الأم *legʰ- (lie، лежать، luigh)","he":"הפרוטו-הודו-אירופית *legʰ- (lie, лежать, luigh)","sw":"Kihindi-Kiulaya asilia *legʰ- (lie, лежать, luigh)"},
@@ -1149,5 +1159,15 @@ WORDS.lie = {
     crx: ["nutih", "nutih"],  // Poser, Nak'albun Carrier Dictionary, entry 067139 (verb paradigm) "Verb Paradigm go to bed, lie down, retire for the night: ia 1sg nustih, 3sg nutih, 3pl hunutes" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/067139.html; IPA: regular orthography; 3sg imperfective, like the row's verb cells (ʼoonjuh, dunjuh)
     tsu: ["tohbako", "tohbako"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 (Tsou) "tohbako — 躺 / 躺臥 (lie down, lie); related tohbaki, tohbakneni 躺" https://e-dictionary.ilrdf.org.tw/; IPA: Tsou standard orthography, every letter one phoneme; actor-focus form like the row's verbs (bonʉ, mimo)
     vi_mid: ["nằm", "nam˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "facsimile: "nằm: deitarse: decumbo, is. nằm ngủ: dormir deitado: iacendo dormire ... nằm nghiêng: deitarse de ilharga: decumbere supra latus"; translation: "NĂM: Nằm. Nằm ngủ: Nằm để ngủ."" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ă = a (năm /nam˧/ year), huyền tone ˨˩ (dài /ðaːj˨˩/)
+    co: ["chjinà", "ciˈna"],  // French Wiktionary 'chjinà' (Corsican), via kaikki.org frwiktionary Corse extract "chjinà \tji.ˈna\ verbe — Se coucher." https://fr.wiktionary.org/wiki/chjinà; IPA: Source IPA; fr.wikt's tj is the Corsican palatal stop that the row writes as c (ochju ˈocu, ghjattu ˈɟattu)
+    gag: ["yatmaa", "jatˈmaː"],  // French Wiktionary 'yatmaa' (Gagauz), via kaikki.org frwiktionary Gagaouze extract "yatmaa \jatmaː\ verbe — Se coucher." https://fr.wiktionary.org/wiki/yatmaa; IPA: Source IPA, final stress added as in row's -maa infinitives (kazmaa kazˈmaː, uçmaa utʃˈmaː)
+    ik: ["nallaqtuq", "nalːaqtuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "nallaq- vi. to lie down on one's back; to go to bed. See: iññaq-. (English side: lie, to ~ down vi. iññaq-; vi. nallaq-)" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: stem nallaq- plus -tuq after consonant as in row drink imiqtuq; double ll→lː as in row qaqqiaq /qaqːiaq/
+    fkv: ["maata", "ˈmɑːtɑ"],  // Kven–Norwegian dictionary source, giellalt/dict-fkv-nob V_fkvnob.xml "<l>maata</l> … <t>ligge</t>" https://github.com/giellalt/dict-fkv-nob; IPA: row orthography rule (aa→ɑː, a→ɑ as in maa /mɑː/)
+    cjs: ["чат", "tʃat"],  // ru.wiktionary 'лежать' translation table "|cjs=[[чат]]" https://ru.wiktionary.org/wiki/лежать; IPA: row Cyrillic rule, bare verb stem as row eat чии /tʃiː/, sit одур
+    abq: ["щтӏазара", "ɕtʼazara"],  // ru.wiktionary entry щтӀазара (Abaza verb) + 'лежать' translation table "= {{-abq-}} = … {{гл abq}} … # [[лежать]]" https://ru.wiktionary.org/wiki/щтӀазара; IPA: row Cyrillic rule (щ→ɕ, тӏ→tʼ); masdar -ра as row eat фара, drink жвра
+    juc: ["dedu", "dədu"],  // StarLing Tungus-Manchu etymology database (tunget), Kiyose 1977 "Proto-Tungus-Manchu: *dē- Meaning: 1 to lie 2 bed ... Jurchen: dedu-rie (355) 'to lie, to sleep'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=to%20lie; IPA: same stem and IPA the row already uses for sleep (dedu /dədu)
+    uga: ["𐎌𐎋𐎁", "ʃakab"],  // StarLing Semitic etymology database (semet), entry PS *škb "Proto-Semitic: *škb Meaning: lie (down), sleep ... Ugaritic: škb Phoenician: škb Hebrew: škb ... Geʕez: sakaba" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=lie%20(down; IPA: š-k-b in Ugaritic script; row's CaCaC pattern (/laħam)
+    xpu: ["𐤔𐤊𐤁", "ʃakab"],  // StarLing Semitic etymology database (semet), entry PS *škb "Proto-Semitic: *škb Meaning: lie (down), sleep ... Phoenician: škb" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=lie%20(down; IPA: š-k-b in Phoenician script; row's CaCaC pattern (/ʔakal)
+    nmn: ["tûu", "tuː"],  // StarLing Taa etymology database (xooet), Traill 1994 p.157 "Proto-Taa: *tû Meaning: to lie down (sg.) ... !Xoong: tûu ... References: Bleek 186, 239; Traill 157" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=to%20lie; IPA: double vowel = long, tone dropped (row: ǀʼâa /ǀʔaː)
   }
 };

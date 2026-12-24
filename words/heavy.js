@@ -676,6 +676,27 @@ WORDS.heavy = {
     cay: "plain",
     fra_jer: "pensare",
     vi_mid: "nang",
+    ar_sd: "thaqil",
+    ar_gulf: "thaqil",
+    rw: "plain",
+    st: "plain",
+    tn: "plain",
+    sg: "plain",
+    lmo: "gwrehus",
+    nds: "swer",
+    ckb: "plain",
+    sdh: "plain",
+    sco: "habig",
+    esu: "plain",
+    bm: "plain",
+    fkv: "plain",
+    chr: "plain",
+    pkar: "plain",
+    pban: "plain",
+    akk: "plain",
+    txb: "plain",
+    pmng: "kundu",
+    ojp: "onpo",
   },
   family2: {
     zh_jn: "plain",
@@ -1328,5 +1349,26 @@ WORDS.heavy = {
     cay: ["ohsdeʼ", "ohsdeʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, verb-root list "[ahsdeˀ] 'heavy' — ohsdeˀ 'it is heavy'" https://archive.org/details/oapen-20.500.12657-90226; IPA: Plain orthographic reading as row (cited as the stative like row new á:se:ʼ)
     fra_jer: ["b'sant", "bzɑ̃"],  // English Wiktionary Norman b'sant, labelled Jersey (with Jersey audio Jer-b'sant.ogg) "b'sant (Jersey) heavy. From p'ser. Compare French pesant. Alternative form pésant." https://en.wiktionary.org/wiki/b'sant; IPA: Row orthography: an = ɑ̃, final t silent (grand /ɡrɑ̃/); b' before s marks the voiced cluster [bz]
     vi_mid: ["nặng", "naŋ˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR) "nặng: cousa pesada: grauis ... nặng đầu: carregado da cabeça ... nặng tay" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ặ = a with nặng tone (row mặt mat˧˨ʔ), ng = ŋ
+    ar_sd: ["تقيل", "taɡiːl"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Heavy. Tagil' "heavy\weighty | tagiyl | –iyn\tugala | [a]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization tagiyl (iy = iː; Sudanese g for ق)
+    ar_gulf: ["ثقيل", "θɡiːl"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), grammar examples (archive.org OCR) "The boy is heavy l-wild θgiil (OCR 'Iwild Ogiil'); pattern list 'θagiil heavy' (OCR 'eagiil fagiil heavy', Sunni θ vs Shi'i f)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription θgiil, ii = iː; same short first syllable as the row's زغير zɣiːr from the same book
+    rw: ["kiremereye", "kiɾemeɾeje"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006), archive.org "kiremereye adj. heavy. ... kuremera v. weigh; be heavy" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular Kinyarwanda spelling; r = ɾ and y = j as in the row (umuriro umuɾiɾo)
+    st: ["boima", "boima"],  // Casalis, English-Sotho Vocabulary (1905), archive.org englishsothovoca00casauoft "Heavy, adj. e boima; to be heavy, ho ba boima; to be too heavy, ho imela." https://archive.org/details/englishsothovoca00casauoft; IPA: Row reads Sesotho letters directly (holo holo, mohala mohala)
+    tn: ["bokete", "bokete"],  // Matumo, Setswana-English-Setswana Dictionary (Botswana Book Centre 1993), archive.org setswana-en "heavy ADJ., bokete; makete; boima; borale, with [REL. PRON.]; bokete n.cl.14 ... weight" https://archive.org/details/setswana-en; IPA: Row reads Tswana letters directly (molelo molelo, metsi metsi); no g in the word
+    sg: ["ne", "ne"],  // fr.wiktionary 'ne' (sango); also listed in fr.wiktionary 'lourd' translations {{trad+|sg|ne}} "=== verbe sg === '''ne''' # Être lourd. dérivés: nenêe « lourdeur; importance »" https://fr.wiktionary.org/wiki/ne; IPA: Sango orthography is phonemic; row writes IPA without tones (kötä /kota, kêtê /kete)
+    lmo: ["grev", "ɡreːf"],  // lmo.wiktionary 'grev' (dialet MI, Noeuva Ortografia Lombarda) "grev m (pl: grev) # che l'è sentid come pesant ... sing.pl.: {{IPA|/ɡreːf/}} (dialet: MI)" https://lmo.wiktionary.org/wiki/grev; IPA: Lombard Wiktionary IPA (Milanese)
+    nds: ["swaar", "svaːɐ"],  // de.wiktionary 'schwer' translation table "{{Ü|nds|swaar}}, {{Ü|nds|swoor}}" https://de.wiktionary.org/wiki/schwer; IPA: row rules: sw → sv (swart /svart), aa → aː, final r → ɐ (Hoor /hoːɐ)
+    ckb: ["قورس", "quɾs"],  // ku.wiktionary 'قورس' (ckb section) "== {{ziman|ckb}} == === Rengdêr === # giran, qurs" https://ku.wiktionary.org/wiki/قورس; IPA: Sorani Arabic script is fully vocalised: ق q, و u, ر ɾ (row ئاگر /ʔaːɡɪɾ)
+    sdh: ["قورس", "quɾs"],  // ku.wiktionary 'قورس' (sdh section) "== {{ziman|sdh}} == === Rengdêr === # giran, qurs" https://ku.wiktionary.org/wiki/قورس; IPA: Kurdish Arabic script fully vocalised: و u, ر ɾ (row سەر /sæɾ)
+    sco: ["hivy", "ˈhɪvɪ"],  // Scots-Online English–Scots dictionary; DSL SND HEAVY (Also heivy, hivvy) "hivy [ˈhɪvɪ] ... adj. Heavy." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA
+    esu: ["uqamaituq", "uqamaituq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 (archive.org) "uqamaite- to be heavy # uqamaituq 'it is [heavy]'" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Row orthography read as written; row cites adjectives as 3sg verbs (angʼuq 'big', kumlatuq 'cold')
+    bm: ["ka girin", "ka ɡirin"],  // French Wiktionary (via kaikki.org frwiktionary Bambara extract) "girin | adj | \ɡi.rin\ | lourd | solide | épais" https://kaikki.org/frwiktionary/Bambara/index.html; IPA: Wiktionary IPA \ɡi.rin\; cited with ka like row good 'ka ɲi'
+    fkv: ["raskas", "ˈrɑskɑs"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv) "tung => painaava, raskas" https://github.com/giellalt/dict-nob-fkv; IPA: row rule a = ɑ (juođa /ˈjuoðɑ/), initial stress
+    chr: ["ᎦᎨᏓ", "ɡaɡeda"],  // Cherokee-English Dictionary online (cherokeedictionary.net, CED/Feeling 1975); also en Wiktionary heavy translation table "ᎦᎨᏓ | gageda | ga2ge4da | heavy | ced | adj" https://www.cherokeedictionary.net/jsonsearch/en/heavy; IPA: Romanization with tone marks (ga2ge4da) turned into IPA the way the row does (unaspirated g, plain vowels, e.g. ᎩᏟ /ɡitli/)
+    pkar: ["*maḳ-", "makʼ"],  // Starostin, Kartvelian etymology database (starlingdb.org /data/kart/kartet) "Proto-Kartvelian: *maḳ- Russian meaning: тяжелый English meaning: heavy Georgian: maḳ-e 'in fawn' ... Megrel: mo(n)ḳa Laz: monḳa" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=heavy&method_meaning=substring; IPA: Row renders ḳ as kʼ (*ḳac₁- → kʼats)
+    pban: ["*-dìtò", "-dìtò"],  // Bantu Lexical Reconstructions 3 (BLR3, RMCA Tervuren), main reconstruction 1076 "MAIN 1076 dìtò LL (A) English heavy French lourd; Zones: 13: A B C E F G H J K L M N P" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR tone-marked notation as the row uses for adjectives (*-nénè, *-pɪ́à); the form is shown as image glyphs d, `i, t, `o, i.e. dìtò
+    akk: ["𒂂", "kabtu"],  // Wiktionary Akkadian entries 𒂂 and kabtum (via kaikki.org Akkadian dump) "𒂂 character | Sumerogram of kabātum ("to be heavy") ; Sumerogram of kabtum ("heavy") | (DUGUD); kabtum adj | heavy, dense, abundant, substantial"; IPA: Sumerogram plus Akkadian reading without mimation, like the row's adjectives (𒉋 /eʃːu new)
+    txb: ["𑀓𑁆𑀭𑀫𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂", "kramartstse"],  // Wiktionary Tocharian B entry kramartstse (via kaikki.org Tocharian B dump) "kramartstse adj | heavy, difficult; From krāmär ("weight") + the adjective-forming suffix -tstse."; IPA: Brahmi written the same way as the row's motartstse 𑀫𑁄𑀢𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂 /motartstse; IPA from the transliteration as the row does
+    pmng: ["*kün-", "kyn"],  // Starostin, Tower of Babel Mongolic etymology database (/data/alt/monget) "Proto-Mongolian: *kün- Meaning: 1 heavy, difficult 2 respect, authority. Written Mongolian: kündü 1,2 (L 501). Middle Mongolian: kundu (HY 52, SH). Khalkha: xünd" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=heavy&method_meaning=substring; IPA: Reconstruction notation as printed. ü is written y, as in the row's *ükü- /yky. Note: the source prints a stem, not the full adjective (WM kündü)
+    ojp: ["重し", "omosi"],  // Oxford-NINJAL Corpus of Old Japanese (ONCOJ) dictionary "omo (adjective; KU-adjective) 007240b (frequency 1) オモ heavy" https://oncoj.ninjal.ac.jp/dictionary.html; IPA: ONCOJ romanisation omo. The conclusive form is stem + -si, the same pattern as the row's 長し /naɡasi and 赤し /akasi
   }
 };

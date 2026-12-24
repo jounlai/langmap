@@ -599,6 +599,24 @@ WORDS.swim = {
     nci: "plain",
     p_dra: "nintu",
     otk: "yuz",
+    ny: "plain",
+    es_cr: "sneh",
+    es_hn: "sneh",
+    es_ni: "sneh",
+    es_sv: "sneh",
+    es_bo: "sneh",
+    es_py: "sneh",
+    fr_sn: "navigare",
+    nl_be: "swimman",
+    pt_mz: "sneh",
+    ar_lb: "plain",
+    ar_sy: "plain",
+    li: "swimman",
+    nus: "plain",
+    swb: "plain",
+    ptrk: "yuz",
+    pban: "plain",
+    p_viet: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1163,5 +1181,23 @@ WORDS.swim = {
     nci: ["māneloā", "maːneˈloaː"],  // Alonso de Molina, Vocabulario (1571), part 2 f. 52r, and Karttunen, Analytical Dictionary of Nahuatl (1992) p.136, via Online Nahuatl Dictionary (Wired Humanities) "Alonso de Molina: maneloa. nitla. (pret. onitlamanelo.) nadar, o reboluer algo conla mano. — Karttunen: MĀNELOĀ vt ... to swim / nadar o revolver algo con la mano (M)" https://nahuatl.wired-humanities.org/content/maneloa; IPA: Karttunen vowel length (MĀNELOĀ); penultimate stress as in the row (ˈtɬakʷa); IPA field of the dictionary mɑːneloɑː
     p_dra: ["*ńīnʒ-", "ɲiːndz"],  // StarLing Dravidian etymology database (dravet, G. Starostin) "Proto-Dravidian: *ńīnʒ- Meaning: to swim; Proto-South Dravidian: *ńīnc- (?); Proto-Telugu: *īnd-; Proto-Kolami-Gadba: *ńīnd-; Proto-Gondi-Kui: *īnt-" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=swim&method_meaning=substring; IPA: StarLing notation: ń = ɲ, ī = iː, ʒ = voiced affricate dz; hyphen dropped in IPA as in the row (*vāpal- → waːpal)
     otk: ["𐰘𐰇𐰔-", "jyz"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 yüz- (archive.org) "1 yüz- 'to swim'; s.i.a.m.l.g. ... Xak. xı er suvda: yüzdi: 'the man swam in the water' Kaş. III 59 ... xiv Muh. al-sabaha 'to swim' yüzmek" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Row writes verb stems with hyphen and IPA without (𐰇𐰠𐰼- ølyr); y = j, ü = y
+    ny: ["kusambira", "kusambiɾa"],  // Paas, Chichewa-English / English-Chichewa Dictionary (online edition); Freelang Chichewa-English "-sambira: 1.-swim; ine ndikasambira m'nyanja = I am going to swim in the lake | Freelang: swim -sambira" https://translate.chichewadictionary.org/; IPA: Row's ku- infinitive (kudya, kumwa); r after i = ɾ as in the row (chilimira tʃilimiɾa)
+    es_cr: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    es_hn: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    es_ni: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    es_sv: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    es_bo: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    es_py: ["nadar", "naˈðaɾ"],  // en.Wiktionary nadar (Spanish), via kaikki.org Spanish dump; general Spanish word, no regional label; same cell as es_mx/es_gt "nadar … verb … to swim (move through water); IPA /naˈdaɾ/ [naˈð̞aɾ]" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary pan-Hispanic IPA, allophonic ð as in the row (beber beˈβeɾ)
+    fr_sn: ["nager", "naʒe"],  // en.Wiktionary nager (French), via kaikki.org; standard French word as in fr_ci/fr_af "nager … verb … to swim; IPA /na.ʒe/" https://en.wiktionary.org/wiki/nager; IPA: Wiktionary IPA, dots removed (row style plein plɛ̃)
+    nl_be: ["zwemmen", "ˈzwɛmən"],  // en.Wiktionary zwemmen (Dutch), via kaikki.org; common Dutch word in Belgium and the Netherlands "zwemmen … verb … to swim; IPA /ˈzʋɛ.mə(n)/" https://en.wiktionary.org/wiki/zwemmen; IPA: Wiktionary IPA with optional final n kept and <w> as w, both per the row (eten ˈeːtən, drinken ˈdrɪŋkən, zwart zwɑrt, water ˈwaːtər)
+    pt_mz: ["nadar", "nɐˈdaɾ"],  // en.Wiktionary nadar (Portuguese), via kaikki.org; European-norm word as in the pt row "nadar … verb … to swim (support oneself and move on the surface or within a liquid…); IPA (Portugal) /nɐˈdaɾ/" https://en.wiktionary.org/wiki/nadar; IPA: Wiktionary Portugal IPA (row uses European IPA: comer kuˈmeɾ, beber bɨˈbeɾ)
+    ar_lb: ["يسبح", "jisbaħ"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary; p.9-10: 'That adopted in the grammar and vocabulary is used in Beirut' "swim, v. n. bisbah, sabaht, sbah." https://archive.org/details/cu31924026888903; IPA: Crow transcription; verb as 3sg imperfect without b- as in the row (bite bi'aḍḍ → jʕadˤdˤ, wash bghassil → jɣassil)
+    ar_sy: ["يسبح", "jisbaħ"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary "swim, v. n. bisbah, sabaht, sbah." https://archive.org/details/cu31924026888903; IPA: Crow transcription; 3sg imperfect without b- as in the row's bite/wash cells from Crow; no ā, so Beirut and Damascus agree
+    li: ["zwumme", "ˈzwømə"],  // Limburgish Wiktionary, 'zwumme', Mofers section; also ru.wiktionary плавать li=zwumme "zwumme /zwǿmə/ # zich mit inspanning door 't water haer verwaege" https://li.wiktionary.org/wiki/zwumme; IPA: li.wiktionary IPA, tone dropped
+    nus: ["ket", "ket"],  // Nuer Lexicon, entry ket (gerund 'swimming'), related kët /kēt/ 'make swim'; Rosetta Nuer Swadesh List 'swim: ket' "ket gerund 'swimming' / kët /kēt/ tr. verb 'make swim'" https://nuerlexicon.com/search.php?id=2255; IPA: Two sources agree on ket; the related kët is /kēt/ in the Lexicon; toneless like the row
+    swb: ["uela", "uʲela"],  // fr.wiktionary 'uela' (shimaoré), imported from the Ylangue dictionary; fr 'nager' translations (swb: uela) "uela {{pron|uʲela|swb}} — verbe: Nager." https://fr.wiktionary.org/wiki/uela; IPA: Source pronunciation; u- infinitive as row ujua /uʒuʷa/
+    ptrk: ["*jüŕ-", "jyŕ"],  // StarLing Turkic etymology database (turcet, EDAL), citing VEWT 214, EDT 984, ЭСТЯ 4, 261 "Proto-Turkic: *jüŕ- Meaning: to swim, float Russian meaning: плавать Old Turkic: jüz- (Orkh., OUygh.) Karakhanid: jüz- (MK) Turkish: jüz- ... Comments: VEWT 214, EDT 984, ЭСТЯ 4, 261." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=swim; IPA: Starostin notation as in the row's StarLing cells (*jǖŕ / jyːŕ, *köŕ / køŕ): ü = y, ŕ kept, stem hyphen dropped
+    pban: ["*-jóga", "-jóɡa"],  // Bastin, Coupez & Mann 1999 (BLR2) as quoted in Bostoen 2019, and Schadeberg 2003, via English Wiktionary Appendix:Proto-Bantu Swadesh list "Bostoen (2019) table: '80 || *jóg || bathe; wash; swim || 4'; Schadeberg (2003): '[[swim]], [[bathe]] || *=jóg-a || V || ABCDEFGHJKLMNPR–'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation read as IPA; verb shown with final -a and stem hyphen as in the row's verbs (*-dɪ́a eat, *-nyóa drink)
+    p_viet: ["*pəːj", "pəːj"],  // StarLing Viet-Muong etymology database (vimet) "Proto-Viet-Muong: *pǝ:j Meaning: swim ... Vietnamese: bơi Thomon: pǝ:j.33 Khaphong: upǝ:j.33 Tum: pǝ:j.33" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=swim&method_meaning=substring; IPA: StarLing writes length with ':'; the row writes it ː (*ɗaːk)
   }
 };

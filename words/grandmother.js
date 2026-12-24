@@ -883,6 +883,10 @@ WORDS.grandmother = {
     pau: "one",
     dtp_kzj: "one",
     p_tun: "unknown",
+    krc: "unknown",
+    yrl: "unknown",
+    ptrk: "unknown",
+    paus: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1710,5 +1714,9 @@ WORDS.grandmother = {
     pau: ["mamang", "mamaŋ"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "mamang — grandmother or great-aunt. n." https://tekinged.com/?lookup=grandmother&direction=ep; IPA: Row: ng = /ŋ/; no ambiguous vowel.
     dtp_kzj: ["oduʼ", "oduʔ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "odu' grandmother nenek; koodu' (can call someone as) grandmother" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=grandmother; IPA: Apostrophe = /ʔ/, written ʼ in this row (zaaʼ /zaaʔ/).
     p_tun: ["*ebke", "ebke"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *ebke Meaning: grandmother, aunt, elder brother's wife ... Evenki: ewekē Negidal: ewexē Ulcha: ewke Orok: ewe(n) Nanai: euke Oroch: euke Comments: ТМС 2, 433" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=grandmother&method_meaning=substring; IPA: Read as written
+    krc: ["ынна", "ɯnˈna"],  // Russian Wiktionary 'бабушка' translation table (Карачаево-балкарский: ынна, уллу ана) "|krc=[[ынна]], [[уллу ана]]" https://ru.wiktionary.org/wiki/бабушка; IPA: Regular Karachay-Balkar Cyrillic (ы = ɯ), final stress as row (ана aˈna)
+    yrl: ["aría", "aˈɾia"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "aría (s.) - avó (also: aria (s.) - avó)" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress; r→ɾ
+    ptrk: ["*ǟpä", "æːpæ"],  // en.Wiktionary Reconstruction:Proto-Turkic/ǟpä (kaikki.org Proto-Turkic extract) "'*ǟpä' noun: 'grandmother'" https://kaikki.org/dictionary/Proto-Turkic/; IPA: Row convention: ǟ = æː, ä = æ (row *ǟr → æːr, *täbä → tæbæ)
+    paus: ["*baqi", "baqi"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD), cognate set 29829 "PAN *baqi grandmother ... Tsou baʔi grandmother, Amis faʔi grandmother, Pangasinan bái grandmother ... 'undeniably points to a PAn term for grandmother'" https://acd.clld.org/cognatesets/29829; IPA: Reconstruction notation as printed, as the row (*ina / ina)
   },
 };

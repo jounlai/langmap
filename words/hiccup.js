@@ -563,6 +563,12 @@ WORDS.hiccup = {
     ar_sy: "other",
     cab: "plain",
     vot: "plain",
+    ar_lb: "other",
+    yua: "plain",
+    pdc: "plain",
+    tyv: "plain",
+    her: "plain",
+    se: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1076,5 +1082,11 @@ WORDS.hiccup = {
     ar_sy: ["حزّوقة", "ħazzuːʔa"],  // Crow, Arabic Manual … Syrian dialect (1901) "hiccup, n. hazzu"a (hazza")." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Source transliteration, " = ʔ for qaf
     cab: ["áhügühaní", "ahɨɡɨhani"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 44 "áhügühaní (á-hü-gü-ha-ní), n. — hiccup, n. — hipo, n.; áhügüha intr.v. hiccup" https://archive.org/details/garudia; IPA: ü = ɨ as in the row; no stress mark because the source marks two syllables (the row has unmarked cells like ábu /abu). The page image confirms ü
     vot: ["ikossaa", "ˈikosːaː"],  // Vadja keele sõnaraamat (EKI, Votic dictionary), s.v. ikossaa "ikossaassa : ikossass J-Tsv., pr ikossaan J ... luksuda | икать, икнуть — tšen ikossaaʙ, jutõlla: tšenle mainiʙ" https://eki.ee/dict/vadja/index.cgi?Q=luksu; IPA: row orthography: doubled letters = length (kõikki /ˈkɤikːi/, airplane samaĺotti /samaˈʎotːi/); verb citation like other row verbs [verifier: The drafted headword ikossaassa is a minor entry recorded only for the J dialect. The main EKI entry is 'ikossaa P Lu Li ikossa Lu J-Tsv. … 1. luksuda | икать',]
+    ar_lb: ["حزّوقة", "ħazzuːʔa"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary in Beirut pronunciation "hiccup, n. hazzu"a." https://archive.org/details/cu31924026888903; IPA: Crow transcription (" = ʔ from qaf); same reading as the existing ar_sy cell from this entry
+    yua: ["tukʼub", "tukʼuɓ"],  // Spanish Wiktionary, Maya yucateco 'tukʼub' "tukʼub — Sustantivo — Hipo. /tu.kʼuɓ/ (conservador)" https://es.wiktionary.org/wiki/tuk%CA%BCub; IPA: Entry IPA. The row also writes final b as ɓ (kʼab /kʼaɓ/)
+    pdc: ["Schlickser", "ˈʃlɪksər"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924); also Lins 1887 'Shlickser, hiccough' "schlickser[*~], m, ... hiccough. dG schlickser. / schlicksere ... to hiccough" https://archive.org/details/dictionaryofnone00lamb; IPA: row orthography rule: sch = ʃ, short i = ɪ, -er = ər, initial stress (as Fleddermaus /ˈflɛdərmaʊs/)
+    tyv: ["боостаа эдери", "boːsˈtaː edeˈri"],  // Тенишев Э. Р. (ред.), Тувинско-русский словарь (1968), archive.org tenishev_er_red_tuvinskorusskii_slovar "боостаа глотка, горло; ... боостаа эдери икота" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row already writes боостаа as /boːsˈtaː/ (adamsapple борбак-боостаа); эдери by row rule (final stress, as эки /eˈki/)
+    her: ["otjisitua", "otʃisitua"],  // Kolbe, An English-Herero Dictionary (1883), archive.org 11646920bsb "Hiccough, vi. Situa. / —, n. Otyi-situa." https://archive.org/details/11646920bsb; IPA: Kolbe's ty = modern tj; row writes tj as tʃ (otjikaiva /otʃikaiva/)
+    se: ["njahkanas", "ˈɲahkanas"],  // fr.wiktionary 'njahkanas' (Same du Nord) "'''njahkanas''' {{phono|ˈɲɑhkɑnɑs|se}} # Hoquet." https://fr.wiktionary.org/wiki/njahkanas; IPA: fr.wiktionary phonemic ˈɲɑhkɑnɑs, ɑ written a as in the row (čáhci /ˈtʃaːhtsi)
   },
 };

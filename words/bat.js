@@ -862,6 +862,10 @@ WORDS.bat = {
     zdj: "plain",
     ar_sy: "plain",
     nhx: "mouse",
+    lmo: "plain",
+    myp: "plain",
+    evn: "plain",
+    h_vedic: "plain",
   },
   family2: {
     zh_hf: "mouse",
@@ -1690,5 +1694,9 @@ WORDS.bat = {
     zdj: ["nɗema", "nɗema"],  // French Wiktionary, entry 'nɗema', section shingazidja "nɗema — Nom commun: # Chauve-souris." https://fr.wiktionary.org/wiki/nɗema; IPA: Shingazidja orthography is phonemic (ɗ = implosive /ɗ/); row writes madji /madʒi/, mro /mro/ letter for letter
     ar_sy: ["وطواط", "wutˤwaːtˤ"],  // Crow 1901, Syrian dialect vocabulary "bat, n. wutwat p. watawit" https://archive.org/details/arabicmanualcoll00crow; IPA: Crow's spelling wutwat; ط = /tˤ/
     nhx: ["morcie̱goj", "morsjeːɡoh"],  // Wolgemuth et al. 2002, Diccionario náhuatl de los municipios de Mecayapan y Tatahuicapan de Juárez, Veracruz (ILV), archive.org nahuatlmecaypantatahuicapandiccionario "morcie̱goj s. murciélago [del español] (p. 93)" https://archive.org/details/nahuatlmecaypantatahuicapandiccionario; IPA: Wolgemuth orthography as the row uses it (underlined vowel = long, j=h); the Spanish loan is read like the row's camello /kamejo/ [verifier: p.93 page image confirms morcie̱goj s. murciélago [del español]; the row writes r as r, not ɾ (oro /oro/, arro̱j /aroːh/, láma̱r /ˈlamaːr/), so IPA morsjeːɡoh]
+    lmo: ["tegnoeula", "teˈɲøːla"],  // lmo.wiktionary 'tegnoeula' (dialet MI; Classical Milanese 'tegnoeura') "tegnoeula f # (zool.) mamifer de l'ordin di Chiroptera che 'l sgola ... sing: {{IPA|/te'ɲø:la/}} (dialet: MI)" https://lmo.wiktionary.org/wiki/tegnoeula; IPA: Lombard Wiktionary IPA
+    myp: ["hoahói", "hoahói"],  // French Wiktionary, Pirahã entries (kaikki.org frwiktionary), words from D. Everett "hoahói noun :: Chauve-souris."; IPA: Regular Pirahã orthography as used in the row (x=ʔ, g=ɡ, tones as acute); no x/g here
+    evn: ["кучиду", "kutʃidu"],  // Russian Wiktionary, Evenki entry (kaikki.org ruwiktionary) "кучиду (Эвенкийский, сущ.) :: летучая мышь"; IPA: Regular Evenki Cyrillic as in row (ч=tʃ, cf. чӯка tʃuːka)
+    h_vedic: ["जतू", "dʑɐtuː"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 409 "jatu (ūs), f. (Pāṇ. iv, 1, 71; Pat.) a bat, VS. xxiv, 25 and 36; AV. ix, 2, 22" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=jatu&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari reading as the row: ज = ɟ (ज्वलति /ɟʋɐ́lɐti), a = ɐ, ū = uː; MW prints no accent, so unaccented like the row's पिप्पलि /pippɐli [verifier: MW p.409: jatū f. 'a bat', VS. xxiv, 25 and 36; AV. ix, 2, 22. Word confirmed. But the row writes ज as dʑ in 5 of 7 cells (बीजम्, जिह्वा, राजा, जानाति, रज्जुः),]
   },
 };

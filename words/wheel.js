@@ -917,6 +917,7 @@ WORDS.wheel = {
     yuy: "khorlo",
     bxd: "plain",
     quc: "plain",
+    p_kor: "pahoy",
   },
   family2: {
     el: "plain",
@@ -1900,5 +1901,6 @@ WORDS.wheel = {
     yuy: ["korlo", "korlo"],  // Freelang Yugur–English dictionary (Renato B. Figueiredo, 737 entries; the Mongolic Eastern Yugur list, matching the row's qusun 'water' and hge 'mother') "Searching for: wheel (1 results) | wheel | korlo (same dictionary: water | qusun; mother | hge)" https://www.freelang.net/online/yugur.php?lg=gb; IPA: Plain Latin letters read as written, the same romanization as the row samples (qusun /qusun). A loan from Tibetan འཁོར་ལོ khor lo.
     bxd: ["tɔ31 kʰji55", "tɔ˧˩ kʰji˥˥"],  // Lexibank hillburmish (Hill & List, Burmish dataset), language Bola (= Pela, glottocode pela1242), concept 587_wheel (Concepticon 710 WHEEL); underlying source Huang Bufan 1992 (藏缅语族语言词汇) "Bola-587_wheel-1,,Bola,587_wheel,tɔ³¹ khji⁵⁵,tɔ³¹+khji⁵⁵,t ɔ ³¹ + kʰ j i ⁵⁵,,Huang1992" https://github.com/lexibank/hillburmish/blob/master/cldf/forms.csv; IPA: Dataset segments t ɔ ³¹ + kʰ j i ⁵⁵; Chao digits turned into tone letters in the row's style (31→˧˩, 55→˥˥). The surface keeps digits and ʰ the way the row does (e.g. dog kʰui35, foot kʰji53).
     quc: ["ketet", "ketet"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "ketet (n) wheel of weaving machine; wheel (car; wheelbarrow)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row
+    p_kor: ["*pahoi", "pahoi"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pàhói Meaning: wheel Modern Korean: pakhwi Middle Korean: pàhói" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=wheel&method_meaning=substring; IPA: Tone accents dropped as in the row
   }
 };

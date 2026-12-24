@@ -626,6 +626,27 @@ WORDS.burn = {
     kho: "plain",
     egy_dem: "plain",
     xqa: "plain",
+    ln: "plain",
+    sco: "brinnan",
+    li: "brinnan",
+    mas: "plain",
+    fon: "plain",
+    ltg: "dhegwh",
+    ote: "plain",
+    cnh: "plain",
+    lep: "plain",
+    fax: "cremo",
+    yai: "plain",
+    huv: "plain",
+    toj: "plain",
+    chf: "plain",
+    pkar: "plain",
+    p_toc: "dhegwh",
+    en_em: "brinnan",
+    pmng: "plain",
+  },
+  family2: {
+    fax: "ardeo",
   },
   routes: {
     brinnan: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *brinnaną (burn, brennen, brinna)","ja":"ゲルマン祖語 *brinnaną (burn, brennen, brinna)","ko":"게르만 조어 *brinnaną (burn, brennen, brinna)","zh":"原始日耳曼语 *brinnaną (burn, brennen, brinna)","yue":"原始日耳曼語 *brinnaną (burn, brennen, brinna)","vi":"tiếng German nguyên thủy *brinnaną (burn, brennen, brinna)","th":"ภาษาเจอร์แมนิกดั้งเดิม *brinnaną (burn, brennen, brinna)","id":"Proto-Jermanik *brinnaną (burn, brennen, brinna)","hi":"आदि-जर्मनिक *brinnaną (burn, brennen, brinna)","de":"urgermanisch *brinnaną (burn, brennen, brinna)","fr":"le proto-germanique *brinnaną (burn, brennen, brinna)","it":"il protogermanico *brinnaną (burn, brennen, brinna)","es":"el protogermánico *brinnaną (burn, brennen, brinna)","pt":"o protogermânico *brinnaną (burn, brennen, brinna)","ru":"прагерманское *brinnaną (burn, brennen, brinna)","uk":"прагерманське *brinnaną (burn, brennen, brinna)","ar":"الجرمانية الأم *brinnaną (burn، brennen، brinna)","he":"הפרוטו-גרמאנית *brinnaną (burn, brennen, brinna)","sw":"Kijerumani asilia *brinnaną (burn, brennen, brinna)"},
@@ -1218,5 +1239,23 @@ WORDS.burn = {
     kho: ["𑀲𑀽𑀰𑁆𑀢", "suːɕtə"],  // IE-CoR (lexibank/iecor forms.csv), Khotanese, meaning 'burn' "Khotanese | burn | sūśtä | phon_form suːʃʲtə | Phonemic suːʃtə | comment: "burn, be heated", Stem sūjs-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; ś written ɕ and final ä as inherent vowel ə like the row's 𑀳𑁂𑀟 /heːɽə/ (heḍä) and 𑀧𑀮𑁆𑀰𑁆𑀢𑀺 /palɕti/
     egy_dem: ["rqh", "roːkəh"],  // Coptic Dictionary Online (KELLIA/TLA), entry C3080 ⲣⲱⲕϩ, etymology field (TLA Demotic lemma d3591) "C3080 ⲣⲱⲕϩ V 'burn'; etym: egy_lemma rkḥ, demo_lemma 'rqh' d3591, english 'to light (a fire); to burn up'" https://coptic-dictionary.org/entry.cgi?tla=C3080; IPA: Coptic reflex ⲣⲱⲕϩ read as the cop row's burn cell /roːkəh/, the convention the egy_dem row uses (šr /ʃeːre/, mwt /mu/)
     xqa: ["küy-", "kyj"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. küñ-/küy- 'to burn (intrans.)' "'to catch fire, to burn (Intrans.)', both lit. and metaph. ... Xak. xı otun küydi: 'the firewood (etc.) burnt' (iḥtaraqa) Kaş. III 246 (küye:r, küyme:k) ... KB küyer erdim otka 'I should have burnt in the fire' 384" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's Xak. stem küy-, hyphenated stem as the row (öl- /øl/, kel- /kel/); ü = y
+    ln: ["kotumba", "kotumba"],  // en.wiktionary tumba (Lingala), via the kaikki.org Lingala extract "-tumba (infinitive kotumba) — to burn. Borrowed from Bangi tumba." https://en.wiktionary.org/wiki/tumba; IPA: Row cites verbs as the ko- infinitive with IPA the same as the spelling (koboma /koboma, kolía /kolía)
+    sco: ["burn", "bʌrn"],  // The Online Scots Dictionary (scots-online.org), English–Scots search 'burn' "burn [bʌrn, bɪrn] also bren [brɛn] ... v. To burn. pt. pp. burnt [bʌrnt, bɪrnt], brunt [brʌnt]" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (first form)
+    li: ["branje", "brɑɲɐ"],  // Dutch Wiktionary (via kaikki.org nlwiktionary Limburgs dump), entry branje "branje /brɑɲɐ/ — verb — branden (in vlammen opgaan); 't Hoes brandj. = Het huis staat in brand." https://kaikki.org/nlwiktionary/Limburgs/; IPA: Wiktionary IPA as given (variant brenje is marked obsolete)
+    mas: ["apej", "apeʄ"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry a-péj; Rosetta Project Maasai Swadesh list 'burn: a-péj' "a-péj v.prog. To roast, bake, burn, burn down, burn up. Épéj. He will burn it. Epéjo. It is burning." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/21.htm; IPA: Dictionary orthography, tones dropped as in the row; Maa j = implosive ʄ as the row maps it (ɛnkʉjɨta /ɛŋkʊʄɪta/)
+    fon: ["mɛ", "mɛ"],  // French Wiktionary (via kaikki.org frwiktionary Fon dump), entry mɛ (verbe) "mɛ — verb — Cuire, brûler. « Hwezivɔ mɛ mi : Je suis brûlé par le soleil »" https://kaikki.org/frwiktionary/Fon/; IPA: Regular Fon spelling (ɛ = /ɛ/), tones unmarked as in the row (nɔ /nɔ/)
+    ltg: ["degt", "dʲækʲtʲ"],  // Polish Wiktionary 'palić' translations (sense 3.1, to burn intr.) "palić: łatgalski: (3.1) [[degt]]" https://pl.wiktionary.org/wiki/palić; IPA: row's Latgalian rule (e=/æ/ after palatalised consonant; -kt as in rakt /rakʲtʲ/); Latvian cognate degt /dɛkt/
+    ote: ["tsätʼi", "tsãtʼi"],  // WOLD, Otomi (Mezquital) vocabulary, meaning 'to burn (1)' "to burn(1) | tsät'i | ts ɐ t̪ʼ i | no evidence for borrowing (to burn(2) zo̲)" https://wold.clld.org/language/35; IPA: WOLD segments; row writes ä as /ã/ (zänä /zãnã/, ähä /ãhã/)
+    cnh: ["kang", "kaŋ"],  // STEDT lexicon: Lai (Hakha) kǎaŋ-I, kaŋʔ-II 'blaze, burn' (VanBik KVB-PKC 260) "burn | Lai (Hakha) | kǎaŋ-I, kaŋʔ-II | blaze, burn | KVB-PKC 260" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source (stem I); row omits tone/length
+    lep: ["ᰌᰨᰱ / ᰑᰦᰰ", "dop / fan"],  // fr.wiktionary ᰌᰨᰱ and ᰑᰦᰰ (lepcha), citing Plaisier 2007 "ᰌᰨᰱ dop {{pron|doʔp̚|lep}} — Brûler. / ᰑᰦᰰ fán {{pron|fan|lep}} — Brûler." https://fr.wiktionary.org/wiki/ᰌᰨᰱ; IPA: Pronunciations stated in both entries [verifier: fr.wiktionary has ᰌᰨᰱ dop and ᰑᰦᰰ fán, both 'Brûler' and listed as synonyms (Plaisier 2007). The doʔp̚ is normalised to the row's plain final-stop style (ᰣᰦᰀᰪᰱ ]
+    fax: ["queimal / ardel", "keiˈmal / aɾˈdel"],  // DICCIONARIU A FALA (2021) "queimal v. [MV] quemar. comp: quimal. / ardel v. [LMV] arder." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography (qu=k, ei as in queixhu /ˈkeiʒu/), infinitive stress
+    yai: ["suč", "sutʃ"],  // Andreev & Peshchereva 1957, Ягнобские тексты с приложением ягнобско-русского словаря (archive.org '1957-'), entry suč-, plus its Russian–Yaghnobi index "suč-, soč- (Б, К suč-, suj-) : súčta, súčna : súčak жечь ... ; index: жечь suč-." https://archive.org/details/1957-; IPA: The row writes verbs as bare stems (xwar /xʷar/, žaw /ʒaw/); č = tʃ
+    huv: ["andaab", "andaːb"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "andaab vi A se quema, arde; index: quemarse: se quema vr 1. andaab" https://archive.org/details/huavesanmateodiccionario; IPA: Headword form as in the row; doubled vowel long as in raan /ɾaːn/
+    toj: ["tsika", "tsika"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "quemar. 1 - tsika. - Quemó cal. stsika ta’an." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Citation form as in the row; regular orthography
+    chf: ["puleʼ", "puleʔ"],  // Diccionario Chontal de Tabasco (SIL) "pule' vt quemar Mu' ca mote' ni ...; pule 2. vi quemarse" https://archive.org/details/chontaltabascodiccionario; IPA: vt -eʼ form as in the row's kʼuxeʼ /kʼuʃeʔ/; ' = ʔ
+    pkar: ["*ć̣w-", "tsʼw"],  // StarLing Kartvelian etymology database (kartet), Nostratic-linked entry "Proto-Kartvelian: *ć̣w- Russian meaning: жечь, жарить English meaning: to burn, roast Georgian: c̣u-, c̣v- Megrel: č̣(w)- Megrel meaning: жечь, гореть 'to burn' Svan: č̣- 'to roast'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=burn&method_meaning=substring; IPA: StarLing ć = Klimov c₁ (row: *ʒec₁xl- / dzetsxl), ejective dot written ʼ as in *q̇ur- / qʼur
+    p_toc: ["*tsäk-", "tsək"],  // English Wiktionary, Tocharian B tsäk- etymology (Adams, Dictionary of Tocharian B), via kaikki.org "tsäk- verb: to burn up, consume by fire; to apply heat to (in cooking) ... From Proto-Tocharian *tsäk-, from Proto-Indo-European *dʰégʷʰeti." https://en.wiktionary.org/wiki/ts%C3%A4k-; IPA: ä written ə and root hyphen dropped, as in the row's *näut- / nəut
+    en_em: ["burne", "bʊrn"],  // King James Bible 1611, original spelling, Luke 24:32 (Open Bible Data KJB-1611) "32 And they said one vnto another, Did not our heart burne within vs, while hee talked with vs by the way" https://freely-given.org/OBD/KJB-1611/byC/LUK_C24.htm; IPA: Row-regular: short u = ʊ (butter /ˈbʊtər/), r kept pre-merger (bird /bɪrd/), final -e silent (haire /heːr/)
+    pmng: ["*tüle-", "tyle"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *tüle- Meaning: to burn; Written Mongolian: tüle- (L 852); Khalkha: tüle-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=burn&method_meaning=substring; IPA: Reconstruction notation; ü = y as in row's die *ükü- /yky
   }
 };

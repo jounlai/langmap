@@ -911,6 +911,19 @@ WORDS.tear = {
     dsh: "plain",
     pqm: "plain",
     osa: "eye",
+    zh_sc: "eye",
+    zh_jh: "eye",
+    zh_zz: "eye",
+    ar_lb: "dima",
+    ibb: "water",
+    mtq: "eyewater",
+    her: "plain",
+    fax: "lacrima",
+    wym: "water",
+    cjs: "yas",
+    atj: "plain",
+    p_dra: "eyewater",
+    pmay: "eyewater",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1781,5 +1794,18 @@ WORDS.tear = {
     dsh: ["imirte", "imirte"],  // Daasanach Dictionary (Webonary) "imirte N tear chozi moja F SGL; Gnr imiro" https://www.webonary.org/daasanach/; IPA: row orthography = IPA
     pqm: ["sopiqon", "sopikʷon"],  // Peskotomuhkati-Wolastoqey Language Portal "sopiqon — tear; 'They say tears taste salty.'; sopiqonis tear drop" https://pmportal.org/search?query=tear; IPA: row rule q→kʷ
     osa: ["įįštábri", "ĩːʃtábri"],  // Osage Dictionary (Webonary 'osage') "𐒻͘𐓇𐓈𐒰𐒴𐒻 / 𐒻̄͘𐓇𐓈𐒰́𐒴𐒻 noun tear, teardrop" https://www.webonary.org/osage/; IPA: script transliteration (̄ long, 𐒴 = br as in row lébrą); begins with row eye įįštá
+    zh_sc: ["眼泪", "iɛn˥˧ nuei˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/眼淚 (Chengdu) + MCPDict 成都.tsv "["Chengdu"] = { "眼淚", "眼淚花兒", "眼淚水", ... }; MCPDict 成都: n ... [5]累淚類內; iɛⁿ [3]眼演掩" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/眼淚; IPA: MCPDict Chengdu readings (淚 n- 去聲 213, 眼 上聲 53), same values as the row's 眼睛 iɛn˥˧ and the zh_cd cell 眼泪 iɛn˥˧ nuei˨˩˧
+    zh_jh: ["眼泪", "ian˨˩˨ luəi˦˦"],  // en.wiktionary Module:dialect synonyms/zh/眼淚 (Nanjing) + MCPDict 南京總合.tsv "["Nanjing"] = { "眼淚<qq:†>", "眼水<qq:‡>" } († - from crying); MCPDict 南京 uəi: l②雷擂③累④內累類淚; iẽ ③眼" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/眼淚; IPA: Nanjing (row's point) tones 上 212, 去 44; 眼 written ian as in the row's 眼睛 ian˨˩˨
+    zh_zz: ["眼泪", "ian˥˧ luei˧˩˨"],  // en.wiktionary Module:dialect synonyms/zh/眼淚 (Zhengzhou) + MCPDict 郑州方言志-同音字汇.tsv "["Zhengzhou"] = { "眼淚" }; MCPDict 郑州: ian 3 掩魘眼演兗; l uei 5 累類淚" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/眼淚; IPA: Zhengzhou tone 3 = ˥˧, tone 5 = ˧˩˨, as the row's 眼 ian˥˧ and 肚 tu˧˩˨
+    ar_lb: ["دمعة", "damʕa"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), 1901, vocabulary "tear, n. dam'a p. dmu'a; shed tears, v. n. bdamm'i" https://archive.org/details/cu31924026888903; IPA: Crow's dam'a, where ' = ʕ. The ending stays -a after ʕ (as in the row's neighbour ar_sy damʕa).
+    ibb: ["mmọọñ ayit", "m̩mɔːŋ ajit"],  // Kaufman 1972, page image checked (p. 75) "ḿmɔ́ɔ́ŋ áyìt tears lit water of crying" https://archive.org/details/ERIC_ED067960; IPA: The first word is the row's own water cell mmọọñ /m̩mɔːŋ/. y = j. Tones dropped.
+    mtq: ["đác măt", "ɗaːk mat"],  // Vietnamese Wiktionary, Mường entry 'đác măt' (via kaikki.org viwiktionary dump) "đác măt (danh từ) — Nước mắt. Từ đác ('nước') + măt ('mắt')." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: Compound of two row words, written as the row writes them: water đác /ɗaːk/ + eye măt /mat/ (row has no tones)
+    her: ["ehoze", "ehoze"],  // Kolbe, An English-Herero Dictionary (1883), archive.org 11646920bsb "Tear, n. E-hoze : he cries, sheds (prop. brings, produces) tears, ua eta omahoze." https://archive.org/details/11646920bsb; IPA: row orthography rule: letters as written (as etambo /etambo/)
+    fax: ["lágrima", "ˈlaɡɾima"],  // Valeš, Diccionariu de A Fala (2022), archive.org "lágrima f. [LMV] lágrima. | lágrima f. lágrima [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: The acute marks stress; g = ɡ and r = ɾ, as in the row's grama ˈɡɾama
+    wym: ["wosertropa", "ˈvɔsɐtrɔpa"],  // pl.wiktionary 'wosertropa' (język wilamowski), ref. Gara 2003 p.176; variant wossertroppa (Latosiński 1909) "wosertropa — (1.1) kropla wody; (1.2) łza" https://pl.wiktionary.org/wiki/wosertropa; IPA: Compound of row word woser /ˈvɔsɐ/ + tropa read by row rules (o = ɔ as koc /kɔts/)
+    cjs: ["чаш", "tʃaʃ"],  // fr.wiktionary 'чаш' (shor); fr 'larme' translations (cjs: чаш) "чаш (cjs) — nom — Larme. (ru.wiktionary lists a homonym чаш 'молодой', the usual Turkic jaš tear/young pair)" https://fr.wiktionary.org/wiki/%D1%87%D0%B0%D1%88; IPA: Row rule ч = tʃ (чарғанат /tʃarɣanat/), ш = ʃ
+    atj: ["matowinapo", "matowinapo"],  // fr.wiktionary 'matowinapo' (atikamekw); fr 'larme' translations (atj: matowinapo) "matowinapo — nom — Larme." https://fr.wiktionary.org/wiki/matowinapo; IPA: Regular Atikamekw orthography as the row uses it (no c/r/tc letters; cf. nipicwapo, minicapo -apo 'liquid')
+    p_dra: ["*kaṇ-nīr", "kaɳniːr"],  // English Wiktionary (via kaikki.org), Tamil கண்ணீர் etymology tree "Etymology tree: Proto-Dravidian *kaṇ-nīr → Old Tamil 𑀓𑀡𑁆𑀡𑀻𑀭𑁆 (kaṇṇīr) → Tamil கண்ணீர். Cognate with Kannada ಕಣ್ಣೀರು (kaṇṇīru), Malayalam കണ്ണീര്, Telugu కన్నీరు (kannīru), Tulu ಕಣ್ನೀರ್" https://kaikki.org/dictionary/All%20languages%20combined/meaning/க/கண/கண்ணீர்.html; IPA: Row's own *kaṇ /kaɳ (eye) and *nīr /niːr (water); hyphen dropped in IPA
+    pmay: ["*r-Haʔ-aal Haty", "rhaʔaːl hatʲ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 330 ""WATER of FACE" = tear(s); pM *r-Ha7-aal Haty — ITZ ja7il uyich lágrimas; CHJ yal sat lágrimas; QAN yal satej lágrimas; TEK ta7l nwutz lágrimas" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Row's *Haty /hatʲ (eye) and *haʔ (water); 7 = ʔ, aa = aː; morpheme hyphens dropped in IPA
   },
 };

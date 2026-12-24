@@ -642,6 +642,31 @@ WORDS.worm = {
     qwc: "plain",
     arc: "plain",
     pkar: "plain",
+    azb: "kurt",
+    xh: "plain",
+    sc: "plain",
+    fon: "plain",
+    cy: "plain",
+    os: "plain",
+    pap: "plain",
+    kaa: "kurt",
+    hak_hl: "plain",
+    ab: "plain",
+    bxr: "plain",
+    co: "wrmis",
+    njo: "plain",
+    koi: "plain",
+    fax: "plain",
+    huv: "plain",
+    chf: "plain",
+    p_tun: "plain",
+    akk: "plain",
+    pmng: "plain",
+    psem: "plain",
+    juc: "plain",
+    xqa: "kurt",
+    myz: "plain",
+    nmn: "plain",
   },
   family2: {
     uk: "plain",
@@ -1255,5 +1280,30 @@ WORDS.worm = {
     qwc: ["kuru", "kuɾu"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz: 'Curu. Todo gusano, y la polilla de cuerpos' "Curu. Todo gusano, y la polilla de ... (González Holguín 1608); Gusano. curu. (Vocabulario 1586)" https://archive.org/details/vocabulariodelal01gonz; IPA: Colonial c = k; written in the row's normalised spelling, r = ɾ as in ruru /ɾuɾu/ [verifier: Confirmed in the González Holguín 1608 archive.org text: 'Curu. Todo gusano, y la polilla de cuerpos' (part 1) and 'gusano ... Curu' (part 2). The 1586 anonymou]
     arc: ["תוֹלַעתָא", "towlaʕtaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma twlʕh N "twlˁh, twlˁtˀ (tawləˁā, tawlaˁtā) n.f. worm — Common Aramaic; TgJ Jonah 4:7 וְזָמֵין יוי תוֹלַעתָא בְמִיסַק צַפרָא 'at dawn the Lord prepared the worm'" https://cal.huc.edu/oneentry.php?lemma=twl%28h%20N&cits=all; IPA: Vocalisation of the cited Targum text (CAL transcription towlaˁtāˀ); emphatic state like the row's מַיָּא /majjaː
     pkar: ["*ma-tl-", "matl"],  // G. A. Klimov, Etymological Dictionary of the Kartvelian Languages (1998), archive.org KlimovEtymological "CK *ma-tl- 'worm': Georg. matl- 'worm'; Megr. muntur-; Laz munt(r)-; Svan mat. Well attested in Old Georgian (matli mati ar daesruleba 'their worm dieth not' Mk. 9.48)" https://archive.org/details/KlimovEtymological; IPA: Klimov notation without hyphens, as the row does (*č̣am- /tʃʼam/)
+    azb: ["قورد", "ɡuɾt"],  // en.wiktionary qurd (Azerbaijani), az-variant Arabic script قورد//قورت "{{az-variant|гурд|قورد//قورت}} qurd — wolf; worm" https://en.wiktionary.org/wiki/qurd; IPA: Wiktionary Azerbaijani IPA [ɡuɾt], the same as the az row; the row writes ق as ɡ (قارا ɡɑˈɾɑ)
+    xh: ["intshulube", "intʃʼuluːbe"],  // en.wiktionary intshulube (Xhosa) https://en.wiktionary.org/wiki/intshulube "intshulube class 9 (plural iintshulube class 10) — worm" https://en.wiktionary.org/wiki/intshulube; IPA: Regular Xhosa spelling: tsh = tʃʰ (the row's tsha tʃʰa), penultimate length as the row does (umlambo umlaːmbo) [verifier: Wiktionary intshulube is a Xhosa class 9/10 noun meaning 'worm'; the word is confirmed. The IPA was wrong. Wikipedia's Xhosa orthography says ⟨tsh⟩ is the eject]
+    sc: ["belme", "ˈbelme"],  // Russian Wiktionary (kaikki ruwiktionary, Sardinian) 'belme' "belme | noun | зоол. червь, червяк" https://kaikki.org/ruwiktionary/; IPA: regular Sardinian orthography, penultimate stress as in row (ˈfoɡu, ˈkelu)
+    fon: ["dohɔn", "dohɔ̃"],  // French Wiktionary (kaikki frwiktionary, Fon) 'dohɔn' "dohɔn | noun | Ver de terre." https://kaikki.org/frwiktionary/Fon/index.html; IPA: row orthography rule: vowel + n = nasal vowel (jɔhɔn /dʒɔhɔ̃, atɔn /atɔ̃)
+    cy: ["mwydyn / pryf genwair", "ˈmʊɨ̯dɨn / prɨːv ˈɡɛnwai̯r"],  // English Wiktionary, 'mwydyn' and 'pryf genwair' (Welsh; cites GPC) "mwydyn: (South Wales) worm, earthworm; syn. abwydyn, pryf genwair. pryf genwair: (North Wales) worm, earthworm" https://en.wiktionary.org/wiki/pryf_genwair; IPA: Wiktionary IPA: mwydyn /ˈmʊɨ̯dɨ̞n/ (cy-N); pryf genwair /ˌprɨːv ˈɡɛnwai̯r/ (cy-N, standard)
+    os: ["зулкъ", "zulkʼ"],  // Russian Wiktionary, 'червь', translation table (осетинский) "|os=[[зулкъ]]; [[калм]]" https://ru.wiktionary.org/wiki/червь; IPA: Regular Ossetian orthography: къ = ejective /kʼ/ (as in the row's сакъадах /sakʼadax/). калм is the row's 'snake', so only зулкъ is used.
+    pap: ["bichi", "ˈbitʃi"],  // English Wiktionary, 'bichi' (Papiamentu); Russian Wiktionary 'червь' translation table "bichi: # worm ; ru.wiktionary червь: |pap=[[bichi]]" https://en.wiktionary.org/wiki/bichi; IPA: Regular Papiamentu orthography: ch = /tʃ/ (as in the row's lechi /ˈletʃi/), penultimate stress
+    kaa: ["qurt", "qurt"],  // Russian Wiktionary, 'червь', translation table (каракалпакский) "|kaa=[[qurt]]" https://ru.wiktionary.org/wiki/червь; IPA: Regular Karakalpak Latin orthography: q = /q/, letter for letter
+    hak_hl: ["蟲䘆", "tʃʰuŋ˥˥ hien˨˦"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw), entries 䘆公 and 䘆 "䘆公: 僅四縣用，海陸為「蟲䘆」。動物名。即蚯蚓 ; 䘆: 海⃞hien²⁴" https://www.moedict.tw/h/䘆公.json; IPA: 䘆 Hailu hien²⁴ is stated in the dictionary → hien˨˦. 蟲 is a regular Hailu yang-ping syllable ch-ung, tone 55 → tʃʰuŋ˥˥ (row: 長 tʃʰoŋ˥˥). This syllable was not stated separately: the drafter worked it out, so check it.
+    ab: ["ахәа", "aχʷa"],  // Russian Wiktionary (kaikki ruwiktionary Абхазский) "ахәа noun :: зоол. червь, червяк"; IPA: row orthography rule: х=χ (ахы aχə), ә after a consonant = labialisation (ахаҳә aχaħʷ)
+    bxr: ["үтэн", "yteŋ"],  // Russian Wiktionary (kaikki ruwiktionary Бурятский) "үтэн noun :: зоол. червь, червяк"; IPA: row orthography rule: ү=y, э=e, final н=ŋ (үүлэн yːleŋ)
+    co: ["vermu", "ˈvɛrmu"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) "vermu varmu varme | ver | n.m. | vè.rmu | ZOOLUGIA. Animale invertebratu, tippu lumbrice." https://infcor.adecec.net/; IPA: INFCOR pronunciation field vè.rmu (stress, open è); row writes Latin short e as ɛ (petra ˈpɛtra)
+    njo: ["mesen", "məsən"],  // STEDT (Marrison 1967; Bruhn 2014), Ao (Chungli) "mesen | worm | Ao (Chungli) | Marrison 67 Naga; mə³sən¹ | insect (small, crawling insects) | Bruhn 14 PCN"; IPA: Bruhn 2014 transcription without tone numbers
+    koi: ["нидзув", "ˈnidʑuv"],  // ru.wiktionary нидзув (коми-пермяцкий); also the 'червь' translations (|koi=вегыль; нидзув) "нидзув — (зоол.) червь, червяк" https://ru.wiktionary.org/wiki/нидзув; IPA: Regular Komi-Permyak orthography (дз=dʑ), initial stress as in the row's юны /ˈjunɨ
+    fax: ["gusanu", "ɡuˈsanu"],  // DICCIONARIU A FALA (2021) "gusanu m. [LMV] gusano." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography; intervocalic s = s as in the row's casa /ˈkasa/
+    huv: ["ndiük", "ndiɨk"],  // Diccionario huave de San Mateo del Mar (SIL 1981), ndiüc sense 2 "ndiüc s 1. la culebra, la serpiente ... 2. la lombriz (gusano); index: lombriz f 1. ndiüc" https://archive.org/details/huavesanmateodiccionario; IPA: Same word as the row's snake ndiük /ndiɨk/ (row spelling); one word covers snake and worm
+    chf: ["nokʼ", "nokʼ"],  // Diccionario Chontal de Tabasco (SIL) "2 noc' s gusano C'ux ca c'ab, uc'a u c'uxon untu noj noc' sami. Me duele la mano, porque me picó un gusano hoy." https://archive.org/details/chontaltabascodiccionario; IPA: Dictionary c' written kʼ as in the row's modern spelling (kʼakʼ, säktokʼ)
+    p_tun: ["*kulī-n", "kuliːn"],  // EDAL Tungus-Manchu etymology (starlingdb.org /data/alt/tunget) "Proto-Tungus-Manchu: *kulī-n Meaning: 1 worm 2 snake ... Evenki: kulikān 1, kulīn 2; Negidal: kolixān 1; Ulcha: qụla(n) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=worm&method_meaning=substring; IPA: Row drops hyphens and writes ī as iː (*ʒegdegi- → dʒeɡdeɡi, *ńūrikte → ɲuːrikte)
+    akk: ["𒅗𒈲", "tuːltu"],  // Wiktionary Akkadian entry 𒅗𒈲 (via kaikki.org Akkadian dump) "𒅗𒈲 character | Sumerogram of tūltum ("worm, maggot") | (KA.MUŠ)"; IPA: ū → uː, mimation dropped, as in the row (umːu, iʃaːtu)
+    pmng: ["*koro-kai", "korokai"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *koro-kai ... Meaning: worm, insect ... Written Mongolian: qoroqai ... Khalkha: xorxoj" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=worm; IPA: reconstruction notation (morpheme hyphen removed in IPA)
+    psem: ["*tawliʕat-", "tawliʕat"],  // StarLing Semitic etymology database (Militarev/Kogan, semet) "Proto-Semitic: *tawliʕat- Meaning: worm Akkadian: tūltu 'Wurm' ... Hebrew: tōlāʕ 'a worm'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=worm; IPA: reconstruction notation, as row (*ʔakal- /ʔakal)
+    juc: ["wumiaha", "wumiaxa"],  // StarLing tunget *xuŋVl- '1 worm 2 grub', Jurchen wu-mia-xa (166) "Proto-Tungus-Manchu: *xuŋVl- Meaning: 1 worm 2 grub ... Jurchen: wu-mia-xa (166) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=worm; IPA: Jurchen transliteration (Kiyose syllable hyphens removed) [verifier: Word confirmed. The row writes x as h in the surface (uhe /uxə, ilha /ilxa, hacu /xatʃu), so the surface becomes wumiaha.]
+    xqa: ["qurt", "qurt"],  // StarLing Turkic etymology database (turcet), Karakhanid from Mahmud al-Kashgari (MK) and Kutadgu Bilig (KB) "Proto-Turkic: *Kūrt Meaning: worm ... Old Turkic: qurt (OUygh.) Karakhanid: qurt (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=worm; IPA: Karakhanid transliteration, regular row rule
+    myz: ["ࡕࡅࡋࡉࡕࡀ", "tulita"],  // StarLing Semitic etymology database (semet), PS *tawliʕat-, citing Drower-Macuch Mandaic Dictionary p. 483 "Proto-Semitic: *tawliʕat- Meaning: worm ... Mandaic Aramaic: tulita 'worm' [DM 483]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=worm; IPA: Mandaic plene spelling t-u-l-i-t-a; row reads letters directly (ࡌࡉࡀ /mia)
+    nmn: ["gǃqṵ̄ã", "ɡǃqṵã"],  // StarLing xooet *ɡ!qṵ̄ã 'worm', Traill 87 "Proto-Taa: *ɡ!qṵ̄ã Meaning: worm !Xoong: ɡ!qṵ̄ã 2 I, pl. -te/-nî 2 II References: Traill 87" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=worm; IPA: creaky voice kept as in row (ǃnà̰a̰ /ǃna̰a̰), tone dropped [verifier: Word confirmed: !Xoong ɡ!qṵ̄ã. The surface uses ASCII g to match the row (gǂqhèẽ). IPA keeps creaky voice and drops tone, as in the row.]
   }
 };

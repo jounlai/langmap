@@ -566,6 +566,22 @@ WORDS.bark = {
     vo: "plain",
     fra_jer: "scortea",
     kho: "plain",
+    yo: "plain",
+    sn: "plain",
+    ht: "scortea",
+    nds: "rindo",
+    li: "plain",
+    eu: "plain",
+    wa: "scortea",
+    bdq: "plain",
+    an: "plain",
+    ast: "cortex",
+    fkv: "plain",
+    ptai: "plain",
+    otk: "plain",
+    p_tun: "plain",
+    pban: "plain",
+    pmng: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1091,5 +1107,21 @@ WORDS.bark = {
     vo: ["bimaskin", "bimaˈskin"],  // Wood, Dictionary of Volapük (1889), English-Volapük part, archive.org dictionaryofvola00woodiala "Bark : bimaskin." https://archive.org/details/dictionaryofvola00woodiala; IPA: bim 'tree' (genitive bima) + skin 'skin', both row words; Volapük final stress as row bat flitamug /flitaˈmuɡ/
     fra_jer: ["êcorche", "ɛːkɔrʃ"],  // English Wiktionary Norman êcorche, labelled Jersey (botany) "êcorche f — (Jersey, botany) bark. From Old French escorce. Synonym p'liche dé bouais." https://en.wiktionary.org/wiki/êcorche; IPA: Row orthography: ê = ɛː as row êfant /ɛːfɑ̃/, ch = ʃ, final -e silent
     kho: ["𑀤𑀮", "dala"],  // IE-CoR (lexibank/iecor CLDF), Khotanese, meaning 'bark' "bark | Khotanese | dala | phonemic dala | stem dalaa-" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic /dala/; Brahmi transliterated letter-for-letter (d + l, inherent a) as the row's cells (𑀧𑀺𑀢 /pita/)
+    yo: ["èèpo", "èèkpo"],  // en.wiktionary 'bark' translation table (tree bark sense); Freelang Yoruba-English "bark (of tree): Yoruba: {{t|yo|èèpo}} | Freelang: bark èpo igi" https://en.wiktionary.org/wiki/bark; IPA: Row rule p = kp written with the orthographic tones (èépá /èékpá/)
+    sn: ["gwati", "ɡwati"],  // VaShona Shona-English dictionary gwati; en.wiktionary Appendix:Bantu Swadesh lists (Shona); Living Dictionaries (Chikunda) gives Shona gwati "gwati /ɡ̤wati/ noun, class(5) ... English translation bark | Bantu Swadesh 'bark (tree)': Shona gwati" https://vashona.com/en/dictionary/sn/gwati; IPA: Dictionary IPA /ɡ̤wati/ with breathiness dropped, as the row writes plain g (denga deŋɡa)
+    ht: ["ekòs", "ekɔs"],  // Freelang Haitian Creole-English online dictionary "Searching for: bark (3 results) bark ekòs; bark jape; bark, skin, husk, rind, peeling, leather, hide po" https://www.freelang.net/online/haitian_creole.php; IPA: Phonemic Haitian Creole orthography ò = ɔ, as the row (mòde mɔde)
+    nds: ["Rinn", "rɪn"],  // German Wiktionary, Rinde, translation table sense 1 (Botanik: äußere Schicht von Holzpflanzen) "*{{nds}}: {{Ü|nds|Rinn}} {{f}}" https://de.wiktionary.org/wiki/Rinde; IPA: regular Low German orthography (short i before double n = ɪ)
+    li: ["sjaal", "ʃaːl"],  // Limburgish Wiktionary, entry sjaal (AGL + Mofers) "'''sjaal''' v (Nederlands: peul, ... schil, bast (van boom)) ... [image caption] de sjaal [1] van 'ne boum ... Mofers: '''sjaal''' v /ʃà:l/ {{Synoniem|bas}} (van 'ne boum)" https://li.wiktionary.org/wiki/sjaal; IPA: Source IPA with the tone mark dropped
+    eu: ["azal", "as̻al"],  // Elhuyar hiztegia en>eu 'bark' "bark 2 n. [trees] azal" https://hiztegiak.elhuyar.eus/en_eu/bark; IPA: Basque z = laminal s̻, as in the row's zulatu /s̻ulatu
+    wa: ["schoice", "ʃwas"],  // en.wiktionary 'schoice' (Walloon); fr.wiktionary 'écorce' translations "schoice /skwas/, /ʃwas/, /hwɛs/ — bark (of a tree); fr: {{trad+|wa|schoice|f}}" https://en.wiktionary.org/wiki/schoice; IPA: Dictionary IPA, using the /ʃ/ variant, which matches the row's xh→ʃ (oxhea /ɔʃja)
+    bdq: ["hmok", "hmɔːk"],  // Banker, Banker & Siu Mo 1979, Bahnar Dictionary (SIL), via SEAlang Mon-Khmer Languages Database "bark of tree, banana stalk | hmɔɔk | Bahnar [Golar] / [Pleiku] | Ban1979:C:251" http://sealang.net/monkhmer/database/; IPA: Banker's IPA hmɔɔk, with the doubled vowel written as ː in the row's style (đak /ɗaːk/). The surface is by Bahnar spelling rule: o = ɔ, and long vowels carry no breve. It is written by rule because the database gives only IPA.
+    an: ["crosta", "ˈkɾosta"],  // Aragonario, Gobierno de Aragón dictionary, entry corteza "corteza s. f.: crosta, crosteza ... (de los árboles) crosta, pela, crosteza, zaba" https://aragonario.aragon.es/search/?q=corteza&l=es-ar; IPA: Regular Aragonese spelling, penultimate stress; row style (augua /ˈawɡwa/)
+    ast: ["corteya", "koɾˈteʝa"],  // Diccionariu de la Llingua Asturiana (DALLA), Academia de la Llingua Asturiana, s.v. corteya "corteya, la: sust. Cubierta [del tueru, de les cañes d’un árbol]." https://www.diccionariu.alladixital.org/; IPA: Row orthography: y = ʝ (esperteyu espeɾˈteʝu), r before consonant = ɾ, paroxytone
+    fkv: ["parkki", "ˈpɑrkːi"],  // Giellatekno Kven–Norwegian dictionary source (giellalt/dict-fkv-nob, src/N_fkvnob.xml) "<l pos="N">parkki</l> <stem>parki</stem> ... <mg><t pos="N">bark</t></mg> <mg><t pos="N">park</t></mg>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Row Finnic orthography: a = ɑ, kk = kː (tulla ˈtulːɑ), initial stress
+    ptai: ["*plɯək", "plɯək"],  // Pittayaporn, Pittayawat (2009), The Phonology of Proto-Tai, Cornell PhD dissertation, Appendix B no. 160 (archived PDF via web.archive.org of ecommons.cornell.edu/bitstream/handle/1813/13855) "160 peel, bark *plɯəkD plɯəkDL1 [Siamese] ... ; index: "peel, bark *plɯəkD 160"" https://web.archive.org/web/2023id_/https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Reconstruction notation; tone letter D dropped as in the row's other Pittayaporn cells (*daw, *nam)
+    otk: ["𐰴𐰽", "qas"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. ka:s (archive.org full text) "ka:s 'the bark of a tree', less specific than to:z 'birch bark' ... Uyğ. viii ff. Civ. kas 'bark' H II 16, 17: Xak. xi ka:z 'the bark (qishr) of any tree'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling back q + back s, medial a unwritten as in the row (qan 𐰴𐰣); back k→q as in the row
+    p_tun: ["*subgu", "subɡu"],  // en.wiktionary Reconstruction:Proto-Tungusic/subgu, citing Cincius 1977 Сравнительный словарь тунгусо-маньчжурских языков vol. 2 pp. 115-116 "Noun *subgu fishnet layer like fishnet, scales skin, bark ... Evenki: субгу (subgu), Nanai: согбо (sogbo), Manchu: ᠰᡠᡴᡡ (sukū)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/subgu; IPA: Reconstruction notation; g→ɡ as in the row (*toga /toɡa)
+    pban: ["*-gʊda", "-ɡʊda"],  // Bantu Lexical Reconstructions 3 (RMCA Tervuren online), MAIN 4600 "MAIN 4600 (N 5) English: bark; French: écorce; Total Distribution Regions: 4: NW SW Ce NE; Zones: 6: C F H K L" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR3 form gʊda as printed (no tone given for this entry, so no tone mark); stem written with leading hyphen as in the row (*-jíjɪ̀)
+    pmng: ["*kolta-su", "koltasu"],  // StarLing / EDAL Mongolic etymology database (monget), citing KW 182, 183 "Proto-Mongolian: *kolta-su, *koli- Meaning: 1 tree bark 2 scales ... Written Mongolian: qoltusu(n), qoltasu(n) 1 (L 960) ... Khalkha: xoltos 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=bark&method_meaning=substring; IPA: Reconstruction notation as printed, hyphen dropped in IPA as the row does (*hüne-sü / hynesy)
   }
 };

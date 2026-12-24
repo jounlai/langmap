@@ -828,6 +828,8 @@ WORDS.n99 = {
     sa_edu: "unit",
     ja_chu: "mult",
     ja_edo: "mult",
+    kea: "dec",
+    ja_oki: "mult",
   },
   routes: {
     dec: {
@@ -1669,5 +1671,7 @@ WORDS.n99 = {
     sa_edu: ["नवनवतिः", "nɐʋɐnɐʋɐtih"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 531 "nava—navati f. 99 (in RV. for any large number)" https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=navanavati&input=slp1&output=iast; IPA: Row style for numerals in -ti: nominative visarga = h (विंशतिः ʋĩɕɐtih), a = ɐ, v = ʋ
     ja_chu: ["九十九", "kuʑuːku"],  // 精選版 日本国語大辞典 (kotobank) くじゅう‐く【九十九】 "くじゅう‐くクジフ‥【九十九】〘名詞〙百より一つ少ない数。…[初出の実例]「九十九の王をも又汝に免してむ」(観智院本三宝絵（984）上)" https://kotobank.jp/word/九十九; IPA: Sino-Japanese くじふく read with the row's convention for 十 (二十 /niʑuː): ku + ʑuː + ku
     ja_edo: ["九十九", "kɯʑɯːkɯ"],  // 精選版 日本国語大辞典 (kotobank) くじゅう‐く【九十九】 "くじゅう‐くクジフ‥【九十九】〘名詞〙百より一つ少ない数。" https://kotobank.jp/word/九十九; IPA: As the row's 二十 /niʑɯː and 百 /hʲakɯ (ɯ for u)
+    kea: ["noventi-nóvi", "noˈvẽti ˈnɔvi"],  // French Wiktionary (Kaikki frwiktionary Créole du Cap-Vert dump), entry noventi-nóvi "noventi-nóvi adj: "Quatre-vingt-dix-neuf, nonante-neuf."" https://kaikki.org/frwiktionary/Cr%C3%A9ole%20du%20Cap-Vert/index.html; IPA: Row orthography rules: en before a consonant is nasal (simenti /siˈmẽti/), ó=ɔ (ósu /ˈɔsu/); compound written as two stressed words, like tremor di téra
+    ja_oki: ["九十九", "kudʑuːku"],  // French Wiktionary (Okinawaïen) entry くじゅーく / 九十九, plus fr.wiktionary 'quatre-vingt-dix-neuf' translation table "くじゅーく (num) — Quatre-vingt-dix-neuf. ; translation table: {{trad|ryu|九十九}}, {{trad|ryu|くじゅーく|tr=kujuuku}}" https://fr.wiktionary.org/wiki/くじゅーく; IPA: Regular reading of the kana くじゅーく in the row's style (二十 /nidʑuː/, 百 /çaːku/); written in kanji to match the row's 二十 and 百
   }
 };

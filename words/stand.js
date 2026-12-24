@@ -671,6 +671,19 @@ WORDS.stand = {
     dbl: "plain",
     osc: "steh",
     pal: "steh",
+    zgh: "plain",
+    dje: "plain",
+    shy: "plain",
+    hif: "plain",
+    co: "steh",
+    hsb: "steh",
+    akk: "plain",
+    pmng: "plain",
+    pmay: "plain",
+    p_viet: "plain",
+    p_kor: "plain",
+    uga: "plain",
+    fro: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1299,5 +1312,18 @@ WORDS.stand = {
     dbl: ["janay", "ˈɟanaj"],  // Rosetta Project, Dyirbal Swadesh List (rosettaproject_dbl_swadesh-1) "stand: ɟanay (bracketed alternant [dindal])" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: list gives IPA ɟanay; written j for ɟ as in the row (janggay → ˈɟaŋɡaj); verb root like the row's eat/drink
     osc: ["staít", "stait"],  // IE-CoR (lexibank/iecor CLDF), Oscan, meaning 'stand' "stand | Oscan | staít | Native script: staít (3.sg.pres., TA B 22), stahínt (3.pl.pres., Cp 25)" https://github.com/lexibank/iecor; IPA: Row orthography rule: í in a diphthong read as i (deíkum /deikum/, maatreís /maːtreis/); attested 3sg present form, the row also uses attested inflected forms (maatreís, numneís)
     pal: ["𐭠𐭩𐭮𐭲𐭠𐭲𐭭", "eːstaːdan"],  // IE-CoR (lexibank/iecor CLDF), Middle Persian 'stand'; English Wiktionary ایستادن etymology citing MacKenzie, A Concise Pahlavi Dictionary p. 31 "IE-CoR: "īstēd | ʿystyd | AF ʿst-, past ʿystʾd-; ZP ʾyst-, past ʾystʾt- (note: Durkin-Meisterernst 2004: 99 transcribes ēstēd/estēd)"; Wiktionary: "Inherited from Middle Persian ē̆stādan (YKOYMWNtn') [MacKenzie p. 31]"" https://en.wiktionary.org/wiki/%D8%A7%DB%8C%D8%B3%D8%AA%D8%A7%D8%AF%D9%86; IPA: MacKenzie infinitive ē̆stādan read with ē and ā as the row does (daːdan, aːmadan); spelling is the ZP phonetic past stem ʾystʾt- + infinitive -n (row writes infinitives phonetically, e.g. 𐭣𐭠𐭲𐭭 dʾtn /daːdan/)
+    zgh: ["ⴱⴷⴷ", "bədː"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "5759. [bdd] v. — se mettre debout, se lever, se relever | s'arrêter" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription bdd; doubled letter as length and schwa as the row writes them (ⴳⵏ ɡən, ⵛⵛ ʃː); verb stem form as the row's eat ⵛⵛ
+    dje: ["kay", "kaj"],  // French Wiktionary (Zarma), via kaikki.org frwiktionary dump "kay (verbe) : S'arrêter. | Se tenir debout." https://fr.wiktionary.org/wiki/kay; IPA: Zarma orthography, y = /j/; plain letters as in the row (haŋ, bu)
+    shy: ["ibed", "ibəd"],  // French Wiktionary (kaikki frwiktionary, Chaoui) 'ibed' "ibed | verb | Se mettre debout." https://kaikki.org/frwiktionary/Chaoui/index.html; IPA: row orthography rule: e = ə (isem /isəm); imperative stem like eat = ečč
+    hif: ["kharraa ho", "kʰəɽaː ɦo"],  // Fiji Hindi–English Dictionary (archive.org) "kharra n. standing [from Hindi]; kharraa ho v. stand up" https://archive.org/details/fiji-hindi-english-dictionary; IPA: row orthography: kh=/kʰ/, rr=/ɽ/ (ghorra /ɡʱoɽaː/), h=/ɦ/; imperative ho like the row's khao/suno
+    co: ["stà arrittu", "sta arˈrittu"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) "arrittu | debout | arri.ttu | avv. Verticalmente, in pedi: stà, tenesi arrittu." https://infcor.adecec.net/; IPA: INFCOR pronunciation fields stà. and arri.ttu; regular Corsican orthography
+    hsb: ["stać", "statʃ"],  // Polish Wiktionary, stać, translations (1.1 'stand on one's feet') "* górnołużycki: (1.1) [[stać]]" https://pl.wiktionary.org/wiki/sta%C4%87; IPA: Regular Upper Sorbian spelling, ć = /tʃ/ as in the row's mać /matʃ/; monosyllable unmarked
+    akk: ["𒄿𒍪𒊻𒍪𒌝", "izuzzum"],  // English Wiktionary izuzzum (Akkadian), citing CAD s.v. uzuzzu and CDA s.v. izuzzum "izuzzum verb: to stand up, be erect, upright; to stop moving, stand still … phon=𒄿𒍪𒊻𒍪𒌝 i-zu-uz-zu-um; sum=𒁺 GUB" https://en.wiktionary.org/wiki/izuzzum; IPA: Normalised form read regularly; double zz geminate
+    pmng: ["*baji-", "baji"],  // Starostin, Tower of Babel: Mongolian etymology (monget) "Proto-Mongolian: *baji- Meaning: to stand, stay, be located ... Written Mongolian: baji- ... Middle Mongolian: bai'ji- (SH) ... Khalkha: baj-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=stand&method_meaning=substring; IPA: reconstruction notation; verb with hyphen like the row's *ide- /ide
+    pmay: ["*waʔ", "waʔ"],  // Kaufman 2003, Preliminary Mayan Etymological Dictionary (FAMSI), section STANDING "pM *wa7 ... pCh *wa7 P // standing upright [K&N 608]; CHR wa7 parado; MAM wa7 v parar" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman 7→ʔ as in the row. Note: positional root; homophonous with the row's eat *waʔ
+    p_viet: ["*tɨŋʔ", "tɨŋʔ"],  // Starostin, Tower of Babel: Viet-Muong etymology (vimet) "Proto-Viet-Muong: *tɨŋʔ Meaning: stand ... Vietnamese: đứng Thomon: tɨŋ.343ʔ Tum: tǝŋ.21" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/vimet&text_meaning=stand&method_meaning=substring; IPA: reconstruction notation as printed (row style *meːʔ /meːʔ)
+    p_kor: ["*syə-", "sjə"],  // Starostin, Tower of Babel: Korean etymology (koret), *sjǝ́- 'stand' (Nam 303, KED 1023) "Proto-Korean: *sjǝ́- Meaning: stand ... Modern Korean: sɨ-, sǝ- Middle Korean: sjǝ́- Comments: Nam 303, KED 1023" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=stand&method_meaning=substring; IPA: reconstruction notation; IPA without pitch marks as in the row (water *mɨr = Starostin *mɨ́r) [verifier: The word is confirmed. The surface is rewritten in the row's notation: pitch marks dropped (as in road *kirh from Starostin *kírh), sj→sy and ǝ→ə (as in island ]
+    uga: ["𐎖𐎎", "qaːma"],  // English Wiktionary, Ugaritic 𐎖𐎎 "Ugaritic Verb {{head|uga|verb|ts=qâma}} # to arise, stand up, get up. Compare Hebrew קָם qām, Arabic قَامَ" https://en.wiktionary.org/wiki/𐎖𐎎; IPA: from the printed vocalized transcription qâma (â = long a), in the row's vocalized style (drink 𐎌𐎚𐎊 /ʃataju)
+    fro: ["ester", "esˈter"],  // CNRTL/TLFi, ester (étymologie): 'a. fr. ester « rester, demeurer, se tenir debout »'; Anglo-Norman Dictionary ester1 'to stand'; English Wiktionary Old French ester pronunciation /esˈteːɾ/ "AND: v.n. 1 to stand ♦ to stand up ♦ to stand still, stop ... Wiktionary (Old French ester): IPA /esˈteːɾ/ (early), /eˈteɾ/ (late)" https://anglo-norman.net/entry/ester_1; IPA: Wiktionary Old French pronunciation section (early form) [verifier: Wiktionary's Old French senses are only 'be; stay', and the AND entry is Anglo-Norman. CNRTL confirms the Old French sense 'se tenir debout', so it is added as ]
   }
 };

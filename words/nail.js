@@ -679,6 +679,25 @@ WORDS.nail = {
     frr_amr: "naglaz",
     atj: "plain",
     ohu: "kunce",
+    wuu_jh: "krap",
+    wuu_hz: "plain",
+    dtp: "plain",
+    pnt: "noghs",
+    fur: "unguis",
+    haw: "plain",
+    fax: "unguis",
+    ik: "plain",
+    mns: "plain",
+    abq: "plain",
+    yrl: "plain",
+    win: "plain",
+    arp: "plain",
+    lkt: "plain",
+    tlh: "plain",
+    ar_ps: "tupr",
+    ptai: "plain",
+    p_kor: "plain",
+    gez: "tupr",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1327,5 +1346,24 @@ WORDS.nail = {
     frr_amr: ["naiel", "ˈnaːjəl"],  // English Wiktionary North Frisian naiel, labelled Föhr-Amrum (kaikki.org North Frisian dump) "naiel (Föhr-Amrum) masculine: fingernail, toenail; IPA [ˈnaːjəl]" https://en.wiktionary.org/wiki/naiel; IPA: Dictionary IPA
     atj: ["ockaci", "oʃkaʃiʷ"],  // French Wiktionary Atikamekw ockaci (kaikki.org frwiktionary Atikamekw extract) "ockaci \ockaciʷ\ — nom (anatomie): Ongle." https://fr.wiktionary.org/wiki/ockaci; IPA: Source pronunciation with final ʷ (as row omisitai /omisitaiʷ/); c = ʃ by row convention
     ohu: ["köröm", "kørøm"],  // Szarvas & Simonyi, NySz II, s.v. KÖRÖM (archive.org magyarnyelvtrt02szaruoft) "KÖRÖM (kerem KeszthC. 172 ...): ungvis, ungula C. MA. nagel an fingern oder zahen PPB. Kellemetes lezen ystennek zarw ees kérem newelew boryunak feliette (KeszthC. 172)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: ö = ø as in the row's zöld /zøld
+    wuu_jh: ["手指甲", "ɕiu˥˧˥ tsɿ˥˧˥ kuɑ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/指甲 (Jinhua) + MCPDict 金華 output table (osfans/MCPDict tools/tables/output/金華.tsv) "["Jinhua"] = { "手指甲" }; MCPDict 金華: 手 ɕiu3; 指 tsɿ3; 甲 kuɑ5 (note 1, colloquial) / tɕiəʔ7 (note 2)" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/金華.tsv; IPA: MCPDict char readings, colloquial (note 1) reading of 甲 as the row does (尾 ŋ̍ note 1, 棉 mie note 1); tone 3 = ˥˧˥ (水), 5 = ˥˥ (鸟)
+    wuu_hz: ["指掐儿", "tsɿ˥˧ tɕʰiaʔ˥ əl˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/指甲 (Hangzhou) + MCPDict 杭州 (《杭州话音档》) "["Hangzhou"] = { "指掐兒", "手指掐兒" }; MCPDict 杭州: 指 tsɿ3; 掐 tɕʰiaʔ7; 兒 əl2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/指甲; IPA: MCPDict Hangzhou readings; tone 3 = ˥˧ (水 sʮei˥˧), 7 = ˥ (黑 haʔ˥), 2 = ˨˩˧ (row 儿 əl˨˩˧)
+    dtp: ["sondulu", "sondulu"],  // Malay Wiktionary, Kadazandusun 'sondulu' "sondulu — noun — kuku — /sɔn.dʊ.lʊ/" https://ms.wiktionary.org/wiki/sondulu; IPA: Entry IPA in broad row style
+    pnt: ["ονύσ̌ιν", "oˈniʃin"],  // Polish Wiktionary 'paznokieć', translations "* pontyjski: (1.1) [[ονύσ̌ι]] {{n}}, [[ονύσ̌ιν]] {{n}}" https://pl.wiktionary.org/wiki/paznokie%C4%87; IPA: Greek orthography (υ=/i/), Pontic σ̌=/ʃ/, stress from the accent. Form in -ν like the row's πουλίν
+    fur: ["ongule", "ˈɔŋɡule"],  // German Wiktionary 'Fingernagel' (fur: ongule); Polish Wiktionary 'paznokieć' (friulski: ongule); Russian Wiktionary 'ноготь' (fur: òngule) "*{{fur}}: {{Ü|fur|ongule}} {{f}} ; |fur=[[òngule]]" https://ru.wiktionary.org/wiki/%D0%BD%D0%BE%D0%B3%D0%BE%D1%82%D1%8C; IPA: Stress and open o come from the accented ò on ru.wiktionary; n before g=/ŋ/. Same pattern as the row's isule /ˈizule/
+    haw: ["māiʻuʻu", "maːiʔuʔu"],  // English Wiktionary (via kaikki.org Hawaiian) "māiʻuʻu noun: nail; keratin end of the toes and fingers; claw; hoof. IPA /maːi̯ˈʔu.ʔu/" https://kaikki.org/dictionary/Hawaiian/meaning/m/mā/māiʻuʻu.jsonl; IPA: Wiktionary IPA, with stress and syllable dots dropped to match the row (maikaʔi, ʔeːheu)
+    fax: ["uña", "ˈuɲa"],  // Valeš, Diccionariu de A Fala (2022), archive.org "uña f. [LMV] uña. | uña f. uña [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling: ñ = ɲ; penultimate stress
+    ik: ["kukik", "kukik"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012), English–Iñupiatun section "fingernail n. kukik (2)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule (Iñupiaq letters map 1:1, cf. iqaluk /iqaluk/)
+    mns: ["коскер", "ˈkosker"],  // Mansi multilingual dictionary source, giellalt/dict-mns-mul N_mnshun.xml "<l pos="N">коскер</l> … <t>ноготь</t> köröm" https://github.com/giellalt/dict-mns-mul; IPA: row Cyrillic rule (е→e as in копе /ˈkope/)
+    abq: ["напӏхы", "napʼχə"],  // ru.wiktionary entry напӀхы (Abaza) + 'ноготь' translation table "= {{-abq-}} = … # {{анат.|abq}} [[ноготь]]" https://ru.wiktionary.org/wiki/напӀхы; IPA: row Cyrillic rule (пӏ→pʼ as in щапӏы /ɕapʼə/, х→χ, ы→ə)
+    yrl: ["puampé", "puamˈpe"],  // Navarro 2016 glossary with Avila 2021 additions, CompLin/nheengatu data/glossary.txt "puampé (s.) - unha (das mãos ou dos pés); garra (variant: pwãpé (s.) - unha)" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress; row orthography
+    win: ["šaak", "ʃaːk"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "šáak n. toenail, fingernail, nail (of finger or toe), claw. physical somatic body part" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular orthography; row already writes šaak /ʃaːk in thumb 'šaak hoxete'
+    arp: ["wóʼox", "wóʔox"],  // Arapaho Lexical Dictionary (Univ. of Colorado, verbs.colorado.edu/arapaho) + Cowell et al. Dictionary of the Arapaho Language 2012 "wo'ox (na.oblposs) "fingernail, toenail; claw; hoof; dewclaw" underlying form: wó'ox; pl wó'oxuu. Print dict: NAIL (of a finger or toe) ... wo'ox, pl. wo'oxuu" https://verbs.colorado.edu/arapaho/public/view_search; IPA: accented underlying form from the Lexical Dictionary; ' = ʔ as in row
+    lkt: ["šaké", "ʃaké"],  // French Wiktionary Lakota entry (via kaikki.org/frwiktionary Lakota) "šaké — nom — Ongle. | Griffe, sabot." https://kaikki.org/frwiktionary/Lakota/index.html; IPA: regular Lakota orthography (š = ʃ), same form/IPA as the dak row's šaké /ʃaké
+    tlh: ["nItlhpach", "nɪtɬpʰɑtʃ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data), citing TKD Addendum "nItlhpach | n | fingernail | source: [1] {TKDA:src}" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon orthography as in row (I = ɪ, tlh = tɬ, p = pʰ, a = ɑ, ch = tʃ)
+    ar_ps: ["أضفر", "ˈʔudˤfar"],  // English Wiktionary, South Levantine Arabic entry (kaikki.org) "أضفر noun nail, ʔuḍfar, pl. أضافر; /ʔudˤ.far/, [ˈʔʊdˤ.fɑrˤ]" https://kaikki.org/dictionary/South%20Levantine%20Arabic/; IPA: Wiktionary phonemic transcription
+    ptai: ["*lep", "lep"],  // Pittayaporn 2009, Table 4-34 (Etyma with PT *C̬.l-) and Table 5-29; glossary item 29 "Gloss ‘to pull, drag’ ‘to steal’ ‘fingernail, toenail’ ‘wind’ ‘to lick’ / PT *C̬.la:kD *C̬.lakD *C̬.lepD *C̬.lɯmA *C̬.liəA" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction as printed; the row drops the unspecified C̬. presyllable and the tone letter (cf. wind *C̬.lɯmA written *lɯm in the row)
+    p_kor: ["*topʰ", "topʰ"],  // StarLing Korean etymology database (EDAL, citing Nam 459, KED 1708) "Proto-Korean: *tòph Meaning: finger-nail, toe-nail Russian meaning: ноготь Modern Korean: son-thop Middle Korean: thòp" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=nail&method_meaning=substring; IPA: Tone dropped; StarLing ph = aspirated pʰ (MK thòp, modern 톱) [verifier: StarLing *tòph 'finger-nail, toe-nail' confirmed; the row writes StarLing aspirates as ʰ in the surface too (leaf *nipʰ, blood *pʰi), so surface *toph -> *topʰ.]
+    gez: ["ጽፍር", "sˤəfr"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ṣəfr (archive.org djvu text) "ṣəfr (pl. ṣafar, ʾaṣfār, ṣafrāt) ‘fingernail, claw’; ṣaf(f)ara ‘pare the nails’ ... Semitic: Ar. ẓufr, ẓufur ‘fingernail’, ... Heb. ṣippor-en ‘fingernail’, Aram.-Syr. ṭeprā, Akk. ṣupru. ETHIOPIC: Te. ṣəfər ‘fingernail’" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row rule ṣ = sˤ (መጽአ /masˤʔa); the 6th order is ə, as in ክንፍ /kənf
   }
 };

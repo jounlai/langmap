@@ -667,6 +667,24 @@ WORDS.rope = {
     kwk: "plain",
     tsi: "plain",
     vi_mid: "day",
+    ar_sd: "habl",
+    rw: "plain",
+    bho: "rasmi",
+    yua: "plain",
+    nhw: "mecatl",
+    inh: "plain",
+    bdq: "plain",
+    tyv: "plain",
+    gd: "raipaz",
+    an: "chorda",
+    yrk: "plain",
+    fkv: "plain",
+    smj: "plain",
+    vot: "plain",
+    ik: "plain",
+    liv: "plain",
+    evn: "plain",
+    ptai: "cuak",
   },
   family2: {
     sr: "plain",
@@ -1307,5 +1325,23 @@ WORDS.rope = {
     kwk: ["da̱na̱m", "dənəm"],  // FirstVoices Kwak'wala dictionary "da̱na̱m | rope" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=rope&domain=translation&types=word; IPA: U'mista orthography: a̱→ə
     tsi: ["dee", "deː"],  // FirstVoices Sm'algyax dictionary "dee | line; rope" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=rope&domain=translation&types=word; IPA: doubled vowel long, as in the row (goom /ɡoːm)
     vi_mid: ["dêy", "ðej˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile + 1991 translation) "facsimile: "dây; vide dêy." / "dêy: corda ... đứt dêy: quebrar a corda: funem dirumpi"; translation: "DÊY : Dây. Đứt dêy : Dây bị đứt."" https://archive.org/details/tu-dien-viet-bo-la; IPA: de Rhodes spelling kept as the row does (blái, tlòn, dĕơi); row rules d = ð (dài /ðaːj˨˩/, da /ðaː˧/), ê = e, final y = j, no tone mark = ngang ˧
+    ar_sd: ["حبل", "ħabil"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Rope. Habl' "rope\cord | Habil | Hubaal\Hibaal" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization Habil, H = ħ
+    rw: ["umugozi", "umuɡozi"],  // Iriza Kinyarwanda-English and English-Kinyarwanda Dictionary (2006) "umugozi n. bond; bindings; fastenings; rope; cord; chains ... / rope injishi; umurunga; urutsinga; umugozi." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular Kinyarwanda spelling read as the row does
+    bho: ["रसरी", "rəsriː"],  // Grierson, Bihar Peasant Life (1885), §115 Ordinary ropes, archive.org cu31924072688025 "115. B. Ordinary ropes. — An ordinary rope is rasā, rasrī, dor, dorī, or jemwar. jor is also used" https://archive.org/details/cu31924072688025; IPA: Grierson romanization rasrī; Devanagari read with final schwa deletion as in the row
+    yua: ["suum", "suːm"],  // Aulex español–maya 'soga'/'cuerda'; fr.wiktionary 'suum' (yua); es.wiktionary 'cuerda' (yua: sum) "soga : suum; cuerda : suum; fr: suum — Corde." https://aulex.org/es-myn/?busca=soga; IPA: Yucatec spelling is regular: a doubled vowel is long, as in the row's kʼáakʼ /kʼaːkʼ
+    nhw: ["mekatl", "ˈmekatɬ"],  // es.wiktionary 'mekatl' (nhw section) "== nhw == sustantivo: soga, cuerda, lazo." https://es.wiktionary.org/wiki/mekatl; IPA: Nahuatl spelling: tl = /tɬ/, penultimate stress, as in the row's yolotl /ˈjolotɬ
+    inh: ["муш", "muʃ"],  // ru.wiktionary 'верёвка' translations "|inh=[[муш]]" https://ru.wiktionary.org/wiki/%D0%B2%D0%B5%D1%80%D1%91%D0%B2%D0%BA%D0%B0; IPA: Ingush Cyrillic: ш = /ʃ/, as in the row (хий /xiː)
+    bdq: ["tơlei", "təlɛːj"],  // Banker et al. 1979 Bahnar dictionary (Ban1979:C:1629-1), SEAlang MKCD "Ban1979:C:1629-1 | təlɛɛj | tơlei | rope, string, cord | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form in the source, doubled vowel → ː as in the row's water
+    tyv: ["хендир", "xenˈdir"],  // ru.wiktionary 'хендир' (Tuvan) "= {{-tyv-}} = ... ==== Значение ==== # верёвка; верёвка: |tyv=[[хендир]]; [[чеп]]" https://ru.wiktionary.org/wiki/хендир; IPA: regular Tuvan Cyrillic (х=x, е=e), no stress mark, like the row's суг /suɣ [verifier: Confirmed: the ru.wiktionary Tuvan entry gives the meaning '# верёвка'. Most of the row's polysyllabic cells mark Tuvan final stress (ава aˈβa, улуг uˈluɣ, кара]
+    gd: ["ròpa", "ˈr̪ˠɔːʰpə"],  // Am Faclair Beag (faclair.com), entry ròpa "ròpa /Rɔːhbə/ fir. iol. -nnan 1 rope 2 rope (knitting pattern) 3 bundle of seaweed" https://www.faclair.com/?txtSearch=rope; IPA: Source IPA /Rɔːhbə/ (Faclair notation: R = velarised r̪ˠ, hb = preaspirated unaspirated stop) rewritten in the row's en.wiktionary-style notation, e.g. uisge /ˈɯʃkʲə/
+    an: ["cuerda / soga", "ˈkweɾða / ˈsoɣa"],  // Aragonario, Gobierno de Aragón dictionary, entries cuerda and soga "cuerda s. f.: cuerda; bagueta, baguera, baga ... | soga s. f.: baga, soga" https://aragonario.aragon.es/search/?q=cuerda&l=es-ar; IPA: Regular Aragonese spelling with the row's Spanish-style lenition (fuego /ˈfweɣo/): intervocalic d→ð, g→ɣ
+    yrk: ["иня", "inʲa"],  // Russian Wiktionary, верёвка, translations (Nenets) "|yrk=[[иня]]; [[понггъева иня]]; [[хурко]]" https://ru.wiktionary.org/wiki/%D0%B2%D0%B5%D1%80%D1%91%D0%B2%D0%BA%D0%B0; IPA: Regular Nenets Cyrillic spelling, я after consonant = palatalised + /a/, as in the row's небя /nʲebʲa/
+    fkv: ["köysi", "ˈkøysi"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "tau -> köysi, touvi; rep -> köysi" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular Kven (Finnic) spelling, read the way the row reads vesi /ˈʋesi/: stress on the first syllable, ö=ø
+    smj: ["bádde", "ˈbadːɛ"],  // Giellatekno Norwegian–Lule Sámi dictionary (N_nobsmj.xml) "<l pos="N" src="fad">tau</l> ... <t pos="N">bádde</t>" https://raw.githubusercontent.com/giellalt/dict-nob-smj/main/src/N_nobsmj.xml; IPA: Read on the pattern of the row's vaddet /ˈvadːɛt/ (á=a, dd=dː, final e=ɛ)
+    vot: ["rihma", "ˈrihma"],  // Vadja keele sõnaraamat (EKI Votic dictionary), rihma "rihma ... 1. köis | vn канат; верёвка; привязь ... paksu rihma jäme köis" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=k%C3%B6is&F=V; IPA: Regular Votic spelling read like the row's tappa /ˈtɑpːɑ/: stress on the first syllable, h=h, a=ɑ [verifier: The EKI entry gives rihma '1. köis | канат; верёвка'. The word is confirmed. The row writes a as /a/, not ɑ (vihma /ˈvihma/, tuhka /ˈtuhka/), so the IPA becomes]
+    ik: ["akłunaaq", "akɬunaːq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012, NANA PDF), p. 35 "akłunaaq n. rope. See: aliq." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Regular Iñupiaq spelling (ł=ɬ, aa=aː); spelling checked against the rendered page image
+    liv: ["kieuž", "ˈkieuʒ"],  // livonian.tech Livonian dictionary ""cord a) kieuž s 112 (rope, cord) [One] spins a rope... Kīeta kie'ddõrtõb"; also "coil of rope kieud|leņtš"" https://www.livonian.tech/en/search-results/?search=cord&style=dict&lang=eng; IPA: Orthography: ie diphthong as in the row's tīeratõks ˈtiːerɑtəks; ž = ʒ (ve'ž vɛˀʒ)
+    evn: ["хэркэвун", "xərkəwun"],  // Vasilevich, Эвенкийско-русский словарь (1940), archive.org ""хэркэвун верёвка, завязка"; "хэркэ-мй связать, завязать"" https://archive.org/details/evenkijskorusskijtungusskorusskijslo1; IPA: Row conventions: х = x, э = ə, в = w (тэве̄н təweːn)
+    ptai: ["*ɟɤːk", "ɟɤːk"],  // Pittayaporn, P. (2009) The Phonology of Proto-Tai, Cornell PhD diss., Appendix glossary item 336 "336 rope, cord ... PT ... *ɟɤ:k (Siamese cʰɯəkDL2)" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction notation as printed; tone letter dropped and ':' written ː as the row does elsewhere (e.g. *wɤjA -> *wɤj)
   }
 };

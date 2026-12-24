@@ -541,6 +541,16 @@ WORDS.round = {
     ko_mid: "plain",
     h_vedic: "plain",
     xqa: "plain",
+    xh: "plain",
+    ff: "plain",
+    su: "plain",
+    mag: "gola",
+    bho: "gola",
+    iba: "plain",
+    yua: "plain",
+    p_sit: "plain",
+    p_tun: "plain",
+    p_dra: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1041,5 +1051,15 @@ WORDS.round = {
     ko_mid: ["두렵다", "tuɾjəpta"],  // 우리말샘 (NIKL), 두렵다 「003」 옛말 "두렵다 「형용사」「옛말」 둥그렇거나 원만하다. ... 발츠기 두려시며 ≪월석 2:40≫ 번역: 발뒤축이 둥그시며 ... 두려 올ᄒᆞᆫ녀그로 도ᄅᆞ시며 ≪월석 2:57~58≫ 번역: 둥글게 오른쪽으로 돌으시며; also ≪석상 19:7≫" https://opendict.korean.go.kr/dictionary/view?sense_no=565819; IPA: Regular hangul reading in the row's style (ᄆᆞᄅᆞ다 /mʌɾʌta/, 므겁다 /mɨkəpta/): intervocalic ㄹ = ɾ, ㅕ = jə, ㅂ before 다 = p; written without tone dots like several row cells (검다)
     h_vedic: ["परिमण्डल", "pɐrimɐɳɖɐlɐ́"],  // Monier-Williams Sanskrit-English Dictionary (Cologne MWScan 2020) s.v. parimaṇḍala; IE-CoR Vedic: Early 'round' "MW: pari-maṇḍala mf(ā)n. round, circular, globular, ŚBr.; MBh. &c. IE-CoR: Vedic: Early | round | parimaṇḍalá- | pɐɾimɐɳɖɐˈlɐ- | परिमण्ढल- | Kāṭh.+" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=parimaRqala&filter=roman&noLit=off&transLit=slp1; IPA: IE-CoR phonemic with the accent on the final syllable (parimaṇḍalá-); stem form and acute accent as the row (दीर्घ /diːrɡʱɐ́/), r as the row writes it
     xqa: ["tegirme", "teɡirme"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. tegirme:/tegirmi: "D tegirme:/tegirmi: (d-) 'round, circular' ... Xak. xı tegirme: neŋ 'anything circular' (mudawwar) like a loaf, mill-stone, or coin Kaş. I 490: Oğuz xı ... tes tegirme: Kaş. I 328" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription, Kāšġarī's Xak. form in -me; read as the row (bitig /bitiɡ/)
+    xh: ["mbumbulu", "mbumbuːlu"],  // en.wiktionary mbumbulu (Xhosa, relative: round) https://en.wiktionary.org/wiki/mbumbulu "-mbumbulu (relative) — round" https://en.wiktionary.org/wiki/-mbumbulu; IPA: Regular Xhosa spelling with the long penultimate vowel the row marks (khulu kʰuːlu, nzima nziːma); the stem is cited bare as the row does [verifier: The Wiktionary entry is at 'mbumbulu', not '-mbumbulu' (that page is empty). Its Xhosa relative section gives # round. The surface and IPA are fine; only the so]
+    ff: ["murlo / tulɓo", "muɾlo / tulɓo"],  // en.wiktionary murlo and tulɓo (Fula, tagged Pular), via the kaikki.org Fula extract "murlo adj — (Pular) round, circular; tulɓo adj — (Pular) round, circular" https://en.wiktionary.org/wiki/murlo; IPA: Regular Fula orthography: r = ɾ (the row's kuuran kuːɾan), ɓ = implosive
+    su: ["buleud", "bulɯd"],  // en.wiktionary buleud (Sundanese), via the kaikki.org Sundanese extract "buleud adj — round; spherical" https://en.wiktionary.org/wiki/buleud; IPA: Regular Sundanese spelling, eu = ɯ as in the row's seuneu /sɯnɯ/
+    mag: ["गोल", "ɡoːl"],  // IE-CoR (lexibank/iecor), Magahi, meaning ROUND "Magahi | round | gol | ɡol | गोल — 'Refers to both 3D and 2D roundness.'" https://iecor.clld.org/; IPA: IE-CoR phon ɡol; ो = oː in the row's Devanagari style (कोइल koil, बड़गो bəɽɡoː)
+    bho: ["गोल", "ɡoːl"],  // IE-CoR (lexibank/iecor), Bhojpuri, meaning ROUND "Bhojpuri | round | gol | ɡol | गोल" https://iecor.clld.org/; IPA: IE-CoR phon ɡol; ो = oː as in the row's रोटी roːʈiː
+    iba: ["bulat", "bulat"],  // Malay Wiktionary, Iban adjective 'bulat' (via kaikki.org mswiktionary dump) "bulat (adjektif) — bebentuk bulat" https://kaikki.org/mswiktionary/Bahasa%20Iban/index.html; IPA: Iban spelling, read one letter to one sound as in the row
+    yua: ["wóolis", "woːlis"],  // es.wiktionary Maya yucateco wóolis "wóolis (adj) /wóː.lis/ :: Redondo."; IPA: es.wiktionary IPA, tone dropped per row style
+    p_sit: ["*s-lum", "s-lum"],  // STEDT (Matisoff), etymon #690, PTB "690 | 103 records | s-lum | ROUND | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/690; IPA: Reconstruction notation read as IPA, as in the row (*s-la / s-la)
+    p_tun: ["*toŋal-", "toŋal"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 198 "Proto-Tungus-Manchu: *toŋal- Meaning: 1 round 2 smth. round Russian meaning: 1 круглый 2 круг, нечто круглое Evenki: toŋollo 2 ... Negidal: toŋgulikin 1 ... Nanai: toŋgokpịã 1 Comments: ТМС 2, 198." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=round; IPA: Reconstruction letters read as IPA, stem hyphen dropped as in the row
+    p_dra: ["*unḍ-", "unɖ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *unḍ- Meaning: 1 round 2 wheel" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction notation; ḍ = ɖ as in row's *manḍ- /manɖ
   }
 };

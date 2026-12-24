@@ -639,6 +639,28 @@ WORDS.many = {
     cro: "plain",
     dak: "plain",
     egy_dem: "plain",
+    rw: "plain",
+    ko_kp: "plain",
+    aa: "plain",
+    mtq: "plain",
+    iba: "plain",
+    pcd: "beaucoup",
+    gcf: "plain",
+    wa: "plain",
+    udm: "plain",
+    tet: "plain",
+    dtp: "plain",
+    fax: "multus",
+    kl: "plain",
+    wym: "polhus",
+    ast: "multus",
+    liv: "plain",
+    evn: "plain",
+    sjd: "plain",
+    pmng: "plain",
+    p_jpn: "opo",
+    p_kor: "plain",
+    p_dra: "plain",
   },
   family2: {
     cs: "plain",
@@ -1253,5 +1275,27 @@ WORDS.many = {
     cro: ["ahú", "ahú"],  // Comparative Siouan Dictionary, Crow, set 'many, much' (Graczyk; Gordon & Graczyk) "many, much — Crow ahú 'many' (RG; GG: 4; RGG: 80)"; IPA: Phonemic Crow spelling. The accent is kept in the IPA as the row does (bilí /bilí/).
     dak: ["óta", "óta"],  // S. R. Riggs, A Dakota-English Dictionary (1890); J. P. Williamson, An English-Dakota Dictionary (1902), archive.org "Riggs: o'-ta-ka, adj. many, much. See ota. — Williamson: many, a. O'ta."; IPA: The accent is marked in both sources (o'-ta) and kept as in the row (sápa /sápa/).
     egy_dem: ["ꜥšꜣ", "aʃaj"],  // Coptic Dictionary Online (KELLIA/TLA), entry C255 ⲁϣⲁⲓ, etymology field (TLA Demotic lemma d1112) "C255 ⲁϣⲁⲓ V 'become many, multiply'; C256 ⲟϣ VSTAT 'be many, numerous'; etym: demo_lemma 'ꜥšꜣ' d1112, english 'to be numerous; to be rich'" https://coptic-dictionary.org/entry.cgi?tla=C255; IPA: Coptic reflex ⲁϣⲁⲓ (ϣ = ʃ, final ⲁⲓ = aj as row ⲗⲁⲃⲟⲓ /laboj/), the row's Coptic-reflex convention
+    rw: ["byinshi", "bjinʃi"],  // Iriza Kinyarwanda-English Dictionary (2006) + fr.wiktionary nshi "Iriza: 'byinshi adj. 1 • many; numerous; innumerable'; fr.wikt nshi: class table 6p=binshi... 'Beaucoup'" https://fr.wiktionary.org/wiki/nshi; IPA: regular orthography (sh = ʃ); class-8 by- form, the same agreement the row uses for good (byiza /bjiza)
+    ko_kp: ["많다", "mantʰa"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern and Southern Pyongan + 우리말샘 많다 "NorthernPyongan-161_many-1 manhi ; SouthernPyongan-161_many-1 manhi; 우리말샘: 많다 「형용사」 수효나 분량, 정도 따위가 일정한 기준 이상이다." https://github.com/lexibank/robbeetsaltaic; IPA: stem 많- (manhi = 많이), shown in the -다 form the row uses for big (크다); [만타] as in the row's 까맣다 k͈amatʰa
+    aa: ["maggo", "maɡːo"],  // French Wiktionary (via kaikki.org frwiktionary Afar dump), entry maggo "maggo — adj. — Nombreux. ; maggo — adv. — Beaucoup." https://kaikki.org/frwiktionary/Afar/; IPA: Regular Qafar-af spelling: gg = geminate /ɡː/ as the row writes urri /urːi/; no accent written, so no stress mark
+    mtq: ["từ", "tɨ"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry từ (adj) "từ — adj — nhiều. Nhà nả cỏ từ nà lẳm. = Nhà nó có nhiều ruộng lắm." https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: ư = /ɨ/ (pươm /pɨəm/); row marks no tone
+    iba: ["mayuh", "majuh"],  // Malay Wiktionary (via kaikki.org mswiktionary Bahasa Iban dump), entry mayuh "mayuh /majœh/ — adj — banyak; example: Aku enggai ke kebun ketegal mayuh nyamuk." https://kaikki.org/mswiktionary/Bahasa Iban/; IPA: Regular Iban spelling as used by the row (ngirup /ŋirup/); the source writes /majœh/
+    pcd: ["biécop", "bjeko"],  // French Wiktionary (via Kaikki frwiktionary), entry 'biécop' (Picard, Amiens) "biécop — Adverbe — Beaucoup. (Amiens) — \bjeko\" https://fr.wiktionary.org/wiki/bi%C3%A9cop; IPA: Pronunciation given in the entry; the French row uses 'beaucoup' for many
+    gcf: ["onlo", "ɔ̃lo"],  // French Wiktionary 'beaucoup', translations for 'Une grande quantité de' "{{trad-début|Une grande quantité de|5}} … * {{T|gcf}} : {{trad|gcf|onlo}}" https://fr.wiktionary.org/wiki/beaucoup; IPA: Row orthography: on=/ɔ̃/ (lyon /ljɔ̃/), lo=/lo/
+    wa: ["bråmint", "bʁɔːˈmɛ̃"],  // Walloon Wiktionary, entry 'bråmint' "prononçaedje: {{AFE|bʀɔː.'mɛ̃}} … # e grande cwantité, e grand nombe." https://wa.wiktionary.org/wiki/br%C3%A5mint; IPA: Entry IPA [bʀɔː.'mɛ̃]. I wrote the r as ʁ to match the row (brouyård /bʁuːˈjɔːʁ/)
+    udm: ["трос", "tros"],  // Russian Wiktionary (via Kaikki ruwiktionary), Udmurt 'трос' "трос — наречие — много; синонимы: уно; антонимы: ӧжыт" https://ru.wiktionary.org/wiki/%D1%82%D1%80%D0%BE%D1%81; IPA: Regular Udmurt Cyrillic, one syllable (the row writes тыл /tɨl/)
+    tet: ["barak", "barak"],  // Polish Wiktionary, Tetum 'barak'; Portuguese Wiktionary 'muito' translations (tet: barak) "barak — przysłówek — (1.1) dużo" https://pl.wiktionary.org/wiki/barak; IPA: Regular Tetum orthography, read letter by letter as the row does (fulan /fulan/)
+    dtp: ["ogumu", "oɡumu"],  // Malay Wiktionary, Kadazandusun 'ogumu' "ogumu — Kata sifat — banyak.; ramai. (o- + gumu 'banyak') /ɔ.ɡʊ.mʊ/" https://ms.wiktionary.org/wiki/ogumu; IPA: Entry IPA, broad style like the row (agayo /aɡajo/)
+    fax: ["mutu", "ˈmutu"],  // Valeš, Diccionariu de A Fala (2022), archive.org "mucho, cha adj. mutu, ta [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling with only i/u/a vowels, penultimate stress; given in the lemma (masculine singular) form
+    kl: ["amerlasuut", "amɜɬːəsʉːt"],  // English Wiktionary (via kaikki.org Greenlandic) "amerlasuut noun: many; IPA /amirlasuut/, [a.mɜɬ.ɬə.sʉːt]" https://kaikki.org/dictionary/Greenlandic/; IPA: Wiktionary phonetic transcription with syllable dots removed. Only source is Wiktionary, so a reviewer may want to check the IPA style against the row (inneq /inːeq/) [verifier: kaikki: amerlasuut 'many', IPA /amirlasuut/, [a.mɜɬ.ɬə.sʉːt]. The phonetic form is kept, with the doubled ɬ.ɬ written ɬː to match how the row writes geminates (]
+    wym: ["fejł", "fejw"],  // pl.wiktionary 'fejł' (język wilamowski), ref. Gara 2003 "fejł — liczebnik nieokreślony: (2.1) wiele, dużo" https://pl.wiktionary.org/wiki/fej%C5%82; IPA: Row orthography: ej = ej (fejś /fejʃ/), ł = w
+    ast: ["munchu", "ˈmuntʃu"],  // en.wiktionary 'munchu' (Asturian), citing DALLA and DGLA; fr.wiktionary 'beaucoup' translations (ast: munchu) "munchu — Adjective {{ast-adj|munch}}: much. From Latin multus. Compare Spanish mucho." https://en.wiktionary.org/wiki/munchu; IPA: Regular Asturian orthography: ch = tʃ, unstressed final u = u, penultimate stress (as row grande /ˈɡɾande/)
+    liv: ["je’nnõ", "ˈjɛˀnːə"],  // livonian.tech Livonian dictionary ""much a) je'n adv (much, many) b) je'nnõ adv (many, much) — as many as the stars in the sky ne'i je'nnõ ku touvõ tē'ḑi; There were frightfully many of them. Nēḑi vȯ'ļ ne'i je'nnõ"" https://www.livonian.tech/en/search-results/?search=much&style=dict&lang=eng; IPA: The row's conventions: ’ = broken tone ˀ (ve’ž vɛˀʒ), double consonant = long (pa’llõ ˈpɑˀlːə), õ = ə, e = ɛ
+    evn: ["кэтэ", "kətə"],  // Vasilevich, Эвенкийско-русский (тунгусско-русский) словарь (1940), archive.org ""кэтэ 1. обилие, множество, масса (людей, вещей); 2. много (о количестве); кэтэ нациячи многонациональный"" https://archive.org/details/evenkijskorusskijtungusskorusskijslo1; IPA: Regular Cyrillic Evenki spelling as the row uses it: э = ə (хэгды xəɡdi), к = k
+    sjd: ["е̄ннэ", "jeːnːe"],  // Giellatekno dict-rus-sjd (Russian–Kildin Sámi dictionary), src/gtdict_russjd.xml "<l>много</l> → <t>е̄ннэ</t>" https://github.com/giellalt/dict-rus-sjd/blob/main/src/gtdict_russjd.xml; IPA: Row conventions: е̄ = jeː word-initially (е̄ммьне jeːmʲːɲe), нн = nː, э = e (пе̄ннэ peːnːe)
+    pmng: ["*olon", "olon"],  // StarLing Mongolian etymology database (Starostin, Dybo & Mudrak, EDAL) "Proto-Mongolian: *olon Meaning: many Russian meaning: много Written Mongolian: olan (L 607) Middle Mongolian: olon (HY 44, SH) ... Comments: KW 285, MGCD 116, 527." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=many&method_meaning=substring; IPA: Reconstruction letters read as IPA, as the row does (*usun /usun)
+    p_jpn: ["*əpə-", "əpə"],  // StarLing Japanese etymology database (EDAL, citing JLTT 838) "Proto-Japanese: *ǝ̀pǝ̀- Meaning: big; many Russian meaning: большой; много Old Japanese: opo-; opo(ki)- ... Shuri: úFú- ... Comments: JLTT 838." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=many&method_meaning=substring; IPA: Accents dropped as the row does; ǝ = ə; the row's big is *əpə /əpə, and the batch asks for many in the form the row uses for big
+    p_kor: ["*man(h)-", "man(h)"],  // StarLing Korean etymology database (EDAL, citing Nam 199, KED 578) "Proto-Korean: *mān(h)- Meaning: many Russian meaning: много Modern Korean: mān- [mānh-] Middle Korean: mān-hắ- Comments: Nam 199, KED 578." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=many&method_meaning=substring; IPA: Length mark dropped as the row does (*sāi becomes *sai); the optional (h) is kept as printed
+    p_dra: ["*pal-", "pal"],  // StarLing Dravidian etymology database (dravet, Starostin) "Proto-Dravidian : *pàl- Meaning : many ... Proto-South Dravidian: *păl- Proto-Telugu : *pal- Proto-North Dravidian : *pal-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=many&method_meaning=substring; IPA: Accent mark dropped; stem hyphen kept in the surface only, as the row's *kāṇ- /kaːɳ
   }
 };

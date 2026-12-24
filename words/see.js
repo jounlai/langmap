@@ -733,6 +733,32 @@ WORDS.see = {
     piu: "plain",
     tlh: "plain",
     ruq: "weyd",
+    zh_cd: "plain",
+    hak_cn: "plain",
+    cjy: "plain",
+    es_cr: "weyd",
+    es_hn: "weyd",
+    es_ni: "weyd",
+    es_sv: "weyd",
+    es_bo: "weyd",
+    es_py: "weyd",
+    fr_sn: "weyd",
+    nl_be: "sekw",
+    pt_mz: "weyd",
+    dtp: "plain",
+    pnt: "plain",
+    frp: "weyd",
+    frr_amr: "sekw",
+    khw: "plain",
+    hop: "plain",
+    hts: "plain",
+    rap: "plain",
+    yux: "plain",
+    p_hmx: "plain",
+    p_aav: "plain",
+    p_toc: "plain",
+    p_kor: "pota",
+    gez: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1445,5 +1471,31 @@ WORDS.see = {
     piu: ["nyanganyi", "ɲaŋaɲi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "nyanganyi 1 tv. see; look; look around." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: present-tense form like row's eat/drink; ny=ɲ, ng=ŋ
     tlh: ["legh", "lɛɣ"],  // Klingonska Akademien, Klingon Pocket Dictionary database (dict.zdb), def: TKD (Okrand, The Klingon Dictionary) "tlh: {legh} pos: verb en: <see> def: TKD" https://klingonska.org/dict/dict.zdb; IPA: Klingon orthography conventions used in the row (e = ɛ, gh = ɣ; cf. bo'Degh /boʔɖɛɣ/)
     ruq: ["videari", "viˈde̯ari"],  // Th. Capidan, Dicționar meglenoromân "Ved vb. II. Văd. Vez mulari tsi zarbă ... Derivate: videári f. = vedere" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Capidan's accent (videári); row convention for II-conj. -eari (șideari /ʃiˈde̯ari/)
+    zh_cd: ["看", "kʰan˨˩˧"],  // Wiktionary Module:dialect synonyms/zh/看 (Chengdu row) + MCPDict 成都.tsv "["Chengdu"] = { "看", "𧢭" }; 成都.tsv: kʰ … [5]看 (final an)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/看; IPA: Chengdu syllabary: kʰan, tone 5 (去); row writes 去 as ˨˩˧ (肥皂 tsau˨˩˧)
+    hak_cn: ["看", "kʰon˥˧"],  // Wiktionary Module:dialect synonyms/zh/看 (Meixian row) + MCPDict 梅县2026-8-31.tsv "["Meixian"] = { "看", "睞" }; 梅县 #on: kʰ [1]宽[3]侃[5]看" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/看; IPA: Meixian syllabary kʰon tone 5 (去); row writes 去 as ˥˧ (四 si˥˧)
+    cjy: ["看", "kʰæ̃˦˥"],  // Wiktionary Module:dialect synonyms/zh/看 (Taiyuan row) + MCPDict 太原(新2025.6.2).tsv "["Taiyuan"] = { "看", "瞭" }; 太原: kˣ æ̃ 去聲45 看{~見，~人}" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/看; IPA: Taiyuan syllabary kʰæ̃ 去聲45; row style 三 sæ̃˩, 拜 pai˦˥
+    es_cr: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    es_hn: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    es_ni: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    es_sv: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    es_bo: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    es_py: ["ver", "beɾ"],  // es.wiktionary 'ver' (general Spanish) ";1: percibir algo con los ojos a través de la luz" https://es.wiktionary.org/wiki/ver; IPA: es.wiktionary pron-graf [beɾ]; same as es_mx cell
+    fr_sn: ["voir", "vwaʁ"],  // fr.wiktionary 'voir' (standard French) "'''voir''' {{pron|vwaʁ|fr}} # Percevoir l'image des objets par l'organe de la vue." https://fr.wiktionary.org/wiki/voir; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["zien", "zin"],  // nl.wiktionary 'zien' "IPA-nl-standaard zin; # waarnemen met het oog" https://nl.wiktionary.org/wiki/zien; IPA: nl.wiktionary IPA
+    pt_mz: ["ver", "veɾ"],  // pt.wiktionary 'ver' + en.Wiktionary {{pt-IPA|vêr}} "# perceber seres e objetos através da visão" https://pt.wiktionary.org/wiki/ver; IPA: en.Wiktionary pt-IPA Portugal
+    dtp: ["montong", "montoŋ"],  // Malay Wiktionary, Kadazandusun 'montong' "montong — Kata kerja — melihat" https://ms.wiktionary.org/wiki/montong; IPA: Row orthography: ng=/ŋ/. Same mo- verb form as the row's monginum (drink)
+    pnt: ["ελέπω", "eˈlepo"],  // Polish Wiktionary 'widzieć', translations "* pontyjski: (1.1) [[ελέπω]]; (1.2) [[ελέπω]]" https://pl.wiktionary.org/wiki/widzie%C4%87; IPA: Greek orthography with written accent for stress; first-person form like the row's τρώγω /ˈtroɣo/
+    frp: ["vêre", "veːr"],  // French Wiktionary (Francoprovençal), via kaikki.org/frwiktionary extract "vêre (verbe) — Voir. [Fribourgeois]; related forms: vère \ˈvɛ.ɾe\ (Valdôtain, Monts du Lyonnais)" https://fr.wiktionary.org/wiki/vêre; IPA: Spelling read the same way as the row's bêre 'drink' /beːr/; fr.wiktionary gives the related form vère as \ˈvɛ.ɾe\
+    frr_amr: ["sä", "sɛ"],  // English Wiktionary (via Kaikki), North Frisian entry sä, tagged Föhr-Amrum "sä verb [sɛ] (Föhr-Amrum) :: to see"; IPA: Wiktionary pronunciation, Föhr-Amrum
+    khw: ["پوشیک", "poˈʃik"],  // English Wiktionary, Khowar entry پوشیک "{{head|khw|verb|tr=pošík}} # to see"; IPA: source transliteration pošík (š = ʃ, stress on í), same pattern as the row's پوریک /poˈrik
+    hop: ["tuwa", "tɨwa"],  // English Wiktionary, Hopi entry tuwa "{{head|hop|verb}} # to see (to perceive visually)"; IPA: orthography rule the row uses (u = ɨ, as in tutskwa /tɨtskʷa)
+    hts: ["chî", "k͜ǀʰiː"],  // English Wiktionary, Hadza entry chî (alt. cî) "{{IPA|hts|/k͜ǀʰiː/}} # to see, to know"; IPA: Wiktionary IPA
+    rap: ["tikeʻa", "tikeʔa"],  // English Wiktionary, Rapa Nui entry tikeꞌa; Russian Wiktionary 'видеть' translation table (rap) "{{head|rap|verb}} # To see"; IPA: orthography rule the row uses (ʻ = ʔ as in puʻoko /puʔoko)
+    yux: ["йуөм", "juøm"],  // English Wiktionary, Southern Yukaghir entry йуөм "{{yux-IPA}} # see; look at"; IPA: orthography rule the row uses (ө/ӧ = ø as in ӧгэйи- /øɡejii; й = j); -м form like the row's лэгум
+    p_hmx: ["*bu̯ət", "bu̯ət"],  // Ratliff 2010, Hmong-Mien Language History, §1.3 PHM *b-; also ABVD Proto-Hmong-Mien (lang 739) "PHM *b- … 2. to see *bu̯ət poŋ8 - pɔ8 po8 mpuD pu8 pa8 pwat8 fat8 phi8; ABVD '739 46_tosee *bu̯ət'" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Reconstruction notation as printed
+    p_aav: ["*jɔl", "jɔl"],  // Sidwell & Rau 2015 via ABVD Proto-Austroasiatic (lang 1561) "1561 46_tosee *jɔl" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation as printed
+    p_toc: ["*wäwén-", "wəwén"],  // English Wiktionary Reconstruction:Proto-Tocharian/wäwén-, citing Adams 2013, Dictionary of Tocharian B pp. 76–77 (s.v. ūwe) "*wäwén-: to see, know" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tocharian/wäwén-; IPA: Row convention: ä = ə, hyphen dropped (cf. *stäm- /stəm, *yä́sar /jə́sar)
+    p_kor: ["*po-", "po"],  // StarLing Korean etymology database (EDAL, citing Nam 259, KED 788) "Proto-Korean: *pò- Meaning: to see Russian meaning: видеть Modern Korean: po- Middle Korean: pò-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=see&method_meaning=substring; IPA: Tone dropped and verb-stem hyphen kept in the surface only, as the row writes *mek- /mek and *o- /o
+    gez: ["ርእየ", "rəʔja"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. rəʾya (archive.org djvu text) "rəʾya (yəre') ‘see, observe, look, look at, look on, regard, contemplate, consider, watch, have a vision, take notice of, notice, behold, perceive, explore’ ... Semitic: Ar. raʾā ‘see’, SAr. rʾy, Heb. rāʾā" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: 3sg perfect citation like the row (ሰትየ /satja, በልዐ /balʕa); ʾ = ʔ, y = j
   }
 };

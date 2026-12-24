@@ -492,6 +492,8 @@ WORDS.milkyway = {
     myv: "birds",
     mdf: "birds",
     ab: "other",
+    st: "other",
+    dsb: "birds",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -927,5 +929,7 @@ WORDS.milkyway = {
     myv: ["Каргонь Ки", "karɡonʲ ki"],  // Akusanat, entry Ки "Каргонь Ки: rus Млечный путь; fin linnunrata; def. 'Менельсэ ашо кикс, юты менеленть трокс ...'" IPA: regular Erzya Cyrillic reading in row style (ь = ʲ)
     mdf: ["Каргонь ки", "karɡənʲ ɡi"],  // Akusanat, entry ки "Каргонь ки, phonet kargəń gi; fin (astr.) linnunrata (also Мациень ки 'maćijəń ki')" IPA: source phonetic transcription 'kargəń gi'
     ab: ["Асар Рымҩа", "asar rəmɥa"],  // Abkhaz Wikipedia article 'Асар Рымҩа' "'''Асар Рымҩа''' — Адгьыли Амратә системеи ахьыҟоу агалактика ауп." IPA: row rule ы=ə, ҩ=ɥ (абаҩ /abaɥ)
+    st: ["Molala", "molala"],  // Freelang English-Sesotho online dictionary; RASC World Asterisms Project vol. 4, World Milky Way Names List v2025.2 (C. Ennis) "Freelang: Milky Way Molala | RASC: '... Spends the Night Molala Sesotho'" https://www.freelang.net/online/sesotho.php; IPA: Regular Sesotho orthography, as the row
+    dsb: ["ptaškowa droga", "ˈptaʃkɔwa ˈdrɔɡa"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "Milchstraße — ptaškowa droga f 3" https://www.dolnoserbski.de/dnw/woerterbuch/milchstrasse; IPA: Row's cells: droga /ˈdrɔɡa/ (road), ptašk /ptaʃk/ (bird); -owa per głowa /ˈɡwɔwa/
   },
 };

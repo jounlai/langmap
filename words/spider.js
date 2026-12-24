@@ -926,6 +926,10 @@ WORDS.spider = {
     crk: "plain",
     szy: "kakatu",
     cu: "pauk",
+    shy: "plain",
+    adi: "plain",
+    p_kor: "geomi",
+    p_dra: "plain",
   },
   family2: {
     ml: "plain",
@@ -1809,5 +1813,9 @@ WORDS.spider = {
     crk: ["ᐊᐱᐦᑫᐢ", "apihkeːs"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "apihkês … RapidWords categories: Spider (1.6.1.8) … NA-1 … apihkês- … -apihkêsim- spider CW Cree: Words" https://itwewina.altlab.app/search?q=apihk%C3%AAs; IPA: SRO→IPA as in the row (ê = eː). Syllabics from the itwêwina display.
     szy: ["kakatu", "kakatu"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "kakatu 蜘蛛" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography rule
     cu: ["паѫкъ", "paɔ̃kŭ"],  // English Wiktionary descendants "South Slavic: Old Church Slavonic: Cyrillic: паѭкъ, паѫкъ; Glagolitic: ⱂⰰⱘⰽⱏ (also Old East Slavic паѫкъ, паукъ); OCS паѫчина 'cobweb' (GORAZD)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/pa%C7%ABk%D1%8A; IPA: Row rule ѫ = ɔ̃ (кѫсати kɔ̃sati), ъ = ŭ (великъ velikŭ)
+    shy: ["baxxa", "baxːa"],  // French Wiktionary (Kaikki frwiktionary Chaoui dump), entry baxxa (with a native-speaker audio recording) "baxxa noun: "Araignée."" https://kaikki.org/frwiktionary/Chaoui/index.html; IPA: Row orthography: x=x, double consonant = length (axxam /axːam/)
+    adi: ["tarum", "tarum"],  // STEDT lexicon: Sun 1993 HCST (Padam [Abor]) "ta-rum | spider | Padam [Abor] | Sun J 93 HCST" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=spider&lg=Padam; IPA: Phonemic transcription in the source, with the hyphen removed.
+    p_kor: ["*kəmɨi", "kəmɨi"],  // StarLing Korean etymology database (EDAL, citing Nam 32, KED 84) "Proto-Korean: *kǝ̀mɨ́i Meaning: spider Russian meaning: паук Modern Korean: kǝmi Middle Korean: kǝ̀mɨ́i" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=spider&method_meaning=substring; IPA: Tones dropped as in the row; ǝ = ə (row *hyəl /hjəl)
+    p_dra: ["*cel-", "tʃel"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian : *cel-, *celand- (*-i-) Meaning : spider Proto-South Dravidian: *cIland- Proto-Telugu : *cel-[andi]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=spider&method_meaning=substring; IPA: Row rule c = tʃ (*cuṭV- /tʃuʈV, *ciy- /tʃij); first variant given
   },
 };

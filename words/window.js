@@ -884,6 +884,11 @@ WORDS.window = {
     osa: "plain",
     crx: "plain",
     kwk: "plain",
+    ar_lb: "shubbak",
+    ar_sy: "shubbak",
+    nus: "plain",
+    zdj: "door",
+    ty: "plain",
   },
   family2: {
     nl_be: "fenestra",
@@ -1723,5 +1728,10 @@ WORDS.window = {
     osa: ["okáhąpa", "okáhãpa"],  // Osage dictionary (Webonary, osage) "𐓂𐒼𐒰𐒹𐒰͘𐓄𐒰 [noun] window; pane of glass; window glass | ex: close the window" https://www.webonary.org/osage/; IPA: pronunciation field transliterated
     crx: ["dadintʼaz̲", "dadintʼaz"],  // Poser, Nak'albun Carrier Dictionary, entry 001133 "dadint'az̲ N window ... Dadint'az̲ whuts'un nenilh'en. She is looking at us from the window." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/001133.html; IPA: dictionary IPA [dadintʼaz̪]
     kwk: ["wa̱nda", "wənda"],  // FirstVoices Kwak'wala dictionary "wa̱nda | window" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=window&domain=translation&types=word; IPA: U'mista orthography: a̱→ə
+    ar_lb: ["شبّاك", "ʃubbeːk"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary in Beirut pronunciation "window, n. shubbek p. shbebik." https://archive.org/details/cu31924026888903; IPA: Crow transcription; Beirut imāla e written eː as in the row (Crow rimed → rmeːd)
+    ar_sy: ["شبّاك", "ʃubbaːk"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary + pronunciation note p.10 "window, n. shubbek p. shbebik. / 'In Beirut … elif is usually pronounced like the French e … Whereas, in Damascus, it has the sound of a in far, e.g. ulad, kan'" https://archive.org/details/cu31924026888903; IPA: Crow form with Damascus ā restored per Crow's own stated rule (cf. ar_jo/ar_ps ʃubˈbaːk)
+    nus: ["wärnyi̱n", "wərɲin"],  // Nuer Lexicon, English-Nuer dictionary 'window' → wärnyi̱n (noun) "wärnyi̱n noun 'window'" https://nuerlexicon.com/search.php?id=2038; IPA: Row spelling rules: ä = ə (mäc /məc), ny = ɲ; the breathy-voice mark on i̱ is dropped as the row drops it
+    zdj: ["ɗirisha", "ɗiriʃa"],  // fr.wiktionary 'fenêtre' translations "* {{T|zdj}} : {{trad|zdj|ɗirisha}}" https://fr.wiktionary.org/wiki/fen%C3%AAtre; IPA: Phonemic spelling: ɗ is implosive and sh = /ʃ/, as in the row (nɗema, shio /ʃio)
+    ty: ["haʻamāramarama", "haʔamaːɾamaɾama"],  // Russian Wiktionary 'окно' translation table "окно … таитянский: haʻamāramarama" https://ru.wiktionary.org/wiki/окно; IPA: Tahitian orthography rule the row uses: ʻ = ʔ, macron = long, r = ɾ, no stress (ʻōpū ʔoːpuː, faraoa faɾaoa)
   },
 };

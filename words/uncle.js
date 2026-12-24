@@ -702,6 +702,22 @@ WORDS.uncle = {
     fa_clas: "split",
     otk: "unknown",
     okz: "unknown",
+    zu: "split",
+    mad: "one",
+    ba: "unknown",
+    mas: "unknown",
+    mtq: "unknown",
+    zdj: "unknown",
+    rup: "unknown",
+    hsb: "unknown",
+    tlh: "split",
+    dsb: "unknown",
+    chr: "unknown",
+    p_hmx: "unknown",
+    pban: "unknown",
+    pura: "split",
+    psem: "split",
+    paus: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1346,5 +1362,21 @@ WORDS.uncle = {
     fa_clas: ["عم", "ʔamm"],  // Steingass, A Comprehensive Persian-English Dictionary (1892), p. 865 (DSAL) "عم ʻamm A father's brother, a paternal uncle (also p. 868: عمو ʻammū A paternal uncle)" https://dsal.uchicago.edu/dictionaries/steingass/; IPA: Arabic ʿayn rendered as glottal stop as in the row's عشق ʔiʃq, عنکبوت ʔankabuːt; doubled m. Father's brother per map rule; mother's brother is خال (Steingass)
     otk: ["𐰲𐰃", "etʃi"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. éçi: (archive.org); Kül Tegin inscription E 14 "éçi: ... means 'a close male relative younger than one's father and older than oneself', i.e. both '(junior) paternal uncle' and 'elder brother' ... Türkü viii eçi:m xağan olurtı: 'my (junior) paternal uncle ascended the" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Runic spelling as in the inscription (𐰲𐰃𐰢 ečim, initial e unwritten); č = tʃ as in the row
     okz: ["អ្មា", "maː"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. ʼmā "ʼmā /maː/. [Ang. ʼmā ~ ʼma; mod. មា mā 'n. uncle (younger brother of one's father or mother)'] n. Younger brother of either parent, younger uncle. Cf. Angkorian ʼpe. K.1029:5 (A.D. 744), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner. Note for reviewer: the term splits by age, not by side (younger brother of either parent); the elder uncle term is Angkorian ʼpe
+    zu: ["umalume", "umalume"],  // fr.wiktionary 'oncle' translation table, Zulu "{{trad+|zu|umalume}}" https://fr.wiktionary.org/wiki/oncle; IPA: Regular Zulu orthography as the row already uses (umama /umama/)
+    mad: ["paman", "pamãn"],  // fr.wiktionary 'paman' (madurais), ref. Davies 2010 A Grammar of Madurese "'''paman''' {{pron|pa.mãn|mad}} # (famille) Oncle." https://fr.wiktionary.org/wiki/paman; IPA: French Wiktionary pronunciation pa.mãn
+    ba: ["ағай", "aˈʁaj"],  // Russian Wiktionary (via kaikki.org ruwiktionary Bashkir dump), entry ағай "ағай [ɑ.ˈʁɑj] — noun — старший брат; дядя (родственник или любой мужчина старшего возраста по отношению ко всем младшим...)" https://kaikki.org/ruwiktionary/Башкирский/; IPA: Wiktionary IPA, ɑ written a as in the row (әсәй /æˈsæj/, ашау /aˈʃaw/)
+    mas: ["apiyio", "apijio"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry apiyíó "apiyíó ... n. 1 • Mother's brother; uncle. See: ápuyia ‘Uncle’." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Dictionary orthography, tones dropped; y = /j/
+    mtq: ["ô", "o"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry ô (pron) "ô — pron — Chú. (cf. bác — bác)" https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: ô = /o/ (pổ /po/); no tone. Glossed by Vietnamese chú, which is this map's vi cell
+    zdj: ["mdjomba", "mdʒomba"],  // fr.wiktionary 'oncle' translations "* {{T|zdj}} : {{trad|zdj|mdjomba}}" https://fr.wiktionary.org/wiki/oncle; IPA: Phonemic spelling: dj = /dʒ/, as in the row (djwai /dʒwai)
+    rup: ["lalã", "ˈlalə"],  // GiellaLT dict-rup-ron (all_rupron.xml, entry 13859) "<c id="1">lalâ</c> <c id="2">unchi</c>" https://github.com/giellalt/dict-rup-ron; IPA: the source writes â, the row's spelling is ã (both /ə/); unstressed final -ã with penultimate stress, as in the row's mumã /ˈmumə
+    hsb: ["wuj", "wuj"],  // de.wiktionary Onkel, translation table (Obersorbisch) ""{{Ü|hsb|wuj}}"" https://de.wiktionary.org/wiki/Onkel; IPA: Regular Upper Sorbian orthography: w = /w/, u = /u/, j = /j/; a single syllable, so no stress mark is needed
+    tlh: ["'IrneH / tennuS", "ʔɪrnɛx / tʰɛnnuʂ"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source HQ 9.3 (Sep. 2000) "'IrneH | n:being | uncle (mother's brother) | HQ 9.3, Sep. 2000; tennuS | n:being | uncle (father's brother) | HQ 9.3, Sep. 2000" https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: '=ʔ, I=ɪ, e=ɛ, H=x, t=tʰ, S=ʂ (SoS /ʂoʂ/); two words because Klingon splits by side (the A / B rule)
+    dsb: ["wujk", "ujk"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), Sorbisches Institut "Onkel — wujk m 19" https://www.dolnoserbski.de/dnw/woerterbuch/onkel; IPA: Lower Sorbian spelling rule the row already uses: word-initial wu- = /u/ (row: wumrěś /ˈumrʲɪɕ/, from Wiktionary IPA); j=/j/
+    chr: ["ᎡᏚᏥ", "edudʒi"],  // Cherokee-English Dictionary online (cherokeedictionary.net): CWL and NOQ lists; CED ᎤᏚᏥ "ᎡᏚᏥ | etutsi | uncle | cwl ; ᎡᏚᏥ | uncle | noq ; ᎤᏚᏥ | ututsi | u2du2ji | his uncle | ced" https://www.cherokeedictionary.net/jsonsearch/en/uncle; IPA: CED tone form u2du2ji gives d and dʒ; the e- form matches the row's mother cell ᎡᏥ /edʒi/
+    p_hmx: ["*jæuˣ", "jæu"],  // Ratliff 2010, Hmong-Mien Language History, §4.12 PHM *j- "4.12 *j- PHM *j- … 1. uncle *jæuX ʑu5 ʑo4 - - - ja2 jo4 jou4 jɔu4" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Row convention: tone X written ˣ, dropped in IPA
+    pban: ["*máádʊ́mè", "máádʊ́mè"],  // English Wiktionary Reconstruction:Proto-Bantu/máádʊ́mè "*máádʊ́mè class 1a (plural *bàmáádʊ́mè class 2): maternal uncle. From *máá ('my mother') + *dʊ́mè ('male'). Literally 'my male mother.'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/máádʊ́mè; IPA: Reconstruction notation; class 1a noun has no prefix to strip
+    pura: ["*ćečä", "tɕetʃæ"],  // StarLing Uralic etymology database (uralet, after Rédei UEW), No. 61 "Proto: *ćečä ... English meaning: uncle German meaning: Onkel Finnish: setä 'Onkel, Oheim (väterlicherseits)' Saam (Lapp): čäcce (N) 'father's brother, paternal uncle'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Curalic%5Curalet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Reconstruction notation with the row's values ć = tɕ (*ićä / itɕæ), č = tʃ (*čäke / tʃæke), ä = æ; father's brother, as the split rule wants
+    psem: ["*ʕamm-", "ʕamm"],  // Militarev, StarLing Semitic etymology database (semet), No. 26 "Proto-Semitic: *ʕamm- Meaning: 'relative' 1, 'uncle' 2, 'ancestor' 3 Hebrew: ʕam 1 Arabic: ʕamm- 2 Mehri: ʔom 3" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Reconstruction notation in the row's style (*ʔimm- / ʔimm); Arabic ʕamm is the father's brother, as the split rule wants
+    paus: ["*mamah", "mamah"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD), cognate set 30906 "PAN *mamah father's brother ... Atayal mama uncle, brother of father or mother ... PMP *mama parent's younger sibling, junior uncle" https://acd.clld.org/cognatesets/30906; IPA: Reconstruction notation as printed; father's brother, as the split rule wants
   },
 };

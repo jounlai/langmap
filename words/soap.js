@@ -719,6 +719,12 @@ WORDS.soap = {
     tiw: "plain",
     sma: "sapo",
     ruq: "sapo",
+    zh_wh: "feizao",
+    zdj: "sabun",
+    ltg: "sapo",
+    mdf: "sapo",
+    frp: "sapo",
+    ik: "plain",
   },
   family2: {
     zh_cq: "plain",
@@ -1449,5 +1455,11 @@ WORDS.soap = {
     tiw: ["jikiringini", "dʒikiɾiŋini"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "jikiringini masculine noun. 1 • soap tree. Alphitonia excelsa. When people rub the leaves together in water it produces a lather like soap ... 2 • soap. See: jikira; jikiringa. Category: Introduced items." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (j→dʒ, r→ɾ, ng→ŋ). Related to jikira 'froth' and jikiringa 'foam'.
     sma: ["såapa", "ˈsoɒpa"],  // Norwegian–Southern Sámi dictionary (Giellatekno), giellalt dict-nob-sma, N_nobsma.xml "<l pos="N">såpe</l> → <t>såapa</t> / <t>såapoe</t> (also tjoele, tjåale)" https://github.com/giellalt/dict-nob-sma/blob/main/src/N_nobsma.xml; IPA: Row convention: åa = /oɒ/ (måaroe /ˈmoɒruʌ/, jåarta /ˈjoɒrta/)
     ruq: ["săpun", "səˈpun"],  // Th. Capidan, Dicționar meglenoromân "Săpún n. Săpun. Leà un călop di săpun, 8/38. [Derivat: săpundzí m. = vânzător de săpun] — Din lat. sapo, -onem" https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: regular orthography as in row (ă = ə); final stress as in Capidan headword
+    zh_wh: ["肥皂", "fei˨˩˧ tsau˧˥"],  // Wiktionary Module:dialect synonyms/zh/肥皂 (Wuhan row) + MCPDict 武汉.tsv syllabary "["Wuhan"] = { "肥皂" }; MCPDict 武汉: 肥 f ei 213 陽平; 皁 ts au 35 去" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/肥皂; IPA: Wuhan syllabary readings (tones 213 / 35) in row's tone-letter style (row: 叶子 ie˨˩˧)
+    zdj: ["saɓuni", "saɓuni"],  // fr.wiktionary 'savon' translations "* {{T|zdj}} : {{trad|zdj|saɓuni|tr=sabuni}}" https://fr.wiktionary.org/wiki/savon; IPA: Phonemic spelling with implosive ɓ, as in the row's mɓa /mɓa
+    ltg: ["zīpis", "ˈzʲiːpʲis"],  // Russian Wiktionary 'zīpis' (Latgalian) + ru.wikt 'мыло' translation table (ltg=zīpis) "zīpis — (латгальский) мыло" https://ru.wiktionary.org/wiki/zīpis; IPA: Latgalian orthography rule the row uses: consonants palatalised before ī/i (zīds zʲiːts, pīns pʲiːnts), initial stress
+    mdf: ["сапонь", "ˈsaponʲ"],  // Russian Wiktionary 'мыло' translation table "мыло … мокшанский: сапонь" https://ru.wiktionary.org/wiki/мыло; IPA: Moksha Cyrillic rule the row uses: -онь = onʲ, initial stress (нармонь ˈnarmonʲ, копорь ˈkopərʲ)
+    frp: ["savòn", "saˈvɔ̃"],  // French Wiktionary 'savòn' (francoprovençal), via kaikki.org frwiktionary Francoprovençal extract "savòn \sa.ˈvɔ̃\ nom — Savon. (Du latin sapo)" https://fr.wiktionary.org/wiki/savòn; IPA: Source IPA, syllable dot dropped, as the row writes it (pêsson peˈsɔ̃)
+    ik: ["iqaqqun", "iqaqːun"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012); ru.wiktionary 'мыло' translation table (ik: iqaqqun) "iqaqqun n. bar of soap. / soap, bar of ~ n. iqaqqun" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule; qq→qː as in qimmiq /qimːiq/
   },
 };

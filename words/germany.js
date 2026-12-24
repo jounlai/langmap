@@ -585,6 +585,8 @@ WORDS.germany = {
     ar_tn: "alemanni",
     sg: "other",
     crk: "other",
+    nan_pn: "deutsch",
+    fkv: "other",
   },
   routes: {
     deutsch: {"color":"#0891b2","emoji":"🗣️","en":"the Germans' own word","ja":"ドイツ人の自称","ko":"독일인의 자칭","zh":"德国人的自称","yue":"德國人嘅自稱","vi":"tên tự gọi của người Đức","th":"ชื่อที่ชาวเยอรมันเรียกตัวเอง","id":"sebutan orang Jerman sendiri","hi":"जर्मनों का अपना शब्द","de":"die Selbstbezeichnung","fr":"le nom que se donnent les Allemands","it":"il nome che si danno i tedeschi","es":"el nombre que se dan los alemanes","pt":"o nome que os alemães se dão","ru":"самоназвание немцев","uk":"самоназва німців","ar":"اسم الألمان لأنفسهم","he":"השם שהגרמנים קוראים לעצמם","sw":"jina la Wajerumani wenyewe"},
@@ -1110,5 +1112,7 @@ WORDS.germany = {
     ar_tn: ["ألمانيا", "almaːnjaː"],  // Ben Abdelkader et al., Peace Corps English–Tunisian Arabic Dictionary (1977), ERIC ED183017, https://archive.org/details/ERIC_ED183017 ""GERMANY (alma:nya:)"" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Source transcription alma:nya: (colon = length, y = j) [verifier: Confirmed: 'GERMANY (alma:nya:)'. URL corrected.]
     sg: ["Zâmani", "zamani"],  // SIL Webonary Sango dictionary "Zâmani: Allemagne" https://cloud-api.webonary.org/v1/search/entry/sango?text=Allemagne; IPA: Row rule: plain orthography; the circumflex is tone and is dropped in IPA (lâ la, nyâü ɲau).
     crk: ["ᐲᐚᐱᐢᑿᐢᑐᑎᓂᓈᕽ", "piːwaːpiskwastotininaːhk"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001); same form as the cr row's germany cell (locative 'among the Germans') "pîwâpiskwastotininâhk — form of pîwâpiskwastotin NA-1: German, German person (CW)" https://itwewina.altlab.app/search?q=pîwâpiskwastotininâhk; IPA: SRO to IPA; identical to the cr row /piːwaːpiskwastotininaːhk
+    nan_pn: ["德國", "tek˧ kɔk˧"],  // Timothy Tye, English–Penang Hokkien vocabulary + MCPDict 檳城閩南話 "Germany : (noun) Tek1 Kok3; MCPDict 檳城: 德 tek7, 國 kɔk7" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Tone 7 (陰入) = ˧ as row 中國 kɔk˧
+    fkv: ["Tyskä / Tuiska", "ˈtyskæ / ˈtuiskɑ"],  // Giellatekno Kven–Norwegian dictionary source (giellalt/dict-fkv-nob, src/Prop_fkvnob.xml) "<l pos="N" sem_type="Plc" type="Prop">Tyskä</l> ... <t>Tyskland</t>; <l ... type="Prop">Tuiska</l> ... <t>Tyskland</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/Prop_fkvnob.xml; IPA: Row Finnic orthography: ä = æ, a = ɑ (rinta ˈrintɑ), initial stress; both forms from the same source
   },
 };

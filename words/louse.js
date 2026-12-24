@@ -832,6 +832,21 @@ WORDS.louse = {
     pmay: "plain",
     pban: "plain",
     otk: "bit",
+    ar_sd: "qaml",
+    ar_tn: "qaml",
+    ar_lb: "qaml",
+    co: "plain",
+    an: "plain",
+    fkv: "taje",
+    win: "plain",
+    arp: "plain",
+    lkt: "plain",
+    cay: "plain",
+    p_tun: "plain",
+    pkar: "til",
+    p_hmx: "plain",
+    psem: "qaml",
+    pmng: "bogesun",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1626,5 +1641,20 @@ WORDS.louse = {
     pmay: ["*ʔukʼ", "ʔukʼ"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section LOUSE "LOUSE — pM *7uk' [2]: WASw utx' piojo; YUK uk' piojo; pCh *7uch' '// head louse' [K&N 593]; TZO uch'; CHJ uk'; QAN uk' piojo" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J 7 = ʔ and ' = ʼ, written as the row writes *ʔejqʼ, *kikʼ
     pban: ["*-dá", "-dá"],  // Bastin et al., Bantu Lexical Reconstructions 3 (RMCA online), no. 780 "MAIN 780 *dá H (N 9/10) English louse French pou — Regions 3: Ce NE SE; Zones 7: D E F J M N S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=louse; IPA: BLR form with its tone (H, image code aA = á), written as a stem with hyphen as the row does (*-bùmò)
     otk: ["𐰋𐰃𐱅", "bit"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. bit (archive.org) "bit originally 'louse', but also used for 'bug' and other parasites ... Uyğ. viii ff. Man.-A tonnun biti 'body (lit. clothes) louse' M I 8, 14: Xak. xı bit al-qaml 'louse'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; runic b² + i + t² as the row spells bitig 𐰋𐰃𐱅𐰃𐰏
+    ar_sd: ["قملة", "gamla"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Louse. Gamla' "louse (insect) | gamLa | –aat (collective gamuL 'louse/lice')" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization gamLa, Sudanese g for ق; singulative like the ar/ar_eg قملة cells
+    ar_tn: ["قملة", "qamla"],  // Peace Corps English-Tunisian Arabic Dictionary (1977), ERIC ED183017 "LOUSE n.f.sg. (qamla) pl. (qamla:t) coll. (qmal)" https://archive.org/details/ERIC_ED183017; IPA: Peace Corps transcription qamla, read directly
+    ar_lb: ["قملة", "ˈʔamle"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary in Beirut pronunciation "louse, n. "amli p. "ami." https://archive.org/details/cu31924026888903; IPA: Crow transcription (" = ʔ, final -i = -e as in the row's ˈʔiʃre); same reading as the existing ar_sy cell
+    co: ["pidochju", "piˈdɔcu"],  // French Wiktionary 'pou', translation table "{{T|co}} : {{trad+|co|pidochju}}" https://fr.wiktionary.org/wiki/pou; IPA: Row's spelling rule chj = /c/ (ochju /ˈocu/, ghjinochju /ɟiˈnɔcu/, spechju /ˈspɛcu/); stressed open ɔ follows ghjinochju
+    an: ["pegollo", "peˈɣoʎo"],  // es.wiktionary, entry 'pegollo' (Aragonese section); also the Spanish page 'piojo' translation table lists an: pegollo, pedullo "== {{lengua|an}} == ... {{sustantivo|an}} ;1: {{plm|piojo}}" https://es.wiktionary.org/wiki/pegollo; IPA: Regular Aragonese spelling as the row already uses it: g between vowels is ɣ (cf. güeso /ˈɣweso/), ll is ʎ (cf. camello /kaˈmeʎo/), stress on the second-to-last syllable
+    fkv: ["täi", "ˈtæi"],  // Giellatekno Kven–Norwegian dictionary (dict-fkv-nob N_fkvnob.xml) "<l pos="N">täi</l> ... <t pos="N">lus</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic spelling as the row uses it (äiti /ˈæiti/)
+    win: ["hee", "heː"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "hée2 n. flea, louse. animal insect ... hee hoociire 'Some of these people have lice.' / English index: louse n. hée" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular Hocąk orthography
+    arp: ["betéi", "betéi"],  // Arapaho Lexical Dictionary (Univ. of Colorado) + Cowell et al. 2012 print dictionary "betei (na.oblposs) "flea, louse (one's)" underlying form: beté.i; pl beté.iwo'; sense 2 "(one's) louse (on the human body)". Print: LOUSE anim. noun; betei, pl. beteiwo'" https://verbs.colorado.edu/arapaho/public/view_search; IPA: accented form from Lexical Dictionary underlying form
+    lkt: ["héya", "héja"],  // French Wiktionary Lakota entry (via kaikki.org/frwiktionary Lakota) "héya — nom — Pou (animal). \ˈheja\" https://kaikki.org/frwiktionary/Lakota/index.html; IPA: fr.wiktionary pronunciation \ˈheja\; row marks stress with acute (héja)
+    cay: ["ohsgéhaʼ", "ohskéhaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[hsgeha] ohsgéhaˀ ‘louse’" https://langsci-press.org/catalog/book/398; IPA: row convention hsg → hsk (ga̱hsgwa:ʼ /ɡḁhskwaːʔ, ohsgyę́ʼda:ʼ /ohskjɛ̃́ʔdaːʔ)
+    p_tun: ["*kumke", "kumke"],  // Starostin, Tungus-Manchu etymology database (StarLing /data/alt/tunget) "Proto-Tungus-Manchu: *kumke Meaning: louse Evenki: kumke ... Even: kumke ... Negidal: kumke ... Oroch: kume Udighe: kumuge" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2falt%2ftunget&text_meaning=louse&method_meaning=substring; IPA: Reconstruction notation, letters equal IPA
+    pkar: ["*ṭil-", "tʼil"],  // Klimov 1998, Etymological Dictionary of the Kartvelian Languages, p.188 (cited in Wiktionary Reconstruction:Proto-Kartvelian/ṭilʿ-) "*ṭilʿ- 'louse' ... Georgian ტილი (ṭili), Mingrelian ტი (ṭi), Svan ტიშ (ṭiš). Klimov, G. A. (1998), "*ṭil-", Etymological Dictionary of the Kartvelian Languages, page 188" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/ṭilʿ-; IPA: Klimov notation; ṭ = ejective tʼ as the row writes č̣ → tʃʼ, c̣ → tsʼ; hyphen dropped
+    p_hmx: ["*ntshjeiˣ", "ntsʰjei"],  // Ratliff 2010, Hmong-Mien Language History (cited in Wiktionary Reconstruction:Proto-Hmong-Mien/ntshjeiˣ) "*ntshjeiˣ noun: louse (of head). References: Ratliff, Martha (2010), Hmong-Mien Language History" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/ntshjeiˣ; IPA: Ratliff notation; row drops tone marks and writes aspiration as ʰ (*S-phreiˣ → S-pʰrei)
+    psem: ["*ḳaml-", "qaml"],  // StarLing Semitic etymology database (semet, Militarev & Kogan) "Proto-Semitic: *ḳaml- ~ *ḳalm- Meaning: louse; Eblaitic ga-ma-tum interpreted as /ḳalmatum/ 'pidocchio'" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=louse&method_meaning=substring; IPA: Reconstruction notation; ḳ = q as in row's horn *ḳarn- /qarn; first variant
+    pmng: ["*böɣe-sü", "bøɣesy"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *böɣe-sü Meaning: louse; Written Mongolian: bögesü(n) (L 125); Khalkha: bȫs(ön)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=louse&method_meaning=substring; IPA: Reconstruction notation; ö = ø, ü = y as in row's ash *hüne-sü /hynesy
   },
 };

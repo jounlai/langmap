@@ -637,6 +637,17 @@ WORDS.dig = {
     ptrk: "karz",
     pmng: "malta",
     pkar: "plain",
+    mg: "plain",
+    ar_lb: "hapar",
+    ar_sy: "hapar",
+    li: "grabana",
+    pnt: "plain",
+    rue: "kopati",
+    tab: "plain",
+    yur: "plain",
+    ie: "fodere",
+    xqa: "karz",
+    nmn: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1242,5 +1253,16 @@ WORDS.dig = {
     ptrk: ["*Kaŕ-", "Kaŕ"],  // StarLing Turkic etymology database (turcet; EDAL), entry Proto-Turkic *Kaŕ- "Proto-Turkic: *Kaŕ- Meaning: 1 to dig 2 to scrape, scratch 3 plane ... Old Turkic: qaz- (OUygh.) 1 ... Turkish: kaz- 1,2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&table=0&text_meaning=dig&method_meaning=substring; IPA: Reconstruction notation; ŕ kept as in the row's *köŕ /køŕ; capital K is EDAL's mark for k/g uncertainty, read k as the row's other EDAL cells [verifier: The entry is confirmed: StarLing turcet '*Kaŕ- Meaning: 1 to dig'. But the row has no rule for EDAL's capital K, which marks k/g uncertainty, so reading it as k]
     pmng: ["*malta-", "malta"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *malta- Meaning: to dig ... Written Mongolian: malta- ... Middle Mongolian: malta- (SH) Khalkha: malta-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=dig&method_meaning=substring; IPA: Reconstruction notation read as written, like the row's *ire- /ire
     pkar: ["*txar-", "txar"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 176 and EWK 171-172 "Proto-Kartvelian: *(ś)txar-/(ś)txr ... English meaning: to dig, excavate Georgian: txar/txr Megrel: (n)txo(r) Svan: štxar/štxr Laz: (n)txo(r) Notes and references: ЭСКЯ 176, EWK 171-172 (*txar- / *txr-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fkart%2fkartet&table=0&text_meaning=dig&method_meaning=substring; IPA: Klimov's EWK form *txar- read as written, like the row's *ɣar- /ɣar
+    mg: ["mihady", "miˈhadi"],  // Malagasy Dictionary and Encyclopedia of Madagascar (motmalgache.org), entry mihady "mihady, verbe actif: to dig, to delve ... creuser, fouiller" https://motmalgache.org/bins/teny2/mihady; IPA: Regular Malagasy orthography with the row's mi- verb style and penultimate stress (cf. manasa /maˈnasa/, final y = i)
+    ar_lb: ["يحفر", "jiħfuɾ"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary (Beirut pronunciation) "dig, v. a. bihfur, hafert, hfur p.p. mahfur." https://archive.org/details/cu31924026888903; IPA: Crow transcription; 3sg imperfect without b- as in the row [verifier: Crow confirms 'dig, v. a. bihfur, hafert, hfur'. The ar_lb row writes r as ɾ (naːɾ, beːɾid, jiʃɾab, matˤaɾ), so the IPA is jiħfuɾ, not jiħfur]
+    ar_sy: ["يحفر", "jiħfur"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary "dig, v. a. bihfur, hafert, hfur p.p. mahfur." https://archive.org/details/cu31924026888903; IPA: Crow transcription; 3sg imperfect without b- as in the row; no ā in the imperfect, so Beirut and Damascus agree
+    li: ["grave", "ˈɣraːvə"],  // Limburgish Wiktionary, 'grave', Mofers section; cites Bakkes, Mofers Waordebook (2007) p.143 "grave /ɣrá:və/ # e gaat inne gróndj make (meis mit e wirktuug, wie 'n sjöp of e graafmesjien)" https://li.wiktionary.org/wiki/grave; IPA: li.wiktionary IPA, tone dropped, with ɣ as in row veugel /ˈvøːɣəl/
+    pnt: ["σκάφτω", "ˈskafto"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 17867 "σκάφτω [Ρήμα] Προφορά: σκάφτω — σκάβω; Προέλευση: από το αρχαίο ρήμα σκάπτω" https://linguapontica.gr/word/?id=17867; IPA: Regular Greek orthography; 1sg citation form like row's πίνω ˈpino
+    rue: ["копати", "koˈpatɪ"],  // Rusyn Wikipedia 'Список Сводеша' (to dig row, Русинскый column) "|c=en| to dig ... |с=rue| копати" https://rue.wikipedia.org/wiki/Список_Сводеша; IPA: Rusyn Cyrillic letter for letter, infinitive -ти = tɪ as row's їсти ˈjistɪ, спати ˈspatɪ; penultimate stress
+    tab: ["йибккуб", "jibkːub"],  // Russian Wiktionary (kaikki ruwiktionary Табасаранский) "йибккуб verb :: копать, рыть"; IPA: row orthography rule: й=j, -уб verb form as ипӏуб/убхъуб; doubled кк = tense kː (Dagestani convention, as Lak row ттурлу tːurlu)
+    yur: ["lekwtemehlekʼ", "lekʷtemeɬekʼ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'dig' "lekwtemehl dig ... lekwtemehlek' I dig" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Regular Yurok orthography as in the row: kw=kʷ, hl=ɬ, '=ʼ (row: hekwsaʼ /hekʷʂaʔ/, chaahl /tʃaːɬ/). Verb in the 1sg -ek' form the row uses (nepekʼ eat, chweenkepekʼ say)
+    ie: ["fossar", "foˈsar"],  // Kemp & Pope, English-Interlingue Dictionary (1958), ne-alinome digital edition "DIG#v.#fossar#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Row conventions: infinitive stressed on final syllable (morder /morˈder/), double consonant written single (blatte /ˈblate/)
+    xqa: ["qazı-", "qazɯ"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *Kaŕ- Meaning: 1 to dig 2 to scrape, scratch ... Karakhanid: qaz- (KB), qazɨ- (MK) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=dig; IPA: row writes ɨ as ı /ɯ (yaqšı /jaqʃɯ), verb stem with hyphen (oltur-)
+    nmn: ["qàla", "qala"],  // StarLing Bushman (Taa) etymology database (xooet), after Traill 1994 !Xóõ dictionary p.178 "Proto-Taa: *qàra Meaning: to dig !Xoong: qàla -sà ... References: Bleek 257, 299; Traill 178" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=to%20dig; IPA: Traill orthography; row drops tone marks (ǃqhàa /ǃqʰaː)
   }
 };

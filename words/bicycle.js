@@ -439,6 +439,23 @@ WORDS.bicycle = {
     osa: "plain",
     ie: "two",
     vep: "plain",
+    so: "plain",
+    sn: "plain",
+    rn: "cart",
+    bem: "plain",
+    kab: "plain",
+    li: "plain",
+    fur: "plain",
+    lij: "plain",
+    tet: "two",
+    se: "plain",
+    lad: "two",
+    crk: "plain",
+    cr: "plain",
+    kl: "plain",
+    ch: "two",
+    pms: "plain",
+    lkt: "plain",
   },
   family2: {
     de: "wheel",
@@ -832,6 +849,23 @@ WORDS.bicycle = {
         osa: "plain",
         ie: "loan",
         vep: "plain",
+        so: "plain",
+        sn: "plain",
+        rn: "loan",
+        bem: "plain",
+        kab: "plain",
+        li: "plain",
+        fur: "plain",
+        lij: "plain",
+        tet: "loan",
+        se: "plain",
+        lad: "loan",
+        crk: "plain",
+        cr: "plain",
+        kl: "plain",
+        ch: "loan",
+        pms: "plain",
+        lkt: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1213,6 +1247,23 @@ WORDS.bicycle = {
         osa: "plain",
         ie: "bicycle",
         vep: "plain",
+        so: "plain",
+        sn: "plain",
+        rn: "gari",
+        bem: "plain",
+        kab: "plain",
+        li: "plain",
+        fur: "plain",
+        lij: "plain",
+        tet: "bicyclette",
+        se: "plain",
+        lad: "bicyclette",
+        crk: "plain",
+        cr: "plain",
+        kl: "plain",
+        ch: "bicyclette",
+        pms: "plain",
+        lkt: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1603,5 +1654,22 @@ WORDS.bicycle = {
     osa: ["hcéðe álįį", "htséðe álĩː"],  // Osage dictionary (Webonary, slug 'osage') "𐓊𐒷𐓍𐒷 𐒰𐒿𐒻͘ 𐓋𐒷́𐓍𐒷 𐒰́𐒿𐒻̄͘ noun 1 bicycle" https://cloud-api.webonary.org/v1/search/entry/osage?text=bicycle; IPA: script EHTSA E(acute) DHA E, A(acute) LA I(macron, nasal) = hcéðe álįį; macron = long unstressed (cf. 𐒻̄𐒽𐓂́ = row iihkó); hc→hts (row hcí /htsí/)
     ie: ["bicicle", "biˈtsikle"],  // Interlingue Wiktionary, Apéndice:anglés-interlingue b "BICYCLE -- bicicle" https://ie.wiktionary.org/wiki/Apéndice:anglés-interlingue_b; IPA: regular Interlingue orthography/stress rule (stress on vowel before final consonant cluster; c before i = ts), as in row samples
     vep: ["velokezr", "ˈvelokezr"],  // VepKar (Open corpus of Veps and Karelian languages, Karelian Research Centre RAS), lemma 33367 "velokezr, Veps, Noun ... 2 meaning: Russian: велосипед, English: bike. Example: Voded ei telustagoi hänele huzaita velokezral külädme" http://dictorpus.krc.karelia.ru/en/dict/lemma/33367; IPA: regular New Written Veps orthography; initial stress as in row (vezi /ˈvezi/)
+    so: ["baaskiil", "baːskiːl"],  // de.wiktionary Fahrrad, Somali translation + fr.wiktionary bicyclette, Somali translations + ru.wiktionary велосипед (so=baskiil) "de: {{Ü|so|baaskiil}}; fr: {{trad-|so|baskiil}} {{trad-|so|baaskiil}} {{trad-|so|baashkiil}}" https://de.wiktionary.org/wiki/Fahrrad; IPA: Regular Somali spelling as the row uses it: double vowels are long (hooyo hoːjo)
+    sn: ["bhasikoro", "b̤asikoro"],  // fr.wiktionary bicyclette, Shona translation + ru.wiktionary велосипед (sn=bhásikoro) "fr: {{trad-|sn|bhasikoro}}; ru: |sn=[[bhásikoro]]" https://fr.wiktionary.org/wiki/bicyclette; IPA: Regular Shona spelling: bh is the breathy-voiced b̤ (plain b is implosive ɓ). The row does not mark tone (mvura mʋura)
+    rn: ["igare", "iɡaːɾe"],  // en.wiktionary igare (Rwanda-Rundi, the entry that covers Kirundi) "==Rwanda-Rundi== Seemingly from Swahili gari. Noun {{rw-noun|igǎre|5}} # bicycle" https://en.wiktionary.org/wiki/igare; IPA: The tonal citation igǎre marks a long vowel (caron = long rising). The row marks length (amazi amaːzi) and writes r as ɾ
+    bem: ["icinga", "itʃiŋɡa"],  // MacArthur-Bates CDI short form for Traditional and Town Bemba (Zambia), Stanford MB-CDI, item 66 "66 icinga — bicycle" https://mb-cdi.stanford.edu/documents/MB-CDI_Final_Bemba_for_Dissemination.pdf; IPA: Regular Bemba orthography (c=/tʃ/, ng=/ŋɡ/), as in the row's icipelebesha /itʃipelebeːʃa/ and mulungu /muluŋɡu/
+    kab: ["avilu", "avilu"],  // fr.wiktionary 'vélo', translation table "{{T|kab}} : avilu (m), izziwet (m)" https://fr.wiktionary.org/wiki/v%C3%A9lo; IPA: Regular Kabyle Latin orthography, letter for letter, as in the row's aman /aman/
+    li: ["fiets", "fits"],  // Limburgish Wiktionary (li.wiktionary), entry fiets, Mofers section, citing Bakkes, Mofers Waordebook (2007) p. 121 "'''fiets''' m /fits/ ... Bakkes, Pierre: Mofers Waordebook (2007); p. 121" https://li.wiktionary.org/wiki/fiets; IPA: IPA as stated in the source
+    fur: ["biciclete", "bitʃiˈklete"],  // de.wiktionary 'Fahrrad' translations "{{Ü|fur|biciclete}}, {{Ü|fur|bici}}" https://de.wiktionary.org/wiki/Fahrrad; IPA: Friulian spelling is regular: ci = /tʃi/, penultimate stress, as in the row's aghe /ˈaɡe
+    lij: ["biçiclétta", "bisiˈkletta"],  // de.wiktionary 'Fahrrad' translations "{{Ü|lij|biçiclétta}} {{Ü|lij|biciclétta}}" https://de.wiktionary.org/wiki/Fahrrad; IPA: Genoese spelling: ç = /s/, é marks the stressed /e/, double consonants kept as geminates as in the row (gàtto /ˈɡattu)
+    tet: ["bisikleta", "bisiˈkleta"],  // de.wiktionary 'bisikleta' (Tetum), citing Tschanz, Wörterbuch Deutsch-Tetum 2020 p.71 and the Tetun National Dictionary "bisikleta (Tetum) IPA bisiˈkleta — Fahrrad; Ha'u hakarak sosa bisikleta ida." https://de.wiktionary.org/wiki/bisikleta; IPA: Dictionary IPA from the de.wiktionary Aussprache section
+    se: ["sihkkel", "ˈsihːkel"],  // fr.wiktionary 'sihkkel' (Same du Nord); de.wiktionary Fahrrad translations {{Ü|se|sihkkel}} "'''sihkkel''' {{phono|ˈsihːkel|se}} # Bicyclette, vélo." https://fr.wiktionary.org/wiki/sihkkel; IPA: fr.wiktionary phonemic transcription
+    lad: ["bisikleta", "bisikleta"],  // Living Dictionaries, Djudeo-espanyol dictionary, entry bisikleta; de.wiktionary Fahrrad translations {{Ü|lad|bisikleta}} "bisikleta (f) [bisiˈkleta] — bicycle, noun" https://livingdictionaries.app/djudeoespanyol/entry/a6WnfwLufojtqMimmv5G; IPA: Living Dictionaries phonetic [bisiˈkleta]; stress mark dropped to match the row (agua /aɣwa)
+    crk: ["ᒉᐦᒐᐹᒋᑲᓂᐢ", "tʃeːhtʃapaːtʃikanis"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "cêhcapâcikanis- bicycle, small bike CW (ᒉᐦᒐᐹᒋᑲᓂᐢ, Naming word)" https://itwewina.altlab.app/search?q=bicycle; IPA: SRO → IPA, c=tʃ, ê=eː, â=aː, as in the row
+    cr: ["ᒉᐦᒐᐹᒋᑲᓂᐢ", "tʃeːhtʃapaːtʃikanis"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "cêhcapâcikanis- bicycle, small bike CW (ᒉᐦᒐᐹᒋᑲᓂᐢ, Naming word)" https://itwewina.altlab.app/search?q=bicycle; IPA: SRO → IPA; the cr row uses the Plains Cree forms
+    kl: ["sikkili", "sikːili"],  // de.wiktionary 'Fahrrad', translations (Grönländisch) "*{{kl}}: {{Ü|kl|sikkili}}" https://de.wiktionary.org/wiki/Fahrrad; IPA: regular Greenlandic orthography: double kk = kː, as in the row inneq /inːeq
+    ch: ["bisikleta", "bisiˈkleta"],  // fr.wiktionary 'bisikleta' (Chamorro section); fr.wiktionary bicyclette translations "== {{langue|ch}} == # La bicyclette, la bécane, le vélo." https://fr.wiktionary.org/wiki/bisikleta; IPA: regular Chamorro orthography with penultimate stress, as in the row (hånom /ˈhɑnom); the same Spanish loan is given as bisiˈklɛta/bisiˈkleta for Tagalog and Tetum on de.wiktionary
+    pms: ["bici", "ˈbitʃi"],  // Piedmontese Wikipedia, article on the bicycle (interlanguage link from en:Bicycle) "pms: Bici" https://pms.wikipedia.org/wiki/Bici; IPA: Regular Piedmontese orthography: c before i = tʃ (Cin-a /ˈtʃiŋa/), i = i, penultimate stress
+    lkt: ["kahómni núŋpa", "kahómni nṹpa"],  // English Wiktionary, Lakota entry kahómni núŋpa (kaikki.org Lakota extract) "kahómni núŋpa — noun — bicycle, bike" https://en.wiktionary.org/wiki/kahómni_núŋpa; IPA: Row's Lakota orthography rule: vowel+ŋ → nasal vowel (tȟáŋka /tˣã́ka/), acute = stress/high pitch kept
   }
 };

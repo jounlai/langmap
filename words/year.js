@@ -802,6 +802,14 @@ WORDS.year = {
     pmay: "plain",
     xqa: "yil",
     xto: "plain",
+    ar_lb: "sanat",
+    ar_sy: "sanat",
+    gcf: "annus",
+    frp: "annus",
+    iu: "plain",
+    aae: "plain",
+    p_hmx: "plain",
+    p_dra: "plain",
   },
   family2: {
     arq: "sanat",
@@ -1585,5 +1593,13 @@ WORDS.year = {
     pmay: ["*haʔbʼ", "haʔɓ"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section YEAR "pM *ha7b' `year' [+ TK 1978 11b.a] — YUK ha7b' año; EpM <YEAR-bi> /ha7b'/ year; pCh *hab' // year [K&N 142]; PQMj haab' año" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 is the glottal stop and b' is implosive ɓ. Written with ʔ/ʼ as in the row's *qʼaʔqʼ and *kabʼ /kaɓ/.
     xqa: ["yïl", "jɯl"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. yıl "yıl 'year' ... Xak. xı yıl al-sana 'a year', hence one says bir yıl keçti: 'one year has passed' Kaş. III 5; KB iki yıl sekiz ay 'for two years and eight months' 131" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's ı is written ï as in the row's qarïn /qarɯn/; y = j as in the row's other cells.
     xto: ["𑀧𑁆𑀓𑀼𑀮𑁆", "pkul"],  // IE-CoR (Indo-European Cognate Relationships), Tocharian A, meaning 'year' "year | pkul | phonetic pkul (pkʷɨl) | phonemic pkʷl | Phonetic labiovelar suggested by spellings such as pl. puklā, pᵤklā. | cognate set *pʸəkʷəl [Proto-Tocharian]" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR's phonetic form pkul, read straight from the transliteration as the row does.
+    ar_lb: ["سنة", "ˈsine"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary in Beirut pronunciation "year, n. sini p. snin; 'am p. 'awam; the new year, si'ni jdidi" https://archive.org/details/cu31924026888903; IPA: Crow transcription, final -i = -e as in the row (Crow 'ishri → ˈʔiʃre)
+    ar_sy: ["سنة", "ˈsine"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary "year, n. sini p. snin; 'am p. 'awam" https://archive.org/details/cu31924026888903; IPA: Crow transcription, final -i = -e as in the row (ˈʕadˤme); no ā, so Beirut and Damascus agree
+    gcf: ["lanné", "lãne"],  // fr.wiktionary lanné (créole guadeloupéen) "'''lanné''' {{pron|lɑ̃ne|gcf}} # Année"; IPA: fr.wiktionary pron lɑ̃ne, row nasal written ã (lanmè /lãmɛ)
+    frp: ["an", "ã"],  // French Wiktionary (Francoprovençal), via kaikki.org/frwiktionary extract "an (nom masculin) — An. (dialect variants: èn, ënn [Piémont], ânn \ɑːn\)" https://fr.wiktionary.org/wiki/an; IPA: Row's spelling rule: word-final -an is read as a nasal vowel, as in man /mã/, sang /sã/ and blanc /blã/
+    iu: ["ᐅᑭᐅᖅ", "ukiuq"],  // fr.wiktionary 'année' and 'an' translations; fr.wiktionary entry ᐅᑭᐅᖅ (Inuktitut) "{{trad+|iu|ᐅᑭᐅᖅ|tr=[[ukiuq]]}}" https://fr.wiktionary.org/wiki/ᐅᑭᐅᖅ; IPA: regular syllabics transliteration ukiuq (ᖅ=q), the row's style (ᐃᒪᖅ /imaq)
+    aae: ["vit", "vit"],  // fr.wiktionary 'an', translations (arbërèche) "{{trad|aae|vit}}, {{trad|aae|vjet}}" https://fr.wiktionary.org/wiki/an; IPA: regular Albanian orthography, as in the row (ujë /ujə)
+    p_hmx: ["*hɲu̯əŋᴴ", "hɲu̯əŋ"],  // Ratliff 2010, Hmong-Mien Language History, via lexibank ABVD Proto-Hmong-Mien (language 739) "739 | 169_year | *hɲu̯əŋH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Tone H written superscript ᴴ in surface and dropped in IPA, as in the row (*dəjᴴ / dəj, *hməŋᴴ / hməŋ)
+    p_dra: ["*jānḍ-", "jaːnɖ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *jānḍ- Meaning: year; Proto-South Dravidian *jōnḍ-, Proto-Telugu *jānḍ-, Proto-Kolami-Gadba *janḍ, Proto-Gondi-Kui *jōnḍ-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=year&method_meaning=substring; IPA: Reconstruction notation; ḍ = ɖ as in row's knee *manḍ- /manɖ; ā = aː
   }
 };

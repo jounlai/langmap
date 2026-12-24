@@ -640,6 +640,31 @@ WORDS.walk = {
     mic: "plain",
     tsu: "plain",
     deg: "plain",
+    rw: "plain",
+    rn: "plain",
+    mg: "plain",
+    zh_lz: "zou",
+    zh_zz: "zou",
+    kab: "plain",
+    sco: "walkan",
+    sc: "plain",
+    mas: "plain",
+    tyz: "plain",
+    ce: "plain",
+    br: "plain",
+    mi: "plain",
+    bdq: "plain",
+    kpv: "plain",
+    an: "camminare",
+    pqm: "plain",
+    smj: "plain",
+    rsk: "xoditi",
+    frr_amr: "plain",
+    liv: "plain",
+    hts: "plain",
+    psem: "halak",
+    pmng: "plain",
+    zh_wenyan_edu: "xing",
   },
   family2: {
     es: "andare",
@@ -1253,5 +1278,30 @@ WORDS.walk = {
     mic: ["uggwataʼq", "ukːʷadaːx"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she goes by foot. Part of Speech: verb animate intransitive Meanings: go by foot travel by walking walk ... Pronunciation Guide: uk·kwa·daahk" https://mikmaqonline.org/entries/u/uggwata'q/uggwata'q.html; IPA: guide uk·kwa·daahk; ggw = kːʷ as row uggwat /ukːʷat, final hk = x
     tsu: ["coeconʉ", "tsoetsonɨ"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "coeconʉ | 走路" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules c = ts, ʉ = ɨ (bonʉ /bonɨ)
     deg: ["rere", "ɾeɾe"],  // Rosetta Project Degema Swadesh List "walk: reré" https://archive.org/download/rosettaproject_deg_swadesh-1/deg.txt; IPA: source, tones dropped; r = ɾ as row ọkpar /ɔkpaɾ
+    rw: ["kugenda", "kuɡenda"],  // Iriza Kinyarwanda-English Dictionary (2006, archive.org) + fr.wiktionary genda "Iriza: 'kugenda v. Usage: n'amaguru. walk; proceed by steps; go on foot; travel on foot'; fr.wikt: 'kugenda — Marcher, partir.'" https://fr.wiktionary.org/wiki/genda; IPA: regular Kinyarwanda spelling, ku- infinitive as the row's kurya /kuɾja
+    rn: ["kugenda", "kuɡeːnda"],  // matana.de Kirundi–English dictionary "walk ▶ kugēnda, kugēndagēnda" https://www.matana.de/index1.php?deep&q=walk; IPA: dictionary vowel-length macron ē → eː, as the row writes umwīdegēmvyo /umwiːdeɡeːmvjo
+    mg: ["mandeha", "manˈdeha"],  // Rakibolana malagasy (tenymalagasy.org) "mandeha ... Mamindra toerana ny vatan-tena amin' ny famindrafindrana ny tongotra: Tsy mbola afaka mandeha ny marary." https://tenymalagasy.org/bins/teny2/mandeha; IPA: regular Malagasy orthography with penultimate stress, as the row's misotro /miˈsuʈʂu and lehibe /leˈhibe
+    zh_lz: ["走", "tsəu˦˦˨"],  // en.wiktionary Module:dialect synonyms/zh/走路 (Lanzhou 走路) + MCPDict 蘭州.tsv (高葆泰《蘭州方言音系》) "["Lanzhou"] = { "走路" }; MCPDict 蘭州: ts əu 上聲 走" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/走路; IPA: 上聲 written ˦˦˨ as in the row's 水 fei˦˦˨ / 火 xuɤ˦˦˨; verb 走 as in the other Mandarin rows (zh_cd, zh_xa 走)
+    zh_zz: ["走", "tsou˥˧"],  // en.wiktionary Module:dialect synonyms/zh/走路 (Luoyang, Zhongyuan Mandarin) + MCPDict 郑州方言志-同音字汇.tsv "["Luoyang"] = { "走路" }; MCPDict 郑州: ts ou 3 走" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/走路; IPA: Zhengzhou (row point) tone 3 = ˥˧ as in the row's 水 ʂuei˥˧
+    kab: ["lḥu", "lħu"],  // fr.wiktionary 'marcher', translation table "{{T|kab}} : ddu, lḥu" https://fr.wiktionary.org/wiki/marcher; IPA: Regular Kabyle orthography (ḥ=/ħ/, as in the row's yelha /jəlħa/); imperative stem, as the row gives ečč and sew. ddu means 'go', so lḥu is the 'walk' verb
+    sco: ["walk", "wɑːk"],  // The Online Scots Dictionary (scots-online.org), English–Scots search 'walk' "walk [wɑːk, wɔːk, N. I. waːk] ... v. To walk. Of things: to move." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (first, general form)
+    sc: ["caminare", "kamiˈnare"],  // English Wiktionary 'walk' (verb) translation table, Sardinian "{{t|sc|caminare}} (also noun caminada f) under 'to move on the feet'" https://en.wiktionary.org/wiki/walk; IPA: Regular Sardinian (LSC) spelling, -are infinitive stressed like the row's mandigare /mandiˈɡare/
+    mas: ["alɨlɨta", "alɪlɪta"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry a-lɨlɨtá "a-lɨlɨtá v. 1 • To walk. See: a-ló; a-mán ‘To walk’." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/14.htm; IPA: Dictionary orthography, tones dropped; ɨ → ɪ as the row maps it (pɔɔkɨ /pɔːkɪ/)
+    tyz: ["phjải", "pʰʲaːj˨˩˧"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Tày dump), entry phjải "phjải [pʰʲaːj˨˩˧] (Thạch An – Tràng Định) — verb — đi bộ." https://kaikki.org/viwiktionary/Tiếng Tày/; IPA: Wiktionary IPA, Thạch An–Tràng Định variety as in the row (mẻ /mɛ˨˩˧/)
+    ce: ["лела", "ˈlela"],  // Russian Wiktionary (via kaikki.org ruwiktionary Chechen dump), entry лела; English Wiktionary 'walk' translation table ce: лела "лела — verb — ходить; en.wiktionary walk: {{t|ce|лела}}" https://kaikki.org/ruwiktionary/Чеченский/; IPA: Chechen Cyrillic spelling read as in the row (нана /ˈnana/): е after a consonant = /e/, initial stress
+    br: ["kerzhout", "ˈkɛrzut"],  // fr.wiktionary 'kerzhout' (Breton), refs Devri / Deshayes "'''kerzhout''' {{pron|ˈkɛr.zut|br}} ... # Marcher." https://fr.wiktionary.org/wiki/kerzhout; IPA: IPA stated in fr.wiktionary pron template
+    mi: ["hīkoi", "hiːkoi"],  // Te Aka Māori Dictionary (Moorfield); en.wiktionary 'hīkoi' (Williams 1917 p.359) "Te Aka: 'to step, stride, march, walk. Ka tū au ki runga ka tīmata au ki te hīkoi'; Wiktionary: '# to walk'" https://maoridictionary.co.nz/search?keywords=walk; IPA: regular Māori orthography (ī = iː), as the row's samples; Wiktionary mi-IPA template
+    bdq: ["yak", "jaːk"],  // Banker, Banker & Mo 1979 Bahnar dictionary (Ban1979:C:3393-1), via SEAlang Mon-Khmer Comparative Dictionary "Ban1979:C:3393-1 | jaak | yak | to walk, go | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form jaak in the source; doubled vowel written as length, like the row's đak /ɗaːk (source ɗaak)
+    kpv: ["ветлыны", "ˈvetlɨnɨ"],  // GiellaLT dict-kpv-rus (V_kpvrus.xml) and dict-rus-kpv 'ходить' "ветлыны → 'ходить, сходить, ездить ... гулять'; ходить → 'ветлӧдлыны; ветлыны; мунны'" https://github.com/giellalt/dict-kpv-rus; IPA: regular Komi Cyrillic (ы = ɨ), infinitive with initial stress like the row's eat сёйны /ˈɕojnɨ
+    an: ["caminar", "kamiˈnaɾ"],  // Santiago Bal Palazios, Dizionario breu de a luenga aragonesa (2002; digital ed. 2014, lenguasdearagon.org) "caminar b.intr. Ir d'un puesto ta atro marchando con os piez: Ta puyar á l'ibón cal caminar buen troz." https://www.lenguasdearagon.org/pdf/recursoseducativos/dizionariobreu.pdf; IPA: regular Aragonese orthography, infinitive written the same way as the row's eat minchar /minˈtʃaɾ
+    pqm: ["pomuhse", "pomuhse"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "pomuhse walk, along … Lawrence walks along on his way to the store. … s/he walks along" https://pmportal.org/dictionary/search?query=walks; IPA: 3sg verb form like row eat mitsu 's/he eats'; letters read as written
+    smj: ["vádtsát", "ˈvatːsat"],  // Giellatekno Norwegian–Lule Sámi dictionary (giellalt/dict-nob-smj) "gå => vádtsát" https://github.com/giellalt/dict-nob-smj; IPA: row style: á written /a/ (tjáhtje /ˈtʃahtʃɛ/), dt geminate /tː/ like lådde /ˈlɔdːɛ/
+    rsk: ["ходзиц", "ˈxɔdzits"],  // English Wiktionary (via Kaikki), Pannonian Rusyn entry ходзиц "ходзиц verb [ˈxɔd͡zit͡s] :: to walk, to walk around, to pace"; IPA: Wiktionary pronunciation; ties dropped as in the row's пиц /pits
+    frr_amr: ["luup", "luːp"],  // English Wiktionary (via Kaikki), North Frisian entry luup, tagged Föhr-Amrum "luup verb [luːp] (Föhr-Amrum) :: to walk, jog, run (move on foot at any speed)"; IPA: Wiktionary pronunciation, Föhr-Amrum
+    liv: ["kǟ’dõ", "ˈkæːˀdə"],  // livonian.tech Livonian-Latvian-Estonian-English dictionary (search 'walk') "to walk kǟ’dõ vi 5 (to walk, to go) ... The child is starting to walk. Läpš īrgõb kǟ’dõ"; IPA: orthography rule the row uses: ǟ = æː, ’ = broken tone ˀ after the vowel (ma’ggõ /ˈmɑˀɡːə), õ = ə (sīedõ /ˈsiːɛdə)
+    hts: ["etlhikwa", "ʔec͜ʎ̥˔ʰikʷa"],  // English Wiktionary, Hadza entry etlhikwa "{{IPA|hts|/ʔec͜ʎ̥˔ʰikʷa/}} # to walk, go, leave"; IPA: Wiktionary IPA
+    psem: ["*halak-", "halak"],  // Wiktionary Reconstruction:Proto-Semitic/halak- "Proto-Semitic *halak- Verb: to go ... Descendants: Akkadian alākum ... (Hebrew הלך 'walk, go')" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/halak-; IPA: Reconstruction notation as printed. It is a *paʕal- verb stem, cited like the row's *ʔakal- 'eat'. The source glosses it 'to go'; its Hebrew reflex הלך is the everyday 'walk' verb (the hbo row's walk is הלך)
+    pmng: ["*jabu-", "jabu"],  // Starostin, Tower of Babel Mongolic etymology database (starling.rinet.ru /data/alt/monget) "Proto-Mongolian: *jabu- Meaning: to walk. Written Mongolian: jabu- (L 420). Middle Mongolian: jabu- (HY 34, SH)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=walk&method_meaning=substring; IPA: Reconstruction notation as printed. Starling's j is /j/, the same sound as the row's y in *koyar /kojar
+    zh_wenyan_edu: ["行", "hɐŋ˨˩"],  // CUHK 粵語審音配詞字庫 (Lexi-can), entry 行 "h ang 4 ... 詞例: 行動, 實行, 行走 ... 步行 (the colloquial reading haang4 is listed separately)" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%A6%E6; IPA: Jyutping hang4 is /hɐŋ/ with tone 4 = ˨˩, matching the row's 人 /jɐn˨˩. This is the literary reading, the one the row uses (坐 tsɔː˨, not colloquial co5). The zh_han row also gives 行 for walk
   }
 };

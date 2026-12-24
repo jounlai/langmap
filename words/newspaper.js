@@ -457,6 +457,13 @@ WORDS.newspaper = {
     vep: "coin",
     mic: "plain",
     tsi: "plain",
+    ar_sy: "palm",
+    mey: "palm",
+    nan_pn: "report",
+    kum: "coin",
+    crk: "plain",
+    cr: "plain",
+    khw: "news",
   },
   family2: {
     so: "other",
@@ -878,6 +885,13 @@ WORDS.newspaper = {
         vep: "loan",
         mic: "plain",
         tsi: "plain",
+        ar_sy: "shift",
+        mey: "shift",
+        nan_pn: "learned",
+        kum: "loan",
+        crk: "plain",
+        cr: "plain",
+        khw: "loan",
       },
       family2: {
         gu: "loan",
@@ -1286,6 +1300,13 @@ WORDS.newspaper = {
         vep: "gazeta",
         mic: "plain",
         tsi: "plain",
+        ar_sy: "jarida",
+        mey: "jarida",
+        nan_pn: "bao",
+        kum: "gazeta",
+        crk: "plain",
+        cr: "plain",
+        khw: "khabar",
       },
       family2: {
         ar: "plain",
@@ -1708,5 +1729,12 @@ WORDS.newspaper = {
     vep: ["gazet", "ˈɡazet"],  // VepKar (dictorpus.krc.karelia.ru) "gazet — вепсский — существительное — газета (also lugendlehtez — газета)" IPA: regular Veps orthography with initial stress, as in the row
     mic: ["sulnaljiʼj", "sulnaltʃiːtʃ"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "sulnalji'j :: bulletin / newspaper / periodical / journal — Pronunciation Guide: sul·nal·chiich" https://mikmaqonline.org/entries/s/sulnalji'j/sulnalji'j.html; IPA: dictionary pronunciation guide
     tsi: ["malsgm saʼwinsk", "malsɡm̩ saʔwinsk"],  // FirstVoices Sm'algyax dictionary: malsgm sa'winsk = newspaper "malsgm sa'winsk | newspaper" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=newspaper&domain=translation&types=word; IPA: row rules ' →ʔ, syllabic m unmarked as in row ba̱xbog̱mgyemk [verifier: The word is confirmed. The draft's claim that the row leaves syllabic m unmarked is wrong: the row writes m̩ (ba̱xbog̱mgyemk /bʌχboɢm̩ɡʲemk, gyemgm aatk /ɡʲemɡm]
+    ar_sy: ["جريدة", "ʒaˈriːde"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (Damascus), drill vocabulary "jariide a newspaper جريدة ; hayy él-jariide él qadiime lé-l-mwazzaf" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: The course transliteration is jariide. The row writes ج as ʒ (جمل ʒamal from the same course) and ta marbuta as -e (ˈʒɪbne).
+    mey: ["جريدة", "dʒarida"],  // Basic English-Hassaniya Dictionary (Mauritania), page 53, page image checked "Newspaper : Jarida (f) جريدة" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Jarida (the source doubles long vowels, e.g. Jdiid, so the vowels here are short). The row writes ج as dʒ (زوج zaudʒ).
+    nan_pn: ["報紙", "po˨˩ tsua˦˦˥"],  // Timothy Tye, English–Penang Hokkien vocabulary + MCPDict 檳城閩南話 "newspaper : (noun) poh1cua4 [po-tsua]; MCPDict 檳城: 報 po5, 紙 tsua3" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Citation tones: 5 (陰去 21) = ˨˩ (row 飲勝 seŋ˨˩), 3 (上 445) = ˦˦˥ (水 tsui˦˦˥)
+    kum: ["газет", "ɡazet"],  // French Wiktionary, translation table of journal "{{trad|kum|газет}}" https://fr.wiktionary.org/wiki/journal; IPA: Regular Kumyk Cyrillic orthography
+    crk: ["ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ", "aːtʃimowasinahikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "âcimowasinahikan- newspaper CW (ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ, Naming word)" https://itwewina.altlab.app/search?q=newspaper; IPA: SRO → IPA, c=tʃ, â=aː, as in the row (computer tʃikaːsteːpajihtʃikan)
+    cr: ["ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ", "aːtʃimowasinahikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "âcimowasinahikan- newspaper CW (ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ, Naming word)" https://itwewina.altlab.app/search?q=newspaper; IPA: SRO → IPA; the cr row already uses the Plains Cree forms from itwêwina (year ᐊᐢᑭᕀ)
+    khw: ["اخبار", "axbar"],  // German Wiktionary, Khowar entry اخبار (ref. Khowar Dictionary, Webonary rachitrali) "Umschrift: axbār ... [1] in der Regel täglich erscheinendes Nachrichtenmedium; Zeitung"; IPA: source transliteration axbār; the row writes Khowar ā as a (انگار /aŋˈɡar); stress left unmarked rather than guessed
   }
 };

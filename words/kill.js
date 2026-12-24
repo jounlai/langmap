@@ -733,6 +733,26 @@ WORDS.kill = {
     pmng: "plain",
     xng: "plain",
     juc: "wa",
+    es_cr: "matar_es",
+    es_hn: "matar_es",
+    es_ni: "matar_es",
+    es_sv: "matar_es",
+    es_bo: "matar_es",
+    es_py: "matar_es",
+    fr_sn: "tutari",
+    nl_be: "daudijan",
+    pt_mz: "matar_es",
+    lij: "plain",
+    rar: "plain",
+    fit: "tappa",
+    fkv: "tappa",
+    smj: "plain",
+    ia: "occido",
+    swb: "plain",
+    cjs: "plain",
+    dsb: "plain",
+    pkar: "plain",
+    pmay: "plain",
   },
   family2: {
     enm: "kill",
@@ -1445,5 +1465,25 @@ WORDS.kill = {
     pmng: ["*ala-", "ala"],  // Starostin, Dybo & Mudrak 2003, EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *ala- Meaning: to kill ... Written Mongolian: ala- (L 26) Middle Mongolian: ala- (SH 4), ala- (HY t), ala- (IM 432), alā- (MA 97). Khalkha: ala- ... Comments: KW 7, MGCD 102" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=to%20kill; IPA: Reconstruction read as written; stem hyphen dropped in IPA as the row's *ide- /ide
     xng: ["ᠠᠯᠠ", "ala"],  // EDAL, StarLing Mongolian etymology database (monget), entry *ala- "Meaning: to kill ... Middle Mongolian: ala- (SH 4), ala- (HY t), ala- (IM 432), alā- (MA 97)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=to%20kill; IPA: Secret History ala-; Uyghur-Mongol spelling as the row writes verb stems (ᠢᠳᠡ /ide)
     juc: ["wa", "wa"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *wā- (Jurchen per Kiyose 459) "Proto-Tungus-Manchu: *wā- (= *ebā-) Meaning: to kill ... Literary Manchu: wa- Jurchen: wa-du-lar (459)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=to%20kill&method_meaning=substring; IPA: Bare verb stem as the row writes verbs (umi, dedu)
+    es_cr: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    es_hn: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    es_ni: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    es_sv: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    es_bo: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    es_py: ["matar", "maˈtaɾ"],  // es.wiktionary 'matar' (general Spanish) ";1: Quitar la vida." https://es.wiktionary.org/wiki/matar; IPA: es.wiktionary pron-graf [maˈt̪aɾ]; row style as es_mx
+    fr_sn: ["tuer", "tɥe"],  // fr.wiktionary 'tuer' (standard French) "'''tuer''' {{pron|tɥe|fr}} # Ôter la vie d'une manière violente" https://fr.wiktionary.org/wiki/tuer; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["doden", "ˈdoːdən"],  // nl.wiktionary 'doden' (Vlaanderen pronunciation listed) "{{pron-reg|V=a}} /ˈdo.də(n)/; # van het leven beroven, vermoorden" https://nl.wiktionary.org/wiki/doden; IPA: nl.wiktionary Flemish IPA, row style (ː on long vowels as broːt, full -ən)
+    pt_mz: ["matar", "mɐˈtaɾ"],  // pt.wiktionary 'matar' + en.Wiktionary {{pt-IPA}} Portugal "# causar morte, tirar a vida" https://pt.wiktionary.org/wiki/matar; IPA: en.Wiktionary pt-IPA Portugal; European norm as the row
+    lij: ["ammassâ", "amaˈsaː"],  // G. Casaccia, Dizionario genovese-italiano (1876) "A-mmassa v. a. Ammazzare, Uccidere ... Privar di vita" https://archive.org/details/dizionariogenove00casauoft; IPA: row conventions: -â infinitive = /ˈaː/ (caminâ /kamiˈnaː/), ss = /s/ (massapræve /masaˈprɛːve/)
+    rar: ["tāmate", "taːmate"],  // Dictionary of Cook Islands Languages, Rarotonga(n) (Buse & Taringa) "tāmate ... 1. Kill, exterminate, get rid of." https://rarotonga.cookislandsdictionary.com/search?keywords=kill; IPA: regular orthography; row verbs are bare stems (kai, inu)
+    fit: ["tappaa", "ˈtɑpːɑː"],  // Isof Meänkieli–svenska–meänkieli ordbok, d_swefit.xml "<l pos="v">döda</l> → tappaa; tappa (geo Kie); kuoletta (geo Je); lopettaa" https://sprakresurser.isof.se/meankieli/d_swefit.xml; IPA: row style: infinitive like syä /ˈsyæ, istua /ˈistuɑ; geminate as ː
+    fkv: ["tappaat", "ˈtɑpːɑːt"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (V_nobfkv.xml) "drepe -> tappaat, murhata, surmata" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/V_nobfkv.xml; IPA: Regular spelling, same verb pattern as the row's anttaat /ˈɑntːɑːt/: double letters are long
+    smj: ["gåddet", "ˈɡɔdːɛt"],  // Giellatekno Norwegian–Lule Sámi dictionary (giellalt/dict-nob-smj, V_nobsmj.xml) "<l pos="V">drepe</l> ... <t pos="V">gåddet</t>" https://raw.githubusercontent.com/giellalt/dict-nob-smj/main/src/V_nobsmj.xml; IPA: Lule Sámi spelling read on the pattern of the row's vaddet /ˈvadːɛt/ and dållå /ˈdɔlːɔ/ (å=ɔ, dd=dː, e=ɛ)
+    ia: ["occider", "oktsiˈder"],  // French Wiktionary (via kaikki.org frwiktionary Interlingua), occider "occider \ɔk.t͡si.ˈdɛr\ Verbe: Tuer." https://fr.wiktionary.org/wiki/occider; IPA: Pronunciation given in the entry; vowels written as e/o to match the row's vider /viˈder/ and morir /moˈrir/
+    swb: ["uwula", "uwula"],  // French Wiktionary (via kaikki.org frwiktionary Shimaoré), uwula / uula "uwula — Verbe: Tuer. (uula: Tuer; forme: uwula)" https://fr.wiktionary.org/wiki/uwula; IPA: Phonemic Shimaore spelling; the row writes IPA identical to the surface (unwa /unwa/)
+    cjs: ["ӧдӱр", "ødyr"],  // Russian Wiktionary (via kaikki.org ruwiktionary Шорский), ӧдӱр "ӧдӱр — глагол: убивать" https://ru.wiktionary.org/wiki/%D3%A7%D0%B4%D3%B1%D1%80; IPA: Regular Shor Cyrillic (ӧ=ø, ӱ=y); a bare stem like the row's чии /tʃiː/ and иш /iʃ/
+    dsb: ["wusmjerśiś", "ˈusmʲɛrɕiɕ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "töten 1. (sich) den Tod herbeiführen wusmjerśiś (se(bje)) p 79 ... Du sollst nicht töten. Ty njedejš wusmjerśiś." https://www.dolnoserbski.de/dnw/woerterbuch/toeten; IPA: Row's rules: initial wu- = /u/ (wumrěś /ˈumrʲɪɕ/), mj = /mʲ/, ś = /ɕ/ (piś /pʲiɕ/), e = /ɛ/, stress on the first syllable; cited as the infinitive like piś/jěsć
+    pkar: ["*ḳal-", "kʼal"],  // StarLing Kartvelian etymology database (kartet), citing EWK 183 "Proto-Kartvelian: *ḳal-/ḳl Russian meaning: убивать English meaning: to kill Georgian: ḳal-, ḳl- Notes and references: EWK 183." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=kill&method_meaning=substring; IPA: ḳ written kʼ as in the row's *ḳac₁- / kʼats; verb root as the row writes verbs
+    pmay: ["*kam.esa", "kamesa"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), DIE section p. 1350 "pM *kam.esa — pCh *ch@m-es@ caus // to kill; CHT #cham-ze vt matar; MCH kam-sa' caus matar; TUZ kam.sa7 vt matar [gente] // to kill -- person" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's pM form; morpheme dot kept in the surface as the row does (dry *tyaq.iinh /tʲaqiːŋ), plain letters in the IPA
   }
 };

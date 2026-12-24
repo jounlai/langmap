@@ -702,6 +702,23 @@ WORDS.say = {
     pmng: "plain",
     xng: "plain",
     juc: "gon",
+    pnb: "plain",
+    su: "plain",
+    sn: "plain",
+    tn: "plain",
+    fr_sn: "dicere",
+    nl_be: "sekw",
+    pt_mz: "dicere",
+    ay: "plain",
+    quz: "plain",
+    izh: "sanoidak",
+    ar_ps: "qala",
+    ppl: "plain",
+    p_aav: "plain",
+    pban: "plain",
+    pkar: "plain",
+    akk: "plain",
+    nmn: "plain",
   },
   family2: {
     zh_tw: "jiang",
@@ -1389,5 +1406,22 @@ WORDS.say = {
     pmng: ["*kele-", "kele"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kele- Meaning: 1 to say 2 tongue, language ... Written Mongolian: kele- 1, kele 2 (L 447) Middle Mongolian: kele(n) (SH), kelen (HY 45) 2, kele- 1 (SH, HY t), kele- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=say&method_meaning=substring; IPA: Read as written; stem hyphen dropped in IPA as the row's *ide- /ide
     xng: ["ᠬᠡᠯᠡ", "kele"],  // EDAL, StarLing Mongolian etymology database (monget), entry *kele- "Meaning: 1 to say 2 tongue, language ... Middle Mongolian: kele(n) (SH), kelen (HY 45) 2, kele- 1 (SH, HY t), kele- (IM)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=say&method_meaning=substring; IPA: Stem as the row writes verbs; spelling ᠬᠡᠯᠡ = kele
     juc: ["hendu", "xəndu"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *gūn- (Jurchen per Kiyose 467) "Proto-Tungus-Manchu: *gūn- Meaning: 1 to say 2 to think ... Jurchen: xen-du-ru (467) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=to%20say&method_meaning=substring; IPA: Stem from xen-du-ru; x written h as the row's hacu /xatʃu, e = ə
+    pnb: ["آکھݨا", "aːkʰɳaː"],  // en.wiktionary آکھݨا (Punjabi, Shahmukhi) "{{pa-verb|gur=ਆਖਣਾ|head=آکھݨا|t}} # to speak; say; IPA /äːkʰ.ɳäː/" https://en.wiktionary.org/wiki/آکھنا; IPA: Wiktionary IPA /äːkʰ.ɳäː/ in the row's style (آوݨا aːʊɳaː)
+    su: ["carios", "tʃarios"],  // en.wiktionary carios (Sundanese); en.wiktionary 'say' translation table "==Sundanese== Etymology: Polite (lemes) form from carita. Verb {{su-verb|sun=ᮎᮛᮤᮇᮞ᮪}} # to say; Derived terms: nyarios, cariosan | say: Sundanese: carios" https://en.wiktionary.org/wiki/carios; IPA: Row rule c = tʃ (cai tʃai); the row's eat cell is the lemes form dahar too
+    sn: ["kutaura", "kutaura"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona); VaShona Shona dictionary taura "Bantu Swadesh, to say: Shona -taura, -ti | VaShona: taura /taura/ verb ... English translation speak" https://vashona.com/en/dictionary/sn/taura; IPA: Dictionary IPA /taura/ with the row's ku- infinitive; one verb for say and speak
+    tn: ["go re", "χo re"],  // en.wiktionary Appendix:Bantu Swadesh lists (Tswana); Setswana.co.za dictionary "Bantu Swadesh, to say: Tswana re | setswana.co.za: Ere e-re Let, say" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Row's go-infinitive (go ja χo dʒa, go tla χo tɬa); regular orthography
+    fr_sn: ["dire", "diʁ"],  // fr.wiktionary 'dire' (standard French) "'''dire''' {{pron|diʁ|fr}} # Exprimer par la parole." https://fr.wiktionary.org/wiki/dire; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["zeggen", "ˈzɛɣən"],  // nl.wiktionary 'zeggen' "IPA-nl-standaard ˈzɛɣə(n); # (meestal mondeling) mededelen, zich met gesproken taal uiten" https://nl.wiktionary.org/wiki/zeggen; IPA: nl.wiktionary IPA, row style full -ən
+    pt_mz: ["dizer", "diˈzeɾ"],  // pt.wiktionary 'dizer' + en.Wiktionary {{pt-IPA|dizêr}} "# exprimir por palavras" https://pt.wiktionary.org/wiki/dizer; IPA: en.Wiktionary pt-IPA Portugal
+    ay: ["saña", "ˈsaɲa"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""DECIR. tr. Manifestar con palabras. Saña."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Infinitive in -ña like the row's umaña /uˈmaɲa/; penultimate stress
+    quz: ["niy", "nij"],  // Academia Mayor de la Lengua Quechua (Cusco), Diccionario Quechua-Español-Quechua (archive.org Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua) ""niy. v. Decir, mencionar, expresar, manifestar. EJEM: niy imatapas, dí algo."" https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: -y infinitive like the row's mikhuy /ˈmikʰuj/; a single syllable, so no stress mark, as in quy /quj/
+    izh: ["sannoa", "ˈsɑnoɑ"],  // English Wiktionary, entry 'sannoa' (Ingrian), with 1936 Ingrian textbook citations "sannoa — (transitive) to say, tell. Pronunciation (izh-p|sanoa): /ˈsɑnoɑ/" https://en.wiktionary.org/wiki/sannoa; IPA: Phonemic IPA given on the page (/ˈsɑnoɑ/); it matches the row's style (ɑ for a, initial stress)
+    ar_ps: ["قال", "ʔaːl"],  // English Wiktionary (via Kaikki), South Levantine Arabic entry قال "قال verb /ʔaːl/ [ʔæːl] ... ʔāl, بقول :: to say | to tell"; IPA: Wiktionary phonemic pronunciation; perfect-stem citation like the row's نام /naːm
+    ppl: ["ina", "ˈiːna"],  // English Wiktionary, Pipil entry ina (head īna) "{{IPA|ppl|/ˈiːna/|a=standard}} # to say, to state, to utter"; IPA: Wiktionary IPA (standard)
+    p_aav: ["*ŋaːj", "ŋaːj"],  // Sidwell & Rau 2015 via ABVD Proto-Austroasiatic (lang 1561) "1561 64_tosay *ŋaːj" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation as printed
+    pban: ["*-téta", "-téta"],  // English Wiktionary Reconstruction:Proto-Bantu/-téta; BLR 3 MAIN 2865 "*-téta (infinitive *kʊ̀téta): to speak; to say; to quarrel; to scold, to insult — BLR 2865 *tét H (V) 'speak; speak spp.; say; quarrel; scold; insult'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/-téta; IPA: Reconstruction notation; verb with final -a as the row's *-jɪ́ma 'stand'
+    pkar: ["*ṭuw-", "tʼuw"],  // English Wiktionary Reconstruction:Proto-Kartvelian/ṭuw-, citing Fähnrich KEW p. 408 "Root: to speak, say. Descendants: Old Georgian ტუვა, Laz იტუჲ, Svan ლიტუ̄ლი. Ref: KEW page 408" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/ṭuw-; IPA: Row convention: dot-under ejective → ʼ (cf. *c̣q̇al- /tsʼqʼal), hyphen dropped in IPA
+    akk: ["𒂵𒁍𒌑𒌝", "qabuːm"],  // English Wiktionary qabûm (Akkadian) "qabûm verb: to say, tell, speak, report, recite … phon=𒂵𒁍𒌑𒌝 qa₂-bu-u₂-um; sum=𒅗 DUG₄" https://en.wiktionary.org/wiki/qabûm; IPA: Normalised qabûm read regularly (û = uː)
+    nmn: ["tám", "tam"],  // StarLing Taa etymology database (xooet), Traill 1994 p.155 "Proto-Taa: *tám Meaning: to say it, mean !Xoong: tám References: Traill 155" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=to%20say; IPA: tone dropped as in row
   }
 };

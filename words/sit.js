@@ -710,6 +710,28 @@ WORDS.sit = {
     auj: "plain",
     hai: "plain",
     nci: "plain",
+    wo: "plain",
+    prs: "sed",
+    su: "plain",
+    nus: "plain",
+    srr: "plain",
+    bbc: "plain",
+    sas: "plain",
+    mfe: "plain",
+    tem: "plain",
+    pnt: "plain",
+    udm: "plain",
+    fkv: "istu",
+    wym: "sed",
+    stq: "sed",
+    yrl: "plain",
+    swb: "plain",
+    pkar: "plain",
+    pmng: "plain",
+    p_viet: "nguj",
+    pafa: "plain",
+    uga: "plain",
+    xpu: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1391,5 +1413,27 @@ WORDS.sit = {
     auj: ["qim", "qim"],  // van Putten, A Grammar of Awjila Berber (2014), glossary QM1 "qim [v.c̄vc] ‘to remain, stay, sit’ ... P: stare, restare, sedere" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; citation stem like the row's eat/drink. Note: the general Berber sit/stay verb (Kabyle qqim)
     hai: ["ḵʼáwa", "qʼáwa"],  // Lachler, Dictionary of Alaskan Haida (2010) "k̲'áwa vb. to be sitting. SP: k̲'áwaa|ng ... ·Náay x̲ánggw hl k̲'áwaa! Sit in front of the house!" https://archive.org/details/haidadictionary; IPA: Bare stem, like the row's eat táa. Row conventions: ḵʼ = qʼ (ḵʼada → qʼada). The PDF font prints ḵ as ñ; this was checked against the row's own words
     nci: ["tlāliā", "tɬaːˈliaː"],  // Online Nahuatl Dictionary (Wired Humanities), entry tlalia: Karttunen 1992 and Molina 1571 "Karttunen: TLĀLIĀ vrefl, vt to sit down, to settle ... Molina: tlalia. nino. asentarse. IPA spelling: tɬɑːliɑː" https://nahuatl.wired-humanities.org/content/tlalia; IPA: IPA from the dictionary (tɬɑːliɑː), with the row's a and penultimate stress (tlacua /ˈtɬakʷa/)
+    wo: ["toog", "toːɡ"],  // fr.wiktionary toog (wolof) "=== verbe (wo) === '''toog''' # S'asseoir." https://fr.wiktionary.org/wiki/toog; IPA: Regular Wolof spelling: oo is long oː (the row writes yaay jaːj)
+    prs: ["نشستن", "nɪʃasˈtan"],  // en.wiktionary نشستن (Persian entry, Dari pronunciation) "(Dari, formal) IPA: [nɪ.ʃäs.t̪ʰán]; (Kabuli) [ʃɪʃ.t̪ʰán]; # to sit down, to sit, to take a seat" https://en.wiktionary.org/wiki/نشستن; IPA: The source's Dari formal IPA, simplified to the row's style (خوابیدن xɑːbiːˈdan: plain t, final stress mark)
+    su: ["diuk", "diuk"],  // su.wiktionary diuk "diuk (verba) # nempatkeun awak kalawan ditunjel ku bujur. Rupa-rupa diuk nyaéta sila, émok, nyanghunjar" https://su.wiktionary.org/wiki/diuk; IPA: Regular Sundanese spelling. The row's verbs are bare roots (dahar, saré), and surface = IPA as in cai/tʃai-free cases like 'tiis'
+    nus: ["nyuɔ̱ɔ̱r", "ɲuɔːr"],  // Nuer Lexicon, entry nyuɔ̱ɔ̱r (Lou dialect); Rosetta Nuer Swadesh List 'sit: nyuur; ɲuːri' "nyuɔ̱ɔ̱r /ɲṳ́ɔ̤ɔ̤ɔ̤r/ tr. verb 'sit on (something)' — Ɣän nyuɔ̱ɔ̱rä ɛ wɛnɛ. 'I am sitting here.'" https://nuerlexicon.com/search.php?id=698; IPA: Lexicon IPA with tone and breathy voice dropped, as the row does (pur /pṳ́ṳr/ → pur); overlong vowel shown as ː
+    srr: ["mof", "mɔf"],  // Rosetta Project, Serer-Sine Swadesh List "sit: mɔf" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Source phonetic form; o for ɔ as in row xon /xɔn/
+    bbc: ["hundul", "hudːul"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1, bbc.txt) "sit: huddul" https://archive.org/download/rosettaproject_bbc_swadesh-1/bbc.txt; IPA: The source shows the nasal assimilated to a geminate; the row spells and transcribes it the same way (ganjang /ɡadʒːaŋ/ from gad\ǰaŋ)
+    sas: ["tokol", "tokol"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1, sas.txt) "sit: tokol" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: Source transcription
+    mfe: ["asize", "asize"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1, mfe.txt) "sit: asize ∼ asiz" https://archive.org/download/rosettaproject_mfe_swadesh-1/mfe.txt; IPA: Phonemic Morisien spelling; long verb form, as the row gives verbs (manze, morde)
+    tem: ["yira", "jira"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1, tem.txt) "sit: yirɑ; sit: yíːra" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: Both list forms agree on the segments; toneless with ɑ written a, as the row does (ra-fon from rɑ˗fon)
+    pnt: ["κάθουμαι", "ˈkaθume"],  // Athanasiadis and Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 2325 "κάθουμαι [Ρήμα] Προφορά: κάθουμαι — κάθομαι ... Προέλευση: από το αρχαίο ρήμα κάθημαι" https://linguapontica.gr/word/?id=2325; IPA: Regular Greek orthography (θ = θ, ου = u, αι = e), as row's έρχουμαι ˈerxume
+    udm: ["пукыны", "pukɨˈnɨ"],  // Russian Wiktionary, entry 'пукыны' (Udmurt); also ru.wiktionary 'сидеть' translation table (udm пукыны) "Произношение: pukɨ'nɨ; Значение: 1. сидеть (пукон вылын пукыны — сидеть на стуле)" https://ru.wiktionary.org/wiki/пукыны; IPA: Transcription stated in source pukɨ'nɨ
+    fkv: ["istuut", "ˈistuːt"],  // Kven–Norwegian dictionary source (Giellatekno/Kainun institutti), github.com/giellalt/dict-fkv-nob src/V_fkvnob.xml "<l pos="V">istuut</l> … <t>sitte</t>" https://github.com/giellalt/dict-fkv-nob; IPA: row orthography rule; -uut infinitive as in row nukkuut /ˈnukːuːt/, seissoot
+    wym: ["zyca", "ˈzɨtsa"],  // pl.wiktionary entry zyca (Wymysorys), citing Latosiński 1909 p. 307 and Gara 2003 "zyca … czasownik (1.1) siedzieć" https://pl.wiktionary.org/wiki/zyca; IPA: row orthography (y→ɨ, c→ts as koc /kɔts/)
+    stq: ["sitte", "ˈsɪtə"],  // Hoffmann, Grammatik des Saterfriesischen (Version Dez. 2021), spelling/pronunciation chapter and verb list "Am Wortanfang wird das <s> stimmlos ausgesprochen (wie eng. sea …; dt. sitte (‚sitzen’)); Körperhaltung: sitte – sitzen" https://home.edo.tu-dortmund.de/~hoffmann/PDF/GRAMMATIK-DES-SATERFRIESISCHEN-VERSION-DEZ-2021.pdf; IPA: grammar states initial s voiceless; row pattern drinke /ˈdrɪŋkə/, biete /ˈbitə/
+    yrl: ["wapika", "waˈpika"],  // Navarro 2016 Curso de Língua Geral glossary (with Avila 2021 additions), CompLin/nheengatu data/glossary.txt "wapika (v.) - sentar-se" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: Nheengatu penultimate stress for unaccented words; row orthography
+    swb: ["uketsi", "uketsi"],  // fr.wiktionary entry uketsi (shimaore), imported from Ylangue; 's’asseoir' translation table "uketsi … (verbe swb) # S’asseoir, se poser. Références: Import:ylangue" https://fr.wiktionary.org/wiki/uketsi; IPA: u- infinitive as row eat ula; plain row orthography
+    pkar: ["*q̇uq̇-", "qʼuqʼ"],  // StarLing Kartvelian etymology database (kartet), citing EWK 421 "Proto-Kartvelian: *q̇uq̇- Russian meaning: садиться English meaning: to sit down Georgian: q̇uq̇- Svan: q̇uq̇-, q̇q̇w- Notes and references: EWK 421." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=sit&method_meaning=substring; IPA: q̇ written qʼ as in the row's *q̇ur- / qʼur
+    pmng: ["*saɣu-", "saɣu"],  // Starostin et al., Tower of Babel / StarLing Mongolian etymology database (monget) "Proto-Mongolian: *saɣu- ... Meaning: to sit ... Written Mongolian: saɣu- (L 658) Middle Mongolian: sa'u- (HY 35, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=sit; IPA: reconstruction notation, asterisk dropped, as row (*ide- /ide)
+    p_viet: ["*ŋoj", "ŋoj"],  // StarLing Viet-Muong etymology database (vimet) "Proto-Viet-Muong: *ŋoj Meaning: sit ... Vietnamese: ngồi Thomon: ŋo:j.434 Tum: ŋu:j.33" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/vimet&text_meaning=sit; IPA: reconstruction notation (already IPA)
+    pafa: ["*tis-", "tis"],  // StarLing Afroasiatic etymology database (Orel/Stolbova-Militarev, afaset) — same database whose *maʔ- 'water' the row already uses "Proto-Afro-Asiatic: *tis- Meaning: sit ... Egyptian" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=sit; IPA: reconstruction notation, as row (*maʔ- /maʔ)
+    uga: ["𐎊𐎘𐎁", "jaθab"],  // StarLing Semitic etymology database (semet), entry PS *wṯb "Proto-Semitic: *wt_b Meaning: sit Akkadian: wšb Ugaritic: yt_b, ʔat_ib Phoenician: yšb Hebrew: yšb" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=sit; IPA: y-ṯ-b in Ugaritic script; vowels use the row's CaCaC pattern (𐎍𐎈𐎎 /laħam); ṯ = θ
+    xpu: ["𐤉𐤔𐤁", "jaʃab"],  // StarLing Semitic etymology database (semet), entry PS *wṯb "Proto-Semitic: *wt_b Meaning: sit ... Phoenician: yšb" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=sit; IPA: y-š-b in Phoenician script; row's CaCaC pattern (𐤀𐤊𐤋 /ʔakal)
   }
 };

@@ -764,6 +764,11 @@ WORDS.tuesday = {
     piu: "god",
     ik: "count",
     kwk: "count",
+    ln: "plain",
+    pcd: "mars",
+    ses: "plain",
+    zdj: "plain",
+    crk: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1467,5 +1472,10 @@ WORDS.tuesday = {
     piu: ["Tjuutjiyi", "cuːciji"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "tjuutjiyi n. Tuesday. From English, 'Tuesday'. Tjuutjiyi amaminya yuutjupitalakutu yanu ... Grandmother went to hospital on Tuesday" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: row convention tj=c, uu=uː, y=j; capitalised like row's Tjuuntiyi/Tjarritiyi
     ik: ["aippigniq", "aipːiɣniq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "aippigniq (C) n. Tuesday. Syn: ilaqatchiitiq. [(C) = coastal Northwest Alaska]" https://archive.org/details/inupiatuneskimodictionary; IPA: row convention: double consonant = long (qimmiq /qimːiq/), g=ɣ
     kwk: ["maʼłp̓a̱nxwat̕sa̱nx̱", "maʔɬpʼənxʷatsʼənχ"],  // FirstVoices Kwak'wala dictionary "ma'łp̓a̱nxwat̕sa̱nx̱ | Tuesday (cf. 'na̱mp̓a̱nxwat̕sa̱nx̱ | Monday, mup̓a̱nxwat̕sa̱nx̱ | Thursday)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=Tuesday&domain=translation&types=word; IPA: U'mista orthography: ł→ɬ, x̱→χ, xw→xʷ, '→ʔ
+    ln: ["mokɔlɔ ya míbalé", "mokɔlɔ ja míbalé"],  // ru.wiktionary 'вторник' translation table, Lingala; also fr.wiktionary 'mardi' (mokɔlɔ mwa míbalé) and de.wiktionary 'Dienstag' (mokolo ya mibale) "|ln=[[mokɔlɔ ya míbalé]]" https://ru.wiktionary.org/wiki/вторник; IPA: Lingala orthography with tone marks, the row's style (mɔ́tɔ /mɔ́tɔ/); y=j
+    pcd: ["mardi", "maʁdi"],  // fr.wiktionary mardi (picard) / kaikki frwiktionary Picard "mardi (noun) :: Mardi."; IPA: Picard spelling read as the row does (r=ʁ: pière /pjɛʁ)
+    ses: ["atalaat", "atalaːt"],  // fr.wiktionary atalaata, Koyraboro Senni section "== ses == '''atalaat''' # Mardi. [Catégorie:Jours de la semaine en songhaï koyraboro senni]"; IPA: row convention double vowel = long (teeku /teːku)
+    zdj: ["mfumne", "mfumne"],  // fr.wiktionary mfumne (zdj) "=== nom zdj === '''mfumne''' # Mardi."; IPA: regular orthography, surface=IPA as row (mlima /mlima)
+    crk: ["ᓃᓱ ᑮᓯᑳᐤ", "niːso kiːsikaːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary 1998) "nîso-kîsikâw — it is Tuesday [literally: "(it is) the second day"] CW; Tuesday. MD" https://itwewina.altlab.app/search?q=tuesday; IPA: SRO → IPA; the same form and IPA as the row cr tuesday
   },
 };

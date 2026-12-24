@@ -724,6 +724,25 @@ WORDS.laugh = {
     kos: "plain",
     arp: "plain",
     mic: "plain",
+    ln: "plain",
+    pag: "plain",
+    zne: "plain",
+    tem: "plain",
+    br: "plain",
+    gag: "kul",
+    frp: "ridere",
+    an: "plain",
+    dlg: "kul",
+    frr_amr: "hlahjan",
+    cro: "plain",
+    ppl: "plain",
+    ptai: "plain",
+    p_hmx: "plain",
+    pkar: "plain",
+    ja_kanbun: "warau",
+    p_kor: "plain",
+    p_dra: "plain",
+    xct: "plain",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1411,5 +1430,24 @@ WORDS.laugh = {
     kos: ["ngihs", "ŋɨs"],  // Lee, Kusaiean-English Dictionary (UH Press 1976, open access) "ngihs N., Vi. laugh, giggle, guffaw, hee-haw, chuckle" https://omniglot.com/pdfs/Kusaiean-EnglishDIctionary.pdf; IPA: dictionary pronunciation guide: ng [ŋ], ih [ɨ]; row same (mihsrihsr /mɨʂɨʂ/)
     arp: ["hoxóoní", "hoxóoní"],  // Arapaho Lexical Dictionary (CU Boulder) "verb hoxooni- (vai) "laugh" underlying form: hoxó.oní-" https://verbs.colorado.edu/arapaho/public/view_search; IPA: vai stem without hyphen, as row eat bii3íhi / sleep nókohú; ó.o is two syllables
     mic: ["etlenmit", "edəlenmit"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "Translation: He/she is laughing Part of Speech: verb animate intransitive Meanings: laugh ... Pronunciation Guide: e·dê·len·mit" https://mikmaqonline.org/entries/e/etlenmit/etlenmit.html; IPA: guide e·dê·len·mit, ê = ə; 3sg AI as row eat mijjit
+    ln: ["kosɛkɛ", "kosɛkɛ"],  // fr.wiktionary -sɛkɛ (lingala) "'''-sɛkɛ''', '''kosɛkɛ''' ... # (intransitif) : rire. Babandáki kosɛkɛ. — Ils ont commencé à rire. Prononciation {{pron|ˈsɛ˩.kɛ˩|ln}}" https://fr.wiktionary.org/wiki/-sɛkɛ; IPA: Infinitive ko- as in the row's kolía/kolála. All tones are low (˩), so there are no accents, following the row's convention that tone-marked spelling = IPA
+    pag: ["elek", "ʔəˈlək"],  // Rosetta Project, Pangasinan Swadesh List "laugh: elék" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: Stress from the source accent; row rule e = ə (dakél → /daˈkəl/); initial ʔ per row
+    zne: ["moma", "moma"],  // Rosetta Project, Zande Swadesh List "laugh: moma" https://archive.org/download/rosettaproject_zne_swadesh-1/zne.txt; IPA: List form, plain like the row
+    tem: ["sel", "sel"],  // Rosetta Project, Temne Swadesh List "laugh: sel; laugh: séːl" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: First list form; toneless as in the row
+    br: ["c'hoarzhin", "ˈxwarzĩn"],  // French Wiktionary 'cʼhoarzhin' (Breton), via kaikki.org frwiktionary Breton extract "cʼhoarzhin \ˈxwar.zĩn\ verbe — Rire. (Du moyen breton huerzin)" https://fr.wiktionary.org/wiki/cʼhoarzhin; IPA: Source IPA, syllable dot dropped; apostrophe written c' as in the row (c'hwil-du, marc'h-houarn)
+    gag: ["gülmää", "ɟylˈmæː"],  // French Wiktionary 'rire' translation table (gagaouze: gülmää) + 'gülmää' entry (kaikki frwiktionary Gagaouze) "gülmää — Verbe (gagaouze) — Rire." https://fr.wiktionary.org/wiki/gülmää; IPA: Orthography rule the row uses: g before front vowel ɟ, ää = æː, -mää infinitive stressed (gelmää ɟelˈmæː, ölmää ølˈmæː)
+    frp: ["rìre", "ˈrirə"],  // French Wiktionary 'rìre' (francoprovençal), via kaikki.org frwiktionary Francoprovençal extract "rìre \ˈɾi.ɾə\ verbe — Rire." https://fr.wiktionary.org/wiki/rìre; IPA: Source IPA; tap ɾ written r and syllable dot dropped as in the row (lévro ˈlevro)
+    an: ["arreguir", "areˈɣiɾ"],  // Aragonario, Gobierno de Aragón dictionary, entry reír "reír verbo intransitivo: arreguir, redir — arreguir verbo irreg. de la 3ª: pres. arrigo, arrigues, arrigue..." https://aragonario.aragon.es/search/?q=re%C3%ADr&l=es-ar; IPA: Regular Aragonese spelling: rr = /r/, intervocalic g = /ɣ/, final-stressed infinitive like row eat minchar /minˈtʃaɾ/
+    dlg: ["күл", "kyl"],  // English Wiktionary, translations of 'laugh' (verb) "* Dolgan: {{tt|dlg|күл|tr=kül}}" https://en.wiktionary.org/wiki/laugh; IPA: Regular Dolgan Cyrillic (ү=y), with the verb stem as the row cites verbs (ис /is/, утуй /uˈtuj/); transliteration kül given
+    frr_amr: ["laache", "ˈlaːxə"],  // English Wiktionary (via Kaikki), North Frisian entry laache, tagged Föhr-Amrum "laache verb [ˈlaːxə] (Föhr-Amrum) :: to laugh"; IPA: Wiktionary pronunciation, Föhr-Amrum
+    cro: ["káa", "kâː"],  // English Wiktionary, Crow entry káa (ref. Reed 1974 p.68) "{{IPA|cro|/kâː/}} # (active, intransitive) laugh; from Proto-Crow-Hidatsa *khá·"; IPA: Wiktionary IPA
+    ppl: ["paki", "ˈpaːki"],  // English Wiktionary, Pipil entry paki (head pāki) "{{IPA|ppl|/ˈpaːki/|a=standard}} # to be happy # to laugh"; IPA: Wiktionary IPA (standard)
+    ptai: ["*krɯəw", "krɯəw"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (lang 698), and en.Wiktionary Thai หัว Etymology 2 citing R:tai:PPT p.349 "ABVD 698 '33_tolaugh,*krɯəw A'; Wiktionary หัว: 'From {{inh|th|tai-pro|*krɯəwᴬ||to laugh}}' (PPT page 349)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation with the tone letter dropped, as in the row
+    p_hmx: ["*krət", "krət"],  // Ratliff 2010, Hmong-Mien Language History, via lexibank ABVD Proto-Hmong-Mien (lang 739) "'33_tolaugh,*krət'" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation. The form has no tone mark (stop-final D tone), like the row's *qrep and *hup
+    pkar: ["*cc-", "tsts"],  // StarLing kartet, citing Klimov ЭСКЯ 226, EWK 450-451 "'Proto-Kartvelian: *cc- Russian meaning: смеяться English meaning: to laugh Georgian: si-c-il- "laughter", cin- "to laugh" Megrel: ʒǝc-, ʒic- Svan: cw-, cn- Laz: ʒic(in)-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: c = ts. The root has no vowel, like the row's *s₁w- → sw
+    ja_kanbun: ["笑ふ", "waɾaɯ"],  // 普及版 字通 (kotobank), 笑, 古辞書の訓 "'[字訓] わらう ... [古辞書の訓] 〔名義抄〕笑 ワラフ・メクル／ワラフ・ヱム ... 〔字鏡集〕ワラフ'" https://kotobank.jp/word/%E7%AC%91-530397; IPA: Row convention for kun readings of ハ-row verbs (row 食らふ → kɯɾaɯ, 與ふ → ataɯ)
+    p_kor: ["*uń-", "uɲ"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *ūń- Meaning: to laugh Middle Korean: ūs-, ùń- (ùńɨ-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=laugh&method_meaning=substring; IPA: Length dropped as in the row (*ār- → ar); ń = palatal nasal ɲ; verb-stem hyphen dropped in IPA as *mek- /mek
+    p_dra: ["*nag-", "naɡ"],  // StarLing Dravidian etymology database (dravet; G. Starostin, based on DEDR) "Proto-Dravidian : *nag- Meaning : to laugh Proto-South Dravidian: *nak- Proto-Telugu : *nag- Proto-Kolami-Gadba : *Nag-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=laugh&method_meaning=substring; IPA: Reconstruction letters as IPA (g → ɡ), verb-stem hyphen dropped in IPA as the row's *mal- /mal
+    xct: ["དགོད", "dɡod"],  // Jäschke, A Tibetan-English Dictionary (1881), archive.org tibetanenglishdi00jsuoft "dgod-pa 1. to laugh ... to set up a loud laugh, to burst out into laughter; English-Tibetan vocabulary: "Laugh vb. n. dgod-pa, rgod-pa, bzad-pa."" https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Row writes verb stems as transliteration read as IPA (བཟའ /bza, རྐོ /rko); g → ɡ
   }
 };

@@ -750,6 +750,33 @@ WORDS.sand = {
     pkp: "qenay",
     rap: "qenay",
     otk: "kum",
+    pt_ao: "harena",
+    fr_cm: "sabulum",
+    es_cr: "harena",
+    es_hn: "harena",
+    es_ni: "harena",
+    es_sv: "harena",
+    es_bo: "harena",
+    es_py: "harena",
+    fr_sn: "sabulum",
+    nl_be: "samdaz",
+    pt_mz: "harena",
+    zdj: "plain",
+    nhe: "plain",
+    ltg: "plain",
+    tsj: "plain",
+    abq: "plain",
+    niv: "plain",
+    woe: "plain",
+    tlh: "plain",
+    hai: "plain",
+    p_sit: "plain",
+    pban: "plain",
+    pkar: "plain",
+    p_tun: "plain",
+    p_dra: "plain",
+    psem: "plain",
+    pmng: "elesun",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1473,5 +1500,32 @@ WORDS.sand = {
     pkp: ["one", "one"],  // POLLEX-Online, Pukapuka entries from Beaglehole (Bge) (AN.QONE) "AN.QONE | One | Sand | (Bge)" https://pollex.eva.mpg.de/language/pukapuka/; IPA: phonemic orthography as in row
     rap: ["ʻone", "ʔone"],  // POLLEX-Online, Easter Island entries from Fuentes (Fts) Diccionario rapanui (AN.QONE) "AN.QONE | ʔOne | Sand | (Fts)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ
     otk: ["𐰴𐰆𐰢", "qum"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. kum "kum 'sand'. S.i.a.m.l.g. ... Uyğ. viii ff. Man. M III 37 ... Bud. yeri kumı alku kümüş 'its soil and sand were all silver' PP 36, 6-7; kum sanınça burxanlar 'Buddhas as numerous as (grains of) sand' U III 57, 12" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's transcription with k written q, as the row does (𐰴𐰆𐰽 /quʃ/). The runes are spelled from the transcription the way the row's own cells are (q¹ + o/u + m).
+    pt_ao: ["areia", "ɐˈɾɐjɐ"],  // Dicionário Priberam areia + en.wiktionary areia "areia: 1. Substância mineral pulverulenta ou granulosa. 2. Área coberta por essa substância, geralmente junto ao mar ou rio." https://dicionario.priberam.org/areia; IPA: European-norm IPA as the pt row's areia ɐˈɾɐjɐ
+    fr_cm: ["sable", "sabl"],  // fr.wiktionary sable "'''sable''' {{pron|sabl|fr}}" https://fr.wiktionary.org/wiki/sable; IPA: Wiktionary IPA, as fr / fr_ci sable sabl
+    es_cr: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    es_hn: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    es_ni: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    es_sv: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    es_bo: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    es_py: ["arena", "aˈɾena"],  // es.wiktionary 'arena' (general Spanish) ";1: material granulado más o menos finamente ... producido por el desmenuzamiento de las rocas" https://es.wiktionary.org/wiki/arena; IPA: es.wiktionary pron-graf [aˈɾe.na]; same as es_mx cell
+    fr_sn: ["sable", "sabl"],  // fr.wiktionary 'sable' (standard French) "'''sable''' {{pron|sabl|fr}} # Sédiment clastique formé de grains" https://fr.wiktionary.org/wiki/sable; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["zand", "zɑnt"],  // nl.wiktionary 'zand' "IPA-nl-standaard zɑnt; # losse massa die bestaat uit miljoenen stukjes steen, schelpen, kwarts en glimmer" https://nl.wiktionary.org/wiki/zand; IPA: nl.wiktionary IPA
+    pt_mz: ["areia", "ɐˈɾejɐ"],  // pt.wiktionary 'areia' + en.Wiktionary {{pt-IPA|arêia}} "# (Geologia) material de origem mineral resultante da desagregação de rochas" https://pt.wiktionary.org/wiki/areia; IPA: pt-IPA Portugal with the row's ei=ej convention (baleia bɐˈlejɐ, Coreia kuˈɾejɐ)
+    zdj: ["mtsanga", "mtsaŋɡa"],  // fr.wiktionary 'sable' translations "* {{T|zdj}} : {{trad|zdj|mtsanga}}" https://fr.wiktionary.org/wiki/sable; IPA: Phonemic Ngazidja spelling: ng = /ŋɡ/, as in the row's ngamia /ŋɡamia
+    nhe: ["xalli", "ˈʃalːi"],  // es.wiktionary 'xalli' (nhe section) "== nhe == sustantivo (geografía): arena" https://es.wiktionary.org/wiki/xalli; IPA: Nahuatl spelling: x = /ʃ/, ll = /lː/, as in the row's chilli /ˈtʃilːi
+    ltg: ["smiļkts", "sʲmʲilʲkʲts"],  // Polish Wiktionary 'piasek' translations "piasek: łatgalski: (1.1) [[smiļkts]] {{ż}}" https://pl.wiktionary.org/wiki/piasek; IPA: row's Latgalian orthography rule (s/m palatalised before i as in smītīs /ˈsʲmʲiːtʲiːsʲ/; ļ=/lʲ/)
+    tsj: ["betsa", "betsa"],  // STEDT lexicon: Tsangla (Central) 'be◦tsa' sand (Andvik EA-Tsh 54); Motuo be-tsa (ZMYYC 43.7) "sand | Tsangla (Central) | be◦tsa | sand | EA-Tsh 54" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source
+    abq: ["пхатшахъва", "pχatʃaqʷa"],  // ru.wiktionary 'пхатшахъва' (абазинский); ru 'песок' translations (abq: пхатшахъва) "пхатшахъва {{-abq-}} Значение: песок" https://ru.wiktionary.org/wiki/%D0%BF%D1%85%D0%B0%D1%82%D1%88%D0%B0%D1%85%D1%8A%D0%B2%D0%B0; IPA: Row Abaza rules: х = χ (хвша /χʷʃa/), тш = tʃ (махтша /maχtʃa/), хъв = qʷ (хъва /qʷa/)
+    niv: ["маӽ", "mæχ"],  // fr.wiktionary 'маӽ' (nivkh), ref. NorthEuraLex "маӽ {{pron|mæχ|niv}} — (géologie) Sable. Synonyme: ӄомр̌" https://fr.wiktionary.org/wiki/%D0%BC%D0%B0%D3%BD; IPA: Source IPA (NorthEuraLex, which the row follows)
+    woe: ["ppiy", "pːije"],  // fr.wiktionary 'ppiy' (woléaï), refs Sohn 1975, Sohn 1976 "ppiy {{pron|pːi.je̥|woe}} — (géologie) Sable, plage." https://fr.wiktionary.org/wiki/ppiy; IPA: Source pron; final voiceless vowel written plain as the row writes final vowels (mal /malʉ/)
+    tlh: ["Do'ol", "ɖoʔol"],  // boQwI' / klingon-assistant-data (De7vID), mem-03-D.xml entry Do'ol, source qep'a' 25 (2018) "entry_name: Do'ol; part_of_speech: n; definition: sand; source: [1] {qep'a' 25 (2018):src}" https://github.com/De7vID/klingon-assistant-data/blob/master/mem-03-D.xml; IPA: Row's regular Klingon orthography rules: D=ɖ, '=ʔ (cf. row DayqIr ɖɑjqʰɪr, Daw' ɖɑwʔ)
+    hai: ["táas", "tʰɑ́ːs"],  // Lachler, Dictionary of Alaskan Haida (2010) "táas nn. sand, gravel DEF: táajaay." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: t=tʰ, áa=ɑ́ː (cf. row táan tʰɑ́ːn, táa tʰɑ́ː)
+    p_sit: ["*(s/z)a-y", "(s/z)a-j"],  // STEDT (Matisoff) etymon #587, PTB; en.Wiktionary Proto-Sino-Tibetan *s(r)aj (kaikki) as a second source "STEDT '587 | 117 records | (s/z)a-y | EARTH / SAND | PTB KEEP'; Wiktionary 's(r)aj noun | earth, sand, soil'" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=sand; IPA: Reconstruction notation, with y written j as the row does (*ta-y → ta-j)
+    pban: ["*-cèngà", "-cènɡà"],  // Bantu Lexical Reconstructions 3 (RMCA), main 551 "'MAIN 551 | *-cèngà | LL (N (3), 5, (9), 11) | English: sand; sandy ground | Zones: 16: A B C D E F G H J K L M N P R S'" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: Reconstruction notation with the BLR3 tones. ng is written ŋɡ, as the row writes ny as ɲ (*-nyìná → -ɲìná) [verifier: BLR3 MAIN 551 c`eng`a, LL, 'sand; sandy ground', 16 zones confirmed. The IPA must change: the pban row writes ng as nɡ, not ŋɡ (cloud *ìbɪ̀ngʊ̀ → ìbɪ̀nɡʊ̀, horn]
+    pkar: ["*sila-", "sila"],  // StarLing kartet (Klimov 1994, 190-191; Fähnrich 1988) "'Proto-Kartvelian: *sila- Russian meaning: песок English meaning: sand Georgian: sila- Megrel: sila-, psila- Svan: silä(j)'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Reconstruction notation with the hyphen dropped in the IPA, as the row does
+    p_tun: ["*siru-", "siru"],  // StarLing Tungusic etymology database (tunget), citing ТМС 2, 96 "'Proto-Tungus-Manchu: *siru- Meaning: sand ... Evenki: sirugī Negidal: sijun Jurchen: sir-xe Ulcha: siru(n) Nanai: siro(n)'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation with the hyphen dropped in the IPA, as the row does (*[x]amū- → xamuː)
+    p_dra: ["*isuk-", "isuk"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *isuk- Meaning: sand; Proto-South Dravidian *usik-, Proto-Telugu *usuk-/*isuk-, Proto-Kolami-Gadba *usk-, Proto-Gondi-Kui *usik-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; hyphen dropped as in row (*nīr /niːr)
+    psem: ["*ḥāl-", "ħaːl"],  // StarLing Semitic etymology database (semet, Militarev & Kogan) "Proto-Semitic: *ḥāl- Meaning: sand, mud; Hebrew: ḥōl 'sand, mud'; Arabic: ḥāl 'black mud'" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; ḥ = ħ as in row's dig *ḥapar- /ħapar
+    pmng: ["*ele-sü", "elesy"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ele-sü Meaning: sand; Written Mongolian: elesü(n) (L 308); Khalkha: els(en)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; ü = y, hyphen dropped as in *hüne-sü /hynesy
   }
 };

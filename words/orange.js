@@ -773,6 +773,8 @@ WORDS.orange = {
     ch: "local",
     crx: "naranj",
     arp: "local",
+    emk: "local",
+    ibb: "local",
   },
   family2: {
     es_do: "china",
@@ -1560,5 +1562,7 @@ WORDS.orange = {
     ch: ["kåhit", "ˈkɑhit"],  // Revised Chamorro-English Dictionary (IKNM/KAM), letter K "kåhit n. type of plant: orange, sweet orange" https://natibunmarianas.org/k/; IPA: regular orthography
     crx: ["olanj", "olandʒ"],  // Poser, Nak'albun Carrier Dictionary, entry 044780 "olanj N orange Etymology: A loan from English orange. Olanj maitoo lugafi bulh intnai. You're drinking orange juice and coffee." http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/044780.html; IPA: dictionary IPA [olandʒ]; row nj = ndʒ (dunjuh /dundʒuh/)
     arp: ["niihooniceʼeeʼ", "niːhoːnitʃeʔeːʔ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ORANGE "ORANGE niihoonice'ee', pl. niihoonice'ei'i" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: double vowels long, c = tʃ, ' = ʔ
+    emk: ["lemuruba", "lemuruba"],  // Abiven, Dictionnaire français-malinké et malinké-français (1906), Malinké of Kita, Siguiri and Kouroussa "Orange, s. f. Lemuru ba. Oranger, s. m Lemuru iri." https://archive.org/details/dictionnairefran00unse; IPA: Source spelling written as one word (cf. bm lenburuba). Plain vowels and no tones, as in the row. The source covers Siguiri and Kouroussa (Guinea, Eastern Maninka area) together with Kita.
+    ibb: ["sokoro", "sokoro"],  // Kaufman 1972, English–Ibibio index, page image checked "orange n sókòrò ; sour — n ńtóm, ùdàŋàyà" https://archive.org/details/ERIC_ED067960; IPA: Kaufman writes plain o here (not ɔ). Tones dropped.
   },
 };

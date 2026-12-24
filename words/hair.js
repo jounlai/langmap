@@ -776,8 +776,23 @@ WORDS.hair = {
     dbl: "plain",
     p_dra: "plain",
     arc: "sar",
+    ce: "plain",
+    ay: "plain",
+    lij: "capillus",
+    hif: "vala",
+    an: "pilus",
+    ia: "capillus",
+    rsk: "plain",
+    ayl: "plain",
+    tru: "sar",
+    khw: "plain",
+    slr: "plain",
+    moh: "plain",
+    ptai: "prom",
+    pban: "plain",
   },
   family2: {
+    an: "capillus",
     es_an: "pilus",
     fi: "hibus",
     es: "pilus",
@@ -1537,5 +1552,19 @@ WORDS.hair = {
     dbl: ["murray", "ˈmuraj"],  // Rosetta Project, Dyirbal Swadesh List (archive.org rosettaproject_dbl_swadesh-1, dbl.txt): 'hair: muray' (trill r; retroflex written ɹ̣ elsewhere in the list) "hair: muray (main forms; bracketed alternants [gumuray], [ɟilmuray])" https://archive.org/details/rosettaproject_dbl_swadesh-1; IPA: Dixon orthography as the row uses it: r = retroflex continuant ɻ (gagara → ˈɡaɡaɻa), y = j; initial stress [verifier: Confirmed in dbl.txt ('hair: muray'), but the list writes the retroflex continuant as ɹ̣ (grass yidiɹ̣, man yaɹ̣a, heart ɹ̣ulgu) and uses plain r for the trill ]
     p_dra: ["*majir", "majir"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *majir Meaning : hair : Proto-South Dravidian: *majir" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fdrav%2fdravet&table=0&text_meaning=hair&method_meaning=substring; IPA: Starostin's j = IPA j (the y of *muyil /mujil)
     arc: ["סַעְרָא", "saʕraː"],  // Comprehensive Aramaic Lexicon (CAL), lemma sˁr N "sˁr, sˁrˀ (săˁar, saˁrā) n.m. hair — Common Aramaic; Dan 3:27 שְׂעַר רֵאשְׁהוֹן; TgO Lev13:3 וְסַעְרָא בְמַכתָשָא ... while the hair in the infected area had turned white" https://cal.huc.edu/oneentry.php?lemma=s%28r%20N&cits=all; IPA: CAL vocalisation saˁrā in emphatic state like the row's כַּרְסָא karsaː
+    ce: ["месаш", "mesaʃ"],  // Matsiev, A. G. (1961) Чеченско-русский словарь (archive.org matsiev-akhmat-g.); English Wiktionary месаш "Matsiev: "месаш мн. от мас"; "йуькьа месаш густые волосы"; "месаш седые волосы"; en.wikt месаш (Chechen): "hair"" https://archive.org/details/matsiev-akhmat-g.; IPA: Regular Chechen orthography as the row writes е→e (меза /ˈmeza/, безам /bezam/), ш→ʃ
+    ay: ["ñikʼuta", "ɲiˈkʼuta"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano-Aymara, 6th ed. 2010 (archive.org diccionario-bilingue-castellano-aymara-2010); Russian Wiktionary волосы ""CABELLO. s. Ñik’uta, ñak’uta. / Ella tiene cabellos negros: Jupaxa ch’iyara ñik’utaniwa."; "Pelo. Cabello. Ñik’uta"" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular Aymara orthography with penultimate stress, as in the row's phatanka /pʰaˈtanka/
+    lij: ["cavello", "kaˈvelu"],  // G. Casaccia, Dizionario genovese-italiano (1876) "Cavello s. m. Capello, e al plur. Capelli" https://archive.org/details/dizionariogenove00casauoft; IPA: same pattern as the row's öxello /øˈʒelu/: ll=/l/, final o=/u/ (singular, like the Italian row's capello)
+    hif: ["baar", "baːr"],  // English–Fiji Hindi Dictionary (archive.org english-fiji-hindi-dictionary) "hair n. baar [from Awadhi/Bhojpuri]" https://archive.org/details/english-fiji-hindi-dictionary; IPA: the dictionary's pronunciation key (aa as in father) and the row's spelling (naam /naːm/)
+    an: ["pel / cabello", "pel / kaˈβeʎo"],  // Aragonese Wikipedia article 'Pel' (both forms marked DACC, with a reference to Nagore Laín, Vocabulario de la Crónica de San Juan de la Peña, 2021) "O pel{{DACC}} (d'o latín < pilus) u cabello{{DACC}} (d'o latín < capillus) ye una estructura que apareixe en a piel d'os animals vertebraus mamifers." https://an.wikipedia.org/wiki/Pel; IPA: Regular Aragonese spelling as the row uses it: b between vowels is β (cf. libro /ˈliβɾo/), ll is ʎ (camello /kaˈmeʎo/); pel is one syllable
+    ia: ["capillos", "kaˈpilos"],  // Interlingua-English Dictionary (Gode 1951), online search at interlingua.com/ied/cerca; also English-Interlingua basic vocabulary (interlingua.com PDF): 'hair capillo; (= head of hair) capillatura' "capillo n hair (= a single hair of the human head); capillos hair (= a person's hair)" https://interlingua.com/ied/cerca/?edit%5Bkeys%5D=capillo; IPA: Regular Interlingua orthography as in the row (cavallo /kaˈvalo/, stella /ˈstela/: double l as single /l/); stress stays where it falls in the singular capillo
+    rsk: ["власа", "ˈvlasa"],  // English Wiktionary (via Kaikki), Pannonian Rusyn entry власа "власа noun [ˈvlasa] :: hair"; IPA: Wiktionary pronunciation
+    ayl: ["غثيث", "ɣtiːt"],  // English Wiktionary, Libyan Arabic entry غثيث "{{IPA|ayl|/ɣtiːt/|a=Western Libyan}} ... # hair"; IPA: Wiktionary IPA, Western Libyan (the row is Western: snow ثلج /talʒ)
+    tru: ["ܣܥܪܐ", "saʕro"],  // English Wiktionary, Turoyo entry ܣܥܪܐ "{{tru-noun|ܣܰܥܪܳܐ|m}} # (anatomy) hair"; IPA: vowel-pointed headword ܣܰܥܪܳܐ
+    khw: ["پھور", "pʰur"],  // English Wiktionary, Khowar entry پھور (ref. SSNP Chitral p.178); German Wiktionary پھور (Khowar Dictionary) "{{IPA|khw|[pʰur]|[pʰʊr]}} ... {{khw-noun|head=پھُور|tr=phur}} # top, summit # hair"; IPA: Wiktionary IPA
+    slr: ["saş", "sɑɕ"],  // English Wiktionary (via Kaikki), Salar entry saş "saş noun /sɑɕ/, /sɨɕ/ :: hair (of head)"; IPA: Wiktionary IPA (first variant), as the row's baş /pɑɕ
+    moh: ["onónhkwis", "onṹhkwis"],  // French Wiktionary, translation table of 'cheveu' (Mohawk) "* {{T|moh}} : {{trad|moh|onónhkwis}}"; IPA: orthography rule the row uses (on before a consonant = ũ, as in oʼnhónhsa /oʔnhṹhsa)
+    ptai: ["*prɤm", "prɤm"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698 "698 | 26_hair | *prɤm A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; tone letter dropped as in the row (*nam, *wɤj)
+    pban: ["*-cʊkɪ́", "-cʊkɪ́"],  // Schadeberg 2003 (based on BLR2) via English Wiktionary Appendix:Proto-Bantu Swadesh list "'[[hair]] || *lʊ=cʊkɪ́ || N 11/10 || ABC––––HjKL–––R–'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation read as IPA, class prefix lʊ= replaced by the row's stem hyphen (*-ncè, *-bókò)
   }
 };

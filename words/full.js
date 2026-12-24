@@ -611,6 +611,14 @@ WORDS.full = {
     blc: "plain",
     otk: "tolu",
     akk: "mla",
+    rw: "plain",
+    pt_ao: "plhnos",
+    mfe: "plhnos",
+    tly: "plain",
+    wym: "plhnos",
+    arp: "plain",
+    ptai: "plain",
+    pmng: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1179,5 +1187,13 @@ WORDS.full = {
     blc: ["ałlikʼ", "aɬlikʼ"],  // FirstVoices Nuxalk dictionary "Alhlik’ | full" https://api.firstvoices.com/api/1.0/sites/nuxalk/search?q=full&domain=translation&types=word; IPA: practical lh = ł/ɬ and k’ = kʼ, written in the row's Americanist style (row ałqʷuł for FirstVoices alhqulh)
     otk: ["𐱃𐰆𐰞𐰆", "tolu"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. tolu: "D tolu: (do:lo:) Dev. N./A. fr. to:l-; 'full'. ... Uyğ. viii ff. Man.-A M I 25, 11: Bud. tolo TT VIII B.9-10; maytrı sakınçın tolu 'full of Maitreya-like thoughts' TT X 185" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Read directly from Clauson's transcription. Runes t¹ o/u l¹ o/u, with t¹ = 𐱃 as in the row's 𐰆𐱃 /ot/.
     akk: ["𒈠𒇻𒌑", "maluː"],  // Black, George & Postgate, A Concise Dictionary of Akkadian (CDA), s.v. malû(m) I "malû(m) I, *malium, OA mal'um; f. malītu "full, complete, sated" [SA5] 1. of objects and measurements 2. of gramm. forms 3. of time" https://archive.org/details/concisedictionaryofakkadian_202002; IPA: The CDA lemma malû, with the final long vowel written ː as in the row's kalû /kaluː/. The surface is the standard syllabic spelling ma-lu-ú. CDA itself gives only the logogram SA5, so a verifier may prefer to check the spelling against CAD M/1.
+    rw: ["cyuzuye", "tʃuzuje"],  // Iriza Kinyarwanda-English Dictionary (2006, archive.org) "cyuzuye adj. complete; entire; whole; full; plenary; unabridged" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular orthography, c(y) = tʃ as in the row's agacurama /aɡatʃuɾama; class-7 form (agrees with igikombe 'cup'), as the row's kirekire
+    pt_ao: ["cheio", "ˈʃɐju"],  // Dicionário Priberam cheio + en.wiktionary cheio "cheio: 1. Que tem dentro tanto quanto pode conter. = REPLETO ≠ VAZIO" https://dicionario.priberam.org/cheio; IPA: standard Portuguese word with no regional label; European-norm IPA as the pt and pt_mz rows (ˈʃɐju)
+    mfe: ["plin", "plɛ̃"],  // LALIT Mauritian Creole–English dictionary "plin (azek) Variation(s): plen 1. full 2. ripe 3. fed up" https://www.lalitmauritius.org/en/dictionary.html?letter=p; IPA: Orthography: -in = /ɛ̃/ as in row dipin /dipɛ̃/
+    tly: ["pür", "pyr"],  // ru.wiktionary (kaikki ruwiktionary) Талышский пүр "пүр (adj) :: полный"; IPA: Cyrillic ү = Latin ü = /y/; regular transliteration to row's Latin script
+    wym: ["fułł", "fuw"],  // pl.wiktionary 'fułł' (język wilamowski), refs Latosiński 1909 p.300, Mojmir 1930 A-R p.137, Gara 2003 "fułł (język wilamowski) — przymiotnik: (1.1) pełny" https://pl.wiktionary.org/wiki/fu%C5%82%C5%82; IPA: Row orthography: ł = w (baumwułł /ˈbaumvuw/, föguł /ˈføɡuw/); double ł as in baumwułł
+    arp: ["hííxoxónee", "híːxoxóneː"],  // Arapaho Lexical Dictionary (CU Boulder, Cowell et al.), English search 'full' "verb hiixoxonee- (vai) "full" underlying form: hííxoxónee- morphemes: iix-oxon2-ee- senses: (1) "full, filled"; also hiixoxonee- (vii) "full"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Row style: underlying accented form of the stem without hyphen (cf. row laugh hoxóoní); doubled vowels long (cf. noocóó noːtʃóː)
+    ptai: ["*k.tem", "ktem"],  // Pittayaporn 2009, Table 5-29 (Etyma with PT *eC); glossary index 'full' "Table 5-29 Etyma with PT *eC — Gloss ‘full’ ‘needle’ ‘child (young person)’ ... PT *k.temA *qemA *ɗekD ... (SI temA1)" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction as printed; tone letter dropped; specified presyllable kept and joined in IPA as the row does (die *p.taːj /ptaːj, feather *q.pɯl /qpɯl)
+    pmng: ["*düɣüre-", "dyɣyre"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *düɣüre- ... Meaning: 1 to be full, complete 2 full. Russian meaning: 1 быть полным, совершенным 2 полный" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=full; IPA: Reconstruction as printed; row writes ü as y (milk *sün /syn, die *ükü- /yky)
   }
 };

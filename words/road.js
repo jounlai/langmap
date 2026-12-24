@@ -794,6 +794,19 @@ WORDS.road = {
     tsi: "plain",
     kwk: "plain",
     pkar: "plain",
+    ar_lb: "tariq",
+    dyu: "plain",
+    emk: "plain",
+    ibb: "plain",
+    mey: "tariq",
+    li: "wegaz",
+    sgs: "plain",
+    fia: "plain",
+    lep: "plain",
+    esu: "plain",
+    tvl: "zalan",
+    wym: "wegaz",
+    ptai: "plain",
   },
   family2: {
     zh_jn: "lu",
@@ -1580,5 +1593,18 @@ WORDS.road = {
     tsi: ["g̱ayna̱", "ɢajnʌ"],  // FirstVoices Sm'algya̱x dictionary (Dunn, Practical Dictionary entry 457) "g̱ayna̱ — road, trail, path, street, way — Noun" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/1a12ca1d-89e9-413d-98a3-521d763c2911; IPA: Row rules: g̱ = ɢ (g̱a̱n /ɢʌn/), y = j, a̱ = ʌ.
     kwk: ["ka̱lnas", "kəlnas"],  // FirstVoices Kwak̓wala dictionary, entry ka̱lnas (source: Lorraine Hunt) "ka̱lnas — road, highway" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/f98b4737-cfab-4d44-beaa-5bba4a2e9fa6; IPA: Row rules: a̱ = ə.
     pkar: ["*gz(a)-", "ɡza"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 62-63, EWK 84-85) "Proto-Kartvelian: *gz(a)- / Russian meaning: дорога / English meaning: road / Georgian: gza / Laz: gza" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=road&method_meaning=substring; IPA: reconstruction notation; row style (*c̣q̇al- /tsʼqʼal), with the bracketed vowel kept as in *cic(o)- /tsitso
+    ar_lb: ["طريق", "tˤaˈɾiːʔ"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), 1901, vocabulary "road, n. derb p. drub; tari" p. turu"; sikki p. sikek." https://archive.org/details/cu31924026888903; IPA: Crow's tari", where " is the glottal stop for qāf in Beirut. The long ī follows the Arabic spelling. The row writes r as ɾ and marks stress.
+    dyu: ["sira", "sira"],  // Delafosse 1901, vocabulaire français-dyoula "chemin, sira. ; ni sira dari i fè (je te demande la route)" https://archive.org/details/essaidemanuelpra00delauoft; IPA: Regular orthography with tones dropped, as in the row (bm row has the same sira).
+    emk: ["sila", "sila"],  // R. A. Spears, Elementary Maninka-Kan (1973, ERIC ED091945), drills recorded by Kankan speakers; second witness Abiven, Dictionnaire français-malinké (1906) "Spears: 'sílá mán jàn — The road is not long'; 'sila ka jan — The road is long'. Abiven: 'Route, s. f. Sila, sira. Grande —, sila ba.'" https://archive.org/details/micro_IA41153135_1042; IPA: Regular orthography, tones dropped as in the row.
+    ibb: ["usuñ", "usuŋ"],  // Kaufman 1972, page image checked (p. 52) "ákpɔ́ úsùŋ a major road (úsúŋ (road)) cf àtáí úsùŋ" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's ŋ is written ñ in the row's orthography (ñwed ŋwed, isọñ isɔŋ). Tones dropped.
+    mey: ["طريق", "tˤriːɡ"],  // Basic English-Hassaniya Dictionary, page 69, page image checked "Road : Ṭrriig (f) ; Path : Ṭriig (f) mriira (f) ; Main street : Ṭriig kbiira" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Ṭriig (underlined t = emphatic). qāf is pronounced g, written ق as in the row's قمر ɡmər and رقد rɡad.
+    li: ["waeg", "wɛːç"],  // Limburgish Wiktionary, entry waeg (AGL + Mofers) "'''waeg''' m (Nederlands: weg) ... Mofers: '''waeg''' m /wɛ́:ç/ # 'ne striep gróndj wo 't verkieër euverhaer geit" https://li.wiktionary.org/wiki/waeg; IPA: Source IPA with the tone mark dropped to match the row style
+    sgs: ["kel's", "kelʲs"],  // Czech Wiktionary, Samogitian 'kel's' "kel's — noun — cesta, silnice — [kelʲs]" https://cs.wiktionary.org/wiki/kel%27s; IPA: Entry IPA
+    fia: ["dáwwí", "dáwːí"],  // French Wiktionary, Nobiin (fia) entry 'dáwwí': nom, 'Chemin' "* {{T|fia}} : {{trad|fia|dáwwí}}" https://fr.wiktionary.org/wiki/route; IPA: Row conventions: tone accents kept, double consonant = length (áwwí /áwːí/) [verifier: There is no fia translation on fr.wiktionary 'route', so the quoted source is wrong. The fia entry dáwwí ('Chemin') exists, and the pcd row also uses its 'chemi]
+    lep: ["ᰜᰩᰮ", "lɔm"],  // French Wiktionary ᰜᰩᰮ (lepcha), ref. Plaisier 2007 "'''ᰜᰩᰮ''' ''lóm'' {{pron|lɔm|lep}} # Route, voie." https://fr.wiktionary.org/wiki/ᰜᰩᰮ; IPA: Source IPA /lɔm/
+    esu: ["tumyaraq", "tumjaʁaq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 (archive.org); French Wiktionary tumyaraq (Yupik central) "Jacobson: "tumyaraq trail; path; road; route; way (figuratively)"; fr.wiktionary: "tumyaraq [ˈtum.ja.ʁaq] — Piste, chemin, route, sentier, voie."" https://archive.org/details/yupikeskimodictionaryvol1; IPA: fr.wiktionary IPA [ˈtum.ja.ʁaq], normalised to row phonemic style (no stress/dots; r = ʁ as row mertuq /məʁtuq/)
+    tvl: ["alatuu", "alatuː"],  // POLLEX-Online entry hala, Tuvalu reflex 'Ala/tuu | Road, path (Rby)' "hala | Tuvalu | Ala/tuu | Road, path | (Rby)" https://pollex.org.nz/entry/hala/; IPA: Row orthography, letters read as written [verifier: POLLEX gives the Tuvalu form as Ala/tuu, which is the compound alatuu, not bare ala. In this row, uu is long ː (tuu /tuː/, fakamuu /fakamuː/).]
+    wym: ["wag", "vak"],  // pl.wiktionary 'wag' (język wilamowski), Gara audio; variant waeǵ, ref. Latosiński 1909 p.286 "wag — rzeczownik, rodzaj męski: (1.1) droga; ortografie: waeǵ • vǡḱ • wȧg; por. niem. Weg" https://pl.wiktionary.org/wiki/wag; IPA: Row orthography: w = v (wynd /vɪnt/), final devoicing g→k (aojg /aɔjk/, fretaog /ˈfrɛtaɔk/)
+    ptai: ["*ʰrwɤn", "ʰrwɤn"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (lang 698) and en.Wiktionary Thai หน etymology "ABVD 698 '6_roadpath,*ʰrwɤn A'; Wiktionary หน: 'tai-pro|*ʰrwɤnᴬ||road'" https://en.wiktionary.org/wiki/หน; IPA: Reconstruction notation with the tone letter dropped, as the row does (*ʰlaŋ, *ʰluəŋ)
   }
 };

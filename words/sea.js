@@ -1159,6 +1159,7 @@ WORDS.sea = {
     kho: "plain",
     lep: "plain",
     tsi: "plain",
+    p_kor: "pada",
   },
   family2: {
     en_south: "plain",
@@ -2295,5 +2296,6 @@ WORDS.sea = {
     kho: ["𑀯𑀸𑀫𑀼", "waːmu"],  // Lexibank IE-CoR, Khotanese "Khotanese | sea | vāmu | segments w ɑː m ʊ | comment: Acc. sg., stem vāma-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR segments. Brahmi spelling made from the transliteration, as the row does. Note: the attested form is accusative singular (stem vāma-)
     lep: ["ᰊᰜᰤᰦᰌᰶ", "təljadə"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰜᰤᰦᰌᰶ "ᰊᰜᰤᰦᰌᰶ \tə.lja.də\ (lepcha, nom) — Mer, océan." https://fr.wiktionary.org/wiki/ᰊᰜᰤᰦᰌᰶ; IPA: pronunciation stated in the entry
     tsi: ["moon", "moːn"],  // IDS (Key) Tsimshian, 1-320 sea "sea | moon" https://ids.clld.org/; IPA: IDS form; row writes doubled vowel as long (noo noː)
+    p_kor: ["*pata-h", "patah"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 236, 238, KED 703 "Proto-Korean: *pàtá-h, *pàdắr Meaning: sea Russian meaning: море Modern Korean: pada Middle Korean: pàtá (pàtáh-), pàrắr" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=sea&method_meaning=substring; IPA: First form printed, tone marks dropped as the row does; hyphen dropped in IPA
   }
 };

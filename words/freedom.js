@@ -463,6 +463,17 @@ WORDS.freedom = {
     vot: "will",
     gez: "plain",
     tsi: "plain",
+    rw: "plain",
+    mfe: "people",
+    sco: "dear",
+    lbe: "plain",
+    kpv: "plain",
+    fkv: "ownclan",
+    sma: "plain",
+    smj: "plain",
+    ar_ps: "plain",
+    liv: "plain",
+    ptrk: "will",
   },
   family2: {
     hi: "noble",
@@ -878,6 +889,17 @@ WORDS.freedom = {
         vot: "loan",
         gez: "own",
         tsi: "plain",
+        rw: "plain",
+        mfe: "loan",
+        sco: "own",
+        lbe: "loan",
+        kpv: "plain",
+        fkv: "own",
+        sma: "own",
+        smj: "plain",
+        ar_ps: "plain",
+        liv: "plain",
+        ptrk: "own",
       },
       routes: {
         own: {"color":"#16a34a","emoji":"🔨","en":"built from the language's own words","ja":"その言語自身の言葉で組み立てた","ko":"그 언어 자신의 말로 만듦","zh":"用本语言自己的词构成","yue":"用自己語言嘅詞砌成","vi":"tạo từ các từ của chính ngôn ngữ đó","th":"สร้างจากคำในภาษานั้นเอง","id":"dibentuk dari kata bahasa itu sendiri","hi":"भाषा के अपने शब्दों से बना","de":"aus eigenen Wörtern der Sprache gebildet","fr":"formé avec les mots de la langue elle-même","it":"formato con parole della lingua stessa","es":"formado con palabras de la propia lengua","pt":"formado com palavras da própria língua","ru":"образовано из слов самого языка","uk":"утворено зі слів самої мови","ar":"مركبة من كلمات اللغة نفسها","he":"בנויה ממילים של השפה עצמה","sw":"limeundwa kwa maneno ya lugha yenyewe"},
@@ -1285,6 +1307,17 @@ WORDS.freedom = {
         vot: "volja",
         gez: "plain",
         tsi: "plain",
+        rw: "plain",
+        mfe: "liber",
+        sco: "frij",
+        lbe: "hurr",
+        kpv: "plain",
+        fkv: "svoboda",
+        sma: "plain",
+        smj: "plain",
+        ar_ps: "plain",
+        liv: "plain",
+        ptrk: "erk",
       },
       routes: {
         liber: {"color":"#dc2626","emoji":"🏛️","en":"Latin līber ‘free’ (libertad, liberté, libertà)","ja":"ラテン語 līber「自由な」（libertad、liberté、libertà）","ko":"라틴어 līber '자유로운' (libertad, liberté, libertà)","zh":"拉丁语 līber“自由的”（libertad、liberté、libertà）","yue":"拉丁文 līber「自由嘅」（libertad、liberté、libertà）","vi":"tiếng Latin līber 'tự do' (libertad, liberté, libertà)","th":"ละติน līber 'เป็นอิสระ' (libertad, liberté, libertà)","id":"Latin līber 'bebas' (libertad, liberté, libertà)","hi":"लैटिन līber 'स्वतंत्र' (libertad, liberté, libertà)","de":"lateinisch līber „frei“ (libertad, liberté, libertà)","fr":"latin līber « libre » (libertad, liberté, libertà)","it":"latino līber «libero» (libertad, liberté, libertà)","es":"latín līber «libre» (libertad, liberté, libertà)","pt":"latim līber «livre» (libertad, liberté, libertà)","ru":"латинское līber «свободный» (libertad, liberté, libertà)","uk":"латинське līber «вільний» (libertad, liberté, libertà)","ar":"اللاتينية līber «حرّ» (libertad، liberté، libertà)","he":"הלטינית līber „חופשי” (libertad, liberté, libertà)","sw":"Kilatini līber 'huru' (libertad, liberté, libertà)"},
@@ -1700,5 +1733,16 @@ WORDS.freedom = {
     vot: ["voli", "ˈvoli"],  // Wiktionary (Votic) via kaikki.org "voli (noun) /ˈvoli/: will, willpower; freedom. Borrowed from Russian воля"; IPA: Pronunciation stated in the entry
     gez: ["ግዕዛን", "ɡəʕzaːn"],  // Leslau, Comparative Dictionary of Geʿez (1987), root gʿz "gəʿzan 'freedom, manumission, liberation'; gəʿəzənna 'liberation from slavery, status of freedom'; ʾagʿazi 'freeman'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel (ዕ = ʕə closed, ዛ = zaː)
     tsi: ["lip gyet", "lip ɡʲet"],  // FirstVoices Sm'algya̱x dictionary, entry lip gyet "lip gyet — liberty, freedom, on your own — Noun" https://api.firstvoices.com/api/1.0/sites/smalgyax/dictionary/6b0292eb-5642-4513-82df-93f110569179; IPA: Row rules: gy = ɡʲ (gyet /ɡʲet/ 'person' is already in the row). Literally 'self + person'.
+    rw: ["ubwisanzure", "ubwisanzuɾe"],  // Iriza Kinyarwanda-English Dictionary (2006, archive.org) "ubwisanzure n. freedom." https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: regular Kinyarwanda orthography, r = ɾ as in the row (kirekire /kiɾekiɾe); no vowel length marked, as in the row's kurya
+    mfe: ["laliberte", "lalibeʁte"],  // LALIT Mauritian Creole–English dictionary "laliberte (n) freedom" https://www.lalitmauritius.org/en/dictionary.html?letter=l; IPA: Phonemic orthography as row uses it (r = ʁ)
+    sco: ["freedom", "ˈfriːdəm"],  // Scots-Online English–Scots dictionary, entry free "free [friː, S. frəi] adj. Free ... freedom [-dəm]: Freedom, permission, readiness" https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (free [friː] + -dəm)
+    lbe: ["хӀурият", "ħurijat"],  // Russian Wiktionary 'хIурият' (Lak) + ru.wikt 'свобода' translation table (lbe=хIурият) "хIурият — (лакский) свобода" https://ru.wiktionary.org/wiki/хIурият; IPA: Lak Cyrillic rule the row uses: хӀ = ħ (лухӏисса luħisːa), я after и = ja; palochka written ӏ as in the row
+    kpv: ["мездлун", "ˈmezdlun"],  // Komi Wikipedia article title 'Мездлун' (sitelink of English 'Liberty', Wikidata) "kvwiki: Мездлун (= en: Liberty)" https://kv.wikipedia.org/wiki/Мездлун; IPA: Komi Cyrillic rule the row uses: м not palatalised before е, initial stress (небӧг ˈɲebɘɡ, рушку ˈruʃku)
+    fkv: ["vaphaus", "ˈʋɑphɑus"],  // Kven dictionary sources giellalt/dict-fkv-nob N_fkvnob.xml and dict-nob-fkv N_nobfkv.xml "<l>vaphaus</l> … <t>frihet</t>" https://github.com/giellalt/dict-fkv-nob; IPA: row orthography rule (v→ʋ, a→ɑ as in vatta /ˈʋɑtːɑ/)
+    sma: ["frïjjevoete", "ˈfrɨjːɛˌβuʌtɛ"],  // giellalt/dict-nob-sma N_nobsma.xml; dict-sma-mul n_smamul.xml "frihet → frïjjevoete; frïjjevoete — frihet" https://github.com/giellalt/dict-nob-sma; IPA: row orthography rule (ï→ɨ as in gïeke, jj→jː as in tjåejjie, v→β, oe→uʌ as in voeje /ˈβuʌjɛ/)
+    smj: ["friddjavuohta", "ˈfridːjaˌvuɔhta"],  // Norwegian–Lule Sámi dictionary source, giellalt/dict-nob-smj N_nobsmj.xml "frihet → friddjavuohta" https://github.com/giellalt/dict-nob-smj; IPA: row orthography rule (double consonant lengthened, uo→uɔ as in stuorra /ˈstuɔrːa/)
+    ar_ps: ["حرية", "ħurˈrijje"],  // Spoer & Haddad, Manual of Palestinean Arabic (1909), English-Arabic glossary p.205 ""freedom hŭrrīye 163" (OCR 'hdbrriye'); "liberty hŭrrīye" (OCR 'hdorrive'); "free adj. hurr 163"" https://archive.org/details/manualofpalestin00spoeuoft; IPA: Spoer's transcription: ḥ, geminate rr, long ī with y (= -ijj-), final -e, which matches the row's feminine -e
+    liv: ["brīõz", "ˈbriːəz"],  // livonian.tech Livonian dictionary (Livonian–Latvian–Estonian–English, Univ. of Latvia Livonian Institute) ""brīõz {brīõz} noun 190 freedom"" https://www.livonian.tech/en/search-results/?search=br%C4%AB%C3%B5z&style=dict&lang=liv; IPA: Regular orthography as the row uses it: ī = iː, õ = ə (jamstõ ˈjɑmstə, lēba ˈleːbɑ), initial stress
+    ptrk: ["*ärk", "ærk"],  // English Wiktionary Reconstruction:Proto-Turkic/ärk (via kaikki.org dump), Nişanyan cited "*ärk noun: 1. authority 2. free will, independence. Descendants: Turkish erk, Turkmen erk, Karakhanid erk > Uzbek erk, Uyghur erk; Bashkir ирек, Tatar ирек" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/%C3%A4rk; IPA: ä written æ as in the row's *kökräk / køkræk
   }
 };

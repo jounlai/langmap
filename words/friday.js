@@ -799,6 +799,12 @@ WORDS.friday = {
     ar_ye: "assembly",
     ayl: "assembly",
     ruq: "venus",
+    azb: "assembly",
+    mai: "venus",
+    bgc: "venus",
+    awa: "venus",
+    sco: "goddess",
+    crk: "count",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1537,5 +1543,11 @@ WORDS.friday = {
     ar_ye: ["الجمعة", "alˈdʒumʕa"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, vocabulary of days "'al-jum9a Friday ... 'al-yawm al-jum9a. 'Today is Friday.'" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription (9 = ʕ); written with the article like row monday الاثنين /alʔiθˈnajn/
     ayl: ["جمعة", "ˈʒumʕa"],  // Dickinson, Spoken Libyan Arabic (2004), Selection 8 'The Markets' "suug ijjumʕa w-suug ittlaat w-suug laahadd ... 'the Friday Market, the Tuesday Market and the Sunday Market'" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription; bare form without article like row tuesday تلات /tlaːt/; ج = ʒ as row camel ʒmal
     ruq: ["viniri", "ˈviniri"],  // Capidan, Dicționar meglenoromân (archive.org scan, OCR) "Viniri f. Vineri. — Din lat. Veneris (dies), (arom. viniri)." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Regular row orthography; initial stress as in Latin Véneris and Romanian vineri; lowercase like row monday luni
+    azb: ["جومعه", "dʒyˈmæ"],  // azb.wikipedia article آینی‌گون + en.wiktionary cümə (Azerbaijani) "آینی‌گون یوخسا آیدین ... یا جومعه یا جوما، یئنی آذربایجان تۆرکلرین یئددیجه‌سینین یئددینجی گونو ساییلیر; Wiktionary cümə # Friday" https://azb.wikipedia.org/wiki/آینی‌گون; IPA: Regular spelling cümə (c=dʒ, ü=y, ə=æ) with final stress, the same as the az row's dʒyˈmæ
+    mai: ["शुक्र दिन", "ʃukrə din"],  // Unicode CLDR, Maithili (mai) Gregorian calendar day names "fri: शुक्र दिन" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/main/mai/ca-gregorian.json; IPA: Regular Devanagari reading; the row writes श as ʃ (केश keːʃ, रेशम reːʃəm); schwa kept after the kr cluster as in Hindi ʃʊkɾə-
+    bgc: ["शुक्रवार", "ʃukɾəʋaːɾ"],  // Unicode CLDR, Haryanvi (bgc) Gregorian calendar day names "fri: शुक्रवार (mon: सोमवार, sun: ऐतवार)" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/main/bgc/ca-gregorian.json; IPA: Regular Devanagari reading in the row's style: श = ʃ (शेर ʃeːr), र = ɾ and व = ʋ (सोमवार soːmʋaːɾ)
+    awa: ["शुकवार", "ʃukʋaːr"],  // Awadhi Wikipedia, article शुक्रवार (lead sentence) "'''शुकवार''' या '''शुक्क''' हप्ता कय छठवा दिन होय।" https://awa.wikipedia.org/wiki/शुक्रवार; IPA: Regular Devanagari reading in the row's style: श = ʃ (शराब ʃəraːb), वार = ʋaːr (अत्तवार əttʋaːr)
+    sco: ["Friday", "ˈfrəidɪ"],  // Scots-Online English–Scots dictionary "Friday [ˈfrəidɪ, ˈfrɛdə, MN. ˈfrɛdɪ] n. Friday." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (first, general form)
+    crk: ["ᓂᔮᓇᓄ ᑮᓯᑳᐤ", "nijaːnano kiːsikaːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary 1998) "niyânano-kîsikâ- it is Friday [literally: "(it is) the fifth day"] CW; Friday. MD" https://itwewina.altlab.app/search?q=friday; IPA: SRO → IPA; the same form and IPA as the row cr friday
   },
 };

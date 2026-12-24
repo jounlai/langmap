@@ -764,6 +764,14 @@ WORDS.wednesday = {
     tiw: "god",
     dak: "count",
     cay: "count",
+    azb: "count",
+    mai: "mercury",
+    bgc: "mercury",
+    awa: "mercury",
+    emk: "count",
+    shy: "plain",
+    fon: "plain",
+    ltg: "count",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1466,5 +1474,13 @@ WORDS.wednesday = {
     tiw: ["wanijiyi", "wanidʒiji"],  // Tiwi Lexicon (AuSIL), archive.org 'tiwidictionary' "wanijiyi Variant: waniji. From: English, temporal word. Wednesday. Category: Time." https://archive.org/details/tiwidictionary; IPA: Regular row orthography (j→dʒ, y→j as in madʒipani). A loan from English Wednesday.
     dak: ["Aŋpetuiyamni", "ãpetuijamni"],  // Williamson, An English-Dakota Dictionary (1902), archive.org anenglishdakota00willgoog "Wednesday, n. Anpetuiyamni." https://archive.org/details/anenglishdakota00willgoog; IPA: Row orthography as in its monday Aŋpetutokaheya /ãpetutokaheja/ and three yamni /jamni/: aŋpetu 'day' + i-yamni 'third'
     cay: ["Ahsę́h Hadǫʼt", "ahsɛ̃́h hadõʔt"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, days of the week "Ahsę́h Hadǫˀt 'Wednesday' (ahsę́h 'three')" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row three ahsę́h /ahsɛ̃́h/; ǫ = õ, ˀ = ʔ
+    azb: ["چرشنبه", "tʃæɾʃænˈbæ"],  // azb.wikipedia article اودگونو + en.wiktionary çərşənbə (Azerbaijani, az-variant Arabic script چرشنبه) "اوْدگونو (چهارشنبه) یا چرشنبه هفته نین گونلریندن بیریدیر; Wiktionary: {{az-variant|чәршәнбә|چرشنبه}} # Wednesday" https://azb.wikipedia.org/wiki/اودگونو; IPA: Regular Azerbaijani Latin spelling çərşənbə (ç=tʃ, ə=æ, r=ɾ, ş=ʃ) with the row's final stress, matching the az row's tʃæɾʃænbæ
+    mai: ["बुध दिन", "budʱ din"],  // Unicode CLDR, Maithili (mai) Gregorian calendar day names "wed: बुध दिन (sun: रवि दिन, mon: सोम दिन ...)" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/main/mai/ca-gregorian.json; IPA: Regular Devanagari reading with final schwa dropped, the same pattern as the row's सोम दिन soːm din
+    bgc: ["बुधवार", "budʱʋaːɾ"],  // Unicode CLDR, Haryanvi (bgc) Gregorian calendar day names "wed: बुधवार" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/main/bgc/ca-gregorian.json; IPA: Regular Devanagari reading in the row's style (सोमवार soːmʋaːɾ)
+    awa: ["बुधवार", "budʱʋaːr"],  // Awadhi Wikipedia, article बुधवार (lead sentence) "'''बुधवार''' या '''बुध''' हप्ता कय चौथा दिन होय ।" https://awa.wikipedia.org/wiki/बुधवार; IPA: Regular Devanagari reading in the row's style (सोमवार soːmʋaːr)
+    emk: ["alarba", "alaɾba"],  // Abiven, Dictionnaire français-malinké (1906) "Mercredi, s. m. Alarba. Le —, alarba lùn." https://archive.org/details/dictionnairefran00unse; IPA: Source transcription. The row writes r as ɾ (kɔɾɔndi, fiɾinfiɾinlen).
+    shy: ["ahad", "ahad"],  // French Wiktionary, entry 'ahad' (chaoui), Catégorie:Jours de la semaine en chaoui (acer, ahad, amhad, aram, arim, sad, sam), Lingua Libre audio from Batna "ahad # Mercredi." https://fr.wiktionary.org/wiki/ahad; IPA: Plain orthography; the same category already gives this row sad, sam and acer
+    fon: ["Azǎngagbe", "azã̌ɡaɡbe"],  // French Wiktionary, entry 'Azǎngagbe' (Fon), Catégorie:Jours de la semaine en fon, Lingua Libre audio (Bénin) "Azǎngagbe # Mercredi." https://fr.wiktionary.org/wiki/Az%C7%8Engagbe; IPA: Row rules: a vowel before n is nasalised and gb = ɡb, as in row Axɔ́súzángbé /axɔ́súzã́ɡbé/ and zǎnzǎnhwe /zã̌zã̌ɦʷe/
+    ltg: ["trešdīne", "ˈtrʲæʒdʲiːnʲæ"],  // Russian Wiktionary entry trešdīne (Latgalian, via kaikki ruwiktionary) "trešdīne: среда (день недели)" https://ru.wiktionary.org/wiki/trešdīne; IPA: row's Latgalian orthography rule (r before e palatalised, e=/æ/, final -e=/æ/); š→ʒ before d as in Latvian trešdiena /ˈtrɛʒdiɛna/
   },
 };

@@ -919,6 +919,12 @@ WORDS.bread = {
     ar_gulf: "khubz",
     mnw: "plain",
     pmt: "flour",
+    zgh: "agrum",
+    fax: "panis",
+    kim: "plain",
+    cjs: "plain",
+    eve: "plain",
+    psem: "lahm",
   },
   family2: {
     maw: "braud",
@@ -1788,5 +1794,11 @@ WORDS.bread = {
     ar_gulf: ["خبز", "xubiz"],  // Feghali, Gulf Arabic (Dunwoody 2008), lexicon and texts "xub(i)z Iiraanii phr. Iranian bread; xub(i)z rgaag n phr. thin, flat bread" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: source transcription xub(i)z (epenthetic i optional, omitted) [verifier: Confirmed: 'xub(i)z rgaag n phr. thin, flat bread', 'xub(i)z ?iiranii Iranian bread', and in the texts 'xubzak ... your bread' and '-lxubiz'. The row writes the]
     mnw: ["ကွာၚ်ဂျုၚ်", "kwaiŋ cɜ̀ŋ"],  // Shorto, A Dictionary of Modern Spoken Mon (1962), SEAlang Mon dictionary online: 'ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ noun bread' (head ကွာၚ် kwaiŋ 'confection prepared from flour, (loaf of) bread, cake, pudding, biscuit') ""ကွာၚ် kwaiŋ noun Confection prepared from flour, (loaf of) bread, cake, pudding, biscuit."" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription [verifier: On its own, kwaiŋ is the generic word for confection, cake or biscuit. Shorto lists the compound ကွာၚ် ဂျုၚ် kwaiŋ cɜ̀ŋ with the plain gloss 'bread', and that i]
     pmt: ["faraoa-hopue", "faraoa hopue"],  // J. Frank Stimson & D. S. Marshall, A Dictionary of Some Tuamotuan Dialects of the Polynesian Language (1964), entry FARAOA "FARAOA [+ Eng.] S. Flour, faraoa-hopue Mod. Bread. faraoa-ipo Flour mixed with a little water and boiled" https://archive.org/details/dictionaryofsome00stim; IPA: Regular Polynesian orthography, every letter matches its IPA symbol, as the row writes metua vahine. faraoa is an English loan (flour)
+    zgh: ["ⴰⵖⵔⵓⵎ", "aʁrum"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "3908. [aɣrum] n. — pain (le pluriel désigne une grande quantité de pain) (the OCR shows ɣ as y)" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; ɣ = ʁ as the row writes it (ⵉⵖⵙ iʁəs)
+    fax: ["pan", "pan"],  // DICCIONARIU A FALA (2021) "pan (pl. pans [V], pas [LM]) m. [LMV] pan." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography, as in the row's man /man/
+    kim: ["һіләәмэ", "hilæːme"],  // fr.wiktionary 'һіләәмэ' (tofalar): nom — Pain "һіләәмэ (kim) — nom — Pain." https://fr.wiktionary.org/wiki/%D2%BB%D1%96%D0%BB%D3%99%D3%99%D0%BC%D1%8D; IPA: Row rule: һ = h, і = i, doubled vowel long (һінеэк /hineːk/), э = e [verifier: Word confirmed (fr.wiktionary kim 'Pain'), but the row reads әә as /æː/ (сөләә /sølæː/), not /eː/; IPA corrected to hilæːme]
+    cjs: ["итпек", "itpek"],  // ru.wiktionary 'итпек' (шорский) and ru 'хлеб' translations (cjs: аш, итпек) "итпек = {{-cjs-}} Значение: хлеб" https://ru.wiktionary.org/wiki/%D0%B8%D1%82%D0%BF%D0%B5%D0%BA; IPA: Plain Shor Cyrillic reading as in row
+    eve: ["килеб", "kileb"],  // ru.wiktionary 'килеб' (эвенский) and ru 'хлеб' translations (eve: хлеб; килеб) "килеб {{-eve-}} Значение: хлеб" https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D0%BB%D0%B5%D0%B1; IPA: Even Cyrillic read letter for letter as the row does (тог /toɡ/, деги /deɡi/)
+    psem: ["*laḥm-", "laħm"],  // StarLing Semitic etymology database (semet) "Proto-Semitic: *laḥm- ... Meaning: 'bread' 1, 'meat' 2, 'eat' 3 ... Hebrew: leḥem 1 Syrian Aramaic: laḥm- 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=bread; IPA: reconstruction notation; ḥ = ħ as in row (uga laħam)
   },
 };

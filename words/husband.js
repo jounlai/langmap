@@ -1034,6 +1034,8 @@ WORDS.husband = {
     dsh: "own",
     cay: "spouse",
     ar_ye: "zawj",
+    ne: "own",
+    p_sit: "man",
   },
   family2: {
     zh_tw: "other",
@@ -2041,5 +2043,7 @@ WORDS.husband = {
     dsh: ["bel", "bel"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "bél N husband; my husband; friend bwana ... Usually encountered as /bélchú/" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=husband; IPA: regular orthography, tone dropped as in the row
     cay: ["hegę́hjih", "heɡɛ̃́hdʒih"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Cayuga, §23 kinship terms and English index s.v. husband/spouse "⌊int-gęhjih⌋ 'spouse' (literally 'old person'): hegę́hjih 'my husband', 'my old man' (informal)" https://archive.org/details/oapen-20.500.12657-90226; IPA: Row conventions: j = dʒ, ę = ɛ̃; possessed kin form like row mother knó:haʼ 'my mother'
     ar_ye: ["زوج", "zawdʒ"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, drills and texts "zawj -- zawjata; ... Hagg zawji ('my husband's')" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription; one syllable
+    ne: ["लोग्ने", "loɡne"],  // ru.wiktionary муж, Nepali translation + en.wiktionary लोग्ने (refs: Nepal Academy dictionary, Schmidt) "ru: |ne=[[लोग्ने]]; en: लोग्ने Noun # (informal) husband; syn श्रीमान, बुढा" https://en.wiktionary.org/wiki/लोग्ने; IPA: Regular Devanagari reading as in the row (पानी paːniː, आगो aːɡo); the entry uses the ne-IPA module
+    p_sit: ["*pa", "pa"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/pa (kaikki extract) "*pa noun: male; man; husband. Descendants: Chinese 夫, Proto-Kuki-Chin *paa, Proto-Central Naga *pa, Proto-Karen *phaᴬ …" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/pa; IPA: Reconstruction notation as printed
   },
 };

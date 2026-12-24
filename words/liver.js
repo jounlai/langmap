@@ -750,6 +750,14 @@ WORDS.liver = {
     kho: "jigar",
     otk: "bagir",
     okz: "klam",
+    nan_pn: "gan",
+    ses: "plain",
+    njo: "plain",
+    adi: "plain",
+    kim: "bagir",
+    ale: "plain",
+    pban: "plain",
+    p_jpn: "kimo",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1474,5 +1482,13 @@ WORDS.liver = {
     kho: ["𑀕𑁆𑀬𑀕𑀭𑁆𑀭", "ɡjaɣarə"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'liver' "Khotanese | liver | gyagarrä | phon_form ɟɐɣɐrə | Phonemic ɡi̯aɣarə | NOM.SG | comment: AF jatärrä, jarä" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic, i̯ written j as in the row (harjaːsa); Brahmi follows the row's spelling of -rrä as 𑀭𑁆𑀭 (uspurrä 𑀉𑀲𑁆𑀧𑀼𑀭𑁆𑀭) and final ä as ə (maysirkä mazirkə)
     otk: ["𐰉𐰍𐰺", "baɣɯr"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. bağır (archive.org) "(birds peck his entrails, his lungs and) bağırın 'his liver' U III 79, 4 ... Civ. bağırdın tepremiş ig ol 'it is a disease arising from the liver' TT I 221 ... Xak. bağır al-kabid 'the liver'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading; ğ = ɣ, ı = ɯ as in the row (qarɯn 𐰴𐰺𐰣 with unwritten vowels)
     okz: ["ត្លេំ", "tʰlɤːm"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics 597, 2009), ANU open access, s.v. tleṃ "tleṃ /tʰlɤːm/. [Ang. thleṃ ~ thlem; mod. ថ្លើម thlœm 'n. liver (regarded as a seat of emotions)'] 1. n. Liver (jecur). 2. n. Slavename. K.18:8 (A.D. 726), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner (same system the row uses, e.g. mās /maːh/)
+    nan_pn: ["肝", "kuã˧˧"],  // Timothy Tye, English–Penang Hokkien vocabulary + MCPDict 檳城閩南話 "liver : (noun) knua1 [kuã]; MCPDict 檳城: 肝 kuã1" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Tone 1 = ˧˧ (row 貓 niau˧˧)
+    ses: ["tasa", "tasa"],  // French Wiktionary, Koyraboro Senni section of 'tasa'; also listed in fr.wiktionary 'foie' translation table (ses: tasa) "== songhaï koyraboro senni == nom: tasa — (anatomie) Foie." https://fr.wiktionary.org/wiki/tasa; IPA: The row's phonemic orthography (hari /hari, labu /labu); every letter maps one to one
+    njo: ["temesen", "təməsən"],  // en.wiktionary 'temesen' (Chungli Ao) via kaikki.org; STEDT Bruhn 2014 PCN; Marrison 1967 "temesen noun: liver, IPA /tɯ.mɯ.sɯn/ [tə.mə.sɯn]; STEDT: tə²-mə³|sən¹ | liver | Ao (Chungli) (Bruhn 14); te◦mesen | liver | Marrison 67" https://kaikki.org/dictionary/Chungli%20Ao/; IPA: Wiktionary phonetic [tə.mə.sɯn] and Bruhn tə-mə-sən. The row writes ɯ/ü as ə (water tzü /tsə/, dog azü /azə/), so the result is /təməsən/. No tones, as in the row.
+    adi: ["ain", "ain"],  // STEDT lexicon: Sun 1993 HCST (Padam [Abor]); Matisoff 1978 VSTB (Padam-Mishing) "a-in | liver | Padam [Abor] | Sun J 93 HCST; a-in | liver | Padam-Mishing [Abor-Miri] | Matisoff 78 VSTB" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=liver&lg=Padam; IPA: Phonemic transcription in the source. The row writes the same form as its IPA and keeps the a- prefix (eye amik).
+    kim: ["баар", "baːr"],  // fr.wiktionary 'баар' (tofalar); ru.wiktionary 'печень' translations (kim: баар); fr 'foie' translations "баар (kim) — nom — (anatomie) Foie." https://fr.wiktionary.org/wiki/%D0%B1%D0%B0%D0%B0%D1%80; IPA: Row rule: doubled vowel = long (оорһа /oːrha/)
+    ale: ["aaĝix̂", "aːʁiχ"],  // pl.wiktionary 'wątroba' translations "* aleucki: (1.1) [[agiq]], [[aaĝi-x̂]]" https://pl.wiktionary.org/wiki/w%C4%85troba; IPA: Row rules: aa = aː (aamax /aːmax/), ĝ = ʁ (chidĝilix /tʃiðʁilix/), x̂ = χ; NELex-style hyphen dropped as row does
+    pban: ["*-tɪ́mà", "-tɪ́mà"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 2895 "MAIN 2895 *tɪ́mà HL (N 3/4) English heart; liver — French coeur; foie — Zones A B C D E F G H J K L M N P R (Gt 1738)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=liver; IPA: BLR notation (image glyphs t, ɪ-acute, m, a-grave) written as a stem with hyphen like the row's other cells
+    p_jpn: ["*kimo", "kimo"],  // English Wiktionary Reconstruction:Proto-Japonic/kimo "Proto-Japonic Noun *kimo innards; internal organs; liver. Descendants: Old Japanese 肝 (ki1mo1), Japanese 肝 (kimo), Proto-Ryukyuan *kimo (“heart; liver”)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kimo; IPA: Reconstruction letters as IPA, as the row
   }
 };

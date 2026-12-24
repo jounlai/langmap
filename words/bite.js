@@ -655,6 +655,16 @@ WORDS.bite = {
     tsi: "plain",
     pi_edu: "denk",
     xct: "plain",
+    su: "plain",
+    li: "bitan",
+    sco: "bitan",
+    csb: "plain",
+    gd: "plain",
+    dlg: "isir",
+    ptrk: "isir",
+    p_tun: "plain",
+    pkar: "plain",
+    pmng: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1267,5 +1277,15 @@ WORDS.bite = {
     tsi: ["ḵʼaay", "qʼaːj"],  // FirstVoices Sm'algyax dictionary "ḵ'aay | bite; bite off" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=bite&domain=translation&types=word; IPA: row rules ḵʼ→qʼ, aa→aː, y→j
     pi_edu: ["ḍasati", "ɖasati"],  // Pali Text Society Pali-English Dictionary, s.v. Ḍasati (DSAL) "Ḍasati (& ḍaŋsati) [cp. Sk. daśati] to bite (esp. of flies, snakes, scorpions, etc.), pres. ḍasati M i. 519" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=%E1%B8%8Dasati&searchhws=yes&matchtype=default; IPA: Romanised Pali read as the row does (Pali row has डसति /ɖasati/)
     xct: ["རྨུག", "rmuk"],  // Huang Bufan 1992 (Written Tibetan) in Sagart et al. 2019 Sino-Tibetan database (lexibank/sagartst) "OldTibetan 'to bite': rmug (Huang1992)" https://github.com/lexibank/sagartst; IPA: Row writes final ག as k (རྟུག་དྲི /rtukdri/) and keeps prefixed letters (བཟའ /bza/)
+    su: ["gégél", "ɡeɡel"],  // Sundanese Wiktionary (su.wiktionary.org) gégél "'kecap pagawéan nu dilakukeun ku huntu hareup. Euis digégél ku ucing.' (gégél: basa loma)" https://su.wiktionary.org/wiki/g%C3%A9g%C3%A9l; IPA: Row orthography rule: é → e, g → ɡ (as in gajih /ɡadʒih/)
+    li: ["biete", "ˈbiːtə"],  // nl.wiktionary (kaikki nlwiktionary Limburgs) 'biete' /ˈbiːtɐ/ 'bijten' "biete | verb | /ˈbiːtɐ/ | bijten" https://kaikki.org/nlwiktionary/Limburgs/index.html; IPA: IPA given in source [verifier: Entry confirmed: 'biete' verb 'bijten', IPA /ˈbiːtɐ/. The row writes final -e as ə even where the same source gives ɐ (drinke: source /drɪŋkɐ/, row drɪŋkə; aete]
+    sco: ["bite", "bəit"],  // Scottish National Dictionary (DSL) 'Bite v.' "BITE, verb. Pa. t. bait ... [bet]" https://dsl.ac.uk/entry/snd/bite; IPA: row rule i_e = əi (ice /əis, fire /fəir)
+    csb: ["grëzc", "ɡrɜsts"],  // Polish Wiktionary 'grëzc' (język kaszubski), via kaikki.org plwiktionary Kashubian extract "grëzc [ɡɾʌsts] czasownik — gryźć" https://pl.wiktionary.org/wiki/grëzc; IPA: Source IPA, with ë written ɜ and r as r as the row does (sër sɜr, rëba ˈrɜba); monosyllable unstressed
+    gd: ["bìd", "piːtʲ"],  // Am Faclair Beag (faclair.com) "bìd /biːdʲ/ gn. ag. -eadh 1 bite! 2 nip, pinch! 3 grip!" https://www.faclair.com/?txtSearch=bìd; IPA: Am Faclair Beag /biːdʲ/ (b, dʲ unaspirated). Written in the row's style: b→p as in brù pɾuː, slender d→tʲ as in teòclaid ˈtʲʰɔːxkl̪ˠɪtʲ. Imperative root, as the row's eat ith
+    dlg: ["ытыр", "ɯtɯr"],  // English Wiktionary, Dolgan 'ытыр' "==Dolgan== From Proto-Turkic *ïsïr- 'to bite' ... {{dlg-verb|tr=ıtır}} # to bite" https://en.wiktionary.org/wiki/ытыр; IPA: Regular Dolgan Cyrillic (ы=ɯ), as in the row's тымныы /tɯmnɯː/. The verb stem matches the row's verbs (ис /is/ drink)
+    ptrk: ["*ïsïr-", "ɯsɯr"],  // Starostin, Turkic etymology database (StarLing /data/alt/turcet); Wiktionary Reconstruction:Proto-Turkic/ïsïr- "Proto-Turkic: *ɨ̄sɨr- Meaning: to bite ... Turkish: ɨsɨr- ... Yakut: ɨtɨr-; Wiktionary *ïsïr- 'to bite' (Old Turkic ïsïr-, Turkish ısırmak, Chuvash ҫырт)" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2falt%2fturcet&text_meaning=bite&method_meaning=substring; IPA: Reconstruction notation; row writes ï as ɯ (*kïŕïl → kɯŕɯl) and drops the verb hyphen (*ič- → itʃ)
+    p_tun: ["*kik-", "kik"],  // Starostin, Tungus-Manchu etymology database (StarLing /data/alt/tunget) "Proto-Tungus-Manchu: *kik- Meaning: 1 to bite 2 to cut oneself (by rubbing at a rope) ... Evenki: kik- 1 Even: qịq- 1" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2falt%2ftunget&text_meaning=to+bite&method_meaning=substring; IPA: Reconstruction notation; verb hyphen dropped as in row *ʒep- → dʒep
+    pkar: ["*ḳb-", "kʼb"],  // StarLing Kartvelian etymology database (/data/kart/kartet), after Klimov ЭСКЯ 106-107 and Fähnrich EWK 186-187 "Proto-Kartvelian: *ḳb- ... English meaning: to bite Georgian: ḳb-; ḳb-il- 'tooth' Megrel: ḳib- ... Laz: ḳib- ... Notes and references: ЭСКЯ 106-107, EWK 186-187" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2fkart%2fkartet&text_meaning=bite&method_meaning=substring; IPA: Klimov notation; ḳ = ejective kʼ (row: č̣ → tʃʼ); verb hyphen dropped as in *č̣am- → tʃʼam
+    pmng: ["*ǯaɣu-", "dʒaɣu"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ǯaɣu- Meaning: to bite; Written Mongolian: ǯaɣu- (L 1024); Khalkha: ʒū-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=bite&method_meaning=substring; IPA: Reconstruction notation; ǯ = dʒ as in row's earth *gaǰar /ɡadʒar
   }
 };

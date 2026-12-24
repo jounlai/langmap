@@ -808,6 +808,16 @@ WORDS.big = {
     p_sit: "plain",
     vi_mid: "plain",
     ohu: "plain",
+    su: "plain",
+    mtq: "plain",
+    gcf: "grandis",
+    kaa: "plain",
+    lzz: "plain",
+    ik: "plain",
+    abq: "plain",
+    ale: "plain",
+    yrl: "plain",
+    pura: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1593,5 +1603,15 @@ WORDS.big = {
     p_sit: ["*ta-y", "ta-j"],  // STEDT etymon #2697 (Matisoff HPTB; cf. STC#298; Mortensen 2012) "#2697 PTB *ta-y BIG ... Reconstructed mesoroots below: PTani *tə ~ ta BIG PTk *dej LARGE / BIG" https://stedtdb.johnblowe.com/etymon/2697; IPA: Row's STEDT notation, y written j as in *m(y/r)uk → m(j/r)uk
     vi_mid: ["mlớn", "mləːn˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "mlớn: grande: magnus, a, um; lớn, idem (translation: MLỚN : Lớn. Cùng một nghĩa)" https://archive.org/details/tu-dien-viet-bo-la; IPA: de Rhodes cluster ml- kept as the row keeps bl-/tl- (blời bləːj˨˩); ơ = əː as in mới məːj˧˥; sắc ˧˥
     ohu: ["nagy", "nɒɟ"],  // Új magyar etimológiai szótár (ÚESz), entry nagy "nagy A: 1037/ Nogʒẏl [hn.]; 1055 nogu (TA.) ... J: ‹mn› 1. 1055 'terjedelmes | groß, von großem Ausmaß' (TA.)" https://uesz.nytud.hu/files/uesz-N.pdf; IPA: Hungarian orthography (a = ɒ, gy = ɟ) as the row reads száraz saːrɒz; Tihany charter 1055 nogu
+    su: ["gedé", "ɡəde"],  // Sundanese Wiktionary (su.wiktionary.org) gedé "'Antonim tina kecap leutik ... Éta kebon gedé pisan'; translation id: besar" https://su.wiktionary.org/wiki/ged%C3%A9; IPA: Row orthography rule: plain e → ə, é → e (leutik /lɯtik/, hadé /hade/)
+    mtq: ["lổm", "lom"],  // Vietnamese Wiktionary, Mường adjective 'lổm' (via kaikki.org viwiktionary dump) "lổm (tính từ) — lớn." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: ô = o (rồng /roŋ/)
+    gcf: ["gran", "ɡʁã"],  // English Wiktionary 'gran' (Antillean Creole), which cites Tourneux & Barbotin 1990 p.155, Pinalie 2009 p.155 and Barbotin p.104; also fr.wiktionary 'grand' translation table (gcf: gran) "Antillean Creole — Adjective: gran — large; antonym: piti. Alternative forms: gwan. From French grand." https://en.wiktionary.org/wiki/gran; IPA: Row orthography: an = /ã/ and r = /ʁ/ (tranmanndtè /tʁãmãndtɛ, dan /dã, van /vã)
+    kaa: ["úlken", "ylˈken"],  // Russian Wiktionary 'большой', translation table (kaa=uʻlken; ú in the current Latin alphabet) "|kaa=[[uʻlken]]; [[naʻhaʻn]]" https://ru.wiktionary.org/wiki/большой; IPA: Row orthography: ú = /y/ (kún /kyn, gúl /ɡyl), with the row's final stress (júrek /ʒyˈrek); written in the row's current Latin spelling
+    lzz: ["დიდი", "didi"],  // English Wiktionary via Kaikki, Laz 'დიდი' (adjective) "დიდი (adj): big, large, great ... IPA /ˈdidi/"; IPA: Dictionary IPA /ˈdidi/. The stress mark is dropped to match the row's unstressed style (წკარი /tsʼkʼari).
+    ik: ["aŋiruq", "aŋiʐuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "aŋi- vi. 1) to be big. ... (English side: big, to be ~ vi. aŋi- (1))" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: stem plus -ruq as the row's adjective-verbs (good nakuuruq /nakuːʐuq/)
+    abq: ["ду", "du"],  // ru.wiktionary 'большой' translation table "|abq=[[ду]]; [[уарда]]" https://ru.wiktionary.org/wiki/большой; IPA: row Cyrillic rule
+    ale: ["angunalix", "aŋunalix"],  // pl.wiktionary entry angunaq (Aleut), citing Bergsland 1994 Aleut Dictionary; 'duży' translation table "angunaq ({{język aleucki}}) … ortografie: anguna-lix … przymiotnik (1.1) duży … źródła: Bergsland1994" https://pl.wiktionary.org/wiki/angunaq; IPA: -lix form as row good iĝamanalix; ng→ŋ as in taangax̂ /taːŋaχ/
+    yrl: ["turusú", "tuɾuˈsu"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "turusú (adj.) - grande" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress; r→ɾ as row teresemu /teɾesemu/
+    pura: ["*enä", "enæ"],  // Rédei UEW via StarLing Uralic etymology (uralet) "Proto: *enä ... English meaning: big, large, much, many German meaning: groß, viel ... Mordovian: ińe (E), ińä (M) 'groß' ... Khanty: eṇǝ (V) 'dick; groß' Mansi: jänǝj (KU) 'groß' ... Sammalahti's version: (FU?) *e/inä" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=big; IPA: Reconstruction as printed; row writes ä as æ (mother *emä /emæ)
   }
 };

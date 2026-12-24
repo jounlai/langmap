@@ -760,6 +760,34 @@ WORDS.neck = {
     pmh: "griva",
     ohu: "plain",
     juc: "plain",
+    ar_sy: "raqaba",
+    bci: "plain",
+    ce: "plain",
+    wa: "plain",
+    ses: "plain",
+    rup: "plain",
+    ltg: "kaklas",
+    dtp_kzj: "plain",
+    tsj: "plain",
+    xsr: "plain",
+    adx: "ske",
+    wbp: "plain",
+    ik: "plain",
+    tru: "plain",
+    hop: "plain",
+    hai: "plain",
+    myp: "plain",
+    srb: "plain",
+    slr: "boyin",
+    moh: "plain",
+    p_ine: "griva",
+    pkar: "plain",
+    ptai: "ghoo",
+    p_hmx: "plain",
+    p_kor: "mok",
+    p_dra: "plain",
+    pura: "sepa",
+    pmay: "plain",
   },
   family2: {
     zh_nj: "keng",
@@ -1502,5 +1530,33 @@ WORDS.neck = {
     pmh: ["गीवा", "ɡiːʋaː"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 295 (DSAL) "गीवा gīvā स्त्री ग्रीवा कण्ठ, गरदन (पाअ)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=गीवा&searchhws=yes; IPA: v = ʋ as the row's णव /ɳaʋa; long vowels with ː as माया /maːjaː
     ohu: ["nyak", "ɲɒk"],  // Szarvas & Simonyi, NySz II, s.v. NYAK (archive.org magyarnyelvtrt02szaruoft) "NYAK: cervix, collum C. MA. nacken ... Ketcor ... ő nakat es elmetué ő feiet (BécsiC. 38). Az Akőr ki vonza az ő nyakat az igabol (VirgC. 92)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: ny = ɲ, a = ɒ as in the row's anya /ɒɲɒ; Vienna Codex (15th c.) attestation
     juc: ["meifen", "məifən"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *moń-ga-n, *moń-pen "Proto-Tungus-Manchu: *moń-ga-n, *moń-pen Meaning: neck ... Literary Manchu: moŋgon, meifen Jurchen: mei-fen (509) 'neck, throat'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=neck&method_meaning=substring; IPA: Syllables joined as the row's lefu / bitehe; e = ə as dʒəfu
+    ar_sy: ["رقبة", "raʔbe"],  // Crow 1901, Arabic Manual (Syrian dialect), vocabulary "neck, n. ra"bi; necktie, n. rabtit ra"bi" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow writes " for the glottal stop from qāf and -i for the raised final -a/-e; the row's style for that ending is -e (زلزلة /ˈzelzele/, بسّة /ˈbisse/)
+    bci: ["kɔmin", "kɔmĩ"],  // French Wiktionary, entry 'kɔmin' (Baoulé section); also the fr 'cou' translation table "== baoulé == kɔmin … # (Anatomie) cou." https://fr.wiktionary.org/wiki/k%C9%94min; IPA: Baoulé orthography: final -in marks a nasal vowel, as in the row (sin /sĩ/, nin /nĩ/, nyinma /ɲĩmã/)
+    ce: ["лаг", "laɡ"],  // Matsiev, A. G. (1961) Чеченско-русский словарь; Russian Wiktionary шея translation table "Matsiev: "лаг [логан, логана, лого, логе, й; мн. легаш, й] шея (передняя часть); горло"; ru.wikt шея: |ce=[[лаг]]" https://archive.org/details/matsiev-akhmat-g.; IPA: Regular orthography, as the row's ког /koɡ/ and дог /doɡ/
+    wa: ["hatrea", "haˈtʁja"],  // Walloon Wiktionary (wa.wiktionary.org) entry 'hatrea' "sustantif: antomeye — metou inte li tiesse et les spale(s); ratournaedjes fr: cou, en: neck; prononçaedje AFE ha.tʀɛː | ha.tʀja ...; sinonimeye: cô" https://wa.wiktionary.org/wiki/hatrea; IPA: Source pronunciation ha.tʀja (the Rifondou 'ea' = /ja/ reading the row uses, cf. solea /sɔˈlja/); ʀ written ʁ and stress marked as in the row
+    ses: ["jinde", "dʒinde"],  // French Wiktionary, Koyraboro Senni section of 'jinde'; also fr.wiktionary 'cou' translation table (ses: jinde) "== songhaï koyraboro senni == nom: jinde — (anatomie) Cou. La voix." https://fr.wiktionary.org/wiki/jinde; IPA: Row orthography: j = /dʒ/ (jirbi /dʒirbi); other letters map one to one
+    rup: ["gushi", "ˈɡuʃi"],  // English Wiktionary, Aromanian gushi; Russian Wiktionary 'шея' translations "gushi (noun, f, plural gush) # neck ; ru.wiktionary шея: rup=[[gushi]] {{f}}, [[gushã]] {{f}}" https://en.wiktionary.org/wiki/gushi; IPA: regular Aromanian orthography, row stress style (ˈapə)
+    ltg: ["koklys", "ˈkɔklɨs"],  // Russian Wiktionary entry koklys (Latgalian); Polish Wiktionary 'szyja' translations "koklys: # шея # горло, глотка ; pl.wiktionary szyja: łatgalski: (1.1) [[koklys]] {{m}}" https://ru.wiktionary.org/wiki/koklys; IPA: regular Latgalian orthography (o=/ɔ/ as in mugora /ˈmuɡɔra/, y=/ɨ/)
+    dtp_kzj: ["tatahanan", "tatahanan"],  // Malay Wiktionary, Bahasa Kadazan entry tatahanan (kaikki mswiktionary) "tatahanan (Kata nama): leher — 'Orualan i Rexcy do tatahanan dau…'" https://ms.wiktionary.org/wiki/tatahanan; IPA: regular orthography; Coastal h for Dusun l (Dusun tatalanan /ta.ta.la.nan/), row style no stress
+    tsj: ["ngang", "ŋaŋ"],  // STEDT lexicon: Tsangla (Central) 'ngang' neck (SER-HSLT 33.4); Tsangla (Motuo) ŋaŋ (SLZO-MLD, ZMYYC 248.7) "neck | Tsangla (Central) | ngang | neck | SER-HSLT 33 4" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; row romanisation ng=/ŋ/ (lung /luŋ/)
+    xsr: ["མཇིང་པ", "dʑiŋba"],  // English Wiktionary 'neck' translations (Sherpa མཇིང་པ, tr. jingpa) and entry མཇིང་པ (Sherpa); STEDT Sherpa jing◦bā (JAM-Ety) "neck | Sherpa | jing◦bā | neck | JAM-Ety" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; -pa voiced after nasal as row's liver མཆིན་པ /tɕʰinba/ [verifier: Word and IPA confirmed: STEDT Sherpa jing◦bā 'neck' (JAM-Ety) and Helambu jing◦ba (B-ShrpaHQ 4.1). The fix is only the source: STEDT gives romanisation, not Tib]
+    adx: ["སྐེ་", "rke"],  // French Wiktionary (via kaikki.org frwiktionary Amdo), rke "rke \rke\ — Du tibétain སྐེ, ske (« cou »). Nom commun: Cou. Forme du parler arik." https://fr.wiktionary.org/wiki/rke; IPA: Pronunciation given in the entry (Arik Amdo); the Tibetan spelling སྐེ comes from the entry's etymology, so the row stays in Tibetan script
+    wbp: ["waninja", "waniɲɟa"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "waninja nm. neck, throat, lover. Category: body." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: nj=ɲɟ as in the row's linji /liɲɟi/
+    ik: ["quŋusiq", "quŋusiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012, NANA PDF), p. 179 "quŋusiq n. neck (of humans)." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Regular Iñupiaq spelling (ŋ=ŋ, q=q); spelling checked against the rendered page image
+    tru: ["ܩܕܠܐ", "qðolo"],  // English Wiktionary, Turoyo entry ܩܕܠܐ "{{tru-noun|ܩܕ݂ܳܠܳܐ|m}} # (anatomy) neck"; IPA: vowel-pointed headword ܩܕ݂ܳܠܳܐ (ܕ݂ with rukkakha = ð, zqapha = o)
+    hop: ["kwaapi", "kʷaːpi"],  // English Wiktionary, Hopi entry kwaapi "{{head|hop|noun}} # neck (body part)"; IPA: orthography rule the row uses (kw = kʷ as in sakwa /sakʷa; doubled vowel = long)
+    hai: ["x̱il", "χil"],  // English Wiktionary, Haida entry x̱il "{{IPA|hai|/χil/|a=Skidegate}}, {{IPA|hai|/ħil/|a=Masset}} # neck"; IPA: Wiktionary IPA; Skidegate value matches the row (x̱a /χa)
+    myp: ["boopai", "boopai"],  // English Wiktionary, Pirahã entry boopai "{{IPA|myp|/bòò.pàì/|[mòːˈpàɪ̯]}} # throat; neck"; IPA: Wiktionary phonemic IPA; all tones low, and the row marks only high tone (baíxi /baíʔi)
+    srb: ["senka", "seŋka"],  // English Wiktionary, Sora entry senka "{{IPA|srb|/seŋka/}} # neck"; IPA: Wiktionary IPA
+    slr: ["boyun", "pojun"],  // English Wiktionary (via Kaikki), Salar entry boyun "boyun noun :: neck"; IPA: orthography rule the row uses (b = p as in baş /pɑɕ; y = j as in yiğüsi /jiɣysi)
+    moh: ["ohnià:sa", "ohnjàːsa"],  // French Wiktionary, translation table of 'cou' (Mohawk) "* {{T|moh}} : {{trad|moh|ohnià:sa}}"; IPA: orthography rule the row uses (i before a vowel = j, : = ː, as in kaniá:tare /kanjáːdare)
+    p_ine: ["*gʷriHwéh₂", "ɡʷriHwéh₂"],  // English Wiktionary Reconstruction:Proto-Indo-European/gʷriHwéh₂ (via kaikki.org dump); cross-checked StarLing PIE etymology (piet), citing Walde-Pokorny I 682f "gʷriHwéh₂ noun: 1. mane, nape 2. neck, throat 3. estuary. StarLing piet: *g(ʷ)rīw-ā- 'back of the head, withers' — Old Indian grīva-, grīvā́ 'neck, nape'; Avestan grīvā 'Nacken'; Slavic *grī́vā (WP I 682 f)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/ie/piet&first=1&text_meaning=back&method_meaning=substring; IPA: Reconstruction notation as the row writes it; g written ɡ as in the row's *h₃éngʷn̥ / h₃éŋɡʷn̩
+    pkar: ["*q̇el-", "qʼel"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 209 and EWK 410 "Proto-Kartvelian: *q̇el- Russian meaning: шея English meaning: neck Georgian: q̇el- 'neck, throat' Megrel: 'al- Svan: (?) mǝ-q̇l-a 'neck, throat' Laz: q̇al-, 'al-, al- Notes and references: ЭСКЯ 209, EWK 410" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=neck&method_meaning=substring; IPA: q̇ written qʼ as in the row's *q̇ur- / qʼur
+    ptai: ["*ɣoː", "ɣoː"],  // Pittayaporn 2009, The Phonology of Proto-Tai (Cornell PhD), Table 3-38, Table 5-35 and Appendix B no. 22 "Table 3-38 Etyma with PT *ɣ-: 'night time' 'night' 'neck' ... PT *ɣamB *ɣɯ:nA *ɣo:A ... SI kʰɔ:A2, LC ko:A2, Saek /ɣɔ:A2/; Appendix B: 22 neck *ɣo:A (Siamese kʰɔ:A2)" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped and : written ː, as in the row's other Pittayaporn cells (*dwuːŋ)
+    p_hmx: ["*qlaŋ", "qlaŋ"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), PHM correspondence sets, uvular+l onset (PHM level, not PH/PM) "PHM ... 1. neck *qlaŋ - - da 1 - - - - kla:ŋ1 kla:ŋ1 klaŋ1 kan 1 ... Notes: Compare Chinese 頸 ‘neck’ (OC *keŋʔ > MC kjiengX > Man. jǐng)." https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Reconstruction letters as IPA; tone A unmarked in Ratliff, as the row's *ʔu̯əm
+    p_kor: ["*mok", "mok"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *mòk Meaning: neck Modern Korean: mok Middle Korean: mòk, mòkài" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=neck&method_meaning=substring; IPA: Tone accent dropped as in the row
+    p_dra: ["*kaẓuntt-", "kaɻuntt"],  // English Wiktionary (via kaikki.org): Tamil கழுத்து etymology and Reconstruction:Proto-Dravidian/kaẓuntt-; StarLing dravet *kaẓd- 'neck' as second source for the root "*kaẓuntt- Noun [Proto-Dravidian] neck; Tamil கழுத்து: Inherited from Proto-Dravidian *kaẓuntt- (“neck”). Cognate with Kannada ಕತ್ತು (kattu), Malayalam കഴുത്ത് (kaḻuttŭ) and Tulu ಕಂಟೆಲ್" https://kaikki.org/dictionary/All%20languages%20combined/meaning/k/ka/kaẓuntt-.html; IPA: ẓ = ɻ as the row's *maẓ- /maɻ, *puẓu /puɻu; hyphen dropped
+    pura: ["*śepä", "ɕepæ"],  // English Wiktionary Reconstruction:Proto-Uralic/śepä (citing Uralonet #955); StarLing uralet #969 "Proto-Uralic Noun *śepä neck. Descendants: Proto-Khanty *säpəl, Proto-Mansi *šĭp, Komi сьылі, Udmurt силь, Proto-Mari *šü, Proto-Mordvinic *śivə, Proto-Sami *čeapē, Proto-Finnic *sepä. Entry #955 in Uralonet" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śepä; IPA: ś = ɕ and ä = æ as the row's *śowja /ɕowja, *śilmä /ɕilmæ
+    pmay: ["*nuuqʼ", "nuːqʼ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), NECK "NECK pM *nuuq' WASw nuuk' ~ nuk'- pescuezo, cuello; CHR nuk' pescuezo, cuello; QAN nuq' pescuezo, cuello; POP nuq' pescuezo, cuello; MCH nuuq' pescuezo, cuello" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Double vowel → ː and ejective ʼ as the row (*bʼaaq → ɓaːq, *qʼaʔqʼ)
   }
 };

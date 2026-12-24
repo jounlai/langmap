@@ -781,6 +781,17 @@ WORDS.sky = {
     cak: "plain",
     bin: "plain",
     kwk: "plain",
+    rn: "gudu",
+    st: "plain",
+    pnt: "plain",
+    rue: "nebhos",
+    pdc: "himinaz",
+    ia: "caelum",
+    yur: "plain",
+    win: "plain",
+    p_sit: "plain",
+    p_jpn: "plain",
+    pmay: "plain",
   },
   family2: {
     cs: "plain",
@@ -1537,5 +1548,16 @@ WORDS.sky = {
     cak: ["kaj", "kax"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'cielo caj (s) sky, heaven' "kaj cielo" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: row rule j→x (cf. row wuj /wux/)
     bin: ["iso", "iso"],  // Agheyisi, An Edo-English Dictionary (1986), archive.org full text; Melzian, A Concise Dictionary of the Bini Language (1937) "Agheyisi: "iso [iso] n. sky; space." Melzian: "iso [/] sky"" https://archive.org/details/AgheysiRebeccaN.AnEdoEnglishDictionary; IPA: Agheyisi's bracketed pronunciation [iso]; row leaves tone unmarked
     kwk: ["ik̓i", "ikʼi"],  // FirstVoices Kwak'wala dictionary "ik̓i | sky or above, the" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=sky&domain=translation&types=word; IPA: U'mista orthography: k̓→kʼ (row ta̱k̓i /təkʼi)
+    rn: ["ijuru", "iʒuɾu"],  // en.wiktionary ijuru (Rwanda-Rundi); en.wiktionary Appendix:Bantu Swadesh lists (Rundi column) "ijuru — {{rw-noun|ijuru|5}} # heavens, sky # (religion) heaven | Bantu Swadesh, sky: Rundi iki-rēre, i-juru" https://en.wiktionary.org/wiki/ijuru; IPA: Regular Kirundi orthography j = ʒ, r = ɾ, same reading as the neighbouring rw row's ijuru iʒuɾu
+    st: ["lehodimo", "lehodimo"],  // en.wiktionary Appendix:Bantu Swadesh lists (Southern Sotho); en.wiktionary lehodimo (Sotho); Freelang English-Sesotho; Casalis English-Sotho Vocabulary (1905) "Bantu Swadesh, sky: S. Sotho lehodimo | en.wiktionary lehodimo: From hodimo. Noun # heaven | Freelang: clear sky lehodimo le hlakile | Casalis: Sky, n. sebaka sa leholimo" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Regular Sesotho (South African) orthography as the row (jwang dʒwaŋ, holo holo)
+    pnt: ["ουρανός", "uraˈnos"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 15359; pl.wiktionary 'niebo' (pontyjski ουρανός) "ουρανός (ο) [Ουσιαστικό] Γραφή στην Ποντιακή: ουρανός Προφορά: ουρανός — ουρανός, Θεός" https://linguapontica.gr/word/?id=15359; IPA: Regular Greek orthography (ου = u), accent marks stress
+    rue: ["небо", "ˈnebo"],  // Rusyn Wikipedia 'Список Сводеша' (sky row, Русинскый column) "|c=en| sky ... |с=rue| небо" https://rue.wikipedia.org/wiki/Список_Сводеша; IPA: Rusyn Cyrillic letter for letter, penultimate stress as row
+    pdc: ["Himmel", "ˈhɪməl"],  // J. C. Lins, Common Sense Pennsylvania German Dictionary (1887), archive.org commonsensepenns01lins; Lambert 1924 'himmel, m, heaven' with compound himmelblo 'sky-blue' "Himmel, Heaven, heavens, sky." https://archive.org/details/commonsensepenns01lins; IPA: row orthography rule: short i = ɪ, unstressed e = ə, initial stress
+    ia: ["celo", "ˈtselo"],  // Interlingua-English Dictionary (Gode 1951), online search at interlingua.com/ied/cerca "celo n 1. sky; 2. heaven; ... a celo aperte under the open sky" https://interlingua.com/ied/cerca/?edit%5Bkeys%5D=celo; IPA: Regular Interlingua orthography as in the row: c before e/i = /ts/ (cinere /ˈtsinere/, glacie /ˈɡlatsje/); stress on the penult
+    yur: ["ʼwesʼonah", "ʔweʂʔɔnah"],  // Yurok Language Project dictionary (UC Berkeley), English search 'sky' "'wes'onah sky, horizon, world, cosmos, earth, universe; 'wes'onew sky" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Regular Yurok orthography as the row writes it: ' as ʼ/ʔ, s=ʂ, o=ɔ (row: ʼwes spider /ʔweʂ/, leyes /lejeʂ/)
+    win: ["mąąxíwi", "mãːˈxiwi"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "mąąxí(wi)1 n. heaven, clouds (all), sky. / English index: sky n. mąąxí(wi) — 'Today, the sky is very blue.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: same word and IPA as the row's existing cloud cell mąąxíwi /mãːˈxiwi
+    p_sit: ["*r-məw", "r-məw"],  // STEDT (Matisoff), etymon #2473, PTB; also ABVD Proto-Tibeto-Burman 'sky' *r-məw "2473 | 833 records | r-məw | SKY / HEAVENS / CLOUDS / RAIN | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/2473; IPA: Reconstruction notation read as IPA, as in the row (*s-nəw / s-nəw)
+    p_jpn: ["*sora", "sora"],  // English Wiktionary Reconstruction:Proto-Japonic/sora (via kaikki.org Proto-Japonic dump) "Proto-Japonic Noun *sora 1. heaven, sky 2. tip, top. Descendants: Old Japanese 空 (so1ra), Japanese 空 (sora)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sora; IPA: Reconstruction letters as IPA, as the row (*kumo /kumo)
+    pmay: ["*kaʔnh", "kaʔŋ"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 486 SKY "SKY pM *ka7nh YUK ka7n cielo // sky, heaven; LAK ka7n cielo // sky, heaven; ITZ ka7an cielo; pCh *chan // sky [K&N 77]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J 7 = ʔ, nh = ŋ as the row's *huʔnh → huʔŋ
   }
 };

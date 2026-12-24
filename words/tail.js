@@ -727,6 +727,19 @@ WORDS.tail = {
     vi_mid: "toj",
     kho: "dumah",
     pmay: "plain",
+    wuu_hz: "wei",
+    lez: "plain",
+    ja_oki: "plain",
+    ltg: "plain",
+    pdc: "swanz",
+    cnh: "plain",
+    njo: "plain",
+    tsj: "plain",
+    esu: "plain",
+    ia: "cauda",
+    fkv: "hanta",
+    chr: "plain",
+    pkar: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1433,5 +1446,18 @@ WORDS.tail = {
     vi_mid: ["đuôi", "ɗuəj˧"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (facsimile OCR + 1991 translation) "đuôi: rabo: cauda, æ: cụt đuôi: ... caudâ amputatum animal (translation: ĐUÔI : Đuôi)" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row values: đ = ɗ (đen ɗɛn˧), uô = uə (cf. ươ → ɨə in nước), ngang ˧
     kho: ["𑀤𑀼𑀫𑁃", "dumai"],  // IE-CoR (lexibank iecor forms.csv), Khotanese, meaning 'tail' "Khotanese | tail | dumai | phon_form dʊmɐi | Phonemic dumai̯ | NOM.SG | Stem dumaa-" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic; final ai written 𑁃 and transcribed ai as in the row's fire 𑀤𑁃 dai
     pmay: ["*nheeh", "ŋeːh"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section TAIL p. 312 "TAIL — pM *nheeh: WASw wew ~ ERG+ weew 'cola // tail'; YUK ne; pCh *neh '// tail' [K&N 356]; TZO ne; TOJ nej; CHJ nhe; QAN ne" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J notation as the row uses it: nh = ŋ (*huʔnh → huʔŋ), double vowel = long (*paat → paːt)
+    wuu_hz: ["尾巴", "mi˥˧ pɑ˧˧"],  // MCPDict 杭州 output table (from 《杭州话音档》), entry 尾 with usage note "杭州: 尾 mi3- '~巴' (vs vi6= '結~'); 巴 pɑ1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/杭州.tsv; IPA: MCPDict colloquial reading of 尾 marked for 尾巴; tone 3 = ˥˧ (水), 1 = ˧˧ (灰 hui˧˧)
+    lez: ["тум", "tum"],  // Russian Wiktionary, translation table of хвост "|lez=[[тум]]" https://ru.wiktionary.org/wiki/хвост; IPA: Regular Lezgian Cyrillic orthography, as in the row's яд /jad
+    ja_oki: ["じゅー", "dʑuː"],  // French Wiktionary, entry じゅー (Okinawan, kanji 尾); also fr.wiktionary 'queue' translation table "{{ryu-trans|kanji=尾|hira=じゅー|tr=juu|pron=d͡ʑuː}} … # Queue (d’un animal)." https://fr.wiktionary.org/wiki/じゅー; IPA: pronunciation stated in source (d͡ʑuː); matches row kana style (にんじゅん /nindʑuɴ/)
+    ltg: ["aste", "ˈastʲæ"],  // Polish Wiktionary 'ogon' translations "ogon: łatgalski: (1.1) [[aste]] {{ż}}" https://pl.wiktionary.org/wiki/ogon; IPA: row's Latgalian orthography rule (final -e = /æ/ with palatalisation, cf. upe /ˈupʲæ/)
+    pdc: ["Schwanz", "ʃvants"],  // Dutch Wiktionary, Pennsylvania German entry Schwanz (kaikki nlwiktionary Pennsylvania-Duits) "Schwanz (zelfstandig naamwoord): staart; uitspraak / ʃvanʦ /" https://nl.wiktionary.org/wiki/Schwanz; IPA: IPA stated in source
+    cnh: ["mei", "mei"],  // STEDT lexicon: Lai (Hakha) — Matisoff JAM-Ety 'mei'; Löffler GHL-PPB 'mei⁵'; VanBik KVB-PKC 794 'mây' "tail | Lai (Hakha) | mei | tail | JAM-Ety ; mei⁵ | tail | GHL-PPB P.7" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; row writes Hakha without tones (fire mei /mei/)
+    njo: ["teben", "teben"],  // STEDT lexicon: Ao (Chungli) 'te◦ben, te◦mi' tail (Marrison GEM-CNL); tə²-pən² (Bruhn DWB-CNSD) "tail | Ao (Chungli) | te◦ben, te◦mi | tail | GEM-CNL ; tə²-pən² | tail | DWB-CNSD" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: row's Ao spellings follow Marrison forms (tekong = te◦kong, terongdong) with orthographic IPA (tebang /tebaŋ/)
+    tsj: ["shampi", "ɕampi"],  // STEDT lexicon: Tsangla (Central) 'sham=pi' tail (Andvik EA-Tsh 92); Motuo ɕam⁵⁵ pi⁵⁵ (JZ-CLMenba) "tail | Tsangla (Central) | sham=pi | tail | EA-Tsh 92" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; row romanisation sh=/ɕ/ (shing /ɕiŋ/)
+    esu: ["pamyuq", "pamjuq"],  // Jacobson 2012, Yup'ik Eskimo Dictionary vol. 1 (archive.org) "pamyuq, pamsuq (NS form) tail of animal or kayak; chorus of song; upper stern-piece of kayak; in general any tail-like thing or event" https://archive.org/details/yupikeskimodictionaryvol1; IPA: Row orthography letters read as written; y = j (as tumyaraq [tum.ja.ʁaq] in fr.wiktionary)
+    ia: ["cauda", "ˈkauda"],  // Interlingua-English Dictionary (Gode 1951), Mulaik rev2 text file "cauda = {n} 1. tail; {also:} tail end; 2. queue" https://rudhar.com/lingtics/intrlnga/StanleyMulaik/IED-rev2/IED_REV2.txt; IPA: Regular Interlingua orthography as the row uses it (aqua /ˈakwa/, foco /ˈfoko/): c before a = k, au = au, stress on the vowel before the last consonant
+    fkv: ["häntä", "ˈhæntæ"],  // Giellatekno Kven–Norwegian dictionary (dict-fkv-nob N_fkvnob.xml) "<l pos="N">häntä</l> <stem>hännä</stem> ... <t pos="N">hale</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic spelling as the row uses it (äiti /ˈæiti/); ä = æ, initial stress
+    chr: ["ᎦᏂᏓᏛ", "ɡanidaʔdə̃"],  // Cherokee-English Dictionary online (cherokeedictionary.net): CED ᎦᏂᏓᏛᎢ ganidatvi ga.2ni3da.?2dv4i 'his tail'; Cherokee Nation list ᎦᏂᏓᏛ 'Tail' "ᎦᏂᏓᏛᎢ | ganidatvi | ga.2ni3da.?2dv4i | his tail | ced | n ; ᎦᏂᏓᏛ | Tail | cn" https://www.cherokeedictionary.net/jsonsearch/en/tail; IPA: Romanization and tone (ga2ni3da2dv) give d; v→ə̃ as in the row (ᏂᎦᏛ /niɡadə̃/) [verifier: Word confirmed: the cn list has ᎦᏂᏓᏛ 'Tail' and CED has ᎦᏂᏓᏛᎢ 'his tail'. The draft IPA left out a sound. The CED tone form 'ga.2ni3da.?2dv4i' has '?', a glotta]
+    pkar: ["*ḳwad-", "kʼwad"],  // StarLing kartet, citing Klimov ЭСКЯ 117, EWK 192 "'Proto-Kartvelian: *ḳwad- (*ḳud-) Russian meaning: хвост English meaning: tail Georgian: ḳud- Megrel: ḳud-el- Svan: haḳwäd-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: ḳ = kʼ (row *ḳac₁- → kʼats)
   }
 };

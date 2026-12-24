@@ -734,6 +734,10 @@ WORDS.tobacco = {
     sa: "plain",
     wbp: "plain",
     kwk: "plain",
+    cv: "plain",
+    ay: "plain",
+    fon: "smoke",
+    evn: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1443,5 +1447,9 @@ WORDS.tobacco = {
     sa: ["ताम्रकूट", "taːmɾɐkuːʈɐ"],  // Monier-Williams Sanskrit-English Dictionary (Cologne Digital Sanskrit Dictionaries), p. 443 "tāmra-kūṭa m. or n. N. of a shrub (tobacco, W.), Kulārṇ." https://www.sanskrit-lexicon.uni-koeln.de/scans/csl-apidev/getword.php?dict=mw&key=tAmrakUwa; IPA: Devanagari read like row cells: a=/ɐ/, ā=/aː/, r=/ɾ/, ṭ=/ʈ/ (row आलुक /aːlukɐ/); m./n. stem cited bare like row उरङ्ग
     wbp: ["janyungu", "ɟaɲuŋu"],  // Warlpiri Dictionary (Warlpiri Lexicon Project, 2019 lexicon printout), entry janyungu "janyungu nm. Ngulaji ngarninja-kurlangu parla ... tobacco. Syn: pama-pardu, ngunju. See: jangkulypa; jungarrayi-jungarrayi; jurnpurnpu; yarunpa. Category: plant." https://archive.org/details/warlpiridictionary; IPA: Row orthography: j = ɟ (ngurrju /ŋurɟu/), ny = ɲ, ng = ŋ
     kwk: ["t̕łoḵ̕wi", "tɬʼoqʼʷi"],  // FirstVoices Kwak̓wala dictionary, entry t̕łoḵ̕wi (source: Audrey Wilson) "t̕łoḵ̕wi — tobacco (cf. 'wax̱at̕si 'pipe (for tobacco use)')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/eb2b6e4a-699f-4c52-86b8-d62d795cb395; IPA: Row rules: t̕ł = tɬʼ (t̕łat̕ła̱x̱wsa̱m /tɬʼatɬʼəχʷsəm/), ḵ̕w = qʼʷ.
+    cv: ["тапак", "taˈbak"],  // French Wiktionary (Kaikki frwiktionary Tchouvache dump), entry тапак; also fr.wiktionary 'tabac' translation table "тапак (cv) noun: "Tabac."; tabac translations: {{trad|cv|тапак}}" https://kaikki.org/frwiktionary/Tchouvache/index.html; IPA: Chuvash orthography with intervocalic п voiced, as the row writes упа /uˈba/ and тӳпе /tyˈbe/; final stress as in the row
+    ay: ["sayri", "ˈsajɾi"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""TABACO. s. Planta originaria de América. Sayri, sayri sayri."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography, y=j, r=ɾ, penultimate stress
+    fon: ["azɔ̀", "azɔ̀"],  // French Wiktionary (Kaikki frwiktionary Fon dump), entry azɔ, Nom commun 2 (canonical form azɔ̀): 'Cigarette, fumée, tabac.' "azɔ noun: "Cigarette, fumée, tabac." Example: "Un na xɔ azɔ : je vais acheter du tabac"" https://kaikki.org/frwiktionary/Fon/index.html; IPA: Fon orthography read as written, as the row does (afin /afĩ/, awa /awa/) [verifier: The word is confirmed, but the tobacco sense belongs to homograph 2, written azɔ̀ with low tone. Homograph 1, azɔ̆, means 'travail'. The row writes tone (xù, tɔ]
+    evn: ["дамга", "damɡa"],  // Russian Wiktionary (via Kaikki ruwiktionary), Evenki entry дамга "дамга noun :: табак"; IPA: Evenki Cyrillic orthography as the row uses it (того /toɡo); no palatalising vowel
   },
 };

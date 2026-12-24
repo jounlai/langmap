@@ -297,6 +297,11 @@ WORDS.goosebumps = {
     pcc: "plain",
     quc: "plain",
     rtm: "plain",
+    ny: "plain",
+    ht: "bird",
+    et: "bird",
+    yi: "bird",
+    io: "bird",
   },
   family2: {
     ko_jeju: "bird",
@@ -544,5 +549,10 @@ WORDS.goosebumps = {
     pcc: ["noohbinl", "noː˧pin˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "noohbinl :: Goosebumps." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=goosebumps; IPA: Row rules: oo = oː, tone h = ˧, b = p (bil pi˨˦), tone l = ˨˦
     quc: ["ekʼ riʼj", "ekʼ ɾiʔx"],  // Christenson, K'iche'-English Dictionary (FAMSI) "ek' ri'j (n) goosebumps (also: maramaq ri'j (n) goosebumps)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: r=/ɾ/, j=/x/, ʼ=ʔ as in the row's IPA style
     rtm: ["joan ririʻi", "tʃoan ririʔi"],  // Churchward 1940, English–Rotuman wordlist (rotuma.net) "goose bumps, to have joan riri'i joan riri‘i; chicken skin, to have joan riri'i" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: Row orthography j = /tʃ/ (jarava /tʃarava/), ʻ = /ʔ/. Note: the wordlist glosses it as 'to have goose bumps'; joan is the bump/pimple word (joan ne pija 'wart')
+    ny: ["ndwale", "ndwale"],  // Paas, Chichewa-English / English-Chichewa Dictionary (online edition) "ndwale: 1.goose flesh; 2.goose pimples; ali ndi ndwale pa thupi = he has goose pimples | goose pimples: 1.tsembwe; 2.ndwale" https://translate.chichewadictionary.org/; IPA: Regular Chichewa orthography, as the row (madzi madzi, moto moto)
+    ht: ["chèdepoul", "ʃɛdepul"],  // de.wiktionary Gänsehaut, translation table "Gänsehaut ... {{Ü|ht|chèdepoul}}" https://de.wiktionary.org/wiki/Gänsehaut; IPA: Phonemic Haitian Creole orthography (ch = ʃ, è = ɛ, ou = u), as the row (chamo ʃãˈmo, dlo dlo)
+    et: ["kananahk", "ˈkɑnɑˌnɑhk"],  // EKI, Eesti õigekeelsussõnaraamat ÕS 2018 and EKSS (eki.ee/dict/qs, eki.ee/dict/ekss), entry kananahk "ÕS: "kana+n`ahk (inimesel). Kananahk tuleb peale v ihule"; EKSS: "...nahapinna kerge krobelisus inimesel (külmast, hirmust tingituna)"" https://www.eki.ee/dict/qs/index.cgi?Q=kananahk; IPA: Regular Estonian orthography in the row's style: compound stress as in tarkusehammas /ˈtɑrkuseˌhɑmˑɑs/, and nahk as in the row's skin cell /nɑhk/
+    yi: ["גענדזענע הױט", "ˈɡɛndzənə hɔɪ̯t"],  // de.wiktionary Gänsehaut, translation table "{{Ü|yi|גענדזענע הױט|d=gendzene hoyt}}"; IPA: YIVO romanization gendzene hoyt given by source; regular YIVO values (e=ɛ/ə, oy=ɔɪ̯) as row uses (ˈvasər, ˈfaɪ̯ər)
+    io: ["ganso-pelo", "ˈɡansoˈpelo"],  // French Wiktionary (kaikki.org frwiktionary, Ido) "ganso-pelo noun :: Chair de poule. \ˈɡan.sɔ.ˈpɛ.lɔ\"; IPA: Source IPA, adapted to row style (e/o as in ˈplena, ˈakwo)
   },
 };

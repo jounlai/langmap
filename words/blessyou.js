@@ -238,6 +238,8 @@ WORDS.blessyou = {
     nap: "health",
     pi_edu: "health",
     vec: "health",
+    co: "health",
+    wym: "other",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"🙏","en":"God · blessing · mercy","ja":"神・祝福・慈悲","ko":"신 · 축복 · 자비","zh":"神 · 祝福 · 怜悯","yue":"神 · 祝福 · 憐憫","vi":"Chúa · phúc lành · lòng thương xót","th":"พระเจ้า · พร · ความเมตตา","id":"Tuhan · berkat · rahmat","hi":"ईश्वर · आशीर्वाद · रहम","de":"Gott · Segen · Erbarmen","fr":"Dieu · bénédiction · miséricorde","it":"Dio · benedizione · misericordia","es":"Dios · bendición · misericordia","pt":"Deus · bênção · misericórdia","ru":"Бог · благословение · милость","uk":"Бог · благословення · милість","ar":"الله · البركة · الرحمة","he":"האל · ברכה · רחמים","sw":"Mungu · baraka · rehema"},
@@ -420,5 +422,7 @@ WORDS.blessyou = {
     nap: ["salute", "saˈluːtə"],  // Andreoli, Vocabolario napoletano-italiano (Paravia 1887) "Salute, Salute. — Salute ! complimento a chi starnuta, Salute, Felicità, Viva." https://archive.org/details/Vocabolario-napoletano-italiano-PHAIDRA_o_84154; IPA: Row rule: Neapolitan final unstressed vowel = ə, stressed open-syllable vowel long (aˈjeːrə); stress as Italian saˈluːte
     pi_edu: ["jīva", "dʒiːva"],  // Vinaya Piṭaka, Cullavagga (Khuddakavatthukkhandhaka) pli-tv-kd15:33.3, SuttaCentral Mahāsaṅgīti text "“Na, bhikkhave, khipite ‘jīvā’ti vattabbo. … Tena kho pana samayena manussā bhikkhūnaṁ khipite “jīvatha, bhante”ti vadanti … Anujānāmi … ‘jīvatha, bhante’ti vuccamānena ‘ciraṁ jīvā’ti vattun”ti." https://suttacentral.net/pli-tv-kd15/pli/ms; IPA: Same word and IPA as the pi row's blessyou जीव /dʒiːva/; regular Pali romanisation (j = dʒ as the row's bhuñjati bʱuɲdʒati, v = v as pivati)
     vec: ["salute", "saˈlute"],  // Giuseppe Boerio, Dizionario del dialetto veneziano (1867), s.v. SALUTE "Salute, Dio vi salvi; Dio vi aiuti, Maniere che s'usano dire a chi starnuta." https://archive.org/details/dizionariodeldi00boergoog; IPA: Regular Venetian spelling, read as in the row (sangue /ˈsaŋɡwe/, tuto /ˈtuto/)
+    co: ["salute", "saˈlute"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) "salute ... Interghj. ... Auguru à chì sternuta: salute! (PRUNUNCIA salu.te)" https://infcor.adecec.net/; IPA: INFCOR pronunciation field marks stress salu.te; regular Corsican orthography
+    wym: ["Gȫthyłf", "ˈɡøːthɨwf"],  // pl.wiktionary entry Gȫthyłf (Wymysorys) "Gȫthyłf … wykrzyknik (1.1) daj Boże zdrowie, na zdrowie! (przy kichaniu)" https://pl.wiktionary.org/wiki/Gȫthyłf; IPA: row orthography (macron = long vowel as kȳz /kyːs/, y→ɨ, ł→w); literally 'God help'
   },
 };

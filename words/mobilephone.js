@@ -532,6 +532,9 @@ WORDS.mobilephone = {
     guz: "unknown",
     fkv: "hand",
     mwl: "carry",
+    myv: "other",
+    mdf: "other",
+    csb: "other",
   },
   family2: {
     de_ch: "other",
@@ -1011,5 +1014,8 @@ WORDS.mobilephone = {
     guz: ["egetegesi", "ɛɣɛtɛɣeːsi"],
     fkv: ["käsifuuni", "ˈkæsiˌfuːni"],  // Kven–Norwegian dictionary (Nettidigisanat, Giellatekno) "mobiltelefon (subst.) (subst.) käsifuuni, (subst.) käsifooni, (subst.) mobiili" https://sanat.gtdict-02.uit.no/nob/fkv/?lookup=mobiltelefon; IPA: Row orthography with secondary stress on the compound's second part (daattamasiini ˈdɑːtːɑmɑˌsiːni)
     mwl: ["telemoble", "tɨlɨˈmoβlɨ"],  // pt.wiktionary telemoble (Mirandês section) "telemoble, paroxítona te·le·mo·ble, m. # telemóvel; forma alternativa telmoble" https://pt.wiktionary.org/wiki/telemoble; IPA: Paroxytone per source; unstressed e = ɨ and b between vowels/before l = β (row nuobe ˈnwoβɨ, eiquenomie ejkɨnuˈmie)
+    myv: ["сотовой телефон", "ˈsotovoj tʲelʲeˈfon"],  // GiellaLT dict-myv-eng (src/N_myveng.xml) "<l pos="N">сотовой телефон</l> <t pos="N">mobile phone</t>" https://github.com/giellalt/dict-myv-eng; IPA: regular Cyrillic reading; телефон keeps its Russian stress [verifier: Confirmed: <l>сотовой телефон</l> <t>mobile phone</t>. The draft IPA was inconsistent inside the word: it palatalised л before е but not т. The row marks dental]
+    mdf: ["канневи телефон", "ˈkanʲːevʲi tʲelʲeˈfon"],  // GiellaLT dict-mdf-eng (N_mdf2eng.xml) "<l pos="N">канневи телефон</l> <t pos="N">mobile phone</t> (also канневикс, канневи корхтамбяль)" https://github.com/giellalt/dict-mdf-eng; IPA: regular Moksha Cyrillic (consonant before е/и palatal), palatals marked as in the row's ведь /vʲedʲ
+    csb: ["mòbilka", "ˈmwɛbilka"],  // pl.wiktionary 'mòbilka' (Kashubian), citing Drzeżdżon & Schramke 2012; 'telefon komórkowy' translations "mòbilka ... rzeczownik, rodzaj żeński : (1.1) telefon komórkowy; synonimy: szôłertelefón" https://pl.wiktionary.org/wiki/mòbilka; IPA: Kashubian ò = /wɛ/ and initial stress, as in the row's wòda /ˈwɛda
   },
 };

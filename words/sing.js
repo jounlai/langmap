@@ -634,6 +634,26 @@ WORDS.sing = {
     xqa: "plain",
     pmh: "gayati",
     p_tun: "plain",
+    ar_sd: "plain",
+    ar_lev: "plain",
+    ar_sy: "plain",
+    hmn: "plain",
+    ban: "plain",
+    tk: "plain",
+    li: "plain",
+    iba: "plain",
+    crh: "plain",
+    tet: "keh2n",
+    tsz: "plain",
+    cab: "plain",
+    fax: "plain",
+    yai: "plain",
+    toj: "plain",
+    chf: "plain",
+    hai: "plain",
+    p_hmx: "plain",
+    akk: "plain",
+    p_kor: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1229,5 +1249,25 @@ WORDS.sing = {
     xqa: ["yırla-", "jɯrla"],  // Clauson 1972, s.v. ırla:- "ırla:- Den. V. fr. 1 ır; 'to sing, recite' ... Xak. xı er yırla:dı: taġannā'l-racul uġniya 'the man sang a song' Kaş. III 308 (yırlar, yırla:ma:k)" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Kashgari's Karakhanid form with y- (Kaş. III 308); y = j, ı = ɯ like the row's yaqšı /jaqʃɯ; stem hyphen as the row's yi- /ji
     pmh: ["गा", "ɡaː"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 291 (DSAL) "गा gā, गाअ gāa सक गै १ गाना, आलापना। २ वर्णन करना। ३ श्लाघा करना। गाइ, गाअइ (हे ४, ६)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=गा&searchhws=yes; IPA: Verb stem as the row writes खा /kʰaː
     p_tun: ["*ikē-", "ikeː"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *ikē- Meaning: 1 to sing 2 to sing obscene songs, blackguard ... Evenki: ikē- 1 Even: ikē- 1 Negidal: ixē- 1 Literary Manchu: jeke- 2 Nanai: īkē- 1 Oroch: ike- 1 Udighe: jexe- 1 Comments: ТМС 1, 301" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=sing&method_meaning=substring; IPA: ē = eː as the row's *sēkse /seːkse; stem hyphen dropped as *ʒep- /dʒep
+    ar_sd: ["يغني", "jiɣanni"],  // Dickins, Sudanese Arabic dictionary (xlsx); also Amery 1905 English-Arabic Vocabulary for the Anglo-Egyptian Sudan 'Sing. Ghanna' "sing\chant? | #anna (passive: [it–]) | yi#anniy | [vt?]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins gives the imperfect yi#anniy (# = ɣ); row cites verbs as imperfect 3sg (ياكل jaːkul); final -iy shortened word-finally as in the row
+    ar_lev: ["يغني", "jɣanni"],  // English Wiktionary غنى, South Levantine Arabic section "{{ajp-IPA|ḡanna<p:ˈɣan.na>}} ... {{ajp-verb|head=غنّى|II|tr=ḡanna|pres=بغنّي|prestr=biḡanni}} # to sing" https://en.wiktionary.org/wiki/غنى; IPA: Wiktionary present biḡanni; the row cites the bare imperfect 3sg (cf. pres بسمع bismaʕ → يسمع jismaʕ in the row), so yḡanni = jɣanni
+    ar_sy: ["يغنّي", "jɣanni"],  // Crow, F. E. 'Arabic Manual: a colloquial handbook in the Syrian dialect' (Luzac, 1901), English–Arabic vocabulary, archive.org arabicmanualcoll00crowuoft "sing, v. a. bghanni, ghannait, ghanni" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transliteration of the present bghanni (b-prefix imperfect); the row cites verbs in the 3sg imperfect without b- (يغسّل /jɣassil/, يبزق /jibzuʔ/), so it is written as jɣanni
+    hmn: ["hu nkauj", "hu˧ ᵑɡau˥˨"],  // English Wiktionary, White Hmong 'nkauj' (Etymology 3, citing Heimbach, White Hmong–English Dictionary p.152); French Wiktionary 'chanter' translations "nkauj: a song, melody … Derived terms: hu nkauj 'to sing (a song)'; fr.wiktionary chanter: {{trad|mww|hu nkauj}}" https://en.wiktionary.org/wiki/nkauj; IPA: Regular RPA orthography, read the way the row reads it: no final letter = mid tone ˧, final -j = ˥˨, nk = prenasalized ᵑɡ (like nt → ⁿd, npl → ᵐbl in the row)
+    ban: ["magending", "maɡəndiŋ"],  // German Wiktionary, entry 'magending' (Balinesisch), citing Sutjaja, Tuttle Concise Balinese Dictionary, s.v. 'gending', p.118; also the de 'singen' translation table "magending (Balinesisch) Verb … Bedeutungen: [1] singen; Stamm: gending; Referenz: Sutjaja: Tuttle Concise Balinese Dictionary, unter „gending“, Seite 118" https://de.wiktionary.org/wiki/magending; IPA: Balinese Latin orthography as the row reads it: unaccented e in a closed syllable = pepet ə (row: gulem /ɡuləm/, kerug /kəruɡ/), ng = ŋ; gending is the Javanese-Balinese ɡəndiŋ
+    tk: ["aýdym aýtmak", "ajˈdɯm ajtˈmak"],  // French Wiktionary 'chanter' translations; Russian Wiktionary 'петь' translations; English Wiktionary 'aýdym' (song, from aýtmak; refs Enedilim, Webonary) "fr: {{trad-|tk|aýdym aýtmak}}; ru: |tk=[[saýramak]]; [[aýdym aýtmak]]; en: aýdym # song" https://en.wiktionary.org/wiki/ayd%C3%BDm; IPA: Regular Turkmen Latin orthography (ý = j, y = ɯ), final stress as the row writes it (ýyldyz /jɯlˈdɯz/, gazmak /ɡazˈmak/). saýramak is left out because it is used for birds
+    li: ["zinge", "ˈzɪŋə"],  // Dutch Wiktionary (Limburgs) 'zinge'; Russian Wiktionary (Limburgish) 'zinge' "zinge | verb | zingen; zinge | verb | петь" https://kaikki.org/nlwiktionary/Limburgs/index.html; IPA: row orthography rule: drinke /drɪŋkə/, séëne /zeə̯nə/ (z = z, i before ng = ɪ, final e = ə)
+    iba: ["belagu", "bəlaɡu"],  // Malay Wiktionary (kaikki mswiktionary, Bahasa Iban) 'belagu' "belagu | verb | berlagu; bernyanyi; melagu; menyanyi" https://kaikki.org/mswiktionary/Bahasa%20Iban/index.html; IPA: row orthography rule: prefix be- = bə (terebai /tərəbai), g = ɡ
+    crh: ["yırlamaq", "jɯrlaˈmaq"],  // Russian Wiktionary 'петь' translation table; English Wiktionary 'sing' translations "ru: |crh=[[yırlamaq]] ; en: * Crimean Tatar: {{t|crh|yırlamaq}}" https://ru.wiktionary.org/wiki/петь; IPA: Regular Crimean Tatar Latin orthography: y = /j/, ı = /ɯ/, q = /q/. Final stress as in the row's verbs (yuqlamaq /juqlaˈmaq/).
+    tet: ["kanta / hananu", "kanta / hananu"],  // Russian Wiktionary 'петь' translation table; English Wiktionary 'hananu' (Tetum) "ru: |tet=[[hananu]], [[kanta]] ; en hananu: # sing" https://en.wiktionary.org/wiki/hananu; IPA: Regular Tetum orthography, letter for letter (row style: nehan /nehan/)
+    tsz: ["pireni", "piɾeni"],  // Lathrop, Vocabulario del idioma purépecha (ILV, 2nd ed. 2007), archive.org purepechadiccionario "pireni cantar ... pirekua canción ... cantador pireri / cantar pireni" https://archive.org/details/purepechadiccionario; IPA: row orthography rule: r = ɾ (as karani /kaɾani/), verbs in -ni as in the row
+    cab: ["eremuha", "eɾemuha"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "eremuha (e-re-mu-ha), tr.v. sing; next to aremuhati (a-re-mu-ha-ti), n. singer, and uremu (u-re-mu), n. song/chant" https://archive.org/details/garudia; IPA: row orthography rule: r = ɾ; verb citation as in the row (ichiga, iabinha)
+    fax: ["cantal", "kanˈtal"],  // DICCIONARIU A FALA (2021 print edition, afala.fp.tul.cz) "cantar m. cantal [LMV], v. cantal [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular Fala orthography, -al infinitive stressed as in the row's cumel /kuˈmel/
+    yai: ["žoy", "ʒoj"],  // Andreev & Peshchereva 1957 Yaghnobi–Russian dictionary, entry žoy- and index "žoy- : žóyta : žóyna : žóyak читать, петь; учиться; index: петь žoy-; xofizi kun-" https://archive.org/details/1957-; IPA: Bare stem as in the row (žaw /ʒaw/); ž = ʒ, y = j
+    toj: ["tsʼebʼani", "tsʼeɓani"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. (archive.org) "cantar. 1 - ts’eb’ani, ‘a’a junuk. Vamos a cantar. ‘oj ts’eb’anukotik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf citation form as the row uses (jaki, ʼaʼa); bʼ = ɓ as in the row's bʼak /ɓak/
+    chf: ["kʼayeʼ", "kʼajeʔ"],  // Keller & Luciano, Diccionario Chontal de Tabasco (SIL; archive.org chontaltabascodiccionario) "c’aye' vt cantar ...; chen c'ay vi cantar [vt: c'aye']" https://archive.org/details/chontaltabascodiccionario; IPA: Dictionary c' written kʼ as in the row's modern spelling (dictionary c'uxe' → row kʼuxeʼ 'eat'); the vt -eʼ form matches the row's eat
+    hai: ["kʼajúu", "kʼadʒúː"],  // Lachler, Dictionary of Alaskan Haida (2010) "k'ajúu vb. to sing (X) SP: k'ajúu|gang DP: k'ajúu|gan ... ·K'ajúu hlaa! Sing!" https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: j=dʒ, ʼ=ejective, úu=úː (cf. row gujáangaa ɡudʒɑ́ːŋaː)
+    p_hmx: ["*Gæw", "ɢæw"],  // Ratliff 2010, Hmong-Mien Language History, §5-6.3 PHM *G- "PHM *G- … 1. 號 sing/cry out *Gæw ken2 - qua2 ha2 ʁiA - - ha:u2 ha:u2 hjau3; '號 háo ‘to shout/cry out’ > HM *Gæw ‘to sing/cry out’'" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Ratliff's G = voiced uvular stop, written ɢ in IPA; no tone letter printed
+    akk: ["𒍝𒈠𒊒𒌝", "zamaːrum"],  // English Wiktionary zamārum (Akkadian), citing CAD s.v. zamāru A "zamārum verb: to sing (with or without instrumental accompaniment); phonetic spelling 𒍝𒈠𒊒𒌝 za-ma-ru-um; logograms 𒂡 ŠIR₃, 𒌇 DU₁₂" https://en.wiktionary.org/wiki/zamārum; IPA: Normalised Akkadian zamārum read regularly (ā = aː), mimated form as row's alaːkum
+    p_kor: ["*ɨrp-", "ɨrp"],  // StarLing Korean etymology database (EDAL) "Proto-Korean: *ɨrp- Meaning: to chant, sing songs" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=sing&method_meaning=substring; IPA: Reconstruction letters as IPA; verb-stem hyphen kept in the surface only, as the row's *mek- /mek
   }
 };

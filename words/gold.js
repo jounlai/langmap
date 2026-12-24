@@ -995,6 +995,8 @@ WORDS.gold = {
     djr: "plain",
     wbp: "yellow",
     arp: "plain",
+    jbo: "plain",
+    moh: "plain",
   },
   family2: {
     kn: "other",
@@ -1944,5 +1946,7 @@ WORDS.gold = {
     djr: ["garwarrwarrʼ", "ɡaɻwarwarʔ"],  // Yolŋu Matha Dictionary (CDU), id 3533: garwarrwarr' gold, bronze "garwarrwarr' Meaning: gold, bronze. A synonym of garwarrwarr' is: bulayi" https://yolngudictionary.cdu.edu.au/word_details.php?id=3533; IPA: Yolŋu orthography as in row: rr=r, ʼ=ʔ, g=ɡ [verifier: CDU entry 3533 confirms garwarrwarr' 'gold, bronze'. The first r is a single r, which the row reads as ɻ (mäkiriʼ /maːkiɻiʔ/, birayti /biɻajti/), not the trill ]
     wbp: ["kawurlu", "kawuɭu"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "kawurlu From: English. nm. gold. (purrami: Kalalu purraja kawurlu yirnmi-karda 'They used to heat the gold until it was refined')" https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: row convention rl=ɭ
     arp: ["beʼbeiʼci3eʼ", "beʔbeiʔtʃiθeʔ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry GOLD "GOLD be'bei'ci3e' (means: "red iron, metal")" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, 3 = θ, ' = ʔ
+    jbo: ["solji", "ˈsolʒi"],  // jbovlaste Lojban dictionary, solji "x1 is a quantity of/contains/is made of gold (Au); [metaphor: valuable, heavy, non-reactive]. gold" https://jbovlaste.lojban.org/dict/solji; IPA: Lojban's fixed spelling (j=ʒ) and stress on the second-to-last syllable, as in the row's djacu /ˈdʒaʃu/
+    moh: ["ohwistanó:ron", "ohwistanóːrũ"],  // English Wiktionary (via Kaikki), Mohawk entry ohwistanó꞉ron "ohwistanó꞉ron noun :: gold"; IPA: orthography rule the row uses (: = ː; final on = ũ as in kéntsion /kʌ̃́tsjũ); colon written as ASCII ':' like the row's other cells
   },
 };

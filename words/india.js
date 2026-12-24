@@ -670,6 +670,15 @@ WORDS.india = {
     ar_ma: "persian",
     pal: "persian",
     non: "greek",
+    azb: "persian",
+    syl: "other",
+    ff: "other",
+    bgc: "bharat",
+    dje: "greek",
+    tly: "other",
+    alt: "greek",
+    lld: "greek",
+    abq: "greek",
   },
   routes: {
     greek: {"color":"#2563eb","emoji":"🏛️","en":"through Greek Ἰνδία, Latin India (India, Inde, Индия)","ja":"ギリシャ語 Ἰνδία、ラテン語 India 経由（India, Inde, Индия）","ko":"그리스어 Ἰνδία, 라틴어 India를 거쳐 (India, Inde, Индия)","zh":"经希腊语 Ἰνδία、拉丁语 India（India、Inde、Индия）","yue":"經希臘文 Ἰνδία、拉丁文 India（India、Inde、Индия）","vi":"qua tiếng Hy Lạp Ἰνδία, Latin India (India, Inde, Индия)","th":"ผ่านกรีก Ἰνδία ละติน India (India, Inde, Индия)","id":"lewat Yunani Ἰνδία, Latin India (India, Inde, Индия)","hi":"यूनानी Ἰνδία, लैटिन India से होकर (India, Inde, Индия)","de":"über griechisch Ἰνδία, lateinisch India (India, Inde, Индия)","fr":"par le grec Ἰνδία, le latin India (India, Inde, Индия)","it":"attraverso il greco Ἰνδία, il latino India (India, Inde, Индия)","es":"por el griego Ἰνδία, el latín India (India, Inde, Индия)","pt":"pelo grego Ἰνδία, o latim India (India, Inde, Индия)","ru":"через греческое Ἰνδία, латинское India (India, Inde, Индия)","uk":"через грецьке Ἰνδία, латинське India (India, Inde, Индия)","ar":"عبر اليونانية Ἰνδία واللاتينية India (India, Inde, Индия)","he":"דרך היוונית Ἰνδία והלטינית India (India, Inde, Индия)","sw":"kupitia Kigiriki Ἰνδία, Kilatini India (India, Inde, Индия)"},
@@ -1281,5 +1290,14 @@ WORDS.india = {
     ar_ma: ["الهند", "lhənd"],  // Harrell, Fox & Abu Talib, A Dictionary of Moroccan Arabic "India – hend, blad l-hend; (blad) l-hend India" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell transcription l-hend (Harrell's e = ə), with the article, like the ar_tn cell /lhind/.
     pal: ["𐭧𐭭𐭣𐭥𐭪𐭠𐭭", "hinduːɡaːn"],  // MacKenzie, A Concise Pahlavi Dictionary (1971), s.v. hindūg "hindūg [hndwk' | M hyndwg, N hindī] Indian. ~ān [-ʾn'] India." https://archive.org/details/a-concise-pahlavi-dictionary; IPA: MacKenzie transcription Hindūgān; spelling hndwkʾn mapped letter for letter as the row does for MacKenzie forms (h = 𐭧 as hušk 𐭧𐭥𐭱𐭪, k = 𐭪, ʾ = 𐭠 as zānūg 𐭦𐭠𐭭𐭥𐭪, final stroke dropped)
     non: ["Indialand", "ˈindiɑlɑnd"],  // Cleasby & Vigfusson, An Icelandic-English Dictionary (1874), s.v. India-land "India-land, n. India, passim: also in mod. usage Ind-land or Indíin, n. pl.: India-maðr, m. an Indian ... Ind-verskr, adj. Indian, Al. 147, Stj. 70" https://cleasby-vigfusson-dictionary.vercel.app/word/india-land; IPA: Normalised Old Norse orthography read as the row does (vatn /vɑtn/: a = ɑ), initial stress; spelling exactly as Cleasby-Vigfusson without the hyphen
+    azb: ["هیندیستان", "hindisˈtɑn"],  // azb.wikipedia article هیندیستان (title) "هیندیستان — article on the Republic of India (conventional_long_name هیندوستان جومهوریتی)" https://azb.wikipedia.org/wiki/هیندیستان; IPA: The same word as Azerbaijani Hindistan; regular reading in the row's style (a=ɑ, final stress), as the az row's hindisˈtɑn
+    syl: ["এন্ডিয়া", "enɖia"],  // en.wiktionary Sylheti ꠄꠘ꠆ꠒꠤꠀ (via the kaikki.org Sylheti extract) "ꠄꠘ꠆ꠒꠤꠀ enḍia — name: India (a country in South Asia)" https://en.wiktionary.org/wiki/ꠄꠘ꠆ꠒꠤꠀ; IPA: Romanization enḍia, Syloti Nagri letters rewritten one for one in the row's Bengali script; ḍ = ɖ as in the row's হাড্ডি haɖːi
+    ff: ["Enndo", "enːdo"],  // Unicode CLDR, Fula (ff) territory names, IN "IN: Enndo" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/ff/territories.json; IPA: Regular Fula orthography; a doubled consonant is long, as in the row's yumma jumːa
+    bgc: ["भारत", "bʱaːɾət"],  // Unicode CLDR, Haryanvi (bgc) territory names, IN "IN: भारत" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/bgc/territories.json; IPA: Regular Devanagari reading; the row writes र as ɾ (सोमवार soːmʋaːɾ) and keeps ə before the final consonant
+    dje: ["Indiya", "indija"],  // fr.wiktionary 'Inde', translation table (Zarma) "{{T|dje}} : Indiya" https://fr.wiktionary.org/wiki/Inde; IPA: Regular Zarma Latin orthography (y=/j/), as in the row's hari /hari/
+    tly: ["Hindyston", "hindɨston"],  // French Wiktionary, translation table of Inde; Talysh Wikipedia article title Hindyston "{{trad|tly|Һиндыстон|R=Hindyston}}" https://fr.wiktionary.org/wiki/Inde; IPA: Regular Talysh Latin orthography (y=/ɨ/), as in the row's otəş /otəʃ
+    alt: ["Индия", "ˈindija"],  // fr.wiktionary 'Индия' (Altai section) "== {{langue|alt}} == '''Индия''' # Pays d'Asie : Inde." https://fr.wiktionary.org/wiki/Индия; IPA: regular Cyrillic reading of the Russian-borrowed name (stress as in Russian Индия)
+    lld: ["India", "ˈindia"],  // fr.wiktionary 'Inde', translations (ladin) "{{trad-|lld|India}}" https://fr.wiktionary.org/wiki/Inde; IPA: regular Ladin orthography with initial stress, as in the row (bever /ˈbever)
+    abq: ["Индия", "indija"],  // fr.wiktionary 'Inde' translations "{{trad|abq|Индия|R=Indija}}" https://fr.wiktionary.org/wiki/Inde; IPA: Source romanisation Indija; Abaza Cyrillic read letter for letter (я = ja)
   },
 };

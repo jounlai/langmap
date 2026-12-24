@@ -703,6 +703,21 @@ WORDS.back = {
     hai: "plain",
     ofs: "baka",
     orv: "xrbt",
+    ar_tn: "zahr",
+    ay: "plain",
+    ses: "plain",
+    zdj: "plain",
+    co: "plain",
+    gag: "arka",
+    cnh: "plain",
+    an: "spatha",
+    fo: "hrugjaz",
+    p_tun: "plain",
+    p_sit: "plain",
+    txb: "plain",
+    pmng: "plain",
+    p_viet: "klang",
+    p_kor: "tung",
   },
   family2: {
     it_dan: "skina",
@@ -1379,5 +1394,20 @@ WORDS.back = {
     hai: ["sgwáay", "sɡʷɑ́ːj"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute, 2010) "sgwáay n-ip. one's back. RFX: sgwáang. ·Sgwáayang hal k'índaang. She's warming her back by the fire." https://archive.org/details/haidadictionary; IPA: Row conventions: stressed áa = ɑ́ː and gw = ɡʷ (row gwáay island → ɡʷɑ́ːj)
     ofs: ["bek", "bek"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de/afries/afries_b.html), s.v. bek* "bek* 21, afries., st. M. (a): nhd. Rücken (M.); ne. back (N.); ÜG.: lat. tergum W 4, L 12 ... vgl. an. bak, ae. bæc" https://www.koeblergerhard.de/afries/afries_b.html; IPA: Row orthography rule: Old Frisian spelling read letter-for-letter as in the row (wetir /ˈwetir/); monosyllable, no stress mark
     orv: ["хребетъ", "xrebetŭ"],  // IE-CoR (lexibank/iecor CLDF), Old Novgorod (Old East Slavic), meaning 'back' "back | Old Novgorod | xrebetŭ | native script хребетъ" https://github.com/lexibank/iecor; IPA: IE-CoR transliteration xrebetŭ; row convention writes final ъ as ŭ without stress (пепелъ /pepelŭ/, котъ /kotŭ/)
+    ar_tn: ["ظهر", "ðˤhar"],  // Peace Corps English-Tunisian Arabic Dictionary (Ben Abdelkader et al. 1977), ERIC ED183017 "BACK (3) n.m.sg. (dhhar) pl. (dhhu:r) ex: He lays on his back looking at the clouds." https://archive.org/details/ERIC_ED183017; IPA: Peace Corps transcription dhhar, dh = emphatic ðˤ
+    ay: ["jikhani", "xiˈkʰani"],  // Russian Wiktionary спина (translation table: ay=jikhina, jikhani, ati); UT Austin Hunter-Gatherer DB Aymara list (back | espalda | jikhani) "ru.wiktionary спина: "|ay=[[jikhina]], [[jikhani]], [[ati]]"; HG DB: "back | espalda | costas | body | jikhani"" https://ru.wiktionary.org/wiki/спина; IPA: Phonemic official Aymara orthography (j=/x/, kh=/kʰ/) with regular penultimate stress, as in the row (uma /ˈuma)
+    ses: ["duma", "duma"],  // fr.wiktionary duma (songhaï koyraboro senni) "=== nom ses === '''duma''' # Dos."; IPA: regular orthography, row writes short vowels plain (labu /labu)
+    zdj: ["ɗingo", "ɗiŋɡo"],  // fr.wiktionary ɗingo (shingazidja) "'''ɗingo''' {{cl|5/6}} (pluriel: malingo) # Dos."; IPA: row orthography: ɗ implosive, ng=ŋɡ (ntsingo /ⁿtsiŋɡo)
+    co: ["spinu", "ˈspinu"],  // French Wiktionary (Corsican entry spinu, via kaikki frwiktionary); German Wiktionary 'Rücken' translations "spinu (noun): 'Dos.' ; de.wiktionary Rücken: *{{co}}: {{Ü|co|dossu}}, {{Ü|co|spinu}}" https://fr.wiktionary.org/wiki/spinu; IPA: fr.wiktionary gives \ˈ(s)pi.nu\; regular Corsican orthography
+    gag: ["arka", "arˈka"],  // French Wiktionary, Gagauz entry arka (kaikki frwiktionary Gagaouze); fr.wiktionary 'dos' translations "arka (nom) : Dos. ; {{trad|gag|arka}}" https://fr.wiktionary.org/wiki/arka; IPA: regular Gagauz Latin orthography with row's final-stress style (boyun /boˈjun/)
+    cnh: ["zang", "zaŋ"],  // STEDT lexicon: Lai (Hakha) zɑŋ⁵ 'back (body)' (Löffler GHL-PPB R.19); Lai (Falam) zǎaŋ (VanBik KVB-PKC 1186) "back | Lai (Hakha) | zɑŋ⁵ | back (body) | GHL-PPB R.19" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; regular Hakha orthography ng=/ŋ/ (tlang /tlaŋ/)
+    an: ["espalda", "esˈpalda"],  // Aragonario, Gobierno de Aragón dictionary, entry espalda "espalda s. f.: espalda (Variedades: Bajorribagorzano esquena; Somontanos espalda, espaldar, lomera)" https://aragonario.aragon.es/search/?q=espalda&l=es-ar; IPA: Regular Aragonese spelling, d after l stays a stop; penultimate stress
+    fo: ["ryggur", "ˈɹɪkːʊɹ"],  // English Wiktionary, Faroese entry ryggur (lead from fr.wiktionary 'dos' translations: bak, ryggur) "ryggur — Pronunciation IPA /ˈɹɪkːʊɹ/ — (anatomy) back; (geography) ridge" https://en.wiktionary.org/wiki/ryggur; IPA: Dictionary IPA stated in the entry; same style as row eldur /ˈɛltʊɹ/
+    p_tun: ["*arka-n", "arkan"],  // StarLing Tungus-Manchu etymology database (tunget; Starostin–Dybo–Mudrak EDAL), citing ТМС 1, 51 "Proto-Tungus-Manchu: *arka-n Meaning: back Russian meaning: спина Evenki: arkan Even: arqъ̣n Negidal: ajkan Orok: atta(n) Oroch: akka(n) Udighe: aka(n) Solon: arkã Comments: ТМС 1, 51." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=back&method_meaning=substring; IPA: Reconstruction letters as IPA; suffix hyphen dropped as in the row's *xuku-n / xukun
+    p_sit: ["*k(r)aw", "k(r)aw"],  // STEDT etymon #211 (Matisoff) "211 | PTB *k(r)aw ⪤ k(y)aw | BACK | 84 records | see 2828, 3324" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=back&f=; IPA: The row's STEDT notation, first alternant only, as the row did for *m-kul (⪤ *kun)
+    txb: ["𑀲𑀭𑁆𑀓𑁆", "sark"],  // English Wiktionary Tocharian B sark (Adams, Dictionary of Tocharian B), via kaikki.org "sark noun: back (of the body)" https://en.wiktionary.org/wiki/sark#Tocharian_B; IPA: Brahmi with virama on final consonants as the row writes 𑀏𑀭𑁆𑀓𑁂𑀦𑁆𑀢𑁆 erkent and 𑀢𑀭𑁆𑀓𑀭𑁆 tarkər; translit read as IPA
+    pmng: ["*aru", "aru"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *aru Meaning: back, behind, North Russian meaning: спина, задняя сторона, север Written Mongolian: aru (L 54) Middle Mongolian: aru (HY 11, SH 9)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=back&method_meaning=substring; IPA: Reconstruction notation as printed
+    p_viet: ["*-ləŋ", "-ləŋ"],  // StarLing Viet-Muong etymology database (vimet), note citing Ferlus 1997 "Proto-Viet-Muong: Meaning: back ... Vietnamese: lưng Vietnamese meaning: back Nguon dialect (1): lɨŋ.1 Phong: lɨŋ.1 Notes: F-97: *-lǝŋ" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=back&method_meaning=substring; IPA: Ferlus's starred form as printed, with presyllable hyphen kept as the row does (*-laːs / -laːs)
+    p_kor: ["*tɨŋ", "tɨŋ"],  // StarLing / EDAL Korean etymology database (koret), citing Liu 255, KED 546 "Proto-Korean: *tɨ̀ŋ Meaning: back Russian meaning: спина Modern Korean: tɨŋ Middle Korean: tɨ̀ŋ" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=back&method_meaning=substring; IPA: Tone mark dropped, the row's usual way of writing koret forms (*kúi → *kui)
   }
 };

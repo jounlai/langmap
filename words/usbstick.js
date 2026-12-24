@@ -175,6 +175,16 @@ WORDS.usbstick = {
     lb: "stick",
     lv: "flash",
     gd: "stick",
+    es_hn: "memory",
+    es_ni: "memory",
+    es_sv: "memory",
+    es_bo: "memory",
+    es_py: "memory",
+    fr_sn: "key",
+    fr_ht: "key",
+    fr_be: "key",
+    nl_be: "stick",
+    eo: "other",
   },
   family2: {
     en_my: "pen",
@@ -292,5 +302,15 @@ WORDS.usbstick = {
     lb: ["USB-Stick", "uːæsˈbeːstik"],  // Lëtzebuerger Online Dictionnaire (LOD), entry USBSTICK1 "lemma: USB-Stick, SUBST+M, ipa: uːæsbˈeːstik, pl. USB-Sticken" https://lod.lu/artikel/USBSTICK1; IPA: LOD IPA. LOD puts the stress mark before the vowel; here it is moved to the start of the syllable (ˈbeː), the row's style
     lv: ["zibatmiņa", "ˈzibatmiɲa"],  // Tēzaurs.lv zibatmiņa (with korpuss.lv examples) "zibatmiņa — joma: informātika … 'Nevajag datus sev pārsūtīt uz e-pastu vai nēsāt līdzi zibatmiņas.'" https://tezaurs.lv/zibatmiņa; IPA: Regular Latvian spelling with initial stress; ņ=ɲ as the row writes tauriņš /ˈtauriɲʃ/
     gd: ["bioran-cuimhne", "piɾan kʰɯ̃ĩɲə"],  // Am Faclair Beag (faclair.com): bioran-cuimhne; bioran; cuimhne "bioran-cuimhne fir. gin. -ain-chuimhne, iol. -an-cuimhne memory stick; bioran /biran/ … staff, pointed stick; cuimhne /kɯ̃ĩNʲə/ … memory" https://www.faclair.com/?txtSearch=memory+stick; IPA: AFB's own phonemic forms for both parts (bioran /biran/, cuimhne /kɯ̃ĩNʲə/), converted to the row's IPA: AFB b → p as in beag /pek/, initial c → kʰ as in craiceann /ˈkʰɾaʰkən̪ˠ/, Nʲ → ɲ. This is the least certain cell.
+    es_hn: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish 'memoria USB' (no regional label), as used for es_mx "memoria USB: flash drive, pen drive"; IPA: Regular Latin American orthography + letter names u, ese, be; copied from es_mx cell
+    es_ni: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish 'memoria USB' (no regional label), as used for es_mx "memoria USB: flash drive, pen drive"; IPA: Regular Latin American orthography + letter names; copied from es_mx cell
+    es_sv: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish 'memoria USB' (no regional label), as used for es_mx "memoria USB: flash drive, pen drive"; IPA: Regular Latin American orthography + letter names; copied from es_mx cell
+    es_bo: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish 'memoria USB' (no regional label), as used for es_mx "memoria USB: flash drive, pen drive"; IPA: Regular Latin American orthography + letter names; copied from es_mx cell
+    es_py: ["memoria USB", "meˈmoɾja u ˌese ˈβe"],  // en.Wiktionary Spanish 'memoria USB' (no regional label), as used for es_mx "memoria USB: flash drive, pen drive"; IPA: Regular Latin American orthography + letter names; copied from es_mx cell
+    fr_sn: ["clé USB", "kle y ɛs be"],  // fr.wiktionary 'clé USB' (standard French, no regional label) "'''clé USB''' {{pron|kle y.ɛs.be|fr}} {{f}} # Dispositif portable de stockage de données informatiques ayant la taille d'une clé, qui se branche sur un port" https://fr.wiktionary.org/wiki/cl%C3%A9_USB; IPA: fr.wiktionary {{pron}}; same as fr cell
+    fr_ht: ["clé USB", "kle y ɛs be"],  // fr.wiktionary 'clé USB' (standard French, no regional label) "'''clé USB''' {{pron|kle y.ɛs.be|fr}} {{f}} # Dispositif portable de stockage de données informatiques ayant la taille d'une clé" https://fr.wiktionary.org/wiki/cl%C3%A9_USB; IPA: fr.wiktionary {{pron}}; same as fr cell
+    fr_be: ["clé USB", "kle y ɛs be"],  // fr.wiktionary 'clé USB' (standard French, no regional label) "'''clé USB''' {{pron|kle y.ɛs.be|fr}} {{f}} # Dispositif portable de stockage de données informatiques ayant la taille d'une clé" https://fr.wiktionary.org/wiki/cl%C3%A9_USB; IPA: fr.wiktionary {{pron}}; same as fr cell
+    nl_be: ["USB-stick", "y ɛsˈbeːˌstɪk"],  // nl.wiktionary 'USB-stick' "/yʔɛsˈbeʔstɪk/; # klein langwerpig voorwerp dat in een USB-poort wordt gestoken om er gegevens uit te raadplegen of in op te slaan" https://nl.wiktionary.org/wiki/USB-stick; IPA: nl.wiktionary IPA, written like the nl row's cell
+    eo: ["memorbastoneto", "memorbastoˈneto"],  // German Wiktionary 'USB-Stick', translation table; ReVo 'memoro' has the related usage 'uzi USB-memorilon' "*{{eo}}: {{Ü|eo|memorbastoneto}} (for: Massenspeicher mit Flash-Speicherchip, über die USB-Schnittstelle verbunden)" https://de.wiktionary.org/wiki/USB-Stick; IPA: Esperanto spelling is fully phonemic, with fixed stress on the second-to-last syllable (row: akvo /ˈakvo, patrino /paˈtrino)
   },
 };

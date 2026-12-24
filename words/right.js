@@ -986,6 +986,8 @@ WORDS.right = {
     ar_sy: "yamin",
     dzg: "plain",
     osa: "plain",
+    hai: "plain",
+    otk: "ong",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1922,5 +1924,7 @@ WORDS.right = {
     ar_sy: ["يمين", "jaˈmiːn"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (directions); Cowell, Reference Grammar of Syrian Arabic "Lennane: Awwal dakhle ʕa-l-yamiin 'first turn on the right'; khalliik ʕa-l-yamin 'keep to the right'. Cowell: ʕa la yamīnak" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Cowell's yamīn; stress on the long vowel, as in the ar_lb cell.
     dzg: ["biri", "bɪ̀rɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "biri 2 bɪ̀rɪ́ adj. droit right (opposite of left) Kee suma biri-u tugortire. Sa main droite est coupée." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=droite; IPA: Dictionary transcription
     osa: ["íštǫka", "íʃtõka"],  // Osage dictionary (Webonary, osage) "𐒻𐓇𐓈𐓂͘𐒼𐒰 [adverb] right; right hand, side, or arm; on the right; pronunciations íštǫka / ištǫ́ka" https://www.webonary.org/osage/; IPA: pronunciation field transliterated, first listed variant
+    hai: ["sg̱ulgúusd", "sɢulɡúːsd"],  // Lachler, Dictionary of Alaskan Haida (2010) "sg̱ulgúusd pp phrase. on the right side of ·Sg̱úlguusd tluwáay tl' k'udlán-gan. They painted the right side of the boat. (English index 'right': on the right side of: sg̱ulgúusd)" https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: g̱=ɢ, úu=úː
+    otk: ["𐰆𐰭", "oŋ"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. 1 oŋ (archive.org full text) "1 oŋ like 1 sa:ğ q.v. and, in English, 'right', the opposite both of 'left' and of 'wrong'. Both meanings seem equally old." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling o/u + ŋ; IPA from the transliteration as in the row (ot /ot/)
   },
 };

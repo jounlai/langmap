@@ -821,6 +821,10 @@ WORDS.elephant = {
     osa: "plain",
     arp: "plain",
     otk: "xiang",
+    nap: "plain",
+    sma: "plain",
+    mns: "slon",
+    gld: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1589,5 +1593,9 @@ WORDS.elephant = {
     osa: ["níita", "níːta"],  // Osage dictionary (Webonary, slug 'osage') "𐓁𐒻𐓈𐒰 𐓁𐒻̋𐓈𐒰 1 elephant La Flesche notes ... 'The bones of great animals were frequently found in banks by the people of this tribe ... which they indiscriminately called by this name.'" https://cloud-api.webonary.org/v1/search/entry/osage?text=elephant; IPA: script NA I(double acute) TA A = níita; same spelling as the separate entry 'flood' (homonym)
     arp: ["benéesetéét", "benéesetéːt"],  // Arapaho Lexical Dictionary (CU Boulder); CU Arapaho Project word list 'Elephant: ... beneeseteet (refers to "large ears")' "beneeseteet (na/vai.incorp) "elephant" underlying form: benéesetéét ... (1) "elephant"; scientific: Loxodonta africana (African); Elephas maximus (Asian)" https://verbs.colorado.edu/arapaho/public/view_search; IPA: row orthography; equal-accent doubled vowel = length
     otk: ["𐰖𐰭𐰀", "jaŋa"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 yaŋa: "1 yaŋa: 'elephant'; pec. to Uyğ.: an obvious l.-w. of unknown origin, also spelt yağa:n, yaga:n ... Uyğ. viii ff. Man. yaŋam 'my elephant' M II 8, 13 ... Bud. Sanskrit nāgavat 'like an elephant' yaŋa teg TT VIII B.8" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription yaŋa; runes y¹ ŋ a written like the row's back-vowel words (𐰴𐰺𐰀 qara); y = j as row 𐰘𐰼 /jer/
+    nap: ["alifante", "aliˈfantə"],  // Russian Wiktionary, слон, translations (Neapolitan) "|nap=[[alifante]]" https://ru.wiktionary.org/wiki/слон; IPA: Neapolitan orthography rule used by row (unstressed final vowel = ə, as fuoco /ˈfwokə/); penultimate stress, cf. Italian/Corsican alifante /a.liˈfan.te/ on en.wiktionary
+    sma: ["eellefaante", "ˈeːlːɛfɑːntɛ"],  // giellalt/dict-sma-mul aejvie.xml "eellefaante — elefant" https://github.com/giellalt/dict-sma-mul; IPA: row orthography rule (ee→eː as in tjeehpes, aa→ɑː as in maana, ll→lː)
+    mns: ["слон", "slon"],  // giellalt/dict-mns-mul N_mnshun.xml "<l>слон</l> … слон, elefánt" https://github.com/giellalt/dict-mns-mul; IPA: row Cyrillic rule
+    gld: ["сопан", "sopan"],  // Russian Wiktionary, слон, translation table (Nanai) "|gld=[[сопан]]; слон" https://ru.wiktionary.org/wiki/слон; IPA: Regular Nanai Cyrillic, as in the row (cf. тава tava)
   },
 };

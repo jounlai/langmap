@@ -468,6 +468,12 @@ WORDS.electricity = {
     pyu: "lightning",
     fkv: "amber",
     arp: "plain",
+    ilo: "flow",
+    ibb: "amber",
+    iba: "plain",
+    rar: "lightning",
+    rsk: "plain",
+    szy: "plain",
   },
   family2: {
     fr_ci: "flow",
@@ -908,6 +914,12 @@ WORDS.electricity = {
         pyu: "loan",
         fkv: "loan",
         arp: "plain",
+        ilo: "loan",
+        ibb: "loan",
+        iba: "plain",
+        rar: "shift",
+        rsk: "loan",
+        szy: "loan",
       },
       family2: {
         de: "shift",
@@ -1342,6 +1354,12 @@ WORDS.electricity = {
         pyu: "den",
         fkv: "elektr",
         arp: "plain",
+        ilo: "korent",
+        ibb: "elektr",
+        iba: "plain",
+        rar: "den",
+        rsk: "elektr",
+        szy: "den",
       },
       family2: {
         am: "korent",
@@ -1780,5 +1798,11 @@ WORDS.electricity = {
     pyu: ["dinki", "dinki"],  // 原住民族語言線上詞典 (ILRDF), 卑南語 (南王卑南語) "dinki | root dinki | （外來語自日語）電; midinki | 有電" https://e-dictionary.ilrdf.org.tw/; IPA: Regular orthography; all letters have their IPA values
     fkv: ["elektriski / sähkö", "ˈelektriski / ˈsæhkø"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv, N_nobfkv.xml) "elektrisitet — elektriski, elektrisiteetti, sähkö; strøm (elektrisitet) — virta, elektrisiteetti, sähkö" https://github.com/giellalt/dict-nob-fkv; IPA: Row orthography: ä=æ, ö=ø, h=h, initial stress
     arp: ["ceheekuut", "tʃeheːkuːt"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ELECTRICITY "ELECTRICITY ceheekuut" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, double vowels long
+    ilo: ["koriente", "koˈɾjente"],  // en.wiktionary koriente (Ilocano), via the kaikki.org Ilocano extract "koriente — current; electric current; (broadly) electricity. Borrowed from Spanish corriente. IPA /koˈɾjente/" https://en.wiktionary.org/wiki/koriente; IPA: Wiktionary phonemic IPA /koˈɾjente/, stress-marked as the row is
+    ibb: ["adektrik", "adektrik"],  // Kaufman 1972, page image checked (p. 26) "àdéktrìk n [Eng 'electric'] electricity ; ikáŋ àdéktrìk electric light lit fire, light of electricity" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's spelling with tones dropped.
+    iba: ["karan", "karan"],  // Malay Wiktionary, Iban noun 'karan' (via kaikki.org mswiktionary dump) "karan (kata nama) — elektrik. Contoh: 'Munan bejimat ngena karan ba rumah laban iya deka nyimpan duit lebih.'" https://kaikki.org/mswiktionary/Bahasa%20Iban/index.html; IPA: Iban spelling, read one letter to one sound as in the row
+    rar: ["uira", "uiɾa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) entry uira (Buse & Taringa); also Rarotongan (Savage) uira ""uira Pronunciation Rarotonga(n) 1. Wheel. ... 2. Lightning. ... 3. Electric, electricity. 'E a'i uira tei roto i tōna are. He has electricity in his house; Tē akatūtū poupou a'i uira nei mātou. We are putting up electri" https://rarotonga.cookislandsdictionary.com/search?keywords=electricity; IPA: Regular orthography as the row reads it: r = ɾ (reʻu /ɾeʔu/, rorouira /ɾoɾouiɾa/)
+    rsk: ["електрицитет", "ɛlɛktriˈtsitɛt"],  // English Wiktionary (via Kaikki), Pannonian Rusyn entry електрицитет "електрицитет noun [ɛlɛktriˈt͡sitɛt] :: electricity"; IPA: Wiktionary pronunciation; tie bar dropped to match the row (мац /mats)
+    szy: ["dingki", "diŋki"],  // English Wiktionary (via Kaikki), Sakizaya entry dingki "dingki noun /diŋ.ˈki/ :: electricity"; IPA: Wiktionary IPA; syllable dot and stress dropped because the row marks neither (nanum /nanum)
   }
 };

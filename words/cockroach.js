@@ -539,6 +539,15 @@ WORDS.cockroach = {
     niu: "plain",
     paus: "sipes",
     es_sgl: "cucaracha",
+    ar_lb: "sarsur",
+    ibb: "plain",
+    cv: "tarakan",
+    hyw: "plain",
+    krc: "tarakan",
+    pap: "kakkerlak",
+    gag: "plain",
+    pqm: "cucaracha",
+    ptai: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1035,5 +1044,14 @@ WORDS.cockroach = {
     niu: ["mogamoga", "moŋamoŋa"],  // POLLEX-Online, Niue entries from Sperlich (Sph), Tohi vagahau Niue 1997 (PN.MOGAMOGA) "PN.MOGAMOGA | Mogamoga | Cockroach | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: row convention g = ŋ (mago /maŋo/, guti /ŋuti/)
     paus: ["*Sipes", "Sipes"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online, cognate set 28253) "PAN *Sipes 'cockroach' (PMP *ipes 'cockroach')" https://acd.clld.org/cognatesets/28253; IPA: PAN reconstruction notation written as-is, like the row's *Sapuy /Sapuy
     es_sgl: ["cucaracha", "kukaˈɾatʃa"],  // Sebastián de Covarrubias, Tesoro de la lengua castellana o española (1611), s.v. CUCARACHA (archive.org scan tesorodelalengua00covauoft) "CVCARACHA. Son las cucarachas ciertos insectos, menores que escarauajos, largos, y con muchos pies, críanse debaxo de las tinajas del agua" https://archive.org/details/tesorodelalengua00covauoft; IPA: Regular Spanish orthography as the row uses it (ch = tʃ, single r = ɾ, stress on penult)
+    ar_lb: ["صرصور", "sˤaɾˈsˤuːɾ"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English–Arabic vocabulary. The introduction says the grammar and vocabulary follow Beirut usage. "cockroach, n. sarsur p. srasir." https://archive.org/details/cu31924026888903; IPA: Crow's transliteration sarsur. The emphatic ص is taken from the Arabic spelling (same word as the row's neighbour ar_sy صرصور sˤarˈsˤuːr). The row writes r as ɾ (naːɾ) and marks stress.
+    ibb: ["mfem", "m̩fem"],  // Kaufman 1972, page image checked (p. 301) "ḿfêm n cockroach ; ékpó ḿfèm, ákpó ḿfèm ringworm (ékpó ghost)" https://archive.org/details/ERIC_ED067960; IPA: Tones dropped. Syllabic nasal before a consonant as in the row's mkpekpem /m̩kpekpem/.
+    cv: ["таракан", "taraˈkan"],  // French Wiktionary (Kaikki frwiktionary Tchouvache dump), entry таракан; Russian Wiktionary таракан translation table "таракан (cv) noun: "Blatte." (category Insectes en tchouvache); ru.wikt: |cv=[[таракан#Чувашский|таракан]]" https://kaikki.org/frwiktionary/Tchouvache/index.html; IPA: Recent Russian loan, read letter by letter with final stress, as in the row's кушак /kuʃak/ and ҫӑмарта /ɕəmarta/ (no lenition marked)
+    hyw: ["ուտիճ", "uˈdidʒ"],  // English Wiktionary ուտիճ (with a Western Armenian audio recording); Russian Wiktionary таракан translation table "en.wikt: "a generic name of various pest insects, e.g. moth, cockroach" (audio a=Western Armenian); ru.wikt таракан: |hy=[[ուտիճ]] (utič)" https://en.wiktionary.org/wiki/ուտիճ; IPA: Western Armenian reading the row already uses: տ→d (ատամ /ɑˈdɑm/), ճ→dʒ (լիճ /lidʒ/), final stress
+    krc: ["таракан", "taraˈkan"],  // Russian Wiktionary 'таракан' translation table (Карачаево-балкарский: таракан; къамажакъ) "|krc=[[таракан#Карачаево-балкарский|таракан]]; [[къамажакъ]]" https://ru.wiktionary.org/wiki/таракан; IPA: Regular Karachay-Balkar Cyrillic, final stress as row (ана aˈna)
+    pap: ["kakalaka", "kakalaka"],  // Russian Wiktionary 'таракан' translation table (Папьяменто) "|pap=[[kakalaka]]" https://ru.wiktionary.org/wiki/таракан; IPA: Regular Papiamento phonemic spelling, row writes no stress (awa /awa)
+    gag: ["kara böcek", "kaˈra bøˈdʒek"],  // French Wiktionary (kaikki frwiktionary Gagaouze) "kara böcek noun :: Blatte."; IPA: regular Gagauz Latin orthography (c=dʒ, ö=ø), row's final stress (ateş aˈteʃ, ana aˈna)
+    pqm: ["kahkolucis", "kahkolutʃis"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "kahkolucis cockroach … (from English, cockroach)" https://pmportal.org/dictionary/search?query=cockroach; IPA: row orthography rule c = tʃ (ocis /otʃis/, cahkolet /tʃahkolet/)
+    ptai: ["*saːp", "saːp"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Appendix B (Glossary of reconstructed PT etyma), no. 140 "Gloss ... 138 butterfly 139 centipede 140 cockroach / PT ... *q.sipD *sa:pD / Siamese ... kʰepDS1 sa:pDL1" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped and : written ː as in the row's Pittayaporn cells
   },
 };

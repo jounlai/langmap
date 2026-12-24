@@ -623,6 +623,8 @@ WORDS.china = {
     ak: "cina",
     cab: "cina",
     dzg: "cina",
+    st: "cina",
+    xh: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1192,5 +1194,7 @@ WORDS.china = {
     ak: ["Kyaina", "tɕaina"],  // English Wiktionary, China translations (country in East Asia) ""Akan: Kyaina"" https://en.wiktionary.org/wiki/China; IPA: Row rule ky = tɕ (kyiisi tɕiːsi, kyokolate tɕokolate)
     cab: ["China", "tʃina"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "China (Chi-na), n. — China, n. — China, n." https://archive.org/details/garudia; IPA: ch = tʃ as in the row (chuguladi /tʃuɡuladi)
     dzg: ["Šin", "ʃin"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "Šin ʃin n.pr. Chine China" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=Chine; IPA: Dictionary transcription
+    st: ["Tjhaena", "tʃʰaena"],  // Freelang English-Sesotho online dictionary; de.wiktionary China, translation table "Freelang: China Tjhaena | de.wiktionary China: {{Ü|st|Tjhaena}}" https://www.freelang.net/online/sesotho.php; IPA: Row rule tjh = tʃʰ (tjhelete tʃʰelete, ntjha ntʃʰa)
+    xh: ["iShayina", "iʃajina"],  // Xhosa Wikipedia article IShayina "{{DISPLAYTITLE:iShayina}} ... '''IShayina''' 中华人民共和国 Zhōnghuá Rénmín Gònghéguó" https://xh.wikipedia.org/wiki/IShayina; IPA: Regular Xhosa orthography sh = ʃ, y = j, as the row (iJapan idʒapan); the zu row's same word iShayina iʃaˈjina
   },
 };

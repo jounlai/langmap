@@ -778,6 +778,19 @@ WORDS.who = {
     srb: "plain",
     har: "mann",
     dbl: "plain",
+    mg: "plain",
+    arq: "plain",
+    dyu: "plain",
+    ibb: "plain",
+    mtq: "plain",
+    nn: "kwis",
+    ie: "kwis",
+    p_sit: "su",
+    p_tun: "plain",
+    pban: "plain",
+    p_jpn: "ta",
+    gez: "mann",
+    p_viet: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1522,5 +1535,18 @@ WORDS.who = {
     srb: ["bote", "bote"],  // Rosetta Project Sora Swadesh List "who: b\o:te" https://archive.org/download/rosettaproject_srb_swadesh-1/srb.txt; IPA: source transcription, length dropped (row bʔo:b → bʼob; \ ignored as in row → minyam)
     har: ["män", "mən"],  // Rosetta Project Harari Swadesh List "who: mɛn" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: list transcription, ɛ = ä /ə
     dbl: ["wanya", "ˈwaɲa"],  // Rosetta Project Dyirbal Swadesh List (archive.org rosettaproject_dbl_swadesh-1) "who: waɲa" https://archive.org/download/rosettaproject_dbl_swadesh-1/dbl.txt; IPA: source IPA; row practical spelling ny = ɲ, initial stress
+    mg: ["iza", "ˈiza"],  // Tenymalagasy (Rakibolana malagasy) iza; French Wiktionary qui translation table (mg: iza) "tenymalagasy: iza — mpisolo anarana — English 'who?', French 'qui?'; 'Zanak' iza itỳ zaza itỳ?'" https://tenymalagasy.org/bins/teny2/iza; IPA: Regular Malagasy orthography, penultimate stress as in row (reny /ˈreni/)
+    arq: ["شكون", "ʃkuːn"],  // French Wiktionary شكون, section arabe algérien (arq) "'شكون (škūn) {{pron|ʃkuːn|arq}} # Qui.' Étymologie: de أَيُّ شَيْء كَوْن" https://fr.wiktionary.org/wiki/%D8%B4%D9%83%D9%88%D9%86; IPA: Dictionary IPA stated on the page (\ʃkuːn\)
+    dyu: ["jɔn", "dʒɔn"],  // Delafosse 1901, interrogative pronouns "gyô-ne ? ou gyo-ni? qui? ... gyô-ne na na ya? qui est venu ici?" https://archive.org/details/essaidemanuelpra00delauoft; IPA: Delafosse's gy = modern j /dʒ/ (his gyi 'eau' = row ji /dʒi/), ô = ɔ, nasalised (it turns -ta into -nda in gyô-nda 'whose'). Modern spelling jɔn, as the bm row writes it.
+    ibb: ["anie", "anie"],  // Kaufman 1972, English–Ibibio index, page image checked "who n, aj ànìé ; whose aj ànìé" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's spelling with tones dropped (row style).
+    mtq: ["ay", "aj"],  // Vietnamese Wiktionary, Mường pronoun 'ay' (via kaikki.org viwiktionary dump) "ay (đại từ) — ai. Also 'ay ay' — Ai ai; 'ay đỉ' — ai đấy, ai đó." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones (Vietnamese-type ay = /aj/)
+    nn: ["kven", "kʋeːn"],  // English Wiktionary, 'kven' (Norwegian Nynorsk section) "Pronoun: # who — Kven er du? 'Who are you?'" https://en.wiktionary.org/wiki/kven; IPA: Regular Nynorsk orthography: kv = /kʋ/, e before a single final consonant is long /eː/ (same as the row's mor /muːr). The Bokmål homograph on the same page has /kʋeːn/.
+    ie: ["qui", "kwi"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "WHO#pron.#qui#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue qu = /kw/ as in row aqua /ˈakwa/
+    p_sit: ["*su ~ s-lu", "su ~ s-lu"],  // STEDT (Matisoff), etymon #5632, PTB "5632 | 241 records | su ⪤ s-lu | WHO / INDEF PRONOUN / REMOTE 3RD PERS. / PERSON | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/5632; IPA: STEDT reconstruction notation read as IPA; allofam sign ⪤ written ~ as in the row (*m-bruŋ ~ m-bruk)
+    p_tun: ["*ŋǖ", "ŋyː"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 1, 660-661; same etymon in English Wiktionary Reconstruction:Proto-Tungusic/ŋüi (TMC 1:660-661) "Proto-Tungus-Manchu: *ŋǖ Meaning: who Russian meaning: кто Evenki: ŋī, nī Even: ńī, ŋī ... Literary Manchu: we Ulcha: ŋui, ui ... Comments: ТМС 1, 660-661." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=who; IPA: Reconstruction notation; ü = y and macron = length, as in the row (*gerbǖ / ɡerbyː, *xǖkte / xyːkte)
+    pban: ["*n(d)ai", "n(d)ai"],  // Schadeberg 2003 (based on BLR2) via English Wiktionary Appendix:Proto-Bantu Swadesh list "'[[who]] || *n(d)ai (tone?) || Inv. || ––C–––G–J–––––––'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation read as IPA; invariable word, so no stem hyphen; source gives no tone
+    p_jpn: ["*ta", "ta"],  // StarLing Japanese etymology database (EDAL) "Proto-Japanese: *tá Meaning: who" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=who&method_meaning=substring; IPA: Reconstruction letters as IPA, accent dropped as in the row (*nəm-, *kupa-)
+    gez: ["መኑ", "mannu"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. mannu (archive.org djvu text) "mannu (acc. manna, rarely manna-ha) ‘who?’ (also for the fem. sg., and pl. masc. fem); ... note mannu samaka ‘what is your name?’ ... SEMITIC: Ar. man ‘who?’, Aram. man" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Regular transliteration mannu, with gemination written as a doubled letter like the row's እም /ʔəmm
+    p_viet: ["*ʔeː", "ʔeː"],  // en.Wiktionary, Vietnamese ai, etymology "From {{inh|vi|mkh-vie-pro|*ʔeː||who}}. Cognate with {{cog|mtq|ay}}, {{cog|tou|-}} [Cuối Chăm] ''ʔeː¹''." https://en.wiktionary.org/wiki/ai; IPA: Reconstruction notation is already IPA, as the row's *meːʔ /meːʔ
   }
 };

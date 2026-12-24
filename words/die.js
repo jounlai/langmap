@@ -732,6 +732,26 @@ WORDS.die = {
     kaw: "acay",
     ohu: "kale",
     juc: "plain",
+    su: "plain",
+    sd: "plain",
+    sdh: "mer",
+    mas: "plain",
+    fon: "plain",
+    zdj: "plain",
+    yua: "plain",
+    cnh: "sij",
+    lep: "plain",
+    kjh: "plain",
+    iu: "plain",
+    an: "plain",
+    fax: "plain",
+    huv: "plain",
+    toj: "plain",
+    chf: "plain",
+    fkv: "kale",
+    mwl: "mer",
+    wbp: "plain",
+    tlh: "plain",
   },
   family2: {
     nl: "plain",
@@ -1439,5 +1459,25 @@ WORDS.die = {
     kaw: ["ꦩꦠꦶ", "mati"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry pati 1321:3 "pati, pāti 1321:3 death; mati, māti 1321:3.1 to die, dead; amati (amāti), pinati, kapatyan 1321:3.3 (pvs) to kill" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=pati; IPA: Old Javanese romanization is phonemic; the row's kill cell is the actor form amati /amati of the same root, written in Javanese script
     ohu: ["hal", "hɒl"],  // Szarvas & Simonyi, Magyar nyelvtörténeti szótár (NySz) I, s.v. HAL (archive.org magyarnyelvtrt01szaruoft) "... morior MA. [sterben]. Halalnec halalal hal[z] (HB.). Halalnak halalaval hallyon: morte moriatur (JordC. 401)" https://archive.org/details/magyarnyelvtrt01szaruoft; IPA: Cited as the bare 3sg present stem like the row's mond /mond; a = ɒ as in the row's anya /ɒɲɒ; attested in the Halotti beszéd (HB., c. 1192–95)
     juc: ["buce", "butʃə"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *bu(r)- (Jurchen per Kiyose 389) "Proto-Tungus-Manchu: *bu(r)- Meaning: to die ... Literary Manchu: buče- Jurchen: bu-če-xie (389)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=to%20die&method_meaning=substring; IPA: Stem buče- from the participle bu-če-xie; c = tʃ and e = ə as the row's hacu /xatʃu and dedu /dədu
+    su: ["paéh / maot", "paeh / maot"],  // Sundanese Wiktionary (su.wiktionary.org) entries paéh and maot; English Wiktionary paéh (Sundanese) "su.wikt paéh: 'sagala nu geus euweuh di alam dunya atawa geus teu hirup ... paéh : basa loma'; maot: 'hartina kaayaan paéh pikeun jelema ... maot : loma'; en.wikt paéh {{su-set|le=pupus|lo=maot,paéh}} 'to die'" https://su.wiktionary.org/wiki/pa%C3%A9h; IPA: Row orthography rule: é → e (hadé /hade/, saré /sare/), other letters phonemic
+    sd: ["مرڻ", "məɾəɳʊ"],  // English Wiktionary مرڻ (Sindhi) "'مَرَڻُ (maraṇu), Devanagari मरणु — Verb: 1. to die'" https://en.wiktionary.org/wiki/%D9%85%D8%B1%DA%BB; IPA: Source transliteration maraṇu; row's infinitive pattern (ڏنگڻ /ɗəŋɡəɳʊ/, کائڻ /kʰaːɪɳʊ/): short a → ə, r → ɾ, ṇu → ɳʊ
+    sdh: ["مردن", "mɪɾdɪn"],  // ku.wiktionary 'mirin' translation table "{{W-|sdh|mirdin|sc=Latn}} (also ckb مردن‎ / mirdin)" https://ku.wiktionary.org/wiki/mirin; IPA: infinitive as the row cites verbs (خواردنەوە /xwɑːɾdɪnˈæwæ); unwritten short i = ɪ as in that cell; Arabic spelling as the ckb مردن given on the same page
+    mas: ["ayɛ", "ajɛ"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry a-yɛ́ "a-yɛ́ PF: -tua. v. To die, extinguish (Imperfective). Ɛgɨ́ra ɔlashé ayɛ́. The calf is dying." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/31.htm; IPA: Dictionary orthography, tones dropped; y = /j/ as in the row (ayiog /ajioɡ/)
+    fon: ["ku", "ku"],  // French Wiktionary (via kaikki.org frwiktionary Fon dump), entry ku (verbe) "ku — verb — Mourir. « Ɖee tɔ tɔn ku ɔ, Kofi yi Agbomɛ : Comme son père est mort, Kofi est parti à Abomey. »" https://kaikki.org/frwiktionary/Fon/; IPA: Regular Fon spelling, tones unmarked as in the row (zo /zo/)
+    zdj: ["hufa", "hufa"],  // fr.wiktionary mourir, translation table "zdj: -fa|dif=hufa"; IPA: regular orthography; infinitive hu- form as row eat=hula /hula
+    yua: ["kíimil", "kiːmil"],  // es.wiktionary Maya yucateco kíimil "kíimil (verb) /kíː.mil/ :: Morir."; IPA: es.wiktionary IPA, tone dropped per row style
+    cnh: ["thi", "tʰi"],  // STEDT (VanBik 2009 PKC; Luce 1985), Lai (Hakha) "thîi-I, thiʔ-II | dead, die | Lai (Hakha) | VanBik 09 PKC; tʻi⁵ | die | Luce 85"; IPA: STEDT phonetic forms; row's bare verb stem (eat ei) and th=tʰ (thla tʰla)
+    lep: ["ᰕᰦᰭ", "mak"],  // fr.wiktionary ᰕᰦᰭ (lepcha) mák {{pron|mɑʔk̚}}, citing Plaisier 2007 "ᰕᰦᰭ mák {{pron|mɑʔk̚|lep}} — Mourir." https://fr.wiktionary.org/wiki/ᰕᰦᰭ; IPA: Pronunciation stated in the entry [verifier: fr.wiktionary ᰕᰦᰭ mák 'Mourir' (Plaisier 2007) is confirmed. But the row writes final stops plainly: the same source has ᰆᰫᰭ {{pron|cuk}}, and the row has ᰠᰩᰳ /]
+    kjh: ["ӧлерге", "ølerˈɡe"],  // fr.wiktionary ӧлерге (khakas); also in fr.wiktionary 'mourir' translation table "ӧлерге — Mourir." https://fr.wiktionary.org/wiki/ӧлерге; IPA: Regular Khakas orthography (ӧ=ø), with the same -ерге infinitive and final stress the row uses (килерге /kilerˈɡe/, чирге /tʃirˈɡe/)
+    iu: ["ᑐᖁ-", "tuqu"],  // fr.wiktionary ᑐᖁ- (inuktitut) and 'mourir' translation table "{{trad-|iu|ᑐᖁ-|R=[[tuqu-]]}}; ᑐᖁ- — Écriture en syllabaire inuktitut de tuqu-." https://fr.wiktionary.org/wiki/ᑐᖁ-; IPA: Romanisation tuqu- given; the row writes verb stems with a hyphen (ᓂᕆ- /niʁi)
+    an: ["fenezer", "feneˈθeɾ"],  // Aragonario (Gobierno de Aragón general dictionary), castellano→aragonés 'morir' "morir — verbo intransitivo (v. intr.) fenezer" https://aragonario.aragon.es/search/?q=morir&l=es-ar; IPA: Regular Aragonese orthography (z=θ, final r=ɾ), with infinitive stress as in the row's minchar /minˈtʃaɾ/, beber /beˈβeɾ/
+    fax: ["morrel", "moˈrel"],  // DICCIONARIU A FALA (2021) "morrel v. [LMV] morir." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography (rr=r as in the row's ferru /ˈferu/), infinitive stress as in bebel /beˈbel/
+    huv: ["andeow", "andeow"],  // Stairs & Hollenbach, Diccionario huave de San Mateo del Mar (SIL 1981; archive.org huavesanmateodiccionario) "andeow vi A muere, expira, fallece, perece ...; index: morir: muere vi andeow" https://archive.org/details/huavesanmateodiccionario; IPA: Third-person headword like the row's atsaj (eat), anganeow /aŋaneow/; regular orthography
+    toj: ["chami", "tʃami"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "morir, chami, ch’ay sna’jel ... Estoy muriendo, wanon chamel" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Citation form as in the row; ch = tʃ
+    chf: ["chamo", "tʃamo"],  // Diccionario Chontal de Tabasco (SIL) "chamo 1. vi morir, fallecer" https://archive.org/details/chontaltabascodiccionario; IPA: ch = tʃ; regular orthography (vi form like the row's wäye 'sleep')
+    fkv: ["kuola", "ˈkuolɑ"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (V_nobfkv.xml) "dø -> kuola" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/V_nobfkv.xml; IPA: Regular Kven spelling; a=ɑ as in the row's anttaat /ˈɑntːɑːt/
+    mwl: ["morrer", "muˈreɾ"],  // Portuguese Wiktionary (via kaikki.org ptwiktionary Mirandês), morrer "morrer (Mirandês) — Verbo: morrer" https://pt.wiktionary.org/wiki/morrer; IPA: Read on the pattern of the row's comer /kuˈmeɾ/: unstressed o=u, final -er=ˈeɾ, rr=r
+    wbp: ["palimi", "palimi"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "palimi vs1i. ... 3 • ... die. As of living things." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Regular Warlpiri spelling; the row writes IPA the same as the surface for plain letters (pinyi /piɲi/)
+    tlh: ["Hegh", "xɛɣ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-05-H.xml), source TKD "Hegh | v:t,klcp1 | die | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Regular Klingon orthography as the row already uses it: H=/x/ (Hom /xom/), e=/ɛ/ (bo'Degh /boʔɖɛɣ/), gh=/ɣ/
   }
 };

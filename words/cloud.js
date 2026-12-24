@@ -780,6 +780,27 @@ WORDS.cloud = {
     pmay: "plain",
     ohu: "pilwe",
     okz: "plain",
+    es_cr: "nubes",
+    es_hn: "nubes",
+    es_ni: "nubes",
+    es_sv: "nubes",
+    es_bo: "nubes",
+    es_py: "nubes",
+    fr_sn: "nubes",
+    nl_be: "wulkna",
+    pt_mz: "nubes",
+    ab: "plain",
+    cnh: "plain",
+    njo: "plain",
+    lad: "nubes",
+    fax: "nubes",
+    wym: "plain",
+    car: "plain",
+    cay: "plain",
+    p_sit: "plain",
+    pmng: "plain",
+    p_kor: "kurum",
+    psem: "plain",
   },
   family2: {
     te: "plain",
@@ -1543,5 +1564,26 @@ WORDS.cloud = {
     pmay: ["*tyoq", "tʲoq"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 476–477 "pM *tyoq: WASw tokow 'nube'; TZO tok 'nube'; GTz+ *tyoq.al: pCh *tokal '// cloud' [K&N 527]; CHL tokal 'nube'; QEQ choql 'nube'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J ty = tʲ as in the row's *tyaq.iinh → tʲaqiːŋ
     ohu: ["felhő", "fɛlhøː"],  // Új magyar etimológiai szótár (ÚESz), entry felhő "felhő A: 1519 feelhó̗ (JordK. 859) ... J: 1. 1519 'a levegőbe felszállt vízpárából alakult vízcseppek halmaza | Wolke' (JordK. 859)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Hungarian orthography (e = ɛ, ő = øː) as in the row; Jordánszky Codex 1519 is before 1526
     okz: ["វ្រវោក", "wrəˈwɔːk"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), ANU open access, s.v. vravok "vravok /wrəˈwɔːk/. [Cf. mod. ពពក babak 'n. cloud'; pfx /wrə-/ + *vok /wɔːk/] 1. n. Cloud, clouds. 2. n. Toponym. K.728:3 (A.D. 678-777), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
+    es_cr: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    es_hn: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    es_ni: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    es_sv: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    es_bo: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    es_py: ["nube", "ˈnuβe"],  // es.wiktionary 'nube' (general Spanish) ";1 (meteorología): Vapor de agua suspendido en la atmósfera, cuya condensación se precipita como lluvia" https://es.wiktionary.org/wiki/nube; IPA: es.wiktionary pron-graf [ˈnu.β̞e]; same as es_mx cell
+    fr_sn: ["nuage", "nɥaʒ"],  // fr.wiktionary 'nuage' (standard French) "'''nuage''' {{pron|ny.aʒ|fr}} ou {{pron|nɥaʒ|fr}} # Amas de gouttelettes d'eau maintenues en suspension dans l'atmosphère" https://fr.wiktionary.org/wiki/nuage; IPA: fr.wiktionary {{pron}}; matches fr/fr_be cells
+    nl_be: ["wolk", "wɔlk"],  // nl.wiktionary 'wolk' "IPA-nl-standaard ˈwɔlᵊk; # samenhangende verzameling van merendeels zwevende waterdruppeltjes" https://nl.wiktionary.org/wiki/wolk; IPA: nl.wiktionary IPA; row uses w (zwart zwɑrt)
+    pt_mz: ["nuvem", "ˈnuvẽj̃"],  // pt.wiktionary 'nuvem' + en.Wiktionary {{pt-IPA}} "# (Meteorologia) conjunto visível de vapores de água e de cristais de gelo em suspensão na atmosfera" https://pt.wiktionary.org/wiki/nuvem; IPA: pt-IPA with the row's unstressed -em = ẽj̃ convention (ontem ˈõtẽj̃)
+    ab: ["аԥҭа", "apʰtʰa"],  // Russian Wiktionary (kaikki ruwiktionary Абхазский) "аҧҭа noun :: облако" https://kaikki.org/ruwiktionary/; IPA: row orthography rule: ԥ=pʰ (аԥсаа apʰsaː), ҭ=tʰ (ашәҭ aʃʷtʰ); surface letter normalised to the row's ԥ
+    cnh: ["minmei", "minmei"],  // STEDT (VanBik 2009 Proto-Kuki-Chin), Lai (Hakha) "mǐn-mây | cloud | Lai (Hakha) | VanBik 09 PKC" https://stedt.berkeley.edu/; IPA: STEDT phonetic form without tones; row maps VanBik -ây to spelling/IPA 'ei' (tongue lây = lei, earth vo-lây = vawlei)
+    njo: ["mepet", "məpət"],  // STEDT (Marrison 1967; Bruhn 2014 Proto-Central-Naga), Ao (Chungli) "mepet | cloud | Ao (Chungli) | Marrison 67 Naga; mə³pət³ | cloud | Bruhn 14 SuppCN"; IPA: Bruhn 2014 transcription without tone numbers, as the row does (naro /naɾu from na²ɹu²)
+    lad: ["nuve", "ˈnuve"],  // Kantoniko ladino-diksionaryo-data words/nuve.yaml; Diksionario de Ladinokomunita (nuvlozo 'cloudy') "ladino: nuve, accented: núve … inglez: cloud, fransez: nuage, kasteyano: nube, turko: bulut" https://github.com/kantoniko/ladino-diksionaryo-data/blob/main/words/nuve.yaml; IPA: Stress from Kantoniko's accented form núve. Ladino v = /v/, read by the row's spelling rule
+    fax: ["nubi", "ˈnubi"],  // Valeš, Diccionariu de A Fala (2022), archive.org "nubi f. [LMV] nube. | nube f. nubi [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling; b = b as in the row's bebel beˈbel; penultimate stress
+    wym: ["gywylk", "ɡɪˈvɪlk"],  // pl.wiktionary 'gywylk' (język wilamowski), ref. Gara 2003; variant gywylḱ (Latosiński 1909 p.284, Mojmir 1930 p.185) "gywylk — rzeczownik, rodzaj nijaki: (1.1) chmura; lm gywylkia" https://pl.wiktionary.org/wiki/gywylk; IPA: Row orthography: y = ɪ (wysa /ˈvɪsa/), w = v; unstressed Germanic ge- prefix (cf. German Gewölk), stress on the root
+    car: ["kapùrutu", "kapuʔɾutu"],  // fr.wiktionary 'kapùrutu' (kali'na); fr 'nuage' translations (car: kapùrutu) "kapùrutu — nom — (météorologie) Nuage." https://fr.wiktionary.org/wiki/kap%C3%B9rutu; IPA: Row rule: grave accent = ʔ before a sonorant (tamùne /tamuʔne/, werùnòpo /weɾuʔnohpo/), r = ɾ
+    cay: ["ohjíʼgraʼ", "ohdʒíʔɡraʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[ahjiˀgra] ohjíˀgraˀ ‘cloud’" https://langsci-press.org/catalog/book/398; IPA: row orthography (j = dʒ, g = ɡ, ˀ = ʔ)
+    p_sit: ["*r-məw", "r-məw"],  // STEDT (Matisoff), etymon #2473, PTB; ABVD Proto-Tibeto-Burman (language 727) 'cloud' "STEDT 2473 r-məw 'SKY / HEAVENS / CLOUDS / RAIN'; ABVD 727-131_cloud-1 *r-məw, comment 'also means sky / heavens'" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/2473; IPA: Reconstruction notation read as IPA, as in the row
+    pmng: ["*eɣüle", "eɣyle"],  // StarLing Mongolian etymology database (EDAL) "Proto-Mongolian: *eɣüle Meaning: cloud Russian meaning: облако Written Mongolian: egüle(n) (L 300) Middle Mongolian: e'ulen (HY 1, SH) ... Comments: KW 461, MGCD 685." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=cloud&method_meaning=substring; IPA: Row rule: ü = y, ɣ kept (*eɣükü /eɣyky)
+    p_kor: ["*kurum", "kurum"],  // StarLing Korean etymology database (EDAL, citing Nam 59, KED 199) "Proto-Korean: *kúrùm Meaning: cloud Russian meaning: облако Modern Korean: kurɨm Middle Korean: kúrùm" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=cloud&method_meaning=substring; IPA: Tones dropped as in the row (ear *kui from StarLing *kúi)
+    psem: ["*ɣayb-", "ɣajb"],  // StarLing Semitic etymology database (semet, Militarev & Kogan SED materials), no. 2719 "Proto-Semitic: *ɣayb- Meaning: 'cloud' Ugaritic: (?) ɣb 'cloud' HAL 773 Hebrew: ʕāb 'cloud(s)' ... Modern Aramaic: Urm ʕayb- 'cloud' Mandaic Aramaic: īb(a) 'cloud' Number: 2719" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=cloud&method_meaning=substring; IPA: Row style: y = j (*šatay- /ʃataj), stem hyphen dropped in the IPA
   }
 };

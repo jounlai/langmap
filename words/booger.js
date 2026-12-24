@@ -201,6 +201,9 @@ WORDS.booger = {
     ckv: "plain",
     pyu: "plain",
     ssf: "plain",
+    dtp: "plain",
+    yua: "plain",
+    dsb: "plain",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -350,5 +353,8 @@ WORDS.booger = {
     ckv: ["pingat", "piŋat"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 噶瑪蘭語 "pingat | 鼻屎" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule: Latin orthography read as written, ng→ŋ (cf. row rubung /rubuŋ/)
     pyu: ["ungitr", "uŋiʈ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "ungitr | 鼻屎" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rule tr→ʈ, ng→ŋ (cf. row aputr /apuʈ/, ngiyaw /ŋijaw/)
     ssf: ["ninis", "ninis"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 邵語 "ninis | 鼻屎" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: regular orthography, read as written
+    dtp: ["dungot", "duŋot"],  // Malay Wiktionary (via Kaikki mswiktionary), Kadazandusun 'dungot' "dungot — noun — tahi hidung — /dʊ.ŋɔt/" https://ms.wiktionary.org/wiki/dungot; IPA: Entry IPA /dʊ.ŋɔt/, written in the row's broad style (o, u)
+    yua: ["síim", "siːm"],  // Spanish Wiktionary, Maya yucateco 'síim' "síim — Sustantivo — Moco. /síːm/" https://es.wiktionary.org/wiki/s%C3%ADim; IPA: Entry IPA, tone dropped as in the row
+    dsb: ["bobjel", "ˈbɔbʲɛl"],  // Deutsch-Niedersorbisches Wörterbuch (DNW), entry Popel "Popel bobjel m 21" https://www.dolnoserbski.de/dnw/woerterbuch/popel; IPA: regular Lower Sorbian orthography (bj = /bʲ/, plain l = /l/, initial stress), the same as the row's popjeł /ˈpɔpʲɛw/
   },
 };

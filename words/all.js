@@ -603,6 +603,21 @@ WORDS.all = {
     auj: "kull",
     hai: "plain",
     xqa: "plain",
+    ar_sd: "kull",
+    li: "h2el",
+    srr: "plain",
+    pag: "plain",
+    kpv: "plain",
+    wls: "katoa",
+    dsb: "plain",
+    kw: "h2el",
+    pkar: "plain",
+    txb: "plain",
+    p_kor: "plain",
+    pmng: "plain",
+    p_jpn: "plain",
+    p_ryu: "plain",
+    psem: "kull",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1166,5 +1181,20 @@ WORDS.all = {
     auj: ["kkull", "kːulː"],  // van Putten, A Grammar of Awjila Berber (2014), glossary KLB and §quantifiers "kkull [quant.] ‘all, whole’ ... ♦Ar. kull ‘all, each, every’; The word kkull ‘all’ functions as a general quantifier that marks the entirety of a group." https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription; geminates written ː as in the row's dìmmən → ˈdimːən. Arabic loan, as the source states
     hai: ["ʼwáadluwaan", "ʔwɑ́ːdluwaːn"],  // Lachler, Dictionary of Alaskan Haida (2010), English–Haida index 'all' and examples "all: 'wáadluwaan. ... ·'Wáadluwaan dáng k̲íntl'aasaang. We'll all come to see you." https://archive.org/details/haidadictionary; IPA: Row conventions: initial ʼ = ʔ (ʼláa → ʔlɑ́ː), stressed áa = ɑ́ː, unstressed aa = aː
     xqa: ["qamuğ", "qamuɣ"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. kamağ "F kamağ (?xamağ) 'all' ... Xak. xı kamuğ a Particle (harf) meaning al-kull 'all', hence one says kamuğ kişi: ..." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: The Xakani (Karakhanid, Kashgari 11th c.) form kamuğ, with k written q and ğ = ɣ as in the row's adhığ /aðɯɣ/ and qarïn.
+    ar_sd: ["كل", "kull"],  // Dickins, Sudanese Arabic dictionary (xlsx) "all of us | kulla-na; everything\all of them\lot; the whole l. | kull-uw" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization kull-, same as ar/ar_eg/ar_lev كل kull
+    li: ["alle", "ˈalə"],  // Limburgish Wiktionary, 'alle', Mofers section (Bakkes) "alle /álə/ # drök oet det 't gehieël algemein is ... Alle miense van die femielje zeen innen oorlog doeadgebleve." https://li.wiktionary.org/wiki/alle; IPA: li.wiktionary IPA, tone accent replaced by a stress mark
+    srr: ["fop", "fɔp"],  // Rosetta Project, Serer-Sine Swadesh List (archive.org rosettaproject_srr_swadesh-1, srr.txt) "all: fɔp" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Source phonetic form; surface written with o for ɔ, as the row does (xon /xɔn/ from the same list)
+    pag: ["amin", "ʔaˈmin"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1, pag.txt) "all: amín" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: Stress from the source accent; initial ʔ as the row writes it (eleng /ʔəˈləŋ/)
+    kpv: ["став", "stav"],  // Большой коми-русский словарь (FU-Lab), entry 'став'; Большой русско-коми словарь, 'весь' "став Ⅰ мест. опред. 1. весь, все, всё ... став карыс тӧдӧ весь город знает; весь мир став мирыс"; IPA: Kaikki gives /ˈstaʋ/. Written /stav/ to match the row's ва /va (v, no stress mark on one syllable).
+    wls: ["katoa", "katoa"],  // Karl Rensch, Tikisionalio Fakauvea-Fakafalani / Dictionnaire wallisien-français (Pacific Linguistics C-86, 1984), p. 189 "katoa — adj. Tout, toute, tous, toutes. Total, entier, complet." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular Wallisian orthography as in row (afi /afi); Rensch gives no length bracket for katoa
+    dsb: ["wšykne", "ˈʃɨknɛ"],  // DNW entry all(e); Wiktionary via kaikki.org wšykne / wšyken "all(e) wšen, wšyken ... alle Leute wše / wšykne luźe; Alle sind gekommen. Wše / Wšykne su pśišli. (Wiktionary: wšykne /ˈʃɨk.nɛ/ nominative plural of wšyken 'all')" https://www.dolnoserbski.de/dnw/woerterbuch/all_k; IPA: Wiktionary pronunciation /ˈʃɨk.nɛ/; plural form chosen to match the cs všichni and pl wszyscy cells
+    kw: ["oll", "ɔl"],  // Wiktionary Cornish entry oll via kaikki.org "oll (adj) — all" https://kaikki.org/dictionary/Cornish/; IPA: regular SWF orthography: short o in a closed syllable = /ɔ/ and a double consonant is written single, as in the row's mamm /mam
+    pkar: ["*q̇owl-", "qʼowl"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 213 and Fähnrich EWK 418 "Proto-Kartvelian: *q̇owl- Russian meaning: весь English meaning: all Georgian: q̇ovl-, q̇ovel- Megrel: 'ir-, ir- Laz: ir- Notes and references: ЭСКЯ 213, EWK 418." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=all&method_meaning=substring; IPA: q̇ written qʼ as in the row's *q̇ur- / qʼur; stem hyphen dropped
+    txb: ["𑀧𑁄", "po"],  // English Wiktionary Tocharian B po (Adams, Dictionary of Tocharian B), via kaikki.org "po det: each, every, all. From Proto-Tocharian (whence also Tocharian A puk). Possibly related to Ancient Greek πᾶς; masc. nom. pl. poñc 'all'" https://en.wiktionary.org/wiki/po#Tocharian_B; IPA: Brahmi pa + vowel sign o, as the row writes 𑀓𑀼 ku / 𑀲𑁆𑀭𑀼𑀓𑁆 sruk; transliteration read as IPA
+    p_kor: ["*mot-", "mot"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 214, 217, KED 641 "Proto-Korean: *mòt- Meaning: all Russian meaning: весь Modern Korean: modu Middle Korean: mòtắ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=all&method_meaning=substring; IPA: Accent dropped; stem hyphen kept in surface, dropped in IPA as *nu- /nu
+    pmng: ["*büri", "byri"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Mongolic etymology database (monget) "Proto-Mongolian: *büri Meaning: all, each Russian meaning: каждый, все Written Mongolian: büri (L 148) Middle Mongolian: buri (SH, HY t) Khalkha: bür" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=all&method_meaning=substring; IPA: ü = y as the row's *hüsün /hysyn
+    p_jpn: ["*mərə", "mərə"],  // English Wiktionary Reconstruction:Proto-Japonic/mərə "Proto-Japonic Noun *mərə all. Descendants: Old Japanese 諸 (moro2), Japanese 諸 (moro), Proto-Ryukyuan *moro" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mərə; IPA: Reconstruction letters as IPA, ə as the row's *nəm- /nəm
+    p_ryu: ["*moro", "moro"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/moro "Etymology: From Proto-Japonic *mərə (“all”). Tone class: A? Noun *moro all. Descendants: Okinawan 諸 (muru), Yaeyama 諸 (muru, mūru), Yonaguni 諸 (mūru, buru)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/moro; IPA: Reconstruction letters as IPA, as the row (*sini /sini)
+    psem: ["*kull-", "kull"],  // English Wiktionary Reconstruction:Proto-Semitic/kull- (via kaikki.org) "*kull- Noun [Proto-Semitic] all. Etymology: From Proto-Afroasiatic *ʔa-kʷall-. Forms: kullum [nominative, singular], kullam [accusative], kullim [genitive]" https://kaikki.org/dictionary/All%20languages%20combined/meaning/k/ku/kull-.html; IPA: Reconstruction letters as IPA, stem hyphen dropped as the row's *kalb- /kalb
   }
 };

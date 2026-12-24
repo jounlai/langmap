@@ -647,6 +647,19 @@ WORDS.seed = {
     ohu: "plain",
     pmng: "hure",
     juc: "plain",
+    mg: "plain",
+    su: "plain",
+    zgh: "plain",
+    kab: "plain",
+    sah: "sehmn",
+    wa: "plain",
+    cnh: "plain",
+    fax: "plain",
+    fkv: "sehmn",
+    slr: "urug",
+    psem: "zara",
+    p_viet: "plain",
+    p_kor: "psi",
   },
   family2: {
     tl: "plain",
@@ -1262,5 +1275,18 @@ WORDS.seed = {
     ohu: ["mag", "mɒɡ"],  // Szarvas & Simonyi, NySz II, s.v. MAG (archive.org magyarnyelvtrt02szaruoft) "MAG ... 1) semen, granum C. [kern, samen]. Magot vetőc: semino MA. ... Vetni ő maguat: seminare (MünchC. 37) ... Magot vet: seminavit semen (JordC. 394)" https://archive.org/details/magyarnyelvtrt02szaruoft; IPA: a = ɒ as in the row's vaj /vɒj; Munich Codex (1466) attestation
     pmng: ["*hüre", "hyre"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *hüre Meaning: seed, child, descendant ... Written Mongolian: üre (L 1011) Middle Mongolian: xüre (HY 7), huran, hurun (MA) Khalkha: ür" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=seed&method_meaning=substring; IPA: ü = y; matches the row's Middle Mongol seed ᠦᠷ᠎ᠡ /hyre
     juc: ["use", "usə"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget), entry *üse "Proto-Tungus-Manchu: *üse Meaning: 1 seed 2 to grow 3 field ready for ploughing ... Literary Manchu: use 1, usi-n 3 Jurchen: use 1, usi-in (50) 3" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=seed&method_meaning=substring; IPA: e = ə as the row's bitehe /bitəxə
+    mg: ["voa", "ˈvua"],  // en.wiktionary voa (Malagasy); Tenymalagasy (Rakibolana) voa "en.wiktionary: voa — Noun # fruit # seed, grain # kidney | Tenymalagasy voa (anarana): 'fruit; seed grain' / 'fruit; graine'; 'Organa kely boribory ao anatin' ny voankazo, izay mety mitsimoka raha ambolena'" https://en.wiktionary.org/wiki/voa; IPA: Regular Malagasy orthography o = u, as the row (voankazo vuanˈkazu)
+    su: ["siki", "siki"],  // en.wiktionary siki (Sundanese); en.wiktionary 'seed' translation table "==Sundanese== ===Noun=== {{su-noun|sun=ᮞᮤᮊᮤ}} # seed | seed translations: Sundanese: siki" https://en.wiktionary.org/wiki/siki; IPA: Regular Sundanese Latin orthography as the row (cai tʃai, langit laŋit)
+    zgh: ["ⴰⵎⵓⴷ", "amud"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "2634. [amud] n. — semences" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription, regular Tifinagh letter values
+    kab: ["zzerriɛa", "zːərːiʕa"],  // J.-M. Dallet, Dictionnaire français-kabyle (1985), archive.org djvu text "Semence : zzerriɛa, tazerriɛt ZRƐ 959. (the OCR shows ɛ as e)" https://archive.org/details/DictionnaireFrancaisKabyleDALLET; IPA: Kabyle Latin orthography as the row uses it: doubled letter as length, e = ə (ečč ətʃː, ṭṭes tˤtˤəs), ɛ = ʕ
+    sah: ["сиэмэ", "sieˈme"],  // SakhaTyla.Ru Russian–Yakut dictionary, entry 'семя' "семя с. 1. бот. сиэмэ, туорах; семена растений үүнээйилэр сиэмэлэрэ" https://sakhatyla.ru/translate?q=семя; IPA: Regular Sakha orthography: иэ = /ie/ (as in the row's сиэ /sie/). Final stress follows the row style (ийэ /iˈje/).
+    wa: ["grinne", "ɡʁɛ̃n"],  // English Wiktionary, 'grinne' (Walloon) "grinne /ɡʀɛ̃n/ — # seed" https://en.wiktionary.org/wiki/grinne; IPA: Wiktionary IPA /ɡʀɛ̃n/, with the rhotic written ʁ to match the row (grand /ɡʁã/)
+    cnh: ["mu", "mu"],  // STEDT lexicon: Lai (Hakha) mùu 'seed' (VanBik KVB-PKC 786) "seed | Lai (Hakha) | mùu | seed | KVB-PKC 786" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; row omits tone and length (ti /ti/)
+    fax: ["similla", "siˈmiʎa"],  // Valeš, Diccionariu de A Fala (2022), archive.org "similla f. [LM] semilla. comp: semilla. | semilla f similla [LM], semilla [V]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling: ll = ʎ, as the row's filla ˈfiʎa. Note: similla is the Lagarteiru/Mañegu form; Valverdeiru has semilla
+    fkv: ["siemen", "ˈsiemen"],  // Giellatekno / Kainun institutti Kven–Norwegian dictionary (giellalt/dict-fkv-nob, src/N_fkvnob.xml) "<l pos="N">siemen</l> ... <t pos="N">frø</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic Kven/Finnish spelling as the row uses it (vesi /ˈʋesi/, tuli /ˈtuli/); initial stress; ie diphthong
+    slr: ["urluq", "urluχ"],  // English Wiktionary via kaikki (Salar) "urluq noun :: seed /urluχ/; inherited from Proto-Turkic *urug"; IPA: Source IPA
+    psem: ["*ḏarʕ-", "ðarʕ"],  // Militarev, StarLing Semitic etymology database (semet), No. 3069 "Proto-Semitic: *d_arʕ- Meaning: seed Ugaritic: d/d_rʕ 'simiente, grano de siembra ... semilla' Judaic Aramaic: ... darʕ- 'seed, produce, offspring'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=seed&method_meaning=substring; IPA: Militarev's ASCII d_ is ḏ, written ḏ as the row does (*ʔuḏn- / ʔuðn), so ḏ = ð
+    p_viet: ["*hat", "hat"],  // StarLing Viet-Muong etymology database (vimet) "Proto-Viet-Muong: *hat Meaning: seed ... Vietnamese: hạt Thomon: ho:t.34 Phong: hɛ:k.21 Tum: hɛ:c.212" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=seed&method_meaning=substring; IPA: Reconstruction notation as printed
+    p_kor: ["*psi", "psi"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 326, KED 1032 "Proto-Korean: *psí Meaning: seed Russian meaning: семя Modern Korean: s:i Middle Korean: psí" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=seed&method_meaning=substring; IPA: Tone mark dropped as the row does (*kúi → *kui)
   }
 };

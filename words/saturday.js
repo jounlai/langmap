@@ -785,6 +785,13 @@ WORDS.saturday = {
     ayl: "sabbath",
     kaw: "saturn",
     el_grc: "sabbath",
+    gsw: "sabbath",
+    ay: "sabbath",
+    fon: "plain",
+    pnt: "sabbath",
+    ses: "plain",
+    wls: "eve",
+    tlh: "plain",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1512,5 +1519,12 @@ WORDS.saturday = {
     ayl: ["سبت", "sabt"],  // Dickinson, Spoken Libyan Arabic (2004), Selection 8 'The Markets' "... wallaa suug issabt '... or the Saturday Market'" https://archive.org/details/SpokenLibyanArabic; IPA: Source transcription; bare form like row tuesday تلات
     kaw: ["ꦯꦤꦻꦯ꧀ꦕꦫ", "sanaistʃara"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry 1652:15 "śanaiścara, śaneścara 1652:15 (Skt) ``moving slowly'', the planet Saturn, Saturday" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=%C5%9Banai%C5%9Bcara; IPA: Row rules: ś written ꦯ and read s (row ꦯꦸꦏꦿ sukra for Friday), c = tʃ (row ꦕꦶꦤ tʃina)
     el_grc: ["σάββατον", "sábbaton"],  // LSJ s.v. σάββατον; en.Wiktionary Ancient Greek σάββατον (LXX Exod 20:8) "σάββατον ... (Judaism) Sabbath — μνήσθητι τὴν ἡμέραν τῶν σαββάτων ἁγιάζειν αὐτήν; a week" https://en.wiktionary.org/wiki/σάββατον; IPA: Attic-style reading with pitch accent as the row's παρασκευή (Friday, Jewish usage) and κυριακή; acute on first syllable, geminate ββ
+    gsw: ["Samschtig", "ˈsamʃtiɡ"],  // English Wiktionary, Alemannic German 'Samschtig' (Zürich German days-of-the-week table) "Samschtig (Alemannic German) Noun m. # Saturday. Alternative forms: Samstig" https://en.wiktionary.org/wiki/Samschtig; IPA: Regular Swiss German (Dieth-type) spelling, sch = ʃ, initial stress; the same pattern as the row's Mäntig /ˈmæntiɡ/
+    ay: ["sawaru", "saˈwaɾu"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""SÁBADO. Del hebreo Sabata: descansar, Sawaru - samaña uru."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography with penultimate stress
+    fon: ["Siɖigbé", "siɖiɡbé"],  // French Wiktionary (Kaikki frwiktionary Fon dump), entry Siɖigbé (audio, Bénin) "Siɖigbé noun: "Samedi."" https://kaikki.org/frwiktionary/Fon/index.html; IPA: Fon orthography with written tone kept, like the row's friday Axɔ́súzángbé /axɔ́súzã́ɡbé/
+    pnt: ["Σάββαν", "ˈsavan"],  // Dutch Wiktionary 'zaterdag', translations "* {{pnt}}: {{trad|pnt|Σάββαν}} {{n}}" https://nl.wiktionary.org/wiki/zaterdag; IPA: Greek orthography: ββ=/v/, stress from the accent
+    ses: ["asibti", "asibti"],  // French Wiktionary 'samedi', translations "* {{T|ses}} : {{trad|ses|asibti}}" https://fr.wiktionary.org/wiki/samedi; IPA: Regular orthography, letter by letter as the row does
+    wls: ["moeaki", "moeaki"],  // Rensch 1984, Dictionnaire wallisien-français, p. 282 (tokonaki p. 'vieux terme pour samedi') "moeaki — s. Samedi; veille, vigile; ko te moeaki 'o te 'ahotapu c'est la veille au dimanche." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography, no glottal or length marked in headword
+    tlh: ["ghInjaj / lojmItjaj", "ɣɪndʒɑdʒ / lodʒmɪtʰdʒɑdʒ"],  // klingon-assistant-data (boQwI'), entries ghInjaj and lojmItjaj, source Saarbrücken qepHom'a' 2013 "ghInjaj n. Saturday ... lojmItjaj tends to be used on formal occasions, while both it and ghInjaj are used, seemingly indiscriminately, otherwise." https://github.com/De7vID/klingon-assistant-data/blob/master/mem-04-gh.xml; IPA: Row orthography: gh=ɣ, I=ɪ, j=dʒ, a=ɑ, t=tʰ (cf. row buqjaj buqʰdʒɑdʒ, DaSjaj ɖɑʂdʒɑdʒ)
   },
 };

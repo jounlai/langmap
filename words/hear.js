@@ -690,6 +690,21 @@ WORDS.hear = {
     xpr: "xsnaw",
     kho: "plain",
     prg: "plain",
+    mg: "plain",
+    sn: "plain",
+    wuu_jh: "ting",
+    wuu_hz: "ting",
+    yue_ts: "ting",
+    yue_zs: "ting",
+    nan_pn: "ting",
+    nan_ph: "ting",
+    lij: "sentire",
+    hak_hl: "ting",
+    rue: "cuti",
+    njo: "plain",
+    bdq: "plain",
+    pmng: "plain",
+    juc: "doldi",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1350,5 +1365,20 @@ WORDS.hear = {
     xpr: ["išnaw-", "iʃnaw"],  // IE-CoR (lexibank/iecor CLDF), Parthian, meaning 'hear' "hear | Parthian | išnawēd | ʿšnwyd | "hear, hearken"; Past ʿšnwd /išnūd-/ or /išnud-/ (both verbs are well attested)" https://github.com/lexibank/iecor; IPA: IE-CoR phonetic ɪʃnaweːd; row cites present stems with hyphen and stem IPA (wēn- /weːn/, zān- /zaːn/)
     kho: ["𑀧𑁆𑀬𑀽𑀱𑁆𑀟𑁂", "pjuːʐɖe"],  // IE-CoR (lexibank/iecor CLDF), Khotanese, meaning 'hear' "hear | Khotanese | pyūṣḍe | phonemic pi̯uːʐɖe | Stem pyūṣ-/pyūvʾ-, past pyūṣṭa-" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic /pi̯uːʐɖe/ (i̯ written j as in row 𑀲𑁆𑀬𑀦𑁆𑀤𑀅 /sjandaa/); Brahmi spelling transliterated letter-for-letter from pyūṣḍe like the row's 3sg verb cells (give 𑀳𑁂𑀟)
     prg: ["kirdītwei", "kirdiːtwei"],  // IE-CoR (lexibank/iecor CLDF), Old Prussian, meaning 'hear' "hear | Old Prussian | kirdītwei | inf., also kirdīt" https://github.com/lexibank/iecor; IPA: Row orthography rule: ī = iː, -twei infinitive as in the row (gallintwei /ɡalintwei/, aulaūtwei /aulautwei/)
+    mg: ["mandre", "ˈmanɖʐe"],  // Tenymalagasy (Rakibolana malagasy) mandre; mg.wiktionary mandre "English: 'to hear; to perceive by hearing, touch, taste or smell'; French: 'entendre, apprendre, sentir'; Malagasy: 'Mahalala fisiana feon-javatra iray amin' ny alalan' ny sofina'" https://tenymalagasy.org/bins/teny2/mandre; IPA: Row rule dr = ɖʐ (trondro ˈʈʂunɖʐu), penultimate stress on a two-syllable word; verb in the row's active m- form (mihinana)
+    sn: ["kunzwa", "kunzwa"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona); VaShona Shona dictionary nzwa "Bantu Swadesh, to hear: Shona -nzwa | VaShona: nzwa /ⁿz̤wa/ verb ... sense (hearing, taste, touch)" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Row's ku- infinitive (kudya kudja, kunwa kunwa); dictionary IPA without breathiness/prenasal marks
+    wuu_jh: ["听", "tʰiŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/聽 (Jinhua) + en.wiktionary 聽 zh-pron (Jinhua) + MCPDict 金華 output table "["Jinhua"] = { "聽" }; 聽 (Jinhua) Wugniu ⁵thin, Sinological IPA /tʰiŋ⁵⁵/; MCPDict 金華: 聽 tʰiŋ5" https://en.wiktionary.org/wiki/聽; IPA: Wiktionary and MCPDict agree; tone 5 = 55 = ˥˥ as in row 鸟 ȵiɑu˥˥
+    wuu_hz: ["听见", "tʰiŋ˧˧ tɕiᴇ̃˦˦˥"],  // MCPDict 杭州 output table (《杭州话音档》) "杭州: 聽 tʰiŋ1 '~見'; 見 tɕiᴇ̃5" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/杭州.tsv; IPA: MCPDict readings; the usage note on 聽 names 聽見; tone 1 = ˧˧ (灰), 5 = ˧˦ (row 文化 hua˧˦); matches parent wuu 听见 [verifier: Word confirmed: MCPDict 杭州 has 聽 tʰiŋ1 with the note '~見' and 見 tɕiᴇ̃5. The row writes tone 5 (陰去) as ˦˦˥ (四 sɿ˦˦˥, 笑 ɕiɔ˦˦˥, 镜 tɕiŋ˦˦˥, 印度 ʔiŋ˦˦˥). ˧˦ appears ]
+    yue_ts: ["听", "hiaŋ˧˧"],  // en.wiktionary Module:dialect synonyms/zh/聽 (Taishan) + en.wiktionary 聽 zh-pron (Taishanese, Taicheng) + MCPDict 台山 "["Taishan"] = { "聽" }; (Taishanese, Taicheng) Wiktionary hiang1, Sinological IPA /hiaŋ³³/; MCPDict 台山 聽 hiaŋ1 (hen1 文读)" https://en.wiktionary.org/wiki/聽; IPA: Wiktionary and MCPDict agree; 33 = ˧˧ as in row 冷 laŋ˧˧
+    yue_zs: ["聽", "tʰiaŋ˥˥"],  // en.wiktionary Module:dialect synonyms/zh/聽 (Zhongshan) + MCPDict 中山 (石岐) "["Zhongshan"] = { "聽" }; MCPDict 中山: 聽 tʰiaŋ1 (vs tʰɪŋ1 文讀)" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/中山.tsv; IPA: MCPDict colloquial reading; tone 1 = ˥˥ as row 灰 hui˥˥
+    nan_pn: ["聽", "tʰiã˧˧"],  // Timothy Tye, English–Penang Hokkien vocabulary (penang-traveltips.com) + dial-syn 聽 (Malaysia-MN) + MCPDict 檳城閩南話 "hear : (verb) thnia1 [tʰiã]; ["Malaysia-MN"] = { "聽" }; MCPDict 檳城: 聽 tʰiã1" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Tone 1 (陰平 33) = ˧˧ as row 飛機 pue˧˧ ki˧˧
+    nan_ph: ["聽", "tʰiã˧˧"],  // en.wiktionary Module:dialect synonyms/zh/聽 (Philippine-MN) + MCPDict 晉江 (row uses Jinjiang values) "["Philippine-MN"] = { "聽" }; MCPDict 晉江: 聽 tʰiã1 白 (tʰiŋ5 ~便)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/聽; IPA: Colloquial reading; tone 1 = ˧˧ as row 飛機 hui˧˧ ki˧˧
+    lij: ["sentî", "seŋˈtiː"],  // G. Casaccia, Dizionario genovese-italiano (1876) "Senti v. a. e neut. Sentire: Ricevere le impressioni che si producono nel corpo dagli oggetti esterni sensibili" https://archive.org/details/dizionariogenove00casauoft; IPA: row's Genoese conventions: -î infinitive = /ˈiː/ (dormî /durˈmiː/), n before a consonant = /ŋ/ (dénte /ˈdeŋte/)
+    hak_hl: ["聽", "tʰaŋ˩˩"],  // 教育部臺灣客語辭典, 聽, 海陸腔 reading "聽 音讀(海陸) tang ˇ / tang 11 — 釋義 動 1.用耳朵接收聲音。例：聽歌。" https://hakkadict.moe.edu.tw/search_result?id=15319; IPA: dictionary Hailu reading tang11; pinyin t=/tʰ/; tone 11 → ˩˩ as in the row's 嘴 /tʃoi˩˩/
+    rue: ["чути", "ˈtʃutɪ"],  // И. Керча, Русско-русинский словарь (2012), archive.org RussianRusyn2012 "слышать =чу́ти; слышати; *плохо ~ть =недочувати (stress mark on у, rendered ў in the OCR)" https://archive.org/details/RussianRusyn2012; IPA: stress as marked in the dictionary; и=/ɪ/ as in the row's пити /ˈpɪtɪ/
+    njo: ["angashi", "aŋaʃi"],  // en.wiktionary 'angashi' (Chungli Ao) via kaikki.org; STEDT Marrison 1967; Bruhn 2014 SuppCN "angashi verb: to hear (Wiktionary); a◦nga◦shi | hear | Ao (Chungli) | Marrison 67; a²ŋa³-siʔ¹ | hear | Ao (Chungli) | Bruhn 14 SuppCN (vs a²ŋa² 'hear, listen / obey')" https://kaikki.org/dictionary/Chungli%20Ao/; IPA: Orthography rule from Wiktionary Ao entries: sh = /s/, realised [ʃ] (ashi [a.ʃi], shi [ʃi]). The row uses the phonetic palatal (achi /atʃi/), so the result is /aŋaʃi/. Tones dropped.
+    bdq: ["kơtơ̆ng", "kətəŋ"],  // Banker, Banker & Siu Mo 1979, Bahnar Dictionary (SIL), via SEAlang Mon-Khmer Languages Database "hear | kətəŋ | Bahnar [Golar] / [Kontum] / [Pleiku] | Ban1979:C:888" http://sealang.net/monkhmer/database/; IPA: IPA kətəŋ from Banker 1979, the same in all three dialects. The surface is the Bahnar spelling (ơ = ə, breve on the short vowel, ng = ŋ). It is written by rule because the database gives only IPA.
+    pmng: ["*sonos-", "sonos"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *sonos- ... Meaning: hear ... Written Mongolian: sonus- Middle Mongolian: sonos- (HY 32, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=hear; IPA: reconstruction notation
+    juc: ["doldi", "doldi"],  // StarLing Tungus-Manchu etymology database (tunget), Jurchen forms after Kiyose 1977 "Proto-Tungus-Manchu: *dōldī- Meaning: to hear ... Jurchen: doldi-sun (351), doldi-u (354)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=to%20hear; IPA: Jurchen transliteration stem, row style (dedu /dədu, umi /umi)
   }
 };

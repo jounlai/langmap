@@ -1117,6 +1117,7 @@ WORDS.honey = {
     dzg: "plain",
     dtp_kzj: "plain",
     gwc: "makshika",
+    p_kor: "pskul",
   },
   family2: {
     zh_sc: "plain",
@@ -2292,5 +2293,6 @@ WORDS.honey = {
     dzg: ["osol", "ɔ́sɔ̀l"],  // Dazaga–French dictionary, SIL Chad, Webonary (webonary.org/dazaga) "osol ['ɔ́sɔ̀l'] :: miel"; IPA: Dictionary pronunciation field (ôzumti ['òzùmtí'] 'miel' is a second word)
     dtp_kzj: ["paaʼ", "paaʔ"],  // SIL Webonary Kadazan dictionary "paa' honey madu" https://www.webonary.org/kadazan/; IPA: Row rule ʼ = ʔ (zaaʼ /zaaʔ)
     gwc: ["میڄ", "meːʈʂ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "میڄ nfem شہد honey" https://cloud-api.webonary.org/v1/search/entry/gawri?text=honey; IPA: Row orthography: ی = /eː/ (دید /deːd/), ڄ = /ʈʂ/ (اڄ /ɑʈʂ/). Tone is not written, as in the row.
+    p_kor: ["*skur", "skur"],  // StarLing Korean etymology database (EDAL, citing Nam 63, KED 217) "Proto-Korean: *skúr Meaning: honey Russian meaning: мед Modern Korean: k:ul Middle Korean: skúr, pskúr" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=honey&method_meaning=substring; IPA: Tone dropped as in the row; letters as IPA
   },
 };

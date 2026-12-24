@@ -1198,6 +1198,7 @@ WORDS.salt = {
     elx: "plain",
     ale: "plain",
     p_kor: "sogom",
+    myp: "plain",
   },
   routes: {
     sehl: {"color":"#2563eb","emoji":"🧂","en":"Proto-Indo-European *séh₂ls (salt, sel, соль)","ja":"印欧祖語 *séh₂ls (salt, sel, соль)","ko":"인도유럽 조어 *séh₂ls (salt, sel, соль)","zh":"原始印欧语 *séh₂ls (salt, sel, соль)","yue":"原始印歐語 *séh₂ls (salt, sel, соль)","vi":"tiếng Ấn-Âu nguyên thủy *séh₂ls (salt, sel, соль)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₂ls (salt, sel, соль)","id":"Proto-Indo-Eropa *séh₂ls (salt, sel, соль)","hi":"आदि-भारोपीय *séh₂ls (salt, sel, соль)","de":"urindogermanisch *séh₂ls (salt, sel, соль)","fr":"le proto-indo-européen *séh₂ls (salt, sel, соль)","it":"il protoindoeuropeo *séh₂ls (salt, sel, соль)","es":"el protoindoeuropeo *séh₂ls (salt, sel, соль)","pt":"o proto-indo-europeu *séh₂ls (salt, sel, соль)","ru":"праиндоевропейское *séh₂ls (salt, sel, соль)","uk":"праіндоєвропейське *séh₂ls (salt, sel, соль)","ar":"الهندو-أوروبية الأم *séh₂ls (salt، sel، соль)","he":"הפרוטו-הודו-אירופית *séh₂ls (salt, sel, соль)","sw":"Kihindi-Kiulaya asilia *séh₂ls (salt, sel, соль)"},
@@ -2503,5 +2504,6 @@ WORDS.salt = {
     elx: ["𒀭𒍢", "anzi"],  // IDS via Lexibank ids, Elamite, underlying sources Hinz & Koch 1987 Elamisches Wörterbuch; Grillot 1987 "Elamite | salt | anzi: AchE an-zí | hinz1987;grillot1987" https://ids.clld.org/; IPA: Transliteration an-zí (Achaemenid Elamite) read as anzi, in the row's plain-transliteration IPA style (par, siri); written with the cuneiform signs AN (𒀭) and ZÍ (the ZE₂ sign, 𒍢)
     ale: ["alaĝux̂", "alaʁuχ"],  // NorthEuraLex 2.0 (Dellert et al. 2020) via Lexibank, Aleut, underlying source Bergsland 1994 Aleut Dictionary "Aleut | salt | alaǵu-x́ | keːʁ… / alɑʁoχ | Dellert2020" https://northeuralex.org/; IPA: NorthEuraLex IPA alɑʁoχ; written in the row's orthography and IPA style, which already has this same word as 'sea': alaĝux̂ /alaʁuχ. Polysemy sea/salt: same form in both cells
     p_kor: ["*sokom", "sokom"],  // StarLing Korean etymology (koret, EDAL), citing Nam 306, KED 970 "Proto-Korean: *sòkòm Meaning: salt Russian meaning: соль Modern Korean: sogɨm Middle Korean: sòkòm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=salt&method_meaning=substring; IPA: Accents dropped as in the row
+    myp: ["giotigai", "ɡiotiɡai"],  // French Wiktionary, Pirahã (kaikki frwiktionary) "giotigai noun :: Sel."; IPA: Row orthography rule g→ɡ
   },
 };

@@ -686,6 +686,33 @@ WORDS.fly = {
     xct_litpr: "plain",
     pmng: "plain",
     p_tun: "plain",
+    es_cr: "volare",
+    es_hn: "volare",
+    es_ni: "volare",
+    es_sv: "volare",
+    es_bo: "volare",
+    es_py: "volare",
+    fr_sn: "volare",
+    nl_be: "fleugana",
+    pt_mz: "volare",
+    kbd: "plain",
+    udm: "plain",
+    yua: "plain",
+    ltg: "plain",
+    gd: "plain",
+    fax: "volare",
+    yai: "par",
+    chf: "plain",
+    ik: "plain",
+    wym: "fleugana",
+    dsb: "leteti",
+    cic: "plain",
+    slr: "plain",
+    hit: "peteti",
+    ave: "peteti",
+    p_kor: "plain",
+    p_ryu: "plain",
+    xqa: "uc",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1340,5 +1367,32 @@ WORDS.fly = {
     xct_litpr: ["འཕུར", "pʰuː"],  // Rangjung Yeshe Tibetan-English Dictionary (02-RangjungYeshe file in the christiansteinert/tibetan-dictionary repository) "'phur|to fly, to swell; to fly" https://raw.githubusercontent.com/christiansteinert/tibetan-dictionary/master/_input/dictionaries/public/02-RangjungYeshe; IPA: the row's Lhasa reading: verb stem without ba, like འཐུང /tʰuŋ; 'ph gives pʰ; final -r becomes a long vowel, like ཤར /ɕaː and གསེར /seː
     pmng: ["*hunis-", "hunis"],  // StarLing Mongolian etymology database (Starostin, Dybo & Mudrak), entry *hunis- / *nis- 'fly' (лететь), refs KW 277, MGCD 508; Written Mongolian nis- (L 585), Shary-Yoghur hunǝs- "Proto-Mongolian: *hunis- / *nis- / Meaning: fly / Russian meaning: лететь / Written Mongolian: nis- (L 585) / Middle Mongolian: nis- (SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&text_meaning=fly&method_meaning=substring; IPA: reconstruction notation, using the *nis- variant the database gives; row verb-stem style (*ide- /ide) [verifier: StarLing confirmed 'Proto-Mongolian: *hunis- / *nis- ... Meaning: fly ... Russian meaning: лететь ... Comments: KW 277, MGCD 508'. The row keeps the initial *h-]
     p_tun: ["*deg-", "deɡ"],  // StarLing Tungus-Manchu etymology database (ТМС 1, 228-229) "Proto-Tungus-Manchu: *deg- / Meaning: 1 to fly (v.) 2 bird / Russian meaning: 1 лететь 2 птица / Evenki: deg- 1, degi 2 / Literary Manchu: deje- 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&text_meaning=to%20fly&method_meaning=substring; IPA: reconstruction notation; the row uses this database's notation and verb style (*ʒep- /dʒep)
+    es_cr: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells and row's comer /koˈmeɾ/ style
+    es_hn: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells and row's comer /koˈmeɾ/ style
+    es_ni: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells
+    es_sv: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells
+    es_bo: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells
+    es_py: ["volar", "boˈlaɾ"],  // es.wiktionary 'volar' (general Spanish, no regional restriction) ";1: Moverse a través del aire sostenido por medio de alas." https://es.wiktionary.org/wiki/volar; IPA: es.wiktionary pron-graf [boˈlaɾ]; same as sibling es_mx/es_gt cells
+    fr_sn: ["voler", "vɔle"],  // fr.wiktionary 'voler' (standard French, Senegal's official French) "'''voler''' {{pron|vɔ.le|fr}} # Se maintenir dans les airs en battant des ailes." https://fr.wiktionary.org/wiki/voler; IPA: fr.wiktionary {{pron}}; matches fr/fr_be/fr_ht cells
+    nl_be: ["vliegen", "ˈvliɣən"],  // nl.wiktionary 'vliegen' (Vlaanderen pronunciation listed) "{{pron-reg|V=a}} /ˈvli.ɣə(n)/; # zich door de lucht voortbewegen" https://nl.wiktionary.org/wiki/vliegen; IPA: nl.wiktionary Flemish IPA, in the nl_be row style (full -ən as sterven ˈstɛrvən)
+    pt_mz: ["voar", "vuˈaɾ"],  // pt.wiktionary 'voar' (standard Portuguese, no regional label) + en.Wiktionary {{pt-IPA}} Portugal "# sustentar-se ou mover-se no ar" https://pt.wiktionary.org/wiki/voar; IPA: en.Wiktionary pt-IPA Portugal; row follows European norm (comer kuˈmeɾ)
+    kbd: ["лъэтэн", "ɬatan"],  // Russian Wiktionary, Kabardian verb 'лъэтэн' (via kaikki.org ruwiktionary dump) "лъэтэн (verb) — летать" https://kaikki.org/ruwiktionary/%D0%9A%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%D0%BE-%D1%87%D0%B5%D1%80%D0%BA%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9/index.html; IPA: Regular Kabardian spelling as the row reads it: лъ = ɬ, э = a, infinitive -н like the row's шхэн /ʃxan/ and ефэн /jafan/
+    udm: ["лобыны", "lobɨˈnɨ"],  // English Wiktionary (via kaikki.org) Udmurt лобыны; ru.wiktionary летать/лобыны "лобыны verb [lobɯ̈ˈnɯ̈] 'to fly' / ru: лобыны — лететь, полететь"; IPA: Wiktionary pronunciation [lobɯ̈ˈnɯ̈], rendered in row style (ɨ, final stress as in сиыны /ɕiɨˈnɨ)
+    yua: ["xikʼnal", "ʃikʼnal"],  // es.wiktionary Maya yucateco xikʼnal "xikʼnal (verb) /ʃikʼ.nal/ :: Volar."; IPA: es.wiktionary IPA
+    ltg: ["skrīt", "skriːtʲ"],  // Russian Wiktionary (Латгальский), via kaikki.org/ruwiktionary extract "skrīt (verb) [skriːtʲ(i)] — летать; бежать, мчаться (category: Глаголы полёта/ltg)" https://ru.wiktionary.org/wiki/skrīt; IPA: Taken from the entry's own transcription [skriːtʲ(i)], without the optional final vowel, matching the row's infinitives (ēst /æːst, dzert /dzʲærtʲ)
+    gd: ["itealaich", "ˈiʰtʲəl̪ˠɪç"],  // Am Faclair Beag, itealaich /ihdʲəLɪç/; en.wiktionary itealaich (verb 'fly') "itealaich /ihdʲəLɪç/ gn. ag. itealaich 1 fly! 2 flutter!" https://www.faclair.com/?txtSearch=itealaich; IPA: AFB transcription written in the row's IPA (slender t = tʃ as in teine /ˈtʃʰɛɲə, L = l̪ˠ as in òl /ɔːl̪ˠ, preaspiration ʰ); the verb root is the citation form, as in ith /iç [verifier: AFB itealaich /ihdʲəLɪç/ 'fly!' is confirmed. But the row writes this root's slender t as tʲ: itealan, from AFB /ihdʲəLan/, is /ˈiʰtʲalan/. Corrected for consis]
+    fax: ["volal", "boˈlal"],  // DICCIONARIU A FALA (2021) "volal v. [LMV] volar." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: v = b as in the row's verdi /ˈbeɾdi/, infinitive stress
+    yai: ["par", "par"],  // Andreev & Peshchereva 1957 Yaghnobi–Russian dictionary, entry par- and index "par-, parr-: párta : párna : parák летать, взлетать, улетать; index: летать par-; furr-" https://archive.org/details/1957-; IPA: Bare stem as in the row; regular Latin values
+    chf: ["wile", "wile"],  // Diccionario Chontal de Tabasco (SIL) "wile vi volar Ca chani untu mut ..." https://archive.org/details/chontaltabascodiccionario; IPA: Regular orthography; vi form as in wäye
+    ik: ["tiŋmiruq", "tiŋmiʐuq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "tiŋmi- vi. to fly, to be in flight. (English side: fly, to ~ vi. tiŋmi-)" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: stem tiŋmi- plus 3sg -ruq, the row's verb form (eat niġiruq /niʁiʐuq/, sit aquppiruq); r→ʐ as in the row
+    wym: ["fłygia", "ˈfwɨɡja"],  // pl.wiktionary entry fłygia (Wymysorys), citing Latosiński 1909 p. 293; ru.wiktionary 'летать' table "fłygia … czasownik (1.1) latać <ref>Latosiński1909|strony=293</ref>" https://pl.wiktionary.org/wiki/fłygia; IPA: row orthography (ł→w as fłotermaojs /ˈfwɔtɛrmaɔjs/, y→ɨ as kynd /kɨnt/, -gia→ɡja as tryŋkja)
+    dsb: ["leśeś", "ˈleɕeɕ"],  // English Wiktionary via kaikki.org (Lower Sorbian) "leśeś verb :: to fly (travel through air) :: [ˈleɕeɕ]"; IPA: Source IPA
+    cic: ["waka", "waka"],  // English Wiktionary via kaikki (Chickasaw) "waka verb :: to fly"; IPA: Regular Chickasaw orthography as in row (lowak /lowak/)
+    slr: ["üşgüsi", "yʃkysi"],  // English Wiktionary via kaikki (Salar) "üşgüsi verb :: to fly /yʃkysi/, /uʃqusɨ/ (present üçer, past üşci)"; IPA: Source IPA (first variant)
+    hit: ["𒁁𒁕𒀀𒄿", "patːai"],  // IE-CoR (lexibank/iecor), Hittite, meaning 'fly (verb)', after Kloekhorst EDHIL 655-656 "'fly_V | pattai- / patti- | native pád-da-a-i | The spelling (and etymological interpretation) of this word follows EDHIL 655-656 where Kloekhorst convincingly argues...'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row convention: double consonant written as length (row 𒉺𒄴𒄯 paxːur). The signs follow IE-CoR's pád-da-a-i (BAD-da-a-i). Note: the row's 'dig' cell uses the same spelling (padda-)
+    ave: ["𐬞𐬀𐬙", "pat"],  // IE-CoR (lexibank/iecor), Avestan: Younger, meaning 'fly (verb)' (citing Cheung 2007: 299) "'fly_V | pataiti | phonemic patati | 𐬞𐬀𐬙𐬀𐬌𐬙𐬌 | in the meaning "to fly" (daevic, cf. German "stürzen", cf. Cheung 2007: 299)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row gives verbs as bare stems (row 𐬐𐬀𐬥 kan 'dig', 𐬛𐬀𐬜𐬁 daðaː 'give'). Stem pat- of pataiti
+    p_kor: ["*nʌr-", "nʌr"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *nằr- Meaning: to fly Middle Korean: nằr-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=fly&method_meaning=substring; IPA: ă = ʌ as the row (*mằrằ- → *mʌrʌ-); accent dropped; verb hyphen as *mek-
+    p_ryu: ["*tobi", "tobi"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/tobi "Etymology: From Proto-Japonic *tənpu (“to fly”). Verb *tobi to fly. Descendants: Okinawan 飛ぶん (tubun), Yaeyama 飛ぶん (tubun), Miyako 飛びぃ (tubsï)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/tobi; IPA: Reconstruction as printed, verb in the same -i form as the row's *sini 'die'
+    xqa: ["uč-", "utʃ"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Turkic etymology database (turcet) "Proto-Turkic: *uč- Meaning: fly v. Karakhanid: uč- (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=fly&method_meaning=substring; IPA: č = tʃ and verb hyphen as the row's ič- /itʃ
   }
 };

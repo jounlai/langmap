@@ -809,6 +809,26 @@ WORDS.meat = {
     ter: "plain",
     auj: "plain",
     koy: "plain",
+    zgh: "plain",
+    li: "flaiski",
+    pag: "caro",
+    tyz: "plain",
+    rcf: "vivenda",
+    dtp: "plain",
+    pnt: "plain",
+    oc: "caro",
+    fax: "caro",
+    fkv: "liha",
+    mwl: "plain",
+    tlh: "plain",
+    myp: "plain",
+    frr_amr: "flaiski",
+    ptai: "nmy",
+    pkar: "plain",
+    ja_kanbun: "rou",
+    p_dra: "plain",
+    p_viet: "sit",
+    xqa: "at",
   },
   family2: {
     tl: "caro",
@@ -1598,5 +1618,25 @@ WORDS.meat = {
     ter: ["naum", "naum"],  // Denise Silva, Estudo lexicográfico da língua Terena: proposta de um dicionário bilíngue Terena-Português (PhD thesis, UNESP Araraquara, 2013) "naum n. carne. Uheti naum ra mayane kamo. “A carne da anta e muito gostosa”." https://archive.org/details/terenadicionario; IPA: Plain orthographic reading. The source deliberately leaves stress unmarked (no consensus on Terena accent), so no stress mark is given, as in the row's puiti and tapuia
     auj: ["ksùm", "ksum"],  // Marijn van Putten, A Grammar of Awjila Berber (Libya), based on Umberto Paradisi's material (Köppe, 2014), glossary root KSM "ksùm [m.] ‘meat’ ksûm, ksūm-(âya) [PT:II] ... P: carne ... M: chair aksoum" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription. Stress on the initial-cluster monosyllable is not marked in IPA, like the row's tmùrt → tmurt
     koy: ["nilaana", "nilaːna"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (National Bilingual Materials Development Center, Univ. of Alaska, 1978) "meat nilaana; The chickadee is eating meat. K'its'ahultoon nilaan ahonh." https://archive.org/details/micro_IA41153415_0250; IPA: Row orthography: aa = aː (as in eenaa → iːnaː)
+    zgh: ["ⵜⵉⴼⵉⵢⵉ", "tifiji"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "12598. [tifiyi] var. [tifiyya] n. — viande, chair" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription; y = /j/ as the row writes it (ⴰⵢⴷⵉ ajdi)
+    li: ["vleisj", "vlɛɪ̯ʃ"],  // Dutch Wiktionary (via kaikki.org nlwiktionary Limburgs dump), entry vleisj "vleisj /vlɛ^ɪʃ/ — noun — vlees ; lichaam ; familie ; volk ; dier" https://kaikki.org/nlwiktionary/Limburgs/; IPA: Wiktionary IPA; the ^ tie written as non-syllabic ɪ̯ as the row writes diphthongs (wéïte /ˈʋei̯tə/)
+    pag: ["karni", "ˈkarni"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "meat: karni" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: List transcription; the list marks final stress with an acute (taló, limá, dakél), so unmarked karni has penultimate stress
+    tyz: ["nựa", "nɨə˧˨ʔ"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Tày dump), entry nựa "nựa [nɨə˧˨ʔ] (Thạch An – Tràng Định), [nɨə˩˧] (Trùng Khánh) — noun — Thịt." https://kaikki.org/viwiktionary/Tiếng Tày/; IPA: Wiktionary IPA, Thạch An–Tràng Định variety, which matches the row (nặm /nam˧˨ʔ/)
+    rcf: ["la viann", "la vjan"],  // French Wiktionary 'viande', translations for 'Chair d’un animal utilisée pour la nourriture' "* {{T|rcf}} : {{trad|rcf|la viann}}" https://fr.wiktionary.org/wiki/viande; IPA: Row orthography: i before vowel=/j/ (niaz /njaz/), nn=/n/ (lalinn /lalin/)
+    dtp: ["tonsi", "tonsi"],  // Malay Wiktionary, Kadazan 'tonsi'; Kadazandusun 'tonsi manuk' (daging ayam) "tonsi — noun — daging — /ton.si/" https://ms.wiktionary.org/wiki/tonsi; IPA: Entry IPA
+    pnt: ["κρέας", "ˈkreas"],  // Polish Wiktionary 'mięso', translations "* pontyjski: (1.1) [[κρέας]] {{n}}" https://pl.wiktionary.org/wiki/mi%C4%99so; IPA: Greek orthography, stress from the accent
+    oc: ["carn", "kaɾ"],  // French Wiktionary, 'carn' (Occitan section, norme classique); also listed as the Occitan translation of fr 'viande' and ru 'мясо' "'''carn''' {{pron|ˈkaɾ|oc}} {{f}} # Chair, viande. ... carn crusa = viande crue"; IPA: Dictionary IPA /ˈkaɾ/ from fr.wiktionary. The stress mark is dropped because the word has one syllable, as in the row's fuòc /fɥɔk.
+    fax: ["carni", "ˈkaɾni"],  // Miroslav Valeš, Diccionariu de A Fala: lagarteiru, mañegu, valverdeñu (CIDLeS, web ed. Nov 2022), archive.org "carni f. [LMV] carne. comp: calni. | carne f. carni [LMV], calni [L]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular Fala spelling, read as the row reads it: c before a = k, single r = ɾ, stress on the penultimate (cumel, chocolati ˈ...). No mid vowels whose openness would need a source
+    fkv: ["liha", "ˈlihɑ"],  // Giellatekno Kven–Norwegian dictionary (dict-fkv-nob N_fkvnob.xml) "<l pos="N">liha</l> <stem>lihha</stem> ... <t pos="N">kjøtt</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic spelling, initial stress, as the row uses it [verifier: Confirmed: liha → kjøtt. The row writes a as ɑ (kala /ˈkɑlɑ/, muna /ˈmunɑ/), so the IPA is corrected from ˈliha to ˈlihɑ.]
+    mwl: ["chicha", "ˈtʃitʃɐ"],  // pt.wiktionary 'chicha' (Mirandês); pt.wiktionary 'carne' translation table (mwl: chicha) "{{paroxítona|chi|cha|id=mwl}}, {{f}} # carne" https://pt.wiktionary.org/wiki/chicha; IPA: Stress given (paroxítona). Row rule: ch = tʃ (China /ˈtʃinɐ/), final unstressed a = ɐ
+    tlh: ["Ha'DIbaH", "xɑʔɖɪbɑx"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-05-H.xml), source TKD "Ha'DIbaH | n:1,klcp1 | meat, animal | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Standard Klingon letter-to-IPA mapping used by existing tlh cells (H=x, '=ʔ, D=ɖ, I=ɪ, a=ɑ)
+    myp: ["xísigíhií", "ʔísiɡíhií"],  // French Wiktionary, Pirahã (kaikki frwiktionary) "xísigíhií noun :: Viande. (also xisigihií noun :: Viande.)"; IPA: Row orthography rule x→ʔ, g→ɡ (cf. baíxi /baíʔi/, giopaíxi /ɡiopaíʔi/)
+    frr_amr: ["flääsk", "flɛːsk"],  // English Wiktionary via kaikki (North Frisian, Föhr-Amrum) "flääsk noun ['flesh, meat'] (Föhr-Amrum)"; IPA: Row orthography ä=ɛ, ää=ɛː (cf. blä blɛː; letter ä [ɛ],[ɛː])
+    ptai: ["*n.mɤː", "nmɤː"],  // Pittayaporn 2009, The Phonology of Proto-Tai, via lexibank ABVD Proto-Tai (lang 698), also en.Wiktionary Thai เนื้อ etymology citing R:tai:PPT p.325 "ABVD 698 '103_meatflesh,*n.mɤ: C'; Wiktionary เนื้อ: 'From {{inh|th|tai-pro|*n.mɤːꟲ||meat; flesh}}' (PPT page 325)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation. The tone letter is dropped and the presyllable is kept unpointed, as in the row's *p.taːj → ptaːj and *q.pɯl → qpɯl
+    pkar: ["*qorc-", "qorts"],  // StarLing kartet, citing Klimov ЭСКЯ 266, EWK 566 "'Proto-Kartvelian: *qorc- Russian meaning: мясо English meaning: meat Georgian: xorc-, Old Georg. qorc- Megrel: xorc- Laz: xorc-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: c = ts, q kept (row *qel- → qel, *cem- → tsem)
+    ja_kanbun: ["肉", "ɕiɕi"],  // 普及版 字通 (kotobank), 肉, 古辞書の訓 "'[訓義] 1. にく、しし、ししむら。 ... [古辞書の訓] 〔和名抄〕字は亦た宍に作る。之々（しし）〔名義抄〕シシ・ハダカ'" https://kotobank.jp/word/%E8%82%89-109186; IPA: Row convention: kun reading in modern phonetics (row 良し → joɕi, 寒し → samɯɕi)
+    p_dra: ["*ū-", "uː"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *ū- Meaning : flesh, meat Proto-South Dravidian: *ū- Proto-Gondi-Kui : *ū-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=meat&method_meaning=substring; IPA: ū = uː as the row's *tōk- /toːk; hyphen dropped
+    p_viet: ["*-siːt", "-siːt"],  // English Wiktionary (via kaikki.org), Vietnamese thịt etymology "thịt: From Proto-Vietic *-siːt. Cognate with Muong thit and Chut [Rục] sit⁸. — human or animal flesh, especially meat" https://kaikki.org/dictionary/All%20languages%20combined/meaning/t/th/thịt.html; IPA: Row copies Proto-Vietic notation incl. leading hyphen (*-laːs, *-ciːm)
+    xqa: ["et", "et"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Turkic etymology database (turcet) "Proto-Turkic: *et Meaning: meat Russian meaning: мясо Old Turkic: et (OUygh.) Karakhanid: et (MK) Turkish: et" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=meat&method_meaning=substring; IPA: Row's uniform transliteration read as IPA (it /it, ot /ot)
   }
 };

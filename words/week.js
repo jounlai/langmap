@@ -851,6 +851,12 @@ WORDS.week = {
     tsu: "plain",
     szy: "other",
     bnn: "plain",
+    zh_jh: "libai",
+    zh_db: "libai",
+    sco: "turn",
+    mas: "plain",
+    nog: "plain",
+    arp: "plain",
   },
   family2: {
     ar_lev: "friday",
@@ -1655,5 +1661,11 @@ WORDS.week = {
     tsu: ["maikayo", "maikajo"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "maikayo | root maikayo | 週" https://e-dictionary.ilrdf.org.tw/; IPA: official Tsou orthography (y = j, as the row's yuso /juso/)
     szy: ["lipay", "lipaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw) 撒奇萊雅語 "lipay 星期；週" https://e-dictionary.ilrdf.org.tw/; IPA: Sakizaya orthography, y=j
     bnn: ["islunghuan", "isluŋhuan"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), Bunun, 郡群布農語 entry "islunghuan [郡群布農語] = 星期 ; islunghu = 休息；星期" https://e-dictionary.ilrdf.org.tw/; IPA: ng=/ŋ/ as in row tangia /taŋia/; other letters plain
+    zh_jh: ["礼拜", "li˨˩˨ pɛ˦˦"],  // Wiktionary Module:dialect synonyms/zh/星期 (Nanjing row) + MCPDict 南京總合.tsv "["Nanjing"] = { "禮拜" }; 南京: l ③…禮 (final i, 陰上212); p ④拜 (final aæ, 去聲44)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/星期; IPA: Nanjing syllabary tones 212/44; final -ai written ɛ as in row (奶 lɛ˨˩˨, 孩 xɛ˩˧)
+    zh_db: ["礼拜", "li˨˩˧ paɪ̯˥˧"],  // Wiktionary Module:dialect synonyms/zh/星期 (Harbin row) + MCPDict 哈尔滨.tsv "["Harbin"] = { "禮拜" }; 哈尔滨: l [3]礼; p [5]…拜" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/星期; IPA: Harbin syllabary 礼 上聲, 拜 去聲; row writes 上 ˨˩˧, 去 ˥˧ and -ai as aɪ̯ (膝盖 kaɪ̯˥˧)
+    sco: ["week", "wik"],  // The Online Scots Dictionary (scots-online.org), English–Scots search 'week'; DSL/SND OUK n. 'Scots forms of English week' "week [wik, MN. wɪk] also arch. (w)ouk [(w)uk] n. A week, 7 days." https://www.scots-online.org/dictionary/english_scots.php; IPA: Dictionary IPA (first form)
+    mas: ["ewiki", "ewiki"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry e-wíki "e-wíki Nom sg: e-wíkî. ... n. The seven days Sunday through Saturday; week. Inkóloŋī naápishana oshî nátií ewíki. There are seven days in a week." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Dictionary orthography, tones dropped, prefix joined as in the row's nouns (enkare /eŋkare/)
+    nog: ["юма", "juˈma"],  // fr.wiktionary юма (nogaï), also in the fr.wiktionary 'semaine' translations "юма — Semaine. [Catégorie:Calendrier en nogaï]" https://fr.wiktionary.org/wiki/юма; IPA: Regular Nogai Cyrillic (ю=ju), final stress as in the row (ана /aˈna)
+    arp: ["hoxóbetíit", "hoxóbetíːt"],  // Arapaho Lexical Dictionary (CU Boulder), English search 'week' "noun hoxobetiit (ni.participle) "rations; Saturday; week" underlying form: hoxóbetíit ... senses: (1) "ration, rations" (2) ... (3) "Saturday" (4) "week, a"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Row style uses underlying accented form; íi = íː
   },
 };

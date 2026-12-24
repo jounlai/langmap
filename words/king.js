@@ -956,6 +956,8 @@ WORDS.king = {
     frr_amr: "kin",
     zh_han: "wang",
     pqm: "plain",
+    ar_sy: "malik",
+    cjs: "khan",
   },
   routes: {
     reg: {"color":"#7c3aed","emoji":"🏛️","en":"the old root of rēx and rājā (roi, rey, राजा, raja)","ja":"rēx・rājā の古い語根（roi, rey, राजा, raja）","ko":"rēx·rājā의 옛 어근 (roi, rey, राजा, raja)","zh":"rēx 与 rājā 的古老词根（roi、rey、राजा、raja）","yue":"rēx 同 rājā 嘅古老詞根（roi、rey、राजा、raja）","vi":"gốc cổ của rēx và rājā (roi, rey, राजा, raja)","th":"รากเก่าของ rēx และ rājā (roi, rey, राजा, raja)","id":"akar kuno rēx dan rājā (roi, rey, राजा, raja)","hi":"rēx और राजा का पुराना मूल (roi, rey, राजा, raja)","de":"die alte Wurzel von rēx und rājā (roi, rey, राजा, raja)","fr":"la vieille racine de rēx et rājā (roi, rey, राजा, raja)","it":"l’antica radice di rēx e rājā (roi, rey, राजा, raja)","es":"la vieja raíz de rēx y rājā (roi, rey, राजा, raja)","pt":"a velha raiz de rēx e rājā (roi, rey, राजा, raja)","ru":"древний корень rēx и rājā (roi, rey, राजा, raja)","uk":"давній корінь rēx і rājā (roi, rey, राजा, raja)","ar":"الجذر القديم لـ rēx وrājā (roi, rey, राजा, raja)","he":"השורש העתיק של rēx ו־rājā (roi, rey, राजा, raja)","sw":"mzizi wa kale wa rēx na rājā (roi, rey, राजा, raja)"},
@@ -1864,5 +1866,7 @@ WORDS.king = {
     frr_amr: ["köning", "ˈkønɪŋ"],  // Wiktionary North Frisian entry köning (Föhr-Amrum) "köning m — (Föhr-Amrum) king; alt. kining (Mooring)" https://en.wiktionary.org/wiki/köning; IPA: row orthography rule (as wöning /ˈvønɪŋ/)
     zh_han: ["王", "whaŋ"],  // StarLing bigchina (S. Starostin) "王 ... Western Han Chinese: whaŋ Eastern Han Chinese: whaŋ ... English meaning : king" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E7%8E%8B; IPA: StarLing Eastern Han reading, the row's system
     pqm: ["kincemoss", "kintʃemoss"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "kincemoss ⇒ king; kincemossusq ⇒ queen; kincemossikuwam ⇒ palace" https://pmportal.org/search?query=kincemoss; IPA: The row's rule c = tʃ (mehcine /mehtʃine/); double s kept as in lossomu
+    ar_sy: ["ملك", "melik"],  // Crow 1901, Arabic Manual (Syrian dialect), vocabulary "king, n. melik p. muluk; (cards) rai" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's phonetic transliteration 'melik' kept as it is (the row also uses e in /ˈzelzele/)
+    cjs: ["қаан", "qaːn"],  // Russian Wiktionary (via kaikki.org ruwiktionary, Шорский), entry қаан "қаан noun :: хан; царь" https://kaikki.org/ruwiktionary/Шорский/index.html; IPA: Row orthography: қ = q (қан qan), double vowel = long (сооқ soːq)
   },
 };

@@ -835,6 +835,8 @@ WORDS.sunday = {
     koy: "plain",
     mic: "plain",
     dak: "holy",
+    ses: "count",
+    pqm: "sun",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1610,5 +1612,7 @@ WORDS.sunday = {
     koy: ["Dzaanhyeet", "tsaːnhjiːt"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "Sunday Dzaanhyeet — It is Sunday. Dzaanhyee hoolaanh."; IPA: Same spelling and IPA as the first word of the row's monday cell, Dzaanhyeet hukkʼodona /tsaːnhjiːt hukʼodona/.
     mic: ["aqantieʼumg", "axəndieːumk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry aqantie'umg "aqantie'umg — Translation: Sunday; noun inanimate ... Aqantie'umg na atlasmu'ltimgewei na'gweg. 'Sunday is a day of rest.' Pronunciation Guide: a·hgênn·di·ee·umk"; IPA: From the pronunciation guide a·hgênn·di·ee·umk, read as the row reads these guides: hg = x (paqaʼlatl → baxaːladəl), ê = ə, ee = eː.
     dak: ["Aŋpetuwakaŋ", "ãpetuwakã"],  // J. P. Williamson, An English-Dakota Dictionary (1902), archive.org djvu text "Sunday, n. Aŋpetuwakaŋ. Sunday-school, n. Aŋpetuwakaŋ ..."; IPA: Spelt and transcribed like the row's monday cell Aŋpetutokaheya /ãpetutokaheja/ (same source style, no accents): aŋ = ã.
+    ses: ["alhadi", "alhadi"],  // fr.wiktionary alhadi (ses) "=== nom ses === '''alhadi''' # Dimanche."; IPA: regular orthography as row
+    pqm: ["sonte", "sonte"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "sonte 1 Sunday, week … (from English, Sunday) … it is Sunday; it is a week" https://pmportal.org/dictionary/search?query=Sunday; IPA: same form style as row Monday kissonte /kissonte/; letters read as written
   },
 };

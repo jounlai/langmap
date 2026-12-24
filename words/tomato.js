@@ -634,6 +634,17 @@ WORDS.tomato = {
     dzg: "nahuatl",
     ets: "nahuatl",
     cak: "other",
+    kea: "nahuatl",
+    mtq: "other",
+    dar: "apple",
+    inh: "apple",
+    tab: "other",
+    mdf: "apple",
+    dtp_kzj: "nahuatl",
+    kjh: "apple",
+    koi: "apple",
+    huv: "other",
+    cay: "other",
   },
   family2: {
     de_at: "nahuatl",
@@ -1257,5 +1268,16 @@ WORDS.tomato = {
     dzg: ["tumatum", "tʊ̀mátə̀m"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "tumatum tʊ̀mátə̀m n. tomate (f) tomato" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=tomate; IPA: Dictionary transcription
     ets: ["tomatosi", "tomatosi"],  // Etsako (Yekhee)–English dictionary, SIL Webonary "tomatosi [tomatosi] n Tomato" https://cloud-api.webonary.org/v1/search/entry/etsako?text=tomato; IPA: Dictionary IPA
     cak: ["ixkoyaʼ", "iʃkojaʔ"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG 2011); Blair et al. 1981 "ixkoya' tomate | Blair 1981: "La canasta contiene tomates. Ri chaquech c'o ixcoya' ch-u-pan."" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: Regular orthography (x→ʃ, y→j, ʼ→ʔ)
+    kea: ["tumáti", "tuˈmati"],  // Portuguese Wiktionary, Cabo-verdiano entry 'tumáti' (via kaikki.org ptwiktionary dump) "tumáti (substantivo) — tomate" https://kaikki.org/ptwiktionary/Cabo-verdiano/index.html; IPA: ALUPEC spelling, which the row already reads (accent marks the stressed syllable, as in pásaru /ˈpasaɾu/, túdu /ˈtudu/)
+    mtq: ["cà chua", "kaː cuə"],  // Vietnamese Wiktionary, Mường entry 'cà chua' (via kaikki.org viwiktionary dump) "cà chua (danh từ) — cà chua." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: a = aː, ch = c, diphthong ua = uə (cf. pươm /pɨəm/, xiêng /siəŋ/)
+    dar: ["помидор", "pomidor"],  // Russian Wiktionary, translation table of помидор "|dar=[[помидор]]" https://ru.wiktionary.org/wiki/помидор; IPA: Regular Cyrillic orthography, plain phonemic style as in the row
+    inh: ["помидор", "pomidor"],  // Russian Wiktionary, translation table of помидор "|inh=[[помидор#Ингушский|помидор]]" https://ru.wiktionary.org/wiki/помидор; IPA: Regular Ingush Cyrillic orthography
+    tab: ["памадур", "pamadur"],  // Russian Wiktionary, Tabasaran entry памадур; ru.wiktionary 'помидор'/'томат' translations "памадур: # ботан. помидор, томат (растение, Solanum lycopersicum)" https://ru.wiktionary.org/wiki/памадур; IPA: regular Tabasaran Cyrillic orthography, row style without stress (шид /ʃid/)
+    mdf: ["помидор", "pomʲiˈdor"],  // Russian Wiktionary, Moksha entry помидор (also зрнямарь) "помидор: ботан. помидор (аналогично русскому слову), томат (растение, Solanum lycopersicum)" https://ru.wiktionary.org/wiki/помидор; IPA: Russian loan 'аналогично русскому слову' keeps Russian final stress; regular Moksha Cyrillic (и palatalises м)
+    dtp_kzj: ["tumatus", "tumatus"],  // Malay Wiktionary, Bahasa Kadazan (Coastal Kadazan, vaig='air') entry tumatus (kaikki mswiktionary) "tumatus (Kata nama bahasa Kadazan): tomato" https://ms.wiktionary.org/wiki/tumatus; IPA: regular Kadazan orthography; row writes no stress on most words (gamut /ɡamut/)
+    kjh: ["помидор", "pomidor"],  // ru.wiktionary 'помидор' translation table, Khakas line "|kjh=[[помидор]]" https://ru.wiktionary.org/wiki/помидор; IPA: Russian loan read with regular Cyrillic values; unstressed like the row's other Russian loan кофе /kofe
+    koi: ["помидор", "pomiˈdor"],  // ru.wiktionary 'помидор' translation table, Komi-Permyak line "|koi=[[помидор]]" https://ru.wiktionary.org/wiki/помидор; IPA: Russian loan read with regular Cyrillic values and Russian stress; the row marks stress on loans (кофе /ˈkofe)
+    huv: ["chipin", "tʃipin"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "chipin s el tomate, el jitomate (planta y fruta)" https://archive.org/details/huavesanmateodiccionario; IPA: ch = tʃ; regular orthography
+    cay: ["ohyaga̱hǫʼ", "ohjaɡḁhõʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, ch. on noun incorporation "ohyaga̱hǫ́ˀ gayę́:twęh ‘tomato field’ cf. ohyaga̱hǫˀ ‘tomato’ (verb functioning as a “noun”)" https://langsci-press.org/catalog/book/398; IPA: row orthography; underlined (devoiced) vowel as ring below (ga̱ → ɡḁ as in row)
   },
 };

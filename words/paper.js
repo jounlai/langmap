@@ -844,6 +844,7 @@ WORDS.paper = {
     ruq: "charta",
     atj: "plain",
     nrf_gg: "papyrus",
+    nan_pn: "chinese",
   },
   family2: {
     sd: "kaghaz",
@@ -1672,5 +1673,6 @@ WORDS.paper = {
     ruq: ["carti", "ˈkarti"],  // Capidan, Dicționar meglenoromân (archive.org scan, OCR) "Carti f. 1°. Hârtie. Leasi di tel ştirnuti cu carti (lese de sârmă așternute cu hârtie) ... 2°. Scrisoare." https://archive.org/details/capidan-theodor-dictionar-meglenoroman-scan_202508; IPA: Same word and IPA as the row's book carti /ˈkarti/ (sense 1 'paper')
     atj: ["masinahikanickwemokw", "masinahikaniʃkwemokʷ"],  // French Wiktionary Atikamekw masinahikanickwemokw (kaikki.org frwiktionary Atikamekw extract) "masinahikanickwemokw — nom: Du papier." https://fr.wiktionary.org/wiki/masinahikanickwemokw; IPA: Row orthography: c = ʃ, final kw = kʷ, as row masinahikan /masinahikan/
     nrf_gg: ["papier", "paˈpje"],  // English Wiktionary Norman papier, labelled Guernsey (kaikki.org Norman dump) "papier (Guernsey) masculine: paper" https://en.wiktionary.org/wiki/papier; IPA: Row orthography: -ier = je as row mangier /mɑ̃ˈʒje/, marchier /marˈʃje/
+    nan_pn: ["紙", "tsua˦˦˥"],  // Timothy Tye, English–Penang Hokkien vocabulary + MCPDict 檳城閩南話 "paper : (noun) cua4 [tsua]; MCPDict 檳城: 紙 tsua3" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Tone 3 = ˦˦˥ as row 水 tsui˦˦˥
   },
 };

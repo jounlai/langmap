@@ -310,6 +310,14 @@ WORDS.ladybird = {
     ab: "other",
     ar_tn: "coccinella",
     csb: "other",
+    sah: "other",
+    myv: "other",
+    mdf: "other",
+    rup: "other",
+    dsb: "holy",
+  },
+  family2: {
+    dsb: "sun",
   },
   routes: {
     holy: {"color":"#7c3aed","emoji":"😇","en":"Mary · God · a saint","ja":"聖母・神・聖人","ko":"성모 · 하느님 · 성인","zh":"圣母 · 上帝 · 圣人","yue":"聖母 · 上帝 · 聖人","vi":"Đức Mẹ · Chúa · thánh","th":"พระแม่ · พระเจ้า · นักบุญ","id":"Bunda Maria · Tuhan · santo","hi":"मरियम · ईश्वर · संत","de":"Maria · Gott · Heilige","fr":"Marie · Dieu · un saint","it":"Maria · Dio · un santo","es":"María · Dios · un santo","pt":"Maria · Deus · um santo","ru":"Богородица · Бог · святой","uk":"Богородиця · Бог · святий","ar":"مريم · الله · قديس","he":"מרים · האל · קדוש","sw":"Maria · Mungu · mtakatifu"},
@@ -564,5 +572,10 @@ WORDS.ladybird = {
     ab: ["аҵымӡ", "atsʼəmdz"],  // Multitran Russian–Abkhaz dictionary "божья коровка — zool. а-ҵымӡ ; а-нцәаижә (corabus caucasicus)" IPA: regular Abkhaz orthography in row style (ҵ = tsʼ as in аҵла atsʼla, ӡ = dz as in аӡы adzə, ы = ə)
     ar_tn: ["كوكسينال", "kuːksiːnaːl"],  // derja.ninja (Tunisian Arabic), ladybug "ladybug كُوكْسِينَالْ kouwksiynal — الطليان يعتقدوا انو الكوكسينال تجلب الحظ" https://derja.ninja/search?search=ladybug&script=english; IPA: vocalized كُوكْسِينَالْ / transliteration kouwksiynal (ouw, iy, a+alif long); loan of French coccinelle
     csb: ["lëtewka", "ˈlɜtɛfka"],  // Polish Wiktionary (Wikisłownik), Kashubian entry lëtewka (via kaikki.org plwiktionary język kaszubski extract) "lëtewka (rzeczownik, ż.) — (1.1) wiatrówka, lekka kurtka; (1.2) entomol. biedronka; synonimy (1.2): gòdzënka, bòrówka, kropelka, krëpka, makówka" https://pl.wiktionary.org/wiki/lëtewka; IPA: row rule: ë=ɜ (mëma /ˈmɜma/), initial stress, w devoiced before k (cf. Wiktionary kwiat /ˈkfjat/)
+    sah: ["отон буһарааччы", "oton buharaːtʃːɯ"],  // SakhaTyla.Ru Russian-Yakut dictionary 'божья коровка' "божья коровка сущ отон буһарааччы (кыра хомурдуос)" https://sakhatyla.ru/translate?q=божья коровка; IPA: Regular Sakha orthography (һ = h, аа = aː, чч = ttʃ, ы = ɯ) [verifier: Confirmed: 'божья коровка сущ отон буһарааччы'. The row writes чч as tʃː (үрүмэччи yrymetʃːi, тоҥолоччу toŋolotʃːu), not ttʃ.]
+    myv: ["липалей", "ˈlʲipalʲej"],  // GiellaLT dict-myv-eng (N_myveng.xml) and dict-myv-mul; ru.wiktionary 'божья коровка' translations "<l pos="N">липалей</l> <t pos="N">ladybug</t>; myv-mul: липалей → leppäkerttu, божья коровка; ru.wikt: |myv=[[липалей]], [[торабука]]" https://github.com/giellalt/dict-myv-eng; IPA: regular Erzya Cyrillic (л before и/е palatal), initial stress as in the row's ава /ˈava
+    mdf: ["кмарок", "ˈkmarok"],  // GiellaLT dict-mdf-eng (N_mdf2eng.xml) and dict-mdf-rus (N_mdfrus.xml) "<l pos="N">кмарок</l> <t>ladybug</t> <t>ladybird</t>; mdf-rus: кмарок → божья коровка" https://github.com/giellalt/dict-mdf-eng; IPA: regular Moksha Cyrillic, initial stress as in the row's тядя /ˈtʲadʲa
+    rup: ["pãscãlitsã", "pəskəˈlitsə"],  // GiellaLT dict-rup-ron (all_rupron.xml, entry 18845) "<c id="1">pâscâlitsâ</c> <c id="2">buburuză</c>" https://github.com/giellalt/dict-rup-ron; IPA: source â written as the row's ã (= ə); stress on the diminutive suffix -itsã
+    dsb: ["bogowa wacka / słyńcko", "ˈbɔɡɔwa ˈwatska / ˈswɨɲtskɔ"],  // Starosta, Hannusch, Bartels: Deutsch-Niedersorbisches Wörterbuch (DNW), Sorbian Institute, dolnoserbski.de ""Marienkäfer: bogowa wacka f 3, słyńcko n 30"" https://www.dolnoserbski.de/dnw/suche?wuraz=Marienk%C3%A4fer; IPA: Regular Lower Sorbian spelling, with no ó in either word: ł/w = w, y = ɨ, ń = ɲ, c = ts. The row shows c = ts (carny ˈtsarnɨ) and y = ɨ (carny), with first-syllable stress
   },
 };

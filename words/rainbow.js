@@ -973,6 +973,9 @@ WORDS.rainbow = {
     ers: "plain",
     dtp_kzj: "plain",
     pot: "plain",
+    cay: "plain",
+    p_sit: "mdzya",
+    paus: "plain",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1898,5 +1901,8 @@ WORDS.rainbow = {
     ers: ["mɛkʰuaʴ", "mɛ˥˥kʰuaʴ˥˥"],  // Sun 1991 via lexibank suntb, Ersu "16_rainbow 虹: mɛ⁵⁵khuaʴ⁵⁵"; IPA: source transcription
     dtp_kzj: ["bohuntung", "bohuntuŋ"],  // Kadazan (Coastal) – Malay – English dictionary, SIL Webonary (kadazan) "bohuntung rainbow pelangi" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=rainbow; IPA: Transparent orthography (ng = /ŋ/).
     pot: ["ngwabjegen", "ŋɡwabdʒəɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "ngwabjegen | rainbow | Noun (also listed: mdemozé ngwagen | rainbow; jigwé myéw | rainbow)" https://www.potawatomidictionary.com/; IPA: Regular row orthography (initial ng→ŋɡ as in ŋɡijə 'mother', j→dʒ, e→ə)
+    cay: ["odrǫ́hyo:t", "odrṍhjoːt"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, verb/weather list "odrǫ́hyo:t ‘rainbow’" https://langsci-press.org/catalog/book/398; IPA: row orthography (ǫ = õ, y = j, : = ː)
+    p_sit: ["*m-dzya", "m-dzja"],  // STEDT etymon #6000 (Matisoff) "6000 | PTB *m-dzya | RAINBOW | 62 records" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=rainbow&f=; IPA: The row's STEDT notation; y written j as in *bya / bja; prefix hyphen kept as in *s-nak / s-nak
+    paus: ["*-waRwaR", "-waRwaR"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org), cognateset 33400 "PAN *-waRwaR rainbow — Kavalan qri-waRwaR rainbow; Bunun qani-valval rainbow. Note: Also Thao qari-wazwaz 'rainbow'... it is assumed that they contain the *qali/kali- prefix... no prefix can be reconstructed (Blust 2001)" https://acd.clld.org/cognatesets/33400; IPA: Row copies reconstruction letters (R kept, *Raya /Raja); leading hyphen kept as printed, as the p_viet row's *-laːs
   },
 };

@@ -680,6 +680,19 @@ WORDS.breast = {
     ofs: "brusts",
     pmng: "plain",
     p_tun: "plain",
+    ar_sd: "plain",
+    krc: "emcek",
+    fur: "plain",
+    kpv: "plain",
+    oc: "plain",
+    njo: "plain",
+    tsj: "plain",
+    an: "plain",
+    ast: "plain",
+    vot: "plain",
+    rsk: "pirsi",
+    psem: "tdy",
+    pmay: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1334,5 +1347,18 @@ WORDS.breast = {
     ofs: ["brust", "brust"],  // Köbler, Altfriesisches Wörterbuch, s.v. brust "brust 6, burst, borst, afries., st. F. (i): nhd. Brust; ne. breast (N.); Vw.: s. erm-, -bên*, -breke*, -wunde; Hw.: s. briāst*; vgl. got. brusts, ahd. brust (2); Q.: R, E, H, W, S" https://www.koeblergerhard.de/afries/afries_b.html; IPA: Monosyllable read as written, like the row's ful /ful and hals /hals; same word as the filled Gothic brusts / Old Saxon briost cells
     pmng: ["*kökön", "køkøn"],  // EDAL, StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kökön Meaning: breast (fem.), nipple ... Written Mongolian: kökü(n), köke(n) (L 482, 483) Middle Mongolian: kokan (SH), keuke (IM), kukän (MA) Khalkha: xöx" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=nipple&method_meaning=substring; IPA: ö = ø as the row's *köke /køke
     p_tun: ["*xuku-n", "xukun"],  // EDAL, StarLing Tungus-Manchu etymology database (tunget) "Proto-Tungus-Manchu: *xuku-n / *kuku-n Meaning: breast (fem.) ... Evenki: ukun Even: Negidal: öxön / ökön ... Ulcha: kue(n), kuku(n) ... Nanai: kū(n) Oroch: oko(n)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=breast&method_meaning=substring; IPA: x = x as the row's *xosī-kta /xosiːkta; suffix hyphen dropped
+    ar_sd: ["شطر", "ʃatˤur"],  // Dickins, Sudanese Arabic dictionary (xlsx); Amery 1905 'Breast ... of older woman: Shatur, pl. shutur' "breast (of woman)\bosom (of woman) | ∫aTur | ∫iTuwr" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization ∫aTur: ∫ = ʃ, T = tˤ
+    krc: ["эмчек", "emtʃek"],  // French Wiktionary, translation table of sein "{{trad|krc|джукка}} {{trad|krc|эмчек}}" https://fr.wiktionary.org/wiki/sein; IPA: Regular Karachay-Balkar Cyrillic orthography (ч=/tʃ/)
+    fur: ["tete", "ˈtete"],  // French Wiktionary, translation table of sein "{{trad|fur|pet}} {{trad|fur|sen}} {{trad|fur|stomi}} {{trad|fur|tete}}" https://fr.wiktionary.org/wiki/sein; IPA: Regular Friulian orthography, penultimate stress as in the row's aghe /ˈaɡe
+    kpv: ["нёнь", "ɲoɲ"],  // Giellatekno dict-kpv-rus (N_kpvrus.xml) "нёнь :: грудь, груди; нёнь йӧв 'грудное молоко'; нёнь сетны кагалы 'дать ребёнку грудь'"; IPA: row orthography rule: нь/нё = palatal ɲ (ань aɲ), ё=o after palatal
+    oc: ["popa", "ˈpupɔ"],  // French Wiktionary (kaikki frwiktionary Occitan) "popa noun \ˈpupo̯\ :: Mamelle, sein."; IPA: Wiktionary pronunciation, final vowel written ɔ as in the row (aiga ˈajɡɔ)
+    njo: ["mama", "mama"],  // STEDT (Marrison 1967; Bruhn 2014), Ao (Chungli) "ma◦ma | breast | Marrison 67 Naga; ma²ma² | breast | Ao (Chungli) | Bruhn 14 PCN"; IPA: Bruhn 2014 transcription without tone numbers
+    tsj: ["numa", "numa"],  // STEDT (Andvik 1993; Egli-Roduner nu), Tsangla (Central) "nu◦ma | breast (woman's) | Tsangla (Central) | Andvik 93"; IPA: Andvik's phonemic transcription
+    an: ["teta", "ˈteta"],  // Aragonese Wikipedia article 'Peito' (teta marked DACC; the pages 'Teta' and 'Mama' redirect to it) "O peito ... mama{{DACC}}, teta{{DACC}} u popa{{DACC}} ye a rechión ventral superior d'o tronco ... Os peitos d'o cuerpo d'as fembras contienen glandulas mamarias que secretan leit" https://an.wikipedia.org/wiki/Peito; IPA: Regular Aragonese spelling, stress on the second-to-last syllable (same as the row's gato /ˈɡato/)
+    ast: ["teta", "ˈteta"],  // Diccionariu de la Llingua Asturiana (DALLA), s.v. teta "teta, la: sust. Muérganu femenín [que da lleche]. ... Dar la teta, alimentar [la madre al neñu cola lleche de so]." https://www.diccionariu.alladixital.org/; IPA: Regular Asturian orthography, paroxytone
+    vot: ["nännä", "ˈnænːæ"],  // Vadja keele sõnaraamat (EKI Votic dictionary), s.v. nännä "nännä P M Kõ Lu Li I ... 1. (naise) rind | vn (женская) грудь P itkuri-laχs enäp nännää imeb" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=nisa&F=V&C06=et; IPA: Row orthography: ä = æ, nn = nː, initial stress (seltšä ˈseltʃæ)
+    rsk: ["перш", "pɛrʃ"],  // English Wiktionary via kaikki (Pannonian Rusyn) "перш noun :: breast (female milk-producing organ) :: [ˈpɛrʃ]"; IPA: Source IPA
+    psem: ["*ṯa/ud-", "θa/ud"],  // Militarev & Kogan, Semitic Etymological Dictionary I, via StarLing Tower of Babel 'Semitic etymology' (semet) no. 2229 "Proto-Semitic: *t_a/ud- ... Meaning: (woman's) breast. Ugaritic: t_d 'weibl. Brust, Euter'; Hebrew: šād (du. šādayim) 'Brust'; Syrian Aramaic: tǝdā 'mamma'; Arabic: t_ady-, t_idy- 'mamelle, téton (de femme)'; Mehri: t_ód" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=breast; IPA: Reconstruction notation as printed (StarLing t_ = ṯ); row writes ṯ as θ (snake *baṯan- /baθan, snow *ṯalg- /θalɡ); the a/u vowel alternative kept as the source gives it
+    pmay: ["*ʔiim", "ʔiːm"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), TIT section pp. 376-379 "pM *7iim — WASw 7im.il 'teta, chichi, pecho de mujer'; YUK iim 'teta, chichi, pecho de mujer'; QAN im ...; MCH 7i:m 'teta, chiche'; TUZ 7i:m // breast [ETR]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman writes the glottal stop as 7; row writes ʔ (*ʔukʼ, *ʔutz) and a doubled vowel as long (*tyaq.iinh /tʲaqiːŋ)
   }
 };

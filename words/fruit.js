@@ -666,6 +666,20 @@ WORDS.fruit = {
     tsi: "plain",
     p_tun: "plain",
     arc: "piry",
+    ps: "plain",
+    hak_tw: "guo",
+    dtp: "plain",
+    sgs: "plain",
+    krc: "plain",
+    cnh: "sej",
+    tsj: "plain",
+    adi: "plain",
+    wym: "plain",
+    win: "plain",
+    chy: "plain",
+    liv: "plain",
+    cay: "plain",
+    p_dra: "plain",
   },
   family2: {
     tl: "fructus",
@@ -1302,5 +1316,19 @@ WORDS.fruit = {
     tsi: ["maaya ḵʼamksiwah", "maːja qʼamksiwah"],  // FirstVoices Sm'algyax dictionary "maaya ḵ'amksiwah | fruit" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=fruit&domain=translation&types=word; IPA: row rules aa→aː, y→j, ḵʼ→qʼ
     p_tun: ["*tube-", "tube"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL) "Proto-Tungus-Manchu: *tube- Meaning: 1 fruit 2 berry 3 blue-berry ... Spoken Manchu: t́ufǝxi, t́uvǝxī 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=fruit&method_meaning=substring; IPA: Reconstruction notation read as written
     arc: ["פֵּירָא", "peːraː"],  // Comprehensive Aramaic Lexicon (CAL), lemma pyr N (fruit) "pyr, pyrˀ (pēr, pērā) n.m. fruit — JLAtg, CPA, Syr, JBA ...; TgJ Mi4:4 תְחוֹת פֵירֵי גוּפנוֹהִי 'beneath the fruit of his vines'" https://cal.huc.edu/oneentry.php?lemma=pyr%232%20N&cits=all; IPA: CAL vocalisation pērā, emphatic state like the row's מַיָּא majjaː
+    ps: ["مېوه", "mewa"],  // zh.wiktionary '水果' (Pashto, tr=mewá) "{{t|ps|مېوه|f|tr=mewá}}" https://zh.wiktionary.org/wiki/水果; IPA: Source transliteration mewá with final stress; ې=e, و=w, final ه=a [verifier: Confirmed {{t|ps|مېوه|f|tr=mewá}}. The row samples carry no stress marks (obə, oɾ, moɾ), so the stress mark is removed to match the row style.]
+    hak_tw: ["果子", "ko˧˩ tsɨ˧˩"],  // 教育部臺灣客家語常用詞辭典 entry 04334 果子 (via moedict.tw Hakka API) "可以生食，內含有漿液的植物果實。 四縣 go³¹zii³¹" https://www.moedict.tw/:果子; IPA: Dictionary's Sixian go³¹zii³¹ (g=/k/, z=/ts/, ii=/ɨ/), tone ³¹ = ˧˩ as in the row's 水 /sui˧˩/
+    dtp: ["tuaʼ", "tuaʔ"],  // Malay Wiktionary, Kadazandusun 'tua'' (also tua'ua' 'buah-buahan') "tua' — noun — buah" https://ms.wiktionary.org/wiki/tua%27; IPA: Row orthography: final ʼ=/ʔ/ (tanaʼ /tanaʔ/). Apostrophe written as ʼ as in the row
+    sgs: ["vaisios", "vaisʲɔs"],  // Czech Wiktionary, Samogitian 'vaisios' "vaisios — noun — plod" https://cs.wiktionary.org/wiki/vaisios; IPA: Row orthography: i before a vowel marks palatalisation (Paukštiu /paukʃtʲu/), o=/ɔ/
+    krc: ["кёгет", "køˈɡet"],  // French Wiktionary 'fruit', translations "* {{T|krc}} : {{trad|krc|кёгет}}" https://fr.wiktionary.org/wiki/fruit; IPA: Row orthography: кё=/kø/ (кёк /køk/), stress on the last syllable
+    cnh: ["thei", "tʰei"],  // STEDT lexicon, Van Bik 2009 Proto-Kuki-Chin (KVB-PKC), Lai (Hakha) "thây | fruit | Lai (Hakha) | VanBik 09 PKC (rn=443389)" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=fruit&lg=Lai%20(Hakha); IPA: Van Bik phonemic transcription thây. His 'ay' is the Lai spelling 'ei': eat ʔây = row eat ei /ei/. Tone dropped because the row writes no tones.
+    tsj: ["se", "se"],  // STEDT lexicon: Andvik 1993 (Tsangla, Central/Bhutan); Zhang Jichuan 1986 (Motuo) "se | fruit | Tsangla (Central) | Andvik 93; se⁵⁵ | fruit | Tsangla (Motuo) | Zhang Jichuan 86" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=fruit&lg=Tsangla; IPA: Phonemic transcription in Andvik 1993. The row writes no tones.
+    adi: ["aye", "aje"],  // STEDT lexicon: Sun 1993 HCST; Matisoff 1985 GSTC (Padam-Mishing [Abor-Miri]) "a-je | fruit | Padam-Mishing [Abor-Miri] | Sun J 93 HCST; a-ye | fruit | Matisoff 85 GSTC" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=fruit&lg=Padam; IPA: Sun's phonemic a-je is the IPA. The spelling uses y for /j/, as in Matisoff's a-ye.
+    wym: ["öbst", "øpst"],  // pl.wiktionary 'öbst' (język wilamowski), refs Latosiński 1909 p.299, Gara 2003 (alt. spelling öpst, Mojmir 1930 p.313) "öbst — rzeczownik, rodzaj nijaki: (1.1) owoce; ortografie: öpst" https://pl.wiktionary.org/wiki/%C3%B6bst; IPA: Row orthography ö = ø (mönd /mønt/); b devoiced before st as the variant spelling öpst shows and as the row devoices (kynd /kɨnt/)
+    win: ["haas", "haːs"],  // Helmbrecht & Lehmann, Hocąk Learner's Dictionary (ASSidUE 21) "háas n. fruit, berries, berry. ... Haasra hokirác haanįwį. 'We have all sorts of fruits.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular Hocąk orthography (aa = aː)
+    chy: ["mene", "mene"],  // Cheyenne Dictionary (Fisher, Leman, Pine, Sanchez; cheyennelanguage.org lexicon) "mene 1 • ni. berry. The original meaning of 'berry' was semantically extended to other 'fruit'. ... 2 • na. fruit. (English index: fruit → mene)" https://www.cheyennelanguage.org/dictionary/lexicon.php?letter=06; IPA: regular Cheyenne orthography, no pitch marks on headword
+    liv: ["pūvīļa", "ˈpuːˌviːʎɑ"],  // GiellaLT dict-fin-liv (N_finliv.xml) + English Wiktionary 'pūvīļa' "fin-liv: hedelmä → pūvīļa; Wiktionary: pūvīļa, noun, fruit (that grows on trees, bushes, etc.), /ˈpuːˌviːʎɑ/, pū (tree) + vīļa (crop)" https://github.com/giellalt/dict-fin-liv; IPA: Wiktionary pronunciation
+    cay: ["ohyaʼ", "ohjaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, Noun dictionary "[ahya] ohyaˀ ‘fruit’" https://langsci-press.org/catalog/book/398; IPA: Cayuga orthography as in row (y = j, ˀ = ʔ)
+    p_dra: ["*kāj-", "kaːj"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *kāj- Meaning: fruit; bear fruit" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=fruit&method_meaning=substring; IPA: Reconstruction notation; j = j as in row's hair *majir /majir
   }
 };

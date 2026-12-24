@@ -879,6 +879,23 @@ WORDS.woman = {
     frr_amr: "wib",
     ko_jeju: "nu",
     ja_edo: "plain",
+    pt_ao: "mulier",
+    fr_cm: "femina",
+    bjn: "plain",
+    mad: "plain",
+    shy: "plain",
+    kbp: "plain",
+    srr: "plain",
+    tem: "plain",
+    hif: "awrat",
+    kpe: "plain",
+    frp: "femina",
+    p_tun: "plain",
+    pkar: "plain",
+    p_sit: "plain",
+    p_kor: "plain",
+    p_dra: "plain",
+    pmay: "plain",
   },
   family2: {
     sd: "awrat",
@@ -1736,5 +1753,22 @@ WORDS.woman = {
     frr_amr: ["wüf", "vʏf"],  // English Wiktionary North Frisian wüf, labelled Föhr-Amrum and Mooring (kaikki.org dump) "wüf (Föhr-Amrum, Mooring) feminine: woman (adult female human); wife" https://en.wiktionary.org/wiki/wüf; IPA: Same word and IPA as the sister frr row's wüf /vʏf/; w = v as row weeder /ˈveːdər/
     ko_jeju: ["여재", "jʌdʑɛ"],  // English Wiktionary Jeju 여재 (kaikki.org Jeju dump), Jeju City pronunciation "여재 — woman; girl; lady; female. Cognate with Korean 여자. IPA (Jeju City) [jəd͡ʑæ], also 여제 [jəd͡ʑe]" https://en.wiktionary.org/wiki/여재; IPA: Wiktionary Jeju City IPA, respelled in row notation (ㅓ = ʌ, ㅐ = ɛ as row 남저 /namdʑʌ/, 고냉이 /konɛŋi/)
     ja_edo: ["女", "onna"],  // 精選版 日本国語大辞典 (kotobank), おんな【女】 "おんな をんな【女】〘名詞〙(「をみな（女）」の変化した語) ① 年齢に関係なく、女性。婦人。... ⑤ 下女。女中。〔随筆・守貞漫稿（1837‐53）〕 ⑦ 女性の容貌、器量。「然様して女(ヲンナ)も大層美いさうですから」(人情本・花暦封じ文（1866頃）) ... ヲミナも平安時代にヲンナと変化し、女性一般を指すようになった" https://kotobank.jp/word/%E5%A5%B3; IPA: Edo reading をんな = onna (wo merged with o); moraic nasal ɴ as the row (本 /hoɴ/) [verifier: I fetched the entry. It confirms をんな as the general word for woman (from the Heian period on), with Edo citations (洒落本・船頭深話 1802; 人情本・花暦封じ文 c.1866, 女(ヲンナ)). The]
+    pt_ao: ["mulher", "muˈʎɛɾ"],  // Dicionário Priberam mulher + en.wiktionary mulher "mulher: 1. Ser humano do sexo feminino ou do género feminino" https://dicionario.priberam.org/mulher; IPA: European-norm IPA as the pt row's mulher muˈʎɛɾ
+    fr_cm: ["femme", "fam"],  // fr.wiktionary femme "'''femme''' {{pron|fam|fr}}" https://fr.wiktionary.org/wiki/femme; IPA: Wiktionary IPA, as fr / fr_ci femme fam
+    bjn: ["bibinian", "bibinian"],  // German Wiktionary 'Frau', translation table "*{{bjn}}: {{Ü|bjn|bibinian}}" https://de.wiktionary.org/wiki/Frau; IPA: Transparent Banjar Latin orthography; the row writes surface and IPA the same for such words (hintalu /hintalu/, puhun /puhun/)
+    mad: ["bâbinèʼ", "bɤbinɛʔ"],  // German Wiktionary 'Frau', translation table {{Ü|mad|bâbinè'}} "*{{mad}}: {{Ü|mad|bâbinè'}}" https://de.wiktionary.org/wiki/Frau; IPA: Madurese orthography as the row reads it: â = ə, è = ɛ, apostrophe = ʔ (row: aèng /aɛŋ/, embuʼ /əmbuʔ/) [verifier: The word is confirmed in the de 'Frau' table. Two details are wrong for this row. The row writes â as ɤ, not ə (bhâsa /bʱɤsa/, jhârân /dʒʱɤrɤn/, ojhân /ɔdʒʱɤn/)]
+    shy: ["tameṭṭut", "tamətˤːut"],  // French Wiktionary, entry 'tameṭṭut' (chaoui), plural timeṭṭat or tulawin, Lingua Libre audio from Batna "tameṭṭut (au pluriel : timeṭṭat ou tulawin) # Femme." https://fr.wiktionary.org/wiki/tame%E1%B9%AD%E1%B9%ADut; IPA: Row rules: e = ə, ṭṭ = tˤː (row imeṭṭi /imətˤːi, taseṭṭa /tasətˤːa)
+    kbp: ["halʋ", "halʊ"],  // French Wiktionary 'halʋ' (kabiyè), refs LFKE 1974, DKF 2014 "halʋ (pl.= halaa) # Femme. # Épouse." https://fr.wiktionary.org/wiki/hal%CA%8B; IPA: Wiktionary types the vowel as ʋ; the row writes this Kabiye vowel as ʊ (sɛmʊʊ /sɛmʊː), so it is shown as halʊ /halʊ/ [verifier: Word confirmed: halʋ 'Femme; Épouse'. But the kbp row writes the letter ʋ in surfaces and ʊ only in IPA (wife=halʋ /halʊ/, man=abalʋ /abalʊ/), so the surface sh]
+    srr: ["tew", "teʷ"],  // Rosetta Project, Serer-Sine Swadesh List "woman: teʷ" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Source phonetic form kept as IPA; the surface is written tew
+    tem: ["wunibom", "wunibom"],  // Rosetta Project, Temne Swadesh List "woman: wúnibom; woman: wuni˗bom" https://archive.org/download/rosettaproject_tem_swadesh-1/tem.txt; IPA: Both list forms agree; toneless as in the row
+    hif: ["aurat", "əurət"],  // English–Fiji Hindi Dictionary (archive.org) and Fiji Hindi–English Dictionary "woman n. aurat [from Urdu]; (FH–E) 'woman, wife [from Urdu]'" https://archive.org/details/english-fiji-hindi-dictionary; IPA: row orthography: au=/əu/ (sau /səu/), short a=/ə/ (baraf /bərəf/)
+    kpe: ["nɛni", "nɛni"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon and Learning Procedures (ERIC ED217690), lexicon "neni — woman, wife; Pl. neyaa 'women' (the OCR drops ɛ); same word as the row's wife=nɛni" https://archive.org/details/ERIC_ED217690; IPA: surface===ipa convention of the kpe row; spelled the same as the row's existing wife=nɛni
+    frp: ["fèna", "ˈfɛna"],  // en.wiktionary 'fèna' (Franco-Provençal, ORB; refs DFP 'femme', LTA 17910); fr.wiktionary 'fèna' (frp: Femme) "'''fenna''' {{pron|ˈfɛn.na|frp}} {{f}} # {{valdôtain}} Femme." https://fr.wiktionary.org/wiki/fenna; IPA: IPA stated in fr.wiktionary. Note: Valdôtain spelling; the ORB form fèna has no stated IPA [verifier: The frp row uses ORB spelling (tèrra, broular, lévro, cultura), but the draft gave the Valdôtain local spelling fenna, which comes from a dialect source. Both W]
+    p_tun: ["*asī", "asiː"],  // EDAL Tungus-Manchu etymology (starlingdb.org /data/alt/tunget) "Proto-Tungus-Manchu: *asī Meaning: 1 wife of elder brother 2 woman 3 wife ... Evenki: asī 2; Even: asị 2; Negidal: asī 2; Orok: asị 2; Nanai: aśa 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=woman&method_meaning=substring; IPA: ī → iː as in the row (*ŋāla → ŋaːla)
+    pkar: ["*kal-", "kal"],  // Starostin, Kartvelian etymology database (starlingdb.org /data/kart/kartet; after Klimov ЭСКЯ) "Proto-Kartvelian: *kal- Russian meaning: женщина English meaning: woman Georgian: kal- Laz: kale" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=woman&method_meaning=substring; IPA: Row writes the root without asterisk and hyphen (*deda- → deda)
+    p_sit: ["*mow", "mow"],  // STEDT (Matisoff), etymon #1620 (cf. HPTB pp. 223, 227; STC#297) "[1620,173,"Female",...,"mow","WOMAN / FEMALE RELATIVE / FEMININE SUFFIX",2,"PTB"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=woman; IPA: STEDT protoform as written, like the row's *s-nəw → s-nəw
+    p_kor: ["*kyəcip", "kjəcip"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *kjǝ̄-čìp Meaning: woman Modern Korean: kjēǯip Middle Korean: kjǝ̄čìp" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=woman&method_meaning=substring; IPA: Row conventions: ǝ → ə, č → c (*čà- → *ca-), glide y/j (*syəm /sjəm), accents and morpheme hyphen dropped (*s-kòrí → *skori)
+    p_dra: ["*peṇ", "peɳ"],  // English Wiktionary (via kaikki.org) Reconstruction:Proto-Dravidian/peṇ and Tamil பெண் etymology; StarLing dravet *peṇ- 'female' "*peṇ Noun [Proto-Dravidian] female; Tamil பெண்: From Proto-Dravidian *peṇ. Cognate with Old Kannada ಪೆಣ್ (peṇ), Kannada ಹೆಣ್ಣು (heṇṇu), Malayalam പെൺ (peṇ), Tulu ಪೊಣ್ಣು (poṇṇu)" https://kaikki.org/dictionary/All%20languages%20combined/meaning/p/pe/peṇ.html; IPA: ṇ = ɳ as the row's *kaṇ /kaɳ
+    pmay: ["*ʔix", "ʔiʃ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 80 "pM *7ix WASw 7ix=, 7ux= hembra; CHJ ix mujer, esposa // woman; QAN ix mujer // woman; AKA ix mujer; POP ix mujer // woman" http://www.famsi.org/reports/01051/pmed.pdf; IPA: 7 = ʔ; x = ʃ as the row's *xikin → ʃikin
   }
 };

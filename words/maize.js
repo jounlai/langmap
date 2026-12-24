@@ -754,6 +754,18 @@ WORDS.maize = {
     pau: "mahiz",
     aau: "plain",
     dsh: "plain",
+    mag: "makka",
+    ar_lb: "grain",
+    dyu: "plain",
+    mey: "plain",
+    nhe: "plain",
+    nhw: "plain",
+    crn: "plain",
+    fax: "grain",
+    huv: "plain",
+    toj: "ixim",
+    chf: "ixim",
+    tlh: "plain",
   },
   family2: {
     zh_tj: "other",
@@ -1493,5 +1505,17 @@ WORDS.maize = {
     pau: ["mais", "mais"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "mais — corn. n. S [Spanish loan]" https://tekinged.com/?lookup=corn&direction=ep; IPA: Transparent orthography, no ambiguous e.
     aau: ["simonpiy", "simonpij"],  // Abau Dictionary (SIL PNG, Webonary) "simonpiy n corn" https://www.webonary.org/abau/; IPA: row rule y→j (cf. ahney /ahnej)
     dsh: ["arlombo", "arlombo"],  // Daasanach Dictionary (Webonary) "arlómbo N maize; corn mahindi" https://www.webonary.org/daasanach/; IPA: row orthography = IPA, tone accents dropped as in row
+    mag: ["मकै", "məkəi"],  // Grierson, Bihar Peasant Life (1885), ch. V §983 "983. Indian corn or maize (zea mays) is makai or makaiya. It is also called janera in the west and jinora in Patna" https://archive.org/details/cu31924072688025; IPA: Grierson romanization makai; vowels as in the mai row मकै məkəi [verifier: §983 says 'Indian corn or maize (zea mays) is makai or makaiya'. Grierson writes short-i 'ai' for ऐ, so his makai is मकै, not मकई (which would be read məkəiː). ]
+    ar_lb: ["درة", "ˈduɾa"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), 1901, vocabulary "maize, n. dara (dura)." https://archive.org/details/cu31924026888903; IPA: Crow's variant dura, the same form ar_sy already uses from Crow. The row writes r as ɾ.
+    dyu: ["kaba", "kaba"],  // Delafosse 1901, vocabulaire français-dyoula "maïs, mosononyô; kaba." https://archive.org/details/essaidemanuelpra00delauoft; IPA: Plain orthography, tones dropped, as in the row.
+    mey: ["مكة", "ˈmakka"],  // Basic English-Hassaniya Dictionary, page 18, page image checked "Corn : Makka (f) مكّة" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Makka. The geminate is written double, as in the row (ˈmijja). Note: the source is in American English, where 'corn' means maize.
+    nhe: ["sintli", "ˈsintɬi"],  // es.wiktionary 'sintli' (nhe section) and 'maíz' translations; en.wiktionary 'sintli' "== nhe == sustantivo: maíz; es maíz: {{t|nhe|t1=sintli}}; en: alternative spelling of cintli (corn)" https://es.wiktionary.org/wiki/sintli; IPA: Nahuatl spelling: tl = /tɬ/, penultimate stress, as in the row's xochitl /ʃoːtʃitɬ
+    nhw: ["sintli", "ˈsintɬi"],  // es.wiktionary 'sintli' (nhw section) and 'maíz' translations "== nhw == sustantivo (cereales): maíz.; es maíz: {{t|nhw|t1=sintli}}" https://es.wiktionary.org/wiki/sintli; IPA: Nahuatl spelling: tl = /tɬ/, penultimate stress, as in the row's mixtli /ˈmiʃtɬi
+    crn: ["yúuri", "ˈjuːɽi"],  // fr.wiktionary yúuri (cora), ref. CoraSIL "yúuri — (Botanique) Maïs, épi de maïs." https://fr.wiktionary.org/wiki/yúuri; IPA: Regular Cora orthography (y=j, doubled vowel long as in naana /naːna); the row leaves out the accent [verifier: fr.wiktionary yúuri 'Maïs, épi de maïs' (CoraSIL) is confirmed. But the Cora row writes r as ɽ and marks accented stress (xúureʼe /ˈʃuːɽeʔe/, seeri /seːɽi/, tzú]
+    fax: ["millu", "ˈmiʎu"],  // DICCIONARIU A FALA (2021) "millu m. [LMV] maíz." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: ll = ʎ as in the row's ollu /ˈoʎu/
+    huv: ["os", "os"],  // Diccionario huave de San Mateo del Mar (SIL 1981), Spanish–Huave index "maíz m 1. os 2. tajüin (amarillo)" https://archive.org/details/huavesanmateodiccionario; IPA: Regular orthography
+    toj: ["ʼixim", "ʔiʃim"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "maíz, ‘ixim, ‘iximal. - No tenemos maíz, mey kiximtik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: x = ʃ as in the row's mix /miʃ/, ʼ = ʔ
+    chf: ["ixim", "iʃim"],  // Diccionario Chontal de Tabasco (SIL) "ixim s maíz Ya ca xe ca mane' ..." https://archive.org/details/chontaltabascodiccionario; IPA: x = ʃ as in the row's yäx /jɨʃ/
+    tlh: ["meyIS tIr", "mɛjɪʂ tʰɪr"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source TNK "meyIS tIr | n:food,terran | sweet corn (Terran grain) | note: This is what Klingons would call Terran sweet corn (maize). | TNK" https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: e=ɛ, y=j, I=ɪ, S=ʂ, t=tʰ; space kept like the airplane cell muD Duj
   },
 };

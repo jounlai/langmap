@@ -963,6 +963,7 @@ WORDS.rice = {
     bxd: "plain",
     blk: "plain",
     otk: "plain",
+    csb: "oryza",
   },
   routes: {
     oryza: {"color":"#2563eb","emoji":"🏛️","en":"Ancient Greek ὄρυζα (rice, riz, Reis)","ja":"古代ギリシア語 ὄρυζα (rice, riz, Reis)","ko":"고대 그리스어 ὄρυζα (rice, riz, Reis)","zh":"古希腊语 ὄρυζα (rice, riz, Reis)","yue":"古希臘語 ὄρυζα (rice, riz, Reis)","vi":"tiếng Hy Lạp cổ ὄρυζα (rice, riz, Reis)","th":"ภาษากรีกโบราณ ὄρυζα (rice, riz, Reis)","id":"Yunani Kuno ὄρυζα (rice, riz, Reis)","hi":"प्राचीन यूनानी ὄρυζα (rice, riz, Reis)","de":"altgriechisch ὄρυζα (rice, riz, Reis)","fr":"le grec ancien ὄρυζα (rice, riz, Reis)","it":"il greco antico ὄρυζα (rice, riz, Reis)","es":"el griego antiguo ὄρυζα (rice, riz, Reis)","pt":"o grego antigo ὄρυζα (rice, riz, Reis)","ru":"древнегреческое ὄρυζα (rice, riz, Reis)","uk":"давньогрецьке ὄρυζα (rice, riz, Reis)","ar":"اليونانية القديمة ὄρυζα (rice، riz، Reis)","he":"היוונית העתיקה ὄρυζα (rice, riz, Reis)","sw":"Kigiriki cha Kale ὄρυζα (rice, riz, Reis)"},
@@ -1898,5 +1899,6 @@ WORDS.rice = {
     bxd: ["tʃʰɔn55", "tʃʰɔn˥˥"],  // STEDT lexicon, Bola (Luxi), source TBL = Huang Bufan et al. 1992 藏缅语族语言词汇, item 0439 (米); the same item lists kauʔ³¹ʃɿ³⁵ 'rice (unhusked)' and ta⁵⁵ 'rice (cooked)' separately "Bola (Luxi) | tʃhɔn⁵⁵ | rice | TBL 0439.32" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=rice; IPA: Huang 1992 transcription; aspiration h written ʰ as in the row (kʰauŋ55); tone 55 → ˥˥.
     blk: ["ဟူ", "hṳ˧˩"],  // STEDT lexicon, Pa-O, source DBS-PaO (Solnit); corroborated by GHL-PPB Northern Pa-O hu⁶ 'husked rice'. Same source separates dɛ̀n 'rice, cooked' and bɨ̀ khû 'rice, unhusked' "Pa-O | hù | rice, husked | DBS-PaO; Pa-O (Northern) | hu⁶ | husked rice | GHL-PPB E.19" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=rice; IPA: DBS grave (low) tone = row's unmarked low breathy ˧˩ (DBS thì = row ထီ tʰi̤˧˩, sè 'horse' = row သေ se̤˧˩, là 'moon' = row လာ la̤˧˩).
     otk: ["𐱃𐰆𐱃𐰆𐰺𐰴𐰣", "tuturqan"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. tuturka:n (archive.org) "tuturka:n 'rice'; spelt clearly with -k- in TT VIII and Kaş. ... Uyğ. viii ff. Bud. ... Civ. aşı tuturkan tetir 'its (appropriate) food offering is said to be rice' VII 14, 28: Xak. xı tuturka:n al-uruz 'rice'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's reading tuturka:n, k before back a = q as in the row's quruɣ; runic back-series letters
+    csb: ["riz", "ris"],  // Polish Wiktionary (kaikki plwiktionary język kaszubski) "riz noun :: ryż"; IPA: regular Kashubian orthography with word-final devoicing (pies pjɛs)
   }
 };

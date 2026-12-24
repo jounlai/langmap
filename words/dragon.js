@@ -663,6 +663,10 @@ WORDS.dragon = {
     ers: "plain",
     bca: "plain",
     zh_han: "long",
+    dar: "azhdaha",
+    ia: "draco",
+    p_viet: "long",
+    p_kor: "plain",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1267,5 +1271,9 @@ WORDS.dragon = {
     ers: ["rɿdzɛ", "rɿ˧˧dzɛ˥˥"],  // Sun 1991 (lexibank suntb), Ersu = row source (water dʒo⁵⁵, mountain nbi⁵⁵ match) "Ersu dragon 龙: rɿ³³dzɛ⁵⁵"; IPA: Sun IPA, tone letters; surface toneless as row
     bca: ["nv", "nv˨˩"],  // Sun 1991 (lexibank suntb), Jianchuan Bai = row source (fog mɯ²¹kõ⁴², sea ko²¹ match) "Bai (Jianchuan) dragon 龙: nv²¹"; IPA: Sun IPA; row keeps Sun's v vowel (belly fv /fv˦˦)
     zh_han: ["龍", "roŋ"],  // StarLing Chinese characters database (Starostin), bigchina, 龍 "Character: 龍 ... Western Han Chinese: roŋ Eastern Han Chinese: roŋ ... Middle Chinese: löuŋ ... English meaning: dragon" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/china/bigchina&text_character=龍; IPA: Starostin's Eastern Han reading as given
+    dar: ["аждагьа", "aʒdaha"],  // Russian Wiktionary, entry аждагьа (Dargwa section); also the translation table of дракон "аждагьа {{-dar-}} ... # {{мифол.|dar}} дракон; дракон: |dar=[[аждагьа]]" https://ru.wiktionary.org/wiki/аждагьа; IPA: Regular Dargwa Cyrillic orthography (ж=/ʒ/, гь=/h/), same phonemic style as the row's шин /ʃin
+    ia: ["dracon", "draˈkon"],  // fr.wiktionary 'dragon', de.wiktionary 'Drache', ru.wiktionary 'дракон', pl.wiktionary 'smok' translation tables "{{trad-|ia|dracon}} / {{Ü|ia|dracon}} / |ia=[[dracon]] / interlingua: (1.1) [[dracon]]" https://de.wiktionary.org/wiki/Drache; IPA: Interlingua stress on vowel before final consonant, as row avion /aˈvjon/, coton /koˈton/
+    p_viet: ["*-roːŋ", "-roːŋ"],  // English Wiktionary, Reconstruction:Proto-Vietic/-roːŋ "Borrowed from Old Chinese 龍 (*[mə]-roŋ, 'dragon') (B-S) ... # dragon ... Descendants: Cuoi Cham ʐoŋ², Muong, Vietnamese rồng" https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/-roːŋ; IPA: reconstruction notation as printed; the row keeps the prefix hyphen (*-laːs /-laːs)
+    p_kor: ["*mirɨ", "mirɨ"],  // Starostin, Tower of Babel: Korean etymology (koret), *mìrɨ́ 'dragon' (Nam 233) "Proto-Korean: *mìrɨ́ Meaning: dragon ... Middle Korean: mìrɨ́ Comments: Nam 233" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=dragon&method_meaning=substring; IPA: reconstruction notation; pitch marks dropped (row water *mɨr) [verifier: The word is confirmed. Pitch marks are dropped from the surface as well, as in the row's road *kirh.]
   },
 };

@@ -1002,6 +1002,10 @@ WORDS.left = {
     osa: "plain",
     arp: "plain",
     otk: "sol",
+    st: "plain",
+    tn: "plain",
+    shy: "plain",
+    ptai: "plain",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1959,5 +1963,9 @@ WORDS.left = {
     osa: ["ðáhta", "ðáhta"],  // Osage Dictionary (Webonary 'osage') "𐓍𐒰𐓈𐒰 / 𐓍𐒰́𐓉𐒰 adverb left, leftward, lefthand, on the left" https://www.webonary.org/osage/; IPA: script transliteration (𐓉 = ht)
     arp: ["nowoo3", "nowoːθ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry LEFT "LEFT (left side) nowoo3; to, on the left (side): nowoo3iihiiteeniihi', nowoo3iihi'" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: 3 = θ, oo = oː
     otk: ["𐰽𐰆𐰞", "sol"],  // Gerard Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. so:l "so:l 'left' (opposite to 'right'). S.i.a.m.l.g. ... Uyğ. viii ff. Bud. sol közi 'his left eye' Suv. 595, 12; sol atsız erngek 'the left ring finger' TT V, p. 16" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson's transcription; vowel length is not marked, as in the row's other cells. Runes s¹ o/u l¹, with s¹ = 𐰽 as in 𐰴𐰆𐰽 /quʃ/.
+    st: ["leqele", "leǃele"],  // en.wiktionary Appendix:Bantu Swadesh lists (Southern Sotho); Freelang English-Sesotho; Casalis English-Sotho Vocabulary (1905) "Bantu Swadesh, left: S. Sotho leqele | Freelang: Left Leqele; left letshehadi | Casalis: Left-handed, adj. leqele" https://en.wiktionary.org/wiki/Appendix:Bantu_Swadesh_lists; IPA: Sesotho orthography q = alveolar click ǃ (rows write clicks ǃ, e.g. xh iqanda iǃaːnda)
+    tn: ["molema", "molɛma"],  // Setswana.co.za online dictionary; en.wiktionary Appendix:Bantu Swadesh lists (Tswana) "setswana.co.za: Molema mo-le-ma Left side | Bantu Swadesh, left: Tswana molêma" https://setswana.co.za/dictionary/index.php; IPA: Regular Tswana orthography; vowel quality ê = ɛ from the Swadesh spelling molêma, as the row writes mmê mːɛ
+    shy: ["ẓelmeḍ", "zˤəlmədˤ"],  // French Wiktionary (via kaikki.org frwiktionary Chaoui dump), entry ẓelmeḍ; also listed under fr.wiktionary gauche translations (shy: ẓelmeḍ) "ẓelmeḍ — adj. — Gauche." https://kaikki.org/frwiktionary/Chaoui/; IPA: Row orthography rules: e = /ə/, ẓ = /zˤ/ (yiẓay /jizˤaj/), ḍ = /dˤ/ (ḍar /dˤar/)
+    ptai: ["*zaːj", "zaːj"],  // Pittayaporn 2009, The Phonology of Proto-Tai (Cornell PhD), p. 83 (discussion of 'right'), citing Gedney 1989a: 245 "The CT forms may have been contaminated by *za:jC ‘left’, cf. Lungchow /ɬa:jC2/ (Gedney 1989a: 245)." https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped and : written ː as in the row's Pittayaporn cells [verifier: Confirmed in Pittayaporn 2009: 'The CT forms may have been contaminated by *za:jC ‘left’, cf. Lungchow /ɬa:jC2/ (Gedney 1989a: 245)'. The page marker in the ext]
   },
 };

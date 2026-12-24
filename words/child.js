@@ -753,6 +753,19 @@ WORDS.child = {
     auj: "plain",
     mic: "plain",
     arc: "plain",
+    lmo: "plain",
+    nl_be: "kintha",
+    fr_sn: "infans",
+    pt_mz: "plain",
+    quz: "plain",
+    arn: "plain",
+    bdq: "plain",
+    fax: "plain",
+    toj: "plain",
+    chf: "plain",
+    cjs: "bala",
+    p_sit: "plain",
+    pmng: "plain",
   },
   family2: {
     en_geordie: "barna",
@@ -1487,5 +1500,18 @@ WORDS.child = {
     auj: ["irìw", "iˈriw"],  // van Putten 2014, A Grammar of Awjila Berber, lexicon root RW "irìw [m.] pl. irìwən 'boy, child' — irîu, rijù [Z:IV] — P: ragazzo, bambino; figlio; M: enfant" https://archive.org/details/361-awjila-berber; IPA: van Putten transcription; grave = stress
     mic: ["mijuaʼjiʼj", "midʒuaːdʒiːtʃ"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry mijua'ji'j "mijua'ji'j — Translation: Baby or child; noun animate; Meanings: baby, child; plural mijua'ji'jg 'babies, children'; Pronunciation Guide: mi·ju·aa·jiich" https://www.mikmaqonline.org/entries/m/mijua'ji'j/mijua'ji'j.html; IPA: dictionary pronunciation guide mi·ju·aa·jiich; apostrophe written ʼ (= vowel length) as elsewhere in the row
     arc: ["יָנוֹקָא", "jaːnoːqaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ynwq N "ynwq, ynwqˀ (yānōq, yānōqā) nom.ag. suckling child √ ynq vb. 1 infant, suckling child CPA, Sam, Syr, JBA, LJLA ... (1) child JBA, JBAg" https://cal.huc.edu/oneentry.php?lemma=ynwq%20N; IPA: CAL vocalisation yānōqā; qamats = aː as the row (מַיָּא /majjaː/), emphatic state
+    lmo: ["bagai", "baˈɡaj"],  // it.wiktionary 'bagai' (lombardo; ref. Monti 1845 Vocabolario dei dialetti ... di Como); lmo.wiktionary 'bagai' (dialet Br, CO, MI) "bagai m inv # bambino ... {{IPA|/baˈɡaj/}}; lmo.wiktionary: 'vesser uman sgiovin'" https://it.wiktionary.org/wiki/bagai; IPA: it.wiktionary IPA
+    nl_be: ["kind", "kɪnt"],  // nl.wiktionary 'kind' "{{IPA-nl-standaard|kɪnt}} # mens in de leeftijd tussen 0 en 18 jaar, iemand die nog minderjarig is" https://nl.wiktionary.org/wiki/kind; IPA: nl.wiktionary IPA
+    fr_sn: ["enfant", "ɑ̃fɑ̃"],  // fr.wiktionary 'enfant' "'''enfant''' {{pron|ɑ̃.fɑ̃|fr}} {{mf}}" https://fr.wiktionary.org/wiki/enfant; IPA: Wiktionary IPA; row uses ɑ̃ (sang /sɑ̃)
+    pt_mz: ["criança", "kɾiˈɐ̃sɐ"],  // en.wiktionary 'criança' (Portuguese) "# child (young person)" https://en.wiktionary.org/wiki/criança; IPA: European Portuguese pt-IPA; row uses final ɐ (pimenta /piˈmẽtɐ)
+    quz: ["wawa", "ˈwawa"],  // Spanish Wiktionary, Quechua cuzqueño entry 'wawa' (via kaikki.org eswiktionary dump) "wawa [wawa] — Niño, bebé, guagua, recién nacido o de muy corta edad." https://kaikki.org/eswiktionary/Quechua%20cuzque%C3%B1o/index.html; IPA: Wiktionary pronunciation [wawa], with the row's penultimate stress mark (unu /ˈunu/)
+    arn: ["pichiche", "pitʃitʃe"],  // es.wiktionary 'pichiche' (arn, Grafemario Azümchefe) "pron-graf fone /piˈtʃi.tʃe/; compuesto de pichi 'pequeño' + che 'persona'; sustantivo animado: niño, chico; pl. pichikeche" https://es.wiktionary.org/wiki/pichiche; IPA: Dictionary IPA, with the stress mark removed to match the row (trufken /ʈʂufken)
+    bdq: ["kon", "kɔːn"],  // Banker et al. 1979 Bahnar dictionary (Ban1979:C:409-1), SEAlang MKCD "Ban1979:C:409-1 | kɔɔn | kon | child, offspring | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form kɔɔn in the source, doubled vowel → ː
+    fax: ["mininu / críu", "miˈninu / ˈkɾiu"],  // DICCIONARIU A FALA (2021) "mininu, na 1. m. y f. [LMV] niño, ña. / críu, a m. y f. [LMV] niño, ña, crío, a." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography; accent mark gives stress
+    toj: ["ʼuntik", "ʔuntik"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "niño,-a. 1 - ‘untik. - Un niño, jun ‘untik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: ʼ = ʔ as in the row's ʼixukil /ʔiʃukil/
+    chf: ["chʼok", "tʃʼok"],  // Diccionario Chontal de Tabasco (SIL) "ch'oc 1. s criatura, bebé, infante, nene" https://archive.org/details/chontaltabascodiccionario; IPA: Same spelling as the row's jixik chʼok /hiʃik tʃʼok/; c → k
+    cjs: ["пала", "paˈla"],  // Russian Wiktionary (via kaikki.org ruwiktionary, Шорский), entry пала "пала noun [paˈla] :: ребёнок, дитя" https://kaikki.org/ruwiktionary/Шорский/index.html; IPA: Dictionary transcription [paˈla] stated in the entry
+    p_sit: ["*za-n", "za-n"],  // STEDT etyma database (Matisoff), tag #1012; Wiktionary Reconstruction:Proto-Sino-Tibetan/tsəʔ "1012 PTB 1.1 190 records za-n | CHILD / OFFSPRING / PERSON / NOUN SUFFIX; Wiktionary: Proto-Tibeto-Burman: *tsa-n ~ za-n ("child") (Matisoff, STEDT); *za (Benedict, 1972)" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=child; IPA: STEDT notation as used in the row (night *ya-n /ja-n); letters equal IPA
+    pmng: ["*köw", "køw"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *köw, *köw-ɣün, *kewken Meaning: child, son Russian meaning: ребенок, сын Written Mongolian: köü, köbekün, keüken ... Middle Mongolian: ko'un (HY 29, SH)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=child&method_meaning=substring; IPA: Reconstruction notation, ö = ø as row (*köl / køl); first form printed
   }
 };

@@ -833,6 +833,12 @@ WORDS.monkey = {
     egy_dem: "plain",
     pau: "plain",
     pmay: "batz",
+    zdj: "nkima",
+    arp: "plain",
+    liv: "plain",
+    p_tun: "plain",
+    pmng: "becin",
+    p_jpn: "saru",
   },
   family2: {
     ln: "nkima",
@@ -1624,5 +1630,11 @@ WORDS.monkey = {
     egy_dem: ["ꜥꜥn", "eːn"],  // Coptic Dictionary Online C792 ⲏⲛ, etymology field (TLA Demotic lemma d886) "ⲏⲛ; egy_lemma jꜥnꜥ, demo_lemma 'ꜥꜥn(j)' d886, english 'baboon'" https://coptic-dictionary.org/entry/C792; IPA: Coptic reflex ⲏⲛ, the cop row's monkey cell /eːn/
     pau: ["sikou", "sikou"],  // Palauan Language Online (tekinged.com), Palauan-English dictionary "sikou — monkey; crab eating macaque. n. (also sukerii; mongkii E)" https://tekinged.com/?lookup=monkey&direction=ep; IPA: Transparent orthography, no ambiguous e.
     pmay: ["*bʼaʔtzʼ", "ɓaʔtsʼ"],  // Terrence Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), section MONKEY "MONKEY — pM *b'a7tz' — YUK #baadz mono grande barbado; ITZ b'atz' mono; MOP b'a7atz' mono; EpM <ba-tz'u> /b'a7tz'/ howler monkey; pCh *b'atz' // howler monkey" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's notation: 7 = ʔ, b' = ɓ, tz' = tsʼ, as in the row's *tzʼiʔ /tsʼiʔ/. Note: the reflexes include both generic 'mono' (Itzaj, Mopan) and 'howler monkey'.
+    zdj: ["nkima", "ⁿkima"],  // French Wiktionary 'singe', translations for 'Mammifère' "{{trad-début|Mammifère}} … * {{T|zdj}} : {{trad|zdj|nkima}}" https://fr.wiktionary.org/wiki/singe; IPA: Row orthography: initial nasal + consonant is prenasalised (nfi /ⁿfi/, ntsi /ⁿtsi/)
+    arp: ["heetéʼiʼéít", "heːtéʔiʔéít"],  // Arapaho Lexical Dictionary (Univ. of Colorado) + Cowell et al. 2012 print dictionary "heete'i'eit (na/vai.incorp) "monkey" underlying form: heeté'i'éít ... usage: This is the most polite term for monkey or ape. Print: MONKEY anim. noun; heete'i'eit, 3o3ohkuhu'" https://verbs.colorado.edu/arapaho/public/view_search; IPA: accented underlying form; ee = eː, ' = ʔ as in row (hisítee /hisíteː)
+    liv: ["nǟrkaš", "ˈnæːrkɑʃ"],  // GiellaLT dict-fin-liv (N_finliv.xml) "apina → nǟrkaš" https://github.com/giellalt/dict-fin-liv; IPA: regular Livonian orthography as in row (ǟ = æː as in pǟva /ˈpæːvɑ/, a = ɑ, š = ʃ, initial stress)
+    p_tun: ["*bońa", "boɲa"],  // Starostin, Dybo & Mudrak, EDAL Tungus-Manchu etymology (starlingdb.org /data/alt/tunget) "Proto-Tungus-Manchu: *bońa Meaning: a big monkey ... Spoken Manchu: moni 'monkey'; Literary Manchu: bońo, mońo; Jurchen: bo-noŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=monkey&method_meaning=substring; IPA: Row converts ń → ɲ (*tuńga → tuɲɡa)
+    pmng: ["*mečin", "metʃin"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *mečin ... Meaning: monkey. Written Mongolian: meči(n) (L 531) Middle Mongolian: sor-mǝči (IM) Khalkha: meč Buriat: meše(n) ... Monguor: mećin (SM 237)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=monkey; IPA: Reconstruction as printed; row writes č as tʃ (blood *čisun /tʃisun)
+    p_jpn: ["*saru", "saru"],  // Martin 1987 (JLTT 518) via StarLing Japanese etymology database (japet) "Proto-Japanese: *sàrû ... Meaning: monkey. Old Japanese: saru Middle Japanese: sàrú Tokyo: sáru Kyoto: sàrû Comments: JLTT 518." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\japet&text_meaning=monkey; IPA: Segmental reconstruction; row writes no accent marks, so Martin's pitch marks are left out
   },
 };

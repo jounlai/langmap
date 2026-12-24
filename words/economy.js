@@ -338,6 +338,9 @@ WORDS.economy = {
     ami: "order_people",
     bm: "plain",
     vep: "household",
+    su: "household",
+    shy: "plain",
+    hak_hl: "order_people",
   },
   family2: {
     sr: "household",
@@ -629,6 +632,9 @@ WORDS.economy = {
         ami: "loan",
         bm: "plain",
         vep: "loan",
+        su: "loan",
+        shy: "plain",
+        hak_hl: "loan",
       },
       family2: {
         cs: "own",
@@ -916,6 +922,9 @@ WORDS.economy = {
         ami: "keizai",
         bm: "plain",
         vep: "econ",
+        su: "econ",
+        shy: "plain",
+        hak_hl: "keizai",
       },
       family2: {
         cs: "gospod",
@@ -1204,5 +1213,8 @@ WORDS.economy = {
     ami: ["kicay", "kitsaj"],  // 原住民族語言線上詞典 (e-dictionary.ilrdf.org.tw, ILRDF), Amis (秀姑巒阿美語) "kicay — 經濟 (Japanese 経済 keizai loan)" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography read regularly (c=ts, y=j)
     bm: ["nafasɔrɔsira", "nafasɔrɔsira"],  // Bamadaba Bambara–French dictionary (Corpus Bambara de Référence, maslinych/bamadaba) "\lx nàfasɔrɔsira \ps n \gf économie" https://github.com/maslinych/bamadaba; IPA: Bambara orthography phonemic, row writes surface = IPA without tones
     vep: ["ekonomik", "ˈekonomik"],  // VepKar (Open corpus of Veps and Karelian), dictorpus.krc.karelia.ru "ekonomik — вепсский — существительное (только единственное число) — экономика" IPA: regular Veps orthography with initial stress, as in the row (ˈʃokolad, ˈkofe)
+    su: ["ékonomi", "ekonomi"],  // su.wiktionary ékonomi (cites Danadibrata's Kamus Basa Sunda) "élmu ngatur cara ngagunakeun jeung ngatur kabeungharan (utamina duit) jeung rumah tangga nagara ... basa serapan Perancis; tarjamahan en: economy" https://su.wiktionary.org/wiki/ékonomi; IPA: Regular Sundanese spelling: é = e (plain e would be ə)
+    shy: ["tadams", "tadams"],  // French Wiktionary (fr.wiktionary + Kaikki frwiktionary Chaoui dump), entry 'tadams' (chaoui), Lingua Libre audio from Batna "tadams {{pron|tædæms|shy}} # Économie (ber-formes: تدامس, tadams, ⵜⴰⴷⴰⵎⵙ)" https://fr.wiktionary.org/wiki/tadams; IPA: Wiktionary gives \tædæms\; written with plain a, as the row writes a (aman /aman)
+    hak_hl: ["經濟", "kin˥˧ tsi˩˩"],  // 教育部臺灣客家語常用詞辭典 (g0v moedict-data-hakka export), entry 經濟, 海陸 reading "經濟 海⃞gin⁵³zi¹¹ — 通常指一個國家國民的生產、銷售及分配關係或狀態" https://github.com/g0v/moedict-data-hakka; IPA: Hailu romanization converted with the same mapping as this row's 221 existing cells (g→k, z→ts; tone 53→˥˧, 11→˩˩). It was checked against those cells (e.g. 水 shui²⁴ → ʃui˨˦)
   }
 };

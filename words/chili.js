@@ -625,6 +625,19 @@ WORDS.chili = {
     toj: "iihk",
     huv: "plain",
     tao: "plain",
+    zh_jh: "hot",
+    ibb: "plain",
+    sl: "chilli",
+    ba: "plain",
+    aa: "plain",
+    gcf: "spice",
+    zdj: "plain",
+    yua: "iihk",
+    ch: "plain",
+    ast: "plain",
+  },
+  family2: {
+    zh_jh: "pepper",
   },
   routes: {
     chilli: {"color":"#dc2626","emoji":"🌶️","en":"Nahuatl chīlli (chile, chili, sili)","ja":"ナワトル語 chīlli（chile, chili, sili）","ko":"나우아틀어 chīlli (chile, chili, sili)","zh":"纳瓦特尔语 chīlli（chile、chili、sili）","yue":"納瓦特爾語 chīlli（chile、chili、sili）","vi":"tiếng Nahuatl chīlli (chile, chili, sili)","th":"นาวาตล์ chīlli (chile, chili, sili)","id":"Nahuatl chīlli (chile, chili, sili)","hi":"नाहुआत्ल chīlli (chile, chili, sili)","de":"Nahuatl chīlli (chile, Chili, sili)","fr":"le nahuatl chīlli (chile, chili, sili)","it":"il nahuatl chīlli (chile, chili, sili)","es":"el náhuatl chīlli (chile, chili, sili)","pt":"o náuatle chīlli (chile, chili, sili)","ru":"науатль chīlli (chile, chili, sili)","uk":"науатль chīlli (chile, chili, sili)","ar":"الناواتل chīlli (chile, chili, sili)","he":"הנאוואטל chīlli (chile, chili, sili)","sw":"Kinahuatl chīlli (chile, chili, sili)"},
@@ -1190,5 +1203,15 @@ WORDS.chili = {
     toj: ["ʼich", "ʔitʃ"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "chile, 'ich. — Chile amarillo, k'anal 'ich. — Chile rojo, chakal 'ich" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf orthography; initial ' written ʼ like the row's ʼolom; ch=tʃ
     huv: ["kants", "kants"],  // Stairs Kreger & Scharfe de Stairs, Diccionario huave de San Mateo del Mar (ILV 1981), archive.org huavesanmateodiccionario "cants s 1. el chile (planta y su fruta) 2. la salsa picante" https://archive.org/details/huavesanmateodiccionario; IPA: dictionary c respelled k as the row does; like the row's nakants 'red'
     tao: ["tonggazasi", "toŋɡazasi"],  // 原住民族語言線上詞典 (ILRDF), 雅美語 "tonggazasi | root tonggazasi | 辣椒（通稱）" https://e-dictionary.ilrdf.org.tw/; IPA: Row orthography ng=ŋ (manongit /manoŋit/), z written z as in koza /koza/
+    zh_jh: ["辣椒 / 胡椒", "laʔ˥˥ tɕiaɔ˧˩ / xu˩˧ tɕiaɔ˧˩"],  // Wiktionary Module:dialect synonyms/zh/辣椒 (Nanjing row) + MCPDict 南京總合.tsv "["Nanjing"] = { "胡椒", "辣椒", "大椒" }; 南京: l ⑤…辣 (ɒʔ 入聲5); ts ①焦蕉椒 (iɔo 陰平31); x ②胡湖 (u 陽平13)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/辣椒; IPA: Nanjing syllabary tones 5/31/13 in row spelling (腊 laʔ˥˥, 鸟 niaɔ, 蝴 xu˩˧, 星 ɕiŋ merged initials)
+    ibb: ["ntuen", "ntuen"],  // Kaufman 1972, English–Ibibio index, page image checked "pepper n ǹtùèn ; kind of — n àkpɔ́ (ébòt), ǹtùèn ; 'alligator —' n íbɔ́k ; 'guinea —' n ádúsá" https://archive.org/details/ERIC_ED067960; IPA: In Nigerian usage 'pepper' is the hot Capsicum (the West African peppers have separate names in the same entry). Tones dropped and initial n plain, as in the row's ntim.
+    sl: ["čili", "ˈtʃiːli"],  // SSKJ² / Slovenski pravopis via fran.si, entry 'čili' "číli -ja m (ȋ) 1. feferonu podobna sorta paprike ali njeni drobni koničasti pekoči plodovi" https://fran.si/iskanje?View=1&Query=%C4%8Dili; IPA: SSKJ accent mark ȋ = long stressed i; č = tʃ
+    ba: ["борос", "bʊ̞ˈrʊ̞s"],  // Russian Wiktionary (kaikki ruwiktionary, Bashkir) 'борос' "борос [bʊ̞ˈrʊ̞s] ботан., кулин. перец (растение, плод и приправа)" https://kaikki.org/ruwiktionary/; IPA: IPA given in source
+    aa: ["barbari", "barbari"],  // French Wiktionary (kaikki frwiktionary, Afar) 'barbari' "barbari | noun | Piment." https://kaikki.org/frwiktionary/Afar/index.html; IPA: regular Afar Latin orthography, all letters = IPA values (row: gira /ɡira)
+    gcf: ["piman", "pimã"],  // fr.wiktionary piment, translation table "gcf: piman"; IPA: GEREC orthography as in row, an=ã (sèpan /sɛpã)
+    zdj: ["putu", "putu"],  // fr.wiktionary piment, translation table "zdj: putu"; IPA: regular orthography, surface=IPA
+    yua: ["iik", "iːk"],  // es.wiktionary Maya yucateco iik "iik (noun) /ʔìːk/ :: (Capsicum annum) Chile."; IPA: es.wiktionary IPA, glottal onset and tone dropped per row (iikʼ /iːkʼ)
+    ch: ["donneʼ", "ˈdonneʔ"],  // Wikivoyage Chamorro phrasebook ('donne' - chile pepper'); IKNM/KAM Revised Chamorro-English Dictionary letter D (CNMI spelling donni' 'hot pepper, Capsicum annuum'); Safford 1909 'doné ... Spanish pepper' "donni' n. type of plant: hot pepper. Capsicum annuum. Nå'yi dididi' asiga i denni'. Add salt to the hot pepper." https://natibunmarianas.org/d/; IPA: Regular orthography as in row (kånnoʼ /ˈkɑnnoʔ/: ʼ = ʔ, double consonant kept, penultimate stress) [verifier: Word confirmed, but donniʼ is the CNMI/IKNM spelling. This row uses Guam spelling with final -e (haleʼ, tåkeʼ, díkikeʼ where IKNM has hali', tåki', dikiki'). Gu]
+    ast: ["guindilla", "ɡinˈdiʎa"],  // Diccionariu de la Llingua Asturiana (DALLA), s.v. guindilla "guindilla, la: sust. Pimientu [pequeñu, puntiáu, coloráu y mui picante]." https://www.diccionariu.alladixital.org/; IPA: Row orthography: ll = ʎ (llombu ˈʎombu), gu before i = ɡ, paroxytone
   },
 };

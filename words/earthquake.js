@@ -752,6 +752,10 @@ WORDS.earthquake = {
     gez: "shake",
     tn: "earth",
     st: "earth",
+    yue_ts: "earth",
+    pnt: "shake",
+    szl: "earth",
+    crk: "plain",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1452,5 +1456,9 @@ WORDS.earthquake = {
     gez: ["ድልቅልቅ", "dələqləq"],  // Leslau, Comparative Dictionary of Geʿez (1987), root dlqlq "dələqləq 'shaking (n), violent agitation, rattling, trembling, quaking, tumult, uproar, commotion, tempest, earthquake'; Te. dolaglaq 'earthquake', Tna. dalaglaq 'earthquake'" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Plain reading of the fidel (6th order = ə, q as in the row's ምሥራቅ məsraːq). Note that the noun also covers general 'shaking, tumult'
     tn: ["thoromo ya lefatshe", "tʰoromo ja lefatsʰe"],  // Matumo, Setswana-English-Setswana Dictionary (1993) "earthquake N., thoromo ya lefatshe." https://archive.org/details/setswana-en; IPA: regular Setswana orthography: th = tʰ, tsh = tsʰ (row: ntsho /ntsʰɔ, mmamathwane /mːamatʰwane), y = j
     st: ["tshisinyeho ya lefatshe", "tsʰisiɲeho ja lefatsʰe"],  // Freelang English-Sesotho online dictionary "earthquake (1 results) | earthquake | tshisinyeho ya lefatshe" https://www.freelang.net/online/sesotho.php; IPA: regular Sesotho orthography: tsh = tsʰ (row ntsho /ntsʰɔ), ny = ɲ, y = j
+    yue_ts: ["地震", "ʔei˧˨ tsin˥˥"],  // en.wiktionary Module:dialect synonyms/zh/地震 (Taishan) + en.wiktionary 地, 震 zh-pron (Taicheng) + MCPDict 台山 "["Taishan"] = { "地震", "地牛躝側" }; 地 (Taicheng) /ei³²/, 震 /t͡sin⁵⁵/; MCPDict 台山 地 ʔei6, 震 tsin2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/地震; IPA: Glottal onset written ʔ as row (大 ʔai˧˨); 32 = ˧˨, 55 = ˥˥
+    pnt: ["σεισμός", "siˈzmos"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 17435 "σεισμός (ο) [Ουσιαστικό] Προφορά: σεισμός — ο κλονισμός του εδάφους της γης; Προέλευση: Από το αρχαιοελληνικό σεισμός" https://linguapontica.gr/word/?id=17435; IPA: Regular Greek orthography (ει = i, σ before μ voiced z), accent marks stress
+    szl: ["trzyńśyńy źymje", "tʂɪɲˈɕɪɲɪ ˈʑɪmjɛ"],  // Russian Wiktionary 'землетрясение' translation table (Силезский) "|szl=[[trzyńśyńy źymje]]" https://ru.wiktionary.org/wiki/землетрясение; IPA: Regular Silesian orthography (trz = tʂ, ń = ɲ, ś = ɕ, y = ɪ as row's ôgyń ˈwɔɡɪɲ), penultimate stress
+    crk: ["ᓇᓇᒪᐢᑭᐸᔨᐤ", "nanamaskipajiw"],  // itwêwina Plains Cree dictionary, citing the Alberta Elders' Cree Dictionary (LeClaire & Cardinal 2002) "nanamaskipayiw — an expression used to indicate an earthquake or tremor and means "the ground trembles." (Plains). alt. nanamahcipayiw (Northern) AECD" https://itwewina.altlab.app/search?q=earthquake; IPA: SRO is phonemic (y=j). Syllabics na-na-ma-s-ki-pa-yi-w spelled with the row's final ᐢ and ᐤ (ᐃᐢᑯᑌᐤ). Note: the source calls it an expression ('the ground trembles'), not a noun
   },
 };

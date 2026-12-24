@@ -724,6 +724,29 @@ WORDS.come = {
     ter: "plain",
     auj: "plain",
     vi_mid: "plain",
+    as: "plain",
+    sn: "plain",
+    es_cr: "gwem",
+    es_hn: "gwem",
+    es_ni: "gwem",
+    es_sv: "gwem",
+    es_bo: "gwem",
+    es_py: "gwem",
+    fr_sn: "gwem",
+    nl_be: "gwem",
+    pt_mz: "gwem",
+    nus: "gwem",
+    srr: "plain",
+    sas: "plain",
+    zne: "plain",
+    sm: "plain",
+    ltg: "heyti",
+    cjs: "plain",
+    hts: "jija",
+    slr: "plain",
+    p_sit: "lay",
+    paus: "mari",
+    h_vedic: "gwem",
   },
   family2: {
     ar: "ata",
@@ -1425,5 +1448,28 @@ WORDS.come = {
     ter: ["uketi", "uketi"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "uketi v. vir, veio. Ukeati tikotike ikorokeovo ra kalivono." https://archive.org/details/terenadicionario; IPA: The -ti verb form, like the row's eat and drink. Plain orthographic reading; stress is unmarked in the source
     auj: ["yid", "jid"],  // van Putten, A Grammar of Awjila Berber (2014), glossary Š(-D), Y-D "yi-d [v.vc*.irreg.] ‘to come’ pf. ušá-d ... imp. sg. yīd pl.m. yīdât" https://archive.org/details/awjilaberberagrammarofvanputten; IPA: Source transcription (y = j). Citation/imperative stem, like the row's eat əčč and drink šu
     vi_mid: ["lại", "laj˧˨ʔ"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR) "lại: venho: venio, is. lại đây: vinde cá: venite huc" https://archive.org/details/tu-dien-viet-bo-la; IPA: Row rules: ai = aj (row tay taj), nặng tone ˧˨ʔ
+    as: ["অহা", "ɔɦa"],  // en.wiktionary আহ (Assamese) 'come', conjugation table; en.wiktionary অহা "আহ — # come ... Conjugation: stem আহ (ah); gerund, past participle, agentive অহা (oha) | অহা IPA /ɔ.ɦɑ/" https://en.wiktionary.org/wiki/আহ; IPA: Wiktionary IPA /ɔ.ɦɑ/; same gerund form as the row's other verbs (খোৱা kʰʊa, শুনা xuna), h written ɦ as in the row (হাতী ɦati)
+    sn: ["kuuya", "kuuja"],  // en.wiktionary Appendix:Bantu Swadesh lists (Shona); VaShona Shona dictionary uya "Bantu Swadesh, to come: Shona -uya | VaShona: uya /uja/ verb ... variant: huya ... English translation come" https://vashona.com/en/dictionary/sn/uya; IPA: Dictionary IPA /uja/ with the row's ku- infinitive (kudya kudja)
+    es_cr: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    es_hn: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    es_ni: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    es_sv: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    es_bo: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    es_py: ["venir", "beˈniɾ"],  // en.Wiktionary venir (Spanish), via kaikki.org; general Spanish word, same cell as es_mx/es_gt "venir … verb … to come (move closer to some location (most often closer to the speaker)); IPA /beˈniɾ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA; no regionally variable segment
+    fr_sn: ["venir", "vəniʁ"],  // en.Wiktionary venir (French), via kaikki.org; standard French word as in fr_ci/fr_af "venir … verb … to come (to move from one place to another that is nearer the speaker); IPA /və.niʁ/" https://en.wiktionary.org/wiki/venir; IPA: Wiktionary IPA, dots removed
+    nl_be: ["komen", "ˈkoːmən"],  // en.Wiktionary komen (Dutch), via kaikki.org "komen … verb … to come; IPA /ˈkoːmə(n)/" https://en.wiktionary.org/wiki/komen; IPA: Wiktionary IPA with optional final n kept per the row (slapen ˈslaːpən)
+    pt_mz: ["vir", "viɾ"],  // en.Wiktionary vir (Portuguese), via kaikki.org "vir … verb … to come (to move towards the speaker or the agent); IPA (Portugal) /ˈviɾ/" https://en.wiktionary.org/wiki/vir; IPA: Wiktionary Portugal IPA (monosyllable, stress mark dropped as in pt row viɾ)
+    nus: ["ben", "ben"],  // Nuer Lexicon, English-Nuer dictionary 'come' → ben (intr. verb) "ben intr. verb 'come'" https://nuerlexicon.com/search.php?id=2015; IPA: Plain spelling read as the row does (cam, kom); the homograph 'be' is /bè̤n/ in the same lexicon, which is ben without tone or breathy voice
+    srr: ["gar", "ɡar"],  // Rosetta Project, Serer-Sine Swadesh List; French Wiktionary 'gar' (sérère), ref. Décret 2005-990 (Sénégal) "come: gar / gar # Venir. — Gar'aam. 'J'étais venu.'" https://archive.org/download/rosettaproject_srr_swadesh-1/srr.txt; IPA: Two sources agree; the Rosetta transcription is gar
+    sas: ["dateng", "datəŋ"],  // Rosetta Project, Sasak Swadesh List "come: datəŋ" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: Source transcription; the row writes ə as plain e and ŋ as ng (bolet /bolət/, langan /laŋan/)
+    zne: ["ye", "je"],  // Rosetta Project, Zande Swadesh List (archive.org rosettaproject_zne_swadesh-1, zne.txt) "come: ye" https://archive.org/download/rosettaproject_zne_swadesh-1/zne.txt; IPA: List form, plain like the row (bakere from the same list); y = j
+    sm: ["sau", "sau"],  // POLLEX-Online, protoform SAQU.1 'Come, singular subj', Samoan reflex from Pratt 1911 (Grammar & Dictionary of the Samoan Language) "Samoan | Sau | Come (sg. only) | (Prt)" https://pollex.eva.mpg.de/entry/saqu.1/; IPA: Regular Samoan orthography, letter for letter (row style: vai /vai/)
+    ltg: ["atīt", "ˈatʲiːtʲ"],  // Polish Wiktionary 'przyjść' translations; French Wiktionary 'venir' translations "pl.wiktionary przyjść: łatgalski: (1.1) [[atīt]] ; fr.wiktionary venir: {{trad|ltg|atīt}}" https://pl.wiktionary.org/wiki/przyjść; IPA: row's Latgalian orthography rule (cf. gulēt /ˈɡulʲæːtʲ/: palatalised t before front vowel and in final -t)
+    cjs: ["кел", "kel"],  // Russian Wiktionary (via kaikki.org ruwiktionary, Шорский), entry келерге "келерге verb :: приходить, прибывать" https://kaikki.org/ruwiktionary/Шорский/index.html; IPA: The row gives verbs as bare stems (чии, иш), so this is the stem кел- of the infinitive келерге; regular Shor Cyrillic
+    hts: ["za", "dza"],  // English Wiktionary, Hadza entry za "{{IPA|hts|/dza/}} # to come #: {{syn|hts|botcho}}; Bantu, cf. Isanzu -za 'to come'"; IPA: Wiktionary IPA
+    slr: ["giğüsi", "kiɣysi"],  // English Wiktionary (via Kaikki), Salar entry giğüsi "giğüsi verb /ki(ː)ˈɣysi/ :: to come"; IPA: Wiktionary IPA; optional length and stress dropped to match the row's yiğüsi /jiɣysi
+    p_sit: ["*la-y", "la-j"],  // STEDT (Matisoff), etymon #3569 (cf. HPTB) "[3569,181,"Movement (general)",...,"la-y ⪤ ra","COME",2,"PTB"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=come; IPA: Row renders STEDT y as j and keeps the hyphen (*ta-y → ta-j). First alternant of 'la-y ⪤ ra'.
+    paus: ["*um-aRi", "um-aRi"],  // Blust & Trussel, Austronesian Comparative Dictionary (lexibank/acd CLDF cognatesets.csv), etymon 24873 "24873_1 PAN *aRi 'come; toward the speaker; let’s go!' / 24873_2 PAN *um-aRi 'to come'" https://raw.githubusercontent.com/lexibank/acd/main/cldf/cognatesets.csv; IPA: Reconstruction letters copied as the row does (*si-ima /si-ima)
+    h_vedic: ["आगच्छति", "áːɡɐttɕʰɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), s.v. ā-√gam, p. 129 "ā- √gam P. -gacchati (... 2. sg. -gahi [frequently, in RV.] ...) to come, make one's appearance, come near from (abl.) or to (acc. or loc.), arrive at, attain, reach, RV.; AV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Agam&filter=roman&transLit=slp1&accent=yes; IPA: 3sg present, as the row's अत्ति /ɐ́tti and पिबति /píbɐti; c = tɕ (पञ्च /pɐ́ɲtɕɐ); preverb ā́ takes the accent in a main clause [verifier: MW ā-√gam P. -gacchati 'to come... RV.' confirmed. The row writes cch as ttɕʰ (पुच्छः /púttɕʰɐɦ), so the IPA tɕtɕʰ -> ttɕʰ.]
   }
 };

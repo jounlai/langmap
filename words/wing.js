@@ -703,6 +703,21 @@ WORDS.wing = {
     tsu: "plain",
     kpf: "plain",
     fai: "plain",
+    zgh: "plain",
+    sc: "ala",
+    fy: "plain",
+    tsz: "plain",
+    gd: "plain",
+    lad: "ala",
+    cjs: "kanat",
+    yrl: "plain",
+    ptai: "piik",
+    p_hmx: "plain",
+    p_sit: "plain",
+    p_tun: "plain",
+    pmng: "plain",
+    p_jpn: "plain",
+    xqa: "kanat",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1376,5 +1391,20 @@ WORDS.wing = {
     tsu: ["yopngu", "jopŋu"],  // 原住民族語言線上詞典 (ILRDF), 鄒語 "yopngu | 翅膀" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules y = j, ng = ŋ
     kpf: ["awât", "awɐt"],  // Rosetta Project Komba Swadesh List "wing: awât-; wing: awɑt-" https://archive.org/download/rosettaproject_kpf_swadesh-1/kpf.txt; IPA: row â = ɐ (kâu /kɐu)
     fai: ["bal", "bal"],  // Rosetta Project Faiwol Swadesh List (archive.org rosettaproject_fai_swadesh-1) "wing: bal" https://archive.org/download/rosettaproject_fai_swadesh-1/fai.txt; IPA: IPA-style source, as row egg win
+    zgh: ["ⴰⴼⵔⵉⵡ", "afriw"],  // IRCAM, Dictionnaire général de la langue amazighe (2017) "1095. [afriw] var. [afraw] n. — feuille d'arbre | aile" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription, regular Tifinagh letter values
+    sc: ["ala", "ˈala"],  // Russian Wiktionary (via kaikki.org ruwiktionary Sardinian dump), entry ala (сардинский); English Wiktionary 'wing' translation table sc: ala f "ala — noun — анат. крыло (Сардинские существительные); en.wiktionary wing translations: {{t|sc|ala|f}}" https://kaikki.org/ruwiktionary/Сардинский/; IPA: Regular Sardinian spelling, penultimate stress as in the row (abba /ˈabba/)
+    fy: ["flerk", "flɛrk"],  // English Wiktionary, West Frisian 'flerk' /ˈflɛrk/: wing (syn. wjuk); ref. WFT 26958 "flerk (noun) /ˈflɛrk/: wing" https://en.wiktionary.org/wiki/flerk; IPA: Wiktionary pronunciation section [verifier: Wiktionary confirms flerk = wing with IPA /ˈflɛrk/. The fy row writes one-syllable words without a stress mark (fjoer /fjuər/, reek /reːk/, frou /frɔu/), so the]
+    tsz: ["kaxurhakua", "kaʃuɽakʷa"],  // Lathrop, Vocabulario del idioma purépecha (ILV, 2nd ed. 2007), archive.org purepechadiccionario "kaxurhakua [kasulakua] ala / ala k'esï, kaxurhakua" https://archive.org/details/purepechadiccionario; IPA: row orthography rule: x = ʃ, rh = ɽ, kua = kʷa (as xurhata /ʃuɽata/, kutsïkua /kuˈtsɨkʷa/)
+    gd: ["sgiath", "skʲiə"],  // Am Faclair Beag (faclair.com); en.wiktionary via kaikki "sgiath /sgʲiə/ boir. gin. sgéithe, iol. -an 1 wing (also in architecture) 2 fin 3 shield" https://www.faclair.com/?txtSearch=sgiath; IPA: Am Faclair Beag phonemic /sgʲiə/ (its g = unaspirated k), written as the row already writes this stem in nathair-sgiathach ˈskʲiəhəx
+    lad: ["ala", "ˈala"],  // Diksionario de Ladinokomunita (Djudeo-Espanyol a Inglez), archive.org; Kantoniko ladino-diksionaryo-data words/ala.yaml "ala (f): wing. Eg.: La gayina tiene alas, ma no bola. | Kantoniko: ladino: ala, accented: ála, inglez: wing, turko: kanat" https://github.com/kantoniko/ladino-diksionaryo-data/blob/main/words/ala.yaml; IPA: Stress from Kantoniko's accented form ála. The letters are read as the row reads them (ojo ˈoʒo)
+    cjs: ["қанат", "qanat"],  // ru.wiktionary 'крыло' translation table; fr.wiktionary 'aile' translation table "|cjs=[[қанат]] / {{trad|cjs|қанат}}" https://ru.wiktionary.org/wiki/крыло; IPA: row Cyrillic rule (қ→q as in қулақ /qulaq/)
+    yrl: ["pepú", "peˈpu"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "pepú (s.) - asa" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress, as row mbaú /mbaˈu/
+    ptai: ["*piːk", "piːk"],  // Pittayaporn 2009 (The Phonology of Proto-Tai) via lexibank ABVD Proto-Tai, language 698 "698-100_wing-1 | 100_wing | *pi:k D" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; tone letter dropped and : written ː as in the row's other cells (*mwɯː, *dwuːŋ)
+    p_hmx: ["*N-tat", "ntat"],  // Ratliff 2010, Hmong-Mien Language History, via lexibank ABVD Proto-Hmong-Mien (language 739); also English Wiktionary Reconstruction:Proto-Hmong-Mien/N-tat "ABVD 739 | 100_wing | *N-tat; Wiktionary: 'Proto-Hmong-Mien *N-tat Noun # wing' (descendants Yanghao qa³³ta⁵³, Layiping qo³⁵tei⁴⁴)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters read as IPA; prenasal N- written n as in the row (*N-po → npo, *N-cæw → ncæw)
+    p_sit: ["*dwaŋ", "dwaŋ"],  // STEDT (Matisoff), etymon #711, PTB "711 | 186 records | dwaŋ | WING / HAND | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/711; IPA: Reconstruction notation read as IPA, as in the row
+    p_tun: ["*xasa-kī", "xasakiː"],  // StarLing Tungus-Manchu etymology (tunget), citing ТМС 1, 54 "Proto-Tungus-Manchu: *dekte- Meaning: 1 feather 2 wing Russian meaning: 1 перо 2 крыло Evenki: dektenne 1, 2 Even: detle 1, 2 ... Literary Manchu: detxe 1, 2 ... Oroch: dektese 1, 2 Udighe: dektehe 1, 2 Solon: dettele 1," https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=wing; IPA: Reconstruction letters read as IPA, stem hyphen dropped as in the row (*xel- / xel) [verifier: StarLing's exact 'wing' query gives '*xasa-kī Meaning: wing' (Evenki asakī, Manchu asχa). The drafted *dekte- means '1 feather 2 wing' and is already this row's]
+    pmng: ["*ǰiɣür", "dʒiɣyr"],  // StarLing Mongolian etymology database (EDAL) "Proto-Mongolian: *ǯiɣür Meaning: wing Russian meaning: крыло Written Mongolian: ǯigür (L 1053) Middle Mongolian: ǯǝu'ur (HY 15), ǯi'ur (SH) ... Comments: KW 114." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=wing&method_meaning=substring; IPA: Row writes EDAL ǯ as ǰ = dʒ (*ǰirüken /dʒiryken) and ü as y (*eɣükü /eɣyky)
+    p_jpn: ["*tumpasa", "tumpasa"],  // StarLing Japanese etymology database (EDAL, citing JLTT 552) "Proto-Japanese: *tumpasa Meaning: wing Russian meaning: крыло Old Japanese: tubasa Middle Japanese: túbásà Tokyo: tsúbasa ... Comments: JLTT 552." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=wing&method_meaning=substring; IPA: Reconstruction letters as IPA; prenasalised cluster written mp as the row writes nt (*mentu)
+    xqa: ["qanat", "qanat"],  // en.Wiktionary Module:Swadesh/data/xqa (Karakhanid, after Kashgari) "m[84] = {{term = "قَنَتْ", tr = "qanat"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Regular transliteration; q kept as q like the row's quš /quʃ
   }
 };

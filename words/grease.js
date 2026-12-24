@@ -628,6 +628,22 @@ WORDS.grease = {
     cak: "plain",
     arp: "plain",
     ter: "plain",
+    ps: "plain",
+    ay: "plain",
+    sc: "crassus",
+    fy: "faitaz",
+    lij: "crassus",
+    hak_hl: "plain",
+    rue: "plain",
+    kpv: "plain",
+    oc: "crassus",
+    br: "plain",
+    an: "crassus",
+    fax: "crassus",
+    huv: "plain",
+    fkv: "rasva",
+    hit: "plain",
+    nci: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1230,5 +1246,21 @@ WORDS.grease = {
     cak: ["qʼanal", "qʼanal"],  // Kaqchikel choltzij (Kaqchikel Cholchi' / ALMG, 2011); also Diccionario Español-Cakchiquel-Inglés (1981) 'grasa k'anal (adj:s) grease' "q'anal grasa ; saqq'anal manteca grasa" https://archive.org/details/diccionario-del-idioma-maya-kaqchikel; IPA: ALMG orthography read as written (cf. row qʼeq /qʼeq/)
     arp: ["cebitee", "tʃebiteː"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry GREASE "GREASE cebitee; I have eaten too much fat, grease: neneeti'ininoo" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, ee = eː
     ter: ["xikixi", "ʃikiʃi"],  // Denise Silva, Estudo lexicográfico da língua Terena (UNESP, 2013), dictionary section "xikixi n. 1) graxa. 2) banha. Eno xikixi vo'okuke ra hoyeno." https://archive.org/details/terenadicionario; IPA: Row orthography: x = ʃ (as in káxe → ˈkaʃe). Stress is unmarked in the source
+    ps: ["غوړي", "ɣwaɽi"],  // Wiktionary Appendix: Pashto Swadesh list, no. 66 'fat (noun), grease' "'Fat, grease (66): غوړي (ǧwaṛi), IPA /ɣwaɻi/'" https://en.wiktionary.org/wiki/Appendix:Pashto_Swadesh_list; IPA: Source IPA; retroflex flap written ɽ to match row (خوړل /xwaɽəl/, مړل /məˈɽəl/)
+    ay: ["likʼi", "ˈlikʼi"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""GRASA ... // Grasa sólida. s. Lik’i."; "Grasa sólida. Sebo. s. Lik'i."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography with ejective kʼ as in the row's kʼawna /ˈkʼawna/
+    sc: ["rassu", "ˈrassu"],  // Spano, Vocabolario sardo-italiano e italiano-sardo, Italian–Sardinian part ""Grasso, sm. ed add. Log. rassu. Mer. Set grassu."" https://archive.org/details/vocabolariosardo00spanuoft; IPA: Regular orthography with the double consonant written double, as in the row's abba /ˈabba/
+    fy: ["fet", "fɛt"],  // French Wiktionary (Wiktionnaire), West Frisian entry 'fet' (via kaikki frwiktionary extract) "fet — nom commun (frison): Graisse. / adjectif: Gras." https://fr.wiktionary.org/wiki/fet; IPA: regular Frisian orthography: short e before a final consonant is /ɛ/, as in the row's wetter /ˈvɛtər/, mem /mɛm/
+    lij: ["grascia", "ˈɡraʃʃa"],  // G. Casaccia, Dizionario genovese-italiano (1876) "Grascia s. f. Grascia, Grasso: Materia nel corpo dell'animale bianca, untuosa" https://archive.org/details/dizionariogenove00casauoft; IPA: Genoese sc before i/a = /ʃ/ (scimia /ˈʃimmja/, péscio /ˈpeʃʃu/) [verifier: Casaccia: 'Grascia s. f. Grascia, Grasso: Materia nel corpo dell'animale bianca, untuosa'. The word is confirmed. The row writes sc between vowels after the str]
+    hak_hl: ["豬油", "tʃu˥˧ ʒiu˥˥"],  // 教育部臺灣客語辭典, 豬油, 海陸腔 reading "豬油 音讀 zhu ˋ rhiu / zhu 53 rhiu 55 — 釋義 名 從豬的脂肪組織所取得的油脂。例：用豬油炒个菜傍飯" https://hakkadict.moe.edu.tw/search_result?id=17139; IPA: dictionary Hailu reading; zh=/tʃ/, rh=/ʒ/ as in the row's 目珠 /muk˥ tʃu˥˧/, 煙 /ʒan˥˧/
+    rue: ["масть", "mastʲ"],  // И. Керча, Русско-русинский словарь (2012), vol. 1, archive.org RussianRusyn2012 "жир =тук, масть; *растительный ~ =ростйнна масть; *животный ~ =животинська масть" https://archive.org/details/RussianRusyn2012; IPA: regular Rusyn Cyrillic, one syllable; ь = palatalisation as in the row's огень /ˈohenʲ/
+    kpv: ["гос", "ɡos"],  // Giellatekno dict-kpv-rus (N_kpvrus.xml) "гос :: жир (животный), сало; сывдӧм гос 'топлёное сало'"; IPA: regular Komi orthography (из iz, пон pon)
+    oc: ["graissa", "ˈɡɾajsɔ"],  // French Wiktionary (kaikki frwiktionary Occitan) "graissa noun \ˈgɾajso̞\ :: Graisse, gras."; IPA: Wiktionary pronunciation, final vowel written ɔ as in the row
+    br: ["bloneg", "ˈblɔ̃ːnek"],  // French Wiktionary (kaikki frwiktionary Breton) "bloneg noun \ˈblɔ̃:nek\ :: Saindoux. | Axonge, oing. | Panne (de porc). | Lard."; IPA: Wiktionary pronunciation
+    an: ["graixa / grasa", "ˈɡɾajʃa / ˈɡɾasa"],  // Aragonario, castellano→aragonés 'grasa' "grasa — sustantivo femenino (s. f.) graixa, grasa" https://aragonario.aragon.es/search/?q=grasa&l=es-ar; IPA: Regular Aragonese orthography (ix=jʃ, r=ɾ)
+    fax: ["grasa", "ˈɡɾasa"],  // DICCIONARIU A FALA (2021) "grasa f. [LMV] grasa." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography, as in the row's grama /ˈɡɾama/, casa /ˈkasa/
+    huv: ["aow", "aow"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "aow s la grasa ... La grasa del pescado flota en el caldo.; index: grasa f aow" https://archive.org/details/huavesanmateodiccionario; IPA: Regular orthography
+    fkv: ["rasva", "ˈrɑsʋɑ"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (N_nobfkv.xml) "fett -> rasva, rassuu" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular spelling; v=ʋ as in the row's vesi /ˈʋesi/
+    hit: ["𒊭𒂵𒀭", "saɡan"],  // Wiktionary Hittite entry 𒊭𒂵𒀭 (via kaikki.org Hittite dump) "𒊭𒂵𒀭 noun | oil ; resin ; fat, tallow | (ša-ga-an /šagan/) n"; IPA: Row renders Hittite š as s and g as ɡ (𒊩𒇷𒅖 salːis, 𒄯𒁖𒂵𒀸 xartaɡːas)
+    nci: ["xōchiyōtl", "ʃoːˈtʃijoːtɬ"],  // Online Nahuatl Dictionary (Wired Humanities, ed. S. Wood), citing Karttunen 1992 p. 329, Molina, and the Florentine Codex "Principal English Translation: suet, grease ... IPAspelling: ʃoːtʃiyoːtɬ. Frances Karttunen: XŌCHIYŌ-TL suet, grease / grasa, grosura, o enjundia (M) ... suchiotl = fat (Florentine Codex Bk 10)" https://nahuatl.wired-humanities.org/content/xochiyotl; IPA: IPA spelling from the dictionary. Penultimate stress and y written j, as in the row's ˈjoːlːoːtɬ
   }
 };

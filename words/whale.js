@@ -596,6 +596,10 @@ WORDS.whale = {
     pi_edu: "fish",
     umb: "plain",
     ar_ma: "balaena",
+    kea: "balaena",
+    mtq: "fish",
+    lzz: "other",
+    p_kor: "gorae",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1149,5 +1153,9 @@ WORDS.whale = {
     pi_edu: ["timi", "timi"],  // PTS Pali-English Dictionary (DSAL), p. 303 "Timi [Sk. timi] a large fish, a leviathan; a fabulous fish of enormous size" https://dsal.uchicago.edu/cgi-bin/app/pali_query.py?qs=timi&searchhws=yes&matchtype=exact; IPA: Same as pi row तिमि timi
     umb: ["evambi", "evambi"],  // Pereira do Nascimento, Grammatica do Umbundu (1894), glossaries both ways "balêa, s. evambi. / evambi, s. baleia." https://archive.org/details/grammaticadoumbu00pereuoft; IPA: Row orthography rule
     ar_ma: ["بلّينة", "bəllina"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Moroccan-English part) "bellina pl. -t whale" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription bellina (e = ə); from Spanish/French ballena/baleine
+    kea: ["baleia", "bɐˈlejɐ"],  // French Wiktionary, Créole du Cap-Vert entry 'baleia' (via kaikki.org frwiktionary dump) "baleia \bɐˈlejɐ\ — Baleine. [Badiais] Du portugais baleia." https://kaikki.org/frwiktionary/Cr%C3%A9ole%20du%20Cap-Vert/index.html; IPA: Dictionary IPA given in the entry (Badiais/Santiago variety); same ɐ and stress style as the row (kósta /ˈkɔstɐ/)
+    mtq: ["cả way", "kaː waj"],  // Vietnamese Wiktionary, Mường entry 'cả way' (via kaikki.org viwiktionary dump) "cả way (danh từ) — cá voi." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: a = aː (con cải /kɔn kaːj/), short a before y = a (Vietnamese-type ay), w = w (woi /wɔj/)
+    lzz: ["ვეშაპი", "veʃapʼi"],  // fr.wiktionary 'ვეშაპი' (Laz), citing GMLS p.109 "'''ვეშაპი''' {{pron||lzz}} # {{cétacés|lzz}} Baleine. ... {{R:GMLS|p=109}}" https://fr.wiktionary.org/wiki/ვეშაპი; IPA: regular Georgian-script Laz orthography (პ = pʼ), as in the row's წკარი /tsʼkʼari
+    p_kor: ["*korai", "korai"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret) "Proto-Korean: *kòrài Meaning: whale Middle Korean: kòrài" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=whale&method_meaning=substring; IPA: Reconstruction as printed, tone accents dropped as in the row (*kúi → kui)
   },
 };

@@ -739,6 +739,22 @@ WORDS.ash = {
     pmh: "plain",
     pmng: "hunesu",
     xng: "hunesu",
+    xh: "plain",
+    pt_ao: "cinis",
+    ar_sy: "ramad",
+    kbd: "plain",
+    kpv: "plain",
+    tvl: "rapu",
+    fit: "tuhka",
+    fkv: "tuhka",
+    bm: "plain",
+    jbo: "plain",
+    win: "plain",
+    cay: "plain",
+    hit: "plain",
+    otk: "kul",
+    pmay: "plain",
+    p_kor: "coy",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1453,5 +1469,21 @@ WORDS.ash = {
     pmh: ["छार", "tʃʰaːra"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 337 (DSAL) "छार chāra वि क्षार ... ६ भस्म, भूति (विसे १२५६; स ४४; प्रासू १४५; णाया १, २)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=छार&searchhws=yes; IPA: Sense 6 'ashes' (भस्म, भूति); ch = tʃʰ as the row's अच्छ /atʃːʰa
     pmng: ["*hüne-sü", "hynesy"],  // EDAL / StarLing monget, *hüne-sü "Proto-Mongolian: *hüne-sü Meaning: ashes ... Written Mongolian: ünesü(n) (L 1009) Middle Mongolian: xunesu (SH), honǟsun (IM), hunäsun (MA) Khalkha: üns(en) ... Comments: KW 458, MGCD 695" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=ashes; IPA: ü = y as the row's *hüsün /hysyn; morpheme hyphen of *hüne-sü dropped [verifier: Word confirmed: 'Proto-Mongolian: *hüne-sü Meaning: ashes ... Middle Mongolian: xunesu (SH)'. The surface should keep the source's reconstruction notation with ]
     xng: ["ᠦᠨᠡᠰᠦ", "hynesy"],  // EDAL, StarLing Mongolian etymology database (monget), entry *hüne-sü "Meaning: ashes ... Written Mongolian: ünesü(n) (L 1009) Middle Mongolian: xunesu (SH), honǟsun (IM), hunäsun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&first=1&text_meaning=ashes; IPA: Initial h- kept in IPA but not in the script, as the row's seed ᠦᠷ᠎ᠡ /hyre; ü = y; Secret History form has no final -n
+    xh: ["uthuthu", "utʰuːtʰu"],  // en.wiktionary uthuthu (Xhosa) "==Xhosa== ===Noun=== {{xh-noun||11|10|iintuthu}} # ash" https://en.wiktionary.org/wiki/uthuthu; IPA: regular Xhosa orthography (th = tʰ), penultimate length as in the row's amanzi /amaːnzi and umama /umaːma
+    pt_ao: ["cinza", "ˈsĩzɐ"],  // Dicionário Priberam cinza + en.wiktionary cinza "cinza: 1. Resíduo de um corpo queimado." https://dicionario.priberam.org/cinza; IPA: European-norm IPA as the pt / pt_mz rows (ˈsĩzɐ)
+    ar_sy: ["رماد", "rimaːd"],  // Crow 1901, Arabic Manual (Syrian dialect), vocabulary "ashes, n. p. rimâd (OCR 'rim^d'); cinders, n. rimed" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow transliteration rimâd, where â marks the long vowel
+    kbd: ["яжьэ", "jaːʑa"],  // Russian Wiktionary, Kabardian entry 'яжьэ' (via kaikki.org ruwiktionary dump) "яжьэ [jaːʑa] — зола" https://kaikki.org/ruwiktionary/%D0%9A%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%D0%BE-%D1%87%D0%B5%D1%80%D0%BA%D0%B5%D1%81%D1%81%D0%BA%D0%B8%D0%B9/index.html; IPA: Wiktionary pronunciation [jaːʑa]
+    kpv: ["пӧим", "pɘim"],  // Большой русско-коми словарь (FU-Lab dict.fu-lab.ru), entry 'пепел' "пепел м. пӧим, кинь; ронять пепел от папиросы чигаркаысь пӧим гылӧдны"; IPA: Regular Komi Cyrillic: ӧ = /ɘ/ (Kaikki Komi IPA convention), п/и/м as written. Same simple style as the row's ва /va and би /bi.
+    tvl: ["lefu", "lefu"],  // A Dictionary of the Tuvaluan Language & Culture (Kinjo Gakuin, tuvalu.aa-ken.jp); also Pollex (Jackson 2001) 'Lefu(lefu) Ashes' "lefu n. ash 名 灰" https://tuvalu.aa-ken.jp/en/search/?jpneng_word=%E7%81%B0&lang=EN; IPA: regular Tuvaluan orthography, as row (afi /afi)
+    fit: ["tuhka", "ˈtuhkɑ"],  // Isof Meänkieli–svenska–meänkieli ordbok, a_swefit.xml "<l pos="s">aska</l> → tuhka" https://sprakresurser.isof.se/meankieli/a_swefit.xml; IPA: row orthography rules (tuli /ˈtuli, sae /ˈsɑe)
+    fkv: ["tuhka", "ˈtuhkɑ"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (N_nobfkv.xml) "aske -> tuhka" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular Finnic spelling with first-syllable stress
+    bm: ["bugurijɛ", "buɡuridʒɛ"],  // French Wiktionary (via kaikki.org frwiktionary Bambara), entries bugurijɛ and buguri "bugurijɛ — De buguri (« poussière ») et jɛ (« blanc »). Nom commun: Cendre. [buguri: \bù.ɡù.ri\ Poussière, terre en poudre, cendre]" https://fr.wiktionary.org/wiki/bugurij%C9%9B; IPA: buguri pronunciation given in the entry (\bù.ɡù.ri\); j=dʒ as in the row's ji /dʒi/; tones left out as the row does
+    jbo: ["fagyfesti", "faɡəˈfesti"],  // jbovlaste Lojban dictionary, fagyfesti "x1=fe1 is the ashes of x3=fa2, combusted by fire x2=fa1. ashes; combustion remains" https://jbovlaste.lojban.org/dict/fagyfesti; IPA: Fixed Lojban spelling (y=ə); stress on the second-to-last syllable
+    win: ["ʼųųxį́nį", "ʔũːˈxĩnĩ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "’ųųxį́nį n. embers, hot coals, charcoal, ashes. physical mass / English index: ashes n. ’ųųxį́nį" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: regular Hocąk orthography (ų = ũ, į = ĩ, doubled = long) [verifier: Confirmed: '’ųųxį́nį n. embers, hot coals, charcoal, ashes' and index 'ashes n.'. IPA changed: the row marks an accent inside the word as ˈ (mąąxíwi /mãːˈxiwi, ]
+    cay: ["oʼgę́hęʼ", "oʔɡɛ̃́hɛ̃ʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[aˀgęhę] oˀgę́hęˀ ‘ashes, bullet, dust’" https://langsci-press.org/catalog/book/398; IPA: row orthography (ę = ɛ̃)
+    hit: ["𒄩𒀀𒀸", "xaːs"],  // Kloekhorst, Alwin (2008), Etymological Dictionary of the Hittite Inherited Lexicon, s.v. ḫāšš- (archive.org full text) "ḫāšš- (c.) 'ash(es); dust; soap' (Sum. SAHAR): nom.sg. ḫa-a-aš (OH/NS) ... IE cognates: Skt. ása- 'ash', OHG essa 'ash'" https://archive.org/details/etymological-dictionary-of-the-hittite-inherited-lexicon; IPA: Cuneiform ḫa-a-aš = 𒄩𒀀𒀸; ḫ→x, plene a→aː, š→s as in the row (paḫḫur /paxːur/, annaš /anːas/)
+    otk: ["𐰚𐰇𐰠", "kyl"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. 1 kül (archive.org full text) "1 kül 'ashes, cinders'; s.i.a.m.l.g. Uyğ. viii ff. Civ. kül 'ashes' ... Xak. xi kül al-ramād 'ashes' Kaş. I 337" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling k² + ö/ü + l² (same letters as the row's 𐰚𐰇𐰠 köl 'lake'); ü→y as in the row (edgü /ædɡy/)
+    pmay: ["*tyaʔnh", "tʲaʔŋ"],  // Kaufman 2003, Preliminary Mayan Etymological Dictionary (FAMSI), section ASHES "pM *tya7nh s ceniza // ashes; cal // quick-lime ... YUK ta7n ceniza, cal ... pCh *tan // lime, ashes" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman 7→ʔ as in the row; ty→tʲ and nh→ŋ as in the row's *tyeeʔ /tʲeːʔ and *huʔnh /huʔŋ
+    p_kor: ["*cʌy", "tʃʌj"],  // Starostin, Tower of Babel: Korean etymology (koret), *čắi 'ashes' (Nam 418, KED 1409) "Proto-Korean: *čắi Meaning: ashes ... Modern Korean: čä Middle Korean: čắi Comments: Nam 418, KED 1409" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=ash&method_meaning=substring; IPA: ă = arae-a → ʌ, final i → j, as in the row's sun *hʌy /hʌj; pitch marks dropped [verifier: The word is confirmed. The surface is rewritten in the row's notation: no pitch marks, ă→ʌ, final i→y (as in sun *hʌy /hʌj), and č→c (as in the row's sleep *ca-]
   }
 };

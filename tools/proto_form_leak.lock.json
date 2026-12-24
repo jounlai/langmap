@@ -1366,5 +1366,41 @@
     "proto": "ptrk",
     "ruling": "circular",
     "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "cmg|sit": {
+    "form": "saɣu-",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Classical Mongolian is, with Middle Mongol, the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "ojp|ice": {
+    "form": "pi",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it."
+  },
+  "ojp|monkey": {
+    "form": "saru",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it."
+  },
+  "ojp|river": {
+    "form": "kapa",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it."
+  },
+  "ojp|sky": {
+    "form": "sora",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it."
+  },
+  "sukh|left": {
+    "form": "zaːj",
+    "proto": "ptai",
+    "ruling": "inherited",
+    "note": "Sukhothai Thai; nok, taa, plaa, haa, sii, rooy, saam are ordinary Thai words that have not changed since the inscriptions, and Proto-Tai is reconstructed from the modern languages rather than from Sukhothai. Row-level ruling."
   }
 }

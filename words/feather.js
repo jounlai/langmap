@@ -688,6 +688,15 @@ WORDS.feather = {
     ptrk: "plain",
     pmng: "plain",
     p_tun: "plain",
+    ay: "plain",
+    pcd: "pluma",
+    pnt: "peth",
+    nv: "plain",
+    pqm: "plain",
+    fkv: "plain",
+    ar_ps: "rish",
+    xqa: "plain",
+    nmn: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1348,5 +1357,14 @@ WORDS.feather = {
     ptrk: ["*tǖk", "tyːk"],  // StarLing Turkic etymology database (turcet; EDAL), entry *tǖk "Proto-Turkic: *tǖk Meaning: 1 feather 2 (animal's) hair 3 (body) hair 4 fur 5 hair ... Turkish: tüj 1-5" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fturcet&table=0&text_meaning=feather&method_meaning=substring; IPA: Reconstruction notation; ǖ = yː as the row's *kȫk /køːk
     pmng: ["*hödü", "hødy"],  // StarLing Mongolic etymology database (monget; EDAL) "Proto-Mongolian: *hödü Meaning: feather ... Written Mongolian: ödü Middle Mongolian: odun (HY 15, SH) ... Khalkha: öd(ön)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fmonget&table=0&text_meaning=feather&method_meaning=substring; IPA: ö = ø, ü = y as the row's *hüsün /hysyn, *köl /køl
     p_tun: ["*dekte-", "dekte"],  // StarLing Tungus-Manchu etymology database (tunget; EDAL), citing ТМС "Proto-Tungus-Manchu: *dekte- Meaning: 1 feather 2 wing ... Evenki: dektenne 1, 2 Even: detle 1, 2 ... Literary Manchu: detxe 1, 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&table=0&text_meaning=feather&method_meaning=substring; IPA: Reconstruction notation as given by EDAL (stem hyphen kept as in the row's *xel- bat)
+    ay: ["phuyu", "ˈpʰuju"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""PLUMA. s. Phuyu. / Pluma del avestruz. Suri phuyu."; "Pluma de ave. s. Phuyu."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular Aymara orthography, ph=pʰ, y=j, penultimate stress
+    pcd: ["pleume", "plœm"],  // French Wiktionary 'plume', translations for 'Plume d’oiseau' "{{trad-début|Plume d’oiseau}} … * {{T|pcd}} : {{trad|pcd|pleume}}" https://fr.wiktionary.org/wiki/plume; IPA: Row orthography: eu=/œ/, final e silent (pleuve /plœv/)
+    pnt: ["φτερόν", "fteˈron"],  // Polish Wiktionary 'pióro', translations "* pontyjski: (1.1) [[φτερό]] {{n}}, [[φτερόν]] {{n}} …" https://pl.wiktionary.org/wiki/pi%C3%B3ro; IPA: Greek orthography, stress from the accent. Form in -ν like the row's νερόν /neˈron/
+    nv: ["atʼaʼ", "ʔɑ̀tʼɑ̀ʔ"],  // en.wiktionary atʼaʼ (Navajo) '* {{IPA|nv|/ʔɑ̀tʼɑ̀ʔ/}} # wing # wing feather'; en.wikt feather table 'Navajo: atʼaʼ'; ru.wikt atʼaʼ '# перо' https://en.wiktionary.org/wiki/atʼaʼ "atʼaʼ — сущ. (навахо) — перо" https://ru.wiktionary.org/wiki/atʼaʼ; IPA: Navajo orthography rule the row uses: unmarked vowel = low tone grave, a = ɑ, ʼ = ʔ, word-initial glottal stop (naatʼaʼí nɑ̀ːtʼɑ̀ʔí, abid ʔɑ̀pɪ̀t) [verifier: ru.wikt atʼaʼ gives 'перо' but no IPA. en.wikt atʼaʼ states IPA /ʔɑ̀tʼɑ̀ʔ/ with senses 'wing; wing feather (especially a prayer feather)', and the en.wikt feath]
+    pqm: ["wiphun", "wiphun"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org, UNB) "wiphun feather … The bird is cleaning its feathers. … Around his neck, his feathers are white." https://pmportal.org/dictionary/search?query=feather; IPA: regular PM orthography as already used in row (no q/c/y in word; letters read as written)
+    fkv: ["höyhen", "ˈhøyhen"],  // Giellatekno Norwegian–Kven dictionary (giellalt/dict-nob-fkv) "fjær => höyhen, höyhän, hyöhän, fiera, ... sulka" https://github.com/giellalt/dict-nob-fkv; IPA: regular Finnic orthography as in row (ö=ø, y=y, initial stress)
+    ar_ps: ["ريشة", "ˈriːʃe"],  // Spoer & Haddad, Manual of Palestinean Arabic for Self-Instruction (Jerusalem 1909), archive.org manualofpalestin00spoeuoft "English-Arabic glossary: "feather reeshe"; vocabulary list: "reeshe — feather"" https://archive.org/details/manualofpalestin00spoeuoft; IPA: Spoer's transcription reeshe (ee = long i). The row writes ta marbuta as -e (ˈʕadˤme, ˈʔahwe)
+    xqa: ["yüg", "jyɡ"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *jüg Meaning: feather Russian meaning: перо Karakhanid: jüg (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=feather; IPA: row writes j as y (yi- /ji); ü = y
+    nmn: ["gǀqhùã", "ɡǀqʰuã"],  // StarLing xooet *ɡ|qhu-ã 'hair, feather' (Traill) "Proto-Taa: *ɡ|qhu Stems: *ɡ|qhu-ã Meaning: hair, feather ... !Xoong: ɡ|qhùã, ɡ|qhûã 2 II" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=feather; IPA: h after click = aspiration (row ǃqhàa /ǃqʰaː), tone dropped; one word for hair and feather [verifier: Word confirmed: !Xoong ɡ|qhùã. The row writes the voiced click prefix in the surface with ASCII g (breast gǂqhèẽ /ɡǂqʰeẽ), so the surface ɡ (U+0261) becomes g. ]
   }
 };

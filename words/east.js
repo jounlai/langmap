@@ -875,6 +875,8 @@ WORDS.east = {
     dsh: "plain",
     arp: "plain",
     dak: "rising",
+    fur: "dawn",
+    ptrk: "front",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1690,5 +1692,7 @@ WORDS.east = {
     dsh: ["baryo", "barjo"],  // Daasanach Dictionary (SIL Ethiopia, Webonary, slug 'daasanach') "baryo 1 DIRL Eastern ... 2 N East mashariki ... spl. var. baryu" https://cloud-api.webonary.org/v1/search/entry/daasanach?text=east; IPA: row rule y→j
     arp: ["cenohoʼ", "tʃenohoʔ"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012), s.v. EAST "EAST cenoho'einiihi' (eastwards), cenoho' (the east)"; IPA: Row orthography: c = tʃ, ' = ʔ. No pitch accent in the source.
     dak: ["wiyóhiyaŋpa", "wijóhijãpa"],  // S. R. Riggs, A Dakota-English Dictionary (1890); Williamson, English-Dakota Dictionary (1902) "Riggs: wi-yo'-hi-yaŋ-pa, n. the east, the sun-rising. — Williamson: east, a. & n. Wiyohiyaŋpa."; IPA: Row orthography: y = j, aŋ = ã (taŋka /tãka/). The accent is Riggs's (yo').
+    fur: ["est", "ɛst"],  // Russian Wiktionary, 'восток', translation table (фриульский) "|fur=[[est]]" https://ru.wiktionary.org/wiki/восток; IPA: Regular orthography, monosyllable /ɛst/ (the same form and IPA the neighbouring Ligurian row has for est)
+    ptrk: ["*öŋ", "øŋ"],  // StarLing Turkic etymology database (turcet, EDAL) "Proto-Turkic: *öŋ / *oŋ Meaning: 1 front, East 2 exterior, color, face Russian meaning: 1 перед, восток 2 внешняя сторона, цвет, лицо Old Turkic: öŋ 1, 2 (OUygh.) Karakhanid: öŋ 1, 2 (MK) Turkish: öŋ 1" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=east; IPA: Reconstruction notation; ö = ø as in the row (*köp / køp, *öl- / øl)
   },
 };

@@ -699,6 +699,23 @@ WORDS.knee = {
     mic: "plain",
     tsi: "plain",
     pkar: "plain",
+    zh_cq: "xi",
+    pt_ao: "genu",
+    fr_cm: "genu",
+    zgh: "plain",
+    kab: "plain",
+    zdj: "plain",
+    nhe: "plain",
+    szl: "koleno",
+    tsj: "plain",
+    ch: "plain",
+    wls: "tudus",
+    rar: "tudus",
+    ik: "plain",
+    ptrk: "tir",
+    p_sit: "plain",
+    akk: "plain",
+    pmng: "plain",
   },
   family2: {
     zh_db: "plain",
@@ -1366,5 +1383,22 @@ WORDS.knee = {
     mic: ["ugjigunn", "uktʃiɡunː"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "ugjigunn — Translation: His/her knee — noun animate — Meanings: knee — Pronunciation Guide: uk·chi·gunn" https://mikmaqonline.org/entries/u/ugjigunn/ugjigunn.html; IPA: dictionary pronunciation guide; doubled consonant long as in row mijjit /mitʃːit
     tsi: ["g̱a̱lḵʼaysik", "ɢʌlqʼajsik"],  // FirstVoices Sm'algyax dictionary "g̱a̱lḵ'aysik | knee (also g̱a̱lḵ'aysü | knee)" https://api.firstvoices.com/api/1.0/sites/smalgyax/search?q=knee&domain=translation&types=word; IPA: row rules g̱→ɢ, a̱→ʌ, ḵʼ→qʼ, y→j
     pkar: ["*muql-", "muql"],  // StarLing Kartvelian etymology database (Klimov ЭСКЯ 138-139, EWK 246) "Proto-Kartvelian: *muql- / Russian meaning: колено, угол / English meaning: knee; angle / Georgian: muxl- (Old Georg. muql-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&text_meaning=knee&method_meaning=substring; IPA: reconstruction notation; row style
+    zh_cq: ["磕膝头儿", "kʰo˨˩ ɕi˨˩ tʰɚ˨˩"],  // en.wiktionary Module:dialect synonyms/zh/膝蓋 (Chongqing) + MCPDict 重庆方言字表.tsv "["Chongqing"] = { "磕膝頭兒" }; MCPDict 重庆: 磕 kʰo2, 膝 ɕi2 (also ʨʰi2), 頭 tʰəu2, 兒 ɚ2" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/膝蓋; IPA: Chongqing tone 2 = ˨˩ (row 熊 ɕioŋ˨˩); 頭兒 merged to tʰɚ as the row writes 老鼠儿 suɚ and zh_cd writes 磕膝头儿 ...tʰɚ
+    pt_ao: ["joelho", "ʒuˈɐʎu"],  // Dicionário Priberam joelho + en.wiktionary joelho "joelho: 1. Parte anterior da articulação média da perna." https://dicionario.priberam.org/joelho; IPA: European-norm IPA as the pt row's joelho ʒuˈɐʎu
+    fr_cm: ["genou", "ʒənu"],  // fr.wiktionary genou "'''genou''' {{pron|ʒə.nu|fr}}" https://fr.wiktionary.org/wiki/genou; IPA: Wiktionary IPA, as fr / fr_ci genou ʒənu
+    zgh: ["ⴰⴼⵓⴷ", "afud"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), archive.org djvu text "1031. [afud] n. — genou | coteau (terrain) | force" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription, row Tifinagh letter values (ⴰ a, ⴼ f, ⵓ u, ⴷ d)
+    kab: ["agʷecrir", "aɡʷəʃrir"],  // J.-M. Dallet, Dictionnaire français-kabyle (1985), archive.org djvu text: 'Genou : agʷecrir GCR 248.' "Genou : agʷecrir GCR 248." https://archive.org/details/DictionnaireFrancaisKabyleDALLET; IPA: Dallet marks the labialised gʷ; Kabyle orthography c = ʃ, e = ə as in the row (ečč ətʃː) [verifier: Dallet reads 'Genou : agʷecrir GCR 248' (OCR 'ag w ecrir'). The row keeps the labialisation mark in the surface (alɣʷem, akʷbal), so the surface should be agʷec]
+    zdj: ["gunguno", "ɡunɡuno"],  // fr.wiktionary 'gunguno' (shingazidja) and 'genou' translations "gunguno {{cl|5/6}} (pl.: magunguno) — Genou." https://fr.wiktionary.org/wiki/gunguno; IPA: Ngazidja spelling is phonemic, as in the row (ngamia /ŋɡamia)
+    nhe: ["tlankuaitl", "tɬanˈkwaitɬ"],  // es.wiktionary 'tlankuaitl' (nhe section) "== nhe == sustantivo (anatomía): rodilla." https://es.wiktionary.org/wiki/tlankuaitl; IPA: Modern Huasteca spelling: tl = /tɬ/, ku = /kw/, penultimate stress
+    szl: ["kolano", "kɔˈlanɔ"],  // ru.wiktionary 'колено' translations "|szl=[[kolano]]" https://ru.wiktionary.org/wiki/%D0%BA%D0%BE%D0%BB%D0%B5%D0%BD%D0%BE; IPA: Silesian spelling: o = /ɔ/, penultimate stress, as in the row's woda /ˈvɔda
+    tsj: ["tongzing", "toŋziŋ"],  // STEDT lexicon: Egli-Roduner (Tsangla, Central/Bhutan); Zhang Jichuan 1986 (Motuo kum¹³ siŋ¹³) "tongzing | knee | Tsangla (Central) | Egli-Roduner" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=knee&lg=Tsangla; IPA: The romanisation is regular and follows the row's own spelling (tree shing /ɕiŋ/): ng = ŋ, z = z.
+    ch: ["tommo", "ˈtommo"],  // Russian Wiktionary колено translation table (Chamorro); Safford 1909 Dictionary and Grammar of the Chamorro Language (archive.org dictionaryandgr00deptgoog); IKNM/KAM Revised Chamorro-English Dictionary, letter T "ru.wiktionary колено: "|ch=[[tommo]]"; Safford: "knee, n.: — tomo" / "tomo, n.: — knee"; IKNM: "tommu n. knee, elbow. Måhluk i timmon-ña si Mona anai matomba. Mona broke her knee when she tripped."" https://natibunmarianas.org/t/; IPA: Regular orthography as in row (kånnoʼ /ˈkɑnnoʔ/: double consonant kept, penultimate stress)
+    wls: ["tuli", "tuli"],  // POLLEX-Online, East Uvea reflex of PN *turi (Rensch) "AN.TURI | East Uvea | Tuli | Knee. Genou. | (Rch)" https://pollex.org.nz/entry/turi/; IPA: Row orthography, letters read as written
+    rar: ["turi", "tuɾi"],  // POLLEX-Online, Rarotongan reflex of AN *turi (Buse 1995) "AN.TURI | Turi | Knee | (Bse)" https://pollex.org.nz/entry/turi/; IPA: Row orthography r = ɾ (row reʻu /ɾeʔu/)
+    ik: ["sitquq", "sitquq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, NANA region), PDF "sitquq n. 1) knee. 2) hind flipper of seal." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: Regular Iñupiaq orthography as in the row (imiq /imiq/, qimmiq /qimːiq/): every letter maps one to one
+    ptrk: ["*tīrᶻ", "tiːŕ"],  // Starostin et al., EDAL Turkic etymology database (starlingdb.org /data/alt/turcet); Wiktionary Reconstruction:Proto-Turkic/tīrᶻ (via kaikki.org Proto-Turkic dump) "Proto-Turkic: *dīŕ (*dǖŕ) Meaning: knee ... Old Turkic: tiz (Orkh.) Turkish: diz; Wiktionary: tīrᶻ noun | knee" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/turcet&first=1&text_meaning=knee&method_meaning=substring; IPA: Row already uses Wiktionary's rᶻ notation with IPA ŕ (*kï̄rᶻ → kɯːŕ); ī → iː as in the row. Same etymon as Starostin's *dīŕ.
+    p_sit: ["*put-s", "put-s"],  // STEDT (Matisoff), etymon #436 "[436,108,"Knee",...,"put-s ⪤ pit-s","KNEE",2,"PTB",...,"KEEP"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=knee; IPA: STEDT protoform as written; the row uses STEDT notation and keeps hyphens (*r-məwk-s → r-məwk-s). First alternant of 'put-s ⪤ pit-s'.
+    akk: ["𒄭", "birku"],  // Wiktionary Akkadian entries 𒄭 and birkum (via kaikki.org Akkadian dump; birkum follows CDA) "𒄭 character | Sumerogram of birkum ("knee, lap") | (ḪI); birkum noun | knee ; lap"; IPA: Row writes a Sumerogram plus its Akkadian reading without mimation (𒀀 /muː, 𒌉 /sˤeχru)
+    pmng: ["*tojig", "tojiɡ"],  // StarLing / EDAL Mongolic etymology database (monget), citing KW 408, MGCD 639 "Proto-Mongolian: *tojig, *tuwkai Meaning: 1 knee 2 huckle-bone (of animals) Written Mongolian: tojiɣ 1 (L 819) ... Khalkha: tojg 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=knee&method_meaning=substring; IPA: Reconstruction notation, g = ɡ as in the row (*gal / ɡal) [verifier: Form and meaning confirmed: *tojig, *tuwkai '1 knee', WMong tojiɣ 1 (L 819). But the entry cites KW 408 and MGCD 639. KW 375 belongs to the separate *takim 'kne]
   }
 };

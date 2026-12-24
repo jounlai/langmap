@@ -1004,6 +1004,9 @@ WORDS.money = {
     aau: "plain",
     osa: "silver",
     crx: "plain",
+    zh_zz: "coin",
+    mwl: "coin",
+    juc: "plain",
   },
   family2: {
     zh_jh: "other",
@@ -1959,5 +1962,8 @@ WORDS.money = {
     aau: ["pie / meinowon", "pie / meinowon"],  // SIL PNG Abau dictionary (Webonary, abau) "pie [n] money, exchange value | ex: Huok kamon hokwe hakwe pie nonok e nan. = I think to sell this one pig for money.; meinowon [CMPND.N] half of stones, money | ex: Hiykwe hyo mein-owon me lonok-yaw. = He gathered all h" https://www.webonary.org/abau/; IPA: regular orthography; ei kept as ei, as the row does (kyei /kjei/)
     osa: ["mą́zeska", "mã́zeska"],  // Osage dictionary (Webonary, osage) "𐓀𐒰͘𐓒𐒷𐓆𐒼𐒰 [noun] money; coin; silver" https://www.webonary.org/osage/; IPA: pronunciation field transliterated
     crx: ["sooniya", "soːnija"],  // Poser, Nak'albun Carrier Dictionary, entry 003394 "sooniya N money, precious metal (IPA [sunija])" http://www.nakalbundictionary.org/NakalbunCarrierDictionary/Entries/003394.html; IPA: row writes oo as oː
+    zh_zz: ["钱", "tsʰian˦˨"],  // en.wiktionary 錢, Dialectal data (Zhengzhou) + Dialectal synonyms of 錢 'money' (Central Plains Mandarin Wanrong 錢, Xi'an 錢, Luoyang 錢兒) "Dialectal data 錢: Zhengzhou /t͡sʰian⁴²/" https://en.wiktionary.org/wiki/錢; IPA: Zhengzhou reading from Wiktionary, tone 42 written ˦˨. The affricate is written without a tie bar, as in the row's 脊梁 tsi
+    mwl: ["denheiro", "dɨˈɲɐjɾu"],  // pt.wiktionary 'denheiro' (Mirandês); pt.wiktionary 'dinheiro' translation table (mwl: denheiro) "{{paroxítona|de|nhei|ro|língua=mwl}}, {{m}} # dinheiro" https://pt.wiktionary.org/wiki/denheiro; IPA: Stress given (paroxítona). Row rules: pretonic e = ɨ (benir /bɨˈniɾ/), ei = ɐj and nh = ɲ (pequeinho /pɨˈkɐjɲu/), final o = u
+    juc: ["jieha", "dʒiexa"],  // StarLing tunget *ǯiaka '1 coin, money', Jurchen ǯie-xa (575) "Proto-Tungus-Manchu: *ǯiaka Meaning: 1 coin, money 2 valuables ... Jurchen: ǯie-xa (575) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=money; IPA: row writes ǯ as j and IPA dʒ, e as ə (jefu /dʒəfu) [verifier: Word confirmed. Row writes x as h in the surface. Row keeps 'ie' as ie in IPA (betie /bətie), so IPA dʒiexa, not dʒiəxa.]
   },
 };

@@ -603,6 +603,21 @@ WORDS.ice = {
     rap: "plain",
     arc: "plain",
     xqa: "bur",
+    jv: "plain",
+    mg: "plain",
+    ps: "haixam",
+    ko_kp: "eoreum",
+    ar_sy: "plain",
+    ckb: "plain",
+    mey: "plain",
+    pcd: "glacies",
+    dv: "plain",
+    pnt: "plain",
+    ext: "gelu",
+    cnh: "plain",
+    tvl: "isa",
+    fit: "jane",
+    p_jpn: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1176,5 +1191,20 @@ WORDS.ice = {
     rap: ["pape toʻe", "pape toʔe"],  // POLLEX-Online, Easter Island entries from Weber (Wbr) (CE.TOKE.2) "CE.TOKE.2 | Pape toʔe/toʔe | Ice (from Tahitian) Borrowed | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: row convention ʻ = ʔ; phonemic spelling
     arc: ["גְּלִידָא", "ɡəliːðaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma glyd N "glyd, glydˀ (glīḏ, glīḏā) n.m. ice, frost ... Qumran, JLAtg, PTA, Sam, Syr, JBA, LJLA ... 11QtgJob 31.6 ומן בטן מן נפק גלידא; TgJ Ez1:22 כְעֵין גְלִיד חַסִין 'like the color of thick ice'" https://cal.huc.edu/oneentry.php?lemma=glyd%20N; IPA: CAL vocalisation glīḏā, emphatic state like the row (מַיָּא /majjaː); spirant ḏ = ð as row תְּדָא /tðaː/
     xqa: ["buz", "buz"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. 1 bu:z "1 bu:z 'ice', S.i.a.m.l.g. ... Xak. xi buz (bi'l-işbāʿ 'with back vowels') al-camd 'ice' Kaş. III 123 (prov.); I 186 (erüş-) and five o.o.: KB buz kar toli 'ice, snow, and hail' 6013" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Clauson transcription, read as the row (quš /quʃ/)
+    jv: ["ès", "ɛs"],  // Javanese Wiktionary (jv.wiktionary.org) ès; Korean Wiktionary 얼음 translation table 자와어(jv): ès "jv.wikt ès (ꦲꦺꦱ꧀): 'banyu kenthel (njendhel)' [hardened/frozen water]" https://jv.wiktionary.org/wiki/%C3%A8s; IPA: Javanese orthography rule è → ɛ (row writes ɔ/ɛ open vowels phonemically)
+    mg: ["ranomandry", "ranuˈmanɖʐi"],  // Malagasy Wiktionary (mg.wiktionary.org) ranomandry; English Wiktionary ranomandry; Korean Wiktionary 얼음 translation table "mg.wikt: 'Fefy manify hita eo ambonin' ny rano vokatry ny hatsiaka' ; en.wikt: 'From rano (water) + mandry (frozen), lit. frozen water ... Noun: ice'" https://mg.wiktionary.org/wiki/ranomandry; IPA: Row orthography rule: o → u, dr → ɖʐ, final y → i, stress on the stem syllable as in the row (trondro /ˈʈʂunɖʐu/, rano /ˈranu/)
+    ps: ["یخ", "jax"],  // Wiktionary Appendix: Pashto Swadesh list, no. 165 "'Ice (165): یخ (yax), IPA /jax/'" https://en.wiktionary.org/wiki/Appendix:Pashto_Swadesh_list; IPA: IPA stated in the Swadesh list
+    ko_kp: ["얼음", "ʌɾɯm"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "'NorthernPyongan 217_icen elum ; SouthernPyongan 217_icen elum'" https://github.com/lexibank/robbeetsaltaic; IPA: Yale elum = 얼음, Hangul reading as the row does (물 /mul/); same as ko 얼음 /ʌɾɯm/
+    ar_sy: ["جليد", "ʒliːd"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English–Arabic vocabulary "ice, n. jlid; snow ice, telj" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's jlid with j = ʒ, as the row writes ج. The long ī follows the Arabic spelling. ar_lb already has the same cell from this book.
+    ckb: ["سەهۆڵ", "sahoːɫ"],  // E. N. McCarus (ed., with J. J. Abdulla), A Kurdish-English Dictionary: Dialect of Sulaimania, Iraq (University of Michigan Press, 1967) "sahoł ice" https://archive.org/details/AKurdishEnglishDictionaryDialectOfSulaimaniaIraq; IPA: regular Sorani orthography as in the row (ە a, ۆ oː, ڵ ɫ) "sahoł ice (OCR: 'sahol ice')" https://archive.org/details/AKurdishEnglishDictionaryDialectOfSulaimaniaIraq; IPA: Regular Sorani orthography as the row uses it: ە = a, ۆ = oː, ڵ = ɫ (cf. row دووکەڵ duːkaɫ). [verifier: The word is confirmed: OCR l.13936 'sahol ice', and the archive item is a Sulaimani dictionary. But that book is by Ernest N. McCarus (with Jamal J. Abdulla), U]
+    mey: ["ڮلاص", "ɡlaːsˤ"],  // Basic English-Hassaniya Dictionary, letter I, page image checked "ice : Glaaṣ (f) ; Icy : Mgallaṣ" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Glaaṣ (from French glace; underlined s = emphatic). /g/ is written ڮ as in the row's ڮلب ɡalb (the source's handwritten letter is a dotted g-letter).
+    pcd: ["glache", "ɡlaʃ"],  // French Wiktionary 'glace', translations for 'Eau à l’état solide' "{{trad-début|Eau à l’état solide.}} … * {{T|pcd}} : {{trad|pcd|glache}}" https://fr.wiktionary.org/wiki/glace; IPA: Orthography rule the row already uses: ch=/ʃ/, final e silent (nuache /nyaʃ/)
+    dv: ["ގަނޑުފެން", "ɡaⁿɖufen"],  // Russian Wiktionary 'лёд', translations "|dv=[[ގަނޑުފެން]] (gaṅḋufen)" https://ru.wiktionary.org/wiki/%D0%BB%D1%91%D0%B4; IPA: Transliteration gaṅḋufen as given. ނޑ is the prenasalised retroflex stop; -fen is the row's water word ފެން /fen/
+    pnt: ["πάγος", "ˈpaɣos"],  // Polish Wiktionary 'lód', translations "* pontyjski: (1.1) [[πάγος]] {{m}}" https://pl.wiktionary.org/wiki/l%C3%B3d; IPA: Greek orthography, γ=/ɣ/, stress from the accent
+    ext: ["gielu", "ˈhjelu"],  // Spanish Wiktionary, Extremaduran entry gielu (kaikki eswiktionary Extremeño) "gielu (sustantivo): Hielo. /ˈhje.lu/" https://es.wiktionary.org/wiki/gielu; IPA: IPA stated in source; row style /ˈhweɣu/
+    cnh: ["vur", "vur"],  // STEDT lexicon: Lai (Hakha) vû(u)r 'ice, frost' (VanBik KVB-PKC 1156) "ice | Lai (Hakha) | vû(u)r ⪤ vûur | ice, frost | KVB-PKC 1156" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: transcription in source; row omits tone/length
+    tvl: ["aisa / poloka", "aisa / poloka"],  // A Dictionary of the Tuvaluan Language & Culture (Kinjo Gakuin, tuvalu.aa-ken.jp) "aisa n. 1. ice 名 1. 氷 n. 2. refrigerator, freezer ... [E] ice; poloka n. 1. ice 名 1.氷 adj./v. 2. frozen" https://tuvalu.aa-ken.jp/en/search/?jpneng_word=%E6%B0%B7&lang=EN; IPA: regular orthography, as row samples
+    fit: ["jää", "jæː"],  // Meänkieli–svenska–meänkieli ordbok (Isof / Svenska Tornedalingars Riksförbund), sprakresurser.isof.se/meankieli/i_swefit.xml "<l pos="s">is</l> → <t>jää</t>" https://sprakresurser.isof.se/meankieli/i_swefit.xml; IPA: regular Finnic orthography following the row's style (äiti /ˈæiti, initial stress, ː for doubled vowels) [verifier: Confirmed: is → jää. The IPA needs a fix because the row puts no stress mark on one-syllable words (maa /mɑː, kuu /kuː). So /jæː, not /ˈjæː.]
+    p_jpn: ["*pi", "pi"],  // StarLing Japanese etymology database (japet), after Martin 1987 "Proto-Japanese: *pìjá-, *pì ... Meaning: 1 to freeze 2 ice, hail. Old Japanese: pji 2 Middle Japanese: fìja- 1, fì 2" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\japet&text_meaning=ice; IPA: Segmental reconstruction of the noun *pì; accent mark left out as in the rest of the row
   }
 };

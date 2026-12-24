@@ -402,6 +402,9 @@ WORDS.shootingstar = {
     kl: "other",
     ie: "moving",
     ar_tn: "falling",
+    mfe: "moving",
+    oc: "plain",
+    io: "other",
   },
   family2: {
     zh_nj: "moving",
@@ -753,5 +756,8 @@ WORDS.shootingstar = {
     kl: ["ullorissap anaa", "uɬːoʁisːap anaː"],  // Oqaasileriffik dictionaries (ordbog.gl): Den Grønlandske Ordbog 1926; Schultz-Lorentzen, Dictionary of the West Greenland Eskimo Language 1927 "stjerneskud sb … ullorissap anaa; meteor … ullorissap anaa" https://ordbog.gl/; IPA: Row's star ulloriaq /uɬːoʁiaq extended by regular rules (ss→sː, aa→aː) [verifier: Word confirmed: 1926 'ullorissap anaa – stjerneskud', 1927 'star shoot'. Source changed to these entries, which I reopened (later dictionaries gloss it as meteo]
     ie: ["stelle volant", "ˈstele voˈlant"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SHOOTING STAR#n.#stelle volant, meteor#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: row rules (double l simplified; -ant final stress as mus-volant /musvoˈlant/)
     ar_tn: ["نجمة طايحة", "niʒma tˤaːjħa"],  // Derja Ninja, search 'shooting star' (نِجْمَةْ طَايْحَةْ nijma tay7a) "shooting star — نِجْمَةْ طَايْحَةْ nijma tay7a. A shooting star passed by. — فَمَّا نِجْمَةْ طَايْحَةْ تْعَدَّاتْ" https://derja.ninja/search?search=shooting%20star&script=english; IPA: Vocalised Arabic; j = ʒ as in the row's جمل ʒmal, 7 = ħ [verifier: The word is confirmed on Derja Ninja. The ط is emphatic, and the row writes it as tˤ (قطّوس qatˤtˤuːs, شكلاطة ʃuklaːtˤa), so taːjħa is corrected to tˤaːjħa.]
+    mfe: ["zetwal filant", "zetwal filãt"],  // LALIT Mauritian Creole–English dictionary, entry zetwal "zetwal (n) star, zetwal filant = shooting star" https://www.lalitmauritius.org/en/dictionary.html?letter=z; IPA: Phonemic orthography; an = /ã/, written final t pronounced as in row vant /vãt/
+    oc: ["estela limpaira", "esˈtelɔ linˈpajɾɔ"],  // French Wiktionary, Occitan entry estela limpaira (refs Lo Congrès, Cantalausa, Laux, Ubaud); fr.wiktionary 'étoile filante' translations "estela limpaira \es.ˈte.lo̯ lin.ˈpaj.ɾo̯\ f — (Astronomie) Étoile filante" https://fr.wiktionary.org/wiki/estela_limpaira; IPA: pronunciation stated in source; final unstressed -a written /ɔ/ as in row's aiga /ˈajɡɔ/
+    io: ["meteoro", "meteˈoro"],  // English Wiktionary via kaikki (Ido) + French Wiktionary (Ido) "meteoro noun :: meteor /meteˈoro/ ; fr: meteoro :: Météore \mɛ.tɛ.ˈɔ.rɔ\"; IPA: Source IPA
   },
 };

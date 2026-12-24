@@ -1006,6 +1006,7 @@ WORDS.language = {
     nan_pn: "speech",
     pyu: "plain",
     dak: "speech",
+    pnt: "tongue",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1951,5 +1952,6 @@ WORDS.language = {
     nan_pn: ["話", "ua˨˩"],  // Timothy Tye, Penang Hokkien Dictionary (penang-traveltips.com/dictionary) "wa33 ~ 1. noun ~ English: speech, talk, language, word ... Hokkien TC: 話 ... Church Romanisation: ōa (Penang, Xiamen, Zhangzhou); cf. Hok1kien1 Wa33 福建話 'Hokkien language', Huan3na1 wa33 番仔話 'Malay language'" https://www.penang-traveltips.com/dictionary/index.htm; IPA: dictionary IPA (ua in compounds); POJ ō tone 7 = ˨˩ as row 雨 hɔ˨˩
     pyu: ["ngai", "ŋai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "ngai | root ngai | 語言 (also ngaiyan 語言)" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography as in row: ng=ŋ
     dak: ["iápi", "iápi"],  // Riggs, A Dakota-English Dictionary (1890); Williamson, An English-Dakota Dictionary (1902) "i-a'-pi, n. talk, speech, language. / language, n. Iapi." https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs marks stress on the second syllable; plain orthographic reading as row
+    pnt: ["γλώσσα", "ˈɣlosa"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 407 "γλώσσα (η) [Ουσιαστικό] Προφορά: γλώσσα — γλώσσα ... 3) η γλώσσα των ζώων ... Προέλευση: από το αρχαίο ουσιαστικό γλῶσσα γλώσσα, λόγος, ομιλία" https://linguapontica.gr/word/?id=407; IPA: Regular Greek orthography (γ = ɣ, σσ = s), accent marks stress
   },
 };

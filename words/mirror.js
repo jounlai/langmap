@@ -878,6 +878,9 @@ WORDS.mirror = {
     tyz: "jing",
     mnw: "glass",
     ach: "plain",
+    crk: "look",
+    huv: "plain",
+    ie: "speculum",
   },
   family2: {
     ur: "glass",
@@ -1706,5 +1709,8 @@ WORDS.mirror = {
     tyz: ["cương", "kɨəŋ˧˥"],  // Lương Bèn, Từ điển Tày–Việt (2011) "cương cái gương. ~ téng ngòi nả: gương soi mặt." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography; unmarked nasal-final syllable written ˧˥ as in row (lương /lɨəŋ˧˥/ yellow)
     mnw: ["ဒၚေါဝ်ရံၚ်", "kəhò ròŋ"],  // Shorto, Dictionary of Modern Spoken Mon (SEAlang Library Mon) "ဒၚေါဝ် ရံၚ် kəhò ròŋ noun mirror.; ဒၚေါဝ် kəhò Glass; mirror; ရံၚ် ၚောဝ် look in the mirror" http://sealang.net/mon/dictionary.htm; IPA: Shorto transcription (row writes compounds unspaced in script, spaced in IPA)
     ach: ["kiyo", "kijo"],  // Blackings (2009) Acholi–English / English–Acholi Dictionary "kiyo [kiyo] noun mirror" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: bracketed pronunciation [kiyo]; y=/j/
+    crk: ["ᐚᐸᒧᐣ", "waːpamon"],  // itwêwina Plains Cree dictionary (ALTLab), entry wâpamon "wâpamon: "mirror" (CW)" https://itwewina.altlab.app/search?q=mirror; IPA: Regular SRO→syllabics mapping (wâ=ᐚ, pa=ᐸ, mo=ᒧ, final n=ᐣ); IPA read off SRO like the row's ᓂᐱᕀ /nipij
+    huv: ["cheeg", "tʃeːɡ"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "cheeg s el espejo; index: espejo m cheeg" https://archive.org/details/huavesanmateodiccionario; IPA: ch = tʃ; doubled vowel long as in raan /ɾaːn/
+    ie: ["spegul", "ˈspeɡul"],  // Kemp & Pope, English-Interlingue Dictionary (1958), digitised text; also Dictionarium Interlingue-German (archive.org) ""MIRROR#n.#spegul#"; Dictionarium Interlingue-German: "spegul — Spiegel; spegular — spiegeln"" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue stress rule (Wikipedia/Haas grammar): the ending -ul does not take the stress, so the stress falls on spe-. Orthography g before u = ɡ
   },
 };

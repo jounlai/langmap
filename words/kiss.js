@@ -677,6 +677,21 @@ WORDS.kiss = {
     mrq: "smell",
     ik: "smell",
     vep: "plain",
+    en_nz: "sound",
+    hak_hl: "plain",
+    hif: "sound",
+    gag: "sound",
+    rup: "sound",
+    ab: "plain",
+    nmf: "plain",
+    ddo: "plain",
+    fkv: "mouth",
+    mwl: "sound",
+    ar_ps: "sound",
+    sms: "plain",
+    p_sit: "plain",
+    pmng: "plain",
+    p_dra: "plain",
   },
 
   family2: {
@@ -1289,6 +1304,21 @@ WORDS.kiss = {
         mrq: "plain",
         ik: "plain",
         vep: "plain",
+        en_nz: "kus",
+        hak_hl: "plain",
+        hif: "cumb",
+        gag: "op",
+        rup: "basium",
+        ab: "plain",
+        nmf: "plain",
+        ddo: "plain",
+        fkv: "plain",
+        mwl: "basium",
+        ar_ps: "bosa",
+        sms: "plain",
+        p_sit: "plain",
+        pmng: "plain",
+        p_dra: "muttu",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1905,5 +1935,20 @@ WORDS.kiss = {
     mrq: ["honi", "honi"],  // POLLEX-Online, PN.SOGI, Marquesas entry citing Académie Marquisienne dictionary (Atl) "Marquesas | PN.SOGI | Hoki (MQN), honi (MQS) | Flairer, sentir; baiser ... Embrasser, kiss. (Atl)" https://pollex.org.nz/; IPA: row is South Marquesan (person=ʻenana); orthography = IPA
     ik: ["kunik", "kunik"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL 2012) "kunik n. kiss. / kunik- vt. ... 2) to kiss someone with the lips" https://archive.org/details/inupiatuneskimodictionary; IPA: orthography = IPA
     vep: ["čuk", "tʃuk"],  // VepKar Open corpus of Veps and Karelian, lemma 24522 čuk (Veps, New written Veps paradigm) "čuk — Noun — ru: поцелуй; phrase: antta čukoid 'поцеловать (букв. дать поцелуи)'; kacu, mitte laskav laps', kaiken baboile čukoid andab" http://dictorpus.krc.karelia.ru/en/dict/lemma/24522; IPA: Regular Veps orthography: č = tʃ. VepKar also lists the synonyms cuk and čoksuine (поцелуй). I chose čuk because it is the one with usage examples.
+    en_nz: ["kiss", "kəs"],  // en.Wiktionary 'kiss' (standard English word); NZ English KIT vowel centralised (Wikipedia 'New Zealand English phonology') "kiss: {{IPA|en|/kɪs/|[kʰɪs]}}"; IPA: Row's own regular KIT→ə rule, as in the row's kill = /kəl/
+    hak_hl: ["唚", "tsim˥˧"],  // 教育部臺灣客語辭典 (MOE Taiwan Hakka Dictionary), 唚, 海陸腔 reading "唚 音讀(海陸) zim ˋ / zim 53 — 釋義 動。親、吻。例：唚嘴（親嘴）、相唚（互吻）" https://hakkadict.moe.edu.tw/search_result?id=17518; IPA: dictionary Hailu reading zim53; Taiwan Hakka pinyin z=/ts/; tone 53 → ˥˧ as in the row's 煙 /ʒan˥˧/
+    hif: ["chumma", "tʃʊmːaː"],  // Fiji Hindi–English Dictionary (archive.org fiji-hindi-english-dictionary) "chumma n. kiss [from Bhojpuri], chumma leo v. - to kiss" https://archive.org/details/fiji-hindi-english-dictionary; IPA: row orthography: ch=/tʃ/, u=/ʊ/ (kutta /kʊttaː/), mm + final a as in amma /əmːaː/
+    gag: ["öpmää", "øpˈmæː"],  // French Wiktionary, Gagauz entry öpmää (kaikki frwiktionary Gagaouze) "öpmää (verbe) : Embrasser, donner un baiser." https://fr.wiktionary.org/wiki/öpmää; IPA: regular orthography; same -mää infinitive pattern as row's imää /iˈmæː/, gelmää /ɟelˈmæː/
+    rup: ["bash", "baʃ"],  // English Wiktionary, Aromanian entries bash / bashu; Russian Wiktionary 'поцелуй' translation (rup baş) "bash (Aromanian verb) # to kiss # to embrace; Inherited from Latin bāsiō" https://en.wiktionary.org/wiki/bash; IPA: regular Aromanian orthography (sh = /ʃ/); 1sg citation form like row's vin, sap, lau
+    ab: ["агәӡра", "aɡʷdzra"],  // Russian Wiktionary, Abkhaz entry агәӡра (kaikki ruwiktionary Абхазский) "агәӡра (глагол): целовать" https://ru.wiktionary.org/wiki/агәӡра; IPA: regular Abkhaz orthography; masdar a-…-ра like row's ажәра /aʒʷra/, абылра /abəlra/
+    nmf: ["maya̱", "majə"],  // STEDT lexicon: Tangkhul 'maya̱' kiss (Marrison GEM-CNL); *Tangkhulic ju 'kiss' (DRM-Tk 616) "kiss | Tangkhul | maya̱ | kiss | GEM-CNL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/; IPA: row's Tangkhul orthography (a̱=/ə/ as ava̱ /avə/, y=/j/)
+    ddo: ["уба", "uba"],  // Russian Wiktionary, поцелуй, translations (Tsez) "|ddo=[[уба]], [[гьуба]]" https://ru.wiktionary.org/wiki/%D0%BF%D0%BE%D1%86%D0%B5%D0%BB%D1%83%D0%B9; IPA: Regular Tsez Cyrillic spelling; row style лъи /ɬi/, эни /eni/
+    fkv: ["suukko", "ˈsuːkːo"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (N_nobfkv.xml) "kyss -> summa, suukko" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular spelling; double letters are long
+    mwl: ["beiso", "ˈbɐjzu"],  // Portuguese Wiktionary, beiso (Mirandês) "beiso (Mirandês) — Substantivo masculino: beijo" https://pt.wiktionary.org/wiki/beiso; IPA: Mirandese spelling rule: a single s between vowels is voiced z, and final o=u as in the row's fuogo /ˈfwoɣu/ [verifier: The pt.wiktionary page gives beiso as a masculine noun 'beijo', paroxytone. The word is confirmed, but the row reads ei as ɐj (streilha /ˈstɾɐjʎɐ/, peixe /ˈpɐjʃ]
+    ar_ps: ["بوسة", "ˈboːse"],  // Spoer & Haddad, Manual of Palestinean Arabic (1909), English-Arabic glossary ""kiss v. kabbal 136.1 ... kiss n. bose"" https://archive.org/details/manualofpalestin00spoeuoft; IPA: Spoer's bose (long o, written و). Final -e is the row's ta marbuta ending (ˈzibde, ˈʔahwe)
+    sms: ["cuʹmm", "ˈtsumːʲɘ"],  // Giellatekno dict-fin-sms (Finnish–Skolt Sámi dictionary), src/N_finsms.xml "<l>suudelma</l> → cuʹmm, cuʹmmstõs; <l>suukko</l> → cuʹmm, cuʹmmstõs; verb suudella → cuʹmmsted" https://github.com/giellalt/dict-fin-sms/blob/main/src/N_finsms.xml; IPA: The row's Skolt orthography rule: ʹ palatalises, and a final geminate is written Cːʲɘ (låʹdd ˈlɔdːʲɘ, leiʹbb ˈlɛibːʲɘ). c = ts
+    p_sit: ["*m-pup", "m-pup"],  // STEDT (Matisoff), etymon #3450 "[3450,83,"Breast",...,"m-pup ⪤ pip","KISS / SUCK / SUCKLE",2,"PTB"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=kiss; IPA: STEDT protoform as written, hyphen kept (*m-kul → m-kul). First alternant.
+    pmng: ["*oǯu-", "odʒu"],  // Starostin, Tower of Babel Mongolic etymology database (/data/alt/monget) "Proto-Mongolian: *oǯu- Meaning: 1 to kiss 2 penis. Written Mongolian: oǯu-, oǯi- 1 (L 626). Middle Mongolian: oǯu- 1 (IM), uǯa- 1 (MA)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=kiss&method_meaning=substring; IPA: Reconstruction notation. ǯ is written dʒ, as in the row's *ǰïgasun /dʒiɡasun
+    p_dra: ["*mud-", "mud"],  // Starostin, Tower of Babel Dravidian etymology database (/data/drav/dravet) "Proto-Dravidian: *mud- Meaning: kiss. Proto-South Dravidian: *mudd-; Proto-Telugu: *mudd-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=kiss&method_meaning=substring; IPA: Reconstruction notation as printed
   },
 };

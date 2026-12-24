@@ -855,6 +855,7 @@ WORDS.island = {
     nci: "plain",
   },
   family2: {
+    tl: "insula",
     hi: "tappu",
   },
   routes: {
@@ -1096,7 +1097,7 @@ WORDS.island = {
     th: ["เกาะ", "kɔʔ˨˩"],
     ti: ["ደሴት", "dɐset"],
     tk: ["ada", "ada"],  // From Proto-Turkic *ātag.
-    tl: ["pulo", "puˈloʔ"],
+    tl: ["pulo / isla", "puˈloʔ / ˈʔisla"],  // Second word isla: English Wiktionary 'isla' (Tagalog); KWF Pambansang Diksiyonaryo 'isla'
     to: ["motu", "motu"],  // From Proto-Oceanic *motus "broken off, detached".
     tpi: ["ailan", "ailan"],  // "Land in the water": Germanic *awjō(landą) from a word for water, or Celtic *enistī "standing in (the water)".
     tr: ["ada", "aˈda"],  // From Proto-Turkic *ātag.

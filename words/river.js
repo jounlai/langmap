@@ -682,6 +682,10 @@ WORDS.river = {
     ave: "plain",
     xlu: "plain",
   },
+  family2: {
+    ta: "nadi",
+    ml: "plain",
+  },
   routes: {
     rivus: {"color":"#2563eb","emoji":"🏞️","en":"Latin rīvus (río, rio, riu)","ja":"ラテン語 rīvus (río, rio, riu)","ko":"라틴어 rīvus (río, rio, riu)","zh":"拉丁语 rīvus (río, rio, riu)","yue":"拉丁語 rīvus (río, rio, riu)","vi":"tiếng Latinh rīvus (río, rio, riu)","th":"ภาษาละติน rīvus (río, rio, riu)","id":"bahasa Latin rīvus (río, rio, riu)","hi":"लातिन rīvus (río, rio, riu)","de":"lateinisch rīvus (río, rio, riu)","fr":"le latin rīvus (río, rio, riu)","it":"il latino rīvus (río, rio, riu)","es":"el latín rīvus (río, rio, riu)","pt":"o latim rīvus (río, rio, riu)","ru":"латинское rīvus (río, rio, riu)","uk":"латинське rīvus (río, rio, riu)","ar":"اللاتينية rīvus (río، rio، riu)","he":"הלטינית rīvus (río, rio, riu)","sw":"Kilatini rīvus (río, rio, riu)"},
     riparia: {"color":"#be185d","emoji":"🌊","en":"Latin rīpa → rīpāria (river, rivière, rivier)","ja":"ラテン語 rīpa → rīpāria (river, rivière, rivier)","ko":"라틴어 rīpa → rīpāria (river, rivière, rivier)","zh":"拉丁语 rīpa → rīpāria (river, rivière, rivier)","yue":"拉丁語 rīpa → rīpāria (river, rivière, rivier)","vi":"tiếng Latinh rīpa → rīpāria (river, rivière, rivier)","th":"ภาษาละติน rīpa → rīpāria (river, rivière, rivier)","id":"bahasa Latin rīpa → rīpāria (river, rivière, rivier)","hi":"लातिन rīpa → rīpāria (river, rivière, rivier)","de":"lateinisch rīpa → rīpāria (river, rivière, rivier)","fr":"le latin rīpa → rīpāria (river, rivière, rivier)","it":"il latino rīpa → rīpāria (river, rivière, rivier)","es":"el latín rīpa → rīpāria (river, rivière, rivier)","pt":"o latim rīpa → rīpāria (river, rivière, rivier)","ru":"латинское rīpa → rīpāria (river, rivière, rivier)","uk":"латинське rīpa → rīpāria (river, rivière, rivier)","ar":"اللاتينية rīpa → rīpāria (river، rivière، rivier)","he":"הלטינית rīpa → rīpāria (river, rivière, rivier)","sw":"Kilatini rīpa → rīpāria (river, rivière, rivier)"},
@@ -949,7 +953,7 @@ WORDS.river = {
     mhy: ["huŋey", "huŋej"],  // Smith Borneo Maanyan huŋey 'river'
     mi: ["awa", "awa"],  // Wiktionary awa 'river, creek, stream' /ˈawa/ + translation table
     mk: ["река", "ˈrɛka"],  // Wiktionary (Macedonian entry) IPA; IE-CoR
-    ml: ["നദി", "nad̪i"],  // Wiktionary നദി 'a river' /n̪ɐd̪i/ + translation table; NorthEuraLex നദി
+    ml: ["നദി / പുഴ", "nad̪i / puɻa"],  // Wiktionary നദി 'a river' /n̪ɐd̪i/ + translation table; NorthEuraLex നദി; Second word പുഴ: en.wiktionary പുഴ (Malayalam; refs Gundert, Warrier 2008, Olam) + river/translations
     mn_cn: ["ᠭᠣᠣᠯ", "ɢɔl"],  // en.Wiktionary Mongolian ᠭᠣᠣᠯ "river" /ɢɔl/
     mni: ["ꯇꯨꯔꯦꯟ", "tuɾen"],  // Wiktionary Manipuri ꯇꯨꯔꯦꯟ 'river' [tuɾen] (alt. ꯇꯨꯔꯦꯜ); marrisonnaga Manipuri turel
     mnk: ["baa", "baː"],  // Mandecomp (Vydrin, Comparative Lexical Database of Mande Languages v0.3, cormand.huma-num.fr/mandecomp): Mandinka báa 'n river; sea' (river-1; Creissels 2012, Mandinka WEC 1995); lexibank johanssonsou
@@ -1069,7 +1073,7 @@ WORDS.river = {
     sw: ["mto", "ˈmto"],  // en.Wiktionary mto "river" /ˈm̩.tɔ/; Johansson mtɔ; en.Wiktionary English translation table mto; stress as row mti ˈmti
     syc: ["ܢܗܪܐ", "nahraː"],  // en.Wiktionary Classical Syriac ܢܗܪܐ (nahrā) "river, stream" [nahrɑ]
     szl: ["rzyka", "ˈʐɪka"],  // Wiktionary (Silesian entry) /ˈʐɪ.ka/; Wiktionary translation table
-    ta: ["ஆறு", "aːrɯ"],  // Wiktionary ஆறு 'river, brook' /ɑːrɯ/ + translation table; NorthEuraLex ஆறு; Johansson aaɾu
+    ta: ["ஆறு / நதி", "aːrɯ / nad̪i"],  // Wiktionary ஆறு 'river, brook' /ɑːrɯ/ + translation table; NorthEuraLex ஆறு; Johansson aaɾu; Second word நதி: en.wiktionary நதி (Tamil; ref. TAL) + river/translations
     tay: ["llyung", "ləˈljuŋ"],  // Wiktionary Atayal llyung 'river' /lə.ˈljuŋ/ + translation table; diacl Squliq lliuŋ
     tcy: ["ಸುದೆ", "sude"],  // Wiktionary ಸುದೆ (Tulu) 'river' + translation table
     te: ["నది", "nad̪i"],  // Wiktionary నది 'river' /nad̪i/ + translation table; NorthEuraLex నది

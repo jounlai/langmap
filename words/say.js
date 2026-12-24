@@ -704,6 +704,7 @@ WORDS.say = {
     juc: "gon",
   },
   family2: {
+    uz: "te",
     tr: "plain",
     rup: "dicere",
     cu: "reti",
@@ -1012,7 +1013,7 @@ WORDS.say = {
     ms: ["berkata", "bərˈkata"],  // Wiktionary.
     mt: ["qal", "ʔaːl"],  // en.wiktionary qal; Maltese Swadesh.
     mwl: ["dezir", "deˈziɾ"],  // Wiktionary (kaikki).
-    my: ["ဆို", "sʰò"],  // Wiktionary.
+    my: ["ဆို / ပြော", "sʰò / pjɔ́"],  // Wiktionary.; Second word ပြော: English Wiktionary 'ပြော' (Burmese) + 'say' translation table
     myv: ["меремс", "mʲerʲems"],  // NorthEuraLex + IDS.
     myx: ["khuboolela", "kʰuboːlela"],  // lexibank tls Lumasaaba.
     myz: ["ࡀࡌࡀࡓ", "amar"],  // en.wiktionary ࡀࡌࡀࡓ (Classical Mandaic).
@@ -1154,7 +1155,7 @@ WORDS.say = {
     uk: ["сказати", "skɐˈzate"],  // Wiktionary.
     unr: ["men", "men"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     ur: ["کہنا", "kəɦnaː"],  // Wiktionary; IE-CoR.
-    uz: ["aytmoq", "ajtˈmɒq"],  // NorthEuraLex + Wiktionary.
+    uz: ["aytmoq / demoq", "ajtˈmɒq / deˈmɒq"],  // NorthEuraLex + Wiktionary.; Second word demoq: en.wiktionary.org 'demoq' (Uzbek verb, IPA /deˈmɒq/); en.wiktionary 'say' translation table
     vec: ["dir", "dir"],  // Wiktionary (kaikki) + Saenko.
     vep: ["sanuda", "ˈsanuda"],  // NorthEuraLex + UraLex.
     vi: ["nói", "nɔj˧˥"],  // Wiktionary.
@@ -1181,7 +1182,7 @@ WORDS.say = {
     ygr: ["hu", "hu"],  // transnewguinea.org (lexibank).
     yi: ["זאָגן", "ˈzɔɡn̩"],  // Wiktionary (kaikki) + IDS + DiACL.
     ykg: ["мон-", "mon"],  // NorthEuraLex + ASJP.
-    yo: ["wí", "wí"],  // en.wiktionary wi (Yoruba); Yoruba Swadesh.
+    yo: ["wí / sọ", "wí / sɔ"],  // en.wiktionary wi (Yoruba); Yoruba Swadesh.; Second word sọ: en.wiktionary 'sọ' (Yoruba)
     yua: ["aʼal", "aʔal"],  // Wiktionary + lexibank valpal.
     yue: ["講", "kɔːŋ˧˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     yue_dg: ["讲", "kɔŋ˧˥"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
@@ -1211,7 +1212,7 @@ WORDS.say = {
     zh_wenyan_edu: ["曰", "jyːt˨"],  // Wiktionary 曰 (Cantonese).
     zh_xa: ["说", "ʂɤ˨˩"],  // Wiktionary dial-syn + Wiktionary + MCPDict.
     zu: ["ukuthi", "ukutʰi"],  // en.Wiktionary Zulu thi "(intransitive) to say; to think" (< Proto-Bantu *-tɪ̀ "say, quote"); infinitive uku- as the row's ukudla
-    am: ["መናገር", "mənaɡər"],  // en.wiktionary Amharic መናገር (tr mänagär) "to say"; Module:Swadesh/data/am መናገር (say translations also አለ "to tell, to say"). Infinitive as the row's መብላት
+    am: ["መናገር / ማለት", "mənaɡər / malət"],  // en.wiktionary Amharic መናገር (tr mänagär) "to say"; Module:Swadesh/data/am መናገር (say translations also አለ "to tell, to say"). Infinitive as the row's መብላት; Second word ማለት: FSI Amharic Basic Course, Grammar Focus unit 30 'Compound verbs and aspect' (fsi-language-courses.org); en.wiktionary 'say' translation table and entry አለ
     ceb: ["ingon", "ʔiˈŋon"],  // en.wiktionary Cebuano ingon (ceb-pr ingón) "… to say; to tell" (verb sense); ABVD Cebuano (#153) súlti / búngat "to say" (speak, not taken)
     th: ["พูด", "pʰuːt˥˩"],  // English Wiktionary Thai "พูด" v. to speak ('please say that again' พูดอีกทีได้ไหม), /pʰuːt̚˥˩/; say (to pronounce) translation table กล่าว, พูด. One verb for say and speak, as the lo row's ເວົ້າ
     th_n: ["อู้", "ʔuː˥˥˨"],  // th.wiktionary คำเมือง ᩋᩪ᩶ (Thai-script spelling อู้) 'พูด, คุย, เจรจา' (to speak, talk), Chiang Mai /ʔuː˦˦ʔ/; IDS Khamuang (Chiang Mai) 'say' and 'speak' both ʔu:.5; tone written ˥˥˨ as the row's อ้าย ʔaːj˥˥˨ and หื้อ hɯː˥˥˨ (IDS tone 5). One verb for say and speak

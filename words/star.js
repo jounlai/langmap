@@ -1238,6 +1238,7 @@ WORDS.star = {
     jra: "bituqen",
   },
   family2: {
+    te: "plain",
     ur: "tara",
   },
   routes: {
@@ -1581,7 +1582,7 @@ WORDS.star = {
       gu: ["તારો", "taːɾo"],
       si: ["තරුව", "taruʋə"],
       dv: ["ތަރި", "taɾi"],
-      te: ["నక్షత్రం", "nakʂat̪ɾam"],
+      te: ["నక్షత్రం / చుక్క", "nakʂat̪ɾam / tʃukːa"],  // Second word చుక్క: en.wiktionary.org/wiki/చుక్క (< Proto-Dravidian *cukk-V 'star')
       kn: ["ನಕ್ಷತ್ರ", "nakʂat̪ra"],
       ml: ["നക്ഷത്രം", "nakʂat̪ram"],
       tg: ["ситора", "sitoˈra"],

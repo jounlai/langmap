@@ -1256,6 +1256,9 @@ WORDS.night = {
     mqy: "plain",
     sxn: "plain",
   },
+  family2: {
+    uz: "kaca",
+  },
   routes: {
     nokwts: {"color":"#2563eb","emoji":"🌃","en":"Proto-Indo-European *nókʷts (night, Nacht, noche, ночь)","ja":"印欧祖語 *nókʷts (night, Nacht, noche, ночь)","ko":"인도유럽 조어 *nókʷts (night, Nacht, noche, ночь)","zh":"原始印欧语 *nókʷts (night, Nacht, noche, ночь)","yue":"原始印歐語 *nókʷts (night, Nacht, noche, ночь)","vi":"tiếng Ấn-Âu nguyên thủy *nókʷts (night, Nacht, noche, ночь)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *nókʷts (night, Nacht, noche, ночь)","id":"Proto-Indo-Eropa *nókʷts (night, Nacht, noche, ночь)","hi":"आदि-भारोपीय *nókʷts (night, Nacht, noche, ночь)","de":"urindogermanisch *nókʷts (night, Nacht, noche, ночь)","fr":"le proto-indo-européen *nókʷts (night, Nacht, noche, ночь)","it":"il protoindoeuropeo *nókʷts (night, Nacht, noche, ночь)","es":"el protoindoeuropeo *nókʷts (night, Nacht, noche, ночь)","pt":"o proto-indo-europeu *nókʷts (night, Nacht, noche, ночь)","ru":"праиндоевропейское *nókʷts (night, Nacht, noche, ночь)","uk":"праіндоєвропейське *nókʷts (night, Nacht, noche, ночь)","ar":"الهندو-أوروبية الأم *nókʷts (night، Nacht، noche، ночь)","he":"הפרוטו-הודו-אירופית *nókʷts (night, Nacht, noche, ночь)","sw":"Kihindi-Kiulaya asilia *nókʷts (night, Nacht, noche, ночь)"},
     kwseps: {"color":"#d97706","emoji":"🌘","en":"Proto-Indo-European *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","ja":"印欧祖語 *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","ko":"인도유럽 조어 *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","zh":"原始印欧语 *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","yue":"原始印歐語 *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","vi":"tiếng Ấn-Âu nguyên thủy *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","id":"Proto-Indo-Eropa *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","hi":"आदि-भारोपीय *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","de":"urindogermanisch *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","fr":"le proto-indo-européen *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","it":"il protoindoeuropeo *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","es":"el protoindoeuropeo *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","pt":"o proto-indo-europeu *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","ru":"праиндоевропейское *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","uk":"праіндоєвропейське *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","ar":"الهندو-أوروبية الأم *kʷséps (شب، şev، 𒅖𒉺𒀭𒍝)","he":"הפרוטו-הודו-אירופית *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)","sw":"Kihindi-Kiulaya asilia *kʷséps (شب, şev, 𒅖𒉺𒀭𒍝)"},
@@ -1606,7 +1609,7 @@ WORDS.night = {
     ug: ["كېچە", "keˈtʃɛ"],
     kk: ["түн", "tyn"],
     ky: ["түн", "tyn"],
-    uz: ["tun", "tun"],
+    uz: ["tun / kecha", "tun / keˈtʃæ"],  // Second word kecha: en.wiktionary.org 'kecha' (Uzbek noun, IPA [ke.ˈt͡ʃæ], ref. O'zbek tilining izohli lug'ati); en.wiktionary 'night' translation table
     tk: ["gije", "ɡiˈdʒe"],
     mn_cn: ["ᠰᠥᠨᠢ", "ʃønø"],
     mnc: ["ᡩᠣᠪᠣᡵᡳ", "dobori"],

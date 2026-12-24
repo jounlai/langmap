@@ -1287,7 +1287,7 @@ WORDS.child = {
     yao: ["mwanace", "mwanatʃe"],  // en.wiktionary mwanace (Yao); grollemundbantu P21; tls.
     yi: ["קינד", "kɪnd"],  // Wiktionary; IDS.
     ykg: ["уо", "uo"],  // NorthEuraLex.
-    yo: ["ọmọdé", "ɔmɔdé"],  // en.wiktionary ọmọde (Yoruba); child "a minor" translations.
+    yo: ["ọmọdé / ọmọ", "ɔmɔdé / ɔmɔ"],  // en.wiktionary ọmọde (Yoruba); child "a minor" translations.; Second word ọmọ: en.wiktionary 'ọmọ' (Yoruba) and English 'child' translation table
     yrk: ["ӈацекы", "ŋɑtsʲeːkɨ"],  // NorthEuraLex.
     yrl: ["taina", "taiˈna"],  // lexibank huntergatherer + tuled.
     yua: ["paal", "paːl"],  // Wiktionary.

@@ -733,6 +733,9 @@ WORDS.die = {
     ohu: "kale",
     juc: "plain",
   },
+  family2: {
+    nl: "plain",
+  },
   routes: {
     mer: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *mer- (morir, умирать, मरना)","ja":"印欧祖語 *mer- (morir, умирать, मरना)","ko":"인도유럽 조어 *mer- (morir, умирать, मरना)","zh":"原始印欧语 *mer- (morir, умирать, मरना)","yue":"原始印歐語 *mer- (morir, умирать, मरना)","vi":"tiếng Ấn-Âu nguyên thủy *mer- (morir, умирать, मरना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *mer- (morir, умирать, मरना)","id":"Proto-Indo-Eropa *mer- (morir, умирать, मरना)","hi":"आदि-भारोपीय *mer- (morir, умирать, मरना)","de":"urindogermanisch *mer- (morir, умирать, मरना)","fr":"le proto-indo-européen *mer- (morir, умирать, मरना)","it":"il protoindoeuropeo *mer- (morir, умирать, मरना)","es":"el protoindoeuropeo *mer- (morir, умирать, मरना)","pt":"o proto-indo-europeu *mer- (morir, умирать, मरना)","ru":"праиндоевропейское *mer- (morir, умирать, मरना)","uk":"праіндоєвропейське *mer- (morir, умирать, मरना)","ar":"الهندو-أوروبية الأم *mer- (morir، умирать، मरना)","he":"הפרוטו-הודו-אירופית *mer- (morir, умирать, मरना)","sw":"Kihindi-Kiulaya asilia *mer- (morir, умирать, मरना)"},
     sterban: {"color":"#d97706","emoji":"⚰️","en":"Proto-Germanic *sterbaną (sterben, sterven, stjerre)","ja":"ゲルマン祖語 *sterbaną (sterben, sterven, stjerre)","ko":"게르만 조어 *sterbaną (sterben, sterven, stjerre)","zh":"原始日耳曼语 *sterbaną (sterben, sterven, stjerre)","yue":"原始日耳曼語 *sterbaną (sterben, sterven, stjerre)","vi":"tiếng German nguyên thủy *sterbaną (sterben, sterven, stjerre)","th":"ภาษาเจอร์แมนิกดั้งเดิม *sterbaną (sterben, sterven, stjerre)","id":"Proto-Jermanik *sterbaną (sterben, sterven, stjerre)","hi":"आदि-जर्मेनिक *sterbaną (sterben, sterven, stjerre)","de":"urgermanisch *sterbaną (sterben, sterven, stjerre)","fr":"le proto-germanique *sterbaną (sterben, sterven, stjerre)","it":"il protogermanico *sterbaną (sterben, sterven, stjerre)","es":"el protogermánico *sterbaną (sterben, sterven, stjerre)","pt":"o protogermânico *sterbaną (sterben, sterven, stjerre)","ru":"прагерманское *sterbaną (sterben, sterven, stjerre)","uk":"прагерманське *sterbaną (sterben, sterven, stjerre)","ar":"الجرمانية الأم *sterbaną (sterben، sterven، stjerre)","he":"הפרוטו-גרמאנית *sterbaną (sterben, sterven, stjerre)","sw":"Kijerumani asilia *sterbaną (sterben, sterven, stjerre)"},
@@ -1057,7 +1060,7 @@ WORDS.die = {
     nio: ["куодя", "kʷodʲɐ"],  // NorthEuraLex + uralex kuədʹa.
     niu: ["mate", "mate"],  // ACD (lexibank acd, Blust & Trussel).
     niv: ["мудь", "muɟ"],  // Wiktionary.
-    nl: ["sterven", "ˈstɛrvə"],  // Wiktionary; NorthEuraLex.
+    nl: ["sterven / doodgaan", "ˈstɛrvə / ˈdoːtɣaːn"],  // Wiktionary; NorthEuraLex.; Second word doodgaan: en.wiktionary 'doodgaan' (Dutch, Verb): "(intransitive) to die", syn Thesaurus:sterven; IPA /ˈdoːtɣaːn/; Etymology: compound of dood 'dead' + gaan 'go'
     nmf: ["thi", "tʰi"],  // Marrison; Peiros ST; LSI.
     nmn: ["ǀʼâa", "ǀʔaː"],  // en.wiktionary ǀʻâa (ǃXóõ); Johansson.
     nn: ["døy", "dœʏ̯"],  // Wiktionary; IE-CoR.

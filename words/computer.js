@@ -733,6 +733,7 @@ WORDS.computer = {
     crk: "plain",
   },
   family2: {
+    ro: "english",
     ar: "english",
     sr: "english",
   },
@@ -1022,7 +1023,7 @@ WORDS.computer = {
     "pt_mz": ["computador", "kõputaˈdoɾ"],
     "rgn": ["computer", "komˈpjuter"],
     "rm": ["computer", "kɔmˈpjuːtər"],
-    "ro": ["calculator", "kalkulaˈtor"],
+    "ro": ["calculator / computer", "kalkulaˈtor / komˈpjutər"],  // Second word computer: ro.wiktionary 'computer': AFI /komˈpju.ter/, /komˈpju.tər/, 'calculator electronic; ordinator'; DEX '09/'16 (dexonline): "COMPUTER, computere, s.n. Calculator electronic; ordinator. [Pr.: -piu-] – Din engl. computer"; DOOM 3 (2021): "computer (engl.) [pron. kompĭutăr] s. n."; en.wiktionary 'computer' (Romanian) syn calculator
     "ru": ["компьютер", "kɐm⁽ʲ⁾ˈp⁽ʲ⁾jutɨr"],
     "rue": ["компютер", "komˈpjuter"],
     "rw": ["mudasobwa", "mudasobwa"],

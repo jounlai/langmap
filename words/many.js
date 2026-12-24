@@ -641,6 +641,7 @@ WORDS.many = {
     egy_dem: "plain",
   },
   family2: {
+    gu: "plain",
     sk: "managaz",
     yi: "polhus",
   },
@@ -804,7 +805,7 @@ WORDS.many = {
     gld: ["эгди", "əɡdʒi"],  // Wiktionary эгди "many"; Wiktionary translation table; Robbeets Altaic (lexibank) əgʤi (Middle Amur)
     gn: ["heta", "heˈta"],  // Wiktionary (kaikki.org dump) heta det 'many'; TuLeD Mbyá heta
     got: ["𐌼𐌰𐌽𐌰𐌲𐍃", "ˈmanaɡs"],  // Wiktionary Gothic Swadesh list many = 𐌼𐌰𐌽𐌰𐌲𐍃 (manags) /ˈma.naɡs/; Wiktionary 𐌼𐌰𐌽𐌰𐌲𐍃 adj. many; IDS manags (first)
-    gu: ["બહુ", "bəɦu"],  // Wiktionary બહુ "many; much" /ˈbə.ɦu/; DiACL bahu MANY
+    gu: ["બહુ / ઘણું", "bəɦu / ˈɡʱəɳũ"],  // Wiktionary બહુ "many; much" /ˈbə.ɦu/; DiACL bahu MANY; Second word ઘણું: Wiktionary ઘણું
     guc: ["mainma", "mainma"],  // IDS (lexibank ids) mainma (Goajiro, much, many); lexibank walkerarawakan mainma; hubercolumbian máinma; Johansson sound-symbolic (lexibank johanssonsoundsymbolic) mainma
     gun: ["heta", "heta"],  // TuLeD (Mbya) heta MANY; same form in Wiktionary Paraguayan Guarani
     gwc: ["باٞر", "bəːr"],  // Wiktionary Gawri (Kalami) باٞر adj "many, very, much" (Baart 1999 bǟr); Wiktionary IPA /bə́ːɾ/ — tone dropped and r written as in row

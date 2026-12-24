@@ -1161,6 +1161,7 @@ WORDS.sea = {
     tsi: "plain",
   },
   family2: {
+    gu: "jrayas",
     bn: "sagara",
   },
   routes: {
@@ -1265,7 +1266,7 @@ WORDS.sea = {
     tk: ["deňiz", "deˈŋiz"],
     tt: ["диңгез", "diŋˈɡez"],
     pa: ["ਸਮੁੰਦਰ", "səˈmʊndəɾ"],
-    gu: ["સમુદ્ર", "səˈmudɾə"],
+    gu: ["સમુદ્ર / દરિયો", "səˈmudɾə / ˈdəɾijo"],  // Second word દરિયો: Wiktionary 'sea' translation table; Wiktionary દરિયો
     mr: ["समुद्र", "səˈmudɾə"],
     ne: ["समुद्र", "səmudrə"],
     si: ["මුහුද", "muhudə"],

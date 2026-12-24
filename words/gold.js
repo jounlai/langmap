@@ -996,6 +996,9 @@ WORDS.gold = {
     wbp: "yellow",
     arp: "plain",
   },
+  family2: {
+    kn: "other",
+  },
   routes: {
     yellow: {"color":"#ca8a04","emoji":"💛","en":"from a \"yellow\" word (gold, золото, zar, vàng)","ja":"「黄色」の語から (gold, золото, zar, vàng)","ko":"'노랑'의 말에서 (gold, золото, zar, vàng)","zh":"来自表示“黄”的词 (gold, золото, zar, vàng)","yue":"嚟自解「黃」嘅詞 (gold, золото, zar, vàng)","vi":"từ một từ chỉ \"màu vàng\" (gold, золото, zar, vàng)","th":"จากคำว่า \"เหลือง\" (gold, золото, zar, vàng)","id":"dari kata \"kuning\" (gold, золото, zar, vàng)","hi":"\"पीले\" के शब्द से (gold, золото, zar, vàng)","de":"von einem Wort für „gelb“ (gold, золото, zar, vàng)","fr":"d'un mot pour « jaune » (gold, золото, zar, vàng)","it":"da una parola per «giallo» (gold, золото, zar, vàng)","es":"de una palabra para «amarillo» (gold, золото, zar, vàng)","pt":"de uma palavra para «amarelo» (gold, золото, zar, vàng)","ru":"от слова «жёлтый» (gold, золото, zar, vàng)","uk":"від слова «жовтий» (gold, золото, zar, vàng)","ar":"من كلمة «أصفر» (gold, золото, zar, vàng)","he":"ממילה ל\"צהוב\" (gold, золото, zar, vàng)","sw":"kutoka neno la \"manjano\" (gold, золото, zar, vàng)"},
     aurum: {"color":"#2563eb","emoji":"🏛️","en":"Latin aurum and its kin (oro, or, auksas)","ja":"ラテン語 aurum とその同族語 (oro, or, auksas)","ko":"라틴어 aurum과 그 동족어 (oro, or, auksas)","zh":"拉丁语 aurum 及其同源词 (oro, or, auksas)","yue":"拉丁語 aurum 同佢嘅同源詞 (oro, or, auksas)","vi":"tiếng Latinh aurum và các từ cùng gốc (oro, or, auksas)","th":"ภาษาละติน aurum และคำร่วมเชื้อสาย (oro, or, auksas)","id":"aurum Latin dan kerabatnya (oro, or, auksas)","hi":"लैटिन aurum और उसके सजातीय (oro, or, auksas)","de":"lateinisch aurum und Verwandte (oro, or, auksas)","fr":"le latin aurum et ses parents (oro, or, auksas)","it":"il latino aurum e i suoi parenti (oro, or, auksas)","es":"el latín aurum y sus parientes (oro, or, auksas)","pt":"o latim aurum e os seus parentes (oro, or, auksas)","ru":"латинское aurum и родственные (oro, or, auksas)","uk":"латинське aurum і споріднені (oro, or, auksas)","ar":"اللاتينية aurum وأقاربها (oro, or, auksas)","he":"הלטינית aurum וקרובותיה (oro, or, auksas)","sw":"Kilatini aurum na jamaa zake (oro, or, auksas)"},
@@ -1124,7 +1127,7 @@ WORDS.gold = {
     kk: ["алтын", "ɑlˈtɯn"],  // Turkic *altun / Mongolic *altan.
     kl: ["kuulti", "kuulti"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.
     km: ["មាស", "miəh"],
-    kn: ["ಚಿನ್ನ", "tʃinna"],
+    kn: ["ಚಿನ್ನ / ಬಂಗಾರ", "tʃinna / baŋɡaːɾa"],  // Second word ಬಂಗಾರ: en.wiktionary.org/wiki/ಬಂಗಾರ (< Indo-Aryan < Sanskrit bhṛṅgāra 'golden vase'; refs Alar, Kittel)
     ko: ["금", "kɯm"],  // From Chinese 金.
     koi: ["золото", "zoloto"],  // Wiktionary зарни (Komi-Permyak): dated, syn. золото, the Russian loan (review 876).
     kok: ["भांगर", "bʱaːŋəɾ"],  // From Sanskrit bhṛṅgāra.

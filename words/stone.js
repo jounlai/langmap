@@ -1500,7 +1500,7 @@ WORDS.stone = {
     ku: ["kevir", "kɛˈvɪɾ"],
     ckb: ["بەرد", "baɾd"],
     sdh: ["بەرد", "bæɾd"],
-    ps: ["تیږه", "ˈtiːʐa"],
+    ps: ["تیږه / ډبره", "ˈtiːʐa / ɖaˈbara"],  // Second word ډبره: English Wiktionary ډبره (Pashto)
     az: ["daş", "dɑʃ"],
     azb: ["داش", "daʃ"],
     gag: ["taş", "taʃ"],

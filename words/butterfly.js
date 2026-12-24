@@ -1098,8 +1098,8 @@ WORDS.butterfly = {
     zh: ["蝴蝶", "xu˧˥ tjɛ˧˥"],  // Bisyllabic 蝴蝶 húdié; WOLD glosses it hu2-die2 '[Western.Barbarians-moth/butterfly]'. Moth is 蛾 é.
     hi: ["तितली", "tɪtliː"],
     bn: ["প্রজাপতি", "pɾodʒapoti"],  // Sanskrit loan prajāpati 'lord of creatures'.
-    ta: ["வண்ணத்துப்பூச்சி", "ʋaɳːat̪ːupːuːtʃːi"],  // Compound of vaṇṇam 'colour' + pūcci 'insect'.
-    ml: ["ചിത്രശലഭം", "tʃitraɕalabʰam"],  // Sanskrit compound citra 'variegated' + śalabha 'moth, grasshopper'.
+    ta: ["வண்ணத்துப்பூச்சி / பட்டாம்பூச்சி", "ʋaɳːat̪ːupːuːtʃːi / paʈːaːmbuːtʃːi"],  // Compound of vaṇṇam 'colour' + pūcci 'insect'.; Second word பட்டாம்பூச்சி: en.wiktionary பட்டாம்பூச்சி (Tamil; refs TAL, Cre-A 1992) + butterfly translation table
+    ml: ["ചിത്രശലഭം / പൂമ്പാറ്റ", "tʃitraɕalabʰam / puːmbaːtːa"],  // Sanskrit compound citra 'variegated' + śalabha 'moth, grasshopper'.; Second word പൂമ്പാറ്റ: en.wiktionary പൂമ്പാറ്റ (Malayalam; refs Warrier, Olam) + butterfly translation table
     te: ["సీతాకోకచిలుక", "siːt̪aːkoːkatʃiluka"],
     en: ["butterfly", "ˈbʌtəflaɪ"],  // Opaque compound 'butter' + 'fly', from Old English butorflēoge; WOLD glosses it 'BUTTER + FLY'.
     de: ["Schmetterling", "ˈʃmɛtɐlɪŋ"],  // From East Central German Schmetten 'cream' (cf. Czech smetana) — the same milk-thief folk belief behind English butterfly.

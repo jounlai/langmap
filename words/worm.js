@@ -644,6 +644,7 @@ WORDS.worm = {
     pkar: "plain",
   },
   family2: {
+    uk: "plain",
     pt_br: "wrmis",
   },
   routes: {
@@ -983,7 +984,7 @@ WORDS.worm = {
     tzm: ["ⴰⵡⴽⴽⵉⵡ", "awkːiw"],  // Wiktionary.
     udi: ["мехъ", "meqʰ"],  // IDS (lexibank ids).
     udm: ["нумыр", "numɨr"],  // NorthEuraLex + IDS + Wiktionary.
-    uk: ["черв'як", "tʃerˈwjak"],  // Wiktionary.
+    uk: ["черв'як / хробак", "tʃerˈwjak / xrɔˈbak"],  // Wiktionary.; Second word хробак: en.wiktionary 'хробак' (Ukrainian); goroh.pp.ua (СУМ) 'хробак'
     ur: ["کیڑا", "kiːɽaː"],  // Wiktionary; IE-CoR.
     uz: ["qurt", "qurt"],  // NorthEuraLex + Wiktionary + ABVD.
     ve: ["tshivhungu", "tʃʰivʱuŋɡu"],  // Wiktionary.

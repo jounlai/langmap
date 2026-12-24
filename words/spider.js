@@ -927,6 +927,9 @@ WORDS.spider = {
     szy: "kakatu",
     cu: "pauk",
   },
+  family2: {
+    ml: "plain",
+  },
   routes: {
     spin: {"color":"#059669","emoji":"🧶","en":"a spinner (Spinne, spider, örümcek)","ja":"「紡ぐもの」 (Spinne, spider, örümcek)","ko":"'잣는 것' (Spinne, spider, örümcek)","zh":"“纺丝者” (Spinne, spider, örümcek)","yue":"「紡絲嘅」 (Spinne, spider, örümcek)","vi":"\"kẻ kéo tơ\" (Spinne, spider, örümcek)","th":"\"ผู้ปั่นด้าย\" (Spinne, spider, örümcek)","id":"\"pemintal\" (Spinne, spider, örümcek)","hi":"\"कातने वाला\" (Spinne, spider, örümcek)","de":"„Spinner“ (Spinne, spider, örümcek)","fr":"« fileur » (Spinne, spider, örümcek)","it":"«filatore» (Spinne, spider, örümcek)","es":"«hilandero» (Spinne, spider, örümcek)","pt":"«fiandeiro» (Spinne, spider, örümcek)","ru":"«прядильщик» (Spinne, spider, örümcek)","uk":"«прядильник» (Spinne, spider, örümcek)","ar":"«الغازل» (Spinne, spider, örümcek)","he":"\"הטווה\" (Spinne, spider, örümcek)","sw":"\"msokotaji\" (Spinne, spider, örümcek)"},
     aranea: {"color":"#2563eb","emoji":"🏛️","en":"from Latin arānea, Greek ἀράχνη (araña, ragno)","ja":"ラテン語 arānea、ギリシャ語 ἀράχνη から (araña, ragno)","ko":"라틴어 arānea, 그리스어 ἀράχνη에서 (araña, ragno)","zh":"来自拉丁语 arānea、希腊语 ἀράχνη (araña, ragno)","yue":"嚟自拉丁語 arānea、希臘語 ἀράχνη (araña, ragno)","vi":"từ tiếng Latinh arānea, Hy Lạp ἀράχνη (araña, ragno)","th":"จากภาษาละติน arānea กรีก ἀράχνη (araña, ragno)","id":"dari arānea Latin, ἀράχνη Yunani (araña, ragno)","hi":"लैटिन arānea, यूनानी ἀράχνη से (araña, ragno)","de":"aus lateinisch arānea, griechisch ἀράχνη (araña, ragno)","fr":"du latin arānea, grec ἀράχνη (araña, ragno)","it":"dal latino arānea, greco ἀράχνη (araña, ragno)","es":"del latín arānea, griego ἀράχνη (araña, ragno)","pt":"do latim arānea, grego ἀράχνη (araña, ragno)","ru":"от латинского arānea, греческого ἀράχνη (araña, ragno)","uk":"від латинського arānea, грецького ἀράχνη (araña, ragno)","ar":"من اللاتينية arānea واليونانية ἀράχνη (araña, ragno)","he":"מהלטינית arānea, מהיוונית ἀράχνη (araña, ragno)","sw":"kutoka Kilatini arānea, Kigiriki ἀράχνη (araña, ragno)"},
@@ -1107,7 +1110,7 @@ WORDS.spider = {
     mic: ["goʼgwejij", "koːkʷetʃitʃ"],
     mk: ["пајак", "ˈpajak"],  // From Proto-Slavic *paǫkъ.
     mkz: ["boboraka", "boboraka"],
-    ml: ["എട്ടുകാലി", "eʈʈuɡaːli"],  // എട്ട് "eight" + കാൽ "leg": the eight-legged one.
+    ml: ["എട്ടുകാലി / ചിലന്തി", "eʈʈuɡaːli / tʃilan̪d̪i"],  // എട്ട് "eight" + കാൽ "leg": the eight-legged one.; Second word ചിലന്തി: en.wiktionary ചിലന്തി (Malayalam; refs Warrier 2008, DED cilanti, Olam) + spider translation table
     mn: ["аалз", "aːɮts"],
     mnc: ["ᡥᡝᠯᠮᡝᡥᡝᠨ", "χəlməχən"],
     mpj: ["taapari", "taapaɻi"],

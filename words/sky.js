@@ -783,6 +783,7 @@ WORDS.sky = {
     kwk: "plain",
   },
   family2: {
+    nl: "plain",
     hi: "akasa",
   },
   routes: {
@@ -1138,7 +1139,7 @@ WORDS.sky = {
     nij: ["langit", "laŋit"],  // ABVD Dayak Ngaju (#154) langit 'sky'; ACD Ngaju laŋit; Smith Borneo Ngaju laŋit
     nio: ["ӈуо", "ŋʷo"],  // Wiktionary entry ӈуо (1. sky); NorthEuraLex ӈуо [ŋʷ o]
     njo: ["anüng", "anəŋ"],  // lexibank marrisonnaga Ao Chungli a◦nüng sky (ü = ə as in the row's tzü tsə)
-    nl: ["hemel", "ˈɦeːməl"],  // Wiktionary Dutch 'hemel' /ˈɦeː.məl/ 'sky, heavens (visible sky)' (first sense); IDS/NorthEuraLex/WOLD hemel; Swadesh list lucht, hemel. lucht dropped: its first Wiktionary sense is 'air'
+    nl: ["hemel / lucht", "ˈɦeːməl / lʏxt"],  // Wiktionary Dutch 'hemel' /ˈɦeː.məl/ 'sky, heavens (visible sky)' (first sense); IDS/NorthEuraLex/WOLD hemel; Swadesh list lucht, hemel. lucht dropped: its first Wiktionary sense is 'air'; Second word lucht: en.wiktionary 'lucht' (Dutch, Etymology 1, Noun): sense 2 "sky" with example 'De vogels vlogen hoog in de lucht.'; IPA /lʏxt/; from Proto-Germanic *luftuz (no luft route in words/sky.js, so catch-all plain)
     nl_be: ["hemel", "ˈɦeːməl"],  // Wiktionary Dutch 'hemel' /ˈɦeː.məl/ 'sky, heavens (visible sky)' (first sense); IDS/NorthEuraLex/WOLD hemel; Swadesh list lucht, hemel. lucht dropped: its first Wiktionary sense is 'air'
     nmf: ["kazing", "kaziŋ"],  // lexibank marrisonnaga Tangkhul kazing sky
     nn: ["himmel", "ˈhɪmːəl"],  // Wiktionary Norwegian Nynorsk 'himmel' /²hɪmːɛl/ 'sky' (first sense); IE-CoR Nynorsk himmel [hɪmːəl]

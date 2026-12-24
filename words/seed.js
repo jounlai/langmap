@@ -649,6 +649,7 @@ WORDS.seed = {
     juc: "plain",
   },
   family2: {
+    tl: "plain",
     fr_class: "sehmn",
   },
   routes: {
@@ -1015,7 +1016,7 @@ WORDS.seed = {
     ti: ["ዘርኢ", "zərʔi"],  // Wiktionary ዘርኢ "seed"; seed translations
     tk: ["tohum", "toˈhum"],  // Wiktionary Turkmen tohum (seed); Robbeets toχum
     tkr: ["тохум", "toχum"],  // IDS (lexibank ids) тохум (Tsakhur + Gelmets)
-    tl: ["binhi", "binˈhiʔ"],  // Wiktionary Tagalog binhi (seed; binhî) + ACD binhíʔ; buto dropped (first gloss bone)
+    tl: ["binhi / buto", "binˈhiʔ / buˈto"],  // Wiktionary Tagalog binhi (seed; binhî) + ACD binhíʔ; buto dropped (first gloss bone); Second word buto: English Wiktionary 'buto' (Tagalog) + 'seed' translation table; KWF Pambansang Diksiyonaryo 'buto'
     tlh: ["raS'IS", "rɑʂʔɪʂ"],  // boQwI' / klingon-assistant-data: raS'IS n "seed" (qep'a' 23, 2016)
     tn: ["peo", "peo"],  // Wiktionary peo (Tswana) "seed"
     tpy: ["tɨl", "tɨl"],  // IDS Trumai + huntergatherer + Johansson (Guirardello / Monod-Becquelin): seed tɨl

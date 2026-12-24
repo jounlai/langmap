@@ -1220,7 +1220,7 @@ WORDS.green = {
     tt: ["яшел", "jɑˈʃel"],
     ku: ["kesk", "kɛsk"],
     tg: ["сабз", "sabz"],
-    ps: ["شین", "ʃin"],
+    ps: ["شین / زرغون", "ʃin / zərˈɣun"],  // Second word زرغون: English Wiktionary زرغون (Pashto) + 'green' translation table
     pa: ["ਹਰਾ", "ɦəˈɾaː"],
     gu: ["લીલો", "ˈliːlo"],
     mr: ["हिरवा", "ɦiɾʋaː"],

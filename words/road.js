@@ -796,6 +796,9 @@ WORDS.road = {
     pkar: "plain",
   },
   family2: {
+    tl: "plain",
+    kn: "rasta",
+    te: "raido",
     it_dan: "camminus",
     ie: "via",
   },
@@ -1102,7 +1105,7 @@ WORDS.road = {
     kl: ["aqqusineq", "aqːusineq"],  // Wiktionary entry (kaikki.org) + NEL.
     km: ["ផ្លូវ", "pʰləw"],  // Wiktionary.
     kmc: ["khwən35", "kʰwən˧˥"],  // ABVD (lexibank/abvd CLDF).
-    kn: ["ದಾರಿ", "daːɾi"],  // NorthEuraLex; Wiktionary.
+    kn: ["ದಾರಿ / ರಸ್ತೆ", "daːɾi / ɾast̪e"],  // NorthEuraLex; Wiktionary.; Second word ರಸ್ತೆ: en.wiktionary.org/wiki/ರಸ್ತೆ (< Classical Persian rāsta; refs Alar, Kittel 1412, KEED 829)
     ko: ["길", "kil"],  // Wiktionary entry (kaikki.org) + Wiktionary (en) translation table + NEL.
     ko_bus: ["질", "tɕil"],  // 우리말샘 (opendict.korean.go.kr).
     ko_em: ["길", "kil"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history).
@@ -1335,14 +1338,14 @@ WORDS.road = {
     tao: ["rarahan", "rarahan"],  // ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
     tar: ["bowé", "bowe"],  // lexibank lionnetyotonahua + utoaztecan.
     tay: ["tuqiy", "tuqij"],  // ABVD Philippines (lexibank abvdphilippines).
-    te: ["దారి", "d̪aːɾi"],  // Wiktionary.
+    te: ["దారి / రోడ్డు", "d̪aːɾi / ɾoːɖːu"],  // Wiktionary.; Second word రోడ్డు: en.wiktionary.org/wiki/రోడ్డు (borrowed from English road; ref. Brown CPB 1097)
     tet: ["dalan", "dalan"],  // ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
     tg: ["роҳ", "roh"],  // Wiktionary; CALS.
     th: ["ถนน", "tʰa˨˩non˩˩˦"],  // Wiktionary.
     ti: ["መንገዲ", "məŋɡədi"],  // en.wiktionary መንገዲ (Tigrinya); felekesemitic; Kitchen.
     tk: ["ýol", "joːl"],  // Wiktionary.
     tkl: ["ala", "ala"],  // ABVD (lexibank abvd).
-    tl: ["daan", "daˈʔan"],  // en.wiktionary translation table; ABVD (lexibank abvd).
+    tl: ["daan / kalsada", "daˈʔan / kalˈsada"],  // en.wiktionary translation table; ABVD (lexibank abvd).; Second word kalsada: English Wiktionary 'kalsada' (Tagalog) + 'road' translation table; KWF Pambansang Diksiyonaryo (diksiyonaryo.ph) 'kalsada'
     tll: ["mboka", "mboka"],  // grollemundbantu C71_Tetela.
     tly: ["ro", "ro"],  // Wiktionary; DiACL.
     tn: ["tsela", "tsɛla"],  // en.wiktionary road translations; tsela (Tswana); Tswana Swadesh.

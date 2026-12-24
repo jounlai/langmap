@@ -1036,6 +1036,8 @@ WORDS.husband = {
     ar_ye: "zawj",
   },
   family2: {
+    my: "man",
+    kn: "own",
     no: "man",
     nn: "man",
     es: "spouse",
@@ -1120,7 +1122,7 @@ WORDS.husband = {
     itl: ["ӄамзан", "qamzan"],
     ykg: ["көнги", "kønɡi"],
     ket: ["тет", "tɛd"],
-    my: ["လင်", "lɪ̀ɴ"],
+    my: ["လင် / ယောက်ျား", "lɪ̀ɴ / jaʊʔtɕá"],  // Second word ယောက်ျား: English Wiktionary 'ယောက်ျား' (Burmese); English Wiktionary 'husband' translation table and 'လင်' entry
     lo: ["ຜົວ", "pʰuːə̯˩˧"],
     am: ["ባል", "bal"],  // Also 'master'; from Proto-Semitic *baʕl-.
     fi: ["mies", "ˈmie̯s"],
@@ -1150,7 +1152,7 @@ WORDS.husband = {
     mr: ["नवरा", "nəʋɾa"],
     gu: ["પતિ", "ˈpəti"],
     te: ["భర్త", "bʱaɾt̪a"],
-    kn: ["ಪತಿ", "pɐt̪i"],
+    kn: ["ಪತಿ / ಗಂಡ", "pɐt̪i / ɡaɳɖa"],  // Second word ಗಂಡ: en.wiktionary.org/wiki/ಗಂಡ (ref. Alar Kannada dictionary)
     ml: ["ഭർത്താവ്", "bʱɐrt̪t̪aːʋɨ"],
     tg: ["шавҳар", "ʃavhar"],
     ku: ["mêr", "meːɾ"],

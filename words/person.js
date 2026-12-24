@@ -1202,6 +1202,10 @@ WORDS.person = {
     dak: "plain",
     tcs: "mann",
   },
+  family2: {
+    ml: "plain",
+    gu: "manusa",
+  },
   routes: {
     ghmo: {"color":"#2563eb","emoji":"🌍","en":"Proto-Indo-European *ǵʰmṓ (homo, žmogus, om)","ja":"印欧祖語 *ǵʰmṓ (homo, žmogus, om)","ko":"인도유럽 조어 *ǵʰmṓ (homo, žmogus, om)","zh":"原始印欧语 *ǵʰmṓ (homo, žmogus, om)","yue":"原始印歐語 *ǵʰmṓ (homo, žmogus, om)","vi":"tiếng Ấn-Âu nguyên thủy *ǵʰmṓ (homo, žmogus, om)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵʰmṓ (homo, žmogus, om)","id":"Proto-Indo-Eropa *ǵʰmṓ (homo, žmogus, om)","hi":"आदि-भारोपीय *ǵʰmṓ (homo, žmogus, om)","de":"urindogermanisch *ǵʰmṓ (homo, žmogus, om)","fr":"le proto-indo-européen *ǵʰmṓ (homo, žmogus, om)","it":"il protoindoeuropeo *ǵʰmṓ (homo, žmogus, om)","es":"el protoindoeuropeo *ǵʰmṓ (homo, žmogus, om)","pt":"o proto-indo-europeu *ǵʰmṓ (homo, žmogus, om)","ru":"праиндоевропейское *ǵʰmṓ (homo, žmogus, om)","uk":"праіндоєвропейське *ǵʰmṓ (homo, žmogus, om)","ar":"الهندو-أوروبية الأم *ǵʰmṓ (homo، žmogus، om)","he":"הפרוטו-הודו-אירופית *ǵʰmṓ (homo, žmogus, om)","sw":"Kihindi-Kiulaya asilia *ǵʰmṓ (homo, žmogus, om)"},
     persona: {"color":"#d97706","emoji":"🎭","en":"Latin persōna (persona, personne, person)","ja":"ラテン語 persōna (persona, personne, person)","ko":"라틴어 persōna (persona, personne, person)","zh":"拉丁语 persōna (persona, personne, person)","yue":"拉丁語 persōna (persona, personne, person)","vi":"tiếng Latinh persōna (persona, personne, person)","th":"ภาษาละติน persōna (persona, personne, person)","id":"Latin persōna (persona, personne, person)","hi":"लैटिन persōna (persona, personne, person)","de":"lateinisch persōna (persona, personne, person)","fr":"le latin persōna (persona, personne, person)","it":"il latino persōna (persona, personne, person)","es":"el latín persōna (persona, personne, person)","pt":"o latim persōna (persona, personne, person)","ru":"латинское persōna (persona, personne, person)","uk":"латинське persōna (persona, personne, person)","ar":"اللاتينية persōna (persona، personne، person)","he":"הלטינית persōna (persona, personne, person)","sw":"Kilatini persōna (persona, personne, person)"},
@@ -1315,7 +1319,7 @@ WORDS.person = {
     uz: ["odam", "ɒˈdam"],
     tk: ["adam", "ɑˈdɑm"],
     tt: ["кеше", "keˈʃe"],
-    gu: ["વ્યક્તિ", "ˈʋjəkti"],
+    gu: ["વ્યક્તિ / માણસ", "ˈʋjəkti / ˈmaːɳəs"],  // Second word માણસ: Wiktionary માણસ
     mr: ["माणूस", "ˈmaːɳuːs"],
     ne: ["मान्छे", "maːntsʰe"],
     te: ["మనిషి", "maniʂi"],
@@ -1562,7 +1566,7 @@ WORDS.person = {
     min: ["urang", "uraŋ"],
     mjg: ["kun", "kun"],
     mkz: ["anu", "anu"],
-    ml: ["വ്യക്തി", "ʋjakt̪i"],
+    ml: ["വ്യക്തി / ആൾ", "ʋjakt̪i / aːɭ"],  // Second word ആൾ: en.wiktionary ആൾ (Malayalam; ref. Warrier)
     mnc: ["ᠨᡳᠶᠠᠯᠮᠠ", "nijalma"],
     mni: ["ꯃꯤ", "mí"],
     mnk: ["moo", "moː"],

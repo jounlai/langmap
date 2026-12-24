@@ -782,6 +782,7 @@ WORDS.cloud = {
     okz: "plain",
   },
   family2: {
+    te: "plain",
     ar: "ghaym",
   },
   routes: {
@@ -1300,7 +1301,7 @@ WORDS.cloud = {
     tao: ["cinalab", "tsinalab"],  // en.wiktionary translation table; ABVD (lexibank abvd).
     tar: ["norí", "noɾi"],  // lexibank utoaztecan + wheeler.
     tdd: ["ᥛᥩᥐᥱ", "mɔk˩"],  // Wiktionary.
-    te: ["మేఘము", "meːɡʱamu"],  // Wiktionary + NorthEuraLex.
+    te: ["మేఘము / మబ్బు", "meːɡʱamu / mabːu"],  // Wiktionary + NorthEuraLex.; Second word మబ్బు: en.wiktionary.org/wiki/మబ్బు (ref. Brown CPB 960); మేఘము entry gives syn. మబ్బు
     tet: ["kalohan", "kalohan"],  // en.wiktionary translation table; ABVD (lexibank abvd).
     tg: ["абр", "abr"],  // Wiktionary; CALS.
     th: ["เมฆ", "meːk˥˩"],  // Wiktionary.

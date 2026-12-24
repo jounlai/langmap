@@ -881,6 +881,7 @@ WORDS.woman = {
     ja_edo: "plain",
   },
   family2: {
+    pa: "gwen",
     vi: "nu",
     fkv: "nainen",
   },
@@ -1355,7 +1356,7 @@ WORDS.woman = {
     p_ine: ["*gʷḗn", "ɡʷéːn"],  // Wiktionary (reconstruction).
     p_toc: ["*ćänā", "tɕənaː"],  // Wiktionary (reconstruction).
     p_viet: ["*-keːʔ", "-keːʔ"],  // Wiktionary (reconstruction).
-    pa: ["ਔਰਤ", "ɔːrət"],  // Wiktionary; IE-CoR.
+    pa: ["ਔਰਤ / ਜ਼ਨਾਨੀ", "ɔːrət / zənaːniː"],  // Wiktionary; IE-CoR.; Second word ਜ਼ਨਾਨੀ: English Wiktionary ਜ਼ਨਾਨੀ (Punjabi) + 'woman' translation table; Punjabi University dictionary; Maya Singh p. 477
     pag: ["bii", "bii"],  // en.wiktionary translation table; ABVD (lexibank abvd).
     pam: ["babai", "baˈbai"],  // en.wiktionary translation table; ABVD (lexibank abvd); ACD (Blust & Trussel, lexibank acd).
     pao: ["mogoˀni", "mokoʔni"],  // Wiktionary.

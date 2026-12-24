@@ -996,7 +996,7 @@ WORDS.king = {
     sa: ["राजा", "ɾaːdʑaː"],
     bn: ["রাজা", "ˈradʒa"],
     ur: ["راجا", "ɾaːdʒaː"],
-    ta: ["மன்னன்", "mɐnːɐn"],
+    ta: ["மன்னன் / அரசன்", "mɐnːɐn / aɾasan"],  // Second word அரசன்: en.wiktionary அரசன் (Tamil; ref. TAL) + king/translations + Reconstruction:Proto-South Dravidian/aracan
     en: ["king", "kɪŋ"],  // From Old English cyning, from Proto-Germanic *kuningaz.
     de: ["König", "ˈkøːnɪç"],  // From Old High German kuning, from Proto-Germanic *kuningaz.
     fr: ["roi", "ʁwa"],  // From Latin rēgem, accusative of rēx.

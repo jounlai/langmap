@@ -1005,6 +1005,9 @@ WORDS.money = {
     osa: "silver",
     crx: "plain",
   },
+  family2: {
+    ms: "coin",
+  },
   routes: {
     silver: {"color":"#64748b","emoji":"🥈","en":"a word for silver or gold (argent, כסף, เงิน)","ja":"銀や金を指す語（argent, כסף, เงิน）","ko":"은이나 금을 뜻하는 말 (argent, כסף, เงิน)","zh":"指银或金的词（argent, כסף, เงิน）","yue":"指銀或者金嘅詞（argent, כסף, เงิน）","vi":"từ chỉ bạc hoặc vàng (argent, כסף, เงิน)","th":"คำที่หมายถึงเงินหรือทอง (argent, כסף, เงิน)","id":"kata untuk perak atau emas (argent, כסף, เงิน)","hi":"चाँदी या सोने का शब्द (argent, כסף, เงิน)","de":"ein Wort für Silber oder Gold (argent, כסף, เงิน)","fr":"un mot pour l'argent métal ou l'or (argent, כסף, เงิน)","it":"una parola per l'argento o l'oro (argent, כסף, เงิน)","es":"una palabra para la plata o el oro (argent, כסף, เงิน)","pt":"uma palavra para a prata ou o ouro (argent, כסף, เงิน)","ru":"слово для серебра или золота (argent, כסף, เงิน)","uk":"слово для срібла чи золота (argent, כסף, เงิน)","ar":"كلمة للفضة أو الذهب (argent, כסף, เงิน)","he":"מילה לכסף המתכת או לזהב (argent, כסף, เงิน)","sw":"neno la fedha au dhahabu (argent, כסף, เงิน)"},
     coin: {"color":"#d97706","emoji":"🪙","en":"the name of a coin or the mint (dinero, para, पैसा)","ja":"硬貨や造幣所の名（dinero, para, पैसा）","ko":"동전이나 조폐소의 이름 (dinero, para, पैसा)","zh":"钱币或铸币所的名字（dinero, para, पैसा）","yue":"錢幣或者鑄幣所嘅名（dinero, para, पैसा）","vi":"tên một đồng tiền hay xưởng đúc (dinero, para, पैसा)","th":"ชื่อเหรียญหรือโรงกษาปณ์ (dinero, para, पैसा)","id":"nama uang logam atau percetakannya (dinero, para, पैसा)","hi":"किसी सिक्के या टकसाल का नाम (dinero, para, पैसा)","de":"der Name einer Münze oder Münzstätte (dinero, para, पैसा)","fr":"le nom d'une pièce ou de l'atelier monétaire (dinero, para, पैसा)","it":"il nome di una moneta o della zecca (dinero, para, पैसा)","es":"el nombre de una moneda o de la ceca (dinero, para, पैसा)","pt":"o nome de uma moeda ou da casa da moeda (dinero, para, पैसा)","ru":"название монеты или монетного двора (dinero, para, पैसा)","uk":"назва монети чи монетного двору (dinero, para, पैसा)","ar":"اسم عملة أو دار سك (dinero, para, पैसा)","he":"שם של מטבע או של מטבעה (dinero, para, पैसा)","sw":"jina la sarafu au kiwanda chake (dinero, para, पैसा)"},
@@ -1179,7 +1182,7 @@ WORDS.money = {
     ga: ["airgead", "ˈɑɾʲəɟədˠ"],  // From Old Irish argat 'silver'.
     it: ["denaro / soldi", "deˈnaro / ˈsɔldi"],  // From Latin dēnārius.; second word soldi: Wiktionary (Italian) https://en.wiktionary.org/wiki/soldi#Italian (2026-12-17)
     xal: ["мөңгн", "møŋˈɡən"],
-    kn: ["ಹಣ", "haɳa"],
+    kn: ["ಹಣ / ದುಡ್ಡು", "haɳa / duɖːu"],  // Second word ದುಡ್ಡು: en.wiktionary.org/wiki/ದುಡ್ಡು (borrowed from Dutch duit, a coin)
     krl: ["raha", "ˈrɑhɑ"],
     kg: ["mbongo", "mbonɡo"],
     ky: ["акча", "ɑqˈtʃɑ"],
@@ -1189,7 +1192,7 @@ WORDS.money = {
     liv: ["rǭ’", "rɔːˀ"],
     lb: ["Geld", "ɡælt"],
     mk: ["пари", "ˈpari"],
-    ms: ["wang", "waŋ"],
+    ms: ["wang / duit", "waŋ / ˈduit"],  // Second word duit: Kamus Dewan Edisi Keempat via PRPM (prpm.dbp.gov.my, 'duit'); en.wiktionary 'duit' (Malay) and 'money' translation table (Malay: wang, duit)
     ml: ["പണം", "paɳam"],
     mt: ["flus", "fluːs"],
     mr: ["पैसा", "pəisa"],

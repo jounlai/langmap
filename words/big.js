@@ -1248,7 +1248,7 @@ WORDS.big = {
     ppl: ["wey", "weːj"],  // lexibank davletshinaztecan + wheelerutoaztecan + utoaztecan (+Wiktionary).
     prg: ["debīkan", "deˈbiːkan"],  // IE-CoR+IDS.
     prs: ["کلان", "kalɑːn"],  // Wiktionary.
-    ps: ["ستر", "stər"],  // Wiktionary.
+    ps: ["ستر / غټ", "stər / ɣaʈ"],  // Wiktionary.; Second word غټ: English Wiktionary غټ (Pashto) + 'big' translation table
     pt: ["grande", "ˈɡɾɐ̃dɨ"],  // Wiktionary (kaikki) + IDS + IE-CoR.
     pt_br: ["grande", "ˈɡɾɐ̃dʒi"],  // Wiktionary (Brazil).
     pzh: ["matau", "matau"],  // ABVD.

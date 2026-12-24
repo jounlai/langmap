@@ -1164,6 +1164,7 @@ WORDS.love = {
     mkz: "plain",
   },
   family2: {
+    ro: "plain",
     ur: "piyara",
     hi: "preman",
   },
@@ -1444,7 +1445,7 @@ WORDS.love = {
     sv: ["kärlek", "ˈɕæːɭeːk"],
     no: ["kjærlighet", "ˈçæːɭɪˌheːt"],
     da: ["kærlighed", "ˈkʰæɐ̯liˌheð̠ˀ"],
-    ro: ["iubire", "juˈbire"],
+    ro: ["iubire / dragoste", "juˈbire / ˈdraɡoste"],  // Second word dragoste: en.wiktionary 'dragoste' (Romanian, Noun): "# love" {{syn|ro|iubire}}; IPA /ˈdra.ɡo.ste/; borrowed from Old Church Slavonic драгость < Proto-Slavic *dorgostь (no Slavic *dorg- route in words/love.js → plain). Reverse entry 'iubire' lists syn dragoste
     ga: ["grá", "ɡɾˠɑː"],
     eu: ["maitasun", "maitasun"],
     cy: ["cariad", "ˈkarjad"],

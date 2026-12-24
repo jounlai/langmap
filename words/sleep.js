@@ -1204,6 +1204,7 @@ WORDS.sleep = {
     dsh: "plain",
   },
   family2: {
+    gu: "plain",
     ja: "plain",
   },
   routes: {
@@ -1419,7 +1420,7 @@ WORDS.sleep = {
     ne: ["सुत्नु", "sutnu"],
     dty: ["सिनु", "sinu"],
     mr: ["झोपणे", "dzʱopɳe"],
-    gu: ["સૂવું", "suːʋũ"],
+    gu: ["સૂવું / ઊંઘવું", "suːʋũ / ˈuŋɡʱʋũ"],  // Second word ઊંઘવું: Wiktionary 'sleep' verb translation table; Wiktionary ઊંઘવું
     si: ["නිදනවා", "nidənəʋaː"],
     dv: ["ނިދުން", "nidun"],
     te: ["నిద్రపోవు", "nid̪ɾapoːʋu"],

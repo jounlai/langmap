@@ -594,6 +594,9 @@ WORDS.hot = {
     pmh: "plain",
     p_tun: "plain",
   },
+  family2: {
+    pa: "taptas",
+  },
   routes: {
     haitaz: {"color":"#2563eb","emoji":"🔥","en":"Proto-Germanic *haitaz (hot, heiß, heitur)","ja":"ゲルマン祖語 *haitaz (hot, heiß, heitur)","ko":"게르만 조어 *haitaz (hot, heiß, heitur)","zh":"原始日耳曼语 *haitaz (hot, heiß, heitur)","yue":"原始日耳曼語 *haitaz (hot, heiß, heitur)","vi":"tiếng German nguyên thủy *haitaz (hot, heiß, heitur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *haitaz (hot, heiß, heitur)","id":"Proto-Jermanik *haitaz (hot, heiß, heitur)","hi":"आदि-जर्मनिक *haitaz (hot, heiß, heitur)","de":"urgermanisch *haitaz (hot, heiß, heitur)","fr":"le proto-germanique *haitaz (hot, heiß, heitur)","it":"il protogermanico *haitaz (hot, heiß, heitur)","es":"el protogermánico *haitaz (hot, heiß, heitur)","pt":"o protogermânico *haitaz (hot, heiß, heitur)","ru":"прагерманское *haitaz (hot, heiß, heitur)","uk":"прагерманське *haitaz (hot, heiß, heitur)","ar":"الجرمانية الأم *haitaz (hot، heiß، heitur)","he":"הפרוטו-גרמאנית *haitaz (hot, heiß, heitur)","sw":"Kijerumani asilia *haitaz (hot, heiß, heitur)"},
     calidus: {"color":"#d97706","emoji":"☀️","en":"Latin calidus (chaud, caldu, cald)","ja":"ラテン語 calidus (chaud, caldu, cald)","ko":"라틴어 calidus (chaud, caldu, cald)","zh":"拉丁语 calidus (chaud, caldu, cald)","yue":"拉丁語 calidus (chaud, caldu, cald)","vi":"tiếng Latinh calidus (chaud, caldu, cald)","th":"ภาษาละติน calidus (chaud, caldu, cald)","id":"bahasa Latin calidus (chaud, caldu, cald)","hi":"लातिन calidus (chaud, caldu, cald)","de":"lateinisch calidus (chaud, caldu, cald)","fr":"le latin calidus (chaud, caldu, cald)","it":"il latino calidus (chaud, caldu, cald)","es":"el latín calidus (chaud, caldu, cald)","pt":"o latim calidus (chaud, caldu, cald)","ru":"латинское calidus (chaud, caldu, cald)","uk":"латинське calidus (chaud, caldu, cald)","ar":"اللاتينية calidus (chaud، caldu، cald)","he":"הלטינית calidus (chaud, caldu, cald)","sw":"Kilatini calidus (chaud, caldu, cald)"},
@@ -934,7 +937,7 @@ WORDS.hot = {
     ro: ["fierbinte", "fjerˈbinte"],  // en.Wiktionary fierbinte 'hot; scorching' [fjerˈbinte], < Latin fervēntem; NorthEuraLex Romanian hot cald, fierbinte; cald also means merely 'warm' (Saenko Romance warm cald), so fierbinte is the 'hot, not just warm' word
     scn: ["caudu", "ˈkawdu"],  // en.Wiktionary Sicilian caudu 'hot' /ˈkaw.du/ (also /ˈka.vu.du/), through *caldu < Latin cal(i)dus; Saenko Romance warm: Messinese cauddu, South-Eastern cauru, Palermitan cavuru
     cdo: ["热", "ieʔ˥"],  // en.wiktionary Module:dialect synonyms/zh/熱 'hot' (Fuzhou 熱); lexibank liusinitic (Liu et al. 2007) Fuzhou 'hot' 熱 ieʔ5; lexibank beidasinitic Fuzhou 'hot' ieʔ4; en.wiktionary 熱 zh-pron (Fuzhou iĕk /ieʔ⁵/); row's simplified characters
-    pa: ["ਗਰਮ", "ɡəɾəm"],  // Wiktionary ਗਰਮ 'warm, hot' (from Persian garm); Maya Singh ਗਰਮ 'Warm, hot, glowing, burning'. IPA as row-mates Urdu گرم ɡərəm
+    pa: ["ਗਰਮ / ਤੱਤਾ", "ɡəɾəm / tətːaː"],  // Wiktionary ਗਰਮ 'warm, hot' (from Persian garm); Maya Singh ਗਰਮ 'Warm, hot, glowing, burning'. IPA as row-mates Urdu گرم ɡərəm; Second word ਤੱਤਾ: English Wiktionary ਤੱਤਾ (Punjabi), Etymology 2
     kn: ["ಬಿಸಿ", "bisi"],  // NorthEuraLex HOT ಬಿಸಿ [bɪsi]; Kittel ಬಿಸಿ 'heat'. Used attributively (ಬಿಸಿ ನೀರು 'hot water')
     ta: ["சூடான", "tʃuːɖaːna"],  // NorthEuraLex HOT சூடான [t͡ɕuːʈɑːnʌ]; Wiktionary சூடு 'heat, warmth' /tʃuːɖɯ/ + -ஆன. Attributive like row கனமான
     te: ["వేడి", "ʋeːɖi"],  // Wiktionary వేడి 'heat; hot, warm' /ʋeːɖi/; Brown వేడి 'adj. Hot, warm' (వేడినీళ్లు 'hot water'); NorthEuraLex HOT వేడియైన

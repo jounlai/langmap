@@ -942,7 +942,7 @@ WORDS.lake = {
     kl: ["taseq", "taseq"],  // Wiktionary entry taseq (lake); NorthEuraLex taseq
     km: ["បឹង", "ɓəŋ"],  // English Wiktionary Khmer "បឹង" n. lake; pond; swamp; marsh, /ɓəŋ/; lake table បឹង; ABVD Khmer bəŋ (lake).
     kmc: ["hu212", "hu˨˩˨"],  // IDS (lexibank/ids) Southern Kam hu.212 (lake). Tone 212 = ˨˩˨ as the row's nun212.
-    kn: ["ಸರೋವರ", "saɾoːʋaɾa"],  // Wiktionary entry ಸರೋವರ (lake); NorthEuraLex ಸರೋವರ
+    kn: ["ಸರೋವರ / ಕೆರೆ", "saɾoːʋaɾa / keɾe"],  // Wiktionary entry ಸರೋವರ (lake); NorthEuraLex ಸರೋವರ; Second word ಕೆರೆ: en.wiktionary.org/wiki/ಕೆರೆ (< Old Kannada ಕೆಱೆ; cognate Telugu చెరువు)
     ko: ["호수", "hosu"],  // en.wiktionary 호수 (湖水) 'lake'; NorthEuraLex 호수 'lake'; robbeetsaltaic (lexibank) Korean hoswu (bor.)
     ko_bus: ["호수", "hosu"],  // robbeetsaltaic (lexibank) Southern Gyeongsang lake = hoswu (bor.); spelling en.wiktionary 호수
     ko_hg: ["호수", "hosu"],  // robbeetsaltaic (lexibank) Northern Hamgyong lake = hoswu (bor.); spelling en.wiktionary 호수

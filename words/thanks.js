@@ -1082,6 +1082,7 @@ WORDS.thanks = {
     wic: "plain",
   },
   family2: {
+    pa: "shukr",
     az: "sagol",
   },
   routes: {
@@ -1346,7 +1347,7 @@ WORDS.thanks = {
     km: ["អរគុណ", "ʔɑːkun"],
     lo: ["ຂອບໃຈ", "kʰɔːp˧˩ tɕaj˩˧"],
     soa: ["ขอบใจ", "kʰɔːp˧˥ tɕaj˨˦"],
-    yo: ["ẹ ṣé", "ɛ ʃé"],
+    yo: ["ẹ ṣé / ẹ ṣeun", "ɛ ʃé / ɛ ʃeũ"],  // Second word ẹ ṣeun: en.wiktionary 'ẹ ṣeun' (Yoruba) and English 'thank you' translation table
     zu: ["ngiyabonga", "ŋɡijaɓoŋɡa"],
     am: ["አመሰግናለሁ", "aməsəɡːɨnalːəhu"],
     sgw: ["ኣምስከነለንት", "amɨskɛnɛlɛnt"],
@@ -1356,7 +1357,7 @@ WORDS.thanks = {
     hu: ["köszönöm", "ˈkøsønøm"],
     ohu: ["kȍszȍnèm", "køsønɛm"],
     el: ["ευχαριστώ", "efxaɾiˈsto"],
-    nl: ["dank je", "dɑŋk jə"],
+    nl: ["dank je / bedankt", "dɑŋk jə / bəˈdɑŋkt"],  // Second word bedankt: en.wiktionary 'bedankt' (Dutch, Interjection): "# thanks" with {{syn|nl|dank je|dank u|dank u wel|dank je wel}}; IPA /bəˈdɑŋkt/; Etymology: from bedanken (same *þank- root as dank je)
     pl: ["dziękuję", "dʑɛŋˈkujɛ"],
     szl: ["dziynkuja", "ˈdʑɪŋkuja"],
     uk: ["дякую", "ˈdʲakʊjʊ"],
@@ -1414,7 +1415,7 @@ WORDS.thanks = {
     to: ["mālō", "maːloː"],
     pau: ["sulang", "sulaŋ"],
     sd: ["مهرباني", "meːrbaːniː"],
-    pa: ["ਧੰਨਵਾਦ", "tə˥˩nːˈʋaːd"],
+    pa: ["ਧੰਨਵਾਦ / ਸ਼ੁਕਰੀਆ", "tə˥˩nːˈʋaːd / ʃʊkɾijaː"],  // Second word ਸ਼ੁਕਰੀਆ: English Wiktionary ਸ਼ੁਕਰੀਆ (Punjabi) + 'thank you' translation table; Punjabi University dictionary
     pnb: ["شکریہ", "ʃʊkɾɪjaː"],
     ne: ["धन्यवाद", "dʱənjəbaːd"],
     dty: ["धन्यवाद", "dʱənjəbaːd"],

@@ -650,6 +650,9 @@ WORDS.cold = {
     mic: "plain",
     sa_edu: "plain",
   },
+  family2: {
+    mr: "plain",
+  },
   routes: {
     kaldaz: {"color":"#2563eb","emoji":"🧊","en":"Proto-Germanic *kaldaz (cold, kalt, kaldr)","ja":"ゲルマン祖語 *kaldaz (cold, kalt, kaldr)","ko":"게르만 조어 *kaldaz (cold, kalt, kaldr)","zh":"原始日耳曼语 *kaldaz (cold, kalt, kaldr)","yue":"原始日耳曼語 *kaldaz (cold, kalt, kaldr)","vi":"tiếng German nguyên thủy *kaldaz (cold, kalt, kaldr)","th":"ภาษาเจอร์แมนิกดั้งเดิม *kaldaz (cold, kalt, kaldr)","id":"Proto-Jermanik *kaldaz (cold, kalt, kaldr)","hi":"आदि-जर्मनिक *kaldaz (cold, kalt, kaldr)","de":"urgermanisch *kaldaz (cold, kalt, kaldr)","fr":"le proto-germanique *kaldaz (cold, kalt, kaldr)","it":"il protogermanico *kaldaz (cold, kalt, kaldr)","es":"el protogermánico *kaldaz (cold, kalt, kaldr)","pt":"o proto-germânico *kaldaz (cold, kalt, kaldr)","ru":"прагерманское *kaldaz (cold, kalt, kaldr)","uk":"прагерманське *kaldaz (cold, kalt, kaldr)","ar":"الجرمانية الأم *kaldaz (cold، kalt، kaldr)","he":"הפרוטו-גרמאנית *kaldaz (cold, kalt, kaldr)","sw":"Kijerumani asilia *kaldaz (cold, kalt, kaldr)"},
     frigidus: {"color":"#d97706","emoji":"🏛️","en":"Latin frīgidus (frío, froid, freddo)","ja":"ラテン語 frīgidus (frío, froid, freddo)","ko":"라틴어 frīgidus (frío, froid, freddo)","zh":"拉丁语 frīgidus (frío, froid, freddo)","yue":"拉丁語 frīgidus (frío, froid, freddo)","vi":"tiếng Latinh frīgidus (frío, froid, freddo)","th":"ภาษาละติน frīgidus (frío, froid, freddo)","id":"Latin frīgidus (frío, froid, freddo)","hi":"लैटिन frīgidus (frío, froid, freddo)","de":"lateinisch frīgidus (frío, froid, freddo)","fr":"le latin frīgidus (frío, froid, freddo)","it":"il latino frīgidus (frío, froid, freddo)","es":"el latín frīgidus (frío, froid, freddo)","pt":"o latim frīgidus (frío, froid, freddo)","ru":"латинское frīgidus (frío, froid, freddo)","uk":"латинське frīgidus (frío, froid, freddo)","ar":"اللاتينية frīgidus (frío، froid، freddo)","he":"הלטינית frīgidus (frío, froid, freddo)","sw":"Kilatini frīgidus (frío, froid, freddo)"},
@@ -904,7 +907,7 @@ WORDS.cold = {
     mnw: ["ၜိုဟ်", "bɒh"],  // Wiktionary (via kaikki.org).
     mpt: ["gil", "ɡil"],  // transnewguinea.org (lexibank).
     mqy: ["menes", "mənəs"],  // ABVD (lexibank abvd).
-    mr: ["थंड", "tʰəɳɖ"],  // Wiktionary.
+    mr: ["थंड / गार", "tʰəɳɖ / ɡaːɾ"],  // Wiktionary.; Second word गार: Berntsen, A Basic Marathi-English Dictionary (DSAL); Wiktionary गार (Marathi, etymology 3)
     mra: ["takat", "takat"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     mrj: ["ӱштӹ", "yʃtɯ"],  // NorthEuraLex + Wiktionary.
     mrw: ["matenggaw", "matəŋɡaw"],  // Wiktionary.

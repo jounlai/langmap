@@ -1588,7 +1588,7 @@ WORDS.moon = {
     to: ["māhina", "maːhina"],
     pau: ["buil", "buil"],
     sd: ["چنڊ", "tʃəɳɖʊ"],
-    pa: ["ਚੰਦ", "tʃənd"],
+    pa: ["ਚੰਦ / ਚੰਨ", "tʃənd / tʃənː"],  // Second word ਚੰਨ: English Wiktionary ਚੰਨ (Punjabi), citing Punjabi University Punjabi-English Dictionary
     pnb: ["چن", "tʃən"],
     ne: ["जून", "dzun"],  // Wiktionary जून 'moon; moonlight'; चन्द्रमा is labelled astronomical (review 878).
     dty: ["जून", "dʒun"],

@@ -1250,6 +1250,10 @@ WORDS.dog = {
     mqy: "asu",
     sxn: "asu",
   },
+  family2: {
+    uk: "pisu",
+    ml: "plain",
+  },
   routes: {
     kwon: {"color":"#2563eb","emoji":"🐕","en":"Proto-Indo-European *ḱwṓ (Hund, chien, κύων)","ja":"印欧祖語 *ḱwṓ (Hund, chien, κύων)","ko":"인도유럽 조어 *ḱwṓ (Hund, chien, κύων)","zh":"原始印欧语 *ḱwṓ (Hund, chien, κύων)","yue":"原始印歐語 *ḱwṓ (Hund, chien, κύων)","vi":"tiếng Ấn-Âu nguyên thủy *ḱwṓ (Hund, chien, κύων)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱwṓ (Hund, chien, κύων)","id":"Proto-Indo-Eropa *ḱwṓ (Hund, chien, κύων)","hi":"आदि-भारोपीय *ḱwṓ (Hund, chien, κύων)","de":"urindogermanisch *ḱwṓ (Hund, chien, κύων)","fr":"le proto-indo-européen *ḱwṓ (Hund, chien, κύων)","it":"il protoindoeuropeo *ḱwṓ (Hund, chien, κύων)","es":"el protoindoeuropeo *ḱwṓ (Hund, chien, κύων)","pt":"o proto-indo-europeu *ḱwṓ (Hund, chien, κύων)","ru":"праиндоевропейское *ḱwṓ (Hund, chien, κύων)","uk":"праіндоєвропейське *ḱwṓ (Hund, chien, κύων)","ar":"الهندو-أوروبية الأم *ḱwṓ (Hund، chien، κύων)","he":"הפרוטו-הודו-אירופית *ḱwṓ (Hund, chien, κύων)","sw":"Kihindi-Kiulaya asilia *ḱwṓ (Hund, chien, κύων)"},
     docga: {"color":"#d97706","emoji":"🐶","en":"Old English docga (dog, dagu, dok)","ja":"古英語 docga (dog, dagu, dok)","ko":"고대 영어 docga (dog, dagu, dok)","zh":"古英语 docga (dog, dagu, dok)","yue":"古英語 docga (dog, dagu, dok)","vi":"tiếng Anh cổ docga (dog, dagu, dok)","th":"ภาษาอังกฤษเก่า docga (dog, dagu, dok)","id":"bahasa Inggris Kuno docga (dog, dagu, dok)","hi":"पुरानी अंग्रेज़ी docga (dog, dagu, dok)","de":"altenglisch docga (dog, dagu, dok)","fr":"le vieil anglais docga (dog, dagu, dok)","it":"l'inglese antico docga (dog, dagu, dok)","es":"el inglés antiguo docga (dog, dagu, dok)","pt":"o inglês antigo docga (dog, dagu, dok)","ru":"древнеанглийское docga (dog, dagu, dok)","uk":"давньоанглійське docga (dog, dagu, dok)","ar":"الإنجليزية القديمة docga (dog، dagu، dok)","he":"האנגלית העתיקה docga (dog, dagu, dok)","sw":"Kiingereza cha Kale docga (dog, dagu, dok)"},
@@ -1536,7 +1540,7 @@ WORDS.dog = {
     nl: ["hond", "ɦɔnt"],
     pl: ["pies", "pjɛs"],
     szl: ["pies", "pjɛs"],
-    uk: ["собака", "sɔˈbakɐ"],
+    uk: ["собака / пес", "sɔˈbakɐ / pɛs"],  // Second word пес: en.wiktionary 'пес' (Ukrainian) + dog/translations; goroh.pp.ua (СУМ) 'пес'
     sv: ["hund", "hɵnd"],
     no: ["hund", "hʉnː"],
     da: ["hund", "hunˀ"],
@@ -1607,7 +1611,7 @@ WORDS.dog = {
     dv: ["ކުއްތާ", "kuttaː"],
     te: ["కుక్క", "kukːa"],
     kn: ["ನಾಯಿ", "naːji"],
-    ml: ["നായ", "naːja"],
+    ml: ["നായ / പട്ടി", "naːja / paʈʈi"],  // Second word പട്ടി: en.wiktionary പട്ടി (Malayalam, ref. Warrier) + English Wiktionary dog/translations Malayalam line
     tg: ["саг", "saɡ"],
     ku: ["kûçik", "kuːˈtʃɪk"],
     ckb: ["سەگ", "saɡ"],

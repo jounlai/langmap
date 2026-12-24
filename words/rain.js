@@ -1222,6 +1222,9 @@ WORDS.rain = {
     otk: "yagmur",
     pura: "plain",
   },
+  family2: {
+    te: "plain",
+  },
   routes: {
     regna: {"color":"#2563eb","emoji":"☔","en":"Proto-Germanic *regną (rain, Regen, regn)","ja":"ゲルマン祖語 *regną (rain, Regen, regn)","ko":"게르만 조어 *regną (rain, Regen, regn)","zh":"原始日耳曼语 *regną (rain, Regen, regn)","yue":"原始日耳曼語 *regną (rain, Regen, regn)","vi":"tiếng German nguyên thủy *regną (rain, Regen, regn)","th":"ภาษาเจอร์แมนิกดั้งเดิม *regną (rain, Regen, regn)","id":"Proto-Jermanik *regną (rain, Regen, regn)","hi":"आदि-जर्मेनिक *regną (rain, Regen, regn)","de":"urgermanisch *regną (rain, Regen, regn)","fr":"le proto-germanique *regną (rain, Regen, regn)","it":"il protogermanico *regną (rain, Regen, regn)","es":"el protogermánico *regną (rain, Regen, regn)","pt":"o protogermânico *regną (rain, Regen, regn)","ru":"прагерманское *regną (rain, Regen, regn)","uk":"прагерманське *regną (rain, Regen, regn)","ar":"الجرمانية الأم *regną (rain، Regen، regn)","he":"הפרוטו-גרמאנית *regną (rain, Regen, regn)","sw":"Kijerumani asilia *regną (rain, Regen, regn)"},
     pluvia: {"color":"#d97706","emoji":"🌂","en":"Latin pluvia (pluie, lluvia, chuva)","ja":"ラテン語 pluvia (pluie, lluvia, chuva)","ko":"라틴어 pluvia (pluie, lluvia, chuva)","zh":"拉丁语 pluvia (pluie, lluvia, chuva)","yue":"拉丁語 pluvia (pluie, lluvia, chuva)","vi":"tiếng Latinh pluvia (pluie, lluvia, chuva)","th":"ภาษาละติน pluvia (pluie, lluvia, chuva)","id":"Latin pluvia (pluie, lluvia, chuva)","hi":"लैटिन pluvia (pluie, lluvia, chuva)","de":"lateinisch pluvia (pluie, lluvia, chuva)","fr":"le latin pluvia (pluie, lluvia, chuva)","it":"il latino pluvia (pluie, lluvia, chuva)","es":"el latín pluvia (pluie, lluvia, chuva)","pt":"o latim pluvia (pluie, lluvia, chuva)","ru":"латинское pluvia (pluie, lluvia, chuva)","uk":"латинське pluvia (pluie, lluvia, chuva)","ar":"اللاتينية pluvia (pluie، lluvia، chuva)","he":"הלטינית pluvia (pluie, lluvia, chuva)","sw":"Kilatini pluvia (pluie, lluvia, chuva)"},
@@ -1338,7 +1341,7 @@ WORDS.rain = {
     pmh: ["वुट्ठि", "ʋuʈːʰi"],
     pi_edu: ["vuṭṭhi", "vuʈːʰi"],
     ta: ["மழை", "maɻai"],
-    te: ["వర్షం", "ʋaɾʂam"],
+    te: ["వర్షం / వాన", "ʋaɾʂam / ʋaːna"],  // Second word వాన: en.wiktionary.org/wiki/వాన (Telugu noun 'rain', syn. వర్షము; ref. Brown CPB 1152); వర్షము entry lists syn. వాన
     kn: ["ಮಳೆ", "ˈmaɭe"],
     ml: ["മഴ", "ˈmaɻa"],
     tcy: ["ಬರ್ಸ", "baɾsa"],

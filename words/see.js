@@ -1050,7 +1050,7 @@ WORDS.see = {
     mns: ["сунсуӈкве", "ˈsunsuŋkʷe"],  // NorthEuraLex + IDS sunsuŋkwʸe.
     mpj: ["nyangu", "ɲaŋu"],  // Bowern Pama-Nyungan (lexibank bowernpny).
     mqy: ["lelo", "lelo"],  // ABVD.
-    mr: ["पाहणे", "paːɦɳe"],  // Wiktionary; IE-CoR.
+    mr: ["पाहणे / बघणे", "paːɦɳe / bəɡʱɳe"],  // Wiktionary; IE-CoR.; Second word बघणे: Berntsen, A Basic Marathi-English Dictionary (DSAL); Wiktionary बघणे
     mra: ["mʌc", "mʌc"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     mrj: ["ужаш", "uʒaʃ"],  // NorthEuraLex.
     ms: ["lihat", "ˈlihat"],  // en.wiktionary translation table.

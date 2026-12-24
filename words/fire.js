@@ -1249,6 +1249,10 @@ WORDS.fire = {
     mqy: "sapuy",
     sxn: "plain",
   },
+  family2: {
+    uz: "ot",
+    ta: "ti",
+  },
   routes: {
     pehwr: {"color":"#2563eb","emoji":"🔥","en":"Proto-Indo-European *péh₂wr̥ (fire, Feuer, πῦρ)","ja":"印欧祖語 *péh₂wr̥ (fire, Feuer, πῦρ)","ko":"인도유럽 조어 *péh₂wr̥ (fire, Feuer, πῦρ)","zh":"原始印欧语 *péh₂wr̥ (fire, Feuer, πῦρ)","yue":"原始印歐語 *péh₂wr̥ (fire, Feuer, πῦρ)","vi":"tiếng Ấn-Âu nguyên thủy *péh₂wr̥ (fire, Feuer, πῦρ)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péh₂wr̥ (fire, Feuer, πῦρ)","id":"Proto-Indo-Eropa *péh₂wr̥ (fire, Feuer, πῦρ)","hi":"आदि-भारोपीय *péh₂wr̥ (fire, Feuer, πῦρ)","de":"urindogermanisch *péh₂wr̥ (fire, Feuer, πῦρ)","fr":"le proto-indo-européen *péh₂wr̥ (fire, Feuer, πῦρ)","it":"il protoindoeuropeo *péh₂wr̥ (fire, Feuer, πῦρ)","es":"el protoindoeuropeo *péh₂wr̥ (fire, Feuer, πῦρ)","pt":"o proto-indo-europeu *péh₂wr̥ (fire, Feuer, πῦρ)","ru":"праиндоевропейское *péh₂wr̥ (fire, Feuer, πῦρ)","uk":"праіндоєвропейське *péh₂wr̥ (fire, Feuer, πῦρ)","ar":"الهندو-أوروبية الأم *péh₂wr̥ (fire، Feuer، πῦρ)","he":"הפרוטו-הודו-אירופית *péh₂wr̥ (fire, Feuer, πῦρ)","sw":"Kihindi-Kiulaya asilia *péh₂wr̥ (fire, Feuer, πῦρ)"},
     agni: {"color":"#d97706","emoji":"🪔","en":"Proto-Indo-European *h₁n̥gʷnís (अग्निः, आग, огонь)","ja":"印欧祖語 *h₁n̥gʷnís (अग्निः, आग, огонь)","ko":"인도유럽 조어 *h₁n̥gʷnís (अग्निः, आग, огонь)","zh":"原始印欧语 *h₁n̥gʷnís (अग्निः, आग, огонь)","yue":"原始印歐語 *h₁n̥gʷnís (अग्निः, आग, огонь)","vi":"tiếng Ấn-Âu nguyên thủy *h₁n̥gʷnís (अग्निः, आग, огонь)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁n̥gʷnís (अग्निः, आग, огонь)","id":"Proto-Indo-Eropa *h₁n̥gʷnís (अग्निः, आग, огонь)","hi":"आदि-भारोपीय *h₁n̥gʷnís (अग्निः, आग, огонь)","de":"urindogermanisch *h₁n̥gʷnís (अग्निः, आग, огонь)","fr":"le proto-indo-européen *h₁n̥gʷnís (अग्निः, आग, огонь)","it":"il protoindoeuropeo *h₁n̥gʷnís (अग्निः, आग, огонь)","es":"el protoindoeuropeo *h₁n̥gʷnís (अग्निः, आग, огонь)","pt":"o proto-indo-europeu *h₁n̥gʷnís (अग्निः, आग, огонь)","ru":"праиндоевропейское *h₁n̥gʷnís (अग्निः, आग, огонь)","uk":"праіндоєвропейське *h₁n̥gʷnís (अग्निः, आग, огонь)","ar":"الهندو-أوروبية الأم *h₁n̥gʷnís (अग्निः، आग، огонь)","he":"הפרוטו-הודו-אירופית *h₁n̥gʷnís (अग्निः, आग, огонь)","sw":"Kihindi-Kiulaya asilia *h₁n̥gʷnís (अग्निः, आग, огонь)"},
@@ -1445,7 +1449,7 @@ WORDS.fire = {
     bn: ["আগুন", "aɡun"],
     rkt: ["আগুন", "aɡun"],
     ur: ["آگ", "aːɡ"],
-    ta: ["நெருப்பு", "neɾupːɯ"],
+    ta: ["நெருப்பு / தீ", "neɾupːɯ / t̪iː"],  // Second word தீ: English Wiktionary fire/translations Tamil line + Wiktionary தீ; ta-IPA
     iru: ["tī", "tiː"],
     en: ["fire", "faɪə"],
     en_scouse: ["fire", "faɪə"],
@@ -1610,7 +1614,7 @@ WORDS.fire = {
     ug: ["ئوت", "ot"],
     kk: ["от", "ot"],
     ky: ["от", "ot"],
-    uz: ["olov", "ɒˈlɒv"],
+    uz: ["olov / oʻt", "ɒˈlɒv / ot"],  // Second word oʻt: en.wiktionary.org 'oʻt' (Uzbek, Etymology 1, IPA /ot/); en.wiktionary 'fire' translation table
     tk: ["ot", "oːt"],
     mn_cn: ["ᠭᠠᠯ", "ɡɑl"],
     mnc: ["ᡨᡠᠸᠠ", "tuwa"],

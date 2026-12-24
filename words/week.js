@@ -921,7 +921,7 @@ WORDS.week = {
     el: ["εβδομάδα", "evðoˈmaða"],
     gu: ["અઠવાડિયું", "ˈəʈʰʋaɖijũ"],  // From a Sanskrit compound with 'eight'.
     ht: ["semèn", "semɛn"],
-    ha: ["mako", "máːkòː"],
+    ha: ["mako / sati", "máːkòː / sáːtíː"],  // Second word sati: en.wiktionary 'sati' (Hausa) and 'mako' (Hausa)
     haw: ["pule", "pule"],  // 'Prayer.'
     he: ["שבוע", "ʃaˈvuʔa"],
     hi: ["सप्ताह / हफ़्ता", "səptaːɦ / ɦəftaː"],  // second word हफ़्ता: English Wiktionary, हफ़्ता (Hindi) https://en.wiktionary.org/wiki/हफ़्ता#Hindi (2026-12-17)

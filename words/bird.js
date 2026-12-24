@@ -1464,11 +1464,11 @@ WORDS.bird = {
     pnb: ["پنچھی", "pəntʃʰiː"],
     ne: ["चरा", "tsʌraː"],
     mr: ["पक्षी", "pəkʂiː"],
-    gu: ["પક્ષી", "ˈpəkʂiː"],
+    gu: ["પક્ષી / પંખી", "ˈpəkʂiː / ˈpəŋkʰiː"],  // Second word પંખી: Wiktionary 'bird' translation table; Wiktionary પંખી
     si: ["කුරුල්ලා", "kurulːaː"],
     dv: ["ދޫނި", "duːni"],
     te: ["పక్షి", "pakʂi"],
-    kn: ["ಹಕ್ಕಿ", "hakːi"],
+    kn: ["ಹಕ್ಕಿ / ಪಕ್ಷಿ", "hakːi / pakʂi"],  // Second word ಪಕ್ಷಿ: en.wiktionary.org/wiki/ಪಕ್ಷಿ (tatsama of Sanskrit pakṣin, doublet of ಹಕ್ಕಿ); ಹಕ್ಕಿ entry gives syn. ಪಕ್ಷಿ
     ml: ["പക്ഷി", "pakʂi"],
     tg: ["паранда", "paranda"],
     ku: ["balinde", "bɑːlɪnˈdɛ"],

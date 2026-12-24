@@ -727,6 +727,10 @@ WORDS.small = {
     pmay: "plain",
     xto: "plain",
   },
+  family2: {
+    mr: "chotta",
+    pa: "plain",
+  },
   routes: {
     smal: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *smalaz (small, smol)","ja":"ゲルマン祖語 *smalaz (small, smol)","ko":"게르만 조어 *smalaz (small, smol)","zh":"原始日耳曼语 *smalaz (small, smol)","yue":"原始日耳曼語 *smalaz (small, smol)","vi":"tiếng German nguyên thủy *smalaz (small, smol)","th":"ภาษาเจอร์แมนิกดั้งเดิม *smalaz (small, smol)","id":"Proto-Jermanik *smalaz (small, smol)","hi":"आदि-जर्मनिक *smalaz (small, smol)","de":"urgermanisch *smalaz (small, smol)","fr":"le proto-germanique *smalaz (small, smol)","it":"il protogermanico *smalaz (small, smol)","es":"el protogermánico *smalaz (small, smol)","pt":"o protogermânico *smalaz (small, smol)","ru":"прагерманское *smalaz (small, smol)","uk":"прагерманське *smalaz (small, smol)","ar":"الجرمانية الأم *smalaz (small، smol)","he":"הפרוטו-גרמאנית *smalaz (small, smol)","sw":"Kijerumani asilia *smalaz (small, smol)"},
     klaini: {"color":"#d97706","emoji":"🌲","en":"Proto-West Germanic *klainī (klein, kleen, קליין)","ja":"西ゲルマン祖語 *klainī (klein, kleen, קליין)","ko":"서게르만 조어 *klainī (klein, kleen, קליין)","zh":"原始西日耳曼语 *klainī (klein, kleen, קליין)","yue":"原始西日耳曼語 *klainī (klein, kleen, קליין)","vi":"tiếng Tây German nguyên thủy *klainī (klein, kleen, קליין)","th":"ภาษาเจอร์แมนิกตะวันตกดั้งเดิม *klainī (klein, kleen, קליין)","id":"Proto-Jermanik Barat *klainī (klein, kleen, קליין)","hi":"आदि-पश्चिम जर्मनिक *klainī (klein, kleen, קליין)","de":"urwestgermanisch *klainī (klein, kleen, קליין)","fr":"le proto-germanique occidental *klainī (klein, kleen, קליין)","it":"il protogermanico occidentale *klainī (klein, kleen, קליין)","es":"el protogermánico occidental *klainī (klein, kleen, קליין)","pt":"o protogermânico ocidental *klainī (klein, kleen, קליין)","ru":"празападногерманское *klainī (klein, kleen, קליין)","uk":"празахідногерманське *klainī (klein, kleen, קליין)","ar":"الجرمانية الغربية الأم *klainī (klein، kleen، קליין)","he":"הפרוטו-גרמאנית המערבית *klainī (klein, kleen, קליין)","sw":"Kijerumani cha Magharibi asilia *klainī (klein, kleen, קליין)"},
@@ -979,7 +983,7 @@ WORDS.small = {
     kl: ["mikivoq", "mikivoq"],  // Wiktionary entry (kaikki.org) + NorthEuraLex.
     km: ["តូច", "touc"],  // Wiktionary.
     kmh: ["skoy", "skoj"],  // lexibank transnewguineaorg.
-    kn: ["ಚಿಕ್ಕ", "tʃikːa"],  // Wiktionary; DravLex.
+    kn: ["ಚಿಕ್ಕ / ಸಣ್ಣ", "tʃikːa / saɳːa"],  // Wiktionary; DravLex.; Second word ಸಣ್ಣ: en.wiktionary.org/wiki/ಸಣ್ಣ (< Prakrit < Sanskrit ślakṣṇa)
     ko: ["작다", "tɕak̚t͈a"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org).
     ko_em: ["쟉다", "tɕjak̚t͈a"],  // 우리말어휘역사사전 (kdict.korean.go.kr/history).
     ko_hg: ["작다", "tɕak̚t͈a"],  // Robbeets et al. triangulation (Northern/Southern Hamgyong) + 우리말샘 (opendict.korean.go.kr).
@@ -1045,7 +1049,7 @@ WORDS.small = {
     mnw: ["ဍောတ်", "dot"],  // Wiktionary (via kaikki.org).
     mpj: ["japu", "capu"],  // Bowern Pama-Nyungan (lexibank bowernpny).
     mqy: ["koé", "koe"],  // ABVD (lexibank abvd).
-    mr: ["लहान", "ləɦaːn"],  // Wiktionary; DiACL.
+    mr: ["लहान / छोटा", "ləɦaːn / tɕʰoʈaː"],  // Wiktionary; DiACL.; Second word छोटा: Wiktionary 'small' translation table (sense 'not large'); Wiktionary छोटे (Marathi); Berntsen (DSAL)
     mra: ["ʔaj tak", "ʔaj tak"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     mrj: ["изи", "izi"],  // NorthEuraLex + ASJP.
     mrw: ["maitek", "maitək"],  // ABVD.
@@ -1097,7 +1101,7 @@ WORDS.small = {
     osp: ["pequenno", "peˈkeɲo"],  // IE-CoR + DiACL.
     osx: ["luttil", "ˈlutːil"],  // Wiktionary (kaikki) + IE-CoR.
     ota: ["كوچوك", "kyˈtʃyk"],  // Wiktionary.
-    pa: ["ਛੋਟਾ", "tʃʰoːʈaː"],  // Wiktionary; IE-CoR.
+    pa: ["ਛੋਟਾ / ਨਿੱਕਾ", "tʃʰoːʈaː / nɪkːaː"],  // Wiktionary; IE-CoR.; Second word ਨਿੱਕਾ: English Wiktionary ਨਿੱਕਾ and ਛੋਟਾ (Punjabi), citing Maya Singh, Mahan Kosh and Patiala dictionaries
     pam: ["malati", "mələˈtiʔ"],  // Wiktionary.
     pap: ["chikí", "tʃiˈki"],  // Wiktionary.
     pau: ["kekerei", "kəkəɾɛi"],  // ABVD.
@@ -1112,7 +1116,7 @@ WORDS.small = {
     pnb: ["چھوٹا", "tʃʰoːʈaː"],  // Wiktionary.
     pon: ["pwidikidik", "pʷidikidik"],  // ABVD.
     prg: ["likuts", "ˈlikuts"],  // IE-CoR+IDS.
-    ps: ["وړوکی", "waˈɺukai"],  // Wiktionary; NorthEuraLex.
+    ps: ["وړوکی / کوچنی", "waˈɺukai / kutʃˈnai"],  // Wiktionary; NorthEuraLex.; Second word کوچنی: English Wiktionary کوچنی (Pashto) + 'small' translation table
     psem: ["*ṣaḡīr-", "sˤaɣiːr"],  // Wiktionary (reconstruction).
     pt: ["pequeno", "pɨˈkenu"],  // Wiktionary (kaikki) + IDS + IE-CoR.
     pt_br: ["pequeno", "piˈkẽnu"],  // Wiktionary (Brazil).
@@ -1200,7 +1204,7 @@ WORDS.small = {
     udm: ["пичи", "piˈtɕi"],  // NorthEuraLex + Wiktionary + IDS.
     ug: ["كىچىك", "kiˈtʃik"],  // Wiktionary + ABVD.
     uga: ["𐎕𐎙𐎗", "sˤaɣiːru"],  // en.wiktionary 𐎕𐎙𐎗 (Ugaritic); small translations; kitchensemitic.
-    uk: ["малий", "mɐˈɫɪi̯"],  // Wiktionary.
+    uk: ["малий / маленький", "mɐˈɫɪi̯ / mɐˈɫɛnʲkei̯"],  // Wiktionary.; Second word маленький: en.wiktionary 'маленький' (Ukrainian)
     ur: ["چھوٹا", "tʃʰoːʈaː"],  // Wiktionary; IE-CoR.
     uz: ["kichik", "kiˈtʃik"],  // NorthEuraLex + Wiktionary.
     ve: ["ṱuku", "t̪uku"],  // Wiktionary.

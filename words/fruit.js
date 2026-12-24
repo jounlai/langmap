@@ -667,6 +667,9 @@ WORDS.fruit = {
     p_tun: "plain",
     arc: "piry",
   },
+  family2: {
+    tl: "fructus",
+  },
   routes: {
     fructus: {"color":"#2563eb","emoji":"🍇","en":"Latin frūctus (fruit, Frucht, fruta)","ja":"ラテン語 frūctus (fruit, Frucht, fruta)","ko":"라틴어 frūctus (fruit, Frucht, fruta)","zh":"拉丁语 frūctus (fruit, Frucht, fruta)","yue":"拉丁語 frūctus (fruit, Frucht, fruta)","vi":"tiếng Latinh frūctus (fruit, Frucht, fruta)","th":"ภาษาละติน frūctus (fruit, Frucht, fruta)","id":"bahasa Latin frūctus (fruit, Frucht, fruta)","hi":"लातिन frūctus (fruit, Frucht, fruta)","de":"lateinisch frūctus (fruit, Frucht, fruta)","fr":"le latin frūctus (fruit, Frucht, fruta)","it":"il latino frūctus (fruit, Frucht, fruta)","es":"el latín frūctus (fruit, Frucht, fruta)","pt":"o latim frūctus (fruit, Frucht, fruta)","ru":"латинское frūctus (fruit, Frucht, fruta)","uk":"латинське frūctus (fruit, Frucht, fruta)","ar":"اللاتينية frūctus (fruit، Frucht، fruta)","he":"הלטינית frūctus (fruit, Frucht, fruta)","sw":"Kilatini frūctus (fruit, Frucht, fruta)"},
     ovote: {"color":"#dc2626","emoji":"🍏","en":"Proto-Slavic *ovoťe (ovoce, owoc, voće)","ja":"スラヴ祖語 *ovoťe (ovoce, owoc, voće)","ko":"슬라브 조어 *ovoťe (ovoce, owoc, voće)","zh":"原始斯拉夫语 *ovoťe (ovoce, owoc, voće)","yue":"原始斯拉夫語 *ovoťe (ovoce, owoc, voće)","vi":"tiếng Slav nguyên thủy *ovoťe (ovoce, owoc, voće)","th":"ภาษาสลาฟดั้งเดิม *ovoťe (ovoce, owoc, voće)","id":"Proto-Slavia *ovoťe (ovoce, owoc, voće)","hi":"आदि-स्लाव *ovoťe (ovoce, owoc, voće)","de":"urslawisch *ovoťe (ovoce, owoc, voće)","fr":"le proto-slave *ovoťe (ovoce, owoc, voće)","it":"il protoslavo *ovoťe (ovoce, owoc, voće)","es":"el protoeslavo *ovoťe (ovoce, owoc, voće)","pt":"o proto-eslavo *ovoťe (ovoce, owoc, voće)","ru":"праславянское *ovoťe (ovoce, owoc, voće)","uk":"праслов'янське *ovoťe (ovoce, owoc, voće)","ar":"السلافية الأم *ovoťe (ovoce، owoc، voće)","he":"הפרוטו-סלאבית *ovoťe (ovoce, owoc, voće)","sw":"Kislavoni asilia *ovoťe (ovoce, owoc, voće)"},
@@ -1055,7 +1058,7 @@ WORDS.fruit = {
     th: ["ผลไม้", "pʰon˩˩˦la˦˥maːj˦˥"],  // English Wiktionary Thai "ผลไม้" n. fruit, /pʰon˩˩˦.la˦˥.maːj˦˥/; fruit (food) table ผลไม้; WOLD phǒnlamáay; IDS phon.5-la.1-ma:j.4; ABVD phon5lamaj4.
     tkl: ["fua", "fua"],  // ABVD fua (Tokelau, fruit)
     tkr: ["мейва", "mejwa"],  // IDS Tsakhur мейва "fruit" (also Gelmets)
-    tl: ["bunga", "ˈbuŋa"],  // Wiktionary bunga (1st gloss fruit), IPA /ˈbuŋa/; ABVD bunga (prutas = fruit as food, not taken)
+    tl: ["bunga / prutas", "ˈbuŋa / ˈpɾutas"],  // Wiktionary bunga (1st gloss fruit), IPA /ˈbuŋa/; ABVD bunga (prutas = fruit as food, not taken); Second word prutas: English Wiktionary 'prutas' (Tagalog); KWF Pambansang Diksiyonaryo 'prutas'
     tlh: ["naH", "nɑx"],  // boQwI' data: naH n. 'fruit, vegetable', source TKDA, KGT p.89. a → ɑ as in the row, H → x
     tob: ["ala", "ala"],  // IDS Toba al-a "fruit"
     toi: ["mucelo", "mutʃelo"],  // Wiktionary entry mucelo (Tonga (Zambia); fruit, class 3), ref. Harris p.72; en.wiktionary fruit translation mucelo
@@ -1116,7 +1119,7 @@ WORDS.fruit = {
     yue: ["生果", "saːŋ˥ kʷɔː˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Guangzhou 生果 first, 水果; Hong Kong 生果 first, 水果); lexibank beidasinitic Guangzhou 'fruit' ʃaŋ53 kwɔ35; en.wiktionary 生果 zh-pron (Cantonese saang1 gwo2 /saːŋ⁵⁵ kʷɔː³⁵/)
     nan: ["果子", "ke˥˧ tsi˥˧"],  // 教育部臺灣台語常用詞辭典 果子 kué-tsí/ké-tsí 水果 (listed first for 華語 水果); en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Xiamen 果子; Taipei, Kaohsiung, Tainan 水果, 果子); en.wiktionary 果子 zh-pron (Hokkien ké-chí, Taipei /ke⁵³⁻⁴⁴ t͡si⁵³/, citation tones kept)
     cdo: ["果子", "kuo˧˧ tsi˧˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Fuzhou 果子 first, 水果); lexibank liusinitic (Liu et al. 2007) Fuzhou 'fruit' 果子 kuo32 ʒi32 (ʒ the sandhi of ts); lexibank beidasinitic Fuzhou 'fruit' kuɔ31 tsi31; upper-rising tone written ˧˧ as the row's 倒 to˧˧
-    my: ["အသီး", "ʔəθí"],  // en.wiktionary Burmese "အသီး" n. fruit (seed-bearing part of a plant), /ʔəθí/; fruit (part of plant) translation table အသီး first, also သစ်သီး; en.wiktionary သီး Etym. 1 from Proto-Sino-Tibetan *səj 'fruit' (အ- nominal prefix)
+    my: ["အသီး / သစ်သီး", "ʔəθí / θɪʔθí"],  // en.wiktionary Burmese "အသီး" n. fruit (seed-bearing part of a plant), /ʔəθí/; fruit (part of plant) translation table အသီး first, also သစ်သီး; en.wiktionary သီး Etym. 1 from Proto-Sino-Tibetan *səj 'fruit' (အ- nominal prefix); Second word သစ်သီး: English Wiktionary 'သစ်သီး' (Burmese) + 'fruit' translation table; Wiktionary cites the Myanmar–English Dictionary (MLC 1993)
     yue_nn: ["水果", "ʃui˧˥ kɔ˧˥"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Nanning 水果, 生果 — 水果 first); reading MCPDict 南寧白話 水 ʃui2, 果 kɔ2 (gloss 水果)
     yue_zs: ["水果", "sɵy˨˩˧ kɔ˨˩˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 'fruit' (Zhongshan 水果); reading MCPDict 中山 水 sɵy2, 果 kɔ2
     nan_xm: ["果子", "ke˥˧ tsi˥˧"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Xiamen 果子); en.wiktionary 果子 'fruit', zh-pron xm: ké-chí, Xiamen /ke⁵³ t͡si⁵³/ (citation tones); lexibank beidasinitic Xiamen 'fruit' ke⁵¹tsi⁵¹

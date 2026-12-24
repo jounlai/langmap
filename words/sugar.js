@@ -942,6 +942,9 @@ WORDS.sugar = {
     nmn: "sharkara",
     tpn: "assukkar",
   },
+  family2: {
+    te: "other",
+  },
   routes: {
     sharkara: { color: "#b45309", emoji: "💎", en: "from Sanskrit śarkarā", ja: "サンスクリット śarkarā 由来", ko: "산스크리트 śarkarā 유래", zh: "源自梵语 śarkarā", yue: "源自梵文 śarkarā", vi: "từ tiếng Phạn śarkarā", th: "จากภาษาสันสกฤต śarkarā", id: "dari bahasa Sanskerta śarkarā", hi: "संस्कृत शर्करा से", de: "vom Sanskrit śarkarā", fr: "du sanskrit śarkarā", it: "dal sanscrito śarkarā", es: "del sánscrito śarkarā", pt: "do sânscrito śarkarā", ru: "от санскр. śarkarā", uk: "від санскр. śarkarā", ar: "من السنسكريتية śarkarā", he: "מסנסקריט śarkarā", sw: "kutoka Kisanskriti śarkarā" },
     assukkar: { color: "#be123c", emoji: "🕌", en: "Arabic as-sukkar, article and all", ja: "アラビア語 as-sukkar・冠詞ごと", ko: "아랍어 as-sukkar, 관사까지 함께", zh: "阿拉伯语 as-sukkar，连冠词一起", yue: "阿拉伯文 as-sukkar，連冠詞一齊", vi: "tiếng Ả Rập as-sukkar, cả mạo từ", th: "ภาษาอาหรับ as-sukkar พร้อมคำนำหน้า", id: "bahasa Arab as-sukkar, berikut kata sandangnya", hi: "अरबी as-sukkar, उपपद सहित", de: "arabisch as-sukkar, samt Artikel", fr: "arabe as-sukkar, article compris", it: "arabo as-sukkar, articolo incluso", es: "árabe as-sukkar, con artículo y todo", pt: "árabe as-sukkar, artigo incluído", ru: "араб. as-sukkar, вместе с артиклем", uk: "араб. as-sukkar, разом з артиклем", ar: "العربية السُّكَّر بأداة التعريف", he: "ערבית as-sukkar, כולל התווית", sw: "Kiarabu as-sukkar, pamoja na kiambishi" },
@@ -1695,7 +1698,7 @@ WORDS.sugar = {
     mr: ["साखर", "ˈsaːkʰəɾ"],
     gu: ["ખાંડ", "kʰaːɳɖ"],
     si: ["සීනි", "siːni"],
-    te: ["చక్కెర", "tʃakːeɾa"], // was ["చక్కెర", "tʃakkeɾa"] (vi dialect rules 2026-10-06)
+    te: ["చక్కెర / పంచదార", "tʃakːeɾa / paɲtʃad̪aːɾa"], // was ["చక్కెర", "tʃakkeɾa"] (vi dialect rules 2026-10-06); Second word పంచదార: en.wiktionary.org/wiki/పంచదార (ref. Brown CPB 690)
     kn: ["ಸಕ್ಕರೆ", "sakkaɾe"],
     ml: ["പഞ്ചസാര", "paɲtʃasaːɾa"],
     tg: ["шакар", "ʃaˈkar"],

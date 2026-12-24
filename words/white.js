@@ -1233,6 +1233,9 @@ WORDS.white = {
     zh_jiao: "bai",
     elx: "plain",
   },
+  family2: {
+    gu: "dhavala",
+  },
   routes: {
     hwitaz: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Germanic *hwītaz (white, weiß, hvítur)","ja":"ゲルマン祖語 *hwītaz (white, weiß, hvítur)","ko":"게르만 조어 *hwītaz (white, weiß, hvítur)","zh":"原始日耳曼语 *hwītaz (white, weiß, hvítur)","yue":"原始日耳曼語 *hwītaz (white, weiß, hvítur)","vi":"tiếng German nguyên thủy *hwītaz (white, weiß, hvítur)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hwītaz (white, weiß, hvítur)","id":"Proto-Jermanik *hwītaz (white, weiß, hvítur)","hi":"आदि-जर्मनिक *hwītaz (white, weiß, hvítur)","de":"urgermanisch *hwītaz (white, weiß, hvítur)","fr":"le proto-germanique *hwītaz (white, weiß, hvítur)","it":"il protogermanico *hwītaz (white, weiß, hvítur)","es":"el protogermánico *hwītaz (white, weiß, hvítur)","pt":"o protogermânico *hwītaz (white, weiß, hvítur)","ru":"прагерманское *hwītaz (white, weiß, hvítur)","uk":"прагерманське *hwītaz (white, weiß, hvítur)","ar":"الجرمانية الأم *hwītaz (white، weiß، hvítur)","he":"הפרוטו-גרמאנית *hwītaz (white, weiß, hvítur)","sw":"Kijerumani asilia *hwītaz (white, weiß, hvítur)"},
     blank: {"color":"#d97706","emoji":"⚜️","en":"Frankish *blank (blanco, blanc, bianco)","ja":"フランク語 *blank (blanco, blanc, bianco)","ko":"프랑크어 *blank (blanco, blanc, bianco)","zh":"法兰克语 *blank (blanco, blanc, bianco)","yue":"法蘭克語 *blank (blanco, blanc, bianco)","vi":"tiếng Frank *blank (blanco, blanc, bianco)","th":"ภาษาแฟรงก์ *blank (blanco, blanc, bianco)","id":"bahasa Franka *blank (blanco, blanc, bianco)","hi":"फ़्रैंकिश *blank (blanco, blanc, bianco)","de":"fränkisch *blank (blanco, blanc, bianco)","fr":"le francique *blank (blanco, blanc, bianco)","it":"il francone *blank (blanco, blanc, bianco)","es":"el fráncico *blank (blanco, blanc, bianco)","pt":"o frâncico *blank (blanco, blanc, bianco)","ru":"франкское *blank (blanco, blanc, bianco)","uk":"франкське *blank (blanco, blanc, bianco)","ar":"الفرنجية *blank (blanco، blanc، bianco)","he":"הפרנקית *blank (blanco, blanc, bianco)","sw":"Kifranki *blank (blanco, blanc, bianco)"},
@@ -1542,7 +1545,7 @@ WORDS.white = {
     ne: ["सेतो", "seto"],
     dty: ["सेतो", "seto"],
     mr: ["पांढरा", "paːɳɖʱɾaː"],
-    gu: ["સફેદ", "səfeːd"],
+    gu: ["સફેદ / ધોળું", "səfeːd / ˈdʱɔɭũ"],  // Second word ધોળું: Wiktionary ધોળું
     si: ["සුදු", "sudu"],
     dv: ["ހުދު", "hudu"],
     te: ["తెలుపు", "t̪elupu"],

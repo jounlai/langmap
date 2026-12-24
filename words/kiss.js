@@ -679,6 +679,9 @@ WORDS.kiss = {
     vep: "plain",
   },
 
+  family2: {
+    ar: "plain",
+  },
   routes: {
     sound: {"color":"#dc2626","emoji":"🔊","en":"imitating the sound of a kiss (kiss, beso, bacio)","ja":"キスの音をまねた語（kiss, beso, bacio）","ko":"입맞춤 소리를 흉내 낸 말 (kiss, beso, bacio)","zh":"模仿亲吻的声音（kiss、beso、bacio）","yue":"模仿親吻嘅聲音（kiss、beso、bacio）","vi":"mô phỏng tiếng hôn (kiss, beso, bacio)","th":"เลียนเสียงจูบ (kiss, beso, bacio)","id":"meniru bunyi ciuman (kiss, beso, bacio)","hi":"चुंबन की आवाज़ की नक़ल (kiss, beso, bacio)","de":"ahmt das Geräusch eines Kusses nach (kiss, beso, bacio)","fr":"imite le bruit d'un baiser (kiss, beso, bacio)","it":"imita il suono di un bacio (kiss, beso, bacio)","es":"imita el sonido de un beso (kiss, beso, bacio)","pt":"imita o som de um beijo (kiss, beso, bacio)","ru":"подражание звуку поцелуя (kiss, beso, bacio)","uk":"наслідування звуку поцілунку (kiss, beso, bacio)","ar":"محاكاة صوت القبلة (kiss، beso، bacio)","he":"חיקוי קול הנשיקה (kiss, beso, bacio)","sw":"kuiga sauti ya busu (kiss, beso, bacio)"},
     smell: {"color":"#65a30d","emoji":"👃","en":"the same word as smell or sniff (halik, ciuman, kunik)","ja":"「嗅ぐ」と同じ語（halik, ciuman, kunik）","ko":"'냄새 맡다'와 같은 낱말 (halik, ciuman, kunik)","zh":"与“闻、嗅”同一个词（halik、ciuman、kunik）","yue":"同「聞、嗅」同一個詞（halik、ciuman、kunik）","vi":"cùng một từ với ngửi (halik, ciuman, kunik)","th":"คำเดียวกับการดม (halik, ciuman, kunik)","id":"kata yang sama dengan membaui (halik, ciuman, kunik)","hi":"सूँघने वाला ही शब्द (halik, ciuman, kunik)","de":"dasselbe Wort wie riechen, schnuppern (halik, ciuman, kunik)","fr":"le même mot que sentir, renifler (halik, ciuman, kunik)","it":"la stessa parola di annusare (halik, ciuman, kunik)","es":"la misma palabra que oler (halik, ciuman, kunik)","pt":"a mesma palavra que cheirar (halik, ciuman, kunik)","ru":"то же слово, что «нюхать» (halik, ciuman, kunik)","uk":"те саме слово, що «нюхати» (halik, ciuman, kunik)","ar":"الكلمة نفسها للشمّ (halik, ciuman, kunik)","he":"אותה מילה כמו להריח (halik, ciuman, kunik)","sw":"neno lile lile la kunusa (halik, ciuman, kunik)"},
@@ -1325,7 +1328,7 @@ WORDS.kiss = {
     es: ["beso", "ˈbeso"],  // From Latin bāsium.
     pt: ["beijo", "ˈbɐjʒu"],  // From Latin bāsium.
     ru: ["поцелуй", "pətsɨˈɫuj"],  // From целовать, Old East Slavic 'to greet; to kiss', from *cělъ 'whole'.
-    ar: ["بوسة", "bawsa"],  // From Classical Persian بوسه bōsa; the formal word is قبلة qubla.
+    ar: ["بوسة / قبلة", "bawsa / qubla"],  // From Classical Persian بوسه bōsa; the formal word is قبلة qubla.; Second word قبلة: en.wiktionary قبلة (Arabic, Etymology 1; ref Steingass) and en.wiktionary 'kiss' noun translation table
     tr: ["öpücük", "øpyˈdʒyk"],  // From öpüş + -cük; öpmek is 'to kiss'.
     fa: ["بوسه", "buːˈse"],
     tl: ["halik", "haˈlik"],  // From Proto-Malayo-Polynesian *hajək 'smell, sniff, kiss'.

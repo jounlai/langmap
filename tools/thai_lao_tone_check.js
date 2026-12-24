@@ -109,8 +109,12 @@ for (const code of ['th', 'lo']) {
       const m = ln.match(cellRe); if (!m) continue;
       const w = f.replace(/\.js$/, ''), s = m[1] ?? m[3], ipa = m[2] ?? m[4];
       if (!s || s === '—') break;
-      const toks = s.split(/\s+/u), tones = ipa.match(TONE) || [];
-      if (toks.length !== tones.length) { skipped += toks.length; if (verbose) console.log(`  (skipped) ${w} ${code}: ${s} /${ipa}/`); break; }
+      // "A / B" cells (two everyday words): check each half against its own IPA half.
+      const sParts = s.split(' / '), iParts = ipa.split(' / ');
+      const pairs = sParts.length === iParts.length ? sParts.map((x, i) => [x, iParts[i]]) : [[s, ipa]];
+      for (const [sp, ip] of pairs) {
+      const toks = sp.split(/\s+/u), tones = ip.match(TONE) || [];
+      if (toks.length !== tones.length) { skipped += toks.length; if (verbose) console.log(`  (skipped) ${w} ${code}: ${sp} /${ip}/`); continue; }
       toks.forEach((t, n) => {
         const kk = key(t, code), want = kk && S[code].TABLE[kk];
         if (!want) { skipped++; if (verbose) console.log(`  (skipped) ${w} ${code}: ${t} in ${s} /${ipa}/`); return; }
@@ -119,6 +123,7 @@ for (const code of ['th', 'lo']) {
           bad++; console.log(`  ${w} ${code}: ${s} /${ipa}/ — ${t} is ${kk}, row writes ${want}, cell has ${tones[n]}`);
         }
       });
+      }
       break;
     }
   }

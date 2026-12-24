@@ -1222,7 +1222,7 @@ WORDS.gold = {
     tcy: ["ಪೊನ್ನು", "ponnu"],
     te: ["బంగారం", "baŋɡaːɾam"],  // From Sanskrit bhṛṅgāra, as Konkani भांगर; పొన్ను is the old Dravidian word (Tamil பொன்).
     tg: ["зар", "zar"],  // Inherited from Classical Persian zar.
-    th: ["ทองคำ", "tʰɔːŋ˧kʰam˧"],  // ทอง "gold" + คำ "gold", the latter from Old Chinese 金.
+    th: ["ทองคำ / ทอง", "tʰɔːŋ˧kʰam˧ / tʰɔːŋ˧"],  // ทอง "gold" + คำ "gold", the latter from Old Chinese 金.; Second word ทอง: en.wiktionary ทอง (Thai)
     tk: ["altyn", "ɑːlˈtɯːn"],  // Turkic *altun / Mongolic *altan.
     tl: ["ginto", "ɡinˈtoʔ"],  // From Latin aurum (Proto-Indo-European *h₂ews- "glow, dawn") or its kin.
     tpi: ["gol", "ɡol"],  // From the Indo-European root *ǵʰelh₃- "yellow, green, shine" (gold, золото, zar), directly or by loan.

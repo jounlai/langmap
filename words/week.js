@@ -853,6 +853,8 @@ WORDS.week = {
     bnn: "plain",
   },
   family2: {
+    sw: "friday",
+    id: "market",
     yue: "libai",
     kk: "seven",
     sr: "seven",
@@ -925,7 +927,7 @@ WORDS.week = {
     hi: ["सप्ताह / हफ़्ता", "səptaːɦ / ɦəftaː"],  // second word हफ़्ता: English Wiktionary, हफ़्ता (Hindi) https://en.wiktionary.org/wiki/हफ़्ता#Hindi (2026-12-17)
     hu: ["hét", "heːt"],  // Also 'seven'.
     is: ["vika", "ˈvɪːka"],
-    id: ["minggu", "ˈmiŋɡu"],  // From Portuguese domingo.
+    id: ["minggu / pekan", "ˈmiŋɡu / ˈpekan"],  // From Portuguese domingo.; Second word pekan: KBBI Daring s.v. pekan (sense 2 'minggu (7 hari)', unmarked; KBBI also glosses 'akhir pekan' = 'akhir minggu'); en.wiktionary 'pekan' (Indonesian, sense 'week', syn. minggu, no register label; IPA /pəˈkan/ from id-pr, consistent with KBBI pe·kan with pepet e); en.wiktionary 'week' translation table: Indonesian minggu, pekan
     inh: ["кӏира", "ˈkʼira"],
     ga: ["seachtain", "ˈʃaxt̪ˠənʲ"],
     it: ["settimana", "settiˈmana"],
@@ -983,7 +985,7 @@ WORDS.week = {
     so: ["toddobaad", "todːobaːd"],
     es: ["semana", "seˈmana"],
     srn: ["wiki", "wiki"],  // From English.
-    sw: ["wiki", "ˈwiki"],  // From English.
+    sw: ["wiki / juma", "ˈwiki / ˈdʒuma"],  // From English.; Second word juma: en.wiktionary 'juma' (Swahili noun 'week', ma-class, syn. wiki; from Arabic جُمْعَة); en.wiktionary 'wiki' (syn. juma); en.wiktionary 'week' translation table: Swahili wiki, juma; University of Kansas Kiswahili course, lesson 15 'Days of the Week [siku za juma/wiki]'
     sv: ["vecka", "ˈvɛkːa"],
     tl: ["linggo", "liŋˈɡo"],  // From Spanish domingo.
     ty: ["hepetoma", "hepetoma"],

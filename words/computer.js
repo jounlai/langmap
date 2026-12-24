@@ -733,6 +733,7 @@ WORDS.computer = {
     crk: "plain",
   },
   family2: {
+    ar: "english",
     sr: "english",
   },
   routes: {
@@ -768,7 +769,7 @@ WORDS.computer = {
     "alt": ["компьютер", "komˈpjuter"],
     "am": ["ኮምፒዩተር", "kompijutər"],
     "an": ["ordinador", "oɾðinaˈðoɾ"],
-    "ar": ["حاسوب", "ħaːsuːb"],
+    "ar": ["حاسوب / كمبيوتر", "ħaːsuːb / kumbijuːtar"],  // Second word كمبيوتر: en.wiktionary كمبيوتر (Arabic; refs Almaany, Doha Historical Dictionary) and en.wiktionary 'computer' translation table
     "ar_eg": ["كمبيوتر", "kombjuːtar"],
     "ar_gulf": ["كمبيوتر", "kambjuːtar"],
     "ar_iq": ["كمبيوتر", "kambjuːtar"],

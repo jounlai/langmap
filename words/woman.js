@@ -881,6 +881,7 @@ WORDS.woman = {
     ja_edo: "plain",
   },
   family2: {
+    vi: "nu",
     fkv: "nainen",
   },
   routes: {
@@ -974,7 +975,7 @@ WORDS.woman = {
     blc: ["cnas", "çnas"],  // Wiktionary.
     blr: ["ka31 pən55", "ka˧˩ pən˥˥"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     bm: ["muso", "mùso"],  // Wiktionary.
-    bn: ["নারী", "nari"],  // Wiktionary; NorthEuraLex.
+    bn: ["নারী / মহিলা", "nari / mohila"],  // Wiktionary; NorthEuraLex.; Second word মহিলা: en.wiktionary মহিলা (Bengali)
     bnn: ["maluspingaz", "maɬuspiŋað"],  // en.wiktionary translation table; ABVD Philippines (lexibank abvdphilippines).
     bo: ["བུད་མེད", "pʰyː˩˧˨ meː˥˨"],  // Wiktionary.
     bqi: ["زینه", "zejne"],  // Wiktionary (translation table); IE-CoR.
@@ -1512,7 +1513,7 @@ WORDS.woman = {
     ve: ["musadzi", "musadzi"],  // Wiktionary.
     vec: ["dona", "ˈdona"],  // Wiktionary.
     vep: ["naine", "ˈnaine"],  // NorthEuraLex + Wiktionary.
-    vi: ["đàn bà", "ɗaːn˨˩ ɓaː˨˩"],  // Wiktionary.
+    vi: ["đàn bà / phụ nữ", "ɗaːn˨˩ ɓaː˨˩ / fu˧˨ʔ nɨ˧ˀ˥"],  // Wiktionary.; Second word phụ nữ: en.wiktionary phụ nữ (Vietnamese), https://en.wiktionary.org/wiki/phụ_nữ; cross-check en.wiktionary đàn bà
     vi_c: ["đàn bà", "ɗaːŋ˦˨ ɓaː˦˨"],  // Wiktionary (Huế IPA).
     vi_han: ["女", "nɨ˧˧ˀ˥"],  // Wiktionary Vietnamese Han character.
     vi_s: ["đàn bà", "ɗaːŋ˨˩ ɓaː˨˩"],  // Wiktionary (Saigon IPA).

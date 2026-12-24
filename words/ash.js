@@ -1180,7 +1180,7 @@ WORDS.ash = {
     tdd: ["ᥖᥝ", "taw˧"],  // Wiktionary.
     te: ["బూడిద", "buːɖid̪a"],  // Wiktionary + NorthEuraLex.
     tg: ["хокистар", "xokistar"],  // Wiktionary; CALS.
-    th: ["เถ้า", "tʰaw˥˩"],  // Wiktionary.
+    th: ["เถ้า / ขี้เถ้า", "tʰaw˥˩ / kʰiː˥˩tʰaw˥˩"],  // Wiktionary.; Second word ขี้เถ้า: en.wiktionary ขี้เถ้า (Thai)
     ti: ["ሓሙኽሽቲ", "ħamuxʃti"],  // en.wiktionary ash translations; kitchensemitic.
     tk: ["kül", "kyl"],  // Wiktionary + Savelyev Turkmen kül [kyl].
     tkl: ["lefulefu", "lefulefu"],  // ABVD (lexibank abvd); ABVD Oceanic (lexibank abvdoceanic).

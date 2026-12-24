@@ -794,7 +794,7 @@ WORDS.all = {
     is: ["allur", "ˈatlʏr"],  // Wiktionary Icelandic Swadesh list all = allur /ˈatlʏr/; Wiktionary 'allur' determiner all
     it: ["tutto", "ˈtutto"],  // en.Wiktionary tutto det "all" /ˈtut.to/; IDS, DiACL, Saenko Romance
     izh: ["kaik", "kɑik"],  // Wiktionary translation table all: kaik (Ingrian)
-    ja: ["全て", "sɯbete"],  // English Wiktionary 全て (all, everything); Johansson sound-symbolic subete 'ALL'; WOLD subete 'all' (alongside zenbu, minna)
+    ja: ["全て / 全部", "sɯbete / zembɯ"],  // English Wiktionary 全て (all, everything); Johansson sound-symbolic subete 'ALL'; WOLD subete 'all' (alongside zenbu, minna); Second word 全部: en.wiktionary.org/wiki/all (determiner translations); en.wiktionary.org/wiki/全部
     ja_edo: ["みんな", "minna"],  // 精選版日本国語大辞典 (kotobank) みんな【皆】 ①居合わすすべての人 (みなの変化), cit. 浄瑠璃・丹波与作待夜の小室節 (1707頃) 「みんな覚悟しや」
     jam: ["aal", "aːl"],  // Wiktionary Jamaican Creole 'aal' /aːl/ all; Jamaican Creole Swadesh list
     jv: ["kabèh", "kabɛh"],  // ABVD Javanese kabeh, Yogyakarta & Malang kabèh (all)

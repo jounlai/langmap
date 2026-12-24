@@ -725,6 +725,9 @@ WORDS.come = {
     auj: "plain",
     vi_mid: "plain",
   },
+  family2: {
+    ar: "ata",
+  },
   routes: {
     gwem: {"color":"#2563eb","emoji":"🚶","en":"Proto-Indo-European *gʷem- (come, venir, kommen)","ja":"印欧祖語 *gʷem- (come, venir, kommen)","ko":"인도유럽 조어 *gʷem- (come, venir, kommen)","zh":"原始印欧语 *gʷem- (come, venir, kommen)","yue":"原始印歐語 *gʷem- (come, venir, kommen)","vi":"tiếng Ấn-Âu nguyên thủy *gʷem- (come, venir, kommen)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *gʷem- (come, venir, kommen)","id":"Proto-Indo-Eropa *gʷem- (come, venir, kommen)","hi":"आदि-भारोपीय *gʷem- (come, venir, kommen)","de":"urindogermanisch *gʷem- (come, venir, kommen)","fr":"le proto-indo-européen *gʷem- (come, venir, kommen)","it":"il protoindoeuropeo *gʷem- (come, venir, kommen)","es":"el protoindoeuropeo *gʷem- (come, venir, kommen)","pt":"o proto-indo-europeu *gʷem- (come, venir, kommen)","ru":"праиндоевропейское *gʷem- (come, venir, kommen)","uk":"праіндоєвропейське *gʷem- (come, venir, kommen)","ar":"الهندو-أوروبية الأم *gʷem- (come، venir، kommen)","he":"הפרוטו-הודו-אירופית *gʷem- (come, venir, kommen)","sw":"Kihindi-Kiulaya asilia *gʷem- (come, venir, kommen)"},
     heyti: {"color":"#d97706","emoji":"🛤️","en":"Proto-Indo-European *h₁éyti (prísť, doći, ateiti)","ja":"印欧祖語 *h₁éyti (prísť, doći, ateiti)","ko":"인도유럽 조어 *h₁éyti (prísť, doći, ateiti)","zh":"原始印欧语 *h₁éyti (prísť, doći, ateiti)","yue":"原始印歐語 *h₁éyti (prísť, doći, ateiti)","vi":"tiếng Ấn-Âu nguyên thủy *h₁éyti (prísť, doći, ateiti)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁éyti (prísť, doći, ateiti)","id":"Proto-Indo-Eropa *h₁éyti (prísť, doći, ateiti)","hi":"आदि-भारोपीय *h₁éyti (prísť, doći, ateiti)","de":"urindogermanisch *h₁éyti (prísť, doći, ateiti)","fr":"le proto-indo-européen *h₁éyti (prísť, doći, ateiti)","it":"il protoindoeuropeo *h₁éyti (prísť, doći, ateiti)","es":"el protoindoeuropeo *h₁éyti (prísť, doći, ateiti)","pt":"o proto-indo-europeu *h₁éyti (prísť, doći, ateiti)","ru":"праиндоевропейское *h₁éyti (prísť, doći, ateiti)","uk":"праіндоєвропейське *h₁éyti (prísť, doći, ateiti)","ar":"الهندو-أوروبية الأم *h₁éyti (prísť، doći، ateiti)","he":"הפרוטו-הודו-אירופית *h₁éyti (prísť, doći, ateiti)","sw":"Kihindi-Kiulaya asilia *h₁éyti (prísť, doći, ateiti)"},
@@ -767,7 +770,7 @@ WORDS.come = {
     an: ["venir", "beˈniɾ"],  // Wiktionary (+lexibank).
     ang: ["cuman", "ˈkumɑn"],  // Wiktionary.
     ani: ["вугъгъиду", "wuʁːidu"],  // lexibank ids.
-    ar: ["جاء", "dʒaːʔa"],  // Wiktionary.
+    ar: ["جاء / أتى", "dʒaːʔa / ʔataː"],  // Wiktionary.; Second word أتى: en.wiktionary أتى (Arabic, root ء ت ي; refs Wehr-4 pp. 3–4, Lane pp. 15–16) and en.wiktionary 'come' translation table
     ar_eg: ["ييجي", "jiːɡi"],  // Wiktionary.
     ar_lb: ["يجي", "jiʒi"],  // Wiktionary.
     ar_ma: ["يجي", "jʒi"],  // Wiktionary.

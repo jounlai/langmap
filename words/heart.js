@@ -1420,7 +1420,7 @@ WORDS.heart = {
     vi: ["trái tim", "tɕaːj˧˥ tim˧"],
     vi_c: ["trái tim", "ʈaːj˨˦ tim˥"],
     vi_s: ["trái tim", "ʈaːj˧˥ tim˧"],
-    th: ["ใจ", "tɕaj˧"],
+    th: ["ใจ / หัวใจ", "tɕaj˧ / hua˩˩˦tɕaj˧"],  // Second word หัวใจ: en.wiktionary หัวใจ (Thai), citing TDP
     id: ["hati", "ˈhati"],
     ms: ["hati", "ˈhati"],
     hi: ["दिल", "dɪl"],

@@ -753,6 +753,9 @@ WORDS.what = {
     ohu: "mi",
     okz: "plain",
   },
+  family2: {
+    it: "plain",
+  },
   routes: {
     kwid: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷid (what, qué, что)","ja":"印欧祖語 *kʷid (what, qué, что)","ko":"인도유럽 조어 *kʷid (what, qué, что)","zh":"原始印欧语 *kʷid (what, qué, что)","yue":"原始印歐語 *kʷid (what, qué, что)","vi":"tiếng Ấn-Âu nguyên thủy *kʷid (what, qué, что)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷid (what, qué, что)","id":"Proto-Indo-Eropa *kʷid (what, qué, что)","hi":"आदि-हिंद-यूरोपीय *kʷid (what, qué, что)","de":"urindogermanisch *kʷid (what, qué, что)","fr":"le proto-indo-européen *kʷid (what, qué, что)","it":"il protoindoeuropeo *kʷid (what, qué, что)","es":"el protoindoeuropeo *kʷid (what, qué, что)","pt":"o proto-indo-europeu *kʷid (what, qué, что)","ru":"праиндоевропейское *kʷid (what, qué, что)","uk":"праіндоєвропейське *kʷid (what, qué, что)","ar":"الهندية الأوروبية الأم *kʷid (what، qué، что)","he":"הפרוטו-הודו-אירופית *kʷid (what, qué, что)","sw":"Kihindi-Kiulaya asilia *kʷid (what, qué, что)"},
     ne: {"color":"#dc2626","emoji":"🐎","en":"Proto-Turkic *nē- (ne, не, nima)","ja":"テュルク祖語 *nē- (ne, не, nima)","ko":"튀르크 조어 *nē- (ne, не, nima)","zh":"原始突厥语 *nē- (ne, не, nima)","yue":"原始突厥語 *nē- (ne, не, nima)","vi":"tiếng Turk nguyên thủy *nē- (ne, не, nima)","th":"ภาษาเตอร์กิกดั้งเดิม *nē- (ne, не, nima)","id":"Proto-Turkik *nē- (ne, не, nima)","hi":"आदि-तुर्की *nē- (ne, не, nima)","de":"urtürkisch *nē- (ne, не, nima)","fr":"le proto-turc *nē- (ne, не, nima)","it":"il prototurco *nē- (ne, не, nima)","es":"el prototúrquico *nē- (ne, не, nima)","pt":"o prototúrquico *nē- (ne, не, nima)","ru":"пратюркское *nē- (ne, не, nima)","uk":"пратюркське *nē- (ne, не, nima)","ar":"التركية الأم *nē- (ne، не، nima)","he":"הפרוטו-טורקית *nē- (ne, не, nima)","sw":"Kituruki asilia *nē- (ne, не, nima)"},
@@ -1006,7 +1009,7 @@ WORDS.what = {
     inh: ["фу", "fu"],  // en.Wiktionary en "what" table фу; IDS фу
     iru: ["yenna", "jenːa"],  // LSI Irula yenna "What?"
     is: ["hvað", "kʰvað"],  // Wiktionary Icelandic Swadesh list what = hvað /kʰvað/; NorthEuraLex hvað [kʰvaθ]
-    it: ["che", "ke"],  // en.Wiktionary che pron "what" /ˈke/; IDS che?, NorthEuraLex, DiACL, Saenko Romance
+    it: ["che / cosa", "ke / ˈkɔza"],  // en.Wiktionary che pron "what" /ˈke/; IDS che?, NorthEuraLex, DiACL, Saenko Romance; Second word cosa: Treccani vocabolario 'cosa' §6 (pronome interrogativo); en.Wiktionary 'cosa' (IPA /ˈkɔ.za/; pronoun is a clipping of che cosa, cosa < Latin causa)
     itb: ["akoh", "akoh"],  // ABVD Itbayat akoh / Itbayaten ʔakuh (what?)
     ivv: ["ango", "aŋo"],  // ABVD Ivasay, Isamorong, Babuyan ango (what?); Basco ʔangoʔ
     izh: ["mikä", "ˈmikæ"],  // Wiktionary translation table what: mikä (Ingrian)

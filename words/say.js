@@ -704,6 +704,7 @@ WORDS.say = {
     juc: "gon",
   },
   family2: {
+    tr: "plain",
     rup: "dicere",
     cu: "reti",
   },
@@ -1140,7 +1141,7 @@ WORDS.say = {
     to: ["pehē", "peheː"],  // ABVD.
     tok: ["toki", "ˈtoki"],  // Wiktionary (Appendix:Toki Pona).
     tpn: ["ʼe", "ʔɛ"],  // Wiktionary + lexibank.
-    tr: ["demek", "deˈmec"],  // NorthEuraLex + Wiktionary.
+    tr: ["demek / söylemek", "deˈmec / søjleˈmec"],  // NorthEuraLex + Wiktionary.; Second word söylemek: en.wiktionary.org 'söylemek' (Turkish verb, sense 1) with IPA /søj.leˈmec/; frequency from hermitdave FrequencyWords 2018 tr_50k (OpenSubtitles)
     tsu: ["mainca", "maintsa"],  // ABVD.
     tt: ["әйтү", "æjˈty"],  // NorthEuraLex + Wiktionary.
     ttj: ["kugamba", "kuɡamba"],  // lexibank tls Rutooro; en.wiktionary gamba.

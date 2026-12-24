@@ -997,7 +997,7 @@ WORDS.swim = {
     ku: ["avjenîn", "ɑːvʒɛˈniːn"],  // NorthEuraLex Northern Kurdish 'swim' avjenîn [avʒɛnin]; en.Wiktionary also has ajnê kirin 'to swim'; IPA per row
     tg: ["шино кардан", "ʃino kardan"],  // en.Wiktionary Tajik шино кардан 'to swim' /ʃino kardan/ (шино < Classical Persian شنا, the sneh route word); en.Wiktionary swim translations (Tajik шино кардан)
     pa: ["ਤਰਨਾ", "təɾnaː"],  // Wiktionary ਤਰਨਾ 'to swim, float' (CDIAL tárati 5702); Maya Singh ਤਰਨਾ 'To swim, to float'. IPA from spelling in row style
-    bn: ["সাঁতার কাটা", "ʃãtaɾ kaʈa"],  // NorthEuraLex SWIM সাঁতার কাটা [ʃãt̪ar_kaʈa]; Samsad (Biswas) 'সাঁতার কাটা … v. to swim'; Wiktionary সাঁতার from Sanskrit saṃtarati, a compound of tarati 'to swim, cross over'
+    bn: ["সাঁতার কাটা / সাঁতরানো", "ʃãtaɾ kaʈa / ʃãtɾano"],  // NorthEuraLex SWIM সাঁতার কাটা [ʃãt̪ar_kaʈa]; Samsad (Biswas) 'সাঁতার কাটা … v. to swim'; Wiktionary সাঁতার from Sanskrit saṃtarati, a compound of tarati 'to swim, cross over'; Second word সাঁতরানো: en.wiktionary সাঁতরানো (Bengali)
     or: ["ପହଁରିବା", "pɔɦɔ̃ɾibaː"],  // Wiktionary ପହଁରିବା '…to swim; to float' /pɔhɔ̃ɾiba/, inherited from Sanskrit pratarati (pra- + tarati); Praharaj ପହଁରିବା '2. To swim'
     si: ["පීනනවා", "piːnənəʋaː"],  // Carter (DSAL) පීනනවා 'v. to swim'. IPA from spelling in row style
     vi_han: ["游", "zu˧˧"],  // hvdic.thivien.net, entry 游 "Âm Hán Việt: du … 1. (Động) Bơi. ◎Như: “du vịnh” 游泳 bơi lội" https://hvdic.thivien.net/whv/游; IPA: Reading du; Hanoi d=z (row: 葉 ziəp˨˩), ngang ˧˧

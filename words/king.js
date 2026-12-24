@@ -1164,7 +1164,7 @@ WORDS.king = {
     kgg: ["moŋ", "moŋ"],
     fkv: ["kuningas", "ˈkuniŋːɑs"],
     pt_br: ["rei", "ʁej"],
-    zh: ["王", "wɑŋ˧˥"],  // 王, 'king'.
+    zh: ["王 / 国王", "wɑŋ˧˥ / kwo˧˥ wɑŋ˧˥"],  // 王, 'king'.; Second word 国王: en.wiktionary 國王 (Chinese), https://en.wiktionary.org/wiki/國王
     zh_tw: ["王", "wɑŋ˧˥"],  // 王, 'king'.
     zh_cd: ["王", "uaŋ˨˩"],
     zh_xa: ["王", "uaŋ˨˦"],

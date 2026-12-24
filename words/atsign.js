@@ -370,6 +370,9 @@ WORDS.atsign = {
     sah: "dog",
     rm: "plain",
   },
+  family2: {
+    de: "at",
+  },
   routes: {
     at: {"color":"#2563eb","emoji":"📧","en":"English at (at, アットマーク, 艾特)","ja":"英語 at (at, アットマーク, 艾特)","ko":"영어 at (at, アットマーク, 艾特)","zh":"英语 at (at, アットマーク, 艾特)","yue":"英語 at (at, アットマーク, 艾特)","vi":"tiếng Anh at (at, アットマーク, 艾特)","th":"ภาษาอังกฤษ at (at, アットマーク, 艾特)","id":"bahasa Inggris at (at, アットマーク, 艾特)","hi":"अंग्रेज़ी at (at, アットマーク, 艾特)","de":"englisch at (at, アットマーク, 艾特)","fr":"l'anglais at (at, アットマーク, 艾特)","it":"l'inglese at (at, アットマーク, 艾特)","es":"el inglés at (at, アットマーク, 艾特)","pt":"o inglês at (at, アットマーク, 艾特)","ru":"английское at (at, アットマーク, 艾特)","uk":"англійське at (at, アットマーク, 艾特)","ar":"الإنجليزية at (at، アットマーク، 艾特)","he":"האנגלית at (at, アットマーク, 艾特)","sw":"Kiingereza at (at, アットマーク, 艾特)"},
     arroba: {"color":"#d97706","emoji":"⚖️","en":"Arabic الربع (arroba, arrova, arobase)","ja":"アラビア語 الربع (arroba, arrova, arobase)","ko":"아랍어 الربع (arroba, arrova, arobase)","zh":"阿拉伯语 الربع (arroba, arrova, arobase)","yue":"阿拉伯語 الربع (arroba, arrova, arobase)","vi":"tiếng Ả Rập الربع (arroba, arrova, arobase)","th":"ภาษาอาหรับ الربع (arroba, arrova, arobase)","id":"bahasa Arab الربع (arroba, arrova, arobase)","hi":"अरबी الربع (arroba, arrova, arobase)","de":"arabisch الربع (arroba, arrova, arobase)","fr":"l'arabe الربع (arroba, arrova, arobase)","it":"l'arabo الربع (arroba, arrova, arobase)","es":"el árabe الربع (arroba, arrova, arobase)","pt":"o árabe الربع (arroba, arrova, arobase)","ru":"арабское الربع (arroba, arrova, arobase)","uk":"арабське الربع (arroba, arrova, arobase)","ar":"العربية الربع (arroba، arrova، arobase)","he":"הערבית الربع (arroba, arrova, arobase)","sw":"Kiarabu الربع (arroba, arrova, arobase)"},
@@ -416,7 +419,7 @@ WORDS.atsign = {
     en_ph: ["at", "at"],
     // === Western Europe ===
     nl: ["apenstaartje", "ˈaːpənstaːrtjə"],
-    de: ["Klammeraffe", "ˈklamɐˌʔafə"],
+    de: ["Klammeraffe / At-Zeichen", "ˈklamɐˌʔafə / ˈɛtˌtsaɪ̯çn̩"],  // Second word At-Zeichen: Duden online 'At-Zeichen' and 'Klammeraffe' (https://www.duden.de/rechtschreibung/At_Zeichen, https://www.duden.de/rechtschreibung/Klammeraffe); en.wiktionary At-Zeichen (compound of at + Zeichen); IPA: Duden gives the first part as [ˈɛt…], and de.wiktionary 'Zeichen' gives ˈt͡saɪ̯çn̩
     fr: ["arobase", "aʁɔbaz"],
     fr_qc: ["a commercial", "a kɔmɛʁsjal"],
     fr_be: ["arobase", "aʁɔbaz"],

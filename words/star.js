@@ -1237,6 +1237,9 @@ WORDS.star = {
     sxn: "bituqen",
     jra: "bituqen",
   },
+  family2: {
+    ur: "tara",
+  },
   routes: {
     hster: {"color":"#2563eb","emoji":"⭐","en":"Proto-Indo-European *h₂stḗr (star, Stern, ἀστήρ)","ja":"印欧祖語 *h₂stḗr (star, Stern, ἀστήρ)","ko":"인도유럽 조어 *h₂stḗr (star, Stern, ἀστήρ)","zh":"原始印欧语 *h₂stḗr (star, Stern, ἀστήρ)","yue":"原始印歐語 *h₂stḗr (star, Stern, ἀστήρ)","vi":"tiếng Ấn-Âu nguyên thủy *h₂stḗr (star, Stern, ἀστήρ)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂stḗr (star, Stern, ἀστήρ)","id":"Proto-Indo-Eropa *h₂stḗr (star, Stern, ἀστήρ)","hi":"आदि-भारोपीय *h₂stḗr (star, Stern, ἀστήρ)","de":"urindogermanisch *h₂stḗr (star, Stern, ἀστήρ)","fr":"le proto-indo-européen *h₂stḗr (star, Stern, ἀστήρ)","it":"il protoindoeuropeo *h₂stḗr (star, Stern, ἀστήρ)","es":"el protoindoeuropeo *h₂stḗr (star, Stern, ἀστήρ)","pt":"o proto-indo-europeu *h₂stḗr (star, Stern, ἀστήρ)","ru":"праиндоевропейское *h₂stḗr (star, Stern, ἀστήρ)","uk":"праіндоєвропейське *h₂stḗr (star, Stern, ἀστήρ)","ar":"الهندو-أوروبية الأم *h₂stḗr (star، Stern، ἀστήρ)","he":"הפרוטו-הודו-אירופית *h₂stḗr (star, Stern, ἀστήρ)","sw":"Kihindi-Kiulaya asilia *h₂stḗr (star, Stern, ἀστήρ)"},
     stella: {"color":"#d97706","emoji":"🏛️","en":"Latin stēlla (étoile, estrella, stella)","ja":"ラテン語 stēlla (étoile, estrella, stella)","ko":"라틴어 stēlla (étoile, estrella, stella)","zh":"拉丁语 stēlla (étoile, estrella, stella)","yue":"拉丁語 stēlla (étoile, estrella, stella)","vi":"tiếng Latinh stēlla (étoile, estrella, stella)","th":"ภาษาละติน stēlla (étoile, estrella, stella)","id":"Latin stēlla (étoile, estrella, stella)","hi":"लैटिन stēlla (étoile, estrella, stella)","de":"lateinisch stēlla (étoile, estrella, stella)","fr":"le latin stēlla (étoile, estrella, stella)","it":"il latino stēlla (étoile, estrella, stella)","es":"el latín stēlla (étoile, estrella, stella)","pt":"o latim stēlla (étoile, estrella, stella)","ru":"латинское stēlla (étoile, estrella, stella)","uk":"латинське stēlla (étoile, estrella, stella)","ar":"اللاتينية stēlla (étoile، estrella، stella)","he":"הלטינית stēlla (étoile, estrella, stella)","sw":"Kilatini stēlla (étoile, estrella, stella)"},
@@ -1425,7 +1428,7 @@ WORDS.star = {
       sa: ["तारा", "taːɾaː"],
       bn: ["তারা", "taɾa"],
       rkt: ["তারা", "taɾa"],
-      ur: ["ستارہ", "sɪtaːɾaː"],
+      ur: ["ستارہ / تارا", "sɪtaːɾaː / taːɾaː"],  // Second word تارا: en.wiktionary تارا (Urdu); Platts p. 304
       ta: ["நட்சத்திரம்", "naʈsat̪ːiɾam"],
       iru: ["naṭčattiram", "naʈtʃatːiɾam"],
       en: ["star", "stɑː"],

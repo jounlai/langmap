@@ -618,7 +618,7 @@ WORDS.hot = {
     alt: ["изӱ", "iˈzy"],  // Wiktionary (en) translation table + Wiktionary entry (kaikki.org) + Savelyev Turkic (lexibank).
     ang: ["hāt", "hɑːt"],  // Wiktionary.
     ani: ["цӏатоб", "tsʼatob"],  // lexibank IDS.
-    ar: ["حار", "ħaːrr"],  // en.wiktionary hot translations; NorthEuraLex.
+    ar: ["حار / ساخن", "ħaːrr / saːxin"],  // en.wiktionary hot translations; NorthEuraLex.; Second word ساخن: en.wiktionary ساخن (Arabic; ref Wehr-4 سخن) and en.wiktionary 'hot' translation table
     ar_eg: ["سخن", "suxn"],  // en.wiktionary hot translations.
     ar_ma: ["سخون", "sxuːn"],  // en.wiktionary سخون (Moroccan Arabic).
     ar_sa: ["حار", "ħaːrr"],  // en.wiktionary hot translations.

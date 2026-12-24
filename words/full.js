@@ -636,7 +636,7 @@ WORDS.full = {
     ang: ["full", "full"],  // Wiktionary.
     ani: ["бицӏиб", "bitsʼib"],  // lexibank ids.
     aqc: ["а̄цӏуттут", "aːtsʼutːut"],  // lexibank ids/wold.
-    ar: ["ممتلئ", "mumtaliʔ"],  // Wiktionary.
+    ar: ["ممتلئ / مليء", "mumtaliʔ / maliːʔ"],  // Wiktionary.; Second word مليء: en.wiktionary مليء (Arabic) and en.wiktionary 'full' translation table
     ar_eg: ["مليان", "maljaːn"],  // Wiktionary.
     ar_lev: ["مليان", "maljaːn"],  // Wiktionary.
     ar_sa: ["مليان", "maljaːn"],  // Wiktionary.

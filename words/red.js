@@ -1248,6 +1248,9 @@ WORDS.red = {
     mqy: "plain",
     sxn: "plain",
   },
+  family2: {
+    fa: "cuxrah",
+  },
   routes: {
     rewdh: {"color":"#2563eb","emoji":"🔴","en":"Proto-Indo-European *h₁rewdʰ- (red, rot, rosso)","ja":"印欧祖語 *h₁rewdʰ- (red, rot, rosso)","ko":"인도유럽 조어 *h₁rewdʰ- (red, rot, rosso)","zh":"原始印欧语 *h₁rewdʰ- (red, rot, rosso)","yue":"原始印歐語 *h₁rewdʰ- (red, rot, rosso)","vi":"tiếng Ấn-Âu nguyên thủy *h₁rewdʰ- (red, rot, rosso)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁rewdʰ- (red, rot, rosso)","id":"Proto-Indo-Eropa *h₁rewdʰ- (red, rot, rosso)","hi":"आदि-भारोपीय *h₁rewdʰ- (red, rot, rosso)","de":"urindogermanisch *h₁rewdʰ- (red, rot, rosso)","fr":"le proto-indo-européen *h₁rewdʰ- (red, rot, rosso)","it":"il protoindoeuropeo *h₁rewdʰ- (red, rot, rosso)","es":"el protoindoeuropeo *h₁rewdʰ- (red, rot, rosso)","pt":"o proto-indo-europeu *h₁rewdʰ- (red, rot, rosso)","ru":"праиндоевропейское *h₁rewdʰ- (red, rot, rosso)","uk":"праіндоєвропейське *h₁rewdʰ- (red, rot, rosso)","ar":"الهندو-أوروبية الأم *h₁rewdʰ- (red، rot، rosso)","he":"הפרוטו-הודו-אירופית *h₁rewdʰ- (red, rot, rosso)","sw":"Kihindi-Kiulaya asilia *h₁rewdʰ- (red, rot, rosso)"},
     cirvenu: {"color":"#d97706","emoji":"🪱","en":"Proto-Slavic *čьrvenъ (червоний, czerwony, crven)","ja":"スラヴ祖語 *čьrvenъ (червоний, czerwony, crven)","ko":"슬라브 조어 *čьrvenъ (червоний, czerwony, crven)","zh":"原始斯拉夫语 *čьrvenъ (червоний, czerwony, crven)","yue":"原始斯拉夫語 *čьrvenъ (червоний, czerwony, crven)","vi":"tiếng Slav nguyên thủy *čьrvenъ (червоний, czerwony, crven)","th":"ภาษาสลาฟดั้งเดิม *čьrvenъ (червоний, czerwony, crven)","id":"Proto-Slavia *čьrvenъ (червоний, czerwony, crven)","hi":"आदि-स्लाव *čьrvenъ (червоний, czerwony, crven)","de":"urslawisch *čьrvenъ (червоний, czerwony, crven)","fr":"le proto-slave *čьrvenъ (червоний, czerwony, crven)","it":"il protoslavo *čьrvenъ (червоний, czerwony, crven)","es":"el protoeslavo *čьrvenъ (червоний, czerwony, crven)","pt":"o proto-eslavo *čьrvenъ (червоний, czerwony, crven)","ru":"праславянское *čьrvenъ (червоний, czerwony, crven)","uk":"праслов'янське *čьrvenъ (червоний, czerwony, crven)","ar":"السلافية الأم *čьrvenъ (червоний، czerwony، crven)","he":"הפרוטו-סלאבית *čьrvenъ (червоний, czerwony, crven)","sw":"Kislavoni asilia *čьrvenъ (червоний, czerwony, crven)"},
@@ -1457,7 +1460,7 @@ WORDS.red = {
     ar: ["أحمر", "ˈʔaħmar"],
     he: ["אדום", "aˈdom"],
     tr: ["kırmızı", "kɯɾmɯˈzɯ"],
-    fa: ["قرمز", "ɢeɾˈmez"],
+    fa: ["قرمز / سرخ", "ɢeɾˈmez / soɾx"],  // Second word سرخ: Miller & Aghajanian-Stewart, A Frequency Dictionary of Persian (Routledge 2009), via Wiktionary:Frequency lists/Persian/Miller_Aghajanian-Stewart_2009; en.wiktionary سرخ; en.wiktionary 'red' translation table
     jpr: ["סורך", "sorx"],
     prs: ["سرخ", "suɾx"],
     trm: ["ḍẓatå", "ɖʐatɔ"],

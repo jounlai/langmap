@@ -760,6 +760,7 @@ WORDS.belly = {
     p_dra: "plain",
   },
   family2: {
+    ja: "plain",
     fkv: "mago",
     es: "plain",
   },
@@ -973,7 +974,7 @@ WORDS.belly = {
     is: ["kviður", "ˈkʰvɪːðʏr"],  // Wiktionary Icelandic 'kviður' [ˈkʰvɪːðʏr] 'belly'; IE-CoR/NorthEuraLex 'kviður'
     itb: ["volek", "volɨk"],  // ABVD Itbayat volek (belly); ABVD Itbayaten vulɨk = same word; e=ɨ per row (matnek)
     ivv: ["vodek", "vodɨk"],  // ABVD Ivasay (Ivatan dialect) vodek + ABVD Ivatan Basco vodɨk (IPA)
-    ja: ["腹", "haɾa"],  // NorthEuraLex 腹 [haɾa]; WOLD hara "the belly"; Johansson haɾa BELLY; Robbeets et al. 2021 (lexibank robbeetsaltaic) Japanese hara
+    ja: ["腹 / お腹", "haɾa / onaka"],  // NorthEuraLex 腹 [haɾa]; WOLD hara "the belly"; Johansson haɾa BELLY; Robbeets et al. 2021 (lexibank robbeetsaltaic) Japanese hara; Second word お腹: en.wiktionary.org/wiki/belly (translations, abdomen); en.wiktionary.org/wiki/お腹
     ja_hak: ["腹", "haɾa"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Fukuoka hara "belly (n.)"
     ja_kanbun: ["腹", "haɾa"],  // word: dial-syn Classical 腹; Wiktionary 腹 Japanese kun はら
     ja_kg: ["腹", "haɾa"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic) Kagoshima hara "belly (n.)"

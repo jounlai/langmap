@@ -1477,7 +1477,7 @@ WORDS.airplane = {
     dz: ["གནམ་གྲུ", "namʈu"],  // Wiktionary Dzongkha གནམ་གྲུ airplane; sky + boat as in Tibetan
     egl: ["areoplàn", "areoˈplaŋ"],  // Wiktionary Emilian areoplàn, cognate of Italian aeroplano
     el: ["αεροπλάνο", "aeɾoˈplano"],  // Wiktionary: from aeroplane, French aéro- air + plan flat surface
-    en: ["aeroplane", "ˈɛəɹəpleɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane
+    en: ["aeroplane / plane", "ˈɛəɹəpleɪn / pleɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane; Second word plane: Oxford Advanced Learner's Dictionary, entry 'plane' (noun 1), https://www.oxfordlearnersdictionaries.com/definition/english/plane_1; IPA /pleɪn/ from OALD and en.wiktionary 'plane'
     en_aave: ["airplane", "ˈɛəˌpleɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air
     en_app: ["airplane", "ˈɛɹˌpleɪn"],  // Wiktionary airplane (US, Canada, Philippines): aeroplane reshaped with air
     en_au: ["aeroplane", "ˈɛəɹəplæɪn"],  // Wiktionary aeroplane, the form outside North America; from French aéroplane

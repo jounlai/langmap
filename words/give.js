@@ -692,6 +692,9 @@ WORDS.give = {
     deg: "plain",
     rap: "plain",
   },
+  family2: {
+    ja: "plain",
+  },
   routes: {
     deh: {"color":"#2563eb","emoji":"🎁","en":"Proto-Indo-European *deh₃- (dare, дать, देना)","ja":"印欧祖語 *deh₃- (dare, дать, देना)","ko":"인도유럽 조어 *deh₃- (dare, дать, देना)","zh":"原始印欧语 *deh₃- (dare, дать, देना)","yue":"原始印歐語 *deh₃- (dare, дать, देना)","vi":"tiếng Ấn-Âu nguyên thủy *deh₃- (dare, дать, देना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *deh₃- (dare, дать, देना)","id":"Proto-Indo-Eropa *deh₃- (dare, дать, देना)","hi":"आदि-हिंद-यूरोपीय *deh₃- (dare, дать, देना)","de":"urindogermanisch *deh₃- (dare, дать, देना)","fr":"le proto-indo-européen *deh₃- (dare, дать, देना)","it":"il protoindoeuropeo *deh₃- (dare, дать, देना)","es":"el protoindoeuropeo *deh₃- (dare, дать, देना)","pt":"o proto-indo-europeu *deh₃- (dare, дать, देना)","ru":"праиндоевропейское *deh₃- (dare, дать, देना)","uk":"праіндоєвропейське *deh₃- (dare, дать, देना)","ar":"الهندية الأوروبية الأم *deh₃- (dare، дать، देना)","he":"הפרוטו-הודו-אירופית *deh₃- (dare, дать, देना)","sw":"Kihindi-Kiulaya asilia *deh₃- (dare, дать, देना)"},
     geb: {"color":"#d97706","emoji":"🎀","en":"Proto-Germanic *gebaną (give, geben, gefa)","ja":"ゲルマン祖語 *gebaną (give, geben, gefa)","ko":"게르만 조어 *gebaną (give, geben, gefa)","zh":"原始日耳曼语 *gebaną (give, geben, gefa)","yue":"原始日耳曼語 *gebaną (give, geben, gefa)","vi":"tiếng German nguyên thủy *gebaną (give, geben, gefa)","th":"ภาษาเจอร์แมนิกดั้งเดิม *gebaną (give, geben, gefa)","id":"Proto-Jermanik *gebaną (give, geben, gefa)","hi":"आदि-जर्मनिक *gebaną (give, geben, gefa)","de":"urgermanisch *gebaną (give, geben, gefa)","fr":"le proto-germanique *gebaną (give, geben, gefa)","it":"il protogermanico *gebaną (give, geben, gefa)","es":"el protogermánico *gebaną (give, geben, gefa)","pt":"o protogermânico *gebaną (give, geben, gefa)","ru":"прагерманское *gebaną (give, geben, gefa)","uk":"прагерманське *gebaną (give, geben, gefa)","ar":"الجرمانية الأم *gebaną (give، geben، gefa)","he":"הפרוטו-גרמאנית *gebaną (give, geben, gefa)","sw":"Kijerumani asilia *gebaną (give, geben, gefa)"},
@@ -904,7 +907,7 @@ WORDS.give = {
     iso: ["kẹ", "kɛ"],  // en.wiktionary kẹ; give translations.
     it: ["dare", "ˈdaːre"],  // Wiktionary (kaikki) + IDS + NorthEuraLex.
     izh: ["antaa", "ˈɑntɑː"],  // Wiktionary.
-    ja: ["与える", "ataeɾɯ"],  // Wiktionary (en) translation table + WOLD (lexibank).
+    ja: ["与える / あげる", "ataeɾɯ / aɡeɾɯ"],  // Wiktionary (en) translation table + WOLD (lexibank).; Second word あげる: en.wiktionary.org/wiki/give (translations, transfer possession); en.wiktionary.org/wiki/あげる
     ja_chu: ["与ふ", "ataɸu"],  // 精選版 日本国語大辞典 (kotobank.jp).
     ja_edo: ["与える", "ataeɾɯ"],  // 精選版 日本国語大辞典 (kotobank.jp).
     ja_hak: ["やる", "jaɾɯ"],  // Robbeets et al. triangulation (Fukuoka).

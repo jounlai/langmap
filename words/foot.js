@@ -1664,7 +1664,7 @@ WORDS.foot = {
     he: ["רגל", "ˈʁeɡel"],  // Hebrew רגל is the whole lower limb; כף רגל ('palm of the leg') is the foot-specific expression — the compound pattern used as a specifier.
     he_mis: ["רגל", "ˈreɡel"],  // Jastrow and CAL; the same רגל, read with Mishnaic vocalisation.
     her: ["ombaze", "ombaze"],  // Otjiherero splits them: ombaze is the foot and okurama, a class-15 noun, is the leg (Kolbe 1883).
-    hi: ["पैर", "pɛːɾ"],  // पैर/पाँव vs टाँग. The hand row is likewise हाथ vs बाँह.
+    hi: ["पैर / पाँव", "pɛːɾ / pãːʋ"],  // पैर/पाँव vs टाँग. The hand row is likewise हाथ vs बाँह.; Second word पाँव: en.wiktionary पाँव (Hindi); McGregor p. 618
     hif: ["gorr", "ɡoɽ"],  // Fiji Hindi keeps the Awadhi-Bhojpuri गोड़, one word for the limb; ṛ is written rr, as this row's ghorra and perr have it.
     hil: ["tiil", "tiˈʔil"],  // As Cebuano: tiil is the foot and batiis the leg, which the ACD glosses 'leg, shin'.
     hit: ["𒉺𒋫", "pata"],  // CHD P: 231 s.v. pata-; Kloekhorst EDHIL 653 heads the entry "foot, leg" and CHD files leg as sense 2 of the same lemma. The route was distinct on an empty cell and never displayed; two threads reading those two books independently both make it one lexeme, and the separate ektu-/egdu- is attested only of animals.
@@ -2289,7 +2289,7 @@ WORDS.foot = {
     umb: ["omai", "omai"],  // Umbundu splits them: omai is the foot and okulu the leg, both in Pereira do Nascimento's 1894 vocabulary and in Sanders & Fay 1885.
     umu: ["nzíit", "nziːt"],  // The Munsee body-part set has nzíit 'my foot' against níhkaat 'my leg', the two etyma Hewson keeps apart as nesiči and nexkaᐧči.
     unr: ["kata", "kata"],  // Bhaduri glosses Kata 'leg; foot' and the sole as kata talka; jang is the bone, not the limb, which is where Santali's jaṇga misleads.
-    ur: ["پاؤں", "paːõː"],  // Same split as Hindi.
+    ur: ["پاؤں / پیر", "paːõː / pɛːɾ"],  // Same split as Hindi.; Second word پیر: en.wiktionary پیر (Urdu, Etymology 1); Platts p. 298 (DSAL)
     urh: ["owọ", "owɔ"],  // owọ covers the limb, as obọ does on the arm; the 1854 foot word úkōwọ́ is a compound on it.
     usp: ["aqan", "aqan"],  // Uspanteko keeps the K'iche' aqan but not the K'iche' route — PMED has (r)aaʼ 'muslo, pierna' and the NT breaks raʼ at John 19:32.
     uz: ["oyoq", "ɒˈjɒq"],  // One word for the limb. IPA is the plain reading of the orthography, following how this row's own hand cell writes qoʻl as qol. // was ["oyoq", "ojoq"] (vi dialect rules 2026-10-06)

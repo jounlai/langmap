@@ -880,6 +880,8 @@ WORDS.mirror = {
     ach: "plain",
   },
   family2: {
+    ur: "glass",
+    hi: "glass",
     my: "glass",
   },
   routes: {
@@ -973,7 +975,7 @@ WORDS.mirror = {
     ha: ["madubi", "mádúːbíː"],
     haw: ["aniani kilo", "anianikilo"],  // Calque of English looking-glass: aniani "glass" + kilo "to look".
     he: ["מראה", "maʁˈʔe"],  // The instrumental noun of רָאָה "to see".
-    hi: ["आईना", "aːiːnaː"],  // Borrowed from Classical Persian ā'īna.
+    hi: ["आईना / शीशा", "aːiːnaː / ʃiːʃaː"],  // Borrowed from Classical Persian ā'īna.; Second word शीशा: en.wiktionary शीशा (Hindi); McGregor p. 952
     hil: ["espeho", "ʔesˈpeho"],  // From Latin speculum, from the root *speḱ- "to look", directly or through German or Low German spiegel.
     hr: ["zrcalo / ogledalo", "zř̩tsalo / oɡlědalo"],  // Route by resemblance to the neighbouring forms (Czech zrcadlo, from *zьrěti "to look at"); no etymology of its own.; second word ogledalo: Wiktionary (Serbo-Croatian) https://en.wiktionary.org/wiki/ogledalo#Serbo-Croatian (2026-12-17)
     hsb: ["špihel", "ˈʃpiɦɛl"],  // Route by resemblance to the neighbouring forms (German Spiegel); no etymology of its own.
@@ -1096,7 +1098,7 @@ WORDS.mirror = {
     udm: ["синучкон", "ɕinutɕkon"],
     ug: ["ئەينەك", "ɛjnɛk"],  // Wiktionary ئەينەك "glass; mirror", from Persian عینک; كۆزگۈ (cognate with Turkish gözgü) is labelled archaic (review 879).
     uk: ["дзеркало", "ˈdzɛrkɐɫɔ"],  // From Proto-Slavic *zьrkadlo, from *zьrěti "to look at".
-    ur: ["آئینہ", "aːiːnaː"],  // From Persian āyina.
+    ur: ["آئینہ / شیشہ", "aːiːnaː / ʃiːʃaː"],  // From Persian āyina.; Second word شیشہ: en.wiktionary شیشہ (Urdu)
     urh: ["ughegbe", "uɡheɡbe"],
     uz: ["oyna", "ɒjna"],  // From Persian āyina.
     vep: ["zerkol", "zerkol"],  // Route by resemblance to the neighbouring forms (Russian зеркало); no etymology of its own.

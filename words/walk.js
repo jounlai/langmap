@@ -641,6 +641,9 @@ WORDS.walk = {
     tsu: "plain",
     deg: "plain",
   },
+  family2: {
+    es: "andare",
+  },
   routes: {
     walkan: {"color":"#2563eb","emoji":"🚶","en":"Proto-Germanic *walkaną (walk, waka)","ja":"ゲルマン祖語 *walkaną (walk, waka)","ko":"게르만 조어 *walkaną (walk, waka)","zh":"原始日耳曼语 *walkaną (walk, waka)","yue":"原始日耳曼語 *walkaną (walk, waka)","vi":"tiếng German nguyên thủy *walkaną (walk, waka)","th":"ภาษาเจอร์แมนิกดั้งเดิม *walkaną (walk, waka)","id":"Proto-Jermanik *walkaną (walk, waka)","hi":"आदि-जर्मनिक *walkaną (walk, waka)","de":"urgermanisch *walkaną (walk, waka)","fr":"le proto-germanique *walkaną (walk, waka)","it":"il protogermanico *walkaną (walk, waka)","es":"el protogermánico *walkaną (walk, waka)","pt":"o protogermânico *walkaną (walk, waka)","ru":"прагерманское *walkaną (walk, waka)","uk":"прагерманське *walkaną (walk, waka)","ar":"الجرمانية الأم *walkaną (walk، waka)","he":"הפרוטו-גרמאנית *walkaną (walk, waka)","sw":"Kijerumani asilia *walkaną (walk, waka)"},
     markon: {"color":"#d97706","emoji":"⚜️","en":"Frankish *markōn (marcher, mache, marchi)","ja":"フランク語 *markōn (marcher, mache, marchi)","ko":"프랑크어 *markōn (marcher, mache, marchi)","zh":"法兰克语 *markōn (marcher, mache, marchi)","yue":"法蘭克語 *markōn (marcher, mache, marchi)","vi":"tiếng Frank *markōn (marcher, mache, marchi)","th":"ภาษาแฟรงก์ *markōn (marcher, mache, marchi)","id":"bahasa Franka *markōn (marcher, mache, marchi)","hi":"फ़्रैंकिश *markōn (marcher, mache, marchi)","de":"fränkisch *markōn (marcher, mache, marchi)","fr":"le francique *markōn (marcher, mache, marchi)","it":"il francone *markōn (marcher, mache, marchi)","es":"el fráncico *markōn (marcher, mache, marchi)","pt":"o frâncico *markōn (marcher, mache, marchi)","ru":"франкское *markōn (marcher, mache, marchi)","uk":"франкське *markōn (marcher, mache, marchi)","ar":"الفرنجية *markōn (marcher، mache، marchi)","he":"הפרנקית *markōn (marcher, mache, marchi)","sw":"Kifranki *markōn (marcher, mache, marchi)"},
@@ -753,7 +756,7 @@ WORDS.walk = {
     en_za: ["walk", "wɔːk"],  // Wiktionary (+lexibank).
     enq: ["paenge", "paeŋɡe"],  // lexibank ABVD/transnewguineaorg.
     eo: ["piediri", "pieˈdiri"],  // Wiktionary.
-    es: ["caminar", "kamiˈnaɾ"],  // Wiktionary (+lexibank).
+    es: ["caminar / andar", "kamiˈnaɾ / anˈdaɾ"],  // Wiktionary (+lexibank).; Second word andar: en.wiktionary andar (Spanish) https://en.wiktionary.org/wiki/andar ; en.wiktionary walk translation table https://en.wiktionary.org/wiki/walk ; hermitdave FrequencyWords 2018 es_50k (OpenSubtitles)
     es_an: ["caminar", "kamiˈnah"],  // Wiktionary (+lexibank).
     es_ar: ["caminar", "kamiˈnaɾ"],  // Wiktionary (+lexibank).
     es_cl: ["caminar", "kamiˈnaɾ"],  // Wiktionary (+lexibank).

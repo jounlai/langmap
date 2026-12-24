@@ -1258,6 +1258,9 @@ WORDS.two = {
     mqy: "dusa",
     sxn: "dusa",
   },
+  family2: {
+    zh: "plain",
+  },
   routes: {
     ie: {"color":"#2563eb","emoji":"🐴","en":"Proto-Indo-European *dwóh₁ (two, duo, два)","ja":"印欧祖語 *dwóh₁ (two, duo, два)","ko":"인도유럽 조어 *dwóh₁ (two, duo, два)","zh":"原始印欧语 *dwóh₁ (two, duo, два)","yue":"原始印歐語 *dwóh₁ (two, duo, два)","vi":"tiếng Ấn-Âu nguyên thủy *dwóh₁ (two, duo, два)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dwóh₁ (two, duo, два)","id":"Proto-Indo-Eropa *dwóh₁ (two, duo, два)","hi":"आदि-भारोपीय *dwóh₁ (two, duo, два)","de":"urindogermanisch *dwóh₁ (two, duo, два)","fr":"le proto-indo-européen *dwóh₁ (two, duo, два)","it":"il protoindoeuropeo *dwóh₁ (two, duo, два)","es":"el protoindoeuropeo *dwóh₁ (two, duo, два)","pt":"o proto-indo-europeu *dwóh₁ (two, duo, два)","ru":"праиндоевропейское *dwóh₁ (two, duo, два)","uk":"праіндоєвропейське *dwóh₁ (two, duo, два)","ar":"الهندو-أوروبية الأم *dwóh₁ (two، duo، два)","he":"הפרוטו-הודו-אירופית *dwóh₁ (two, duo, два)","sw":"Kihindi-Kiulaya asilia *dwóh₁ (two, duo, два)"},
     thin: {"color":"#d97706","emoji":"🌙","en":"Proto-Semitic *ṯin- (اثنان, שתיים, tnejn)","ja":"セム祖語 *ṯin- (اثنان, שתיים, tnejn)","ko":"셈 조어 *ṯin- (اثنان, שתיים, tnejn)","zh":"原始闪米特语 *ṯin- (اثنان, שתיים, tnejn)","yue":"原始閃米特語 *ṯin- (اثنان, שתיים, tnejn)","vi":"tiếng Semit nguyên thủy *ṯin- (اثنان, שתיים, tnejn)","th":"ภาษาเซมิติกดั้งเดิม *ṯin- (اثنان, שתיים, tnejn)","id":"Proto-Semit *ṯin- (اثنان, שתיים, tnejn)","hi":"आदि-सामी *ṯin- (اثنان, שתיים, tnejn)","de":"ursemitisch *ṯin- (اثنان, שתיים, tnejn)","fr":"le proto-sémitique *ṯin- (اثنان, שתיים, tnejn)","it":"il protosemitico *ṯin- (اثنان, שתיים, tnejn)","es":"el protosemítico *ṯin- (اثنان, שתיים, tnejn)","pt":"o protossemítico *ṯin- (اثنان, שתיים, tnejn)","ru":"прасемитское *ṯin- (اثنان, שתיים, tnejn)","uk":"прасемітське *ṯin- (اثنان, שתיים, tnejn)","ar":"السامية الأم *ṯin- (اثنان، שתיים، tnejn)","he":"הפרוטו-שמית *ṯin- (اثنان, שתיים, tnejn)","sw":"Kisemiti asilia *ṯin- (اثنان, שתיים, tnejn)"},
@@ -1425,7 +1428,7 @@ WORDS.two = {
       ko_bus: ["둘", "tul"],
       ko_jeju: ["둘", "tul"],
       ko_yb: ["둘", "tul"],
-      zh: ["二", "ɚ˥˩"],
+      zh: ["二 / 两", "ɚ˥˩ / ljɑŋ˨˩˦"],  // Second word 两: en.wiktionary 兩 (Chinese), Pronunciation 1, https://en.wiktionary.org/wiki/兩
       zh_tw: ["二", "ɚ˥˩"],
       yue: ["二", "jiː˨"],
       nan: ["二", "dʑi˧˧"],

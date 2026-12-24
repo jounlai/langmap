@@ -441,6 +441,7 @@ WORDS.bicycle = {
     vep: "plain",
   },
   family2: {
+    de: "wheel",
     ts: "two",
     dag: "two",
     zh_km: "single",
@@ -1287,7 +1288,7 @@ WORDS.bicycle = {
     czh: ["脚踏车", "tɕio˥ tʰɔ˥ tɕʰia˩˩"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "foot-tread vehicle"
     czh_wy: ["脚踏车", "tɕiɒ˥˩ tʰo˥˩ tsʰɛ˦˦"],  // Wiktionary dialect list for 自行車; reading from MCPDict / zh-pron: "foot-tread vehicle"
     da: ["cykel", "ˈsyɡ̊l̩"],  // Wiktionary entry: from English cycle
-    de: ["Fahrrad", "ˈfaːɐ̯ʁaːt"],  // Wiktionary entry: fahren "ride" + Rad "wheel"
+    de: ["Fahrrad / Rad", "ˈfaːɐ̯ʁaːt / ʁaːt"],  // Wiktionary entry: fahren "ride" + Rad "wheel"; Second word Rad: de.wiktionary 'Rad' (raw entry: IPA {{Lautschrift|ʁaːt}}, sense [2]); Duden online 'Fahrrad' (https://www.duden.de/rechtschreibung/Fahrrad)
     de_at: ["Fahrrad", "ˈfaːraːt"],  // Wiktionary entry: fahren "ride" + Rad "wheel"
     de_ch: ["Velo", "ˈveːlo"],  // Wiktionary entry: from French vélo
     de_lu: ["Fahrrad", "ˈfaːɐ̯ʁaːt"],  // Wiktionary entry: fahren "ride" + Rad "wheel"

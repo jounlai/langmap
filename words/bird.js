@@ -1217,6 +1217,7 @@ WORDS.bird = {
     p_kor: "sae",
   },
   family2: {
+    hi: "cataka",
     xh: "njuni",
   },
   routes: {
@@ -1352,7 +1353,7 @@ WORDS.bird = {
     th: ["นก", "nok˦˥"],
     id: ["burung", "ˈburuŋ"],
     ms: ["burung", "ˈburuŋ"],
-    hi: ["पक्षी", "pəkʂiː"],
+    hi: ["पक्षी / चिड़िया", "pəkʂiː / tʃɪɽɪjaː"],  // Second word चिड़िया: en.wiktionary चिड़िया (Hindi); McGregor p. 316
     sa_edu: ["पक्षी", "pɐkʂiː"],
     sa: ["पक्षी", "pɐkʂiː"],
     bn: ["পাখি", "pakʰi"],

@@ -1187,7 +1187,7 @@ WORDS.fly = {
     zh_zz: ["飞", "fi˨˦"],  // MCPDict.
     zu: ["ukundiza", "ukundiza"],  // Wiktionary.
     he: ["לעוף", "laˈuf"],  // en.wiktionary Hebrew עָף /af/ "to fly (by one's own power, like a bird)"; fly translations עָף (also טָס of aircraft); NorthEuraLex עף [af]; infinitive as the row's לאכול. IPA of the infinitive spelled in row style (לאכול leʔeˈχol)
-    fa: ["پریدن", "pæɾiːˈdæn"],  // en.Wiktionary Persian پریدن '1. to fly', Iran [pʰæ.ɹiː.d̪ǽn]; en.Wiktionary fly translations (to travel through air: پرواز کردن, پریدن); NorthEuraLex پریدن [pæɾidæn]
+    fa: ["پریدن / پرواز کردن", "pæɾiːˈdæn / pæɾˈvɒːz kæɾˈdæn"],  // en.Wiktionary Persian پریدن '1. to fly', Iran [pʰæ.ɹiː.d̪ǽn]; en.Wiktionary fly translations (to travel through air: پرواز کردن, پریدن); NorthEuraLex پریدن [pæɾidæn]; Second word پرواز کردن: en.wiktionary fly/translations ('to travel through air'); en.wiktionary پرواز (Persian); Miller & Aghajanian-Stewart 2009 frequency list
     lo: ["ບິນ", "bin˩˧"],  // English Wiktionary Lao "ບິນ" (to fly), Vientiane [bin˩(˧)] (written ˩˧ as the row's ກິນ); ABVD Lao bìn / bin² 'to fly'. Proto-Tai *ɓilᴬ, as Thai บิน
     si: ["ඉගිලෙනවා", "iɡilenəʋaː"],  // Carter (DSAL) ඉගිලෙනවා 'v. i. to fly'; Wiktionary fly (travel through air) trans ඉගිල්ලෙනවා (variant spelling). IPA from spelling in row style
     prs: ["پریدن", "paɾiːdan"],  // en.Wiktionary Persian پریدن 'to fly; to jump', Dari formal [pʰä.ɾiː.d̪án], with literary Dari and colloquial Kabuli conjugation tables; Tajik паридан

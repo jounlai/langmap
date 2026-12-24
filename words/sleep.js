@@ -1203,6 +1203,9 @@ WORDS.sleep = {
     mpt: "plain",
     dsh: "plain",
   },
+  family2: {
+    ja: "plain",
+  },
   routes: {
     swep: {"color":"#2563eb","emoji":"😴","en":"Proto-Indo-European *swep- (sova, спать, सोना)","ja":"印欧祖語 *swep- (sova, спать, सोना)","ko":"인도유럽 조어 *swep- (sova, спать, सोना)","zh":"原始印欧语 *swep- (sova, спать, सोना)","yue":"原始印歐語 *swep- (sova, спать, सोना)","vi":"tiếng Ấn-Âu nguyên thủy *swep- (sova, спать, सोना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *swep- (sova, спать, सोना)","id":"Proto-Indo-Eropa *swep- (sova, спать, सोना)","hi":"आदि-भारोपीय *swep- (sova, спать, सोना)","de":"urindogermanisch *swep- (sova, спать, सोना)","fr":"le proto-indo-européen *swep- (sova, спать, सोना)","it":"il protoindoeuropeo *swep- (sova, спать, सोना)","es":"el protoindoeuropeo *swep- (sova, спать, सोना)","pt":"o proto-indo-europeu *swep- (sova, спать, सोना)","ru":"праиндоевропейское *swep- (sova, спать, सोना)","uk":"праіндоєвропейське *swep- (sova, спать, सोना)","ar":"الهندو-أوروبية الأم *swep- (sova، спать، सोना)","he":"הפרוטו-הודו-אירופית *swep- (sova, спать, सोना)","sw":"Kihindi-Kiulaya asilia *swep- (sova, спать, सोना)"},
     slepana: {"color":"#d97706","emoji":"🛏️","en":"Proto-Germanic *slēpaną (sleep, schlafen, slapen)","ja":"ゲルマン祖語 *slēpaną (sleep, schlafen, slapen)","ko":"게르만 조어 *slēpaną (sleep, schlafen, slapen)","zh":"原始日耳曼语 *slēpaną (sleep, schlafen, slapen)","yue":"原始日耳曼語 *slēpaną (sleep, schlafen, slapen)","vi":"tiếng German nguyên thủy *slēpaną (sleep, schlafen, slapen)","th":"ภาษาเจอร์แมนิกดั้งเดิม *slēpaną (sleep, schlafen, slapen)","id":"Proto-Jermanik *slēpaną (sleep, schlafen, slapen)","hi":"आदि-जर्मेनिक *slēpaną (sleep, schlafen, slapen)","de":"urgermanisch *slēpaną (sleep, schlafen, slapen)","fr":"le proto-germanique *slēpaną (sleep, schlafen, slapen)","it":"il protogermanico *slēpaną (sleep, schlafen, slapen)","es":"el protogermánico *slēpaną (sleep, schlafen, slapen)","pt":"o protogermânico *slēpaną (sleep, schlafen, slapen)","ru":"прагерманское *slēpaną (sleep, schlafen, slapen)","uk":"прагерманське *slēpaną (sleep, schlafen, slapen)","ar":"الجرمانية الأم *slēpaną (sleep، schlafen، slapen)","he":"הפרוטו-גרמאנית *slēpaną (sleep, schlafen, slapen)","sw":"Kijerumani asilia *slēpaną (sleep, schlafen, slapen)"},
@@ -1296,7 +1299,7 @@ WORDS.sleep = {
     pt_ao: ["dormir", "duɾˈmiɾ"],
     es_ve: ["dormir", "doɾˈmiɾ"],
     ca_va: ["dormir", "doɾˈmiɾ"],
-    ja: ["寝る", "neɾɯ"],
+    ja: ["寝る / 眠る", "neɾɯ / nemɯɾɯ"],  // Second word 眠る: en.wiktionary.org/wiki/sleep (translations); en.wiktionary.org/wiki/眠る
     ja_osa: ["寝る", "neɾɯ"],
     ja_aom: ["寝る", "neɾɯ"],
     ja_oki: ["にんじゅん", "nindʑuɴ"],

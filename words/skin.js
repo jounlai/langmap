@@ -702,6 +702,8 @@ WORDS.skin = {
     sog: "carma",
   },
   family2: {
+    ja: "plain",
+    bn: "carma",
     tr: "teri",
   },
   routes: {
@@ -768,7 +770,7 @@ WORDS.skin = {
     bjn: ["kulit", "kulit"],  // ABVD (lexibank abvd).
     blr: ["hak33", "hak˧˧"],  // Peiros Austroasiatic (lexibank/peirosaustroasiatic).
     blt: ["ꪘꪰꪉ", "naŋ˨"],  // Wiktionary.
-    bn: ["ত্বক", "tɔk"],  // Wiktionary; NorthEuraLex.
+    bn: ["ত্বক / চামড়া", "tɔk / tʃamɽa"],  // Wiktionary; NorthEuraLex.; Second word চামড়া: en.wiktionary চামড়া (Bengali), citing CDIAL 4701 cárman
     bo: ["པགས་པ", "pakpa˥"],  // Wiktionary; Peiros ST.
     br: ["kroc'hen", "ˈkroːχɛn"],  // Wiktionary.
     bs: ["koža", "ˈkoʒa"],  // Wiktionary.
@@ -932,7 +934,7 @@ WORDS.skin = {
     ium: ["ndopv", "dop˦"],  // Wiktionary.
     ivv: ["kodit", "kodit"],  // ABVD Philippines (lexibank abvdphilippines).
     izh: ["iho", "ˈiho"],  // Wiktionary.
-    ja: ["皮膚", "hiɸɯ"],  // Wiktionary (en) translation table + WOLD.
+    ja: ["皮膚 / 肌", "hiɸɯ / hada"],  // Wiktionary (en) translation table + WOLD.; Second word 肌: en.wiktionary.org/wiki/skin (translations, body-layer sense); en.wiktionary.org/wiki/肌 (Japanese, noun はだ)
     ja_hak: ["皮", "kawa"],  // Robbeets et al. triangulation (Fukuoka).
     ja_kyo: ["皮", "kawa"],  // ABVD Japanese (Kyoto) + Starostin Altaic (Kyoto).
     jbo: ["skapi", "ˈskapi"],  // Lojban gismu list (lojban.org/publications/wordlists/gismu.txt).

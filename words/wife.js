@@ -1044,6 +1044,8 @@ WORDS.wife = {
     frr_amr: "woman",
   },
   family2: {
+    bn: "woman",
+    hi: "potni",
     ht: "own",
     es: "woman",
   },
@@ -1094,7 +1096,7 @@ WORDS.wife = {
     eu: ["emazte", "emas̻te"],
     bbl: ["ფსტუ", "pstʼu"],
     be: ["жонка", "ˈʐonka"],
-    bn: ["বউ", "bou̯"],  // The everyday word, which also means bride and daughter-in-law; বেগম is an honorific for a Muslim lady.
+    bn: ["বউ / স্ত্রী", "bou̯ / stɾi"],  // The everyday word, which also means bride and daughter-in-law; বেগম is an honorific for a Muslim lady.; Second word স্ত্রী: en.wiktionary স্ত্রী (Bengali), citing the Bangladesh government Accessible Dictionary and DDSA
     br: ["gwreg", "ɡwreːk"],
     bg: ["жена", "ʒɛˈna"],
     my: ["မယား", "məjá"],
@@ -1129,7 +1131,7 @@ WORDS.wife = {
     kpv: ["гӧтыр", "ˈɡɘtɨr"],
     hu: ["feleség", "ˈfɛlɛʃeːɡ"],
     kca: ["ими", "ˈimi"],
-    hi: ["बीवी", "biːʋiː"],
+    hi: ["बीवी / पत्नी", "biːʋiː / pətniː"],  // Second word पत्नी: en.wiktionary पत्नी (Hindi); McGregor p. 597
     ps: ["مېرمن", "merˈmən"],
     ku: ["kulfet", "kʊlˈfɛt"],
     os: ["ус", "us"],

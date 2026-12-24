@@ -677,6 +677,9 @@ WORDS.horn = {
     abe: "plain",
     pkar: "plain",
   },
+  family2: {
+    pt: "kerh",
+  },
   routes: {
     kerh: {"color":"#2563eb","emoji":"🐂","en":"Proto-Indo-European *ḱerh₂- (horn, cornū, κέρας, सींग)","ja":"印欧祖語 *ḱerh₂- (horn, cornū, κέρας, सींग)","ko":"인도유럽 조어 *ḱerh₂- (horn, cornū, κέρας, सींग)","zh":"原始印欧语 *ḱerh₂- (horn, cornū, κέρας, सींग)","yue":"原始印歐語 *ḱerh₂- (horn, cornū, κέρας, सींग)","vi":"tiếng Ấn-Âu nguyên thủy *ḱerh₂- (horn, cornū, κέρας, सींग)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱerh₂- (horn, cornū, κέρας, सींग)","id":"Proto-Indo-Eropa *ḱerh₂- (horn, cornū, κέρας, सींग)","hi":"आदि-भारोपीय *ḱerh₂- (horn, cornū, κέρας, सींग)","de":"urindogermanisch *ḱerh₂- (horn, cornū, κέρας, सींग)","fr":"le proto-indo-européen *ḱerh₂- (horn, cornū, κέρας, सींग)","it":"il protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","es":"el protoindoeuropeo *ḱerh₂- (horn, cornū, κέρας, सींग)","pt":"o proto-indo-europeu *ḱerh₂- (horn, cornū, κέρας, सींग)","ru":"праиндоевропейское *ḱerh₂- (horn, cornū, κέρας, सींग)","uk":"праіндоєвропейське *ḱerh₂- (horn, cornū, κέρας, सींग)","ar":"الهندو-أوروبية الأم *ḱerh₂- (horn، cornū، κέρας، सींग)","he":"הפרוטו-הודו-אירופית *ḱerh₂- (horn, cornū, κέρας, सींग)","sw":"Kihindi-Kiulaya asilia *ḱerh₂- (horn, cornū, κέρας, सींग)"},
     ragas: {"color":"#d97706","emoji":"🌲","en":"Proto-Balto-Slavic *rágas (рог, róg, ragas)","ja":"バルト・スラヴ祖語 *rágas (рог, róg, ragas)","ko":"발트·슬라브 조어 *rágas (рог, róg, ragas)","zh":"原始波罗的-斯拉夫语 *rágas (рог, róg, ragas)","yue":"原始波羅的-斯拉夫語 *rágas (рог, róg, ragas)","vi":"tiếng Balt-Slav nguyên thủy *rágas (рог, róg, ragas)","th":"ภาษาบอลโต-สลาวิกดั้งเดิม *rágas (рог, róg, ragas)","id":"Proto-Balto-Slavia *rágas (рог, róg, ragas)","hi":"आदि-बाल्टो-स्लाविक *rágas (рог, róg, ragas)","de":"urbaltoslawisch *rágas (рог, róg, ragas)","fr":"le proto-balto-slave *rágas (рог, róg, ragas)","it":"il protobaltoslavo *rágas (рог, róg, ragas)","es":"el protobaltoeslavo *rágas (рог, róg, ragas)","pt":"o proto-balto-eslavo *rágas (рог, róg, ragas)","ru":"прабалтославянское *rágas (рог, róg, ragas)","uk":"прабалтослов'янське *rágas (рог, róg, ragas)","ar":"البلطيقية السلافية الأم *rágas (рог، róg، ragas)","he":"הפרוטו-בלטו-סלאבית *rágas (рог, róg, ragas)","sw":"Kibalti-Kislavoni asilia *rágas (рог, róg, ragas)"},
@@ -1045,7 +1048,7 @@ WORDS.horn = {
     prs: ["شاخ", "ʃɑːx"],  // Wiktionary (Persian entry).
     ps: ["ښکر", "ʂkar"],  // Wiktionary.
     psem: ["*ḳarn-", "qarn"],  // Wiktionary (reconstruction).
-    pt: ["chifre", "ˈʃifɾɨ"],  // Wiktionary + IDS + NEL.
+    pt: ["chifre / corno", "ˈʃifɾɨ / ˈkoɾnu"],  // Wiktionary + IDS + NEL.; Second word corno: Dicionário Priberam corno / chifre https://dicionario.priberam.org/corno https://dicionario.priberam.org/chifre ; en.wiktionary corno (Portuguese) https://en.wiktionary.org/wiki/corno ; en.wiktionary horn translation table
     pt_br: ["chifre", "ˈʃifɾi"],  // Wiktionary (Brazil).
     ptrk: ["*bünʸürᶻ", "byɲyŕ"],  // Wiktionary (reconstruction).
     qu: ["waqra", "ˈwaqɾa"],  // Wiktionary.

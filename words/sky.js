@@ -1257,7 +1257,7 @@ WORDS.sky = {
     te: ["ఆకాశం", "aːkaːʃam"],  // Wiktionary entry ఆకాశం (alt. form of ఆకాశము 'sky'); NorthEuraLex ఆకాశము
     tet: ["lalehan", "lalehan"],  // Wiktionary entry lalehan 'sky'; ABVD Tetum (#134) lalean
     tg: ["осмон", "osˈmon"],  // Wiktionary Tajik осмон (sky); IPA from phonemic spelling, row stress style
-    th: ["ฟ้า", "faː˦˥"],  // English Wiktionary Thai "ฟ้า" n. sky (upper atmosphere of the earth), /faː˦˥/; WOLD fáa (the sky); ABVD fa:4; IDS fa:.4.
+    th: ["ฟ้า / ท้องฟ้า", "faː˦˥ / tʰɔːŋ˦˥faː˦˥"],  // English Wiktionary Thai "ฟ้า" n. sky (upper atmosphere of the earth), /faː˦˥/; WOLD fáa (the sky); ABVD fa:4; IDS fa:.4.; Second word ท้องฟ้า: en.wiktionary ท้องฟ้า (Thai), citing the Thai Royal Institute dictionary (TDP)
     ti: ["ሰማይ", "semaj"],  // en.wiktionary ሰማይ (Tigrinya noun: heaven; sky; firmament; IPA /semaɪ̯/)
     tk: ["asman", "asˈman"],  // Wiktionary entry asman (sky, heaven)
     tkr: ["хаӏв", "χaˤw"],  // IDS хаІв (Tsakhur, sky)
@@ -1269,7 +1269,7 @@ WORDS.sky = {
     toi: ["julu", "dʒulu"],  // lexibank sawkatokaleya Tonga julu "sky"
     tpn: ["ybaka", "ɨˈβaka"],  // en.Wiktionary Old Tupi entry "ybaka" (1. sky, 2. heaven; IPA [ɨˈβ̞a.ka]) + TuLeD Tupinambá SKY ɨβak; ybaté has sky only as a figurative sense
     tpy: ["naneʔne", "naneʔne"],  // IDS (lexibank ids) Trumai SKY naneʔne ~ naʔnene (first variant) = huntergatherer
-    tr: ["gök", "ɟœc"],  // Wiktionary entry gök (1. sky); NorthEuraLex gök; Robbeets Altaic (lexibank robbeetsaltaic) gök
+    tr: ["gök / gökyüzü", "ɟœc / ˈɟøcjyzy"],  // Wiktionary entry gök (1. sky); NorthEuraLex gök; Robbeets Altaic (lexibank robbeetsaltaic) gök; Second word gökyüzü: en.wiktionary.org 'gökyüzü' (Turkish noun, ref. TDK), IPA /ˈɟøc.jy.zy/ from the page's tr-IPA; frequency from hermitdave FrequencyWords 2018 tr_50k
     trn: ["anumo", "anumo"],  // lexibank IDS (Trinitario) anumo 'sky' (also 'heaven')
     tsg: ["langit", "laŋit"],  // ABVD Tausug, Jolo Dialect (#452) langit 'sky'; ACD Tausug laŋit 'the sky'
     tsi: ["laxa", "laxa"],  // IDS (lexibank ids) Tsimshian SKY laxa (also HEAVEN laxa)

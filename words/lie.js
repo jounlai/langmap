@@ -776,7 +776,7 @@ WORDS.lie = {
     io: ["jacar", "ʒaˈtsar"],  // Wiktionary Ido jacar "to lie (position)"
     is: ["liggja", "ˈlɪcːa"],  // Wiktionary Icelandic 'liggja' [ˈlɪc(ː)a] 'to lie (on a bed etc.)'
     izh: ["ležžiä", "ˈleʒiæ"],  // Wiktionary Ingrian ležžiä (to lie)
-    ja: ["横たわる", "jokotawaɾɯ"],  // WOLD yokotawaru "to lie down"; Johansson jokotaɰaɾɯ LIE (DOWN); Wiktionary lie (be in horizontal position) → 横たわる; 精選版 日本国語大辞典 (kotobank) よこたわる ①横になる
+    ja: ["横たわる / 横になる", "jokotawaɾɯ / joko ni naɾɯ"],  // WOLD yokotawaru "to lie down"; Johansson jokotaɰaɾɯ LIE (DOWN); Wiktionary lie (be in horizontal position) → 横たわる; 精選版 日本国語大辞典 (kotobank) よこたわる ①横になる; Second word 横になる: en.wiktionary.org/wiki/lie_down (translations); en.wiktionary.org/wiki/横になる
     jbo: ["vreta", "ˈvreta"],  // official gismu list: vreta "x1 lies/rests/reclines on x2"
     jmc: ["ilala", "ilala"],  // tls Machame ilala "lie down"
     jup: ["yæt", "jæt"],  // lexibank huntergatherer + WOLD Hup (Epps): lie down yæt-

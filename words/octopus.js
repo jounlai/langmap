@@ -452,7 +452,7 @@ WORDS.octopus = {
     tl: ["pugita", "puˈɡita"],  // Inherited from Proto-Austronesian *guʀiCa 'octopus', with an irregular p-.
     ko: ["문어", "munʌ"],  // Written 文魚 'literary fish', but Wiktionary calls the origin unclear and the spelling a later transliteration, perhaps of 민- 'bare' + 魚 'fish'.
     ms: ["gurita", "ɡuˈrita"],  // Inherited from Proto-Austronesian *guʀiCa 'octopus' (Blust & Trussel, ACD).
-    it: ["polpo", "ˈpolpo"],  // From Latin polypus < Greek polýpous 'many-footed'.
+    it: ["polpo / polipo", "ˈpolpo / ˈpɔlipo"],  // From Latin polypus < Greek polýpous 'many-footed'.; Second word polipo: Treccani vocabolario 'pòlipo' (headword with grave ò = open /ɔ/, stress on the first syllable); polipo < Latin polypus < Greek, the same etymon as polpo
     nan: ["章魚", "tsiũ˦˦ hi˨˦"],  // The same word as Mandarin 章魚; Taipei says chiuⁿ-hû.
     es: ["pulpo", "ˈpulpo"],  // Inherited from Latin polypus < Greek polýpous 'many-footed'.
     pl: ["ośmiornica", "ɔɕmjɔrˈɲitsa"],  // Built on ośmioro 'a set of eight', for its eight arms.

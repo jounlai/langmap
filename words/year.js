@@ -1002,7 +1002,7 @@ WORDS.year = {
     fj: ["yabaki", "jambaki"],  // ABVD Fijian (Bau) (#11) yabaki 'year'
     fkv: ["vuosi", "ˈʋuosi"],  // Wiktionary entry vuosi (Kven: year), IPA /ˈʋuo̯si/
     fo: ["ár", "ɔaːɹ"],  // Wiktionary Faroese 'ár' [ɔaːɹ] 'year'; Faroese Swadesh list; IE-CoR ár [ɔaːɹ]
-    fr: ["an", "ɑ̃"],  // en.Wiktionary French entry "an" + IE-CoR/NorthEuraLex an
+    fr: ["an / année", "ɑ̃ / ane"],  // en.Wiktionary French entry "an" + IE-CoR/NorthEuraLex an; Second word année: en.Wiktionary 'année' (IPA /a.ne/; < Old French anee, an + -ée < Latin annus); Wiktionary OpenSubtitles French frequency list
     fr_af: ["an", "ɑ̃"],  // en.Wiktionary French entry "an" + IE-CoR/NorthEuraLex an; standard French word
     fr_be: ["an", "ɑ̃"],  // en.Wiktionary French entry "an" + IE-CoR/NorthEuraLex an; standard French word
     fr_ch: ["an", "ɑ̃"],  // en.Wiktionary French entry "an" + IE-CoR/NorthEuraLex an; standard French word

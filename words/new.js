@@ -1206,6 +1206,9 @@ WORDS.new = {
     xag: "plain",
     egy_dem: "plain",
   },
+  family2: {
+    fa: "newos",
+  },
   routes: {
     newos: {"color":"#2563eb","emoji":"🆕","en":"Proto-Indo-European *néwos / *néwyos (new, नया, новый)","ja":"印欧祖語 *néwos / *néwyos (new, नया, новый)","ko":"인도유럽 조어 *néwos / *néwyos (new, नया, новый)","zh":"原始印欧语 *néwos / *néwyos (new, नया, новый)","yue":"原始印歐語 *néwos / *néwyos (new, नया, новый)","vi":"tiếng Ấn-Âu nguyên thủy *néwos / *néwyos (new, नया, новый)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *néwos / *néwyos (new, नया, новый)","id":"Proto-Indo-Eropa *néwos / *néwyos (new, नया, новый)","hi":"आदि-भारोपीय *néwos / *néwyos (new, नया, новый)","de":"urindogermanisch *néwos / *néwyos (new, नया, новый)","fr":"le proto-indo-européen *néwos / *néwyos (new, नया, новый)","it":"il protoindoeuropeo *néwos / *néwyos (new, नया, новый)","es":"el protoindoeuropeo *néwos / *néwyos (new, नया, новый)","pt":"o proto-indo-europeu *néwos / *néwyos (new, नया, новый)","ru":"праиндоевропейское *néwos / *néwyos (new, नया, новый)","uk":"праіндоєвропейське *néwos / *néwyos (new, नया, новый)","ar":"الهندية الأوروبية الأم *néwos / *néwyos (new، नया، новый)","he":"הפרוטו-הודו-אירופית *néwos / *néwyos (new, नया, новый)","sw":"Kihindi-Ulaya asilia *néwos / *néwyos (new, नया, новый)"},
     novellus: {"color":"#d97706","emoji":"⚜️","en":"Latin novellus (nouveau, novel, nouvo)","ja":"ラテン語 novellus (nouveau, novel, nouvo)","ko":"라틴어 novellus (nouveau, novel, nouvo)","zh":"拉丁语 novellus (nouveau, novel, nouvo)","yue":"拉丁語 novellus (nouveau, novel, nouvo)","vi":"tiếng Latinh novellus (nouveau, novel, nouvo)","th":"ภาษาละติน novellus (nouveau, novel, nouvo)","id":"bahasa Latin novellus (nouveau, novel, nouvo)","hi":"लैटिन novellus (nouveau, novel, nouvo)","de":"lateinisch novellus (nouveau, novel, nouvo)","fr":"le latin novellus (nouveau, novel, nouvo)","it":"il latino novellus (nouveau, novel, nouvo)","es":"el latín novellus (nouveau, novel, nouvo)","pt":"o latim novellus (nouveau, novel, nouvo)","ru":"латинское novellus (nouveau, novel, nouvo)","uk":"латинське novellus (nouveau, novel, nouvo)","ar":"اللاتينية novellus (nouveau، novel، nouvo)","he":"הלטינית novellus (nouveau, novel, nouvo)","sw":"Kilatini novellus (nouveau, novel, nouvo)"},
@@ -1363,7 +1366,7 @@ WORDS.new = {
     ar: ["جديد", "dʒadiːd"],
     he: ["חדש", "χaˈdaʃ"],
     tr: ["yeni", "jeˈni"],
-    fa: ["جدید", "dʒæˈdiːd"],
+    fa: ["جدید / نو", "dʒæˈdiːd / now"],  // Second word نو: Miller & Aghajanian-Stewart 2009 frequency list (Wiktionary); en.wiktionary نو (Persian) with usage note; en.wiktionary new/translations
     sw: ["mpya", "ˈmpja"],
     suk: ["pya", "pja"],
     ksb: ["mpya", "mpja"],

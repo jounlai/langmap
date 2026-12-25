@@ -238,6 +238,9 @@ const EXCEPTIONS = new Set([
   // 多 = 濟 tsuē (陽去), 高 = 懸 kuînn (陽平), 肉 = bah (陰入); Wiktionary gives no
   // Philippine line for the characters' own literary readings.
   'nan_ph|黑', 'nan_ph|多', 'nan_ph|高', 'nan_ph|肉',
+  // 下 hǎ is 胡雅切 (全濁上) kept as Quanzhou-type 陽上 tone 6 ˧˧ in Philippine Hokkien
+  // (Wiktionary 下: qz,jj,ph:hǎ); it is outvoted only by the 胡駕切 去聲 grouping.
+  'nan_ph|下',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

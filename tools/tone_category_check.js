@@ -241,6 +241,10 @@ const EXCEPTIONS = new Set([
   // 下 hǎ is 胡雅切 (全濁上) kept as Quanzhou-type 陽上 tone 6 ˧˧ in Philippine Hokkien
   // (Wiktionary 下: qz,jj,ph:hǎ); it is outvoted only by the 胡駕切 去聲 grouping.
   'nan_ph|下',
+  // Bobai Goulou Yue (2026-12-25), MCPDict 博白 table: 八 pɔt7b / 百 pak7b are the
+  // long-vowel upper entering tone (下陰入 3), the Yue split by vowel length; 年 nin1
+  // and 兒 ȵi1 (作詞尾, the table's only reading) are listed in 陰平 55.
+  'yue_bb|八', 'yue_bb|百', 'yue_bb|年', 'yue_bb|兒',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

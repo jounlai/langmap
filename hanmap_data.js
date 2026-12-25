@@ -54,6 +54,7 @@ const HAN_CATEGORIES = [
 const HAN_DATA = {
   "一": {
     "surface": {
+      "yue_bb": "jat⁵",
       "hmn": "ib",
       "nan_ph": "it",
       "cpx": "i",
@@ -162,6 +163,7 @@ const HAN_DATA = {
       "nan_pn": "it"
     },
     "ipa": {
+      "yue_bb": "jat̚˥",
       "hmn": "i˥",
       "nan_ph": "it̚˥",
       "nan_th": "ziʔ˨",
@@ -296,6 +298,7 @@ const HAN_DATA = {
   },
   "二": {
     "surface": {
+      "yue_bb": "ȵi²¹",
       "hmn": "ob",
       "nan_ph": "lī",
       "mnp": "nī",
@@ -406,6 +409,7 @@ const HAN_DATA = {
       "ptb": "*g-nis"
     },
     "ipa": {
+      "yue_bb": "ȵi˨˩",
       "hmn": "ɔ˥",
       "nan_ph": "li˦˩",
       "nan_th": "zi˧˥",
@@ -543,6 +547,7 @@ const HAN_DATA = {
   },
   "三": {
     "surface": {
+      "yue_bb": "sam⁵⁵",
       "hmn": "peb",
       "nan_ph": "sann",
       "nan_th": "sã³³",
@@ -645,6 +650,7 @@ const HAN_DATA = {
       "cpx": "sang"
     },
     "ipa": {
+      "yue_bb": "sam˥˥",
       "hmn": "pe˥",
       "nan_ph": "sã˧˧",
       "nan_th": "sã˧˧",
@@ -773,6 +779,7 @@ const HAN_DATA = {
   },
   "四": {
     "surface": {
+      "yue_bb": "sei⁵¹",
       "hmn": "plaub",
       "nan_ph": "sì",
       "th": "si",
@@ -884,6 +891,7 @@ const HAN_DATA = {
       "zh_gl": "si²⁴"
     },
     "ipa": {
+      "yue_bb": "sei˥˩",
       "hmn": "plau˥",
       "nan_ph": "si˦˩",
       "th": "siː˨˩",
@@ -1022,6 +1030,7 @@ const HAN_DATA = {
   },
   "五": {
     "surface": {
+      "yue_bb": "ŋ̍²³",
       "hmn": "tsib",
       "nan_ph": "gǒo",
       "nan_th": "ŋou³⁵",
@@ -1125,6 +1134,7 @@ const HAN_DATA = {
       "nan": "gōo"
     },
     "ipa": {
+      "yue_bb": "ŋ̍˨˧",
       "hmn": "tʂi˥",
       "nan_ph": "ɡɔ˧˧",
       "nan_th": "ŋou˧˥",
@@ -1255,6 +1265,7 @@ const HAN_DATA = {
   },
   "六": {
     "surface": {
+      "yue_bb": "luk³",
       "hmn": "rau",
       "nan_ph": "la̍k",
       "wuu_hz": "loq8",
@@ -1359,6 +1370,7 @@ const HAN_DATA = {
       "cdo": "lĕ̤k"
     },
     "ipa": {
+      "yue_bb": "luk̚˧",
       "hmn": "ʈau˧",
       "nan_ph": "lak̚˨˦",
       "wuu_hz": "loʔ˨",
@@ -1489,6 +1501,7 @@ const HAN_DATA = {
   },
   "七": {
     "surface": {
+      "yue_bb": "tsʰat⁵",
       "hmn": "xya",
       "nan_ph": "tshit",
       "ptb": "*s-ni-s",
@@ -1598,6 +1611,7 @@ const HAN_DATA = {
       "zh_gl": "ci³¹"
     },
     "ipa": {
+      "yue_bb": "tsʰat̚˥",
       "hmn": "ça˧",
       "nan_ph": "tsʰit̚˥",
       "ptb": "*s-ni-s",
@@ -1734,6 +1748,7 @@ const HAN_DATA = {
   },
   "八": {
     "surface": {
+      "yue_bb": "pɔt³",
       "hmn": "yim",
       "nan_ph": "pueh",
       "phm": "*jat",
@@ -1835,6 +1850,7 @@ const HAN_DATA = {
       "nan_hai": "ɓɔi9"
     },
     "ipa": {
+      "yue_bb": "pɔt̚˧",
       "hmn": "ji˨˩ˀ",
       "nan_ph": "pueʔ˥",
       "phm": "*jat",
@@ -1963,6 +1979,7 @@ const HAN_DATA = {
   },
   "九": {
     "surface": {
+      "yue_bb": "tʃiau³³",
       "hmn": "cuaj",
       "nan_ph": "káu",
       "nan_th": "kau⁵³",
@@ -2066,6 +2083,7 @@ const HAN_DATA = {
       "phm": "*N-ɟuə"
     },
     "ipa": {
+      "yue_bb": "tʃiau˧˧",
       "hmn": "cua˥˨",
       "nan_ph": "kau˥˥˦",
       "nan_th": "kau˥˧",
@@ -2196,6 +2214,7 @@ const HAN_DATA = {
   },
   "十": {
     "surface": {
+      "yue_bb": "ʃɐp¹²",
       "hmn": "kaum",
       "nan_ph": "tsa̍p",
       "ptb": "*ts(y)i(y) ⪤ *tsyay",
@@ -2298,6 +2317,7 @@ const HAN_DATA = {
       "phm": "*gju̯ɛp"
     },
     "ipa": {
+      "yue_bb": "ʃɐp̚˩˨",
       "hmn": "kau˨˩ˀ",
       "nan_ph": "tsap̚˨˦",
       "ptb": "*ts(y)i(y) ⪤ *tsyay",
@@ -2427,6 +2447,7 @@ const HAN_DATA = {
   },
   "日": {
     "surface": {
+      "yue_bb": "ȵiat³",
       "hmn": "hnub",
       "nan_ph": "li̍t",
       "wuu_jx": "zeq8",
@@ -2533,6 +2554,7 @@ const HAN_DATA = {
       "zh_gl": "yi³¹"
     },
     "ipa": {
+      "yue_bb": "ȵiat̚˧",
       "hmn": "n̥u˥",
       "nan_ph": "lit̚˨˦",
       "wuu_jx": "zəʔ˩˨",
@@ -2665,6 +2687,7 @@ const HAN_DATA = {
   },
   "月": {
     "surface": {
+      "yue_bb": "ȵit¹",
       "hmn": "hli",
       "nan_ph": "ge̍h",
       "wuu": "yuq8",
@@ -2766,6 +2789,7 @@ const HAN_DATA = {
       "zh_gl": "yue³¹"
     },
     "ipa": {
+      "yue_bb": "ȵit̚˩",
       "hmn": "ɬi˧",
       "nan_ph": "ɡeʔ˨˦",
       "wuu": "ɦyɪʔ˩˨",
@@ -2892,6 +2916,7 @@ const HAN_DATA = {
   },
   "山": {
     "surface": {
+      "yue_bb": "ʃɔn⁵⁵",
       "hmn": "roob",
       "nan_ph": "suann",
       "paa": "*bruʔ",
@@ -2992,6 +3017,7 @@ const HAN_DATA = {
       "ptb": "*ri"
     },
     "ipa": {
+      "yue_bb": "ʃɔn˥˥",
       "hmn": "ʈɔ̃˥",
       "nan_ph": "suã˧˧",
       "paa": "*bruʔ",
@@ -3118,6 +3144,7 @@ const HAN_DATA = {
   },
   "水": {
     "surface": {
+      "yue_bb": "ʃui³³",
       "hmn": "dej",
       "nan_ph": "tsuí",
       "hsn_ld": "xy⁴²",
@@ -3221,6 +3248,7 @@ const HAN_DATA = {
       "zh_gl": "sui⁵³"
     },
     "ipa": {
+      "yue_bb": "ʃui˧˧",
       "hmn": "de˥˨",
       "nan_ph": "tsui˥˥˦",
       "hsn_ld": "ɕy˦˨",
@@ -3350,6 +3378,7 @@ const HAN_DATA = {
   },
   "火": {
     "surface": {
+      "yue_bb": "wo³³",
       "hmn": "taws",
       "nan_ph": "hé",
       "phm": "*douX",
@@ -3459,6 +3488,7 @@ const HAN_DATA = {
       "zh_gl": "huo⁵³"
     },
     "ipa": {
+      "yue_bb": "wo˧˧",
       "hmn": "taɨ˨˩",
       "nan_ph": "he˥˥˦",
       "phm": "*douX",
@@ -3595,6 +3625,7 @@ const HAN_DATA = {
   },
   "木": {
     "surface": {
+      "yue_bb": "muk³",
       "nan_ph": "ba̍k",
       "hmn": "ntoo",
       "ptb": "*si(ŋ/k)",
@@ -3698,6 +3729,7 @@ const HAN_DATA = {
       "zh_gl": "mu³¹"
     },
     "ipa": {
+      "yue_bb": "muk̚˧",
       "nan_ph": "bak̚˨˦",
       "hmn": "ⁿdɔ̃˧",
       "ptb": "*si(ŋ/k)",
@@ -3826,6 +3858,7 @@ const HAN_DATA = {
   },
   "林": {
     "surface": {
+      "yue_bb": "lɐm²¹³",
       "nan_ph": "nâ",
       "hmn": "zoov",
       "dng": "lin¹",
@@ -3919,6 +3952,7 @@ const HAN_DATA = {
       "txg": "bo1"
     },
     "ipa": {
+      "yue_bb": "lɐm˨˩˧",
       "nan_ph": "nã˨˦",
       "hmn": "ʐɔ̃˨˦",
       "dng": "liŋ˨˦",
@@ -4032,6 +4066,7 @@ const HAN_DATA = {
   },
   "森": {
     "surface": {
+      "yue_bb": "ʃɐm⁵⁵",
       "hmn": "zoov",
       "dng": "syn¹",
       "mnp": "sáing",
@@ -4118,6 +4153,7 @@ const HAN_DATA = {
       "ptb": "*ram"
     },
     "ipa": {
+      "yue_bb": "ʃɐm˥˥",
       "hmn": "ʐɔ̃˨˦",
       "dng": "səŋ˨˦",
       "mnp": "saiŋ˥˦",
@@ -4223,6 +4259,7 @@ const HAN_DATA = {
   },
   "竹": {
     "surface": {
+      "yue_bb": "tʃuk⁵",
       "hmn": "xyoob",
       "nan_ph": "tiak",
       "dng": "ju¹",
@@ -4316,6 +4353,7 @@ const HAN_DATA = {
       "mnc": "cuse moo"
     },
     "ipa": {
+      "yue_bb": "tʃuk̚˥",
       "hmn": "çɔ̃˥",
       "nan_ph": "tiak̚˥",
       "dng": "tʂu˨˦",
@@ -4429,6 +4467,7 @@ const HAN_DATA = {
   },
   "根": {
     "surface": {
+      "yue_bb": "kan⁵⁵",
       "hmn": "cag",
       "nan_ph": "kun",
       "dng": "gyn¹",
@@ -4527,6 +4566,7 @@ const HAN_DATA = {
       "ptung": "*daga"
     },
     "ipa": {
+      "yue_bb": "kan˥˥",
       "hmn": "ca˧˩",
       "nan_ph": "kun˧˧",
       "dng": "kəŋ˨˦",
@@ -4646,6 +4686,7 @@ const HAN_DATA = {
   },
   "草": {
     "surface": {
+      "yue_bb": "tsʰɐu³³",
       "hmn": "nyom",
       "nan_ph": "tshó",
       "dng": "co²",
@@ -4745,6 +4786,7 @@ const HAN_DATA = {
       "txg": "śjị2"
     },
     "ipa": {
+      "yue_bb": "tsʰɐu˧˧",
       "hmn": "ɲɔ˨˩ˀ",
       "nan_ph": "tsʰo˥˥˦",
       "dng": "tsʰɔ˥˩",
@@ -4866,6 +4908,7 @@ const HAN_DATA = {
   },
   "葉": {
     "surface": {
+      "yue_bb": "jip¹",
       "hmn": "nplooj",
       "dng": "ye¹",
       "mnp": "cià",
@@ -4958,6 +5001,7 @@ const HAN_DATA = {
       "ptung": "*xabdansa"
     },
     "ipa": {
+      "yue_bb": "jip̚˩",
       "hmn": "ᵐblɔ̃˥˨",
       "dng": "iə˨˦",
       "mnp": "tsia˦˨",
@@ -5072,6 +5116,7 @@ const HAN_DATA = {
   },
   "花": {
     "surface": {
+      "yue_bb": "wɔ⁵⁵",
       "hmn": "paj",
       "nan_ph": "hue",
       "dng": "hua¹",
@@ -5175,6 +5220,7 @@ const HAN_DATA = {
       "txg": "wjạ1"
     },
     "ipa": {
+      "yue_bb": "wɔ˥˥",
       "hmn": "pa˥˨",
       "nan_ph": "hue˧˧",
       "dng": "xua˨˦",
@@ -5301,6 +5347,7 @@ const HAN_DATA = {
   },
   "土": {
     "surface": {
+      "yue_bb": "tʰu³³",
       "nan_ph": "thóo",
       "hmn": "av",
       "ptb": "*m-l(e/ə)y",
@@ -5409,6 +5456,7 @@ const HAN_DATA = {
       "zh_gl": "tu⁵³"
     },
     "ipa": {
+      "yue_bb": "tʰu˧˧",
       "nan_ph": "tʰɔ˥˥˦",
       "hmn": "a˨˦",
       "ptb": "*m-l(e/ə)y",
@@ -5543,6 +5591,7 @@ const HAN_DATA = {
   },
   "天": {
     "surface": {
+      "yue_bb": "tʰin⁵⁵",
       "hmn": "ntuj",
       "nan_ph": "thinn",
       "ptb": "*r-məw",
@@ -5643,6 +5692,7 @@ const HAN_DATA = {
       "zh_gl": "tian⁴⁴"
     },
     "ipa": {
+      "yue_bb": "tʰin˥˥",
       "hmn": "ⁿdu˥˨",
       "nan_ph": "tʰĩ˧˧",
       "ptb": "*r-məw",
@@ -5768,6 +5818,7 @@ const HAN_DATA = {
   },
   "地": {
     "surface": {
+      "yue_bb": "tei²¹",
       "hmn": "av",
       "nan_ph": "tuē",
       "nan_my": "tē",
@@ -5870,6 +5921,7 @@ const HAN_DATA = {
       "zh_gl": "di²⁴"
     },
     "ipa": {
+      "yue_bb": "tei˨˩",
       "hmn": "a˨˦",
       "nan_ph": "tue˦˩",
       "nan_my": "te˧˩",
@@ -5997,6 +6049,7 @@ const HAN_DATA = {
   },
   "海": {
     "surface": {
+      "yue_bb": "hɔi³³",
       "nan_ph": "hái",
       "hmn": "hiav txwv",
       "hsn_ld": "hue⁴²",
@@ -6100,6 +6153,7 @@ const HAN_DATA = {
       "zh_gl": "hai⁵³"
     },
     "ipa": {
+      "yue_bb": "hɔi˧˧",
       "nan_ph": "hai˥˥˦",
       "hmn": "hia˨˦ tsɨ˨˦",
       "hsn_ld": "xu̯e̞˦˨",
@@ -6229,6 +6283,7 @@ const HAN_DATA = {
   },
   "龍": {
     "surface": {
+      "yue_bb": "luŋ²¹³",
       "nan_ph": "lîng",
       "hmn": "zaj",
       "ptb": "*m-bru(ŋ/k)",
@@ -6331,6 +6386,7 @@ const HAN_DATA = {
       "zh_gl": "long³¹"
     },
     "ipa": {
+      "yue_bb": "luŋ˨˩˧",
       "nan_ph": "liɪŋ˨˦",
       "hmn": "ʐa˥˨",
       "ptb": "*m-bru(ŋ/k)",
@@ -6458,6 +6514,7 @@ const HAN_DATA = {
   },
   "虎": {
     "surface": {
+      "yue_bb": "wu³³",
       "hmn": "tsov",
       "nan_ph": "hóo",
       "hsn_ld": "hu⁴²",
@@ -6560,6 +6617,7 @@ const HAN_DATA = {
       "zh_gl": "fu⁵³"
     },
     "ipa": {
+      "yue_bb": "wu˧˧",
       "hmn": "tʂɔ˨˦",
       "nan_ph": "hɔ˥˥˦",
       "hsn_ld": "xu˦˨",
@@ -6688,6 +6746,7 @@ const HAN_DATA = {
   },
   "犬": {
     "surface": {
+      "yue_bb": "hin³³",
       "hmn": "dev",
       "hsn_ld": "qyinn⁴²",
       "nan": "khián",
@@ -6789,6 +6848,7 @@ const HAN_DATA = {
       "zh_gl": "küan⁵³"
     },
     "ipa": {
+      "yue_bb": "hin˧˧",
       "hmn": "de˨˦",
       "hsn_ld": "tɕʰyĩ˦˨",
       "nan": "kʰiɛn˥˧",
@@ -6915,6 +6975,7 @@ const HAN_DATA = {
   },
   "馬": {
     "surface": {
+      "yue_bb": "mɔ³³",
       "nan_ph": "má",
       "hmn": "nees",
       "ptb": "*s/m-raŋ",
@@ -7016,6 +7077,7 @@ const HAN_DATA = {
       "zh_gl": "ma⁵³"
     },
     "ipa": {
+      "yue_bb": "mɔ˧˧",
       "nan_ph": "ma˥˥˦",
       "hmn": "nẽ˨˩",
       "ptb": "*s/m-raŋ",
@@ -7143,6 +7205,7 @@ const HAN_DATA = {
   },
   "鳥": {
     "surface": {
+      "yue_bb": "tɛu⁵⁵",
       "hmn": "noog",
       "nan_ph": "tsiáu",
       "pst": "*tīwH",
@@ -7243,6 +7306,7 @@ const HAN_DATA = {
       "zh_gl": "niao⁵³"
     },
     "ipa": {
+      "yue_bb": "tɛu˥˥",
       "hmn": "nɔ̃˧˩",
       "nan_ph": "tsiau˥˥˦",
       "pst": "*tīwH",
@@ -7367,6 +7431,7 @@ const HAN_DATA = {
   },
   "魚": {
     "surface": {
+      "yue_bb": "ȵi²¹³",
       "hmn": "ntses",
       "nan_ph": "hî",
       "pst": "*ŋ(j)ă",
@@ -7476,6 +7541,7 @@ const HAN_DATA = {
       "zh_gl": "yu³¹"
     },
     "ipa": {
+      "yue_bb": "ȵi˨˩˧",
       "hmn": "ᶯdʐe˨˩",
       "nan_ph": "hi˨˦",
       "pst": "*ŋ(j)ă",
@@ -7611,6 +7677,7 @@ const HAN_DATA = {
   },
   "牛": {
     "surface": {
+      "yue_bb": "ȵiau²¹³",
       "hmn": "nyuj",
       "nan_ph": "gû",
       "ptb": "*ŋwa",
@@ -7711,6 +7778,7 @@ const HAN_DATA = {
       "ptung": "*xuker"
     },
     "ipa": {
+      "yue_bb": "ȵiau˨˩˧",
       "hmn": "ɲu˥˨",
       "nan_ph": "ɡu˨˦",
       "ptb": "*ŋwa",
@@ -7836,6 +7904,7 @@ const HAN_DATA = {
   },
   "羊": {
     "surface": {
+      "yue_bb": "jæŋ²¹³",
       "hmn": "yaj",
       "nan_ph": "iûnn",
       "ptb": "*g-ya(k/ŋ)",
@@ -7931,6 +8000,7 @@ const HAN_DATA = {
       "vi_nom": "cừu"
     },
     "ipa": {
+      "yue_bb": "jæŋ˨˩˧",
       "hmn": "ja˥˨",
       "nan_ph": "iũ˨˦",
       "ptb": "*g-ya(k/ŋ)",
@@ -8052,6 +8122,7 @@ const HAN_DATA = {
   },
   "貓": {
     "surface": {
+      "yue_bb": "mɛu⁵⁵",
       "hmn": "miv",
       "nan_ph": "niau",
       "ptb": "*m/s-rwaŋ",
@@ -8153,6 +8224,7 @@ const HAN_DATA = {
       "zh_phagspa": "mew"
     },
     "ipa": {
+      "yue_bb": "mɛu˥˥",
       "hmn": "mi˨˦",
       "nan_ph": "niau˧˧",
       "ptb": "*m/s-rwaŋ",
@@ -8278,6 +8350,7 @@ const HAN_DATA = {
   },
   "人": {
     "surface": {
+      "yue_bb": "ȵan²¹³",
       "hmn": "neeg",
       "nan_ph": "lâng",
       "nan_th": "laŋ⁵⁵",
@@ -8378,6 +8451,7 @@ const HAN_DATA = {
       "zh_gl": "yin³¹"
     },
     "ipa": {
+      "yue_bb": "ȵan˨˩˧",
       "hmn": "nẽ˧˩",
       "nan_ph": "laŋ˨˦",
       "juc": "niarma",
@@ -8505,6 +8579,7 @@ const HAN_DATA = {
   },
   "手": {
     "surface": {
+      "yue_bb": "ʃiau³³",
       "hmn": "tes",
       "nan_ph": "tshiú",
       "phm": "*-bɔuX",
@@ -8604,6 +8679,7 @@ const HAN_DATA = {
       "zh_gl": "sou⁵³"
     },
     "ipa": {
+      "yue_bb": "ʃiau˧˧",
       "hmn": "te˨˩",
       "nan_ph": "tsʰiu˥˥˦",
       "phm": "*-bɔuX",
@@ -8728,6 +8804,7 @@ const HAN_DATA = {
   },
   "足": {
     "surface": {
+      "yue_bb": "tsuk⁵",
       "hmn": "ko taw",
       "hsn_ld": "zu¹³",
       "nan_my": "tsiok",
@@ -8831,6 +8908,7 @@ const HAN_DATA = {
       "zh_gl": "zu³¹"
     },
     "ipa": {
+      "yue_bb": "tsuk̚˥",
       "hmn": "kɔ˧ taɨ˧",
       "hsn_ld": "tsɤu̯˩˧",
       "nan_my": "tsiɔk̚˥˧",
@@ -8959,6 +9037,7 @@ const HAN_DATA = {
   },
   "目": {
     "surface": {
+      "yue_bb": "muk³",
       "hmn": "qhov muag",
       "nan_ph": "ba̍k",
       "phm": "*mu̯ɛjH",
@@ -9058,6 +9137,7 @@ const HAN_DATA = {
       "zh_gl": "mu³¹"
     },
     "ipa": {
+      "yue_bb": "muk̚˧",
       "hmn": "qʰɔ˨˦ mua˧˩",
       "nan_ph": "bak̚˨˦",
       "phm": "*mu̯ɛjH",
@@ -9182,6 +9262,7 @@ const HAN_DATA = {
   },
   "耳": {
     "surface": {
+      "yue_bb": "ŋ̍³³",
       "hmn": "pob ntseg",
       "nan_ph": "hǐ",
       "phm": "*mbræu",
@@ -9285,6 +9366,7 @@ const HAN_DATA = {
       "zh_gl": "e⁵³"
     },
     "ipa": {
+      "yue_bb": "ŋ̍˧˧",
       "hmn": "pɔ˥ ᶯdʐe˧˩",
       "nan_ph": "hi˧˧",
       "phm": "*mbræu",
@@ -9413,6 +9495,7 @@ const HAN_DATA = {
   },
   "口": {
     "surface": {
+      "yue_bb": "hau³³",
       "nan_ph": "kháu",
       "hmn": "qhov ncauj",
       "paa": "*miəŋʔ",
@@ -9517,6 +9600,7 @@ const HAN_DATA = {
       "zh_gl": "kou⁵³"
     },
     "ipa": {
+      "yue_bb": "hau˧˧",
       "nan_ph": "kʰau˥˥˦",
       "hmn": "qʰɔ˨˦ ᶮɟau˥˨",
       "paa": "*miəŋʔ",
@@ -9646,6 +9730,7 @@ const HAN_DATA = {
   },
   "頭": {
     "surface": {
+      "yue_bb": "tʰau²¹³",
       "hmn": "taub hau",
       "nan_ph": "thâu",
       "pst": "*thō",
@@ -9746,6 +9831,7 @@ const HAN_DATA = {
       "pja": "*kasira"
     },
     "ipa": {
+      "yue_bb": "tʰau˨˩˧",
       "hmn": "tau˥ hau˧",
       "nan_ph": "tʰau˨˦",
       "pst": "*thō",
@@ -9871,6 +9957,7 @@ const HAN_DATA = {
   },
   "心": {
     "surface": {
+      "yue_bb": "sɐm⁵⁵",
       "hmn": "plawv",
       "nan_ph": "sim",
       "paa": "*nuːɕ",
@@ -9978,6 +10065,7 @@ const HAN_DATA = {
       "zh_gl": "sin⁴⁴"
     },
     "ipa": {
+      "yue_bb": "sɐm˥˥",
       "hmn": "plaɨ˨˦",
       "nan_ph": "sim˧˧",
       "paa": "*nuːɕ",
@@ -10111,6 +10199,7 @@ const HAN_DATA = {
   },
   "血": {
     "surface": {
+      "yue_bb": "it⁵",
       "hmn": "ntshav",
       "nan_ph": "huih",
       "pst": "*ʔʷīj",
@@ -10214,6 +10303,7 @@ const HAN_DATA = {
       "zh_gl": "xue³¹"
     },
     "ipa": {
+      "yue_bb": "it̚˥",
       "hmn": "ᶯʈʂʰa˨˦",
       "nan_ph": "huiʔ˥",
       "pst": "*ʔʷīj",
@@ -10342,6 +10432,7 @@ const HAN_DATA = {
   },
   "肉": {
     "surface": {
+      "yue_bb": "ȵuk¹²",
       "hmn": "nqaij",
       "nan_ph": "bah",
       "phm": "*ɴɢej",
@@ -10442,6 +10533,7 @@ const HAN_DATA = {
       "zh_gl": "you³¹"
     },
     "ipa": {
+      "yue_bb": "ȵuk̚˩˨",
       "hmn": "ᶰɢai˥˨",
       "nan_ph": "baʔ˥",
       "phm": "*ɴɢej",
@@ -10566,6 +10658,7 @@ const HAN_DATA = {
   },
   "上": {
     "surface": {
+      "yue_bb": "ʃæŋ²¹",
       "hmn": "saum",
       "nan_ph": "siōng",
       "yue": "soeng6",
@@ -10663,6 +10756,7 @@ const HAN_DATA = {
       "zh_gl": "sang²⁴"
     },
     "ipa": {
+      "yue_bb": "ʃæŋ˨˩",
       "hmn": "ʂau˨˩ˀ",
       "nan_ph": "siɔŋ˦˩",
       "yue": "sœːŋ˨",
@@ -10786,6 +10880,7 @@ const HAN_DATA = {
   },
   "下": {
     "surface": {
+      "yue_bb": "hɔ²¹",
       "hmn": "nqis",
       "nan_ph": "hǎ",
       "ptb": "*hwak",
@@ -10881,6 +10976,7 @@ const HAN_DATA = {
       "mnp": "hā"
     },
     "ipa": {
+      "yue_bb": "hɔ˨˩",
       "hmn": "ᶰɢi˨˩",
       "nan_ph": "ha˧˧",
       "ptb": "*hwak",
@@ -11001,6 +11097,7 @@ const HAN_DATA = {
   },
   "中:1": {
     "surface": {
+      "yue_bb": "tʃuŋ⁵⁵",
       "nan_ph": "tiong",
       "hmn": "nruab nrab",
       "ptb": "*(t/d)uŋ ⪤ *(t/d)waŋ",
@@ -11107,6 +11204,7 @@ const HAN_DATA = {
       "zh_gl": "zong⁴⁴"
     },
     "ipa": {
+      "yue_bb": "tʃuŋ˥˥",
       "nan_ph": "tiɔŋ˧˧",
       "hmn": "ᶯɖua˥ ᶯɖa˥",
       "ptb": "*(t/d)uŋ ⪤ *(t/d)waŋ",
@@ -11238,6 +11336,7 @@ const HAN_DATA = {
   },
   "中:2": {
     "surface": {
+      "yue_bb": "tʃuŋ⁵¹",
       "hmn": "ntaus",
       "nan_th": "tsuŋ²¹³",
       "hsn_ld": "jieng³⁵",
@@ -11331,6 +11430,7 @@ const HAN_DATA = {
       "ko_hun": "majeul"
     },
     "ipa": {
+      "yue_bb": "tʃuŋ˥˩",
       "hmn": "ⁿdau˨˩",
       "nan_th": "tsuŋ˨˩˧",
       "hsn_ld": "tɕi̯ɤŋ˧˥",
@@ -11447,6 +11547,7 @@ const HAN_DATA = {
   },
   "央": {
     "surface": {
+      "yue_bb": "jæŋ⁵⁵",
       "nan_ph": "ng",
       "phm": "*ntroŋ",
       "vi_nom": "giữa",
@@ -11536,6 +11637,7 @@ const HAN_DATA = {
       "zh_gl": "yang⁴⁴"
     },
     "ipa": {
+      "yue_bb": "jæŋ˥˥",
       "nan_ph": "ŋ̍˧˧",
       "phm": "*ntroŋ",
       "vi_nom": "zɨə˧ˀ˥",
@@ -11647,6 +11749,7 @@ const HAN_DATA = {
   },
   "左": {
     "surface": {
+      "yue_bb": "to³³",
       "th": "sai",
       "hmn": "sab laug",
       "ptb": "*b(w)ay",
@@ -11752,6 +11855,7 @@ const HAN_DATA = {
       "zh_gl": "zuo⁵³"
     },
     "ipa": {
+      "yue_bb": "to˧˧",
       "th": "saːj˦˥",
       "hmn": "ʂa˥ lau˧˩",
       "ptb": "*b(w)ay",
@@ -11883,6 +11987,7 @@ const HAN_DATA = {
   },
   "右": {
     "surface": {
+      "yue_bb": "jau²¹",
       "th": "khwa",
       "hmn": "sab xis",
       "ptb": "*g-(y/r)a",
@@ -11987,6 +12092,7 @@ const HAN_DATA = {
       "zh_gl": "you²⁴"
     },
     "ipa": {
+      "yue_bb": "jau˨˩",
       "th": "kʰwaː˩˩˦",
       "hmn": "ʂa˥ si˨˩",
       "ptb": "*g-(y/r)a",
@@ -12117,6 +12223,7 @@ const HAN_DATA = {
   },
   "東": {
     "surface": {
+      "yue_bb": "tuŋ⁵⁵",
       "nan_ph": "tang",
       "hmn": "sab hnub tuaj",
       "ptung": "*dʒügün",
@@ -12211,6 +12318,7 @@ const HAN_DATA = {
       "zh_gl": "dong⁴⁴"
     },
     "ipa": {
+      "yue_bb": "tuŋ˥˥",
       "nan_ph": "taŋ˧˧",
       "hmn": "ʂa˥ n̥u˥ tua˥˨",
       "ptung": "*dʒyɡyn",
@@ -12329,6 +12437,7 @@ const HAN_DATA = {
   },
   "西": {
     "surface": {
+      "yue_bb": "sai⁵⁵",
       "nan_ph": "se",
       "hmn": "sab hnub poob",
       "nan_th": "sai³³",
@@ -12424,6 +12533,7 @@ const HAN_DATA = {
       "zh_gl": "si⁴⁴"
     },
     "ipa": {
+      "yue_bb": "sai˥˥",
       "nan_ph": "se˧˧",
       "hmn": "ʂa˥ n̥u˥ pɔ̃˥",
       "nan_th": "sai˧˧",
@@ -12544,6 +12654,7 @@ const HAN_DATA = {
   },
   "南": {
     "surface": {
+      "yue_bb": "nam²¹³",
       "hmn": "sab qab teb",
       "nan_ph": "lâm",
       "hsn_ld": "nann¹³",
@@ -12642,6 +12753,7 @@ const HAN_DATA = {
       "zh_gl": "nan³¹"
     },
     "ipa": {
+      "yue_bb": "nam˨˩˧",
       "hmn": "ʂa˥ qa˥ te˥",
       "nan_ph": "lam˨˦",
       "nan": "lam˨˦",
@@ -12765,6 +12877,7 @@ const HAN_DATA = {
   },
   "北": {
     "surface": {
+      "yue_bb": "pak⁵",
       "nan_ph": "pak",
       "hmn": "sab qaum teb",
       "hsn_ld": "be¹³",
@@ -12867,6 +12980,7 @@ const HAN_DATA = {
       "zh_gl": "be³¹"
     },
     "ipa": {
+      "yue_bb": "pak̚˥",
       "nan_ph": "pak̚˥",
       "hmn": "ʂa˥ qau˨˩ˀ te˥",
       "hsn_ld": "pe̞˩˧",
@@ -12995,6 +13109,7 @@ const HAN_DATA = {
   },
   "行:1": {
     "surface": {
+      "yue_bb": "haŋ²¹³",
       "nan_ph": "kiânn",
       "hmn": "mus",
       "phm": "*n-mʉŋ(X)",
@@ -13100,6 +13215,7 @@ const HAN_DATA = {
       "nan_my": "kiânn"
     },
     "ipa": {
+      "yue_bb": "haŋ˨˩˧",
       "nan_ph": "kiã˨˦",
       "hmn": "mu˨˩",
       "phm": "*n-mʉŋ(X)",
@@ -13230,6 +13346,7 @@ const HAN_DATA = {
   },
   "行:2": {
     "surface": {
+      "yue_bb": "hɔŋ²¹³",
       "nan_ph": "hâng",
       "hmn": "kab",
       "ja_kun": "kudari",
@@ -13322,6 +13439,7 @@ const HAN_DATA = {
       "ko_hun": "hangnyeol"
     },
     "ipa": {
+      "yue_bb": "hɔŋ˨˩˧",
       "nan_ph": "haŋ˨˦",
       "hmn": "ka˥",
       "ja_kun": "kɯdaɾi",
@@ -13438,6 +13556,7 @@ const HAN_DATA = {
   },
   "来": {
     "surface": {
+      "yue_bb": "lɔi²¹³",
       "hmn": "los",
       "nan_ph": "lâi",
       "phm": "*daj",
@@ -13544,6 +13663,7 @@ const HAN_DATA = {
       "nan_hai": "le2"
     },
     "ipa": {
+      "yue_bb": "lɔi˨˩˧",
       "hmn": "lɔ˨˩",
       "nan_ph": "lai˨˦",
       "phm": "*daj",
@@ -13681,6 +13801,7 @@ const HAN_DATA = {
   },
   "去": {
     "surface": {
+      "yue_bb": "wui⁵¹",
       "hmn": "lawm",
       "nan_ph": "khì",
       "nan_my": "khì",
@@ -13784,6 +13905,7 @@ const HAN_DATA = {
       "nan_hai": "hu5"
     },
     "ipa": {
+      "yue_bb": "wui˥˩",
       "hmn": "laɨ˨˩ˀ",
       "nan_ph": "kʰi˦˩",
       "nan_my": "kʰi˧˩",
@@ -13913,6 +14035,7 @@ const HAN_DATA = {
   },
   "見": {
     "surface": {
+      "yue_bb": "kin⁵¹",
       "hmn": "pom",
       "nan_ph": "kìnn",
       "paa": "*jɔl",
@@ -14014,6 +14137,7 @@ const HAN_DATA = {
       "nan_hai": "ki5"
     },
     "ipa": {
+      "yue_bb": "kin˥˩",
       "hmn": "pɔ˨˩ˀ",
       "nan_ph": "kĩ˦˩",
       "paa": "*jɔl",
@@ -14140,6 +14264,7 @@ const HAN_DATA = {
   },
   "聞": {
     "surface": {
+      "yue_bb": "man²¹³",
       "hmn": "hnov",
       "ptb": "*s-ta-s ⪤ *ta-n",
       "paa": "*cmVŋ",
@@ -14239,6 +14364,7 @@ const HAN_DATA = {
       "zh_gl": "wen³¹"
     },
     "ipa": {
+      "yue_bb": "man˨˩˧",
       "hmn": "n̥ɔ˨˦",
       "ptb": "*s-ta-s ⪤ *ta-n",
       "paa": "*cmVŋ",
@@ -14362,6 +14488,7 @@ const HAN_DATA = {
   },
   "食": {
     "surface": {
+      "yue_bb": "ʃɛk³",
       "hmn": "noj",
       "nan_ph": "tsia̍h",
       "nan_th": "tsiaʔ⁵",
@@ -14461,6 +14588,7 @@ const HAN_DATA = {
       "nan_te": "ziah8"
     },
     "ipa": {
+      "yue_bb": "ʃɛk̚˧",
       "hmn": "nɔ˥˨",
       "nan_ph": "tsiaʔ˨˦",
       "nan_th": "tsiaʔ˥",
@@ -14586,6 +14714,7 @@ const HAN_DATA = {
   },
   "飲": {
     "surface": {
+      "yue_bb": "ȵɐm³³",
       "hmn": "haus",
       "ptb": "*m/s-tuŋ",
       "za_sd": "gwn",
@@ -14686,6 +14815,7 @@ const HAN_DATA = {
       "zh_gl": "yin⁵³"
     },
     "ipa": {
+      "yue_bb": "ȵɐm˧˧",
       "hmn": "hau˨˩",
       "nan": "im˥˧",
       "ptb": "*m/s-tuŋ",
@@ -14811,6 +14941,7 @@ const HAN_DATA = {
   },
   "走": {
     "surface": {
+      "yue_bb": "tsau³³",
       "hmn": "khiav",
       "nan_ph": "tsáu",
       "paa": "*duːʔ",
@@ -14907,6 +15038,7 @@ const HAN_DATA = {
       "zh_gl": "zou⁵³"
     },
     "ipa": {
+      "yue_bb": "tsau˧˧",
       "hmn": "kʰia˨˦",
       "nan_ph": "tsau˥˥˦",
       "paa": "*duːʔ",
@@ -15027,6 +15159,7 @@ const HAN_DATA = {
   },
   "坐": {
     "surface": {
+      "yue_bb": "tsʰo³³",
       "hmn": "zaum",
       "nan_ph": "tsě",
       "pja": "*wo-",
@@ -15126,6 +15259,7 @@ const HAN_DATA = {
       "zh_gl": "zuo²⁴"
     },
     "ipa": {
+      "yue_bb": "tsʰo˧˧",
       "hmn": "ʐau˨˩ˀ",
       "nan_ph": "tse˧˧",
       "pja": "*wo-",
@@ -15250,6 +15384,7 @@ const HAN_DATA = {
   },
   "立": {
     "surface": {
+      "yue_bb": "lɐp¹²",
       "nan_ph": "li̍p",
       "hmn": "sawv ntsug",
       "ptb": "*g-r(y)ap",
@@ -15354,6 +15489,7 @@ const HAN_DATA = {
       "zh_gl": "li³¹"
     },
     "ipa": {
+      "yue_bb": "lɐp̚˩˨",
       "nan_ph": "lip̚˨˦",
       "hmn": "ʂaɨ˨˦ ᶯdʐu˧˩",
       "ptb": "*g-r(y)ap",
@@ -15483,6 +15619,7 @@ const HAN_DATA = {
   },
   "我": {
     "surface": {
+      "yue_bb": "ŋo³³",
       "hmn": "kuv",
       "nan_ph": "guá",
       "bfs": "ŋo6",
@@ -15584,6 +15721,7 @@ const HAN_DATA = {
       "ptai": "*kuː.A"
     },
     "ipa": {
+      "yue_bb": "ŋo˧˧",
       "hmn": "ku˨˦",
       "nan_ph": "ɡua˥˥˦",
       "bfs": "ŋo˧˩",
@@ -15709,6 +15847,7 @@ const HAN_DATA = {
   },
   "大": {
     "surface": {
+      "yue_bb": "tɔi²¹",
       "nan_ph": "tāi",
       "hmn": "loj",
       "txg": "ljịj2",
@@ -15810,6 +15949,7 @@ const HAN_DATA = {
       "ptai": "*hluəŋ.A"
     },
     "ipa": {
+      "yue_bb": "tɔi˨˩",
       "nan_ph": "tai˦˩",
       "hmn": "lɔ˥˨",
       "txg": "ljịj˨",
@@ -15935,6 +16075,7 @@ const HAN_DATA = {
   },
   "白": {
     "surface": {
+      "yue_bb": "pʰak¹",
       "hmn": "dawb",
       "nan_ph": "pia̍k",
       "txg": "phiow1",
@@ -16039,6 +16180,7 @@ const HAN_DATA = {
       "zh_cd": "be²¹"
     },
     "ipa": {
+      "yue_bb": "pʰak̚˩",
       "hmn": "daɨ˥",
       "nan_ph": "piak̚˨˦",
       "txg": "pʰiow˩",
@@ -16166,6 +16308,7 @@ const HAN_DATA = {
   },
   "茶": {
     "surface": {
+      "yue_bb": "tʃʰɔ²¹³",
       "hmn": "tshuaj yej",
       "nan_ph": "tê",
       "txg": "tsə̣1",
@@ -16262,6 +16405,7 @@ const HAN_DATA = {
       "zh_cd": "ca²¹"
     },
     "ipa": {
+      "yue_bb": "tʃʰɔ˨˩˧",
       "hmn": "tʂʰua˥˨ je˥˨",
       "nan_ph": "te˨˦",
       "txg": "tsə̣˩",
@@ -16379,6 +16523,7 @@ const HAN_DATA = {
   },
   "飛": {
     "surface": {
+      "yue_bb": "fei⁵⁵",
       "hmn": "ya",
       "nan_ph": "pe",
       "bfs": "fv̩1",
@@ -16480,6 +16625,7 @@ const HAN_DATA = {
       "zh_cd": "fei⁵⁵"
     },
     "ipa": {
+      "yue_bb": "fei˥˥",
       "hmn": "ʝa˧",
       "nan_ph": "pe˧˧",
       "bfs": "fv̩˥",
@@ -16604,6 +16750,7 @@ const HAN_DATA = {
   },
   "無": {
     "surface": {
+      "yue_bb": "wu²¹³",
       "nan_ph": "bô",
       "ko_mid": "mwu",
       "txg": "mjij1",
@@ -16693,6 +16840,7 @@ const HAN_DATA = {
       "zh_cd": "vu²¹"
     },
     "ipa": {
+      "yue_bb": "wu˨˩˧",
       "nan_ph": "bo˨˦",
       "ko_mid": "mu˩",
       "txg": "mjij˩",
@@ -16802,6 +16950,7 @@ const HAN_DATA = {
   },
   "兒": {
     "surface": {
+      "yue_bb": "ȵi⁵⁵",
       "nan_ph": "lî",
       "hmn": "menyuam",
       "txg": "gji2",
@@ -16899,6 +17048,7 @@ const HAN_DATA = {
       "zh_cd": "er²¹"
     },
     "ipa": {
+      "yue_bb": "ȵi˥˥",
       "nan_ph": "li˨˦",
       "hmn": "me˧ ɲua˨˩ˀ",
       "txg": "ɡji˨",
@@ -17019,6 +17169,7 @@ const HAN_DATA = {
   },
   "黃": {
     "surface": {
+      "yue_bb": "wɔŋ²¹³",
       "hmn": "daj",
       "nan_ph": "n̂g",
       "bfs": "ŋv̩2",
@@ -17119,6 +17270,7 @@ const HAN_DATA = {
       "zh_cd": "huang²¹"
     },
     "ipa": {
+      "yue_bb": "wɔŋ˨˩˧",
       "hmn": "da˥˨",
       "nan_ph": "ŋ̍˨˦",
       "bfs": "ŋv̩˨˩",
@@ -17241,6 +17393,7 @@ const HAN_DATA = {
   },
   "家": {
     "surface": {
+      "yue_bb": "kɔ⁵⁵",
       "nan_ph": "ka",
       "hmn": "tsev",
       "ko_mid": "ka",
@@ -17342,6 +17495,7 @@ const HAN_DATA = {
       "zh_cd": "jia⁵⁵"
     },
     "ipa": {
+      "yue_bb": "kɔ˥˥",
       "nan_ph": "ka˧˧",
       "hmn": "tʂe˨˦",
       "ko_mid": "ka˩",
@@ -17466,6 +17620,7 @@ const HAN_DATA = {
   },
   "生": {
     "surface": {
+      "yue_bb": "ʃaŋ⁵⁵",
       "hmn": "yug los",
       "nan_ph": "sng",
       "txg": "we̱1",
@@ -17567,6 +17722,7 @@ const HAN_DATA = {
       "zh_cd": "sen⁵⁵"
     },
     "ipa": {
+      "yue_bb": "ʃaŋ˥˥",
       "hmn": "ju˧˩ lɔ˨˩",
       "nan_ph": "sŋ̍˧˧",
       "txg": "we̱˩",
@@ -17692,6 +17848,7 @@ const HAN_DATA = {
   },
   "不": {
     "surface": {
+      "yue_bb": "pat⁵",
       "nan_ph": "put",
       "hmn": "tsis",
       "txg": "mji1",
@@ -17783,6 +17940,7 @@ const HAN_DATA = {
       "zh_cd": "bu²¹"
     },
     "ipa": {
+      "yue_bb": "pat̚˥",
       "nan_ph": "put̚˥",
       "hmn": "tʂi˨˩",
       "txg": "mji˩",
@@ -17896,6 +18054,7 @@ const HAN_DATA = {
   },
   "青": {
     "surface": {
+      "yue_bb": "tsʰɛŋ⁵⁵",
       "hmn": "ntsuab",
       "nan_ph": "tshinn",
       "bfs": "tɕʰɛ1",
@@ -17994,6 +18153,7 @@ const HAN_DATA = {
       "zh_cd": "qin⁵⁵"
     },
     "ipa": {
+      "yue_bb": "tsʰɛŋ˥˥",
       "hmn": "ᶯdʐua˥",
       "nan_ph": "tsʰĩ˧˧",
       "bfs": "tɕʰɛ˥",
@@ -18115,6 +18275,7 @@ const HAN_DATA = {
   },
   "紅": {
     "surface": {
+      "yue_bb": "huŋ²¹³",
       "nan_ph": "hông",
       "hmn": "liab",
       "ko_mid": "hhwong",
@@ -18215,6 +18376,7 @@ const HAN_DATA = {
       "zh_cd": "hong²¹"
     },
     "ipa": {
+      "yue_bb": "huŋ˨˩˧",
       "nan_ph": "hɔŋ˨˦",
       "hmn": "lia˥",
       "ko_mid": "ɣoŋ˩",
@@ -18339,6 +18501,7 @@ const HAN_DATA = {
   },
   "黑": {
     "surface": {
+      "yue_bb": "hak⁵",
       "hmn": "dub",
       "nan_ph": "oo",
       "txg": "nja̱1",
@@ -18441,6 +18604,7 @@ const HAN_DATA = {
       "zh_cd": "he²¹"
     },
     "ipa": {
+      "yue_bb": "hak̚˥",
       "hmn": "du˥",
       "nan_ph": "ɔ˧˧",
       "txg": "nja̱˩",
@@ -18567,6 +18731,7 @@ const HAN_DATA = {
   },
   "知": {
     "surface": {
+      "yue_bb": "tʃi⁵⁵",
       "hmn": "paub",
       "nan_ph": "tsai",
       "ko_mid": "ti",
@@ -18670,6 +18835,7 @@ const HAN_DATA = {
       "zh_cd": "zi⁵⁵"
     },
     "ipa": {
+      "yue_bb": "tʃi˥˥",
       "hmn": "pau˥",
       "nan_ph": "tsai˧˧",
       "ko_mid": "ti˩",
@@ -18796,6 +18962,7 @@ const HAN_DATA = {
   },
   "雨": {
     "surface": {
+      "yue_bb": "ji²³",
       "hmn": "nag",
       "nan_ph": "hǒo",
       "bfs": "vu4",
@@ -18897,6 +19064,7 @@ const HAN_DATA = {
       "zh_cd": "yu⁵³"
     },
     "ipa": {
+      "yue_bb": "ji˨˧",
       "hmn": "na˧˩",
       "nan_ph": "hɔ˧˧",
       "bfs": "vu˧",
@@ -19021,6 +19189,7 @@ const HAN_DATA = {
   },
   "石": {
     "surface": {
+      "yue_bb": "ʃɛk³",
       "hmn": "pob zeb",
       "nan_ph": "tsio̍h",
       "bfs": "tso8",
@@ -19125,6 +19294,7 @@ const HAN_DATA = {
       "zh_cd": "si²¹"
     },
     "ipa": {
+      "yue_bb": "ʃɛk̚˧",
       "hmn": "pɔ˥ ʐe˥",
       "nan_ph": "tsioʔ˨˦",
       "bfs": "tso˦˨",
@@ -19252,6 +19422,7 @@ const HAN_DATA = {
   },
   "死": {
     "surface": {
+      "yue_bb": "sei³³",
       "hmn": "tuag",
       "nan_ph": "sí",
       "txg": "sjɨ1",
@@ -19354,6 +19525,7 @@ const HAN_DATA = {
       "zh_cd": "si⁵³"
     },
     "ipa": {
+      "yue_bb": "sei˧˧",
       "hmn": "tua˧˩",
       "nan_ph": "si˥˥˦",
       "txg": "sjɨ˩",
@@ -19479,6 +19651,7 @@ const HAN_DATA = {
   },
   "你": {
     "surface": {
+      "yue_bb": "nai³³",
       "hmn": "koj",
       "nan_ph": "lí",
       "za": "ni³⁴",
@@ -19569,6 +19742,7 @@ const HAN_DATA = {
       "zh": "nǐ"
     },
     "ipa": {
+      "yue_bb": "nai˧˧",
       "hmn": "kɔ˥˨",
       "nan_ph": "li˥˥˦",
       "za": "ni˧˦",
@@ -19681,6 +19855,7 @@ const HAN_DATA = {
   },
   "小": {
     "surface": {
+      "yue_bb": "ʃiu³³",
       "nan_ph": "siáu",
       "hmn": "me",
       "za": "ɬiu⁴⁵",
@@ -19779,6 +19954,7 @@ const HAN_DATA = {
       "zh": "xiǎo"
     },
     "ipa": {
+      "yue_bb": "ʃiu˧˧",
       "nan_ph": "siau˥˥˦",
       "hmn": "me˧",
       "za": "ɬiu˦˥",
@@ -19900,6 +20076,7 @@ const HAN_DATA = {
   },
   "多": {
     "surface": {
+      "yue_bb": "to⁵⁵",
       "th": "lai",
       "hmn": "ntau",
       "nan_ph": "tsuē",
@@ -20002,6 +20179,7 @@ const HAN_DATA = {
       "zh": "duō"
     },
     "ipa": {
+      "yue_bb": "to˥˥",
       "th": "laːj˩˩˦",
       "hmn": "ⁿdau˧",
       "nan_ph": "tsue˦˩",
@@ -20128,6 +20306,7 @@ const HAN_DATA = {
   },
   "個": {
     "surface": {
+      "yue_bb": "ko⁵¹",
       "hmn": "lub",
       "nan_ph": "kò",
       "za": "kɔ¹¹",
@@ -20219,6 +20398,7 @@ const HAN_DATA = {
       "zh": "gè"
     },
     "ipa": {
+      "yue_bb": "ko˥˩",
       "hmn": "lu˥",
       "nan_ph": "ko˦˩",
       "za": "kɔ˩˩",
@@ -20329,6 +20509,7 @@ const HAN_DATA = {
   },
   "熱": {
     "surface": {
+      "yue_bb": "ȵit¹",
       "hmn": "kub",
       "nan_ph": "lia̍t",
       "bfs": "ȵi7",
@@ -20429,6 +20610,7 @@ const HAN_DATA = {
       "zh": "rè"
     },
     "ipa": {
+      "yue_bb": "ȵit̚˩",
       "hmn": "ku˥",
       "nan_ph": "liɛt̚˨˦",
       "bfs": "ȵi˦",
@@ -20552,6 +20734,7 @@ const HAN_DATA = {
   },
   "鼻": {
     "surface": {
+      "yue_bb": "pei²¹",
       "hmn": "ntswg",
       "nan_ph": "phī",
       "za": "pʰuət¹¹",
@@ -20652,6 +20835,7 @@ const HAN_DATA = {
       "zh": "bí"
     },
     "ipa": {
+      "yue_bb": "pei˨˩",
       "hmn": "ᶯdʐɨ˧˩",
       "nan_ph": "pʰi˦˩",
       "za": "pʰuət̚˩˩",
@@ -20775,6 +20959,7 @@ const HAN_DATA = {
   },
   "長:1": {
     "surface": {
+      "yue_bb": "tʃʰæŋ²¹³",
       "nan_ph": "tn̂g",
       "hmn": "ntev",
       "txg": "zjir2",
@@ -20880,6 +21065,7 @@ const HAN_DATA = {
       "zh": "cháng"
     },
     "ipa": {
+      "yue_bb": "tʃʰæŋ˨˩˧",
       "nan_ph": "tŋ̍˨˦",
       "hmn": "ⁿde˨˦",
       "txg": "zjir˨",
@@ -21010,6 +21196,7 @@ const HAN_DATA = {
   },
   "長:2": {
     "surface": {
+      "yue_bb": "tʃæŋ³³",
       "hmn": "hlob",
       "nan_ph": "tiúnn",
       "txg": "dzja1",
@@ -21103,6 +21290,7 @@ const HAN_DATA = {
       "zh": "zhǎng"
     },
     "ipa": {
+      "yue_bb": "tʃæŋ˧˧",
       "hmn": "ɬɔ˥",
       "nan_ph": "tiũ˥˥˦",
       "txg": "dzja˩",
@@ -21218,6 +21406,7 @@ const HAN_DATA = {
   },
   "遠": {
     "surface": {
+      "yue_bb": "jin²³",
       "hmn": "deb",
       "nan_ph": "uán",
       "ko_mid": ":ngwen",
@@ -21319,6 +21508,7 @@ const HAN_DATA = {
       "zh": "yuǎn"
     },
     "ipa": {
+      "yue_bb": "jin˨˧",
       "hmn": "de˥",
       "nan_ph": "uan˥˥˦",
       "ko_mid": "ŋwən˩˥",
@@ -21443,6 +21633,7 @@ const HAN_DATA = {
   },
   "老": {
     "surface": {
+      "yue_bb": "lɐu²³",
       "hmn": "laus",
       "nan_ph": "lǎu",
       "txg": "nar2",
@@ -21545,6 +21736,7 @@ const HAN_DATA = {
       "zh": "lǎo"
     },
     "ipa": {
+      "yue_bb": "lɐu˨˧",
       "hmn": "lau˨˩",
       "nan_ph": "lau˧˧",
       "txg": "nar˨",
@@ -21670,6 +21862,7 @@ const HAN_DATA = {
   },
   "冷": {
     "surface": {
+      "yue_bb": "laŋ²³",
       "hmn": "no",
       "och": "*[r]ˤeŋʔ",
       "za": "leːŋ³⁴",
@@ -21767,6 +21960,7 @@ const HAN_DATA = {
       "zh": "lěng"
     },
     "ipa": {
+      "yue_bb": "laŋ˨˧",
       "hmn": "nɔ˧",
       "och": "*[r]ˤeŋʔ",
       "za": "leːŋ˧˦",
@@ -21886,6 +22080,7 @@ const HAN_DATA = {
   },
   "香": {
     "surface": {
+      "yue_bb": "hæŋ⁵⁵",
       "hmn": "qab",
       "nan_ph": "hiong",
       "txg": "lji2",
@@ -21982,6 +22177,7 @@ const HAN_DATA = {
       "zh": "xiāng"
     },
     "ipa": {
+      "yue_bb": "hæŋ˥˥",
       "hmn": "qa˥",
       "nan_ph": "hiɔŋ˧˧",
       "txg": "lji˨",
@@ -22100,6 +22296,7 @@ const HAN_DATA = {
   },
   "年": {
     "surface": {
+      "yue_bb": "nin⁵⁵",
       "nan_ph": "nî",
       "hmn": "xyoo",
       "za": "neːn³³²",
@@ -22205,6 +22402,7 @@ const HAN_DATA = {
       "zh": "nián"
     },
     "ipa": {
+      "yue_bb": "nin˥˥",
       "nan_ph": "nĩ˨˦",
       "hmn": "çɔ̃˧",
       "za": "neːn˧˧˨",
@@ -22335,6 +22533,7 @@ const HAN_DATA = {
   },
   "女": {
     "surface": {
+      "yue_bb": "nui²³",
       "nan_ph": "lí",
       "hmn": "poj niam",
       "txg": "mjịj1",
@@ -22436,6 +22635,7 @@ const HAN_DATA = {
       "ptai": "*meː.B"
     },
     "ipa": {
+      "yue_bb": "nui˨˧",
       "nan_ph": "li˥˥˦",
       "hmn": "pɔ˥˨ nia˨˩ˀ",
       "txg": "mjịj˩",
@@ -22559,6 +22759,7 @@ const HAN_DATA = {
   },
   "飯": {
     "surface": {
+      "yue_bb": "fɔn²¹",
       "hmn": "mov",
       "nan_ph": "pn̄g",
       "ko_mid": "·ppen",
@@ -22658,6 +22859,7 @@ const HAN_DATA = {
       "zh": "fàn"
     },
     "ipa": {
+      "yue_bb": "fɔn˨˩",
       "hmn": "mɔ˨˦",
       "nan_ph": "pŋ̍˦˩",
       "ko_mid": "p͈ən˥",
@@ -22780,6 +22982,7 @@ const HAN_DATA = {
   },
   "雪": {
     "surface": {
+      "yue_bb": "sit⁵",
       "hmn": "daus",
       "nan_ph": "seh",
       "txg": "wjị1",
@@ -22882,6 +23085,7 @@ const HAN_DATA = {
       "zh": "xuě"
     },
     "ipa": {
+      "yue_bb": "sit̚˥",
       "hmn": "dau˨˩",
       "nan_ph": "seʔ˥",
       "txg": "wjị˩",
@@ -23008,6 +23212,7 @@ const HAN_DATA = {
   },
   "綠": {
     "surface": {
+      "yue_bb": "luk³",
       "hmn": "ntsuab",
       "nan_ph": "lia̍k",
       "ko_mid": "·lok",
@@ -23105,6 +23310,7 @@ const HAN_DATA = {
       "zh": "lǜ"
     },
     "ipa": {
+      "yue_bb": "luk̚˧",
       "hmn": "ᶯdʐua˥",
       "nan_ph": "liak̚˨˦",
       "ko_mid": "lok̚˥",
@@ -23224,6 +23430,7 @@ const HAN_DATA = {
   },
   "灰": {
     "surface": {
+      "yue_bb": "wui⁵⁵",
       "nan_ph": "he",
       "hmn": "tshauv",
       "txg": "lhjwạ1",
@@ -23324,6 +23531,7 @@ const HAN_DATA = {
       "zh": "huī"
     },
     "ipa": {
+      "yue_bb": "wui˥˥",
       "nan_ph": "he˧˧",
       "hmn": "ʈʂʰau˨˦",
       "txg": "l̥jwạ˩",
@@ -23447,6 +23655,7 @@ const HAN_DATA = {
   },
   "雞": {
     "surface": {
+      "yue_bb": "kai⁵⁵",
       "th": "kai",
       "hmn": "qaib",
       "nan_ph": "kue",
@@ -23550,6 +23759,7 @@ const HAN_DATA = {
       "zh": "jī"
     },
     "ipa": {
+      "yue_bb": "kai˥˥",
       "th": "kaj˨˩",
       "hmn": "qai˥",
       "nan_ph": "kue˧˧",
@@ -23677,6 +23887,7 @@ const HAN_DATA = {
   },
   "豬": {
     "surface": {
+      "yue_bb": "tʃi⁵⁵",
       "hmn": "npua",
       "nan_ph": "ti",
       "ko_mid": "tye",
@@ -23780,6 +23991,7 @@ const HAN_DATA = {
       "zh": "zhū"
     },
     "ipa": {
+      "yue_bb": "tʃi˥˥",
       "hmn": "ᵐbua˧",
       "nan_ph": "ti˧˧",
       "ko_mid": "tjə˩",
@@ -23907,6 +24119,7 @@ const HAN_DATA = {
   },
   "蛇": {
     "surface": {
+      "yue_bb": "ʃiɛ²¹³",
       "hmn": "nab",
       "nan_ph": "tsuâ",
       "ko_mid": "ssya",
@@ -24010,6 +24223,7 @@ const HAN_DATA = {
       "zh": "shé"
     },
     "ipa": {
+      "yue_bb": "ʃiɛ˨˩˧",
       "hmn": "na˥",
       "nan_ph": "tsua˨˦",
       "ko_mid": "s͈ja˩",
@@ -24138,6 +24352,7 @@ const HAN_DATA = {
   },
   "牙": {
     "surface": {
+      "yue_bb": "ŋɔ²¹³",
       "th": "nga",
       "hmn": "hniav",
       "nan_ph": "gâ",
@@ -24244,6 +24459,7 @@ const HAN_DATA = {
       "zh": "yá"
     },
     "ipa": {
+      "yue_bb": "ŋɔ˨˩˧",
       "th": "ŋaː˧",
       "hmn": "n̥ia˨˦",
       "nan_ph": "ɡa˨˦",
@@ -24375,6 +24591,7 @@ const HAN_DATA = {
   },
   "錢": {
     "surface": {
+      "yue_bb": "tsʰin²¹³",
       "th": "sin",
       "hmn": "nyiaj",
       "nan_ph": "tsînn",
@@ -24471,6 +24688,7 @@ const HAN_DATA = {
       "zh": "qián"
     },
     "ipa": {
+      "yue_bb": "tsʰin˨˩˧",
       "th": "sin˩˩˦",
       "hmn": "ɲia˥˨",
       "nan_ph": "tsĩ˨˦",
@@ -24591,6 +24809,7 @@ const HAN_DATA = {
   },
   "門": {
     "surface": {
+      "yue_bb": "mun²¹³",
       "hmn": "qhov rooj",
       "nan_ph": "mn̂g",
       "za": "mun³³²",
@@ -24692,6 +24911,7 @@ const HAN_DATA = {
       "zh": "mén"
     },
     "ipa": {
+      "yue_bb": "mun˨˩˧",
       "hmn": "qʰɔ˨˦ ʈɔ̃˥˨",
       "nan_ph": "mŋ̍˨˦",
       "za": "mun˧˧˨",
@@ -24817,6 +25037,7 @@ const HAN_DATA = {
   },
   "有": {
     "surface": {
+      "yue_bb": "jau²³",
       "hmn": "muaj",
       "nan_ph": "iú",
       "ko_mid": ":ngwuw",
@@ -24918,6 +25139,7 @@ const HAN_DATA = {
       "zh": "yǒu"
     },
     "ipa": {
+      "yue_bb": "jau˨˧",
       "hmn": "mua˥˨",
       "nan_ph": "iu˥˥˦",
       "ko_mid": "ŋuw˩˥",
@@ -25043,6 +25265,7 @@ const HAN_DATA = {
   },
   "鐵": {
     "surface": {
+      "yue_bb": "tʰit⁵",
       "hmn": "hlau",
       "nan_ph": "thih",
       "ko_mid": "·thyelq",
@@ -25145,6 +25368,7 @@ const HAN_DATA = {
       "zh": "tiě"
     },
     "ipa": {
+      "yue_bb": "tʰit̚˥",
       "hmn": "ɬau˧",
       "nan_ph": "tʰiʔ˥",
       "ko_mid": "tʰjəlʔ˥",
@@ -25271,6 +25495,7 @@ const HAN_DATA = {
   },
   "百": {
     "surface": {
+      "yue_bb": "pak³",
       "hmn": "pua",
       "nan_ph": "pah",
       "yue_gz": "bak3",
@@ -25369,6 +25594,7 @@ const HAN_DATA = {
       "za_sd": "bak"
     },
     "ipa": {
+      "yue_bb": "pak̚˧",
       "hmn": "pua˧",
       "nan_ph": "paʔ˥",
       "yue_gz": "ɓak̚˧˧",
@@ -25491,6 +25717,7 @@ const HAN_DATA = {
   },
   "千": {
     "surface": {
+      "yue_bb": "tsʰin⁵⁵",
       "hmn": "txhiab",
       "nan_ph": "tshing",
       "bfs": "tɕʰi1",
@@ -25588,6 +25815,7 @@ const HAN_DATA = {
       "za_sd": "cien"
     },
     "ipa": {
+      "yue_bb": "tsʰin˥˥",
       "hmn": "tsʰia˥",
       "nan_ph": "tsʰiɪŋ˧˧",
       "bfs": "tɕʰi˥",
@@ -25709,6 +25937,7 @@ const HAN_DATA = {
   },
   "萬": {
     "surface": {
+      "yue_bb": "mɔn²¹",
       "nan_ph": "bān",
       "yue_gz": "maan6",
       "bfs": "ŋv̩5",
@@ -25806,6 +26035,7 @@ const HAN_DATA = {
       "za_sd": "fanh"
     },
     "ipa": {
+      "yue_bb": "mɔn˨˩",
       "nan_ph": "ban˦˩",
       "yue_gz": "maːn˨˩",
       "bfs": "ŋv̩˦˨",
@@ -25927,6 +26157,7 @@ const HAN_DATA = {
   },
   "鼠": {
     "surface": {
+      "yue_bb": "ʃi³³",
       "hmn": "nas",
       "nan_ph": "tshí",
       "yue_gz": "si2",
@@ -26023,6 +26254,7 @@ const HAN_DATA = {
       "za_sd": "nou"
     },
     "ipa": {
+      "yue_bb": "ʃi˧˧",
       "hmn": "na˨˩",
       "nan_ph": "tsʰi˥˥˦",
       "yue_gz": "si˧˥",
@@ -26142,6 +26374,7 @@ const HAN_DATA = {
   },
   "兔": {
     "surface": {
+      "yue_bb": "tʰu⁵¹",
       "hmn": "luav",
       "yue_gz": "tuou3",
       "ko_mid": "·thwo",
@@ -26236,6 +26469,7 @@ const HAN_DATA = {
       "za_sd": "doq"
     },
     "ipa": {
+      "yue_bb": "tʰu˥˩",
       "hmn": "lua˨˦",
       "yue_gz": "tʰu̯ɔw˧˧",
       "ko_mid": "tʰo˥",
@@ -26354,6 +26588,7 @@ const HAN_DATA = {
   },
   "猴": {
     "surface": {
+      "yue_bb": "hau²¹³",
       "nan_ph": "kâu",
       "hmn": "liab",
       "bfs": "ou2",
@@ -26444,6 +26679,7 @@ const HAN_DATA = {
       "za_sd": "lingz"
     },
     "ipa": {
+      "yue_bb": "hau˨˩˧",
       "nan_ph": "kau˨˦",
       "hmn": "lia˥",
       "bfs": "ou˨˩",
@@ -26556,6 +26792,7 @@ const HAN_DATA = {
   },
   "骨": {
     "surface": {
+      "yue_bb": "kwat⁵",
       "nan_ph": "kut",
       "hmn": "pob txha",
       "bfs": "kua7",
@@ -26656,6 +26893,7 @@ const HAN_DATA = {
       "za_sd": "ndok"
     },
     "ipa": {
+      "yue_bb": "kwat̚˥",
       "nan_ph": "kut̚˥",
       "hmn": "pɔ˥ tsʰa˧",
       "bfs": "kua˦",
@@ -26780,6 +27018,7 @@ const HAN_DATA = {
   },
   "舌": {
     "surface": {
+      "yue_bb": "ʃit¹",
       "hmn": "nplaig",
       "bfs": "tse8",
       "gan_yc": "ʃeʔ⁴",
@@ -26878,6 +27117,7 @@ const HAN_DATA = {
       "za_sd": "linx"
     },
     "ipa": {
+      "yue_bb": "ʃit̚˩",
       "hmn": "ᵐblai˧˩",
       "bfs": "tse˦˨",
       "gan_yc": "ʃeʔ˦",
@@ -27000,6 +27240,7 @@ const HAN_DATA = {
   },
   "毛": {
     "surface": {
+      "yue_bb": "mɐu²¹³",
       "hmn": "plaub",
       "nan_ph": "môo",
       "ko_mid": "mwow",
@@ -27100,6 +27341,7 @@ const HAN_DATA = {
       "za_sd": "bwn"
     },
     "ipa": {
+      "yue_bb": "mɐu˨˩˧",
       "hmn": "plau˥",
       "nan_ph": "mɔ˨˦",
       "ko_mid": "mow˩",
@@ -27223,6 +27465,7 @@ const HAN_DATA = {
   },
   "男": {
     "surface": {
+      "yue_bb": "nam²¹³",
       "nan_ph": "lâm",
       "hmn": "txiv neej",
       "gan_yc": "lan³³",
@@ -27312,6 +27555,7 @@ const HAN_DATA = {
       "za_sd": "sai"
     },
     "ipa": {
+      "yue_bb": "nam˨˩˧",
       "nan_ph": "lam˨˦",
       "hmn": "tsi˨˦ nẽ˥˨",
       "gan_yc": "lan˧˧",
@@ -27423,6 +27667,7 @@ const HAN_DATA = {
   },
   "父": {
     "surface": {
+      "yue_bb": "fu²¹",
       "nan_ph": "hǔ",
       "hmn": "txiv",
       "yue_gz": "fu6",
@@ -27518,6 +27763,7 @@ const HAN_DATA = {
       "za_sd": "boh"
     },
     "ipa": {
+      "yue_bb": "fu˨˩",
       "nan_ph": "hu˧˧",
       "hmn": "tsi˨˦",
       "yue_gz": "fʋ̩˨˩",
@@ -27637,6 +27883,7 @@ const HAN_DATA = {
   },
   "母": {
     "surface": {
+      "yue_bb": "m̩³³",
       "hmn": "niam",
       "nan_ph": "bú",
       "wuu_hz": "mu3",
@@ -27733,6 +27980,7 @@ const HAN_DATA = {
       "za_sd": "meh"
     },
     "ipa": {
+      "yue_bb": "m̩˧˧",
       "hmn": "nia˨˩ˀ",
       "nan_ph": "bu˥˥˦",
       "wuu_hz": "mu˥˧",
@@ -27853,6 +28101,7 @@ const HAN_DATA = {
   },
   "紫": {
     "surface": {
+      "yue_bb": "tsei³³",
       "nan_ph": "tsí",
       "zh_km": "zi⁵³",
       "gan_yc": "tsɿ²¹",
@@ -27940,6 +28189,7 @@ const HAN_DATA = {
       "za": "tɕi⁴⁵"
     },
     "ipa": {
+      "yue_bb": "tsei˧˧",
       "nan_ph": "tsi˥˥˦",
       "zh_km": "tsɿ˥˧",
       "gan_yc": "tsɿ˨˩",
@@ -28048,6 +28298,7 @@ const HAN_DATA = {
   },
   "金": {
     "surface": {
+      "yue_bb": "kɐm⁵⁵",
       "hmn": "kub",
       "nan_ph": "kim",
       "bfs": "tɕe1",
@@ -28145,6 +28396,7 @@ const HAN_DATA = {
       "za_sd": "gim"
     },
     "ipa": {
+      "yue_bb": "kɐm˥˥",
       "hmn": "ku˥",
       "nan_ph": "kim˧˧",
       "bfs": "tɕe˥",
@@ -28265,6 +28517,7 @@ const HAN_DATA = {
   },
   "高": {
     "surface": {
+      "yue_bb": "kɐu⁵⁵",
       "hmn": "siab",
       "nan_ph": "kuînn",
       "ko_mid": "kwow",
@@ -28360,6 +28613,7 @@ const HAN_DATA = {
       "za_sd": "sang"
     },
     "ipa": {
+      "yue_bb": "kɐu˥˥",
       "hmn": "ʂia˥",
       "nan_ph": "kuĩ˨˦",
       "ko_mid": "kow˩",
@@ -28477,6 +28731,7 @@ const HAN_DATA = {
   },
   "新": {
     "surface": {
+      "yue_bb": "san⁵⁵",
       "hmn": "tshiab",
       "nan_ph": "sin",
       "yue_gz": "slan1",
@@ -28576,6 +28831,7 @@ const HAN_DATA = {
       "za_sd": "moq"
     },
     "ipa": {
+      "yue_bb": "san˥˥",
       "hmn": "tʂʰia˥",
       "nan_ph": "sin˧˧",
       "yue_gz": "ɬɐn˥˨",
@@ -28699,6 +28955,7 @@ const HAN_DATA = {
   },
   "好": {
     "surface": {
+      "yue_bb": "hɐu³³",
       "hmn": "zoo",
       "nan_ph": "hó",
       "ko_mid": ":hwow",
@@ -28793,6 +29050,7 @@ const HAN_DATA = {
       "za_sd": "ndei"
     },
     "ipa": {
+      "yue_bb": "hɐu˧˧",
       "hmn": "ʐɔ̃˧",
       "nan_ph": "ho˥˥˦",
       "ko_mid": "how˩˥",
@@ -28909,6 +29167,7 @@ const HAN_DATA = {
   },
   "少": {
     "surface": {
+      "yue_bb": "ʃiu³³",
       "nan_ph": "tsió",
       "hmn": "tsawg",
       "bfs": "ɕou3",
@@ -29001,6 +29260,7 @@ const HAN_DATA = {
       "za_sd": "noix"
     },
     "ipa": {
+      "yue_bb": "ʃiu˧˧",
       "nan_ph": "tsio˥˥˦",
       "hmn": "tʂaɨ˧˩",
       "bfs": "ɕou˧",
@@ -29116,6 +29376,7 @@ const HAN_DATA = {
   },
   "前": {
     "surface": {
+      "yue_bb": "tsʰin²¹³",
       "hmn": "ntej",
       "nan_ph": "tsuînn",
       "gan_yc": "tsʰien³³",
@@ -29207,6 +29468,7 @@ const HAN_DATA = {
       "za": "ɕin³³²"
     },
     "ipa": {
+      "yue_bb": "tsʰin˨˩˧",
       "hmn": "ⁿde˥˨",
       "nan_ph": "tsuĩ˨˦",
       "gan_yc": "tsʰien˧˧",
@@ -29526,6 +29788,7 @@ const HAN_DATA = {
   },
   "言": {
     "surface": {
+      "yue_bb": "nin²¹³",
       "nan_ph": "giân",
       "hmn": "hais",
       "yue_gz": "nyin4",
@@ -29622,6 +29885,7 @@ const HAN_DATA = {
       "za_sd": "naeuz"
     },
     "ipa": {
+      "yue_bb": "nin˨˩˧",
       "nan_ph": "ɡiɛn˨˦",
       "hmn": "hai˨˩",
       "yue_gz": "ȵin˨˩˦",
@@ -29742,6 +30006,7 @@ const HAN_DATA = {
   },
   "春": {
     "surface": {
+      "yue_bb": "tʃʰan⁵⁵",
       "hmn": "caij nplooj ntoo hlav",
       "yue_gz": "can1",
       "gan_ja": "tsʰun³³⁴",
@@ -29834,6 +30099,7 @@ const HAN_DATA = {
       "za": "ɕen⁵³"
     },
     "ipa": {
+      "yue_bb": "tʃʰan˥˥",
       "hmn": "cai˥˨ ᵐblɔ̃˥˨ ⁿdɔ̃˧ l̥a˨˦",
       "yue_gz": "tsʰɐn˥˨",
       "gan_ja": "tsʰun˧˧˦",
@@ -29949,6 +30215,7 @@ const HAN_DATA = {
   },
   "夏": {
     "surface": {
+      "yue_bb": "hɔ²¹",
       "hmn": "caij ntuj sov",
       "yue_gz": "haa6",
       "gan_yc": "xa²¹",
@@ -30041,6 +30308,7 @@ const HAN_DATA = {
       "za": "juɑ²¹"
     },
     "ipa": {
+      "yue_bb": "hɔ˨˩",
       "hmn": "cai˥˨ ⁿdu˥˨ ʂɔ˨˦",
       "yue_gz": "haː˨˩",
       "gan_yc": "xa˨˩",
@@ -30156,6 +30424,7 @@ const HAN_DATA = {
   },
   "秋": {
     "surface": {
+      "yue_bb": "tʰau⁵⁵",
       "nan_ph": "tshiu",
       "hmn": "caij nplooj zeeg",
       "gan_ja": "tɕʰiu³³⁴",
@@ -30249,6 +30518,7 @@ const HAN_DATA = {
       "za_sd": "cou"
     },
     "ipa": {
+      "yue_bb": "tʰau˥˥",
       "nan_ph": "tsʰiu˧˧",
       "hmn": "cai˥˨ ᵐblɔ̃˥˨ ʐẽ˧˩",
       "gan_ja": "tɕʰiu˧˧˦",
@@ -30366,6 +30636,7 @@ const HAN_DATA = {
   },
   "冬": {
     "surface": {
+      "yue_bb": "tuŋ⁵⁵",
       "nan_ph": "tang",
       "hmn": "caij ntuj no",
       "yue_gz": "dung1",
@@ -30464,6 +30735,7 @@ const HAN_DATA = {
       "za_sd": "doeng"
     },
     "ipa": {
+      "yue_bb": "tuŋ˥˥",
       "nan_ph": "taŋ˧˧",
       "hmn": "cai˥˨ ⁿdu˥˨ nɔ˧",
       "yue_gz": "ɗuŋʷ˥˨",
@@ -30586,6 +30858,7 @@ const HAN_DATA = {
   },
   "朝": {
     "surface": {
+      "yue_bb": "tʃiu⁵⁵",
       "hmn": "sawv ntxov",
       "gan_ja": "tsau³³⁴",
       "gan_fz": "tau³¹",
@@ -30676,6 +30949,7 @@ const HAN_DATA = {
       "za_sd": "haet"
     },
     "ipa": {
+      "yue_bb": "tʃiu˥˥",
       "hmn": "ʂaɨ˨˦ ⁿdzɔ˨˦",
       "gan_ja": "tsau˧˧˦",
       "gan_fz": "tau˧˩",
@@ -30789,6 +31063,7 @@ const HAN_DATA = {
   },
   "夜": {
     "surface": {
+      "yue_bb": "jɛ²¹",
       "nan_ph": "iā",
       "hmn": "hmo",
       "yue_gz": "je6",
@@ -30890,6 +31165,7 @@ const HAN_DATA = {
       "za_sd": "hwnz"
     },
     "ipa": {
+      "yue_bb": "jɛ˨˩",
       "nan_ph": "ia˦˩",
       "hmn": "m̥ɔ˧",
       "yue_gz": "jɛ˨˩",
@@ -31014,6 +31290,7 @@ const HAN_DATA = {
   },
   "今": {
     "surface": {
+      "yue_bb": "kɐm⁵⁵",
       "hmn": "nim no",
       "nan_ph": "tann",
       "ko_mid": "kum",
@@ -31104,6 +31381,7 @@ const HAN_DATA = {
       "za": "kem⁵³"
     },
     "ipa": {
+      "yue_bb": "kɐm˥˥",
       "hmn": "ni˨˩ˀ nɔ˧",
       "nan_ph": "tã˧˧",
       "ko_mid": "kɯm˩",
@@ -31216,6 +31494,7 @@ const HAN_DATA = {
   },
   "時": {
     "surface": {
+      "yue_bb": "ʃi²¹³",
       "hmn": "sij hawm",
       "nan_ph": "sî",
       "yue_gz": "si4",
@@ -31315,6 +31594,7 @@ const HAN_DATA = {
       "za_sd": "raq"
     },
     "ipa": {
+      "yue_bb": "ʃi˨˩˧",
       "hmn": "ʂi˥˨ haɨ˨˩ˀ",
       "nan_ph": "si˨˦",
       "yue_gz": "si˨˩˦",
@@ -31440,6 +31720,7 @@ const HAN_DATA = {
 };
 
 const HAN_LANG_META = {
+  "yue_bb": {"name": "Bobai Goulou Yue", "native": "博白地佬話", "lat": 22.226, "lng": 109.958, "family": "Sinitic (Yue — 勾漏片)", "region": "China (Guangxi — Bobai 博白, Yulin 玉林)", "reading_type": {"en": "Goulou Yue (Bobai)", "ja": "勾漏粵語（博白）", "ko": "거우러우 월어 (보바이)", "zh": "勾漏粤语（博白）", "yue": "勾漏粵語（博白）", "vi": "Tiếng Việt Câu Lậu (Bác Bạch)", "th": "ภาษาเยว่โกวโหลว (ปั๋วไป๋)", "id": "Yue Goulou (Bobai)", "hi": "गोउलोउ यूए (बोबाई)", "de": "Goulou-Yue (Bobai)", "fr": "Yue goulou (Bobai)", "it": "Yue goulou (Bobai)", "es": "Yue goulou (Bobai)", "pt": "Yue goulou (Bobai)", "ru": "Гоулоу юэ (Бобай)", "uk": "Гоулоу юе (Бобай)", "ar": "يوي غولو (بوباي)", "he": "יואה גולו (בובאי)", "sw": "Kiyue cha Goulou (Bobai)"}, "description": {"en": "Bobai Dilao speech (博白地佬話) is the Yue of Bobai county in Yulin, in the southeast of Guangxi. It belongs to Goulou, the Yue group of inland southeastern Guangxi, which differs from Guangzhou Cantonese in many readings (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). It has ten tones: six on open and nasal syllables and four on syllables ending in -p, -t, -k. Each cell gives the reading with its tone value, from the Bobai table of the MCPDict (漢字音典) database.", "ja": "博白地佬話は、広西南東部・玉林市博白県の粤語。広西南東部の内陸に広がる勾漏片に属し、広州の粤語とは多くの字の読みが異なる（八 pɔt³、九 tʃiau³³、十 ʃɐp¹²）。声調は十あり、開音節・鼻音韻尾の音節に六つ、-p・-t・-k で終わる音節に四つ。各セルは漢字音典（MCPDict）の博白の字表による読みと調値を示す。", "ko": "보바이 디라오화(博白地佬話)는 광시 동남부 위린시 보바이현의 월어이다. 광시 동남부 내륙에 퍼진 거우러우편(勾漏片)에 속하며, 광저우 광둥어와는 많은 글자의 독음이 다르다(八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). 성조는 열 개로, 개음절·비음 운미 음절에 여섯, -p·-t·-k로 끝나는 음절에 넷이 있다. 각 칸은 한자음전(MCPDict) 보바이 자표의 독음과 조값을 보여 준다.", "zh": "博白地佬话是广西东南部玉林市博白县的粤语，属于分布在桂东南内陆的勾漏片，许多字的读音与广州话不同（八 pɔt³、九 tʃiau³³、十 ʃɐp¹²）。共有十个声调：舒声六个，以 -p、-t、-k 收尾的入声四个。各格读音及调值取自汉字音典（MCPDict）的博白字表。", "yue": "博白地佬話係廣西東南部玉林市博白縣嘅粵語，屬於分佈喺桂東南內陸嘅勾漏片，好多字嘅讀音同廣州話唔同（八 pɔt³、九 tʃiau³³、十 ʃɐp¹²）。一共有十個聲調：舒聲六個，以 -p、-t、-k 收尾嘅入聲四個。各格讀音同調值取自漢字音典（MCPDict）嘅博白字表。", "vi": "Tiếng Địa Lão Bác Bạch (博白地佬話) là tiếng Việt (Yue) của huyện Bác Bạch, thành phố Ngọc Lâm, đông nam Quảng Tây. Nó thuộc nhóm Câu Lậu ở vùng nội địa đông nam Quảng Tây, khác tiếng Quảng Châu ở cách đọc nhiều chữ (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Có mười thanh điệu: sáu thanh ở âm tiết mở và âm tiết tận cùng bằng âm mũi, bốn thanh ở âm tiết tận cùng bằng -p, -t, -k. Mỗi ô ghi cách đọc kèm giá trị thanh điệu, theo bảng chữ Bác Bạch của cơ sở dữ liệu MCPDict (漢字音典).", "th": "ภาษาตี้เหล่าปั๋วไป๋ (博白地佬話) คือภาษาเยว่ของอำเภอปั๋วไป๋ เมืองยฺวีหลิน ทางตะวันออกเฉียงใต้ของกวางสี จัดอยู่ในกลุ่มโกวโหลวซึ่งพูดกันในพื้นที่ตอนในของกวางสีตะวันออกเฉียงใต้ และอ่านอักษรหลายตัวต่างจากภาษากวางตุ้งของกว่างโจว (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²) มีวรรณยุกต์สิบเสียง: หกเสียงในพยางค์เปิดและพยางค์ที่ลงท้ายด้วยเสียงนาสิก และสี่เสียงในพยางค์ที่ลงท้ายด้วย -p, -t, -k แต่ละช่องแสดงเสียงอ่านพร้อมค่าวรรณยุกต์ จากตารางอักษรปั๋วไป๋ของฐานข้อมูล MCPDict (漢字音典)", "id": "Bahasa Dilao Bobai (博白地佬話) adalah Yue di Kabupaten Bobai, Kota Yulin, Guangxi tenggara. Ia termasuk kelompok Goulou di pedalaman Guangxi tenggara, yang berbeda dari Kanton Guangzhou dalam bacaan banyak aksara (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Ada sepuluh nada: enam pada suku kata terbuka dan bersengau, empat pada suku kata yang berakhir -p, -t, -k. Setiap sel memuat bacaan dengan nilai nadanya, dari tabel Bobai pada basis data MCPDict (漢字音典).", "hi": "बोबाई दिलाओ बोली (博白地佬話) दक्षिण-पूर्वी गुआंग्शी के युलिन शहर की बोबाई काउंटी की यूए भाषा है। यह दक्षिण-पूर्वी गुआंग्शी के भीतरी भाग के गोउलोउ समूह में आती है, जो कई अक्षरों के उच्चारण में ग्वांगझोउ कैंटोनीज़ से अलग है (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²)। इसमें दस तान हैं: खुले और नासिक्य अंत वाले अक्षरों पर छह, और -p, -t, -k पर ख़त्म होने वाले अक्षरों पर चार। हर खाने में MCPDict (漢字音典) डेटाबेस की बोबाई तालिका से उच्चारण और तान-मान दिया गया है।", "de": "Die Dilao-Mundart von Bobai (博白地佬話) ist das Yue des Kreises Bobai in Yulin im Südosten Guangxis. Sie gehört zur Goulou-Gruppe im Binnenland des südöstlichen Guangxi, die sich in vielen Lesungen vom Kantonesischen Guangzhous unterscheidet (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Sie hat zehn Töne: sechs auf offenen und nasal auslautenden Silben, vier auf Silben auf -p, -t, -k. Jede Zelle gibt die Lesung mit Tonwert aus der Bobai-Tabelle der Datenbank MCPDict (漢字音典).", "fr": "Le parler dilao de Bobai (博白地佬話) est le yue du district de Bobai, à Yulin, dans le sud-est du Guangxi. Il appartient au groupe goulou de l’intérieur du sud-est du Guangxi, qui diffère du cantonais de Canton pour de nombreuses lectures (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Il compte dix tons : six sur les syllabes ouvertes ou à finale nasale, quatre sur les syllabes en -p, -t, -k. Chaque cellule donne la lecture et sa valeur tonale, d’après la table de Bobai de la base MCPDict (漢字音典).", "it": "La parlata dilao di Bobai (博白地佬話) è lo yue della contea di Bobai, a Yulin, nel sud-est del Guangxi. Appartiene al gruppo goulou dell’entroterra del Guangxi sud-orientale, che differisce dal cantonese di Canton in molte letture (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Ha dieci toni: sei sulle sillabe aperte o in nasale, quattro sulle sillabe in -p, -t, -k. Ogni cella riporta la lettura con il valore tonale, dalla tabella di Bobai della banca dati MCPDict (漢字音典).", "es": "El habla dilao de Bobai (博白地佬話) es el yue del condado de Bobai, en Yulin, al sureste de Guangxi. Pertenece al grupo goulou del interior del sureste de Guangxi, que difiere del cantonés de Cantón en muchas lecturas (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Tiene diez tonos: seis en sílabas abiertas o con final nasal y cuatro en sílabas terminadas en -p, -t, -k. Cada celda da la lectura con su valor tonal, según la tabla de Bobai de la base de datos MCPDict (漢字音典).", "pt": "A fala dilao de Bobai (博白地佬話) é o yue do condado de Bobai, em Yulin, no sudeste de Guangxi. Pertence ao grupo goulou do interior do sudeste de Guangxi, que difere do cantonês de Cantão em muitas leituras (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Tem dez tons: seis em sílabas abertas ou com final nasal e quatro em sílabas terminadas em -p, -t, -k. Cada célula dá a leitura com o seu valor tonal, segundo a tabela de Bobai da base de dados MCPDict (漢字音典).", "ru": "Говор дилао уезда Бобай (博白地佬話) — юэ уезда Бобай городского округа Юйлинь на юго-востоке Гуанси. Он относится к группе гоулоу во внутренних районах юго-восточного Гуанси, которая во многих чтениях отличается от гуанчжоуского кантонского (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). В нём десять тонов: шесть на открытых слогах и слогах с носовым концом и четыре на слогах на -p, -t, -k. В каждой ячейке — чтение с тоновым значением по таблице Бобая базы данных MCPDict (漢字音典).", "uk": "Говірка ділао повіту Бобай (博白地佬話) — юе повіту Бобай міського округу Юйлінь на південному сході Гуансі. Вона належить до групи гоулоу у внутрішніх районах південно-східного Гуансі, яка в багатьох читаннях відрізняється від гуанчжоуської кантонської (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). У ній десять тонів: шість на відкритих складах і складах із носовим кінцем та чотири на складах на -p, -t, -k. У кожній клітинці — читання з тоновим значенням за таблицею Бобая бази даних MCPDict (漢字音典).", "ar": "لهجة ديلاو في بوباي (博白地佬話) هي لغة يوي في مقاطعة بوباي بمدينة يولين جنوب شرقي قوانغشي. تنتمي إلى مجموعة غولو في داخل جنوب شرقي قوانغشي، وتختلف عن كانتونية قوانغتشو في قراءة كثير من الحروف (八 pɔt³، 九 tʃiau³³، 十 ʃɐp¹²). لها عشر نغمات: ست على المقاطع المفتوحة والمنتهية بصوت أنفي، وأربع على المقاطع المنتهية بـ -p و-t و-k. تعرض كل خانة القراءة مع قيمة نغمتها من جدول بوباي في قاعدة بيانات MCPDict (漢字音典).", "he": "דיבור הדילאו של בובאי (博白地佬話) הוא היואה של מחוז בובאי שבעיר יולין, בדרום־מזרח גואנגשי. הוא שייך לקבוצת גולו שבפנים דרום־מזרח גואנגשי, השונה מהקנטונזית של גואנגג'ואו בקריאת סימנים רבים (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). יש בו עשרה טונים: שישה בהברות פתוחות ובהברות המסתיימות בעיצור אפי, וארבעה בהברות המסתיימות ב־-p, ‏-t, ‏-k. כל תא מציג את הקריאה וערך הטון שלה, מטבלת בובאי במאגר MCPDict (漢字音典).", "sw": "Lugha ya Dilao ya Bobai (博白地佬話) ni Kiyue cha wilaya ya Bobai katika mji wa Yulin, kusini-mashariki mwa Guangxi. Ni sehemu ya kundi la Goulou la bara la kusini-mashariki mwa Guangxi, linalotofautiana na Kikantoni cha Guangzhou katika usomaji wa herufi nyingi (八 pɔt³, 九 tʃiau³³, 十 ʃɐp¹²). Ina toni kumi: sita kwenye silabi wazi na zinazoishia kwa sauti ya pua, na nne kwenye silabi zinazoishia kwa -p, -t, -k. Kila kisanduku kinaonyesha usomaji pamoja na thamani ya toni yake, kutoka jedwali la Bobai la hifadhidata ya MCPDict (漢字音典)."}, "sources": [{"type": "reference", "title": "《博白地佬话同音字汇》, via 漢字音典 MCPDict table 博白 (osfans/MCPDict)"}, {"type": "reference", "title": "Tone values: MCPDict's table for 博白 (1=55 2=213 3=33 4=23 5=51 6=21 7a=5 7b=3 8a=12 8b=1)"}], "speakers": "約70万人 (博白県の地佬話地域)", "speakersSource": "zh.wikipedia 博白县 (2026-12-25閲覧: 地老话分布地域…人口约70万)", "romanization": {"name": "MCPDict IPA", "authority": "漢字音典 MCPDict — 博白", "year": 2026}},
   "hmn": {"family": "Hmong-Mien > Hmongic", "region": "SW China, Vietnam, Laos, Thailand, Myanmar; USA diaspora", "reading_type": {"en": "Native White Hmong word", "ja": "白モン語固有語", "ko": "흰몽어 고유어", "zh": "白苗语固有词", "yue": "白苗語固有詞", "vi": "Từ gốc tiếng Hmông Trắng", "th": "คำพื้นเมืองภาษาม้งขาว", "id": "Kata asli Hmong Putih", "hi": "श्वेत ह्मोंग मूल शब्द", "de": "Weiß-Hmong-Erbwort", "fr": "Mot hmong blanc natif", "it": "Parola nativa hmong bianco", "es": "Palabra nativa del hmong blanco", "pt": "Palavra nativa do hmong branco", "ru": "Исконное слово белого хмонга", "uk": "Питоме слово білої хмонг", "ar": "كلمة أصيلة من الهمونغ البيضاء", "he": "מילה מקורית בהמונג הלבנה", "sw": "Neno asili la Kihmong Cheupe"}, "description": {"en": "White Hmong (Hmoob Dawb) is a Hmong-Mien language of southwest China, Vietnam, Laos, Thailand and Myanmar, with a large community in the United States formed by refugees after 1975. Each cell gives the everyday White Hmong word for the character’s meaning, not a reading of the character, such as ib, ob, peb ‘one, two, three’, dej ‘water’, taws ‘fire’ and noj ‘eat’; a few are loans from Chinese. The words are written in the Romanized Popular Alphabet (RPA), devised in 1953 by Barney, Smalley and Bertrais, in which a final consonant letter marks the tone, with IPA alongside. The family’s reconstructed ancestor, Proto-Hmong-Mien (phm), is shown in the same group.", "ja": "白モン語（Hmoob Dawb）は中国南西部・ベトナム・ラオス・タイ・ミャンマーで話されるモン・ミエン系の言語で、米国にも1975年以降の難民を中心とする大きな共同体がある。各セルはその字の読みではなく、字の意味に当たる白モン語の日常語を示す。たとえば ib, ob, peb（一・二・三）、dej（水）、taws（火）、noj（食べる）。中国語からの借用語も少しある。表記は1953年にバーニー、スモーリー、ベルトレが考案したローマ字大衆アルファベット（RPA）で、語末の子音字が声調を表す。IPA も併記する。この語族の再構祖語であるモン・ミエン祖語（phm）も同じグループに表示している。", "ko": "흰몽어(Hmoob Dawb)는 중국 남서부·베트남·라오스·태국·미얀마에서 쓰이는 몽-몐계 언어로, 미국에도 1975년 이후의 난민을 중심으로 한 큰 공동체가 있다. 각 칸은 글자의 독음이 아니라 그 글자의 뜻에 해당하는 흰몽어 일상어를 보여 준다. 예를 들어 ib, ob, peb(하나·둘·셋), dej(물), taws(불), noj(먹다) 등이다. 중국어에서 빌려 온 말도 조금 있다. 표기는 1953년 바니, 스몰리, 베르트레가 고안한 로마자 대중 알파벳(RPA)으로, 낱말 끝의 자음 글자가 성조를 나타내며, IPA도 함께 적는다. 이 어족의 재구 조어인 몽-몐 조어(phm)도 같은 그룹에 표시되어 있다.", "zh": "白苗语（Hmoob Dawb）是苗瑶语系的语言，分布于中国西南、越南、老挝、泰国和缅甸，在美国也有以1975年后的难民为主的大型社群。每一格给出的不是该字的读音，而是与字义相当的白苗语日常词，如 ib、ob、peb（一、二、三），dej（水），taws（火），noj（吃）；其中少数借自汉语。拼写采用1953年由巴尼（Barney）、斯莫利（Smalley）和贝特雷（Bertrais）制定的罗马化大众字母（RPA），词末的辅音字母表示声调，并附 IPA。该语系的构拟祖语——原始苗瑶语（phm）也显示在同一组中。", "yue": "白苗語（Hmoob Dawb）係苗瑤語系嘅語言，分佈喺中國西南、越南、老撾、泰國同緬甸，喺美國亦有一個以1975年之後嘅難民為主嘅大社群。每一格列出嘅唔係該字嘅讀音，而係對應字義嘅白苗語日常詞，例如 ib、ob、peb（一、二、三），dej（水），taws（火），noj（食）；當中有少數借自漢語。拼寫用1953年由 Barney、Smalley 同 Bertrais 制定嘅羅馬化大眾字母（RPA），詞尾嘅輔音字母代表聲調，並附 IPA。呢個語系嘅構擬祖語——原始苗瑤語（phm）亦喺同一組顯示。", "vi": "Tiếng Hmông Trắng (Hmoob Dawb) là một ngôn ngữ Hmông-Miền ở tây nam Trung Quốc, Việt Nam, Lào, Thái Lan và Myanmar, với một cộng đồng lớn ở Hoa Kỳ hình thành từ những người tị nạn sau năm 1975. Mỗi ô không cho cách đọc của chữ mà cho từ thường dùng trong tiếng Hmông Trắng ứng với nghĩa của chữ, như ib, ob, peb ‘một, hai, ba’, dej ‘nước’, taws ‘lửa’ và noj ‘ăn’; một số ít là từ mượn tiếng Hán. Các từ được viết bằng Bảng chữ cái Phổ thông La-tinh hóa (RPA), do Barney, Smalley và Bertrais lập năm 1953, trong đó chữ phụ âm cuối biểu thị thanh điệu, kèm IPA. Tổ ngữ được phục dựng của ngữ hệ, tiếng Hmông-Miền nguyên thủy (phm), cũng được hiển thị trong cùng nhóm.", "th": "ภาษาม้งขาว (Hmoob Dawb) เป็นภาษาตระกูลม้ง-เมี่ยนที่พูดในจีนตะวันตกเฉียงใต้ เวียดนาม ลาว ไทย และเมียนมา และมีชุมชนขนาดใหญ่ในสหรัฐอเมริกาซึ่งก่อตัวจากผู้ลี้ภัยหลังปี 1975 แต่ละช่องไม่ได้แสดงเสียงอ่านของอักษร แต่แสดงคำที่ใช้ในชีวิตประจำวันของภาษาม้งขาวซึ่งตรงกับความหมายของอักษรนั้น เช่น ib, ob, peb ‘หนึ่ง สอง สาม’, dej ‘น้ำ’, taws ‘ไฟ’ และ noj ‘กิน’ มีบางคำที่ยืมมาจากภาษาจีน คำเหล่านี้เขียนด้วยอักษรโรมันสำหรับประชาชน (RPA) ซึ่ง Barney, Smalley และ Bertrais คิดค้นขึ้นในปี 1953 โดยใช้พยัญชนะท้ายคำบอกวรรณยุกต์ และแสดง IPA ควบคู่ไว้ด้วย ภาษาบรรพบุรุษที่สืบสร้างขึ้นของตระกูลนี้ คือภาษาม้ง-เมี่ยนดั้งเดิม (phm) ก็แสดงอยู่ในกลุ่มเดียวกัน", "id": "Hmong Putih (Hmoob Dawb) adalah bahasa Hmong-Mien di Tiongkok barat daya, Vietnam, Laos, Thailand, dan Myanmar, dengan komunitas besar di Amerika Serikat yang terbentuk dari para pengungsi setelah 1975. Setiap sel tidak memberikan bacaan aksara, melainkan kata sehari-hari Hmong Putih untuk makna aksara itu, seperti ib, ob, peb ‘satu, dua, tiga’, dej ‘air’, taws ‘api’, dan noj ‘makan’; sebagian kecil merupakan serapan dari bahasa Tionghoa. Kata-katanya ditulis dalam Romanized Popular Alphabet (RPA) yang disusun pada 1953 oleh Barney, Smalley, dan Bertrais, dengan huruf konsonan di akhir kata sebagai penanda nada, disertai IPA. Leluhur rekonstruksi rumpun ini, Proto-Hmong-Mien (phm), ditampilkan dalam kelompok yang sama.", "hi": "श्वेत ह्मोंग (Hmoob Dawb) दक्षिण-पश्चिमी चीन, वियतनाम, लाओस, थाईलैंड और म्यांमार की एक ह्मोंग-मियन भाषा है, और संयुक्त राज्य अमेरिका में 1975 के बाद आए शरणार्थियों से बना इसका एक बड़ा समुदाय है। हर खाना अक्षर का उच्चारण नहीं, बल्कि उस अक्षर के अर्थ के लिए श्वेत ह्मोंग का रोज़मर्रा का शब्द देता है, जैसे ib, ob, peb ‘एक, दो, तीन’, dej ‘पानी’, taws ‘आग’ और noj ‘खाना’; इनमें से कुछ शब्द चीनी से लिए गए हैं। शब्द रोमनाइज़्ड पॉपुलर अल्फ़ाबेट (RPA) में लिखे गए हैं, जिसे 1953 में बार्नी, स्मॉली और बर्त्रे ने बनाया था और जिसमें शब्द के अंत का व्यंजन अक्षर स्वर-तान बताता है; साथ में IPA भी दिया गया है। इस भाषा-परिवार की पुनर्निर्मित पूर्वज भाषा, आद्य-ह्मोंग-मियन (phm), भी इसी समूह में दिखाई गई है।", "de": "Weiß-Hmong (Hmoob Dawb) ist eine Hmong-Mien-Sprache Südwestchinas, Vietnams, von Laos, Thailand und Myanmar; in den USA gibt es eine große Gemeinschaft, die auf Flüchtlinge nach 1975 zurückgeht. Jede Zelle gibt nicht eine Lesung des Zeichens, sondern das alltägliche Weiß-Hmong-Wort für seine Bedeutung an, etwa ib, ob, peb „eins, zwei, drei“, dej „Wasser“, taws „Feuer“ und noj „essen“; einige wenige sind Lehnwörter aus dem Chinesischen. Geschrieben wird im Romanized Popular Alphabet (RPA), das Barney, Smalley und Bertrais 1953 entwarfen und in dem ein auslautender Konsonantenbuchstabe den Ton anzeigt; IPA steht daneben. Der rekonstruierte Vorfahr der Familie, das Proto-Hmong-Mien (phm), erscheint in derselben Gruppe.", "fr": "Le hmong blanc (Hmoob Dawb) est une langue hmong-mien du sud-ouest de la Chine, du Vietnam, du Laos, de la Thaïlande et de la Birmanie, avec une importante communauté aux États-Unis formée par des réfugiés arrivés après 1975. Chaque case donne non pas une lecture du caractère, mais le mot courant du hmong blanc pour son sens, comme ib, ob, peb « un, deux, trois », dej « eau », taws « feu » et noj « manger » ; quelques-uns sont des emprunts au chinois. Les mots sont écrits dans l’alphabet populaire romanisé (RPA), conçu en 1953 par Barney, Smalley et Bertrais, où une consonne finale note le ton, avec l’API à côté. L’ancêtre reconstruit de la famille, le proto-hmong-mien (phm), figure dans le même groupe.", "it": "L’hmong bianco (Hmoob Dawb) è una lingua hmong-mien della Cina sud-occidentale, del Vietnam, del Laos, della Thailandia e del Myanmar, con una grande comunità negli Stati Uniti formata da rifugiati giunti dopo il 1975. Ogni cella non dà una lettura del carattere, ma la parola comune dell’hmong bianco per il suo significato, come ib, ob, peb ‘uno, due, tre’, dej ‘acqua’, taws ‘fuoco’ e noj ‘mangiare’; alcune poche sono prestiti dal cinese. Le parole sono scritte nel Romanized Popular Alphabet (RPA), ideato nel 1953 da Barney, Smalley e Bertrais, in cui una consonante finale indica il tono, con l’IPA accanto. L’antenato ricostruito della famiglia, il proto-hmong-mien (phm), compare nello stesso gruppo.", "es": "El hmong blanco (Hmoob Dawb) es una lengua hmong-mien del suroeste de China, Vietnam, Laos, Tailandia y Birmania, con una gran comunidad en Estados Unidos formada por refugiados llegados después de 1975. Cada celda no da una lectura del carácter, sino la palabra cotidiana del hmong blanco para su significado, como ib, ob, peb ‘uno, dos, tres’, dej ‘agua’, taws ‘fuego’ y noj ‘comer’; unas pocas son préstamos del chino. Las palabras se escriben en el Alfabeto Popular Romanizado (RPA), creado en 1953 por Barney, Smalley y Bertrais, en el que una consonante final marca el tono, con el AFI al lado. El antepasado reconstruido de la familia, el proto-hmong-mien (phm), aparece en el mismo grupo.", "pt": "O hmong branco (Hmoob Dawb) é uma língua hmong-mien do sudoeste da China, do Vietname, do Laos, da Tailândia e de Mianmar, com uma grande comunidade nos Estados Unidos formada por refugiados chegados depois de 1975. Cada célula não dá uma leitura do carácter, mas a palavra corrente do hmong branco para o seu significado, como ib, ob, peb ‘um, dois, três’, dej ‘água’, taws ‘fogo’ e noj ‘comer’; algumas poucas são empréstimos do chinês. As palavras são escritas no Alfabeto Popular Romanizado (RPA), criado em 1953 por Barney, Smalley e Bertrais, no qual uma consoante final marca o tom, com o AFI ao lado. O antepassado reconstruído da família, o proto-hmong-mien (phm), aparece no mesmo grupo.", "ru": "Белый хмонг (Hmoob Dawb) — язык хмонг-мьен юго-западного Китая, Вьетнама, Лаоса, Таиланда и Мьянмы; в США есть большая община, сложившаяся из беженцев после 1975 года. В каждой ячейке дано не чтение иероглифа, а обиходное слово белого хмонга для его значения, например ib, ob, peb «один, два, три», dej «вода», taws «огонь» и noj «есть»; немногие из них заимствованы из китайского. Слова записаны романизированным народным алфавитом (RPA), созданным в 1953 году Барни, Смолли и Бертре, в котором конечная согласная буква обозначает тон; рядом дано МФА. Реконструированный предок семьи, прахмонг-мьенский язык (phm), показан в той же группе.", "uk": "Біла хмонг (Hmoob Dawb) — мова хмонг-м'єн південно-західного Китаю, В'єтнаму, Лаосу, Таїланду та М'янми; у США є велика громада, що склалася з біженців після 1975 року. У кожній клітинці подано не читання ієрогліфа, а повсякденне слово білої хмонг для його значення, наприклад ib, ob, peb «один, два, три», dej «вода», taws «вогонь» і noj «їсти»; небагато з них запозичено з китайської. Слова записано романізованою народною абеткою (RPA), створеною 1953 року Барні, Смоллі та Бертре, у якій кінцева приголосна літера позначає тон; поруч подано МФА. Реконструйований предок родини, прахмонг-м'єнська мова (phm), показаний у тій самій групі.", "ar": "الهمونغ البيضاء (Hmoob Dawb) لغة من عائلة همونغ-ميان تُتكلَّم في جنوب غرب الصين وفيتنام ولاوس وتايلاند وميانمار، ولها جماعة كبيرة في الولايات المتحدة تكوّنت من لاجئين بعد عام 1975. لا تعطي كل خانة قراءةً للحرف، بل الكلمة اليومية في الهمونغ البيضاء لمعناه، مثل ib وob وpeb «واحد، اثنان، ثلاثة»، وdej «ماء»، وtaws «نار»، وnoj «أكل»؛ وقليل منها مقترض من الصينية. تُكتب الكلمات بالأبجدية الشعبية المُرَوْمَنة (RPA) التي وضعها بارني وسمولي وبيرتريه عام 1953، وفيها يدل الحرف الساكن في آخر الكلمة على النغمة، مع الأبجدية الصوتية الدولية إلى جانبها. ويظهر السلف المُعاد بناؤه لهذه العائلة، الهمونغ-ميان البدائية (phm)، في المجموعة نفسها.", "he": "המונג הלבנה (Hmoob Dawb) היא שפה ממשפחת המונג-מיין המדוברת בדרום-מערב סין, בווייטנאם, בלאוס, בתאילנד ובמיאנמר, ויש לה קהילה גדולה בארצות הברית שהתגבשה מפליטים אחרי 1975. כל תא מציג לא הגייה של הסימן אלא את המילה היומיומית בהמונג הלבנה למשמעותו, כמו ib, ob, peb \"אחת, שתיים, שלוש\", dej \"מים\", taws \"אש\" ו־noj \"לאכול\"; מעטות מהן שאולות מסינית. המילים כתובות באלפבית העממי הלטיני (RPA), שחיברו בארני, סמולי וברטרה ב־1953, ובו אות העיצור שבסוף המילה מסמנת את הטון; לצידן מופיע IPA. האם הקדומה המשוחזרת של המשפחה, פרוטו-המונג-מיין (phm), מוצגת באותה קבוצה.", "sw": "Kihmong Cheupe (Hmoob Dawb) ni lugha ya Kihmong-Mien ya kusini-magharibi mwa China, Vietnam, Laos, Thailand na Myanmar, chenye jamii kubwa nchini Marekani iliyoundwa na wakimbizi baada ya mwaka 1975. Kila kisanduku hakitoi matamshi ya herufi, bali neno la kila siku la Kihmong Cheupe kwa maana ya herufi hiyo, kama ib, ob, peb ‘moja, mbili, tatu’, dej ‘maji’, taws ‘moto’ na noj ‘kula’; machache yamekopwa kutoka Kichina. Maneno yameandikwa kwa Alfabeti ya Umma ya Kirumi (RPA), iliyobuniwa mwaka 1953 na Barney, Smalley na Bertrais, ambamo herufi konsonanti ya mwisho huonyesha toni, pamoja na IPA kando yake. Lugha-mama iliyoundwa upya ya familia hii, Proto-Hmong-Mien (phm), inaonyeshwa katika kundi hilohilo."}, "sources": [{"type": "reference", "title": "Heimbach, Ernest E. (1979) White Hmong–English Dictionary. Ithaca: Cornell University Southeast Asia Program (SEAP)"}, {"type": "reference", "title": "Ratliff, Martha (2009) White Hmong vocabulary. In Haspelmath & Tadmor (eds.), World Loanword Database (WOLD)", "url": "https://wold.clld.org/"}, {"type": "reference", "title": "Wiktionary — White Hmong entries", "url": "https://en.wiktionary.org/wiki/Category:White_Hmong_language"}], "romanization": {"name": "Romanized Popular Alphabet (RPA)", "authority": "Barney, Smalley & Bertrais", "year": 1953}, "speakers": "約500万人 (モン語全体; うち L1 約400万人)", "speakersSource": "Word Map の hmn 行と同じ: Ethnologue 27 (hmn, 2024) L1 400万人 / Word Map 説明文の約500万人。白モン語単独の数値ではない"},
   "nan_ph": {"family": "Sinitic (Min — 閩南片, Philippines)", "region": "Philippines (Metro Manila — Binondo; Cebu, Iloilo, Davao)", "reading_type": {"en": "Philippine Hokkien (Tâi-lô)", "ja": "フィリピン福建話（台羅）", "ko": "필리핀 푸젠어 (타이로)", "zh": "菲律宾福建话（台罗）", "yue": "菲律賓福建話（台羅）", "vi": "Tiếng Phúc Kiến Philippines (Tâi-lô)", "th": "ภาษาฮกเกี้ยนฟิลิปปินส์ (Tâi-lô)", "id": "Hokkien Filipina (Tâi-lô)", "hi": "फ़िलिपीनी होक्किएन (Tâi-lô)", "de": "Philippinisches Hokkien (Tâi-lô)", "fr": "Hokkien des Philippines (Tâi-lô)", "it": "Hokkien delle Filippine (Tâi-lô)", "es": "Hokkien de Filipinas (Tâi-lô)", "pt": "Hokkien das Filipinas (Tâi-lô)", "ru": "Филиппинский хоккиен (Tâi-lô)", "uk": "Філіппінський хоккієн (Tâi-lô)", "ar": "هوكين الفلبين (Tâi-lô)", "he": "הוקיין הפיליפינים (Tâi-lô)", "sw": "Kihokkien cha Ufilipino (Tâi-lô)"}, "description": {"en": "Philippine Hokkien (咱人話 Lán-lâng-ōe, ‘our people’s speech’) is the Southern Min of Chinese Filipinos, centred on Manila’s Binondo with communities in Cebu, Iloilo and Davao. Its base is the speech of coastal Quanzhou (Jinjiang, Nan’an and Shishi), but it has i and e where Quanzhou city has ɯ and ə (hî ‘fish’, hé ‘fire’), and it has taken loans from Spanish, Tagalog and English; in Manila it is often mixed with Tagalog and English as ‘Hokaglish’. Each cell gives the Philippine Hokkien reading of the character in Tâi-lô with IPA, following Wiktionary’s Philippine (Manila) readings and Tsai Hui-ming’s 2017 study. Where a character has both a vernacular (白讀) and a literary (文讀) reading, both are shown as variants.", "ja": "フィリピン福建話（咱人話 Lán-lâng-ōe「われらの言葉」）はフィリピン華人が話す閩南語で、マニラのビノンドを中心に、セブ・イロイロ・ダバオにも話者がいる。泉州沿岸部（晋江・南安・石獅）の言葉を土台とするが、泉州市街の ɯ・ə に対して i・e を用い（hî「魚」、hé「火」）、スペイン語・タガログ語・英語からの借用語をもつ。マニラではタガログ語や英語と混ぜて話されることが多く、Hokaglish と呼ばれる。各セルはその字のフィリピン福建話での読みを台羅（Tâi-lô）と IPA で示し、ウィクショナリーのフィリピン（マニラ）の読みと蔡惠名（2017）の研究に拠る。白読と文読の両方がある字は、他の福建語の行と同じく両方を異読として示す。", "ko": "필리핀 푸젠어(咱人話 Lán-lâng-ōe, ‘우리 사람의 말’)는 필리핀 화교가 쓰는 민난어로, 마닐라의 비논도를 중심으로 세부·일로일로·다바오에도 화자가 있다. 취안저우 연해 지역(진장·난안·스스)의 말을 바탕으로 하지만, 취안저우 시내에서 ɯ·ə로 발음하는 곳을 i·e로 발음하며(hî ‘물고기’, hé ‘불’), 스페인어·타갈로그어·영어에서 들어온 차용어가 있다. 마닐라에서는 타갈로그어·영어와 섞어 쓰는 일이 많아 ‘Hokaglish’라고 불린다. 각 칸은 그 글자의 필리핀 푸젠어 독음을 타이로(Tâi-lô)와 IPA로 보여 주며, 위키낱말사전의 필리핀(마닐라) 독음과 차이후이밍(蔡惠名, 2017)의 연구를 따른다. 백독(白讀)과 문독(文讀)이 모두 있는 글자는 둘 다 이독으로 보여 준다.", "zh": "菲律宾福建话（咱人话 Lán-lâng-ōe，“咱人的话”）是菲律宾华人所说的闽南语，以马尼拉的岷伦洛（Binondo）为中心，宿务、怡朗、达沃也有使用者。它以泉州沿海（晋江、南安、石狮）的话为底子，但泉州市区读 ɯ、ə 的地方读 i、e（hî“鱼”、hé“火”），并有来自西班牙语、他加禄语和英语的借词；在马尼拉常与他加禄语、英语夹杂使用，称为 Hokaglish。每一格给出该字的菲律宾福建话读音，用台罗（Tâi-lô）并附 IPA，依据维基词典的菲律宾（马尼拉）读音和蔡惠名（2017）的研究。兼有白读和文读的字，两种读音都作为异读列出。", "yue": "菲律賓福建話（咱人話 Lán-lâng-ōe，即「咱人嘅話」）係菲律賓華人講嘅閩南語，以馬尼拉嘅岷倫洛（Binondo）為中心，宿務、怡朗、達沃都有人講。佢以泉州沿海（晉江、南安、石獅）嘅話為底，但係泉州市區讀 ɯ、ə 嘅地方佢讀 i、e（hî「魚」、hé「火」），又有借自西班牙語、他加祿語同英語嘅詞；喺馬尼拉成日同他加祿語、英語夾雜嚟講，叫做 Hokaglish。每一格列出該字嘅菲律賓福建話讀音，用台羅（Tâi-lô）並附 IPA，根據維基詞典嘅菲律賓（馬尼拉）讀音同蔡惠名（2017）嘅研究。有白讀同文讀嘅字，兩個讀音都當異讀列出。", "vi": "Tiếng Phúc Kiến Philippines (咱人話 Lán-lâng-ōe, ‘tiếng người mình’) là tiếng Mân Nam của người Philippines gốc Hoa, tập trung ở Binondo (Manila) và có cộng đồng ở Cebu, Iloilo, Davao. Nền tảng của nó là tiếng vùng duyên hải Tuyền Châu (Tấn Giang, Nam An, Thạch Sư), nhưng có i và e ở chỗ nội thành Tuyền Châu có ɯ và ə (hî ‘cá’, hé ‘lửa’), cùng các từ mượn tiếng Tây Ban Nha, Tagalog và tiếng Anh; ở Manila nó thường được nói pha trộn với tiếng Tagalog và tiếng Anh, gọi là ‘Hokaglish’. Mỗi ô cho cách đọc chữ đó trong tiếng Phúc Kiến Philippines bằng Tâi-lô kèm IPA, theo cách đọc Philippines (Manila) của Wiktionary và nghiên cứu năm 2017 của Thái Huệ Danh (蔡惠名). Chữ nào có cả âm bạch thoại (白讀) lẫn âm văn ngôn (文讀) thì cả hai đều được ghi như dị bản.", "th": "ภาษาฮกเกี้ยนฟิลิปปินส์ (咱人話 Lán-lâng-ōe แปลว่า ‘ภาษาของพวกเรา’) คือภาษาหมิ่นใต้ของชาวฟิลิปปินส์เชื้อสายจีน มีศูนย์กลางอยู่ที่บีนอนโดในกรุงมะนิลา และมีชุมชนผู้พูดในเซบู อิโลอิโล และดาเวา ภาษานี้มีพื้นฐานมาจากภาษาถิ่นชายฝั่งเฉวียนโจว (จิ้นเจียง หนานอาน สือซือ) แต่ใช้ i และ e ในตำแหน่งที่ตัวเมืองเฉวียนโจวใช้ ɯ และ ə (hî ‘ปลา’, hé ‘ไฟ’) และมีคำยืมจากภาษาสเปน ภาษาตากาล็อก และภาษาอังกฤษ ในมะนิลามักพูดปนกับภาษาตากาล็อกและภาษาอังกฤษ เรียกว่า ‘Hokaglish’ แต่ละช่องแสดงเสียงอ่านของอักษรนั้นในภาษาฮกเกี้ยนฟิลิปปินส์ด้วยระบบ Tâi-lô พร้อม IPA ตามเสียงอ่านแบบฟิลิปปินส์ (มะนิลา) ในวิกิพจนานุกรมและงานวิจัยของไช่ฮุ่ยหมิง (蔡惠名) ปี 2017 อักษรที่มีทั้งเสียงอ่านภาษาพูด (白讀) และเสียงอ่านภาษาหนังสือ (文讀) จะแสดงทั้งสองแบบเป็นรูปแปร", "id": "Hokkien Filipina (咱人話 Lán-lâng-ōe, ‘bahasa orang kita’) adalah bahasa Min Selatan orang Tionghoa-Filipina, berpusat di Binondo, Manila, dengan komunitas di Cebu, Iloilo, dan Davao. Dasarnya adalah tuturan pesisir Quanzhou (Jinjiang, Nan’an, dan Shishi), tetapi memakai i dan e di tempat kota Quanzhou memakai ɯ dan ə (hî ‘ikan’, hé ‘api’), serta memiliki kata serapan dari bahasa Spanyol, Tagalog, dan Inggris; di Manila bahasa ini sering dicampur dengan Tagalog dan Inggris menjadi ‘Hokaglish’. Setiap sel memberikan bacaan aksara itu dalam Hokkien Filipina dalam Tâi-lô beserta IPA, mengikuti bacaan Filipina (Manila) di Wiktionary dan kajian Tsai Hui-ming (2017). Aksara yang memiliki bacaan vernakular (白讀) dan bacaan literer (文讀) ditampilkan dengan keduanya sebagai varian.", "hi": "फ़िलिपीनी होक्किएन (咱人話 Lán-lâng-ōe, ‘हमारे लोगों की बोली’) चीनी मूल के फ़िलिपीनी लोगों की दक्षिणी मिन भाषा है, जिसका केंद्र मनीला का बिनोंडो है और जिसके समुदाय सेबू, इलोइलो और दावाओ में भी हैं। इसका आधार तटीय च्वानचोउ (चिनच्यांग, नान'आन और शिशी) की बोली है, पर जहाँ च्वानचोउ शहर में ɯ और ə हैं वहाँ इसमें i और e हैं (hî ‘मछली’, hé ‘आग’), और इसमें स्पेनिश, तागालोग और अंग्रेज़ी से लिए गए शब्द हैं; मनीला में इसे अक्सर तागालोग और अंग्रेज़ी के साथ मिलाकर बोला जाता है, जिसे ‘Hokaglish’ कहते हैं। हर खाना उस अक्षर का फ़िलिपीनी होक्किएन उच्चारण Tâi-lô और IPA में देता है, जो विक्षनरी के फ़िलिपीनी (मनीला) उच्चारणों और त्साई हुइ-मिंग (蔡惠名) के 2017 के अध्ययन पर आधारित है। जिन अक्षरों के बोलचाल (白讀) और साहित्यिक (文讀) दोनों उच्चारण हैं, उनके दोनों रूप विकल्प के रूप में दिखाए गए हैं।", "de": "Philippinisches Hokkien (咱人話 Lán-lâng-ōe, ‚die Sprache unserer Leute‘) ist das Südmin der chinesischstämmigen Filipinos, mit Zentrum in Binondo (Manila) und Gemeinschaften in Cebu, Iloilo und Davao. Grundlage ist die Mundart des Küstengebiets von Quanzhou (Jinjiang, Nan’an und Shishi), doch steht i bzw. e, wo die Stadt Quanzhou ɯ bzw. ə hat (hî ‚Fisch‘, hé ‚Feuer‘), und es gibt Lehnwörter aus dem Spanischen, Tagalog und Englischen; in Manila wird es oft mit Tagalog und Englisch zum ‚Hokaglish‘ gemischt. Jede Zelle gibt die philippinische Hokkien-Lesung des Zeichens in Tâi-lô mit IPA an, nach den philippinischen (Manila-)Lesungen im Wiktionary und Tsai Hui-mings Studie von 2017. Hat ein Zeichen eine umgangssprachliche (白讀) und eine literarische (文讀) Lesung, werden beide als Varianten gezeigt.", "fr": "Le hokkien des Philippines (咱人話 Lán-lâng-ōe, « la langue des nôtres ») est le min du Sud des Philippins d’origine chinoise ; son centre est Binondo, à Manille, et il est aussi parlé à Cebu, Iloilo et Davao. Il repose sur le parler côtier de Quanzhou (Jinjiang, Nan’an et Shishi), mais a i et e là où la ville de Quanzhou a ɯ et ə (hî « poisson », hé « feu »), et il a emprunté à l’espagnol, au tagalog et à l’anglais ; à Manille, on le mêle souvent au tagalog et à l’anglais, d’où le nom de « Hokaglish ». Chaque case donne la lecture du caractère en hokkien des Philippines, en Tâi-lô avec l’API, d’après les lectures philippines (Manille) du Wiktionnaire et l’étude de Tsai Hui-ming (2017). Quand un caractère a une lecture vernaculaire (白讀) et une lecture littéraire (文讀), les deux sont données comme variantes.", "it": "L’hokkien delle Filippine (咱人話 Lán-lâng-ōe, «la lingua della nostra gente») è il min meridionale dei filippini di origine cinese, con centro a Binondo (Manila) e comunità a Cebu, Iloilo e Davao. La sua base è la parlata costiera di Quanzhou (Jinjiang, Nan’an e Shishi), ma ha i ed e dove la città di Quanzhou ha ɯ ed ə (hî ‘pesce’, hé ‘fuoco’), e ha prestiti dallo spagnolo, dal tagalog e dall’inglese; a Manila è spesso mescolato con tagalog e inglese nel cosiddetto «Hokaglish». Ogni cella dà la lettura del carattere in hokkien delle Filippine, in Tâi-lô con l’IPA, secondo le letture filippine (Manila) del Wikizionario e lo studio di Tsai Hui-ming (2017). Se un carattere ha sia una lettura colloquiale (白讀) sia una letteraria (文讀), entrambe sono indicate come varianti.", "es": "El hokkien de Filipinas (咱人話 Lán-lâng-ōe, ‘el habla de los nuestros’) es el min del sur de los filipinos de origen chino; su centro es Binondo, en Manila, y también se habla en Cebú, Iloílo y Dávao. Se basa en el habla costera de Quanzhou (Jinjiang, Nan’an y Shishi), pero tiene i y e donde la ciudad de Quanzhou tiene ɯ y ə (hî ‘pez’, hé ‘fuego’), y ha tomado préstamos del español, el tagalo y el inglés; en Manila suele mezclarse con tagalo e inglés en el llamado «Hokaglish». Cada celda da la lectura del carácter en hokkien de Filipinas, en Tâi-lô con AFI, según las lecturas filipinas (Manila) de Wikcionario y el estudio de Tsai Hui-ming (2017). Cuando un carácter tiene una lectura coloquial (白讀) y otra literaria (文讀), se muestran ambas como variantes.", "pt": "O hokkien das Filipinas (咱人話 Lán-lâng-ōe, ‘a fala da nossa gente’) é o min do sul dos filipinos de origem chinesa, centrado em Binondo, Manila, com comunidades em Cebu, Iloilo e Davao. A sua base é a fala costeira de Quanzhou (Jinjiang, Nan’an e Shishi), mas tem i e e onde a cidade de Quanzhou tem ɯ e ə (hî ‘peixe’, hé ‘fogo’), e tem empréstimos do espanhol, do tagalo e do inglês; em Manila é muitas vezes misturado com tagalo e inglês, no chamado ‘Hokaglish’. Cada célula dá a leitura do carácter em hokkien das Filipinas, em Tâi-lô com AFI, segundo as leituras filipinas (Manila) do Wikcionário e o estudo de Tsai Hui-ming (2017). Quando um carácter tem uma leitura coloquial (白讀) e outra literária (文讀), ambas aparecem como variantes.", "ru": "Филиппинский хоккиен (咱人話 Lán-lâng-ōe, «речь наших людей») — южноминьская речь филиппинцев китайского происхождения; его центр — квартал Бинондо в Маниле, есть общины также в Себу, Илоило и Давао. В его основе лежит речь прибрежного Цюаньчжоу (Цзиньцзян, Наньань, Шиши), но там, где в городе Цюаньчжоу ɯ и ə, в нём i и e (hî «рыба», hé «огонь»), а также есть заимствования из испанского, тагальского и английского; в Маниле его часто смешивают с тагальским и английским — это называют «Hokaglish». В каждой ячейке дано чтение иероглифа в филиппинском хоккиене в системе Tâi-lô с МФА — по филиппинским (манильским) чтениям Викисловаря и исследованию Цай Хуэймин (2017). Если у иероглифа есть разговорное (白讀) и книжное (文讀) чтения, оба показаны как варианты.", "uk": "Філіппінський хоккієн (咱人話 Lán-lâng-ōe, «мова наших людей») — південноміньська мова філіппінців китайського походження; її центр — квартал Бінондо в Манілі, а громади є також у Себу, Ілоїло та Давао. В її основі — говірка прибережного Цюаньчжоу (Цзіньцзян, Наньань, Шиши), але там, де в місті Цюаньчжоу ɯ та ə, у ній i та e (hî «риба», hé «вогонь»), а також є запозичення з іспанської, тагальської та англійської; у Манілі її часто змішують із тагальською та англійською — це називають «Hokaglish». У кожній клітинці подано читання ієрогліфа філіппінським хоккієном у системі Tâi-lô з МФА — за філіппінськими (манільськими) читаннями Вікісловника та дослідженням Цай Хуеймін (2017). Якщо ієрогліф має розмовне (白讀) і книжне (文讀) читання, обидва показано як варіанти.", "ar": "هوكين الفلبين (咱人話 Lán-lâng-ōe، أي «كلام قومنا») هو لهجة المين الجنوبية لدى الفلبينيين من أصل صيني، ومركزها حيّ بينوندو في مانيلا، ولها جماعات في سيبو وإيلويلو وداباو. أساسها كلام ساحل تشيوانتشو (جينجيانغ ونان آن وشيشي)، لكنها تستعمل i وe حيث تستعمل مدينة تشيوانتشو ɯ وə (hî «سمكة»، hé «نار»)، وفيها كلمات مقترضة من الإسبانية والتاغالوغية والإنجليزية؛ وفي مانيلا كثيرًا ما تُخلط بالتاغالوغية والإنجليزية فيما يُسمّى «Hokaglish». تعطي كل خانة قراءة الحرف بهوكين الفلبين بنظام Tâi-lô مع الأبجدية الصوتية الدولية، اعتمادًا على القراءات الفلبينية (مانيلا) في ويكاموس ودراسة تساي هوي-مينغ (蔡惠名) لعام 2017. وإذا كان للحرف قراءة عامية (白讀) وقراءة أدبية (文讀) عُرضت كلتاهما بديلين.", "he": "הוקיין הפיליפינים (咱人話 Lán-lâng-ōe, \"לשון אנשינו\") היא שפת המין הדרומית של הפיליפינים ממוצא סיני; מרכזה ברובע בינונדו במנילה, ויש לה קהילות גם בסבו, באילואילו ובדבאו. בסיסה הוא דיבור חוף צ'ואנג'ואו (ג'ינג'יאנג, נאן-אן ושישי), אך יש בה i ו־e במקום שבו בעיר צ'ואנג'ואו יש ɯ ו־ə (hî \"דג\", hé \"אש\"), ויש בה מילים שאולות מספרדית, מטגלוג ומאנגלית; במנילה מערבבים אותה לעיתים קרובות בטגלוג ובאנגלית, ומכנים זאת \"Hokaglish\". כל תא מציג את הגיית הסימן בהוקיין הפיליפינים בכתיב Tâi-lô עם IPA, על פי ההגיות הפיליפיניות (מנילה) בוויקימילון ומחקרה של צאי הוי-מינג (蔡惠名) משנת 2017. לסימן שיש לו הגייה מדוברת (白讀) והגייה ספרותית (文讀) מוצגות שתיהן כחלופות.", "sw": "Kihokkien cha Ufilipino (咱人話 Lán-lâng-ōe, ‘lugha ya watu wetu’) ni Kimin cha Kusini kinachozungumzwa na Wafilipino wenye asili ya Kichina, chenye kitovu chake Binondo, Manila, na jamii pia huko Cebu, Iloilo na Davao. Msingi wake ni usemi wa pwani ya Quanzhou (Jinjiang, Nan’an na Shishi), lakini kina i na e pale mji wa Quanzhou una ɯ na ə (hî ‘samaki’, hé ‘moto’), na kina maneno ya mkopo kutoka Kihispania, Kitagalogi na Kiingereza; huko Manila mara nyingi huchanganywa na Kitagalogi na Kiingereza, mchanganyiko unaoitwa ‘Hokaglish’. Kila kisanduku kinatoa matamshi ya herufi hiyo katika Kihokkien cha Ufilipino kwa Tâi-lô pamoja na IPA, kufuata matamshi ya Ufilipino (Manila) katika Wiktionary na utafiti wa Tsai Hui-ming (2017). Herufi yenye matamshi ya mazungumzo (白讀) na ya kifasihi (文讀) huonyeshwa yote mawili kama vibadala."}, "sources": [{"type": "reference", "title": "Wiktionary — zh-pron Southern Min readings tagged Philippine (Manila), with Module:nan-pron IPA", "url": "https://en.wiktionary.org/wiki/Module:nan-pron"}, {"type": "reference", "title": "Tsai Hui-ming 蔡惠名 (2017) 菲律賓咱人話研究. PhD thesis, National Taiwan Normal University"}, {"type": "reference", "title": "See, Teresita Ang (1997) The Chinese in the Philippines: Problems and Perspectives. Manila: Kaisa (speaker basis, p. 57)"}], "romanization": {"name": "Tâi-lô (臺羅 — Philippines)", "authority": "Ministry of Education, Taiwan (臺灣閩南語羅馬字拼音方案)", "year": 2006}, "speakers": "約100万人（推計）", "speakersSource": "国勢調査による集計なし。See, Teresita Ang (1997, p.57): 華人系フィリピン人の77%が福建語を第2・第3言語として話す / フィリピン上院 (2013): 華人系人口 135万人（Word Map の推計と同じ）"},
   "gan_yc": {"name":"Yichun Gan","native":"赣语宜春方言","family":"Sino-Tibetan (Sinitic, Gan — 宜浏片)","lat":27.81,"lng":114.42,"region":"China (Jiangxi — Yichun 宜春)","reading_type":{"ja":"贛語宜春方言","en":"Gan Chinese (Yichun dialect)","ko":"간 중국어 (이춘 방언)","zh":"赣语宜春方言","fr":"Gan (dialecte de Yichun)","de":"Gan-Chinesisch (Yichun-Dialekt)","es":"Chino Gan (dialecto de Yichun)","ru":"Ганьский китайский (Ичуньский диалект)","ar":"الصينية جان (لهجة يتشون)","he":"סינית גן (ניב יצ'וון)","sw":"Kichina cha Gan (Kichina cha Yichun)","yue":"贛語宜春方言","vi":"Tiếng Trung Quốc Gan (phương ngữ Duy Xuân)","th":"ภาษาจีนกาน (สำเนียงอี่ชุน)","id":"Bahasa Gan Cina (dialek Yichun)","hi":"गान चीनी (यिचुन बोली)","it":"Cinese Gan (dialetto di Yichun)","pt":"Chinês Gan (dialeto de Yichun)","uk":"Ганьська китайська мова (Ічуньський діалект)"},"description":{"en": "Gan Chinese of Yichun city in western Jiangxi, in the 宜瀏片 group of Gan. The readings come from the 《宜春话字表》 character list as entered in MCPDict (漢字音典). It has five tones: 陰平 35, 陽平 33, 上 21, 去 213 and 入 4. Entering-tone syllables end in a glottal stop (八 paiʔ⁴, 十 ʃɪʔ⁴), and some initials are palato-alveolar, as in 水 ʃy²¹ and 九 tʃɪu²¹.", "ja": "江西省西部・宜春市の贛語で、贛語の宜瀏片に属する。読音は MCPDict（漢字音典）に収録された字表《宜春话字表》による。声調は五つで、陰平 35、陽平 33、上 21、去 213、入 4。入声の音節は声門閉鎖音で終わり（「八」paiʔ⁴、「十」ʃɪʔ⁴）、水 ʃy²¹ や「九」tʃɪu²¹ のように後部歯茎音の声母をもつ字がある。", "ko": "장시성 서부 이춘(宜春)시의 간어로, 간어의 이류편(宜瀏片)에 속한다. 독음은 MCPDict(漢字音典)에 수록된 글자표 《宜春话字表》에 따른다. 성조는 다섯 개로 陰平 35, 陽平 33, 上 21, 去 213, 入 4이다. 입성 음절은 성문 폐쇄음으로 끝나고(八 paiʔ⁴, 十 ʃɪʔ⁴), 水 ʃy²¹, 九 tʃɪu²¹처럼 후치경음 성모를 가진 글자가 있다.", "zh": "江西西部宜春市的赣语，属赣语宜浏片。读音取自 MCPDict（漢字音典）收录的字表《宜春话字表》。共有五个声调：阴平 35、阳平 33、上 21、去 213、入 4。入声音节以喉塞音收尾（“八”paiʔ⁴、“十”ʃɪʔ⁴），部分字的声母为舌叶音，如“水”ʃy²¹、“九”tʃɪu²¹。", "yue": "江西西部宜春市嘅贛語，屬贛語宜瀏片。讀音取自 MCPDict（漢字音典）收錄嘅字表《宜春话字表》。一共有五個聲調：陰平 35、陽平 33、上 21、去 213、入 4。入聲音節以喉塞音收尾（「八」paiʔ⁴、「十」ʃɪʔ⁴），部分字嘅聲母係舌葉音，例如「水」ʃy²¹、「九」tʃɪu²¹。", "vi": "Tiếng Cám của thành phố Nghi Xuân (宜春) ở phía tây Giang Tây, thuộc nhóm Nghi Lưu (宜瀏片) của tiếng Cám. Cách đọc lấy từ bảng chữ 《宜春话字表》 được nhập trong MCPDict (漢字音典). Có năm thanh điệu: 陰平 35, 陽平 33, 上 21, 去 213 và 入 4. Âm tiết thanh nhập kết thúc bằng âm tắc thanh hầu (八 paiʔ⁴, 十 ʃɪʔ⁴), và một số phụ âm đầu là âm sau lợi, như 水 ʃy²¹ và 九 tʃɪu²¹.", "th": "ภาษากั้นของเมืองอี๋ชุน (宜春) ทางตะวันตกของมณฑลเจียงซี อยู่ในกลุ่ม 宜瀏片 ของภาษากั้น เสียงอ่านมาจากตารางอักษร 《宜春话字表》 ที่บันทึกไว้ใน MCPDict (漢字音典) มีห้าวรรณยุกต์ ได้แก่ 陰平 35, 陽平 33, 上 21, 去 213 และ 入 4 พยางค์วรรณยุกต์ 入 ลงท้ายด้วยเสียงกักที่เส้นเสียง (八 paiʔ⁴, 十 ʃɪʔ⁴) และพยัญชนะต้นบางตัวเป็นเสียงหลังปุ่มเหงือก เช่น 水 ʃy²¹ และ 九 tʃɪu²¹", "id": "Bahasa Gan kota Yichun di Jiangxi barat, termasuk kelompok 宜瀏片 dalam bahasa Gan. Bacaannya berasal dari daftar aksara 《宜春话字表》 sebagaimana dimuat dalam MCPDict (漢字音典). Terdapat lima nada: 陰平 35, 陽平 33, 上 21, 去 213, dan 入 4. Suku kata bernada masuk berakhir dengan hambat glotal (八 paiʔ⁴, 十 ʃɪʔ⁴), dan sebagian konsonan awal bersifat pascaalveolar, seperti 水 ʃy²¹ dan 九 tʃɪu²¹.", "hi": "पश्चिमी च्यांगशी के यीचुन शहर की गान चीनी, जो गान के 宜瀏片 समूह में आती है। उच्चारण MCPDict (漢字音典) में दर्ज अक्षर-सूची 《宜春话字表》 से लिए गए हैं। इसमें पाँच तान हैं: 陰平 35, 陽平 33, 上 21, 去 213 और 入 4। प्रवेशी तान वाले अक्षर कंठद्वारीय स्पर्श पर समाप्त होते हैं (八 paiʔ⁴, 十 ʃɪʔ⁴), और कुछ आरंभिक व्यंजन पश्च-वर्त्स्य हैं, जैसे 水 ʃy²¹ और 九 tʃɪu²¹।", "de": "Gan-Chinesisch der Stadt Yichun im Westen von Jiangxi, Untergruppe 宜瀏片 des Gan. Die Lesungen stammen aus der Zeichenliste 《宜春话字表》, wie sie in MCPDict (漢字音典) erfasst ist. Es gibt fünf Töne: 陰平 35, 陽平 33, 上 21, 去 213 und 入 4. Silben im Eintrittston enden auf einen Glottisverschluss (八 paiʔ⁴, 十 ʃɪʔ⁴), und einige Anlaute sind postalveolar, etwa 水 ʃy²¹ und 九 tʃɪu²¹.", "fr": "Gan de la ville de Yichun, dans l’ouest du Jiangxi, rattaché au groupe 宜瀏片 du gan. Les lectures proviennent de la liste de caractères 《宜春话字表》 telle que saisie dans MCPDict (漢字音典). Il compte cinq tons : 陰平 35, 陽平 33, 上 21, 去 213 et 入 4. Les syllabes du ton rentrant se terminent par un coup de glotte (八 paiʔ⁴, 十 ʃɪʔ⁴), et certaines initiales sont post-alvéolaires, comme dans 水 ʃy²¹ et 九 tʃɪu²¹.", "it": "Gan della città di Yichun, nel Jiangxi occidentale, appartenente al gruppo 宜瀏片 del gan. Le letture provengono dalla lista di caratteri 《宜春话字表》 così come inserita in MCPDict (漢字音典). Ha cinque toni: 陰平 35, 陽平 33, 上 21, 去 213 e 入 4. Le sillabe del tono entrante terminano con un colpo di glottide (八 paiʔ⁴, 十 ʃɪʔ⁴) e alcune iniziali sono postalveolari, come in 水 ʃy²¹ e 九 tʃɪu²¹.", "es": "Gan de la ciudad de Yichun, en el oeste de Jiangxi, del grupo 宜瀏片 del gan. Las lecturas proceden de la lista de caracteres 《宜春话字表》 tal como figura en MCPDict (漢字音典). Tiene cinco tonos: 陰平 35, 陽平 33, 上 21, 去 213 y 入 4. Las sílabas del tono entrante terminan en oclusiva glotal (八 paiʔ⁴, 十 ʃɪʔ⁴), y algunas iniciales son postalveolares, como en 水 ʃy²¹ y 九 tʃɪu²¹.", "pt": "Gan da cidade de Yichun, no oeste de Jiangxi, do grupo 宜瀏片 do gan. As leituras vêm da lista de caracteres 《宜春话字表》 tal como registada no MCPDict (漢字音典). Tem cinco tons: 陰平 35, 陽平 33, 上 21, 去 213 e 入 4. As sílabas do tom entrante terminam em oclusiva glotal (八 paiʔ⁴, 十 ʃɪʔ⁴), e algumas iniciais são pós-alveolares, como em 水 ʃy²¹ e 九 tʃɪu²¹.", "ru": "Ганьский говор города Ичунь на западе Цзянси, входящий в группу 宜瀏片 ганьского языка. Чтения взяты из списка иероглифов 《宜春话字表》 в том виде, в каком он внесён в MCPDict (漢字音典). Тонов пять: 陰平 35, 陽平 33, 上 21, 去 213 и 入 4. Слоги входящего тона оканчиваются гортанной смычкой (八 paiʔ⁴, 十 ʃɪʔ⁴), а некоторые инициали постальвеолярные, как в 水 ʃy²¹ и 九 tʃɪu²¹.", "uk": "Ганьська говірка міста Ічунь на заході Цзянсі, що належить до групи 宜瀏片 ганьської мови. Читання взято зі списку ієрогліфів 《宜春话字表》 у тому вигляді, в якому його внесено до MCPDict (漢字音典). Тонів п’ять: 陰平 35, 陽平 33, 上 21, 去 213 і 入 4. Склади вхідного тону закінчуються гортанною змичкою (八 paiʔ⁴, 十 ʃɪʔ⁴), а деякі ініціалі постальвеолярні, як у 水 ʃy²¹ і 九 tʃɪu²¹.", "ar": "لهجة الغان في مدينة يتشون غربي جيانغشي، وتنتمي إلى مجموعة 宜瀏片 من لغة الغان. القراءات مأخوذة من قائمة الحروف 《宜春话字表》 كما أُدخلت في MCPDict (漢字音典). لها خمس نغمات: 陰平 35 و陽平 33 و上 21 و去 213 و入 4. تنتهي مقاطع النغمة الداخلة بوقفة حنجرية (八 paiʔ⁴، 十 ʃɪʔ⁴)، وبعض الصوامت الأولى لثوية خلفية، كما في 水 ʃy²¹ و九 tʃɪu²¹.", "he": "סינית גן של העיר יצ׳ון שבמערב ג׳יאנגשי, מקבוצת 宜瀏片 של שפת הגן. ההגיות לקוחות מרשימת התווים 《宜春话字表》 כפי שהוזנה ב-MCPDict (漢字音典). יש בה חמישה טונים: 陰平 35, 陽平 33, 上 21, 去 213 ו-入 4. הברות בטון הנכנס מסתיימות בעצר סדקי (八 paiʔ⁴, 十 ʃɪʔ⁴), וחלק מהעיצורים הפותחים הם בתר-מכתשיים, כמו ב-水 ʃy²¹ וב-九 tʃɪu²¹.", "sw": "Kigan cha mji wa Yichun, magharibi mwa Jiangxi, katika kundi la 宜瀏片 la Kigan. Matamshi yanatoka kwenye orodha ya herufi 《宜春话字表》 kama ilivyoingizwa katika MCPDict (漢字音典). Kina toni tano: 陰平 35, 陽平 33, 上 21, 去 213 na 入 4. Silabi za toni ya kuingia huishia kwa kizuio cha koromeo (八 paiʔ⁴, 十 ʃɪʔ⁴), na baadhi ya konsonanti za mwanzo ni za nyuma ya ufizi, kama katika 水 ʃy²¹ na 九 tʃɪu²¹."},"romanization":{"name": "MCPDict IPA with Chao tone numbers", "authority": "漢字音典 MCPDict — 宜春", "year": 2026},"sources":[{"type": "reference", "title": "《宜春话字表》, via 漢字音典 MCPDict table 宜春 (osfans/MCPDict)"}, {"type": "reference", "title": "Tone values: MCPDict's table for 宜春 (1=35 2=33 3=21 4=213 5=4)"}],"speakers":"(no published count)","speakersSource":"zh.wikipedia 宜春话 (2026-10-18閲覧: infobox gives no speaker figure)"},
@@ -37126,7 +37407,7 @@ const HAN_LANG_META = {
   }
 };
 
-const HAN_LANGS = ["gan_yc","gan_ja","gan_fz","gan_yt","cjy_cz","cjy_lv","cjy_xz","hsn_hy","czh_wy","cnp_gl","bfs","bo_sino","cdo","cjy","cnp","cpx","czh","dng","gan","hak_cn","hak_hl","hak_tw","hsn","ja","ja_kun","ja_ojp","juc","ko","ko_hun","ko_kp","ko_mid","mnc","mnp","nan","nan_hai","nan_my","nan_pn","nan_qz","nan_sg","nan_te","nan_th","nan_xm","nan_zz","paa","phm","pja","pko","pmgl","pst","ptai","ptb","ptung","sjo","txg","vi","vi_c","vi_nom","vi_ohan","vi_s","wuu","wuu_hz","wuu_jh","wuu_jx","wuu_nb","wuu_sz","wuu_wz","yue","yue_dg","yue_gz","yue_hk","yue_mo","yue_nn","yue_ts","yue_zs","za","zh","zh_cd","zh_cq","zh_db","zh_gl","och","zh_hf","zh_jh","zh_jiao","zh_jn","zh_kf","zh_km","zh_lz","zh_nj","zh_phagspa","zh_sc","zh_tang","zh_tj","zh_tw","zh_wh","zh_xa","zh_yuan","zkt","wuu_qt","hak_hy","hsn_sf","hsn_ld","nan_lei","mnz","czh_jx","cjy_dt","msj","th","za_sd","nan_ph","hmn"];
+const HAN_LANGS = ["gan_yc","gan_ja","gan_fz","gan_yt","cjy_cz","cjy_lv","cjy_xz","hsn_hy","czh_wy","cnp_gl","bfs","bo_sino","cdo","cjy","cnp","cpx","czh","dng","gan","hak_cn","hak_hl","hak_tw","hsn","ja","ja_kun","ja_ojp","juc","ko","ko_hun","ko_kp","ko_mid","mnc","mnp","nan","nan_hai","nan_my","nan_pn","nan_qz","nan_sg","nan_te","nan_th","nan_xm","nan_zz","paa","phm","pja","pko","pmgl","pst","ptai","ptb","ptung","sjo","txg","vi","vi_c","vi_nom","vi_ohan","vi_s","wuu","wuu_hz","wuu_jh","wuu_jx","wuu_nb","wuu_sz","wuu_wz","yue","yue_dg","yue_gz","yue_hk","yue_mo","yue_nn","yue_ts","yue_zs","za","zh","zh_cd","zh_cq","zh_db","zh_gl","och","zh_hf","zh_jh","zh_jiao","zh_jn","zh_kf","zh_km","zh_lz","zh_nj","zh_phagspa","zh_sc","zh_tang","zh_tj","zh_tw","zh_wh","zh_xa","zh_yuan","zkt","wuu_qt","hak_hy","hsn_sf","hsn_ld","nan_lei","mnz","czh_jx","cjy_dt","msj","th","za_sd","nan_ph","hmn","yue_bb"];
 
 const HAN_VARIANTS = {
   "百": {
@@ -51023,6 +51304,7 @@ const HAN_VARIANTS = {
     ]
   },
   "鳥": {
+    "yue_bb": [{"native": "", "surface": "tɛu⁵⁵", "ipa": "tɛu˥˥", "label": "白讀"}, {"native": "", "surface": "nɛu²³", "ipa": "nɛu˨˧", "label": "文讀"}],
     "wuu_jx": [
       {
         "native": "",
@@ -52472,6 +52754,7 @@ const HAN_VARIANTS = {
     ]
   },
   "耳": {
+    "yue_bb": [{"native": "", "surface": "ŋ̍³³", "ipa": "ŋ̍˧˧", "label": "白讀"}, {"native": "", "surface": "ȵi²³", "ipa": "ȵi˨˧", "label": "文讀"}],
     "nan_ph": [{"native": "", "surface": "hǐ", "ipa": "hi˧˧", "label": "白讀"}, {"native": "", "surface": "ní", "ipa": "ni˥˥˦", "label": "文讀"}],
     "wuu_jx": [
       {

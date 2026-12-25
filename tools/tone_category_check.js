@@ -259,6 +259,7 @@ const EXCEPTIONS = new Set([
   'wxa|一', 'wxa|足', 'wxa|不', 'wxa|中:2', 'wxa|雨', 'wxa|有', 'wxa|目', 'wxa|立',
   'yue_dz|骨', 'yue_dz|四', 'yue_dz|馬', 'yue_dz|我', 'yue_dz|你', 'yue_dz|熱', 'yue_dz|犬', 'yue_dz|食',
   'wuu_xc|五', 'wuu_xc|蛇', 'wuu_xc|茶', 'wuu_xc|黃',
+  'hak_she|上', 'hak_she|魚', 'hak_she|毛', 'hak_she|兒', 'hak_she|猴', 'hak_she|錢',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

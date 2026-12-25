@@ -3728,7 +3728,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=255"></script>
+    <script src="hanmap_data.js?v=256"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -3766,8 +3766,8 @@
     will actually see (~12 KB gzipped). tools/build_lang_names.js
     generates lang_names/<ui>.js from lang_names.js. -->
     <script src="lang_names_shim.js?v=6"></script>
-    <script src="lang_names/en.js?v=246"></script>
-    <script>window.__langNamesVersion(246); window.__langNamesBoot();</script>
+    <script src="lang_names/en.js?v=247"></script>
+    <script>window.__langNamesVersion(247); window.__langNamesBoot();</script>
     <script>
     // HanMap-specific display-name overrides.
     // THIS IS THE MECHANISM for "one code, two maps, two meanings". lang_names.js
@@ -3991,7 +3991,7 @@
         // Every row on offer when the filter was last saved, so rows added later
         // can be told apart from rows the reader switched off (see loadState).
         const LS_KNOWN = 'hm.langFilter.known';
-        const ROWS_ADDED_AFTER_V7 = ['nan_ph', 'hmn','yue_bb','cnp_jh','cdo_fa','cnp_sg','wxa','yue_dz','wuu_xc'];
+        const ROWS_ADDED_AFTER_V7 = ['nan_ph', 'hmn','yue_bb','cnp_jh','cdo_fa','cnp_sg','wxa','yue_dz','wuu_xc','hak_she'];
         const LS_KEY = 'hm.langFilter.v7';   // bumped — ensure all users get the 古代/訓読 OFF defaults regardless of prior saved state
                                               //   to include mnc/sjo/za/
                                               //   bca/juc/txg/zkt/protos
@@ -4066,7 +4066,7 @@
               modern: ['wuu','wuu_nb','wuu_sz','wuu_wz','wuu_qt','wuu_hz','wuu_jx','wuu_jh','wuu_xc'],
               historical: [] },
             { id: 'hakka', family: 'sinitic',
-              modern: ['hak_cn','hak_tw','hak_hl','hak_hy'],
+              modern: ['hak_cn','hak_tw','hak_hl','hak_hy','hak_she'],
               historical: [] },
             { id: 'sinitic_other', family: 'sinitic',
               modern: ['cjy','cjy_dt','czh','czh_jx','hsn','hsn_sf','gan','cnp','gan_yc','gan_ja','gan_fz','gan_yt','cjy_cz','cjy_lv','cjy_xz','hsn_hy','hsn_ld','czh_wy','cnp_gl','cnp_jh','cnp_sg','wxa'],

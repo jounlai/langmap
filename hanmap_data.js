@@ -55884,8 +55884,27 @@ if (typeof window !== 'undefined') {
   window.HAN_VARIANTS = HAN_VARIANTS;
   window.HAN_SENSE_LABELS = HAN_SENSE_LABELS;
 }
+// Cells in a native-word (訓読) row whose word is a loan of THIS character from
+// Chinese — shown with a small 漢 tag. Only loans whose donor is the same
+// character: WOLD Hmong Daw (Ratliff 2009) "clearly/probably borrowed", plus
+// 百 pua from Wiktionary citing Ratliff 2010 (pp. 31, 216, 281). Owner 2026-12-25.
+const HAN_LOAN_MARKS = {
+  "hmn": {
+    "百": "Middle Chinese 百 (Ratliff 2010, via Wiktionary)",
+    "千": "Middle Chinese 千 tshen (WOLD: clearly borrowed)",
+    "鐵": "Old Chinese 鐵 *hlˤik (WOLD: clearly borrowed)",
+    "年": "Old Chinese 年 *Hə.nˤi[n] (WOLD: probably borrowed)",
+    "時": "sij hawm < Chinese 時候 shíhou (WOLD: clearly borrowed)",
+    "牛": "Middle Chinese 牛 ngjuw (WOLD: clearly borrowed)",
+    "羊": "Middle Chinese 羊 yang (WOLD: clearly borrowed)",
+    "雞": "Middle Chinese 雞 kej (WOLD: probably borrowed)",
+    "舌": "Old Chinese 舌 *m.lat (WOLD: probably borrowed)",
+    "坐": "Chinese 坐 zuò (WOLD: clearly borrowed)",
+    "中:1": "nrab < Old Chinese 中 *truŋ (WOLD: clearly borrowed)"
+  }
+};
 if (typeof module !== 'undefined') {
-  module.exports = { HAN_LIST, HAN_CATEGORIES, HAN_DATA, HAN_LANG_META, HAN_LANGS, HAN_VARIANTS, HAN_SENSE_LABELS };
+  module.exports = { HAN_LIST, HAN_CATEGORIES, HAN_DATA, HAN_LANG_META, HAN_LANGS, HAN_VARIANTS, HAN_SENSE_LABELS, HAN_LOAN_MARKS };
 }
 
 // Meaning of each character in the UI languages (en is HAN_DATA[ch].en.gloss).

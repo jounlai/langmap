@@ -3728,7 +3728,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=245"></script>
+    <script src="hanmap_data.js?v=246"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -7514,6 +7514,16 @@
             if (chars.length > 3) return chars.slice(0, 3).join('');
             return s;
         }
+        // 漢 tag for a native-word row's cell whose word is a loan of this very
+        // character from Chinese (HAN_LOAN_MARKS, hanmap_data.js; owner 2026-12-25).
+        const HAN_LOAN_LBL = { en:'loan from Chinese', ja:'漢語借用', ko:'한어 차용', zh:'汉语借词', yue:'漢語借詞', vi:'từ mượn tiếng Hán', th:'คำยืมภาษาจีน', id:'pinjaman dari bahasa Tionghoa', hi:'चीनी से उधार शब्द', de:'Lehnwort aus dem Chinesischen', fr:'emprunt au chinois', it:'prestito dal cinese', es:'préstamo del chino', pt:'empréstimo do chinês', ru:'заимствование из китайского', uk:'запозичення з китайської', ar:'كلمة مقترضة من الصينية', he:'מילה שאולה מסינית', sw:'neno lililokopwa kutoka Kichina' };
+        function hanLoanMark(code, ch) {
+            return !!(typeof HAN_LOAN_MARKS !== 'undefined' && HAN_LOAN_MARKS[code] && HAN_LOAN_MARKS[code][ch]);
+        }
+        function hanLoanLabel() {
+            const b = (typeof uiLang === 'string' ? uiLang : 'en').split('_')[0];
+            return HAN_LOAN_LBL[b] || HAN_LOAN_LBL.en;
+        }
         function hanmapLooksLikeIpa(s) {
             if (!s) return false;
             return /[˩˨˧˦˥̩̚ɐɑɒɔəɛɞɘɜɪɨɵøœʉʊʌʏɤɯɶæɸʃʒɕʑʂʐɖɟɡɢɱɴʀʁʈʔɲŋɓɗ]/.test(s);
@@ -7796,7 +7806,7 @@
                     }
                 } else {
                     const full = hanmapNormalizeFull(code, word, ipa, currentWord);
-                    rows.push({ native: full[0], romanized: full[1], ipa: full[2], label: '' });
+                    rows.push({ native: full[0], romanized: full[1], ipa: full[2], label: hanLoanMark(code, currentWord) ? '漢' : '' });
                 }
             } else {
                 rows.push({ native: '', romanized: word, ipa, label: '' });
@@ -11256,7 +11266,7 @@
                     if (!surf && !ipa) continue;
                     const [native, romanized, ipaText] = hanmapNormalizeFull(code, surf, ipa, ch);
                     if (!native && !romanized && !ipaText) continue;
-                    rows.push({ native, romanized, ipa: ipaText, label: '' });
+                    rows.push({ native, romanized, ipa: ipaText, label: hanLoanMark(code, ch) ? hanLoanLabel() : '' });
                 }
                 if (rows.length) charBlocks.push({ ch, rows });
             }
@@ -14620,7 +14630,8 @@
             ['bai', '白', { en:'colloquial reading', ja:'白読（口語的な読み）', ko:'백독(구어 독음)', zh:'白读（口语音）', yue:'白讀（口語音）', vi:'cách đọc khẩu ngữ', th:'การอ่านแบบภาษาพูด', id:'bacaan lisan', hi:'बोलचाल का उच्चारण', de:'umgangssprachliche Lesung', fr:'lecture familière', it:'lettura colloquiale', es:'lectura coloquial', pt:'leitura coloquial', ru:'разговорное чтение', uk:'розмовне читання', ar:'القراءة العامية', he:'קריאה מדוברת', sw:'usomaji wa mazungumzo' }],
             ['kun', '訓', { en:'a native word written with this character', ja:'訓読み（固有語をこの漢字で書く）', ko:'훈독(고유어 뜻으로 읽기)', zh:'训读（用此字写本族固有词）', yue:'訓讀（用呢個字寫本土詞）', vi:'từ thuần bản ngữ viết bằng chữ này', th:'คำดั้งเดิมที่เขียนด้วยอักษรนี้', id:'kata asli yang ditulis dengan aksara ini', hi:'इस अक्षर से लिखा मूल शब्द', de:'heimisches Wort, mit diesem Zeichen geschrieben', fr:'mot autochtone écrit avec ce caractère', it:'parola nativa scritta con questo carattere', es:'palabra nativa escrita con este carácter', pt:'palavra nativa escrita com este caractere', ru:'исконное слово, записанное этим знаком', uk:'питоме слово, записане цим знаком', ar:'كلمة أصلية تُكتب بهذا الحرف', he:'מילה מקורית שנכתבת בתו הזה', sw:'neno asilia linaloandikwa kwa herufi hii' }],
             ['kanon', '漢音', { en:'Japanese on-reading, Tang-era layer', ja:'漢音（唐代に伝わった音読み）', ko:'일본 한음(당나라 시대 층)', zh:'日语汉音（唐代层）', yue:'日語漢音（唐代層）', vi:'âm Hán tiếng Nhật, lớp đời Đường', th:'เสียงอ่านจีนในญี่ปุ่น ชั้นสมัยถัง', id:'bacaan on Jepang, lapisan era Tang', hi:'जापानी ओन-पठन, तांग काल की परत', de:'japanische On-Lesung, Tang-Schicht', fr:'lecture on japonaise, couche Tang', it:'lettura on giapponese, strato Tang', es:'lectura on japonesa, capa Tang', pt:'leitura on japonesa, camada Tang', ru:'японское он-чтение, танский слой', uk:'японське он-читання, танський шар', ar:'قراءة أون اليابانية، طبقة عصر تانغ', he:'קריאת און יפנית, שכבת תקופת טאנג', sw:'usomaji wa on wa Kijapani, tabaka la enzi ya Tang' }],
-            ['goon', '呉音', { en:'Japanese on-reading, older layer', ja:'呉音（漢音より古い音読み）', ko:'일본 오음(더 오래된 층)', zh:'日语吴音（较早层）', yue:'日語吳音（較早層）', vi:'âm Hán tiếng Nhật, lớp cổ hơn', th:'เสียงอ่านจีนในญี่ปุ่น ชั้นที่เก่ากว่า', id:'bacaan on Jepang, lapisan lebih tua', hi:'जापानी ओन-पठन, पुरानी परत', de:'japanische On-Lesung, ältere Schicht', fr:'lecture on japonaise, couche plus ancienne', it:'lettura on giapponese, strato più antico', es:'lectura on japonesa, capa más antigua', pt:'leitura on japonesa, camada mais antiga', ru:'японское он-чтение, более древний слой', uk:'японське он-читання, давніший шар', ar:'قراءة أون اليابانية، طبقة أقدم', he:'קריאת און יפנית, שכבה קדומה יותר', sw:'usomaji wa on wa Kijapani, tabaka la zamani zaidi' }]
+            ['goon', '呉音', { en:'Japanese on-reading, older layer', ja:'呉音（漢音より古い音読み）', ko:'일본 오음(더 오래된 층)', zh:'日语吴音（较早层）', yue:'日語吳音（較早層）', vi:'âm Hán tiếng Nhật, lớp cổ hơn', th:'เสียงอ่านจีนในญี่ปุ่น ชั้นที่เก่ากว่า', id:'bacaan on Jepang, lapisan lebih tua', hi:'जापानी ओन-पठन, पुरानी परत', de:'japanische On-Lesung, ältere Schicht', fr:'lecture on japonaise, couche plus ancienne', it:'lettura on giapponese, strato più antico', es:'lectura on japonesa, capa más antigua', pt:'leitura on japonesa, camada mais antiga', ru:'японское он-чтение, более древний слой', uk:'японське он-читання, давніший шар', ar:'قراءة أون اليابانية، طبقة أقدم', he:'קריאת און יפנית, שכבה קדומה יותר', sw:'usomaji wa on wa Kijapani, tabaka la zamani zaidi' }],
+            ['loan', '漢', { en:'in a native-word row: the word is a loan of this character from Chinese', ja:'訓読の行で、この字の漢語から借りた語', ko:'훈독 줄에서: 이 한자의 한어에서 빌린 말', zh:'训读行中：借自此字汉语的词', yue:'訓讀行入面：借自呢個字漢語嘅詞', vi:'trong hàng từ bản ngữ: từ mượn từ chữ Hán này', th:'ในแถวคำพื้นเมือง: คำที่ยืมมาจากอักษรจีนตัวนี้', id:'di baris kata asli: kata pinjaman dari aksara Tionghoa ini', hi:'मूल शब्द वाली पंक्ति में: इस अक्षर के चीनी शब्द से उधार लिया शब्द', de:'in einer Zeile mit Erbwörtern: aus dem Chinesischen dieses Zeichens entlehnt', fr:'dans une ligne de mots natifs : mot emprunté au chinois de ce caractère', it:'in una riga di parole native: prestito dal cinese di questo carattere', es:'en una fila de palabras nativas: préstamo del chino de este carácter', pt:'numa linha de palavras nativas: empréstimo do chinês deste caractere', ru:'в строке исконных слов: слово заимствовано из китайского с этим знаком', uk:'у рядку питомих слів: слово запозичене з китайської з цим знаком', ar:'في صف الكلمات الأصلية: كلمة مقترضة من الصينية لهذا الحرف', he:'בשורת מילים מקוריות: מילה שאולה מהסינית של התו הזה', sw:'katika safu ya maneno asilia: neno lililokopwa kutoka Kichina cha herufi hii' }]
         ];
         function start() {
             var wrap = document.getElementById('dialect-legend');

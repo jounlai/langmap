@@ -3728,7 +3728,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=252"></script>
+    <script src="hanmap_data.js?v=253"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -3766,8 +3766,8 @@
     will actually see (~12 KB gzipped). tools/build_lang_names.js
     generates lang_names/<ui>.js from lang_names.js. -->
     <script src="lang_names_shim.js?v=6"></script>
-    <script src="lang_names/en.js?v=243"></script>
-    <script>window.__langNamesVersion(243); window.__langNamesBoot();</script>
+    <script src="lang_names/en.js?v=244"></script>
+    <script>window.__langNamesVersion(244); window.__langNamesBoot();</script>
     <script>
     // HanMap-specific display-name overrides.
     // THIS IS THE MECHANISM for "one code, two maps, two meanings". lang_names.js
@@ -3991,7 +3991,7 @@
         // Every row on offer when the filter was last saved, so rows added later
         // can be told apart from rows the reader switched off (see loadState).
         const LS_KNOWN = 'hm.langFilter.known';
-        const ROWS_ADDED_AFTER_V7 = ['nan_ph', 'hmn','yue_bb','cnp_jh','cdo_fa','cnp_sg','wxa'];
+        const ROWS_ADDED_AFTER_V7 = ['nan_ph', 'hmn','yue_bb','cnp_jh','cdo_fa','cnp_sg','wxa','yue_dz'];
         const LS_KEY = 'hm.langFilter.v7';   // bumped — ensure all users get the 古代/訓読 OFF defaults regardless of prior saved state
                                               //   to include mnc/sjo/za/
                                               //   bca/juc/txg/zkt/protos
@@ -4057,7 +4057,7 @@
               modern: ['zh','zh_sc','zh_cd','zh_cq','zh_xa','zh_km','zh_jn','zh_kf','zh_hf','zh_nj','zh_jh','zh_tj','zh_lz','zh_db','zh_wh','zh_jiao','zh_gl','dng','zh_tw'],
               historical: ['zh_yuan','zh_phagspa'] },
             { id: 'yue', family: 'sinitic',
-              modern: ['yue','yue_ts','yue_gz','yue_dg','yue_nn','yue_bb','yue_zs','yue_hk','yue_mo'],
+              modern: ['yue','yue_ts','yue_gz','yue_dg','yue_nn','yue_bb','yue_dz','yue_zs','yue_hk','yue_mo'],
               historical: [] },
             { id: 'min', family: 'sinitic',
               modern: ['nan','nan_qz','nan_te','nan_pn','nan_xm','nan_zz','nan_hai','nan_lei','nan_sg','nan_my','nan_ph','nan_th','cdo','cdo_fa','mnp','mnz','cpx','msj'],

@@ -44384,6 +44384,7 @@ const HAN_VARIANTS = {
     ]
   },
   "黃": {
+    "nan_pn": [{"native": "", "surface": "uînn", "ipa": "uĩ˨˧", "label": "白讀"}, {"native": "", "surface": "hông", "ipa": "hɔŋ˨˧", "label": "文讀"}],
     "ja": [
       {
         "native": "コウ",

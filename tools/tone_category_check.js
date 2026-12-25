@@ -250,6 +250,9 @@ const EXCEPTIONS = new Set([
   // their own tones (1w/2w/5w). Each value is the table's code for the reading shown.
   'cnp_jh|一', 'cnp_jh|百', 'cnp_jh|不', 'cnp_jh|朝', 'cnp_jh|知', 'cnp_jh|央', 'cnp_jh|去',
   'cnp_jh|母', 'cnp_jh|日', 'cnp_jh|肉', 'cnp_jh|犬', 'cnp_jh|左', 'cnp_jh|兒', 'cnp_jh|聞', 'cnp_jh|言',
+  // Shaoguan Lishi Tuhua (2026-12-25), MCPDict 韶關犁市 table: 不 pu5 (陰去) and 目 bɛɯ7
+  // (陰入) are the table's only readings.
+  'cnp_sg|不', 'cnp_sg|目',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

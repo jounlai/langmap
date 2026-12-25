@@ -253,6 +253,10 @@ const EXCEPTIONS = new Set([
   // Shaoguan Lishi Tuhua (2026-12-25), MCPDict 韶關犁市 table: 不 pu5 (陰去) and 目 bɛɯ7
   // (陰入) are the table's only readings.
   'cnp_sg|不', 'cnp_sg|目',
+  // Waxiang, Qingshuiping (2026-12-25), MCPDict 沅陵清水坪 table: the entering tone
+  // splits (一 足 不 目 立 in 陽平 212), 次濁上 雨/有 vɐ1 in 陰平, 中:2 tsoŋ3 (~奖) —
+  // each the table's code for the reading shown.
+  'wxa|一', 'wxa|足', 'wxa|不', 'wxa|中:2', 'wxa|雨', 'wxa|有', 'wxa|目', 'wxa|立',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

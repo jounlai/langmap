@@ -245,6 +245,11 @@ const EXCEPTIONS = new Set([
   // long-vowel upper entering tone (下陰入 3), the Yue split by vowel length; 年 nin1
   // and 兒 ȵi1 (作詞尾, the table's only reading) are listed in 陰平 55.
   'yue_bb|八', 'yue_bb|百', 'yue_bb|年', 'yue_bb|兒',
+  // Jiahe Puman Tuhua (2026-12-25), MCPDict 嘉禾普滿 table: no entering tone (入 split
+  // over 1/3/5), colloquial layers off the regular reflex, and literary readings on
+  // their own tones (1w/2w/5w). Each value is the table's code for the reading shown.
+  'cnp_jh|一', 'cnp_jh|百', 'cnp_jh|不', 'cnp_jh|朝', 'cnp_jh|知', 'cnp_jh|央', 'cnp_jh|去',
+  'cnp_jh|母', 'cnp_jh|日', 'cnp_jh|肉', 'cnp_jh|犬', 'cnp_jh|左', 'cnp_jh|兒', 'cnp_jh|聞', 'cnp_jh|言',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

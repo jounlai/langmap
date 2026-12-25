@@ -28462,6 +28462,7 @@ const HAN_DATA = {
   },
   "骨": {
     "surface": {
+      "yue_gz": "gwat1",
       "nan_pn": "kut",
       "hak_she": "kuət⁴",
       "wuu_xc": "ku⁴²",
@@ -28571,6 +28572,7 @@ const HAN_DATA = {
       "za_sd": "ndok"
     },
     "ipa": {
+      "yue_gz": "kʋɐt̚˥",
       "nan_pn": "kut̚˧",
       "hak_she": "kuət̚˦",
       "wuu_xc": "ku˦˨",
@@ -28704,6 +28706,7 @@ const HAN_DATA = {
   },
   "舌": {
     "surface": {
+      "yue_gz": "sip3",
       "nan_pn": "tsi̍h",
       "hak_she": "ɕiet²",
       "wuu_xc": "zɦe⁴²",
@@ -28811,6 +28814,7 @@ const HAN_DATA = {
       "za_sd": "linx"
     },
     "ipa": {
+      "yue_gz": "sɪp̚˧˧",
       "nan_pn": "tsiʔ˦",
       "hak_she": "ɕiet̚˨",
       "wuu_xc": "zɦe˦˨",
@@ -29859,6 +29863,7 @@ const HAN_DATA = {
   },
   "紫": {
     "surface": {
+      "yue_gz": "dei2",
       "hak_she": "tsu³⁵",
       "wuu_xc": "tsɿ²¹³",
       "yue_dz": "tsi²²",
@@ -29954,6 +29959,7 @@ const HAN_DATA = {
       "za": "tɕi⁴⁵"
     },
     "ipa": {
+      "yue_gz": "tɛj˧˥",
       "hak_she": "tsu˧˥",
       "wuu_xc": "tsɿ˨˩˧",
       "yue_dz": "tsi˨˨",

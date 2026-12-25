@@ -11647,6 +11647,7 @@ const HAN_DATA = {
   },
   "左": {
     "surface": {
+      "th": "sai",
       "hmn": "sab laug",
       "ptb": "*b(w)ay",
       "paa": "*weːʔ",
@@ -11751,6 +11752,7 @@ const HAN_DATA = {
       "zh_gl": "zuo⁵³"
     },
     "ipa": {
+      "th": "saːj˦˥",
       "hmn": "ʂa˥ lau˧˩",
       "ptb": "*b(w)ay",
       "paa": "*weːʔ",
@@ -11859,6 +11861,7 @@ const HAN_DATA = {
       "pinyin_simple": "zuǒ"
     },
     "native": {
+      "th": "ซ้าย",
       "vi": "tả",
       "vi_c": "tả",
       "vi_s": "tả",
@@ -11880,6 +11883,7 @@ const HAN_DATA = {
   },
   "右": {
     "surface": {
+      "th": "khwa",
       "hmn": "sab xis",
       "ptb": "*g-(y/r)a",
       "paa": "*tam",
@@ -11983,6 +11987,7 @@ const HAN_DATA = {
       "zh_gl": "you²⁴"
     },
     "ipa": {
+      "th": "kʰwaː˩˩˦",
       "hmn": "ʂa˥ si˨˩",
       "ptb": "*g-(y/r)a",
       "paa": "*tam",
@@ -12090,6 +12095,7 @@ const HAN_DATA = {
       "pinyin_simple": "yòu"
     },
     "native": {
+      "th": "ขวา",
       "vi": "hữu",
       "vi_c": "hữu",
       "vi_s": "hữu",
@@ -19894,6 +19900,7 @@ const HAN_DATA = {
   },
   "多": {
     "surface": {
+      "th": "lai",
       "hmn": "ntau",
       "nan_ph": "tsuē",
       "ko_mid": "ta",
@@ -19995,6 +20002,7 @@ const HAN_DATA = {
       "zh": "duō"
     },
     "ipa": {
+      "th": "laːj˩˩˦",
       "hmn": "ⁿdau˧",
       "nan_ph": "tsue˦˩",
       "ko_mid": "ta˩",
@@ -20100,6 +20108,7 @@ const HAN_DATA = {
       "pinyin_simple": "duō"
     },
     "native": {
+      "th": "หลาย",
       "ko_mid": "다",
       "txg": "𗮅",
       "mnc": "ᠯᠠᠪᡩᡠ",
@@ -23438,6 +23447,7 @@ const HAN_DATA = {
   },
   "雞": {
     "surface": {
+      "th": "kai",
       "hmn": "qaib",
       "nan_ph": "kue",
       "bfs": "ke1",
@@ -23540,6 +23550,7 @@ const HAN_DATA = {
       "zh": "jī"
     },
     "ipa": {
+      "th": "kaj˨˩",
       "hmn": "qai˥",
       "nan_ph": "kue˧˧",
       "bfs": "ke˥",
@@ -23646,6 +23657,7 @@ const HAN_DATA = {
       "pinyin_simple": "jī"
     },
     "native": {
+      "th": "ไก่",
       "txg": "𗀝",
       "mnc": "ᠴᠣᡴᠣ",
       "za_sd": "䲸",
@@ -24126,6 +24138,7 @@ const HAN_DATA = {
   },
   "牙": {
     "surface": {
+      "th": "nga",
       "hmn": "hniav",
       "nan_ph": "gâ",
       "txg": "rər2",
@@ -24231,6 +24244,7 @@ const HAN_DATA = {
       "zh": "yá"
     },
     "ipa": {
+      "th": "ŋaː˧",
       "hmn": "n̥ia˨˦",
       "nan_ph": "ɡa˨˦",
       "txg": "rər˨",
@@ -24340,6 +24354,7 @@ const HAN_DATA = {
       "pinyin_simple": "yá"
     },
     "native": {
+      "th": "งา",
       "txg": "𗆝",
       "mnc": "ᠸᡝᡳ᠌ᡥᡝ",
       "juc": "—",
@@ -24360,6 +24375,7 @@ const HAN_DATA = {
   },
   "錢": {
     "surface": {
+      "th": "sin",
       "hmn": "nyiaj",
       "nan_ph": "tsînn",
       "za": "ɕin³³²",
@@ -24455,6 +24471,7 @@ const HAN_DATA = {
       "zh": "qián"
     },
     "ipa": {
+      "th": "sin˩˩˦",
       "hmn": "ɲia˥˨",
       "nan_ph": "tsĩ˨˦",
       "za": "ɕin˧˧˨",
@@ -24554,6 +24571,7 @@ const HAN_DATA = {
       "pinyin_simple": "qián"
     },
     "native": {
+      "th": "สิน",
       "txg": "𘔭",
       "mnc": "ᠵᡳᡥᠠ",
       "za_sd": "刄",

@@ -620,6 +620,20 @@ WORDS.hot = {
     psem: "plain",
     pafa: "plain",
     paus: "plain",
+    acw: "plain",
+    azb: "plain",
+    ny: "plain",
+    xh: "plain",
+    ace: "plain",
+    doi: "plain",
+    ay: "plain",
+    wa: "calidus",
+    arn: "plain",
+    acf: "calidus",
+    fax: "calens",
+    niu: "plain",
+    xto: "plain",
+    qwc: "plain",
   },
   family2: {
     pa: "taptas",
@@ -1210,5 +1224,19 @@ WORDS.hot = {
     psem: ["*ḥamm-", "ħamm"],  // Starostin, Tower of Babel: Semitic etymology (semet) #816 "Proto-Semitic: *ḥamm- Meaning: 'be hot' 1, 'warm' 2 Akkadian: emēmu 1 ... Hebrew: ḥam 2 Syrian Aramaic: ḥam 1 Arabic: ḥmm [-u-] 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=hot&method_meaning=substring; IPA: reconstruction notation as printed; ḥ→ħ as in the row's *ḥabl- /ħabl
     pafa: ["*ḥam-", "ħam"],  // English Wiktionary, Reconstruction:Proto-Afroasiatic/ḥam- (citing Ehret 1995 p. 371; Orel & Stolbova HSED pp. 273, 326) "# to be hot, burnt ... Descendants: Egyptian hm 'to burn; to be hot'; Proto-Semitic *ḥam-; Hebrew חַם 'hot'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Afroasiatic/ḥam-; IPA: reconstruction notation; ḥ→ħ as the row's style (*maʔ- /maʔ)
     paus: ["*lasuq", "lasuq"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online), cognateset 33038 (*lasuq₁) "PAN *lasuq₁ hot; blistered by heat — Puyuma lasuʔ 'burn (badly)'; Ifugaw lāhu 'heat, of the sun, fire ... a hot object or substance'" https://acd.clld.org/cognatesets/33038; IPA: reconstruction notation as printed, homonym subscript dropped
+    acw: ["حار", "ħarː"],  // FSI, Saudi Arabic Urban Hijazi Dialect: Basic Course (Omar), archive.org micro_IA41153006_0711 "hot Harr; 'The coffee is hot. al-gahwa Harra'; 'al-jaww Harr. The weather is hot.'" https://archive.org/details/micro_IA41153006_0711; IPA: FSI transliteration Harr (H = ħ); gemination written ː as in row (kwajːis)
+    azb: ["ایستی", "iˈsːi"],  // en.wiktionary isti (Azerbaijani), Tabriz pronunciation citing Koichi Haneda, لغات لهجه‌ی تبریز (Tabriz: Yaran, 2009–10), p. 95 "isti: 1. hot (having a high temperature) ... 'isti su qaynaqları' hot springs; IPA (Tabriz) [iˈsːi]" https://en.wiktionary.org/wiki/isti; IPA: Tabriz (South Azerbaijani) IPA from Haneda via Wiktionary; Arabic-script spelling ایستی is the regular Iranian Azerbaijani spelling of isti
+    ny: ["chotentha", "tʃotentʰa"],  // Paas, Chichewa-English / English-Chichewa Dictionary (online edition), entry 'hot / -be hot' "hot/ -be hot: 1.-tentha; ... this cup is too hot to hold = chikho ichi ndichotentha kwambiri" https://translate.chichewadictionary.org/; IPA: Class-7 relative form chotentha as printed (row uses class 7: chabwino, chatsopano); regular orthography ch = tʃ, th = tʰ as in row (thonje tʰondʒe)
+    xh: ["shushu", "ʃuːʃu"],  // en.wiktionary shushu (Xhosa), via kaikki.org Xhosa extract "shushu — hot; IPA [ʃuːʃú]" https://en.wiktionary.org/wiki/shushu; IPA: Wiktionary IPA, tone dropped and penult length kept as in row (amanzi amaːnzi)
+    ace: ["seu'uem", "sɯʔuəm"],  // Kamus Indonesia–Aceh (Pusat Bahasa; archive.org KamusIndonesiaAceh, djvu text p.~655) "panas a ... 1. seumeunga; seu'uem; 2. hugêbh; siya ..." https://archive.org/details/KamusIndonesiaAceh; IPA: Regular Acehnese orthography as the row already uses it: eu=/ɯ/, ue=/uə/ (cf. sijuek /siɟuəʔ, teungeut /tɯŋɯt), apostrophe = glottal stop
+    doi: ["गर्म", "ɡərm"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "गरम--वि० 1. गर्म। 2. (शरीर) जिसदा तापमान ... ; गरम-कपड़ा--पु० गर्म कप्पड़ा।" https://archive.org/details/dli.language.2363; IPA: Row conventions: short a=ə, र=r (मरना /mərnaː/); the conjunct र्म gives a final cluster rm.
+    ay: ["juntʼu", "ˈxuntʼu"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano–Aymara, archive.org "CALIENTE. adj. Junt’u, achhiju. ; Caliente (4). adj. Juxsa, junt'u." https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: j=x and tʼ is an ejective, written with ʼ as in the row (tʼullu /ˈtʼuʎu/); penultimate stress.
+    wa: ["tchôd", "tʃoː"],  // Wikisionaire walon (wa.wiktionary.org), entry tchôd "tchôd — prononçaedje: ʧõ | ʧoː | ʧɔ̃ | ʧuː; addjectif: k' a ene hôte timperateure (that has a high temperature); from Latin cal(i)dus" https://wa.wiktionary.org/wiki/tch%C3%B4d; IPA: Stated pronunciation in source (ʧoː variant, matching the row's long-vowel style feu /føː/)
+    arn: ["eñum", "eɲum"],  // Félix José de Augusta, Diccionario araucano-español y español-araucano (1916), vol. 1 (archive.org diccionarioarauc01fluoft); also English Wiktionary eñum "eñum, adj., caliente. || — aln, tr., calentar. || — lelen, n., estar caliente. (vol. 2: caliente, adj. … eñum)" https://archive.org/details/diccionarioarauc01fluoft; IPA: Row orthography: ñ = /ɲ/, other letters phonemic as in the row (küme /kɨme/, ñuke /ɲuke/)
+    acf: ["cho", "ʃo"],  // Kwéyòl Dictionary (ed. D. Frank, SIL/Ministry of Education St Lucia, 2001) "cho ADJ 1) hot. I ka fè cho jòdi-a. It's hot today. (opp: fwèt ...)"; IPA: Phonemic Kwéyòl orthography already used by the row (ch=ʃ, o=o)
+    fax: ["quenti", "ˈkenti"],  // English Wiktionary 'quenti' (Fala), which cites R:fax:Diccionariu p. 238; IPA from the {{fax-pr}} pronunciation module as given in the kaikki.org Fala dump "Fala ... Adjective {{fax-adj}} # hot, warm ... from Old Portuguese caente/queente 'hot, warm', from Latin calēns; References: Diccionariu p. 238; kaikki sounds: /ˈkenti/" https://en.wiktionary.org/wiki/quenti; IPA: The source gives the IPA /ˈkenti/, in the row's stress-marked style (fogu /ˈfoɡu, agua /ˈaɡwa)
+    niu: ["vela", "vela"],  // POLLEX-Online (Greenhill & Clark), Niue reflex of OC *wela citing Sperlich 1997 Niue dictionary "OC.WELA.B — Niue: Vela — Hot; heat (Sperlich 1997)" https://pollex.eva.mpg.de/language/niue/; IPA: Regular Niuean orthography, surface = IPA as in the row (vai /vai/, afi /afi/)
+    xto: ["𑀑𑀫𑀮𑁆", "oməl"],  // Wiktionary Tocharian A omäl (kaikki.org Tocharian A dump) "omäl adj — hot. From Proto-Tocharian *emälye- (whence also Tocharian B emalle)"; IPA: Row's regular transliteration rule (ä = ə, as in wär → wər); Brahmi spelled the way the row writes wär 𑀯𑀭𑁆
+    qwc: ["qʼuñi", "qʼuɲi"],  // González Holguín 1608, Vocabulario de la lengua general de todo el Peru (archive.org vocabulariodelal01gonz, Spanish–Quechua part, OCR) "'Calentarse al sol. ... Coñi ...'; 'Caliente lugar. Ccoñi...'; 'Caliente estar algo. Ccoñ[i]ni'" https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Holguín's cc = ejective q', normalized to the row's modern spelling (as in waytʼay)
   }
 };

@@ -588,6 +588,10 @@ WORDS.dragonfly = {
     pqm: "plain",
     fkv: "plain",
     tlh: "plain",
+    bci: "plain",
+    kmb: "plain",
+    crh: "plain",
+    ab: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1131,5 +1135,9 @@ WORDS.dragonfly = {
     pqm: ["apuciqaha", "aputʃikʷaha"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "apuciqaha dragonfly, damselfly, darning needle … (insect) dragonfly, damselfly, darning needle" https://pmportal.org/dictionary/search?query=dragonfly; IPA: row rules c = tʃ, q = kʷ (samaqan /samakʷan/)
     fkv: ["pitkäsenkorento", "ˈpitkæsenˌkorento"],  // Giellatekno Kven–Norwegian dictionary (giellalt) "øyenstikker => pitkäsenkorento, pitkänkorento" https://github.com/giellalt/dict-nob-fkv; IPA: regular Finnic orthography as row (ä = æ), initial stress [verifier: Giellatekno Kven N.xml: 'pitkäsenkorento' = 'øyenstikker' is confirmed. The row marks secondary stress in compounds (leppäkerttu /ˈlepːæˌkertːu/, päivälintu /ˈp]
     tlh: ["jungwI' ghew", "dʒuŋwɪʔ ɣɛw"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source qep'a' 32 (2025) "jungwI' ghew | n:anim | dragonfly (Klingon insect) — For the Terran insect, add tera' to clarify when needed." https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: j→dʒ, ng→ŋ, I→ɪ, '→ʔ, gh→ɣ, e→ɛ (cf. Su'wan ghew /ʂuʔwɑn ɣɛw/)
+    bci: ["azaanzaan", "azãːzãː"],  // fr.wiktionary (Baoulé) azaanzaan, via kaikki.org frwiktionary Baoulé dump "azaanzaan (nom) — Libellule." https://fr.wiktionary.org/wiki/azaanzaan; IPA: Row orthography rule: final Vn is a nasal vowel (nnan /nːã/, sran /srã/), and doubled aa is long.
+    kmb: ["kalumbuámbua", "kalumbwambwa"],  // Maia, Dicionário Complementar Português-Kimbundu-Kikongo (1961) "Libelinha, s. f.: Kimb. e Kik.: Kalumbuámbua." https://archive.org/details/portugues-kimbundu-kikongo; IPA: The row's rule: ua is written /wa/ and the accent is dropped in IPA, as in ditókua /ditokwa/
+    crh: ["qız böcegi", "qɯz bødʒeˈɡi"],  // French Wiktionary (via kaikki frwiktionary), Tatar de Crimée entry 'qız böcegi' ""qız böcegi (nom, crh) — Libellule."" https://fr.wiktionary.org/wiki/qız_böcegi; IPA: Regular Crimean Tatar Latin orthography as the row reads it: q = q, ı = ɯ (qarın /qaˈrɯn), ö = ø, c = dʒ; final stress as in row (ateş /aˈteʃ)
+    ab: ["аӡахыбаа", "adzaχəbaː"],  // Russian Wiktionary via Kaikki (Абхазский) "аӡахыбаа noun — стрекоза" https://kaikki.org/ruwiktionary/; IPA: Abkhaz orthography as in row: ӡ=dz, х=χ, ы=ə, аа=aː (cf. аԥсаа /apʰsaː/, аҵыхәа)
   },
 };

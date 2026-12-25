@@ -1019,6 +1019,8 @@ WORDS.bear = {
     obr: "inherited",
     hno: "inherited",
     p_kor: "inherited",
+    fax: "loan",
+    p_aav: "inherited",
   },
   routes: {
     inherited: { color: "#0d9f6e", emoji: "🐻", en: "the old word, kept", ja: "古い語のまま", ko: "옛말 그대로", zh: "沿用固有词", yue: "沿用固有詞", vi: "giữ từ cũ", th: "ยังใช้คำเดิม", id: "kata lama, tetap", hi: "पुराना शब्द, बरकरार", de: "das alte Wort, behalten", fr: "le mot ancien, gardé", it: "la parola antica, mantenuta", es: "la palabra antigua, conservada", pt: "a palavra antiga, mantida", ru: "старое слово, сохранено", uk: "давнє слово, збережене", ar: "الكلمة القديمة، محفوظة", he: "המילה הישנה, נשמרה", sw: "neno la zamani, limebaki" },
@@ -2072,5 +2074,7 @@ WORDS.bear = {
     obr: ["ဝံ", "wam"],  // Lexibank hillburmish, Old Burmese list (underlying source Huang Bufan 1992, 藏缅语族语言词汇). Second source: Lexibank mannburmish (written Burmese, Mann 1998), 'wam' "OldBurmese | bear BEAR | wam | segments w a m | Huang1992; ProtoBurmish bear *wam"; IPA: Transliteration wam from the dataset. The spelling with anusvara ံ for final -m follows this row's own cells (သံ sam 'iron', နှလုံး n̥alumh).
     hno: ["ریچھ", "ritʃːʰ"],  // Bashir & Conners (2019), A Descriptive Grammar of Hindko, Panjabi, and Saraiki (archive.org) "OIA ṛkṣa 'bear' (m) has developed into Hindko, Panjabi, and Saraiki ریچھ /ricch/ 'bear' (m)" https://archive.org/details/a-descriptive-grammar-of-hindko-panjabi-and-saraiki; IPA: Grammar's /ricch/ with geminate aspirate; row writes geminate aspirates as Cːʰ (ہتھ hatːʰ, اکھ əkːʰ)
     p_kor: ["*kom", "kom"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *kōm Meaning: bear Modern Korean: kōm Middle Korean: kōm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=bear&method_meaning=substring; IPA: Length/tone macron dropped as in the row (*sāi → sai)
+    fax: ["osu", "ˈosu"],  // Valeš, Diccionariu de A Fala (2022) "oso, sa m. y f. osu, sa [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: S = /s/ (dictionary sibilant table)
+    p_aav: ["*kaw / *gaw", "kaw / ɡaw"],  // Peiros, Austroasiatic database (Tower of Babel, aaet) "Proto-Austro-Asiatic: *kaw / *gaw ; Meaning: bear ; Proto-Katuic: WK *kaw / EK *ka:w ; Proto-Bahnaric: *kaw ; Proto-Vietic: *gawʔ, cǝ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=bear; IPA: reconstruction; the source's two variants given as A / B
   },
 };

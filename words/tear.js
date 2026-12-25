@@ -924,6 +924,10 @@ WORDS.tear = {
     atj: "plain",
     p_dra: "eyewater",
     pmay: "eyewater",
+    bew: "eyewater",
+    abs: "eyewater",
+    mwl: "lacrima",
+    pafa: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1807,5 +1811,9 @@ WORDS.tear = {
     atj: ["matowinapo", "matowinapo"],  // fr.wiktionary 'matowinapo' (atikamekw); fr 'larme' translations (atj: matowinapo) "matowinapo — nom — Larme." https://fr.wiktionary.org/wiki/matowinapo; IPA: Regular Atikamekw orthography as the row uses it (no c/r/tc letters; cf. nipicwapo, minicapo -apo 'liquid')
     p_dra: ["*kaṇ-nīr", "kaɳniːr"],  // English Wiktionary (via kaikki.org), Tamil கண்ணீர் etymology tree "Etymology tree: Proto-Dravidian *kaṇ-nīr → Old Tamil 𑀓𑀡𑁆𑀡𑀻𑀭𑁆 (kaṇṇīr) → Tamil கண்ணீர். Cognate with Kannada ಕಣ್ಣೀರು (kaṇṇīru), Malayalam കണ്ണീര്, Telugu కన్నీరు (kannīru), Tulu ಕಣ್ನೀರ್" https://kaikki.org/dictionary/All%20languages%20combined/meaning/க/கண/கண்ணீர்.html; IPA: Row's own *kaṇ /kaɳ (eye) and *nīr /niːr (water); hyphen dropped in IPA
     pmay: ["*r-Haʔ-aal Haty", "rhaʔaːl hatʲ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 330 ""WATER of FACE" = tear(s); pM *r-Ha7-aal Haty — ITZ ja7il uyich lágrimas; CHJ yal sat lágrimas; QAN yal satej lágrimas; TEK ta7l nwutz lágrimas" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Row's *Haty /hatʲ (eye) and *haʔ (water); 7 = ʔ, aa = aː; morpheme hyphens dropped in IPA
+    bew: ["aèr mata", "aɛr mata"],  // GATITOS en_bew.tsv "tears aer mata" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: 'eye water'; aèr written as the row writes water (aèr aɛr)
+    abs: ["aer mata", "aer mata"],  // Bahasa Ambon–English Dictionary (ed. Chaumont B. Devin), Univ. Pattimura online edition, archived 2026 "aer mata n. tears." http://web.archive.org/web/2026/https://dict.unpatti.ac.id/?page=1; IPA: Regular Ambon Malay spelling; the row already has aer /aer/
+    mwl: ["lhágrima", "ˈʎaɣɾimɐ"],  // pt.wiktionary lhágrima (Mirandês) via kaikki.org ptwiktionary dump "lhágrima (mwl) noun: lágrima; plural lhágrimas" https://pt.wiktionary.org/wiki/lhágrima; IPA: Row orthography: lh = ʎ (lhibro /ˈʎiβɾu/), intervocalic g = ɣ (auga /ˈawɣɐ/), final a = ɐ; written accent marks the stress
+    pafa: ["*himal-", "himal"],  // Tower of Babel, Afroasiatic database (afaset) "Proto-Afro-Asiatic: *himal- ; Meaning: tear (n.) ; Semitic: *hVmVl- 'shed tears'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/afaset&first=1&text_meaning=tear%20(n; IPA: reconstruction; * and - stripped
   },
 };

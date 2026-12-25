@@ -918,6 +918,8 @@ WORDS.wheel = {
     bxd: "plain",
     quc: "plain",
     p_kor: "pahoy",
+    ptrk: "plain",
+    p_tun: "plain",
   },
   family2: {
     el: "plain",
@@ -1902,5 +1904,7 @@ WORDS.wheel = {
     bxd: ["tɔ31 kʰji55", "tɔ˧˩ kʰji˥˥"],  // Lexibank hillburmish (Hill & List, Burmish dataset), language Bola (= Pela, glottocode pela1242), concept 587_wheel (Concepticon 710 WHEEL); underlying source Huang Bufan 1992 (藏缅语族语言词汇) "Bola-587_wheel-1,,Bola,587_wheel,tɔ³¹ khji⁵⁵,tɔ³¹+khji⁵⁵,t ɔ ³¹ + kʰ j i ⁵⁵,,Huang1992" https://github.com/lexibank/hillburmish/blob/master/cldf/forms.csv; IPA: Dataset segments t ɔ ³¹ + kʰ j i ⁵⁵; Chao digits turned into tone letters in the row's style (31→˧˩, 55→˥˥). The surface keeps digits and ʰ the way the row does (e.g. dog kʰui35, foot kʰji53).
     quc: ["ketet", "ketet"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "ketet (n) wheel of weaving machine; wheel (car; wheelbarrow)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in row
     p_kor: ["*pahoi", "pahoi"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pàhói Meaning: wheel Modern Korean: pakhwi Middle Korean: pàhói" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=wheel&method_meaning=substring; IPA: Tone accents dropped as in the row
+    ptrk: ["*tilgen", "tilɡen"],  // Starostin, Dybo & Mudrak, EDAL Turkic etymology database (StarLing /data/alt/turcet), meaning search 'wheel' "Proto-Turkic: *Tilgen Meaning: wheel Russian meaning: колесо Old Turkic: tilgen, tilken (OUygh.) Comments: EDT 499." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=wheel&method_meaning=substring; IPA: Reconstruction notation. EDAL writes the first consonant as archiphoneme *T- (t/d unspecified); it is given here as t, the only attested reflex (Old Uyghur tilgen). The coordinator may prefer to keep *Tilgen as printed. The form rests on Old Uyghur alone (Clauson EDT 499).
+    p_tun: ["*tox-", "tox"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 192 "Proto-Tungus-Manchu: *tox- Meaning: 1 wheel, hoop 2 to go round, turn round 3 curved, bent Russian meaning: 1 колесо, обод ... Literary Manchu: toχoro 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=wheel&method_meaning=substring; IPA: Reconstruction notation read as written; root hyphen dropped
   }
 };

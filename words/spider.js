@@ -930,6 +930,14 @@ WORDS.spider = {
     adi: "plain",
     p_kor: "geomi",
     p_dra: "plain",
+    tly: "plain",
+    cab: "plain",
+    xsr: "plain",
+    frr_amr: "plain",
+    yug: "plain",
+    pkar: "plain",
+    pmh: "markata",
+    p_tun: "plain",
   },
   family2: {
     ml: "plain",
@@ -1817,5 +1825,13 @@ WORDS.spider = {
     adi: ["tarum", "tarum"],  // STEDT lexicon: Sun 1993 HCST (Padam [Abor]) "ta-rum | spider | Padam [Abor] | Sun J 93 HCST" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=spider&lg=Padam; IPA: Phonemic transcription in the source, with the hyphen removed.
     p_kor: ["*kəmɨi", "kəmɨi"],  // StarLing Korean etymology database (EDAL, citing Nam 32, KED 84) "Proto-Korean: *kǝ̀mɨ́i Meaning: spider Russian meaning: паук Modern Korean: kǝmi Middle Korean: kǝ̀mɨ́i" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=spider&method_meaning=substring; IPA: Tones dropped as in the row; ǝ = ə (row *hyəl /hjəl)
     p_dra: ["*cel-", "tʃel"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian : *cel-, *celand- (*-i-) Meaning : spider Proto-South Dravidian: *cIland- Proto-Telugu : *cel-[andi]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=spider&method_meaning=substring; IPA: Row rule c = tʃ (*cuṭV- /tʃuʈV, *ciy- /tʃij); first variant given
+    tly: ["korətən", "korətən"],  // Russian Wiktionary Talysh entry корәтән (kaikki.org ruwiktionary Talysh extract) "корәтән (Талышский) noun — паук" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Regular Cyrillic→Latin mapping as in the row's otəş/ov (ә=ə); phonemic spelling
+    cab: ["gurenren / anasi", "ɡuɾenɾen / anasi"],  // Garüdia: Garifuna Trilingual Dictionary "gurenren (gu-ren-ren), n. spider, n. araña, n.; anasi (a-na-si), n. spider, n. araña, n." https://archive.org/details/garudia; IPA: orthography (r=ɾ, g=ɡ) per row style
+    xsr: ["སྲིང་ཀོང་ཀོང", "ʂiŋkoŋkoŋ"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.155 + index p.202 "spider སྲིང་གོང་གོང། shrīng-kongkong" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; shr = retroflex fricative, k unaspirated [verifier: Rendered headword is སྲིང་ཀོང་ཀོང (ka, not ga), which agrees with the unaspirated high-tone romanization shrīng-kongkong. IPA is right.]
+    frr_amr: ["koonker", "ˈkoːŋkər"],  // English Wiktionary North Frisian entry koonker, tagged Föhr-Amrum (kaikki.org dump) "koonker noun (Föhr-Amrum, masculine): spider; related to regional German Kanker" https://en.wiktionary.org/wiki/koonker; IPA: Row orthography: oo = oː (foomen /ˈfoːmən/), nk = ŋk (drank /draŋk/), -er = ər (weeder /ˈveːdər/)
+    yug: ["элым", "ɛlɨm"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔel- "Proto-Yenisseian: *ʔel- (~x-,-r-) Meaning: spider Ket: ɛlɨ:m 3 , pl. ɛlɨmɨn 5 / ɛllɨmɨn 5 Yug: ɛl(l)ɨm 5,6 , pl. ɛlɨmɨŋ 5 Comments: ССЕ 187. Werner 1, 232" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=spider&method_meaning=substring; IPA: Database transcription ɛl(l)ɨm, taking the single-l variant; tone numbers dropped. Cyrillic: ɛ → э, ɨ → ы, as the row does. The ket row has элым.
+    pkar: ["*bab-", "bab"],  // StarLing Kartvelian etymology database (kartet), citing Fähnrich EWK 41, 59 "Proto-Kartvelian: *bab- Russian meaning: паук English meaning: spider Georgian: bab-a-č̣ua, borbal-a, obob-a Megrel: bo(r)bolia Svan: mǝɣ-bab-il, opopa ... Notes and references: EWK 41, 59." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&text_meaning=spider&method_meaning=substring; IPA: Reconstruction notation, hyphen dropped as the row does (*perper- /perper/).
+    pmh: ["मक्कड", "makːaɖa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 665 (DSAL) "मक्कड makkaḍa पुं मर्कट १ वानर, बनरा, बन्दर (गा १७१; ...) २ मकड़ा, जाल बनानेवाला क्रीड़ा (आचा; कस; गा ६३; दे ६, ११९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=मक्कड&searchhws=yes; IPA: Sense 2 'spider' is cited from the Gāhāsattasaī (गा), which is Mahārāṣṭrī. Read by the row's rules: kk = kː, ḍ = ɖ.
+    p_tun: ["*teŋer- / *toŋor-", "teŋer / toŋor"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 198, 237 "Proto-Tungus-Manchu: *teŋer- / *toŋor- Meaning: 1 a k. of butterfly 2 spider Russian meaning: 1 назв. бабочки 2 паук Negidal: toŋorawkị̄ 1 Orok: tēneŋǯi, tegenenǯi 2 Oroch: teŋeje 2 Udighe: teŋe 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=spider&method_meaning=substring; IPA: Reconstruction notation with the hyphens dropped, as the row does (*kik- /kik/). The source gives two variant reconstructions, so both are kept. The 'spider' sense rests on Orok, Oroch and Udighe.
   },
 };

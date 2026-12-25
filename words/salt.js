@@ -1199,6 +1199,7 @@ WORDS.salt = {
     ale: "plain",
     p_kor: "sogom",
     myp: "plain",
+    yug: "plain",
   },
   routes: {
     sehl: {"color":"#2563eb","emoji":"🧂","en":"Proto-Indo-European *séh₂ls (salt, sel, соль)","ja":"印欧祖語 *séh₂ls (salt, sel, соль)","ko":"인도유럽 조어 *séh₂ls (salt, sel, соль)","zh":"原始印欧语 *séh₂ls (salt, sel, соль)","yue":"原始印歐語 *séh₂ls (salt, sel, соль)","vi":"tiếng Ấn-Âu nguyên thủy *séh₂ls (salt, sel, соль)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *séh₂ls (salt, sel, соль)","id":"Proto-Indo-Eropa *séh₂ls (salt, sel, соль)","hi":"आदि-भारोपीय *séh₂ls (salt, sel, соль)","de":"urindogermanisch *séh₂ls (salt, sel, соль)","fr":"le proto-indo-européen *séh₂ls (salt, sel, соль)","it":"il protoindoeuropeo *séh₂ls (salt, sel, соль)","es":"el protoindoeuropeo *séh₂ls (salt, sel, соль)","pt":"o proto-indo-europeu *séh₂ls (salt, sel, соль)","ru":"праиндоевропейское *séh₂ls (salt, sel, соль)","uk":"праіндоєвропейське *séh₂ls (salt, sel, соль)","ar":"الهندو-أوروبية الأم *séh₂ls (salt، sel، соль)","he":"הפרוטו-הודו-אירופית *séh₂ls (salt, sel, соль)","sw":"Kihindi-Kiulaya asilia *séh₂ls (salt, sel, соль)"},
@@ -2505,5 +2506,6 @@ WORDS.salt = {
     ale: ["alaĝux̂", "alaʁuχ"],  // NorthEuraLex 2.0 (Dellert et al. 2020) via Lexibank, Aleut, underlying source Bergsland 1994 Aleut Dictionary "Aleut | salt | alaǵu-x́ | keːʁ… / alɑʁoχ | Dellert2020" https://northeuralex.org/; IPA: NorthEuraLex IPA alɑʁoχ; written in the row's orthography and IPA style, which already has this same word as 'sea': alaĝux̂ /alaʁuχ. Polysemy sea/salt: same form in both cells
     p_kor: ["*sokom", "sokom"],  // StarLing Korean etymology (koret, EDAL), citing Nam 306, KED 970 "Proto-Korean: *sòkòm Meaning: salt Russian meaning: соль Modern Korean: sogɨm Middle Korean: sòkòm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fkoret&first=1&text_meaning=salt&method_meaning=substring; IPA: Accents dropped as in the row
     myp: ["giotigai", "ɡiotiɡai"],  // French Wiktionary, Pirahã (kaikki frwiktionary) "giotigai noun :: Sel."; IPA: Row orthography rule g→ɡ
+    yug: ["чъʼ", "tʃʌʔ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *čǝʔ "Proto-Yenisseian: *čǝʔ Meaning: salt Ket: tʌʔ 'salt'; tʌɣet 5 "to salt" Yug: čʌʔ 'salt'; čʌgit 5 "to salt" ... Comments: ССЕ 216. Werner 2, 301" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=salt&method_meaning=substring; IPA: Database transcription čʌʔ; č → tʃ and ч, as in the row (чип /tʃip/, чыʼ /tʃɨʔ/). ʌ → ъ follows the ket row's тъʼ /tʌʔ/, and ʔ → ʼ.
   },
 };

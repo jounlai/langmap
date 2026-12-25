@@ -315,6 +315,7 @@ WORDS.ladybird = {
     mdf: "other",
     rup: "other",
     dsb: "holy",
+    ay: "other",
   },
   family2: {
     dsb: "sun",
@@ -577,5 +578,6 @@ WORDS.ladybird = {
     mdf: ["кмарок", "ˈkmarok"],  // GiellaLT dict-mdf-eng (N_mdf2eng.xml) and dict-mdf-rus (N_mdfrus.xml) "<l pos="N">кмарок</l> <t>ladybug</t> <t>ladybird</t>; mdf-rus: кмарок → божья коровка" https://github.com/giellalt/dict-mdf-eng; IPA: regular Moksha Cyrillic, initial stress as in the row's тядя /ˈtʲadʲa
     rup: ["pãscãlitsã", "pəskəˈlitsə"],  // GiellaLT dict-rup-ron (all_rupron.xml, entry 18845) "<c id="1">pâscâlitsâ</c> <c id="2">buburuză</c>" https://github.com/giellalt/dict-rup-ron; IPA: source â written as the row's ã (= ə); stress on the diminutive suffix -itsã
     dsb: ["bogowa wacka / słyńcko", "ˈbɔɡɔwa ˈwatska / ˈswɨɲtskɔ"],  // Starosta, Hannusch, Bartels: Deutsch-Niedersorbisches Wörterbuch (DNW), Sorbian Institute, dolnoserbski.de ""Marienkäfer: bogowa wacka f 3, słyńcko n 30"" https://www.dolnoserbski.de/dnw/suche?wuraz=Marienk%C3%A4fer; IPA: Regular Lower Sorbian spelling, with no ó in either word: ł/w = w, y = ɨ, ń = ɲ, c = ts. The row shows c = ts (carny ˈtsarnɨ) and y = ɨ (carny), with first-syllable stress
+    ay: ["sawuri", "saˈwuɾi"],  // Layme Pairumani 2010, s.v. MARIQUITA; Paytani Arupirwa 2020, s.v. sawuri "MARIQUITA. s. Insecto coleóptero pequeño. Sawuri (Layme 2010); "sawuri. s. Mariquita. Insecto parecido a la chinche" (Paytani 2020)" https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Regular Aymara orthography, penultimate stress, r=ɾ as in row (uraqi /uˈɾaqi)
   },
 };

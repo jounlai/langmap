@@ -925,6 +925,13 @@ WORDS.bread = {
     cjs: "plain",
     eve: "plain",
     psem: "lahm",
+    ar_iq: "khubz",
+    kha: "plain",
+    dag: "braud",
+    frr_amr: "braud",
+    otk: "etmek",
+    zh_han: "bing",
+    hit: "plain",
   },
   family2: {
     maw: "braud",
@@ -1800,5 +1807,12 @@ WORDS.bread = {
     cjs: ["итпек", "itpek"],  // ru.wiktionary 'итпек' (шорский) and ru 'хлеб' translations (cjs: аш, итпек) "итпек = {{-cjs-}} Значение: хлеб" https://ru.wiktionary.org/wiki/%D0%B8%D1%82%D0%BF%D0%B5%D0%BA; IPA: Plain Shor Cyrillic reading as in row
     eve: ["килеб", "kileb"],  // ru.wiktionary 'килеб' (эвенский) and ru 'хлеб' translations (eve: хлеб; килеб) "килеб {{-eve-}} Значение: хлеб" https://ru.wiktionary.org/wiki/%D0%BA%D0%B8%D0%BB%D0%B5%D0%B1; IPA: Even Cyrillic read letter for letter as the row does (тог /toɡ/, деги /deɡi/)
     psem: ["*laḥm-", "laħm"],  // StarLing Semitic etymology database (semet) "Proto-Semitic: *laḥm- ... Meaning: 'bread' 1, 'meat' 2, 'eat' 3 ... Hebrew: leḥem 1 Syrian Aramaic: laḥm- 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=bread; IPA: reconstruction notation; ḥ = ħ as in row (uga laħam)
+    ar_iq: ["خبز", "xubuz"],  // Alkalesi, Modern Iraqi Arabic: A Textbook "aakul khubuz — I eat bread; vocabulary: khubuz bread, sammuun (French) bread" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration khubuz
+    kha: ["kpu", "kpu"],  // Singh, Khasi-English Dictionary (1906) "Kpu, n. a cake, a loaf. Kpu-im, n. dough. Kpu-rew, n. flour." https://archive.org/details/khasienglishdict00singrich; IPA: The spelling is phonemic and the row keeps kp clusters as written (kpoh /kpoʔ/)
+    dag: ["boroboro", "boroboro"],  // Blench (ed.), Dagbani-English Dictionary (2004) "boroboro n. bread. Eng. via Hausa" https://archive.org/details/dagbanidictionarycd; IPA: The spelling is phonemic and IPA follows it, as in the row
+    frr_amr: ["bruad", "bruɐ̯d"],  // English Wiktionary (via kaikki.org), North Frisian entry bruad "bruad n (Föhr-Amrum) (plural bruaden) — bread; from Old Frisian brād" https://en.wiktionary.org/wiki/bruad; IPA: Row's Öömrang spelling rule: ua = uɐ̯ (row ruad /ruɐ̯d/ 'red')
+    otk: ["𐰇𐱅𐰢𐰚", "øtmek"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *et-mek "Proto-Turkic: *et-mek Meaning: bread. Old Turkic: ötmek (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_rusmean=%D1%85%D0%BB%D0%B5%D0%B1; IPA: Old Uyghur form written in runic letters using front-vowel consonants (ö 𐰇, t 𐱅, m 𐰢, k 𐰚). As in runic spelling, the unrounded e is not written. The runic spelling is a transliteration and needs checking
+    zh_han: ["餅", "pjéŋ"],  // StarLing 'Chinese characters' (bigchina), S. A. Starostin 1989, character 餅 "餅 ... Western Han Chinese: péŋ Eastern Han Chinese: pjéŋ ... English meaning: cake, pie [Han]; Russian: блин; печенье; лепешка" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fchina%2fbigchina&first=1&text_character=%E9%A4%85; IPA: Starostin's Eastern Han reading. The same character fills the row's och and zh_wenyan_edu bread cells (flour flatbread)
+    hit: ["𒃻𒀸", "tsuːwas"],  // English Wiktionary, Hittite entry 𒃻𒀸 (kaikki.org Hittite dump), citing Kloekhorst 2008 "𒃻𒀸 noun, tr. NINDA-aš, ts. zūwaš — bread; 'nu NINDA-an ezzatteni watar-ma ekutteni' = '[now] bread you shall eat, and water you shall drink'" https://en.wiktionary.org/wiki/𒃻𒀸; IPA: Transcription zūwaš given by the source. Hittite z = /ts/, as in the row's eat 𒂊𒄑𒍝𒊍𒍣 /eːtsːatsːi/. Logogram plus Hittite reading, the same pattern as horse 𒀲𒆳𒊏𒍑 /ekːus/.
   },
 };

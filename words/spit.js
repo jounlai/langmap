@@ -556,6 +556,28 @@ WORDS.spit = {
     rar: "plain",
     liv: "plain",
     slr: "tupkur",
+    ar_lev: "plain",
+    ar_sd: "plain",
+    hil: "plain",
+    bik: "plain",
+    kmb: "plain",
+    iba: "plain",
+    grt: "plain",
+    unr: "plain",
+    lij: "spuo",
+    guc: "plain",
+    fit: "plain",
+    an: "spuo",
+    mrj: "plain",
+    vro: "plain",
+    djr: "plain",
+    win: "plain",
+    wym: "spiwan",
+    p_ine: "ptyew",
+    xqa: "tupkur",
+    ohu: "plain",
+    ja_edo: "plain",
+    pmh: "thukk",
   },
   family2: {
     pdc: "spiwan",
@@ -1075,5 +1097,27 @@ WORDS.spit = {
     rar: ["tutuʻa", "tutuʔa"],  // POLLEX-Online, Rarotongan reflex of CE *tufa (Savage 1962 Dictionary of the Maori Language of Rarotonga) "CE.TUFA.2 | Tu/tuʔa/ | Spit | (Sve)" https://pollex.org.nz/language/rarotongan/; IPA: Row orthography ʻ = ʔ (row aʻi /aʔi/)
     liv: ["siļgõ", "ˈsiʎɡə"],  // English Wiktionary via kaikki (Livonian) "siļgõ verb :: to spit (expectorate) /ˈsiʎɡə/"; IPA: Source IPA; infinitive -õ like sīedõ 'eat'
     slr: ["tüxürğüsi", "tʰyxurɣysi"],  // English Wiktionary via kaikki (Salar) "tüxürğüsi verb :: to spit /tʰyxur(ɣysi)/ (present tüxürer, past tükürci); from Proto-Turkic *tüpkür-"; IPA: Source IPA; -ğüsi infinitive like row's yiğüsi /jiɣysi/
+    ar_lev: ["يبزق", "jibzuʔ"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary "spit, n. (for roasting) shish ... v. n. bibzu", baza"t, bzu". / spittle, n. bze'" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: source b-imperfect bibzu' minus b-; Crow's " = glottal stop from qāf; row cites 3sg imperfect (يشرب jiʃɾab)
+    ar_sd: ["يتف", "jatuff"],  // Dickins, Sudanese Arabic dictionary (xlsx), line 2576 "spit — taffa, imperf. yatuff\yatiff [vi]"; IPA: source imperfect yatuff; row cites 3sg imperfect (يشرب jiʃrab)
+    hil: ["dupla", "ˈduplaʔ"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon), 1934 (archive.org KVED); also en.Wiktionary hil 'dupla' "dúplà, (H) Spittle, saliva ...; to spit, eject spittle, expectorate. Indi ka magdúplà dirí. Don't spit here." https://archive.org/details/20241001_20241001_1848; IPA: Kaufmann's accent marks: stress on first syllable, grave à = final glottal stop
+    bik: ["luwa", "luˈwaʔ"],  // Wiktionary (Central Bikol) luwa, bcl-IPA|luwâ "luwâ — spit; spew; syn. lutab; derived magluwa, iluwa" https://en.wiktionary.org/wiki/luwa; IPA: Pronunciation template luwâ (circumflex = final stress + glottal stop)
+    kmb: ["kutufina", "kutufina"],  // Nascimento, Diccionario Portuguez-Kimbundu (1903); Maia, Dicionário Complementar (1961) "Cuspir, v. n., -ta mate (litt. por cuspo); -tufina. / Maia: Cuspir, v. Kimb.: -Ta mate, -tufina, -taúla" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Verb stem -tufina with the row's infinitive prefix ku- (kudya, kunwa). The spelling is phonemic
+    iba: ["kechur", "kətʃur"],  // Malay Wiktionary (ms.wiktionary), Iban entry kechur, via the kaikki mswiktionary extract "kechur (Kata kerja) — meludah; 'kedai nya enda tau endur kechur sengapa' = kedai itu tidak boleh meludah sebarangan" https://kaikki.org/mswiktionary/Bahasa%20Iban/; IPA: Iban spelling rule used by the row: e = /ə/ (besai /bəsai/), ch = /tʃ/
+    grt: ["stua", "stua"],  // English-Garo Dictionary (American Baptist Mission, 1905), archive.org englishgarodicti00amerrich "Spit (spit), v. Stua ... Spittle, n. Stu." https://archive.org/details/englishgarodicti00amerrich; IPA: Garo spelling is phonemic. The verb ends in -a like the row's verbs (ringa /riŋa/, chadenga /tʃadeŋa/)
+    unr: ["thu", "tʰu"],  // A Mundari-English Dictionary (1931) "Thu—to spit: Syn. Be." https://archive.org/details/dli.calcutta.10338; IPA: Regular rule: th = aspirated /tʰ/. Bare verb stem as in the row
+    lij: ["spuâ", "spyˈaː"],  // G. Casaccia, Dizionario genovese-italiano (1876), archive.org dizionariogenove00casauoft "Spùa v. n. Sputare: Mandar fuori saliva o altra cosa per bocca." https://archive.org/details/dizionariogenove00casauoft; IPA: Casaccia's old spelling spùa (OCR drops the circumflex: compare 'Canta v. n. Cantare') becomes modern spuâ. Genoese u = /y/ and â = long stressed /aː/, the same convention as the row's cantâ /kaŋˈtaː/ and mangiâ /maŋˈdʒaː/.
+    guc: ["ejetaa", "ehetaː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki (2005) "ejetaa v.t. escupir. / escupir v.tr. ejetaa." https://archive.org/details/diccionarioguajirowayuunaiki; IPA: j = /h/, aa = /aː/, matching the row's ekaa /ekaː/.
+    fit: ["sylkeä", "ˈsylkeæ"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok "spotta (verb) → sylkeä; 'spotta inte på golvet' → 'älä sylje laattialle'" https://sprak.isof.se/meankieli/; IPA: phonemic orthography; y=y, ä=æ
+    an: ["escupir", "eskuˈpiɾ"],  // Aragonario, es→an search 'escupir' "escupir — verbo intransitivo/transitivo: escupir, esgargallar" https://aragonario.aragon.es/search/?q=escupir&l=es-ar; IPA: standard Aragonese orthography; final stress on infinitive
+    mrj: ["шӹвӓш", "ʃɯvæʃ"],  // Giellatekno dict-mrj-rus (Hill Mari–Russian), V_mrjrus.xml "шӹвӓш — плевать, выплевывать; 'ужатат — шӹвен кыргыжат' (как увидишь — плюнешь и убежишь)" https://github.com/giellalt/dict-mrj-rus; IPA: Hill Mari Cyrillic: ӹ=ɯ, ӓ=æ, ш=ʃ; row verb style unstressed (мышкаш /məʃkaʃ)
+    vro: ["sülgämä", "ˈsylɡæmæ"],  // Giellatekno dict-vro-est (Võro–Estonian), V_vroest.xml "sülgämä (`sülgämä; sü(l)lädäq, `sülgä) — sülgama, sülitama" https://github.com/giellalt/dict-vro-est; IPA: Võro orthography phonemic: ü=y, ä=æ; first-syllable stress as row (nägemä /ˈnæɡemæ)
+    djr: ["dhupthun", "d̪upt̪un"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry id 2246 "dhupthun — Meaning: spit ... buku-dhupthun 'spit in (someone's) face'; Language notes: B, Both moieties; Part of speech: V-1-in" https://yolngudictionary.cdu.edu.au/word_details.php?id=2246; IPA: Row's regular Yolŋu orthography: dh = d̪, th = t̪ (gurtha /ɡuɻt̪a/)
+    win: ["šóo", "ʃoː"],  // Helmbrecht & Lehmann (eds.) 2006, Hocąk–English / English–Hocąk Learner's Dictionary (ASSidUE 21, Univ. Erfurt), English–Hocąk section "spit v.tr. šóo. (1) (hašó, rašó) physical — When chewing tobacco I spit." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Hocąk practical orthography as used in row (š=ʃ, double vowel = long)
+    wym: ["śpiyca", "ˈʃpiɨtsa"],  // Polish Wiktionary (via Kaikki plwiktionary extract), język wilamowski entry śpiyca "śpiyca (czasownik) — pluć; pokrewne: śpiyc, śpaein" https://pl.wiktionary.org/wiki/śpiyca; IPA: row orthography rule (ś=ʃ, iy=iɨ as fiyr /fiɨr, c=ts, initial stress as zyca /ˈzɨtsa)
+    p_ine: ["*(s)ptyēw-", "(s)ptjeːw"],  // en.wiktionary Reconstruction:Proto-Germanic/spīwaną (citing Kroonen EDPG 468) and Reconstruction:Proto-Slavic/pľьvati (citing Derksen EDSIL 402) "From *(s)ptēiw-, *(s)ptyēw- ('to spit, vomit'). Cognate with Latin spuō 'spit', Greek πτύω 'spit, vomit' ... Sanskrit ष्ठीवति" https://en.wiktionary.org/wiki/Reconstruction:Proto-Germanic/sp%C4%ABwan%C4%85; IPA: Reconstruction notation as printed. The row writes verb roots without asterisk or hyphen, y as j and ē as eː (cf. *léymō /léjmoː/, *(s)mey- /(s)mej/)
+    xqa: ["tüfkür-", "tyfkyr"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *tüpkür- "Proto-Turkic: *tüpkür- Meaning: to spit. Karakhanid: tüfkür- (Tafs.); Middle Turkic: tükür-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=to+spit; IPA: The row writes ü as y and cites verbs as a bare stem with a hyphen (küy- /kyj/, yi- /ji/)
+    ohu: ["pökni", "pøkni"],  // ÚESz, köp ‹ige› (uesz-K): 1416 u. pöken (MünchK. 33vb); 1470 pekethtik; 1528 pwgdestetik; köp only from 1660; sense 1 'szájából nyálat lök ki | spucken' "köp ‹ige› A: 1416 u./² po̗ken (MünchK. 33vb); 1470 pekethtik [sz.] ... J: 1. 1416 u./² 'szájából nyálat lök ki | spucken'" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: Infinitive of the ÚESz headword, as the row's harapni. ö = ø. The earliest attestation is pök- (1416), so pökni would be an acceptable older form [verifier: The word is confirmed, but every attestation from the Old Hungarian period (to 1526) has initial p-. The k- form köp first appears in 1660. The row uses period ]
+    ja_edo: ["唾を吐く", "tsɯbaki o hakɯ"],  // 精選版 日本国語大辞典 「唾(つばき)」 via kotobank, citing 日葡辞書 (1603–04): 「Tçubaqi (ツバキ)… Tçubaqiuo (ツバキヲ) スル、または、ハク」 "「Tçubaqi (ツバキ)。… 〈訳〉唾液。Tçubaqiuo (ツバキヲ) スル、または、ハク」(日葡辞書) ; は・く【吐く】１ 口の中のものを外に出す。「つばを―・く」" https://kotobank.jp/word/%E5%94%BE; IPA: Kana はく in the row's style (食う /kɯː/, 飲む /nomɯ/). Edo usage is shown by the 1603 Nippo Jisho [verifier: 吐く alone also means 'vomit', and the word definition excludes vomit. The ja and ja_heian cells both use the phrase 唾を吐く (ja_heian tuɸaki wo ɸaku). The Edo-perio]
+    pmh: ["थुक्क", "tʰukːa"],  // Wiktionary Prakrit 𑀣𑀼𑀓𑁆𑀓𑀇 thukkaï (kaikki.org Prakrit dump) "𑀣𑀼𑀓𑁆𑀓𑀇 (thukkaï, थुक्कइ; Shauraseni 𑀣𑀼𑀓𑁆𑀓𑀤𑀺) — to spit"; IPA: Verb stem as the row cites verbs; geminates written ː as in the row's अग्गि aɡːi
   }
 };

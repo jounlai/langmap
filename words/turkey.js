@@ -503,6 +503,9 @@ WORDS.turkey = {
     csb: "unknown",
     fax: "pavo",
     huv: "unknown",
+    lzz: "local",
+    crk: "local",
+    jbo: "unknown",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -952,5 +955,8 @@ WORDS.turkey = {
     csb: ["gùlôcz", "ˈɡwulɞtʃ"],  // Polish Wiktionary, Kashubian entry gùlôcz (ref. Drzeżdżon & Schramke 2012); pl.wiktionary 'indyk' translations "gùlôcz: rzeczownik, rodzaj męski (1.1) ornit. indyk; synonimy: gùlgôcz, gùlôk, gùlón, gùlôrz" https://pl.wiktionary.org/wiki/gùlôcz; IPA: row's Kashubian orthography (ù=/wu/ as kùsk /kwusk/, ô=/ɞ/ as gwiôzda /ˈɡvjɞzda/)
     fax: ["pavu", "ˈpabu"],  // DICCIONARIU A FALA (2021) "pavu, va m. y f. [LMV] pavo, va." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: v = b as in the row's ovu /ˈobu/
     huv: ["tel", "tel"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "tel s el guajolote, el pavo (ave); index: guajolote m 1. xey (macho) 2. tel" https://archive.org/details/huavesanmateodiccionario; IPA: Regular orthography
+    lzz: ["კუშკუში", "kʼuʃkʼuʃi"],  // Turkish Wiktionary Lazca ǩuşǩuşi; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: ǩuşǩuşi — hindi; Bucaklişi: hindi Zoo. Kuşkuşi. Eng. turkey (animal)" https://tr.wiktionary.org/wiki/ǩuşǩuşi; IPA: Laz Latin→Georgian (ǩ=კ, ş=შ)
+    crk: ["ᒥᓯᐦᐁᐤ", "misiheːw"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey, Cree: Words (2001) "misihêw ... turkey CW Cree: Words, by Wolvengrey" https://itwewina.altlab.app/search?q=turkey; IPA: syllabics ᒥᓯᐦᐁᐤ as itwêwina shows them; ê=/eː/ as in the row's ᐃᐢᑯᑌᐤ /iskoteːw/ (the cr row already has ᒥᓯᐦᐁᐤ /misiheːw/)
+    jbo: ["xruki", "ˈxruki"],  // jbovlaste, gismu xruki "valsi xruki type gismu rafsi xuk ... x1 is a turkey [food/bird] of species/breed x2" https://jbovlaste.lojban.org/dict/xruki; IPA: Lojban phonemic orthography (x=/x/), penultimate stress
   },
 };

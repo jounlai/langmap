@@ -1201,6 +1201,7 @@ WORDS.person = {
     gsw_als: "mennisk",
     dak: "plain",
     tcs: "mann",
+    yug: "plain",
   },
   family2: {
     sr: "plain",
@@ -2399,5 +2400,6 @@ WORDS.person = {
     gsw_als: ["Mensch", "mɛnʃ"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB), vol. 1, col. 694a, entry Mensch, Mënsch (Trier Wörterbuchnetz, lemid M00862) ""Mensch, Mënsch [Mèn(S) Lutterb. Rchw. Rapp. Str. K. Z. Han. Wörth Lobs. Lohr; Mant M.; Man Horbg. ...] 1. m. Mensch, Person, bes. Mannsperson. E gueter M. gutmütiger M. allg."" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=M00862; IPA: Strasbourg (Str.) form Mèn(S): è = open e, S = ʃ. The S was dropped in the API's word-by-word output, but the headword shows Mensch/Mënsch. Masculine sense 1 is 'Mensch, Person'; the neuter 'das Mensch' is a separate sense. If the row normalizes Str. è to æ as in Hërz /hærts, use mænʃ.
     dak: ["wičhášta", "witʃʰáʃta"],  // S. R. Riggs, A Dakota-English Dictionary (Contributions to North American Ethnology VII, 1890), s.v. wi-ća'-śta (archive.org djvu text); the modern spelling wičhášta is from the Comparative Siouan Dictionary (csd.clld.org/parameters/591) "wi-ća'-śta, n. man, a man; mankind ... wi-ća'-śta-a-kan-tu, n. one of human kind, a mortal" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Modern Dakota orthography is phonemic: čh = /tʃʰ/, š = /ʃ/, the acute marks stress/pitch, as in the row's phéta /pʰéta/
     tcs: ["man", "man"],  // Glosbe English–Torres Strait Creole dictionary (contributor OliverDeBriz); compare the phrase 'man blo gei' (gay person) "man is the translation of "person" into Torres Strait Creole ... Phrases similar to "person": gay person geiman · man blo gei" https://glosbe.com/en/tcs/person; IPA: Phonemic Creole spelling as in the row's wata /wata/, ama /ama/
+    yug: ["кэʼт", "kɛʔt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *keʔt "Proto-Yenisseian: *keʔt Meaning: man, person Ket: kɛʔt Yug: kɛʔt" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=person&method_meaning=substring; IPA: Database transcription. Cyrillic by the row's rules ɛ → э and ʔ → ʼ (дэʼ /dɛʔ/).
   }
 };

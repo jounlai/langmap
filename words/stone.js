@@ -1237,6 +1237,7 @@ WORDS.stone = {
     adi: "plain",
     nan_hai: "isoi",
     elx: "plain",
+    yug: "plain",
   },
   family2: {
     fr_qc: "plain",
@@ -2473,5 +2474,6 @@ WORDS.stone = {
     adi: ["eling", "eliŋ"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     nan_hai: ["石", "tsio˧˧"],  // Wiktionary 石, dialectal pronunciation table (Haikou) "Hainanese (Haikou) 石 /sek̚⁵/, /t͡sio³³/; sense 1 'stone; rock'" https://en.wiktionary.org/wiki/石; IPA: Colloquial Haikou reading t͡sio³³ (cf. Hokkien tsio̍h) in row tone letters (跤踏车 ɗa˧˧)
     elx: ["𒄯", "har"],  // IDS (Intercontinental Dictionary Series), language Elamite, citing Hinz & Koch 1987, Elamisches Wörterbuch, and Grillot 1987 "Elamite | stone, rock | AchE har; NE ú-h-um-ma" https://ids.clld.org/; IPA: Achaemenid Elamite ḫar is written with the single cuneiform sign HAR (𒄯, U+1212F). The IPA follows the row's habit of writing ḫ as h (green 𒄷𒆷𒀊𒈾 /hulapna). The Neo-Elamite variant ú-h-um-ma was not used.
+    yug: ["чыʼс", "tʃɨʔs"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *čɨʔs "Proto-Yenisseian: *čɨʔs Meaning: stone Ket: tɨʔś, pl. tʌʔŋ / tʌŋa:n 3 Yug: čɨʔs, pl. čʌʔŋ; čʌŋa:n 3 "rock"" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=stone&method_meaning=substring; IPA: Follows the row's head cell чыʼ /tʃɨʔ (StarLing čɨʔ): č → ч / tʃ, ɨ → ы, ʔ → ʼ.
   },
 };

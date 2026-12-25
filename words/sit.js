@@ -732,6 +732,19 @@ WORDS.sit = {
     pafa: "plain",
     uga: "plain",
     xpu: "plain",
+    tn: "plain",
+    ps: "plain",
+    ti: "plain",
+    bew: "plain",
+    wal: "plain",
+    ses: "plain",
+    ctu: "plain",
+    myv: "plain",
+    kjh: "olur",
+    ar_ye: "qaad",
+    win: "plain",
+    cro: "plain",
+    p_kor: "plain",
   },
   family2: {
     acw: "qaad",
@@ -1435,5 +1448,18 @@ WORDS.sit = {
     pafa: ["*tis-", "tis"],  // StarLing Afroasiatic etymology database (Orel/Stolbova-Militarev, afaset) — same database whose *maʔ- 'water' the row already uses "Proto-Afro-Asiatic: *tis- Meaning: sit ... Egyptian" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=sit; IPA: reconstruction notation, as row (*maʔ- /maʔ)
     uga: ["𐎊𐎘𐎁", "jaθab"],  // StarLing Semitic etymology database (semet), entry PS *wṯb "Proto-Semitic: *wt_b Meaning: sit Akkadian: wšb Ugaritic: yt_b, ʔat_ib Phoenician: yšb Hebrew: yšb" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=sit; IPA: y-ṯ-b in Ugaritic script; vowels use the row's CaCaC pattern (𐎍𐎈𐎎 /laħam); ṯ = θ
     xpu: ["𐤉𐤔𐤁", "jaʃab"],  // StarLing Semitic etymology database (semet), entry PS *wṯb "Proto-Semitic: *wt_b Meaning: sit ... Phoenician: yšb" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=sit; IPA: y-š-b in Phoenician script; row's CaCaC pattern (𐤀𐤊𐤋 /ʔakal)
+    tn: ["go nna", "χo nːa"],  // Botswana-UPenn Partnership, 'Basic Setswana' (HJC 2008), Verbs list "Sit down — Nna fa fatshe" https://www.med.upenn.edu/botswana/assets/user-content/documents/BUPBasicSetswana_000.pdf; IPA: Regular Setswana orthography. The same handout's pronunciation key says 'g' = voiceless velar fricative. The row already writes infinitives as go + stem (go ja /χo dʒa/) and doubled nasals as long (mmê /mːɛ/).
+    ps: ["کښېناستل", "kʂenɑstəl"],  // English Wiktionary, Pashto entry کښېناستل (verb, with full conjugation table) "===Verb=== {{ps-verb}} # to sit down ... کښېناستل is an intransitive verb (لازم)" https://en.wiktionary.org/wiki/کښېناستل; IPA: Pashto orthography as the row uses it: ښ = ʂ (ښه /ʂə/, پښه /pʂa/), ې = e, ا = ɑ, and the infinitive ending -ل = -əl (خوړل /xwaɽəl/, راتلل /rɑtləl/).
+    ti: ["ምቕማጥ", "mɨxʼɨmmatʼ"],  // Wiktionary (en) entry ምቕማጥ, via Kaikki Tigrinya dump "ምቕማ፟ጥ (məx̣əmmaṭ) m — verbal noun of ተቐመ፟ጠ (täx̣ämmäṭä, “to sit down”)" https://kaikki.org/dictionary/Tigrinya/; IPA: Romanization məx̣əmmaṭ given in the source (gemination marked). Mapped to the row's style: ቕ = xʼ as in ምስሓቕ mɨsħaxʼ, ə = ɨ, ṭ = tʼ. Verbal noun matches the row's verb form (ምብላዕ mɨblaʕ)
+    bew: ["jogrog", "dʒoɡrɔɡ"],  // Wiktionary (en) jogrog (Betawi) via Kaikki Betawi dump "jogrog verb — to sit; to stand still; IPA /d͡ʑoɡrɔɡ/" https://kaikki.org/dictionary/Betawi/; IPA: Source IPA /d͡ʑoɡrɔɡ/ (tie bar dropped) [verifier: A fresh dump confirms verb jogrog 'to sit; to stand still' with IPA /d͡ʑoɡrɔɡ/. But the Betawi row writes j as dʒ in every case (jakun dʒakun, raja radʒa, ujan ]
+    wal: ["utta", "utːa"],  // en.wiktionary utta (Wolaytta) via kaikki.org Wolaytta dump "utta (Wolaytta) verb: sit down, to cause to be seated or in a sitting posture" https://en.wiktionary.org/wiki/utta; IPA: regular Wolaytta Latin orthography, tt = tː (row's double-consonant convention)
+    ses: ["goro", "ɡoro"],  // fr.wiktionary 'goro' (Songhaï koyraboro senni), via kaikki frwiktionary "'''goro''' # Asseoir. # Être domicilié. … dérivés: gorandi ('Faire asseoir')" https://fr.wiktionary.org/wiki/goro; IPA: Regular phonemic orthography that the row already uses (ŋaa /ŋaː/, boori /boːri/). The causative gorandi 'faire asseoir' confirms that goro means 'sit'.
+    ctu: ["buchtyäl", "ɓutʃtʲɨl"],  // Aulie & Aulie, Diccionario Ch'ol de Tumbalá (ILV), modern-orthography MDF source (github ianvcaldas/chol-dictionary, source_updated/chol_to_sp.txt) "\lx buchtyäl \cg vi \tl sentarse \oi Woli tyi buchtyäl jiñi aläl tyi tyem. \to El niño se sentó en el banco. \vdn Sab. \vdl ñaktyäl" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: Row orthography: b = /ɓ/, ch = /tʃ/, ty = /tʲ/, ä = /ɨ/ (row tyujbañ /tʲuhɓaɲ/, wäyel /wɨjel/). It is an intransitive verbal-noun form like the row's wäyel 'sleep'.
+    myv: ["озамс", "ozams"],  // English Wiktionary, Erzya entry озамс (via kaikki.org Erzya dump) "озамс verb — to sit down" https://kaikki.org/dictionary/Erzya/; IPA: Regular Erzya Cyrillic orthography in the row's style (ярсамс /jarsams/, no stress mark): о = o, з = z, а = a, м = m, с = s.
+    kjh: ["одырарға", "odɯrarˈɣa"],  // Wiktionary Appendix:Khakas Swadesh list (no. 124) "124 | to sit | одырарға (odïrarɣa)" https://en.wiktionary.org/wiki/Appendix:Khakas_Swadesh_list; IPA: row conventions ы = ɯ (тобырах /tobɯˈrax/), infinitive -арға final stress
+    ar_ye: ["قعد", "ɡaʕad"],  // Qafisheh 1984, Yemeni Arabic I/II "ga9ad 'to sit down' ... ga9ad fatra mu9ayyana. 'He sat for a certain period of time.'" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription: g = /ɡ/ (Sanaani ق, which the row also writes as ɡ, e.g. qamar /ɡɑmɑr/), 9 = /ʕ/. Perfect 3sg.
+    win: ["mįįną́k", "mĩːˈnãk"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "mįįną́k v.act. (2c) (mįą́nąk, mįįšą́nąk) sit. ... I sat on the chair. 'Waamįnąk 'eeja mįąnąkšąną.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: įį = ĩː, ą = ã; accent as ˈ
+    cro: ["awáachi", "awáːtʃi"],  // Comparative Siouan Dictionary, Crow, set 'sitting, be; sitting positional' (GG: 107) "sitting, be; sitting positional — Crow awá•chi — 'sit' (GG: 107)" https://csd.clld.org/values/cr-321-1-3; IPA: CSD length dot written as a doubled vowel in the row (áa = áː), ch = tʃ (áache /áːtʃe/)
+    p_kor: ["*anc-", "antʃ"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 346, KED 1088 "Proto-Korean: *ànč- Meaning: to sit Russian meaning: сидеть Modern Korean: anč- Middle Korean: ànč-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=sit&method_meaning=substring; IPA: Tone dropped; č written c in surface and tʃ in IPA as in the row (*kòč → *koc / kotʃ)
   }
 };

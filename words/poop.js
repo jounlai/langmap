@@ -999,6 +999,7 @@ WORDS.poop = {
     vi_mid: "ic",
     pban: "plain",
     pkar: "plain",
+    p_kor: "stwong",
   },
   routes: {
     caqi: {"color":"#2563eb","emoji":"🌴","en":"Proto-Austronesian *Caqi (tahi, tae, tai)","ja":"オーストロネシア祖語 *Caqi (tahi, tae, tai)","ko":"오스트로네시아 조어 *Caqi (tahi, tae, tai)","zh":"原始南岛语 *Caqi (tahi, tae, tai)","yue":"原始南島語 *Caqi (tahi, tae, tai)","vi":"tiếng Nam Đảo nguyên thủy *Caqi (tahi, tae, tai)","th":"ภาษาออสโตรนีเซียนดั้งเดิม *Caqi (tahi, tae, tai)","id":"Proto-Austronesia *Caqi (tahi, tae, tai)","hi":"आदि-ऑस्ट्रोनेशियाई *Caqi (tahi, tae, tai)","de":"uraustronesisch *Caqi (tahi, tae, tai)","fr":"le proto-austronésien *Caqi (tahi, tae, tai)","it":"il protoaustronesiano *Caqi (tahi, tae, tai)","es":"el protoaustronesio *Caqi (tahi, tae, tai)","pt":"o proto-austronésio *Caqi (tahi, tae, tai)","ru":"праавстронезийское *Caqi (tahi, tae, tai)","uk":"праавстронезійське *Caqi (tahi, tae, tai)","ar":"الأسترونيزية الأم *Caqi (tahi، tae، tai)","he":"הפרוטו-אוסטרונזית *Caqi (tahi, tae, tai)","sw":"Kiaustronesia asilia *Caqi (tahi, tae, tai)"},
@@ -1994,5 +1995,6 @@ WORDS.poop = {
     vi_mid: ["cứt", "kɨt˧˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "cứt: excremento de bestas e homens: excrementa hominum & animalium; cứt sắt: escoria (translation: CỨT SẮT : Cứt sắt)" https://archive.org/details/tu-dien-viet-bo-la; IPA: c = k, ư = ɨ, sắc ˧˥ (same as modern vi row cứt kɨt˧˥)
     pban: ["*-bíì", "-bíì"],  // Bantu Lexical Reconstructions 3 (RMCA Tervuren), main reconstruction 6425 "'6425 | *-bíì | HL (N 13) | excreta | Regions: 5 | Zones: 14: A C D E F G H J K M N P R S'" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: Reconstruction notation with the BLR3 tones, as the row does
     pkar: ["*ḳund-", "kʼund"],  // StarLing kartet, citing Klimov 1994, 185 "'Proto-Kartvelian: *ḳund- Russian meaning: экскременты, навоз English meaning: excrements, dung Megrel: ḳund- Svan: puš-gund-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: ḳ = kʼ
+    p_kor: ["*stoŋ", "stoŋ"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 161, KED 485 "Proto-Korean: *stòŋ Meaning: excrements Russian meaning: испражнения Modern Korean: t:oŋ Middle Korean: stòŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=excrement&method_meaning=substring; IPA: Tone dropped; s-cluster kept as in the row (*stʌr, *spɨr). The modern reflex 똥 is the everyday word, not a clinical one
   },
 };

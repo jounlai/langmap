@@ -1203,6 +1203,7 @@ WORDS.horse = {
     cab: "plain",
     p_kor: "mal",
     lep: "plain",
+    p_dra: "kutiray",
   },
   routes: {
     ekwos: {"color":"#2563eb","emoji":"🏇","en":"Proto-Indo-European *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ja":"印欧祖語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ko":"인도유럽 조어 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","zh":"原始印欧语 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","yue":"原始印歐語 *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","vi":"tiếng Ấn-Âu nguyên thủy *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","id":"Proto-Indo-Eropa *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","hi":"आदि-भारोपीय *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","de":"urindogermanisch *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","fr":"le proto-indo-européen *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","it":"il protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","es":"el protoindoeuropeo *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","pt":"o proto-indo-europeu *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ru":"праиндоевропейское *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","uk":"праіндоєвропейське *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","ar":"الهندو-أوروبية الأم *h₁éḱwos (equus، ἵππος، अश्वः، اسب)","he":"הפרוטו-הודו-אירופית *h₁éḱwos (equus, ἵππος, अश्वः, اسب)","sw":"Kihindi-Kiulaya asilia *h₁éḱwos (equus, ἵππος, अश्वः, اسب)"},
@@ -2386,5 +2387,6 @@ WORDS.horse = {
     cab: ["suáfuru", "ˈswafuɾu"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia, p. 304 "caballo, n. — suáfuru (suá-fu-ru), n. — horse, n." https://archive.org/details/garudia; IPA: the source splits it as suá-fu-ru, so suá is one syllable = swa; acute = stress; r = ɾ, as in the row
     p_kor: ["*mʌr", "mʌr"],  // Starostin, Dybo & Mudrak 2003 EDAL, Korean etymology database (StarLing koret) "Proto-Korean: *mằr Meaning: horse Russian meaning: лошадь ... Middle Korean: mằr" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=horse&method_meaning=substring; IPA: StarLing ă = ʌ (아래아) as the row writes it (*tʌr, *hʌnah); pitch accent dropped as in the row's ear *kui (StarLing *kúi)
     lep: ["ᰣᰫᰰ", "ʔun"],  // French Wiktionary, Lepcha entry ᰣᰫᰰ (nom commun), kaikki.org frwiktionary extract "ᰣᰫᰰ — Nom commun — Cheval. \ʔun\" https://fr.wiktionary.org/wiki/ᰣᰫᰰ; IPA: Wiktionary IPA \ʔun\, the same vowel sign as the row's water ᰣᰫᰵ ʔuŋ.
+    p_dra: ["*kudir-", "kudir"],  // Starostin, Tower of Babel / StarLing, Dravidian etymology database (dravet) "Proto-Dravidian: *kudir- Meaning: horse. Proto-South Dravidian: *kudir-ai; Proto-Telugu: *kudir-; Proto-Kolami-Gadba: *gur_-; Proto-Gondi-Kui: *gur_am"; IPA: reconstruction notation as printed; the row writes its IPA without the asterisk or hyphen (*ciy- → tʃij)
   }
 };

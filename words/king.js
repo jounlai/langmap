@@ -958,6 +958,11 @@ WORDS.king = {
     pqm: "plain",
     ar_sy: "malik",
     cjs: "khan",
+    ami: "plain",
+    gwc: "plain",
+    ksh: "kin",
+    pmay: "plain",
+    pban: "plain",
   },
   routes: {
     reg: {"color":"#7c3aed","emoji":"🏛️","en":"the old root of rēx and rājā (roi, rey, राजा, raja)","ja":"rēx・rājā の古い語根（roi, rey, राजा, raja）","ko":"rēx·rājā의 옛 어근 (roi, rey, राजा, raja)","zh":"rēx 与 rājā 的古老词根（roi、rey、राजा、raja）","yue":"rēx 同 rājā 嘅古老詞根（roi、rey、राजा、raja）","vi":"gốc cổ của rēx và rājā (roi, rey, राजा, raja)","th":"รากเก่าของ rēx และ rājā (roi, rey, राजा, raja)","id":"akar kuno rēx dan rājā (roi, rey, राजा, raja)","hi":"rēx और राजा का पुराना मूल (roi, rey, राजा, raja)","de":"die alte Wurzel von rēx und rājā (roi, rey, राजा, raja)","fr":"la vieille racine de rēx et rājā (roi, rey, राजा, raja)","it":"l’antica radice di rēx e rājā (roi, rey, राजा, raja)","es":"la vieja raíz de rēx y rājā (roi, rey, राजा, raja)","pt":"a velha raiz de rēx e rājā (roi, rey, राजा, raja)","ru":"древний корень rēx и rājā (roi, rey, राजा, raja)","uk":"давній корінь rēx і rājā (roi, rey, राजा, raja)","ar":"الجذر القديم لـ rēx وrājā (roi, rey, राजा, raja)","he":"השורש העתיק של rēx ו־rājā (roi, rey, राजा, raja)","sw":"mzizi wa kale wa rēx na rājā (roi, rey, राजा, raja)"},
@@ -1868,5 +1873,10 @@ WORDS.king = {
     pqm: ["kincemoss", "kintʃemoss"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "kincemoss ⇒ king; kincemossusq ⇒ queen; kincemossikuwam ⇒ palace" https://pmportal.org/search?query=kincemoss; IPA: The row's rule c = tʃ (mehcine /mehtʃine/); double s kept as in lossomu
     ar_sy: ["ملك", "melik"],  // Crow 1901, Arabic Manual (Syrian dialect), vocabulary "king, n. melik p. muluk; (cards) rai" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's phonetic transliteration 'melik' kept as it is (the row also uses e in /ˈzelzele/)
     cjs: ["қаан", "qaːn"],  // Russian Wiktionary (via kaikki.org ruwiktionary, Шорский), entry қаан "қаан noun :: хан; царь" https://kaikki.org/ruwiktionary/Шорский/index.html; IPA: Row orthography: қ = q (қан qan), double vowel = long (сооқ soːq)
+    ami: ["hongti", "hoŋti"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s) "hongti — 皇帝，國王，總統。(閩南語借詞) O 'amis ko hongti niyam. 我們的國王是阿美族。" https://amis.moedict.tw/s/hongti.json; IPA: Row rule ng=ŋ (tataʼang /tataʔaŋ/); other letters as written
+    gwc: ["باچہ", "bɑːtɕɑ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "باچہ HL nmasc باد شاہ king" https://cloud-api.webonary.org/v1/search/entry/gawri?text=king; IPA: Row orthography: medial ا = /ɑː/, چ = /tɕ/ (چور /tɕoːr/), final ہ = /ɑ/ (جُمہ /dʑumɑ/)
+    ksh: ["Künning", "ˈkyniŋ"],  // English Wiktionary, Central Franconian 'Künning' (via kaikki.org), tagged Kölsch/Ripuarian "Künning noun (Kölsch, Ripuarian, masculine) — king, King (ruler of a kingdom) /ˈkyniŋ/" https://en.wiktionary.org/wiki/Künning; IPA: Wiktionary IPA
+    pmay: ["*ʔaajaaw", "ʔaːxaːw"],  // Kaufman, Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 84 "pM *7aajaaw — YUK #ahau s rey; EpM <LORD-wa> /7ajaaw/ king, lord; pCh *7ajaw s // king, lord [K&N 7]; KCH ajaw s rey, sen*or; KAQ ajaw s rey"; IPA: Kaufman notation: 7=ʔ, doubled vowel = long, j = velar fricative /x/ (the row writes x as ʃ in the same way, *xaq → ʃaq)
+    pban: ["*-jámɪ́", "-jámɪ́"],  // Bantu Lexical Reconstructions 3 (BLR3, Royal Museum for Central Africa), MAIN 3183 "MAIN | 3183 | jámɪ́ | HH | N 1/2 | chief; master; king | D F H J K M"; IPA: BLR3 reconstruction with tones, written as a stem with hyphen as in the row (*-jákà year). Also in Wiktionary Proto-Bantu *mʊ̀jámí 'chief, master, king'
   },
 };

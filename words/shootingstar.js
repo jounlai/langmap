@@ -405,6 +405,8 @@ WORDS.shootingstar = {
     mfe: "moving",
     oc: "plain",
     io: "other",
+    yue_ts: "moving",
+    lus: "plain",
   },
   family2: {
     zh_nj: "moving",
@@ -759,5 +761,7 @@ WORDS.shootingstar = {
     mfe: ["zetwal filant", "zetwal filãt"],  // LALIT Mauritian Creole–English dictionary, entry zetwal "zetwal (n) star, zetwal filant = shooting star" https://www.lalitmauritius.org/en/dictionary.html?letter=z; IPA: Phonemic orthography; an = /ã/, written final t pronounced as in row vant /vãt/
     oc: ["estela limpaira", "esˈtelɔ linˈpajɾɔ"],  // French Wiktionary, Occitan entry estela limpaira (refs Lo Congrès, Cantalausa, Laux, Ubaud); fr.wiktionary 'étoile filante' translations "estela limpaira \es.ˈte.lo̯ lin.ˈpaj.ɾo̯\ f — (Astronomie) Étoile filante" https://fr.wiktionary.org/wiki/estela_limpaira; IPA: pronunciation stated in source; final unstressed -a written /ɔ/ as in row's aiga /ˈajɡɔ/
     io: ["meteoro", "meteˈoro"],  // English Wiktionary via kaikki (Ido) + French Wiktionary (Ido) "meteoro noun :: meteor /meteˈoro/ ; fr: meteoro :: Météore \mɛ.tɛ.ˈɔ.rɔ\"; IPA: Source IPA
+    yue_ts: ["流星", "liu˨˨ ɬen˧˧"],  // Module:dialect synonyms/zh/流星 (Taishan 流星) + MCPDict 台山 (流 liu4, 星 ɬen1) "["Taishan"] = { "流星" }; MCPDict 台山: 流 liu4; 星 ɬen1" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/流星; IPA: MCPDict tone categories in the row's tone letters: tone 4 = ˨˨ (row 熊 həɯŋ˨˨), tone 1 = ˧˧ (row 飞 fei˧˧)
+    lus: ["arsi thlâwk", "arsi tʰlɔːk"],  // Lorrain & Savidge, A Grammar and Dictionary of the Lushai Language (1898): 'Ar-shi thlawk, (s.) a shooting star' "Ar-shi thlawk, (s.) a shooting star, (v.) to shoot (as a star). / Star, (s.) Ar-shi, (shooting) ar-shi thlawk" https://archive.org/details/grammardictionar00lorr; IPA: Modern spelling arsi (the row's star = arsi /arsi/) plus thlawk 'fly', which the row writes /tʰlɔːk/ for thlâwk. The source spells it without the circumflex, so the vowel is given short. [verifier: The word is confirmed (line 6319). But the 1898 orthography never marks vowel length or circumflexes, so a missing circumflex is not evidence of a short vowel. ]
   },
 };

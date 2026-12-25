@@ -551,6 +551,20 @@ WORDS.round = {
     p_sit: "plain",
     p_tun: "plain",
     p_dra: "plain",
+    ko_kp: "plain",
+    bar: "rotundus",
+    ug: "plain",
+    skr: "gola",
+    mwr: "gola",
+    mfe: "rotundus",
+    fj: "plain",
+    sm: "plain",
+    acf: "rotundus",
+    dtp_kzj: "plain",
+    kgg: "plain",
+    rsk: "plain",
+    p_kor: "plain",
+    pkar: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1061,5 +1075,19 @@ WORDS.round = {
     p_sit: ["*s-lum", "s-lum"],  // STEDT (Matisoff), etymon #690, PTB "690 | 103 records | s-lum | ROUND | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/690; IPA: Reconstruction notation read as IPA, as in the row (*s-la / s-la)
     p_tun: ["*toŋal-", "toŋal"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 198 "Proto-Tungus-Manchu: *toŋal- Meaning: 1 round 2 smth. round Russian meaning: 1 круглый 2 круг, нечто круглое Evenki: toŋollo 2 ... Negidal: toŋgulikin 1 ... Nanai: toŋgokpịã 1 Comments: ТМС 2, 198." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=round; IPA: Reconstruction letters read as IPA, stem hyphen dropped as in the row
     p_dra: ["*unḍ-", "unɖ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *unḍ- Meaning: 1 round 2 wheel" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction notation; ḍ = ɖ as in row's *manḍ- /manɖ
+    ko_kp: ["둥글다", "tuŋɡɯlda"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan-227_round-1 twungkul-; SouthernPyongan-227_round-1 twungkul-" https://github.com/lexibank/robbeetsaltaic; IPA: Dictionary -다 form, IPA as in the ko row's 둥글다 tuŋɡɯlda (Wiktionary)
+    bar: ["rund", "rund"],  // en.wiktionary Module:Swadesh/data/bar item 190 "m[190] {{term = "rund", ipa = "/rund̥/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bar; IPA: Swadesh IPA with the lenis devoicing mark dropped (row style)
+    ug: ["دوملاق / يۇمىلاق", "domˈlɑq / jumiˈlɑq"],  // en.wiktionary Module:Swadesh/data/ug item 190 "m[190] {{term = "دوملاق"}, {term = "يۇمىلاق"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/ug; IPA: Regular Uyghur Arabic script, final stress as the row marks it
+    skr: ["گول", "ɡoːl"],  // en.wiktionary Module:Swadesh/data/skr item 190 "m[190] {{term = "گول", tr = "gol"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration gol; o long as in the row's روٹی roːʈiː
+    mwr: ["गोल", "ɡol"],  // en.wiktionary Module:Swadesh/data/mwr item 190 "m[190] {{term = "गोल"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading; ओ written o as in the row's खाणो kʰaːɳo
+    mfe: ["ron", "ʁɔ̃"],  // LALIT Mauritian Creole–English dictionary, letter r "ron (n) circle; ron (azek) round, ... rondi (v) to make round" https://www.lalitmauritius.org/en/dictionary.html?letter=r; IPA: phonemic orthography: final -on = ɔ̃; r written ʁ as in the row (gran ɡʁã, lours luʁs)
+    fj: ["momokiti", "momokiti"],  // Hazlewood, A Fijian and English Dictionary "Momokiti, or Momokitikiti, a. round, or oval: n. roundness. / Round, momokiti, momokitikiti" https://archive.org/details/fijianenglishand00hazl; IPA: Regular Fijian orthography; all letters have their plain values.
+    sm: ["lāpotopoto", "laːpotopoto"],  // Pratt, Grammar and Dictionary of the Samoan Language (1893); Digital Pasifik object 'Ili lāpotopoto' (round-shaped fan) "Pratt: 'Lapotopoto, a. globular.' / 'Globular ... lapotopoto'; Digital Pasifik: 'Ili lāpotopoto — round shaped fan'" https://archive.org/details/agrammaranddict00pratgoog; IPA: Samoan orthography with macron = long vowel, as in the row's tinā /tinaː/. The vowel length comes from the macron in the Digital Pasifik spelling.
+    acf: ["won", "wɔ̃"],  // Kwéyòl Dictionary (Frank ed., Ministry of Education, Saint Lucia, 2001) "won ADJ round. Tèt ou pa won, i bòsko! Your head's not round, it's lopsided! N circle." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf "won (n) circle; (adj) round, circular" https://archive.org/details/kweyol-anngle; IPA: Kwéyòl orthography, row writes -on as ɔ̃ (koton /kotɔ̃). Note: source is Dominica Kwéyòl (same ISO acf, same orthography) [verifier: The word is confirmed, but the drafted source is the Dominica dictionary and this row is Saint Lucian. I swapped in the row's own Saint Lucian source, Frank's K]
+    dtp_kzj: ["obinduug", "obinduuɡ"],  // Malay Wiktionary (ms.wiktionary), Bahasa Kadazan entry obinduug (via kaikki mswiktionary) "obinduug (Kata sifat) — bulat" https://ms.wiktionary.org/wiki/obinduug; IPA: transparent orthography as row (otomou, vaig /vaiɡ); ms 'Bahasa Kadazan' set is the coastal h/v variety (has vaig, tumuhud, hikud, tuhang)
+    kgg: ["guluŋ", "ɡuluŋ"],  // Wiktionary Appendix:Kusunda Swadesh list (Aaley & Bodt 2020, New Kusunda data: A list of 250 concepts) "190 round — gu.luŋ" https://en.wiktionary.org/wiki/Appendix:Kusunda_Swadesh_list; IPA: Phonetic transcription in the source (syllable dot removed)
+    rsk: ["округли", "ɔˈkruɦli"],  // Wiktionary Appendix:Pannonian Rusyn Swadesh list "190 round — округли (okruhli)" https://en.wiktionary.org/wiki/Appendix:Pannonian_Rusyn_Swadesh_list; IPA: Regular Pannonian Rusyn reading with fixed penultimate stress, as in the row's other cells and Wiktionary rsk IPA (колєсо [kɔˈʎɛsɔ])
+    p_kor: ["*tonkor-", "tonkor"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 161, KED 487, 511 "Proto-Korean: *tonkor- Meaning: round Russian meaning: круглый Modern Korean: tuŋgɨl-, toŋgɨl- Middle Korean: toŋkori-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
+    pkar: ["*ḳwer-", "kʼwer"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 110, EWK 198 "Proto-Kartvelian: *ḳwer- Russian meaning: круглый; лепешка English meaning: round; scone Georgian: ḳwer-, ḳweḳwer-a Megrel: ḳwar-; ḳwarḳwal-ia 'round'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction notation; ḳ → kʼ as in the row (*ḳb- → kʼb)
   }
 };

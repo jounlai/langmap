@@ -408,6 +408,12 @@ WORDS.culture = {
     krl: "till",
     chy: "plain",
     ar_ps: "sharp",
+    th_isan: "other",
+    ar_iq: "sharp",
+    shn: "plain",
+    kok: "refine",
+    rm: "till",
+    bm: "plain",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -766,6 +772,12 @@ WORDS.culture = {
         krl: "loan",
         chy: "plain",
         ar_ps: "loan",
+        th_isan: "loan",
+        ar_iq: "loan",
+        shn: "plain",
+        kok: "loan",
+        rm: "loan",
+        bm: "own",
       },
       family2: {
         tl: "own",
@@ -1121,6 +1133,12 @@ WORDS.culture = {
         krl: "kultur",
         chy: "plain",
         ar_ps: "thaqafa",
+        th_isan: "plain",
+        ar_iq: "thaqafa",
+        shn: "plain",
+        kok: "samskr",
+        rm: "kultur",
+        bm: "plain",
       },
       family2: {
         tl: "plain",
@@ -1478,5 +1496,11 @@ WORDS.culture = {
     krl: ["kulttuuri", "ˈkultːuːri"],  // English Wiktionary (via kaikki.org Karelian dump) "kulttuuri noun: culture; IPA /ˈkultːuːri/; Borrowed from Finnish kulttuuri. (also kulʹtura /kulʲˈturɑ/ from Russian)" https://kaikki.org/dictionary/Karelian/; IPA: Wiktionary IPA, already in the row's style (vesi /ˈvesʲi/)
     chy: ["amanēōʼo", "amaneoʔo"],  // Cheyenne Dictionary (Chief Dull Knife College / Leman et al.), cheyennelanguage.org online dictionary "amanēō'o ni. culture, ceremonial culture. This may especially refer to ceremonial ways. Tsėhéseamanēō'o Cheyenne culture." https://www.cheyennelanguage.org/dictionary/index.html; IPA: Row orthography: ʼ=ʔ, macron vowels written plain in IPA (cf. row hoʼēsta hoʔesta)
     ar_ps: ["ثقافة", "saˈqɑːfe"],  // English Wiktionary, ثقافة, South Levantine Arabic section ({{ajp-IPA|saqāfe<p:saˈqɑː.fe>}}, audio from Ramallah) "South Levantine Arabic ... {{ajp-IPA|saqāfe<p:saˈqɑː.fe>}} ... # culture (civilization)" https://en.wiktionary.org/wiki/ثقافة; IPA: Wiktionary pronunciation saˈqɑː.fe, written in the row's plain style without stress marks [verifier: The word and its Wiktionary pronunciation are confirmed. But this row does mark stress (السبت isˈsabt, بارد ˈbaːrid), so the IPA keeps the stress mark as the so]
+    th_isan: ["วัฒนธรรม", "wat̚˦tʰaʔ˦naʔ˦tʰam˧˥˨"],  // esan108.com พจนานุกรมภาษาอีสาน (คำพูน บุญทวี) + Typhoon Isan phonetic dictionary "วัฒนธรรม [วัด-ทะ-นะ-ทำ] แปลว่า สิ่งทำให้เกิดความเจริญงอกงาม; Typhoon: w a t̚ ˦ . tʰ a ʔ . n a ʔ ˦ . tʰ a m ˧˥˨" https://esan108.com/dict/view/วัฒนธรรม; IPA: Typhoon IPA. Typhoon leaves the 2nd syllable untoned; it was given ˦, the box value for a low-class dead short syllable, matching นะ ˦
+    ar_iq: ["ثقافة", "θaqaːfa"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Lesson 18 vocabulary "thaqaafa — culture; tathqiifi / tathqiifiyya (M/F adj.) cultural" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration thaqaafa (q kept, as in the textbook)
+    shn: ["ယဵၼ်ႇငႄႈ", "jen˩ ŋɛː˧˨"],  // th.wiktionary (ไทใหญ่) ယဵၼ်ႇငႄႈ, via kaikki.org thwiktionary Shan dump "ယဵၼ်ႇငႄႈ (คำนาม) /jen˩.ŋɛː˧˧˨/ — วัฒนธรรม" https://th.wiktionary.org/wiki/ယဵၼ်ႇငႄႈ; IPA: Source IPA, with ˧˧˨ written ˧˨ as in the row (wikt မႄႈ mɛː˧˧˨ = row mɛː˧˨).
+    kok: ["संस्कृताय", "sə̃skɾitaːj"],  // English Wiktionary (via kaikki.org Konkani dump), entry संस्कृताय "संस्कृताय noun [sə̃skɾitɑːj] — culture; संस्कृत + -आय; compare संस्कृती" https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BE%E0%A4%AF; IPA: Wiktionary IPA, with ɑː written aː as the row writes long a (आवय /aːʋəj)
+    rm: ["cultura", "kulˈtura"],  // Pledari Grond, Rumantsch Grischun, search 'Kultur' "Kultur → cultura; Amt für Kultur Graubünden → Uffizi da cultura dal Grischun" https://www.pledarigrond.ch/rumantschgrischun/; IPA: RG orthography, c before u = /k/, penultimate stress
+    bm: ["dɔnko", "dɔnko"],  // English Wiktionary, Bambara entry 'dɔnko' (kaikki.org extract); derived from dɔn 'to know' [dɔ̃˦] "dɔnko noun — culture, knowledge" https://en.wiktionary.org/wiki/d%C9%94nko; IPA: Bambara spelling is phonemic and the row leaves tone unmarked (ji /dʒi, tasuma /tasuma)
   }
 };

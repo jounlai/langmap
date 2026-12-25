@@ -818,6 +818,22 @@ WORDS.big = {
     ale: "plain",
     yrl: "plain",
     pura: "plain",
+    bik: "plain",
+    dag: "plain",
+    kbd: "plain",
+    guz: "plain",
+    nus: "plain",
+    chf: "plain",
+    tar: "plain",
+    huv: "plain",
+    crn: "plain",
+    shp: "plain",
+    fax: "grandis",
+    yur: "plain",
+    djr: "plain",
+    itz: "plain",
+    psem: "plain",
+    uby: "plain",
   },
   family2: {
     fkv: "suuri",
@@ -1613,5 +1629,21 @@ WORDS.big = {
     ale: ["angunalix", "aŋunalix"],  // pl.wiktionary entry angunaq (Aleut), citing Bergsland 1994 Aleut Dictionary; 'duży' translation table "angunaq ({{język aleucki}}) … ortografie: anguna-lix … przymiotnik (1.1) duży … źródła: Bergsland1994" https://pl.wiktionary.org/wiki/angunaq; IPA: -lix form as row good iĝamanalix; ng→ŋ as in taangax̂ /taːŋaχ/
     yrl: ["turusú", "tuɾuˈsu"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "turusú (adj.) - grande" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress; r→ɾ as row teresemu /teɾesemu/
     pura: ["*enä", "enæ"],  // Rédei UEW via StarLing Uralic etymology (uralet) "Proto: *enä ... English meaning: big, large, much, many German meaning: groß, viel ... Mordovian: ińe (E), ińä (M) 'groß' ... Khanty: eṇǝ (V) 'dick; groß' Mansi: jänǝj (KU) 'groß' ... Sammalahti's version: (FU?) *e/inä" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=big; IPA: Reconstruction as printed; row writes ä as æ (mother *emä /emæ)
+    bik: ["dakula", "daˈkulaʔ"],  // Wiktionary (Central Bikol) dakula, bcl-IPA|dakulà "dakulà — Adjective: big; large; enormous; ant. sadit" https://en.wiktionary.org/wiki/dakula; IPA: Pronunciation template dakulà (grave = penultimate stress + final glottal stop)
+    dag: ["titali", "titali"],  // SIL Webonary Dagbani dictionary "'titali pl. 'titaŋa ... adj big, large" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=big; IPA: row orthography rule (letter-for-letter)
+    kbd: ["ин", "jən"],  // Rosetta Project, Kabardian Swadesh List "big: jǝn" https://archive.org/details/rosettaproject_kbd_swadesh-1; IPA: Rosetta phonemic transcription; Cyrillic и = /jə/ word-initially as in row's изы /jəzə
+    guz: ["-nene", "nene"],  // Rosetta Project, Gusii Swadesh List "big: ekenene, enene, omonene" https://archive.org/details/rosettaproject_guz_swadesh-1; IPA: root shared by all class forms; row gives adjective roots with hyphen (-yia 'new')
+    nus: ["diit", "diːt"],  // Rosetta Project, Nuer Swadesh List "big: mɪːdiːtʰ / big: mi diit" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Rosetta transcription; doubled vowel = long as in row (gwaar /ɡwaːr)
+    chf: ["noj", "noh"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "grande adj noj [plural: nuc, t'aba]" https://archive.org/details/chontaltabascodiccionario; IPA: j=/h/; the row already has noj /noh/ for 'right'
+    tar: ["warú", "waɾu"],  // Hilton, Diccionario Tarahumara de Samachique (SIL), p.102 "grande 1. adj huaru (sing.), o'huari (pl.)" https://archive.org/details/tarahumaradiccionario; IPA: Old hu respelled w as in the row (baʼwí /baʔwi/); r=/ɾ/ as in the row. The row's IPA has no stress mark, so the stress the OCR lost does not affect it [verifier: Checked on the page scan (p.102): 'grande 1. adj huarú (sing.)'. The dictionary marks stress, and every surface in the row carries its accent (baʼwí, nahí), so ]
+    huv: ["nadam", "nadam"],  // Stairs & Scharfe de Stairs, Diccionario Huave de San Mateo del Mar (SIL, Vocabularios Indígenas 24, 1981), via archive.org "nadam adj grande, enorme, ancho ... grande adj 1. nadam, xeech" https://archive.org/details/huavesanmateodiccionario; IPA: Transparent spelling, same orthography as the row (yow, biümb)
+    crn: ["beʼé", "beˈʔe"],  // McMahon & Aiton de McMahon, Vocabulario Cora (Vocabularios Indígenas 2, ILV 1959; Mesa del Nayar dialect), via archive.org "grande be'é" https://archive.org/details/coradiccionario; IPA: Same orthography as the row: an accent marks stress and ' = /ʔ/ (muʼú /muˈʔu/)
+    shp: ["ani", "ani"],  // Diccionario Shipibo–Castellano (ILV 1993) "ani adj. anin: grande ... grande adj.: ani; aspa" https://archive.org/details/shipibodiccionario; IPA: Transparent spelling
+    fax: ["grandi", "ˈɡɾandi"],  // Valeš, Diccionariu de A Fala (2022) "grande adj. grandi [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: Regular spelling; penultimate stress
+    yur: ["peleen", "pelin"],  // Yurok Language Project dictionary (UC Berkeley), English search 'big' "peleen big, great, large" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Yurok orthography as the row already uses it (ee→i as in chweenkepekʼ /tʃwinkepekʼ/, ʼne-leen /ʔnelin/)
+    djr: ["yindiʼ", "jindiʔ"],  // Yolŋu Matha Dictionary (CDU), entry ID 8248 (Zorc_1) "yindi' Meaning: big, large ... Other ways of saying, or spelling yindi' are: yindi ... Moiety: Dhuwa ... Part of speech: Adj" https://yolngudictionary.cdu.edu.au/word_details.php?id=8248; IPA: row orthography: y→j, final ʼ→ʔ (ganyuʼ /ɡaɲuʔ/)
+    itz: ["nojoch", "nohotʃ"],  // Living Dictionaries — Itza' "Nojoch [no.'xot͡ʃ] adjective — big / grande" https://livingdictionaries.app/itza/entry/TRdT9dHofFzfZU8l6pPN; IPA: dictionary phonetic transcription; j written h as in row (jaʼ /haʔ/)
+    psem: ["*rabb-", "rabb"],  // StarLing Semitic etymology database (Militarev, semham/semet), no. 3011 "Proto-Semitic: *rabb- Meaning: big. Akkadian: rabû; Ugaritic: rb, rabbu; Phoenician: rb 'big, many'; Hebrew: rab 'many'; Syrian Aramaic: rabb-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fsemham%2fsemet&first=1&text_meaning=big; IPA: Reconstruction notation without asterisk and hyphen, as the row writes *ṭāb- /tˤaːb/ and *ʔakal- /ʔakal/
+    uby: ["bəq̣ʷʼ", "bəqˤʼʷ"],  // en.wiktionary Ubykh быҟ'ә (kaikki extract) "быҟ'ә (bəq̣ʷʼ) adj: big, thick, fat — IPA [bəqˤʼʷ]" https://en.wiktionary.org/wiki/%D0%B1%D1%8B%D2%9F%27%D3%99; IPA: Phonetic transcription printed in the source. Surface in Latin transliteration as the row writes (dźʷa /dʑʷa/)
   }
 };

@@ -857,6 +857,8 @@ WORDS.week = {
     mas: "plain",
     nog: "plain",
     arp: "plain",
+    ar_iq: "seven",
+    crn: "plain",
   },
   family2: {
     ar_lev: "friday",
@@ -1667,5 +1669,7 @@ WORDS.week = {
     mas: ["ewiki", "ewiki"],  // Payne & Ole-Kotikash, Maa (Maasai) Online Dictionary, entry e-wíki "e-wíki Nom sg: e-wíkî. ... n. The seven days Sunday through Saturday; week. Inkóloŋī naápishana oshî nátií ewíki. There are seven days in a week." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Dictionary orthography, tones dropped, prefix joined as in the row's nouns (enkare /eŋkare/)
     nog: ["юма", "juˈma"],  // fr.wiktionary юма (nogaï), also in the fr.wiktionary 'semaine' translations "юма — Semaine. [Catégorie:Calendrier en nogaï]" https://fr.wiktionary.org/wiki/юма; IPA: Regular Nogai Cyrillic (ю=ju), final stress as in the row (ана /aˈna)
     arp: ["hoxóbetíit", "hoxóbetíːt"],  // Arapaho Lexical Dictionary (CU Boulder), English search 'week' "noun hoxobetiit (ni.participle) "rations; Saturday; week" underlying form: hoxóbetíit ... senses: (1) "ration, rations" (2) ... (3) "Saturday" (4) "week, a"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Row style uses underlying accented form; íi = íː
+    ar_iq: ["أسبوع", "ʔusbuːʕ"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, English-Arabic glossary "week ~ usbuu9; 'ba9ad usbuu9, inshaalla — one week, God willing'" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Transliteration usbuu9 (uu = uː, 9 = ʕ), initial glottal stop written as in other Arabic rows
+    crn: ["itɨeri", "itɨeɽi"],  // McMahon & McMahon 1959, Vocabulario cora (SIL), archive.org coradiccionario "itʌeri semana (Spanish side: semana itʌeri)" https://archive.org/details/coradiccionario; IPA: ʌ → ɨ as above. r = ɽ, as in the row (xúureʼe /ˈʃuːɽeʔe/)
   },
 };

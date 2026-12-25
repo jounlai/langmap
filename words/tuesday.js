@@ -769,6 +769,13 @@ WORDS.tuesday = {
     ses: "plain",
     zdj: "plain",
     crk: "count",
+    th_isan: "mars",
+    ar_iq: "count",
+    pmy: "count",
+    fon: "plain",
+    urh: "plain",
+    dtp_kzj: "plain",
+    djr: "god",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1477,5 +1484,12 @@ WORDS.tuesday = {
     ses: ["atalaat", "atalaːt"],  // fr.wiktionary atalaata, Koyraboro Senni section "== ses == '''atalaat''' # Mardi. [Catégorie:Jours de la semaine en songhaï koyraboro senni]"; IPA: row convention double vowel = long (teeku /teːku)
     zdj: ["mfumne", "mfumne"],  // fr.wiktionary mfumne (zdj) "=== nom zdj === '''mfumne''' # Mardi."; IPA: regular orthography, surface=IPA as row (mlima /mlima)
     crk: ["ᓃᓱ ᑮᓯᑳᐤ", "niːso kiːsikaːw"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001; Maskwacîs Dictionary 1998) "nîso-kîsikâw — it is Tuesday [literally: "(it is) the second day"] CW; Tuesday. MD" https://itwewina.altlab.app/search?q=tuesday; IPA: SRO → IPA; the same form and IPA as the row cr tuesday
+    th_isan: ["วันอังคาร", "wan˧˥˨ʔaŋ˨˩kʰaːn˧˥˨"],  // Typhoon Isan phonetic dictionary + the row's own wednesday cell "Typhoon: วัน w a n ˧˥˨; อังคาร ʔ a ŋ ˨˩ . kʰ aː n ˧˥˨" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon IPA. Built like the row's วันพุธ wan˧˥˨pʰut̚˦
+    ar_iq: ["الثلاثاء", "iθθalaːθaː"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Days of the Week "yoom ith-thalaathaa Tuesday" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration ith-thalaathaa; same style as the row's السبت issabit
+    pmy: ["slasa", "ˈslasa"],  // Kluge 2017, A grammar of Papuan Malay, days-of-week table + lexicon "slasa ˈsla.sa n Tuesday" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    fon: ["Talatagbé", "talataɡbé"],  // French Wiktionary (via Kaikki frwiktionary Fon extract), entry Talatagbé "Talatagbé — Nom commun: Mardi. (audio LL-Q33291, Bénin)" https://kaikki.org/frwiktionary/Fon/index.html; IPA: regular Fon orthography, same as the row's Azǎngagbe /azã̌ɡaɡbe/, Siɖigbé /siɖiɡbé/
+    urh: ["ẹdiruorive", "ɛdiɾuoɾive"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo); Ukere ed. Blench 2005 (archive.org urhobodictionaryweb) 'ediruorive n. Tuesday' "ẹdiruorívé 1 n Tuesday" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=ediruorive; IPA: Row rules: ẹ=ɛ, r=ɾ; tone accents dropped
+    dtp_kzj: ["mirod", "mirod"],  // Malay Wiktionary, Bahasa Kadazan entry mirod "mirod (Kata nama) — selasa" https://ms.wiktionary.org/wiki/mirod; IPA: transparent orthography as row
+    djr: ["djotjthi", "ɟoct̪i"],  // Yolŋu Matha Dictionary (CDU), entry ID 3004 (Zorc_1) "djotjthi Meaning: Tuesday ... Part of speech: n, TIME Etymology: Eng Tuesday" https://yolngudictionary.cdu.edu.au/word_details.php?id=3004; IPA: row orthography: dj→ɟ (djandi /ɟandi/), tj→c (butjikit /bucikit/), th→t̪
   },
 };

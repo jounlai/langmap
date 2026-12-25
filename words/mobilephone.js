@@ -535,6 +535,9 @@ WORDS.mobilephone = {
     myv: "other",
     mdf: "other",
     csb: "other",
+    hsn: "hand",
+    cjy: "hand",
+    mnp: "hand",
   },
   family2: {
     de_ch: "other",
@@ -1017,5 +1020,8 @@ WORDS.mobilephone = {
     myv: ["сотовой телефон", "ˈsotovoj tʲelʲeˈfon"],  // GiellaLT dict-myv-eng (src/N_myveng.xml) "<l pos="N">сотовой телефон</l> <t pos="N">mobile phone</t>" https://github.com/giellalt/dict-myv-eng; IPA: regular Cyrillic reading; телефон keeps its Russian stress [verifier: Confirmed: <l>сотовой телефон</l> <t>mobile phone</t>. The draft IPA was inconsistent inside the word: it palatalised л before е but not т. The row marks dental]
     mdf: ["канневи телефон", "ˈkanʲːevʲi tʲelʲeˈfon"],  // GiellaLT dict-mdf-eng (N_mdf2eng.xml) "<l pos="N">канневи телефон</l> <t pos="N">mobile phone</t> (also канневикс, канневи корхтамбяль)" https://github.com/giellalt/dict-mdf-eng; IPA: regular Moksha Cyrillic (consonant before е/и palatal), palatals marked as in the row's ведь /vʲedʲ
     csb: ["mòbilka", "ˈmwɛbilka"],  // pl.wiktionary 'mòbilka' (Kashubian), citing Drzeżdżon & Schramke 2012; 'telefon komórkowy' translations "mòbilka ... rzeczownik, rodzaj żeński : (1.1) telefon komórkowy; synonimy: szôłertelefón" https://pl.wiktionary.org/wiki/mòbilka; IPA: Kashubian ò = /wɛ/ and initial stress, as in the row's wòda /ˈwɛda
+    hsn: ["手机", "ʂəu˦˩ tɕi˧˧"],  // MCPDict 長沙 機 + the row's own 手 cell "機 tɕi1; row hand: 手 ʂəu˦˩" https://github.com/osfans/MCPDict; IPA: 手 copied from the row's 手 cell; 機 from MCPDict Changsha, tone 1=˧˧. 手机 is the Mainland word (the dial-syn 手機 entry for Changsha is marked '手機?')
+    cjy: ["手机", "səu˥˧ tɕi˩"],  // MCPDict 太原 + the row's own 手 cell "機 tɕi1; row hand: 手 səu˥˧" https://github.com/osfans/MCPDict; IPA: Row tone 1=˩; 手 copied from the row's cell. 手机 is the Mainland word
+    mnp: ["手机", "siu˨˩ ki˥˦"],  // MCPDict 建甌 "手 siu3; 機 ki1" https://github.com/osfans/MCPDict; IPA: MCPDict Jian'ou; row tone 3=˨˩, 1=˥˦; 手 matches the row's 手 siu˨˩
   },
 };

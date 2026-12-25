@@ -1053,6 +1053,15 @@ WORDS.twenty = {
     glk: "fused",
     haz: "fused",
     anp: "fused",
+    ar_iq: "plural",
+    ar_gulf: "plural",
+    afb: "plural",
+    tji: "plain",
+    toj: "plain",
+    itz: "plain",
+    pkar: "base",
+    p_sit: "plain",
+    pmh: "fused",
   },
   family2: {
     ho: "fused",
@@ -2048,5 +2057,14 @@ WORDS.twenty = {
     glk: ["بیس / بیست", "bis / bist"],  // Eugene Chan, Numeral Systems of the World's Languages, Gilaki page (two datasets: Dr. Anoushe Sheybanifard; Prof. Abolghasem Esmailpour) "20. bis ... 20. bist" https://lingweb.eva.mpg.de/channumerals/Gilaki.htm; IPA: source transcription
     haz: ["بیست", "bist"],  // Eugene Chan, Numeral Systems of the World's Languages, Hazaragi page, data by Roman Gehring (SIL) "20. bist" https://lingweb.eva.mpg.de/channumerals/Hazaragi.htm; IPA: source transcription
     anp: ["बीस", "biːs"],  // Eugene Chan, Numeral Systems of the World's Languages, Angika page, data by Dr. Ritesh Singh (BHU) "20. bīs [bis]" https://lingweb.eva.mpg.de/channumerals/Angika.htm; IPA: source romanization bīs; ī written iː as in row's पानी /paːniː
+    ar_iq: ["عشرين", "ʕiʃɾiːn"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown), Cardinal Numerals "The Cardinal Numerals 11-20 da9ash—9ishriin … 21 waahid - wa - 9ishriin" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration 9ishriin (9 = ʕ). The row writes r as ɾ (jiʃɾab)
+    ar_gulf: ["عشرين", "ʕiʃriːn"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (Dunwoody 2008), cardinal numbers "ʕišriin twenty, ðalaaðiin thirty, ʔarbaʕiin forty, xamsiin fifty" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration (OCR 'gifriin' = ʕišriin)
+    afb: ["عشرين", "ʕiʃriːn"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE, and Oman (2008), cardinal numbers "ʕišriin twenty, ðalaaðiin thirty" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration; the book covers Qatar
+    tji: ["niehi", "ȵie˥˥xɯ˥˥"],  // STEDT: Brassett 2004/2006 (Northern Tujia) nie¹hi¹; Huang & Dai 1992 / Sun 1991 ȵie⁵⁵xɯ⁵⁵ "nie¹hi¹ | twenty | Tujia (Northern) | Brassett 06; ȵie⁵⁵xɯ⁵⁵ | twenty | Tujia | Sun H 91 ZMYY" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=twenty&lg=Tujia; IPA: IPA from Huang&Dai/Sun; Brassett spelling for surface
+    toj: ["jun tajbʼe", "hun tahɓe"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "veinte, jun tajb'e. - Cada veinte, jujun tajb'e." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Row rules: j = h, bʼ = ɓ
+    itz: ["junkʼäl", "hunkʼɨl"],  // Living Dictionaries — Itza' (Firestore entry 7AhE5BwqeLbO436CAdx5) "Junk'äl [xun.'k'ɨl.] — twenty / veinte (numeral)" https://livingdictionaries.app/itza/entry/7AhE5BwqeLbO436CAdx5; IPA: dictionary phonetic transcription; ä=ɨ as in row (käy /kɨj/), j=h
+    pkar: ["*oć-", "ots"],  // Starostin, Tower of Babel, Kartvelian database (kartet); ЭСКЯ 151, EWK 271 "Proto-Kartvelian: *oć- ; English meaning: twenty ; Georgian: oc- ; Megrel: eč- ; Laz: eč-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=twenty; IPA: reconstruction; ć → ts as in the row (burn *ć̣w- → tsʼw)
+    p_sit: ["*m-kul", "m-kul"],  // Wiktionary Reconstruction:Proto-Sino-Tibetan/m-kul, citing Matisoff STEDT, Mortensen 2012, Benedict 1972 "Proto-Tibeto-Burman: *m-kul (Matisoff, STEDT; Mortensen, 2012) ... Numeral: twenty" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/m-kul; IPA: STEDT notation like the row (*g-nis → ɡ-nis); note the source labels it PTB with the PST form marked '?'
+    pmh: ["वीस", "ʋiːsa"],  // Wiktionary/Kaikki Prakrit 𑀯𑀻𑀲 (vīsa) "𑀯𑀻𑀲 (vīsa, वीस) num: twenty" https://en.wiktionary.org/wiki/𑀯𑀻𑀲; IPA: transliteration; v → ʋ as in the row (वाय ʋaːja)
   },
 };

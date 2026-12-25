@@ -829,6 +829,20 @@ WORDS.meat = {
     p_dra: "plain",
     p_viet: "sit",
     xqa: "at",
+    acw: "lahm",
+    doi: "mems",
+    acf: "vivenda",
+    niu: "plain",
+    cak: "plain",
+    ame: "plain",
+    win: "plain",
+    pqm: "plain",
+    mic: "plain",
+    dlg: "at",
+    ude: "plain",
+    mjg: "mikan",
+    ybe: "at",
+    pmh: "mems",
   },
   family2: {
     tl: "caro",
@@ -1638,5 +1652,19 @@ WORDS.meat = {
     p_dra: ["*ū-", "uː"],  // StarLing Dravidian etymology database (dravet; G. Starostin) "Proto-Dravidian : *ū- Meaning : flesh, meat Proto-South Dravidian: *ū- Proto-Gondi-Kui : *ū-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=meat&method_meaning=substring; IPA: ū = uː as the row's *tōk- /toːk; hyphen dropped
     p_viet: ["*-siːt", "-siːt"],  // English Wiktionary (via kaikki.org), Vietnamese thịt etymology "thịt: From Proto-Vietic *-siːt. Cognate with Muong thit and Chut [Rục] sit⁸. — human or animal flesh, especially meat" https://kaikki.org/dictionary/All%20languages%20combined/meaning/t/th/thịt.html; IPA: Row copies Proto-Vietic notation incl. leading hyphen (*-laːs, *-ciːm)
     xqa: ["et", "et"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Turkic etymology database (turcet) "Proto-Turkic: *et Meaning: meat Russian meaning: мясо Old Turkic: et (OUygh.) Karakhanid: et (MK) Turkish: et" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=meat&method_meaning=substring; IPA: Row's uniform transliteration read as IPA (it /it, ot /ot)
+    acw: ["لحم", "laħam"],  // FSI, Saudi Arabic Urban Hijazi Dialect: Basic Course "meat laHam; 'laHam bagar — beef (cow meat)'" https://archive.org/details/micro_IA41153006_0711; IPA: FSI transliteration laHam (H = ħ)
+    doi: ["मास", "maːs"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "मांस--पु० मास। गोश्त। ; मांस-पिंड--पु० ... 2, मासै दा लोथड़ा।" https://archive.org/details/dli.language.2363; IPA: Regular Devanagari spelling, as in the row: आ=aː, स=s.
+    acf: ["vyann", "vjãn"],  // Kwéyòl Dictionary (Frank ed., Saint Lucia Ministry of Education 2001) "vyann N meat. Konmen pou vyann-an? How much for the meat? (see also: lachè) [< Fr. viande] / English index: meat N salézon, vyann." https://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Kwéyòl orthography: y = /j/; 'ann' = /ãn/ (row manman /mãmã/).
+    niu: ["kakano", "kakano"],  // POLLEX-Online, Niuean reflex of PN *ka-kano.1 "Niue | PN.KA-KANO.1 | Kakano | Flesh (living flesh or lean meat); kernel; meaning, essence" https://pollex.org.nz/search/?query=meat&field=entry; IPA: transparent Niuean orthography, row style
+    cak: ["tiʼij", "tiˈʔix"],  // Living Dictionaries — Kaqchikel "Ti'ij [ti.'ʔiχ] inal.n — carne / meat" https://livingdictionaries.app/kaqchikel/entry/iqG9ndR0AlHNVMGDx7OS; IPA: dictionary phonetic transcription; χ→x per row style
+    ame: ["chetsots", "tʃetsots"],  // Living Dictionaries — Yanesha', entry v909g84FyF3KwBIacQvG (https://livingdictionaries.app/yanesha/entry/v909g84FyF3KwBIacQvG) "chetsots — meat / carne" https://livingdictionaries.app/yanesha; IPA: regular Yanesha' orthography as the row uses it (ch=tʃ, ts=ts; cf. tsach /tsatʃ/, oñets /oɲets/) [verifier: The word is right, but the draft cited only the dictionary's home page. The entry page itself confirms 'chetsots means meat', English meat / Spanish carne. The ]
+    win: ["wanį́", "waˈnĩ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "wanį́ n. meat. physical food Waanį tawusra s'ii hokipįšne. 'Dried meat lasts a long time.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: į = ĩ; accent as ˈ
+    pqm: ["wiyuhs", "wijuhs"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "wiyuhs — noun inanimate — Definition meat ... Keqsi-wiyuhs yut? What kind of meat is this?" https://pmportal.org/dictionary/w/wiyuhs; IPA: Row orthography; y = j (mokoseweyu /mokoseweju/)
+    mic: ["wius", "wius"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "wius — Translation: Meat; noun inanimate; Meanings: meat; Wigapu'g na wius gisoqsmn. 'That meat you cooked tastes good.' Pronunciation Guide: wi·us" https://mikmaqonline.org/entries/w/wius/wius.html; IPA: Dictionary pronunciation guide wi·us
+    dlg: ["эт", "et"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dolgan "Dolgan | meat (n.) | et" https://github.com/lexibank/robbeetstriangulation; IPA: Regular Dolgan Cyrillic э = e, as in the row's иньэ /inʲe/
+    ude: ["улэ", "ulə"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Udihe "Udihe | meat (n.) | ulə" https://github.com/lexibank/robbeetstriangulation; IPA: Source phonemic form; э = ə as in the row
+    mjg: ["maha", "maxa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | meat (n.) | maxa (Minhe: mugha)" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets x = /x/, which the row's orthography writes h (Robbeets xara → row hara /xara/)
+    ybe: ["jet", "jet"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "WestYugur | meat (n.) | yet" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets y written j in the row
+    pmh: ["मंस", "maŋsa"],  // English Wiktionary, Prakrit entry 𑀫𑀁𑀲 maṃsa, Devanagari मंस (kaikki.org Prakrit dump; Maharastri declension table) "𑀫𑀁𑀲 (maṃsa) noun: flesh, meat" https://en.wiktionary.org/wiki/𑀫𑀁𑀲; IPA: Romanization maṃsa from the source. Anusvara before a sibilant is shown as a nasal vowel. Devanagari transliteration is regular. [verifier: The word is confirmed: noun 'flesh, meat', Devanagari form मंस. The IPA is wrong for this row. The row writes anusvara before a sibilant as a velar nasal, as in]
   }
 };

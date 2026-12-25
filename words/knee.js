@@ -716,6 +716,30 @@ WORDS.knee = {
     p_sit: "plain",
     akk: "plain",
     pmng: "plain",
+    arq: "birk",
+    mag: "plain",
+    es_cr: "rotella",
+    es_hn: "rotella",
+    es_ni: "rotella",
+    es_sv: "rotella",
+    es_bo: "rotella",
+    es_py: "rotella",
+    fr_sn: "genu",
+    nl_be: "knewa",
+    pt_mz: "genu",
+    doi: "plain",
+    quc: "plain",
+    gsw_als: "knewa",
+    hif: "ghuta",
+    ibg: "plain",
+    kjg: "plain",
+    tly: "plain",
+    sgs: "plain",
+    sce: "ebudug",
+    gay: "plain",
+    toj: "plain",
+    p_hmx: "plain",
+    yug: "plain",
   },
   family2: {
     zh_db: "plain",
@@ -1400,5 +1424,29 @@ WORDS.knee = {
     p_sit: ["*put-s", "put-s"],  // STEDT (Matisoff), etymon #436 "[436,108,"Knee",...,"put-s ⪤ pit-s","KNEE",2,"PTB",...,"KEEP"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=knee; IPA: STEDT protoform as written; the row uses STEDT notation and keeps hyphens (*r-məwk-s → r-məwk-s). First alternant of 'put-s ⪤ pit-s'.
     akk: ["𒄭", "birku"],  // Wiktionary Akkadian entries 𒄭 and birkum (via kaikki.org Akkadian dump; birkum follows CDA) "𒄭 character | Sumerogram of birkum ("knee, lap") | (ḪI); birkum noun | knee ; lap"; IPA: Row writes a Sumerogram plus its Akkadian reading without mimation (𒀀 /muː, 𒌉 /sˤeχru)
     pmng: ["*tojig", "tojiɡ"],  // StarLing / EDAL Mongolic etymology database (monget), citing KW 408, MGCD 639 "Proto-Mongolian: *tojig, *tuwkai Meaning: 1 knee 2 huckle-bone (of animals) Written Mongolian: tojiɣ 1 (L 819) ... Khalkha: tojg 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=knee&method_meaning=substring; IPA: Reconstruction notation, g = ɡ as in the row (*gal / ɡal) [verifier: Form and meaning confirmed: *tojig, *tuwkai '1 knee', WMong tojiɣ 1 (L 819). But the entry cites KW 408 and MGCD 639. KW 375 belongs to the separate *takim 'kne]
+    arq: ["ركبة", "rukba"],  // Rosetta Project, Algerian Spoken Arabic Swadesh list; Ben Sedira 1910 "knee: rˁʊkba (Rosetta); Genou, rokba, pl. rekaib (Ben Sedira)" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription rʊkba
+    mag: ["ठेहुना", "ʈʰeːɦunaː"],  // IE-CoR (lexibank/iecor CLDF), Magahi "Magahi | knee | thehunā | ठेहुना" https://iecor.clld.org/; IPA: regular Devanagari reading as the row (पीना piːnaː, धोना dʱoːnaː)
+    es_cr: ["rodilla", "roˈðiʝa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʝa/ [roˈð̞i.ʝa], /roˈdiʎa/, /roˈdiʃa/ — knee (joint or region of the joint in the middle part of the leg between the thigh and the shank)" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary yeísta realisation [roˈð̞i.ʝa]. The row writes ll as ʝ (es_cr camello kaˈmeʝo).
+    es_hn: ["rodilla", "roˈðiʝa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʝa/ [roˈð̞i.ʝa] — knee" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary yeísta realisation. Row ll = ʝ (es_hn camello kaˈmeʝo).
+    es_ni: ["rodilla", "roˈðiʝa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʝa/ [roˈð̞i.ʝa] — knee" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary yeísta realisation. Row ll = ʝ (es_ni camello kaˈmeʝo).
+    es_sv: ["rodilla", "roˈðiʝa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʝa/ [roˈð̞i.ʝa] — knee" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary yeísta realisation. Row ll = ʝ (es_sv camello kaˈmeʝo).
+    es_bo: ["rodilla", "roˈðiʎa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʝa/ ... /roˈdiʎa/ [roˈð̞i.ʎa] — knee" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary's non-yeísta variant [roˈð̞i.ʎa]. The row is lleísta (es_bo camello kaˈmeʎo, lleno ˈʎeno).
+    es_py: ["rodilla", "roˈðiʎa"],  // en.Wiktionary rodilla (Spanish), via kaikki.org "rodilla noun — /roˈdiʎa/ [roˈð̞i.ʎa] — knee" https://kaikki.org/dictionary/Spanish/meaning/r/ro/rodilla.jsonl; IPA: Wiktionary's non-yeísta variant. The row is lleísta (es_py caballo kaˈβaʎo, lleno ˈʎeno).
+    fr_sn: ["genou", "ʒənu"],  // en.Wiktionary genou (French), via kaikki.org "genou noun — /ʒə.nu/ — knee; lap" https://kaikki.org/dictionary/French/meaning/g/ge/genou.jsonl; IPA: Wiktionary IPA. Same form as fr_ci / fr_cm genou ʒənu.
+    nl_be: ["knie", "kni"],  // en.Wiktionary knie (Dutch), via kaikki.org "knie noun — /kni/ — a knee; a kneeing" https://kaikki.org/dictionary/Dutch/meaning/k/kn/knie.jsonl; IPA: Wiktionary IPA, as in the nl row's knie kni.
+    pt_mz: ["joelho", "ʒuˈɐʎu"],  // en.Wiktionary joelho (Portuguese) "joelho m (plural joelhos) — (anatomy) knee; (Portugal) IPA /ˈʒwɐ(j).ʎu/" https://en.wiktionary.org/wiki/joelho; IPA: Wiktionary Portugal IPA, in the syllabic spelling the pt and pt_ao rows use (joelho ʒuˈɐʎu).
+    doi: ["गोड्डा", "ɡoːɖːaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "घुटना--पु० गोड्डा।" https://archive.org/details/dli.language.2363; IPA: Row conventions: ओ=oː (कोयल /koːjəl/), geminate written Cː (हड्डी /həɖːiː/). Matches Punjabi ਗੋਡਾ /ɡoːɖaː/.
+    quc: ["chʼek", "tʃʼek"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "ch’ek (n) knee; shin; calf; joint; articulation ; -jolom -ch’ek (n) knee cap" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular K'iche' orthography: ch=tʃ, apostrophe = ejective, written ʼ as in the row (qʼaqʼ /qʼaqʼ/).
+    gsw_als: ["Knih", "kniː"],  // Wiktionary Appendix:Alsatian Swadesh list "82 knee: Knih" https://en.wiktionary.org/wiki/Appendix:Alsatian_Swadesh_list; IPA: h after a vowel marks length (Orthal)
+    hif: ["ghutna", "ɡʱutnaː"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "82 knee: ghutna" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: gh = ɡʱ; final a = aː (row rule)
+    ibg: ["atuk", "ʔatuk"],  // Wiktionary Appendix:Malayo-Polynesian Swadesh lists (Ibanag column) "82 knee ... Ibanag: atuk" https://en.wiktionary.org/wiki/Appendix:Malayo-Polynesian_Swadesh_lists; IPA: Initial glottal stop written in IPA as in the row's afi /ʔafi
+    kjg: ["knuːn", "knuːn"],  // Wiktionary Appendix:Austroasiatic Swadesh lists (Khmu column) "87 knee ... Khmu: knuːn" https://en.wiktionary.org/wiki/Appendix:Austroasiatic_Swadesh_lists; IPA: Phonemic transcription in the source
+    tly: ["zıno", "zɨno"],  // Wiktionary Appendix:Talysh Swadesh list "82 knee: zıno" https://en.wiktionary.org/wiki/Appendix:Talysh_Swadesh_list; IPA: Talysh Latin ı = ɨ
+    sgs: ["kelė", "kɛleː"],  // Wiktionary Appendix:Samogitian Swadesh list "82 knee: kelė" https://en.wiktionary.org/wiki/Appendix:Samogitian_Swadesh_list; IPA: Row rule: ė = eː (ognės /ɔɡneːs), e = ɛ
+    sce: ["odou", "oˈtəw"],  // English Wiktionary, entry 'odou' (Dongxiang) "odou — noun — knee (from Proto-Mongolic *ebüdüg; compare Mongolian өвдөг)" https://en.wiktionary.org/wiki/odou; IPA: The row's rules: d→t (dun /tun/, ada /ɑˈtɑ/); ou→əw (gouxin /kəwˈɕin/, putoujiu pʰutʰəw); final stress
+    gay: ["ukul", "ukul"],  // Kamus Bahasa Indonesia–Bahasa Gayo (Depdikbud 1996), Wikimedia Commons scan, entry lutut "lu.tut n kiding i tuyuhni awan i atan tis: ukul" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: regular Gayo spelling as the row uses it (kulit /kulit/)
+    toj: ["xijkʼan", "ʃihkʼan"],  // Lenkersdorf, Diccionario español–tojolabal (3rd ed. 2010) "rodilla. xijk'an." https://www.rebelion.org/docs/123767.pdf; IPA: row orthography: x=/ʃ/ (ixaw /iʃaw/), j=/h/, kʼ ejective as in kʼakʼ
+    p_hmx: ["*ɟu̯əiᴴ", "ɟu̯əi"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), ch. 2 §4.3, PHM *ɟ- correspondence set no. 2 "4.3 *ɟ- PHM *ɟ- ... 2. knee *ɟu̯əiH ʨu6 ʨɔ6 cau6 ʨo6 ʑuC - ʨi6 ʨwai6 - ȶwai6 -" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Ratliff's tone H is written as a superscript ᴴ in the surface and dropped from the IPA, as the row does (*ɟi̯aŋᴴ /ɟi̯aŋ). The set is at the PHM level, with reflexes in both branches.
+    yug: ["батпыл", "batpɨl"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *baʔt- "Proto-Yenisseian: *baʔt- Meaning: knee Ket: batpuĺ 5 (Imb.), pl. batpuĺǝŋ 5,6; baʔt (Werner 1, 108) 'joint, knee' ... Yug: batpɨl 5, pl. batpɨlɨŋ 6; baʔt (Werner 1, 108) 'joint, knee'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=knee&method_meaning=substring; IPA: IPA from the database transcription with the tone digit dropped, as the row does (xɔf-at 5 → хофат). Cyrillic by the row's rule ɨ → ы (дыл /dɨl/).
   }
 };

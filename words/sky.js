@@ -792,6 +792,11 @@ WORDS.sky = {
     p_sit: "plain",
     p_jpn: "plain",
     pmay: "plain",
+    dag: "plain",
+    shu: "samay",
+    nus: "plain",
+    nxq: "plain",
+    ett: "plain",
   },
   family2: {
     rw: "plain",
@@ -1560,5 +1565,10 @@ WORDS.sky = {
     p_sit: ["*r-məw", "r-məw"],  // STEDT (Matisoff), etymon #2473, PTB; also ABVD Proto-Tibeto-Burman 'sky' *r-məw "2473 | 833 records | r-məw | SKY / HEAVENS / CLOUDS / RAIN | PTB | KEEP" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/etymon/2473; IPA: Reconstruction notation read as IPA, as in the row (*s-nəw / s-nəw)
     p_jpn: ["*sora", "sora"],  // English Wiktionary Reconstruction:Proto-Japonic/sora (via kaikki.org Proto-Japonic dump) "Proto-Japonic Noun *sora 1. heaven, sky 2. tip, top. Descendants: Old Japanese 空 (so1ra), Japanese 空 (sora)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/sora; IPA: Reconstruction letters as IPA, as the row (*kumo /kumo)
     pmay: ["*kaʔnh", "kaʔŋ"],  // Kaufman (with Justeson), A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 486 SKY "SKY pM *ka7nh YUK ka7n cielo // sky, heaven; LAK ka7n cielo // sky, heaven; ITZ ka7an cielo; pCh *chan // sky [K&N 77]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: K&J 7 = ʔ, nh = ŋ as the row's *huʔnh → huʔŋ
+    dag: ["zuɣusaa", "zuɣusaː"],  // SIL Webonary Dagbani dictionary "zuɣusaa/2 :: sky, heavens | atmosphere | the top of sth." https://cloud-api.webonary.org/v1/search/entry/dagbani?text=sky; IPA: row orthography rule: doubled vowel = long (cf. ʒee /ʒeː)
+    shu: ["سماء", "sama"],  // SIL Chadian Arabic–English Lexicon (2016) "sama nm. sky; pl: samaawaat" https://archive.org/details/20241206_20241206_1441; IPA: lexicon transcription; Arabic spelled in its standard form
+    nus: ["nhial", "n̪ial"],  // Rosetta Project, Nuer Swadesh List "sky: nhial" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: row orthography rule: nh = dental /n̪/ (nhim /n̪im)
+    nxq: ["mee", "mɯ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "mee 1 mɯ³³ COM 名 n 1 天，天空 sky 2 天堂 heaven 3 老天爷 God or Heaven" https://cloud-api.webonary.org/v1/search/entry/naxi?text=sky; IPA: Dictionary IPA, 33→˧
+    ett: ["faladum", "ˈfaladum"],  // Wiktionary Etruscan 𐌚𐌀𐌋𐌀𐌃𐌖𐌌 faladum, citing Festus, De verborum significatione 78.23 "faladum /fa.la.dum/ — sky. '...a fala(n)do, quod apud Etruscos caelum significat' (Festus)"; IPA: Entry IPA /fa.la.dum/; the row writes Etruscan in Latin transliteration with initial stress (neri ˈneri)
   }
 };

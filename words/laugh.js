@@ -743,6 +743,26 @@ WORDS.laugh = {
     p_kor: "plain",
     p_dra: "plain",
     xct: "plain",
+    ar_iq: "dhk",
+    hil: "plain",
+    pmy: "cawa",
+    tsg: "cawa",
+    acf: "plain",
+    lzz: "plain",
+    dtp_kzj: "plain",
+    lld: "ridere",
+    aae: "plain",
+    cho: "plain",
+    tar: "plain",
+    win: "plain",
+    pqm: "plain",
+    cjs: "plain",
+    ude: "hinixe",
+    mjg: "hinixe",
+    ybe: "kul",
+    ko_jeju: "plain",
+    xto: "plain",
+    pmh: "hasati",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1449,5 +1469,25 @@ WORDS.laugh = {
     p_kor: ["*uń-", "uɲ"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *ūń- Meaning: to laugh Middle Korean: ūs-, ùń- (ùńɨ-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=laugh&method_meaning=substring; IPA: Length dropped as in the row (*ār- → ar); ń = palatal nasal ɲ; verb-stem hyphen dropped in IPA as *mek- /mek
     p_dra: ["*nag-", "naɡ"],  // StarLing Dravidian etymology database (dravet; G. Starostin, based on DEDR) "Proto-Dravidian : *nag- Meaning : to laugh Proto-South Dravidian: *nak- Proto-Telugu : *nag- Proto-Kolami-Gadba : *Nag-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=laugh&method_meaning=substring; IPA: Reconstruction letters as IPA (g → ɡ), verb-stem hyphen dropped in IPA as the row's *mal- /mal
     xct: ["དགོད", "dɡod"],  // Jäschke, A Tibetan-English Dictionary (1881), archive.org tibetanenglishdi00jsuoft "dgod-pa 1. to laugh ... to set up a loud laugh, to burst out into laughter; English-Tibetan vocabulary: "Laugh vb. n. dgod-pa, rgod-pa, bzad-pa."" https://archive.org/details/tibetanenglishdi00jsuoft; IPA: Row writes verb stems as transliteration read as IPA (བཟའ /bza, རྐོ /rko); g → ɡ
+    ar_iq: ["يضحك", "jiðˤħak"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, English-Arabic glossary + alphabet table "laugh, to — dihak, yidhak (RV); alphabet: daad 'this sound is not produced in Iraqi Arabic; the sound ẓ is used instead'" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Imperfect yiḍḥak from glossary; source's own rule that ض is pronounced ẓ (ðˤ) in Iraqi; h = ħ in this verb
+    hil: ["kadlaw", "ˈkadlaw"],  // Kaufmann, Visayan-English Dictionary (Hiligaynon), 1934; en.Wiktionary hil-verb kádlaw "kádlaw, Laughter, giggle, titter, snigger, chuckle; to laugh. Indi ka magkádlaw. Don't laugh." https://archive.org/details/20241001_20241001_1848; IPA: Stress accent kádlaw shown in both sources
+    pmy: ["ketawa / tertawa", "kɛˈtawa / tɛrˈtawa"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "ketawa kɛ.ˈta.wa v.bi laugh; tertawa tɛ̞r.ˈta.wa v.bi laugh" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA (lowering diacritic dropped)
+    tsg: ["magkatawa", "maɡkatawa"],  // English Wiktionary, Tausug entry katawa (Kaikki Tausug extract) "katawa — verb, used in the form magkatawa: to laugh" https://en.wiktionary.org/wiki/katawa; IPA: regular Tausug orthography; mag- form matches the row's maglanguy /maɡlaŋuj/, magdungug /maɡduŋuɡ/
+    acf: ["wi", "wi"],  // Kwéyòl Dictionary (Frank ed., Ministry of Education, Saint Lucia, 2001) "wi2 V 1) to laugh. I wi tèlman zyé'y jik pléwé. He laughed so much he even cried. 2) to laugh at." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf "wi (adv) yes; (v) to laugh / laugh (v) wi" https://archive.org/details/kweyol-anngle; IPA: Kwéyòl phonemic orthography. Note: Dominica Kwéyòl source (ISO acf) [verifier: The word is confirmed. I replaced the Dominica source with the Saint Lucian Frank dictionary: 'wi2 V 1) to laugh. I wi tèlman zyé'y jik pléwé. He laughed so muc]
+    lzz: ["ოძიცუ", "odzitsu"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015); Turkish Wiktionary Lazca ożiʒu "gülmek ozitsu, oditsu. — Zitsams. Tanura hep gülüyor / tr.wikt: ożiʒu — gülmek" https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin→Georgian (ż/ʒ=ძ, ts=ც); en.wikt იძიცაფს 'to laugh' confirms ძ-ც; masdar form as row eat
+    dtp_kzj: ["mongiak", "moŋiak"],  // Malay Wiktionary, Bahasa Kadazan entry mongiak "mongiak — tawa, ketawa (also iak 'ketawa', nokoiak 'tertawa')" https://ms.wiktionary.org/wiki/mongiak; IPA: orthography (ng=ŋ); m-ong- verb form like row monginum, mangakan
+    lld: ["rì", "ri"],  // IE-CoR (lexibank iecor), Ladin, meaning LAUGH "Ladin laugh: rì — ˈri" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic. No stress mark on a monosyllable, as in the row (dé /de/)
+    aae: ["qesh", "cɛʃ"],  // IE-CoR (lexibank iecor), Albanian: Arbëresh (Caraffa di Catanzaro), meaning LAUGH "Arbëresh laugh: qesh — phonemic ˈceʃː" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic, written in the row's style (stressed e = ɛ as in djeg /djɛɡ/, no stress mark on monosyllables)
+    cho: ["yoppa", "joppa"],  // English Wiktionary (kaikki Choctaw dump), yoppa "yoppa: (verb) to laugh; also 'happy'. From earlier yokpa" https://en.wiktionary.org/wiki/yoppa; IPA: Read from the row's Choctaw spelling (y = j). The word has no u, so the row's u→o reading does not arise
+    tar: ["achí", "atʃi"],  // SIL Diccionario tarahumara, archive.org tarahumaradiccionario "achí vt reír, sonreír (Spanish side: reír vr achí (sing.), cachí (pl.))" https://archive.org/details/tarahumaradiccionario; IPA: Row orthography: ch = tʃ (chókami /tʃokami/), no stress mark in the IPA
+    win: ["hikšá", "hikˈʃa"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "hikšá v.act. (1) (yaakšá, hirakšá) smile, laugh. / laugh v.intr. hikšá. Why did you laugh? 'Jaagú'ų hirakša?'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: š = ʃ; final accent as ˈ (hoxeré /hoxeˈɾe/)
+    pqm: ["tolelomu", "tolelomu"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "tolelomu — verb ai 1 — s/he is laughing, is smiling ... Ntotolelom. I am laughing." https://pmportal.org/dictionary/t/tolelomu; IPA: Row orthography = IPA; VAI 3sg like the row's mitsu
+    cjs: ["қатқыр", "qatqɯr"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Shor "Shor | laugh (v.) | ḳatḳïr" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets ḳ = қ = q (row қуш /quʃ/), ï = ы = ɯ; verb stem
+    ude: ["инэ", "inə"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Udihe "Udihe | laugh (v.) | inə-" https://github.com/lexibank/robbeetstriangulation; IPA: Source phonemic form; э = ə as in the row
+    mjg: ["xinee", "ɕineː"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | laugh (v.) | ɕinee (Minhe: shini)" https://github.com/lexibank/robbeetstriangulation; IPA: Row orthography x = ɕ (xuu /ɕuː/), double vowel = long
+    ybe: ["kül", "kyl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "WestYugur | laugh (v.) | kül, kul, kul'" https://github.com/lexibank/robbeetstriangulation; IPA: Row rule ü = y (küy /kyj/)
+    ko_jeju: ["웃다", "ut̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Jeju doculect "Jeju | laugh (v.) | wus-" https://github.com/lexibank/robbeetstriangulation; IPA: Yale wus- = 웃-; dictionary -다 form, IPA style as the row's 먹다 /mʌk̚t͈a/
+    xto: ["𑀓𑀭𑀬𑁆", "karaj"],  // Wiktionary Tocharian A karay- (kaikki.org Tocharian A dump) "karay- verb — to laugh. Compare Tocharian B kery-"; IPA: Regular transliteration of the root karay-; verbs cited as bare roots like the row's kum 𑀓𑀼𑀫𑁆 and lək 𑀮𑀓𑁆
+    pmh: ["हस", "hasa"],  // Wiktionary Prakrit 𑀳𑀲𑀇 hasaï (kaikki.org Prakrit dump) "𑀳𑀲𑀇 (hasaï, हसइ; Shauraseni 𑀳𑀲𑀤𑀺) — to laugh. Inherited from Sanskrit हसति"; IPA: Maharastri -aï 3sg form (as distinct from Shauraseni -di); stem cited the way the row cites verbs (खा kʰaː, पिब piba); regular Devanagari reading
   }
 };

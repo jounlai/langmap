@@ -1075,6 +1075,7 @@ WORDS.yesterday = {
     vi_nom: "distinct",
     urh: "unknown",
     p_kor: "distinct",
+    tar: "distinct",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2095,5 +2096,6 @@ WORDS.yesterday = {
     vi_nom: ["歆戈", "hom˧ kwaː˧"],  // hvdic.thivien.net Nôm lookup: 歆 hôm (Từ điển Trần Văn Kiệm usage list; Tự điển chữ Nôm dẫn giải) and 戈 qua (Tự điển chữ Nôm dẫn giải) "歆 hôm — usages: chiều hôm, đầu hôm, hôm qua, sớm hôm; 2. Thời gian một ngày. 戈 qua — 1. Chuyển dời theo thời gian hoặc không gian. ◇ 鳩渚戈工迈倘 Cưu chửa qua trong mười tháng" https://hvdic.thivien.net/nom/hôm; IPA: IPA as the vi row's hôm qua /hom˧ kwaː˧/. Compound spelled from the two dictionary characters; no single quotation of 歆戈 found
     urh: ["odẹrọwarena", "odɛɾɔwaɾena"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005), page image p.26 "oderowarena adv. yesterday (oderokporina)" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography; r = /ɾ/. Next to it: ode 2 adv. tomorrow [verifier: The page image shows 'ódẹrọ́warena (ódẹrókporina) adv. yesterday' with under-dotted ẹ and ọ. The OCR text had dropped them. Tones are dropped as in the row, and]
     p_kor: ["*əčəi", "ətʃəi"],  // StarLing Korean etymology database (EDAL, citing Nam 365, KED 1135) "Proto-Korean: *ǝ̀čǝ́i Meaning: yesterday Russian meaning: вчера Modern Korean: ǝǯe Middle Korean: ǝ̀čǝ́i" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=yesterday&method_meaning=substring; IPA: Tones dropped as in the row; ǝ = ə, č = tʃ
+    tar: ["rapako", "ɾapako"],  // Brambila/SIL Diccionario tarahumara (Samachique), archive.org tarahumaradiccionario "rapaco adv ayer (Spanish side: ayer adv rapaco)" https://archive.org/details/tarahumaradiccionario; IPA: Respelled c→k to match the row, which already does this (nacarópari → nakarópari). IPA has no stress mark, as in the row (rité /ɾite/). Headword read from the page image
   },
 };

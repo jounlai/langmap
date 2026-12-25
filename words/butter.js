@@ -692,6 +692,12 @@ WORDS.butter = {
     kjh: "plain",
     cay: "plain",
     xqa: "fat",
+    aa: "plain",
+    nxq: "plain",
+    enq: "butyrum",
+    gwc: "plain",
+    dtp_kzj: "manteca",
+    arc: "himat",
   },
   family2: {
     sr: "smear",
@@ -1328,5 +1334,11 @@ WORDS.butter = {
     kjh: ["хайах", "xaˈjax"],  // fr.wiktionary 'хайах' (Khakas); fr.wiktionary beurre translations "== {{langue|kjh}} == '''хайах''' # Beurre." https://fr.wiktionary.org/wiki/хайах; IPA: regular Khakas Cyrillic (х=x, й=j) with final stress, as in the row (чирге /tʃirˈɡe)
     cay: ["owidrá:htaʼ", "owidráːhtaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, §dialects (citing Mithun 1989: 255) "(6) ‘butter’ a. drá:htaˀ (Oklahoma speaker) b. owidrá:htaˀ (Six Nations speakers)" https://langsci-press.org/catalog/book/398; IPA: row orthography; Six Nations form chosen (row is Ontario Cayuga)
     xqa: ["yağ", "jaɣ"],  // StarLing turcet *jāg '1 fat n., butter', Karakhanid jaɣ (MK) "Proto-Turkic: *jāg Meaning: 1 fat n., butter 2 lard ... Karakhanid: jaɣ (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=butter; IPA: row writes j as y; the word covers fat and butter [verifier: Word confirmed. The row writes ɣ as ğ (yağmur, tağ, and grease = yağ /jaɣ for this same word), so the surface becomes yağ.]
+    aa: ["subah", "subah"],  // French Wiktionary (via kaikki.org frwiktionary, Afar), entry subah; also listed as Afar under fr.wiktionary 'beurre' "subah — Le beurre. (fr.wiktionary beurre translations: aa:subah)" https://fr.wiktionary.org/wiki/subah; IPA: Afar Qafar-af orthography is phonemic (h=/h/; c would be ħ); no stress mark, like gira /ɡira
+    nxq: ["maperq", "mɑ˧pʰɚ˨˩"],  // STEDT: Huang & Dai 1992 TBL (Naxi) "mɑ³³phɚ²¹ | butter | Naxi | Huang and Dai 92 TBL" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=butter&lg=Naxi; IPA: IPA from source; Naxi Pinyin p = pʰ, er = ɚ, q = ˨˩
+    enq: ["bata", "bataː"],  // SIL Webonary Enga dictionary (enga), entry bata* [batáa] n butter "bata* [batáa] n — butter" https://cloud-api.webonary.org/v1/search/entry/enga?text=butter; IPA: Row style: surface read as written, tone not marked. The source's pronunciation field batáa shows a tone/length mark that the row does not record. [verifier: The word is confirmed: headword bata*, pronunciation batáa, 'butter'. The row drops tone but keeps vowel length from doubled vowels (buu lenge, pronounced búu, ]
+    gwc: ["شاٞشاٞن", "ɕaːɕaːn"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "شاٞشاٞن nmasc مکھن butter" https://cloud-api.webonary.org/v1/search/entry/gawri?text=butter; IPA: Row orthography: ش = /ɕ/ (شمہ /ɕɑmɑ/), اٞ = /aː/
+    dtp_kzj: ["montigaʼ", "montiɡaʔ"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "montiga' Portugese, Malay butter mentega" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=butter; IPA: Row rules: ' = ʔ (row zaaʼ /zaaʔ/), g→ɡ
+    arc: ["חֶאוְתָא", "ħeʔwθaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ḥˀwh N "ḥˀwh, ḥˀwtˀ (ḥeˀwā, ḥeˀwṯā) n.f. butter — butter, thick cream; Syr, LJLA; TgProv 30:33 'butter comes from the pressings of milk'" https://cal.huc.edu/oneentry.php?lemma=x%29wh%20N&cits=all; IPA: CAL's vocalization ḥeˀwṯā (emphatic state, as the row cites nouns: מַיָּא, אִמָּא), with spirantized ṯ = θ
   },
 };

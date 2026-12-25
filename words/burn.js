@@ -644,8 +644,28 @@ WORDS.burn = {
     p_toc: "dhegwh",
     en_em: "brinnan",
     pmng: "plain",
+    hmn: "plain",
+    kr: "plain",
+    rif: "plain",
+    ki: "plain",
+    ak: "plain",
+    yue_ts: "plain",
+    hsn_hy: "plain",
+    wuu_hz: "plain",
+    yue_zs: "plain",
+    mdr: "plain",
+    lld: "plain",
+    kgp: "plain",
+    ixl: "plain",
+    tkl: "plain",
+    djr: "plain",
+    adx: "plain",
+    pmay: "plain",
+    ohu: "plain",
+    pmh: "jvalati",
   },
   family2: {
+    lld: "ardeo",
     fax: "ardeo",
   },
   routes: {
@@ -1257,5 +1277,24 @@ WORDS.burn = {
     p_toc: ["*tsäk-", "tsək"],  // English Wiktionary, Tocharian B tsäk- etymology (Adams, Dictionary of Tocharian B), via kaikki.org "tsäk- verb: to burn up, consume by fire; to apply heat to (in cooking) ... From Proto-Tocharian *tsäk-, from Proto-Indo-European *dʰégʷʰeti." https://en.wiktionary.org/wiki/ts%C3%A4k-; IPA: ä written ə and root hyphen dropped, as in the row's *näut- / nəut
     en_em: ["burne", "bʊrn"],  // King James Bible 1611, original spelling, Luke 24:32 (Open Bible Data KJB-1611) "32 And they said one vnto another, Did not our heart burne within vs, while hee talked with vs by the way" https://freely-given.org/OBD/KJB-1611/byC/LUK_C24.htm; IPA: Row-regular: short u = ʊ (butter /ˈbʊtər/), r kept pre-merger (bird /bɪrd/), final -e silent (haire /heːr/)
     pmng: ["*tüle-", "tyle"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *tüle- Meaning: to burn; Written Mongolian: tüle- (L 852); Khalkha: tüle-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=burn&method_meaning=substring; IPA: Reconstruction notation; ü = y as in row's die *ükü- /yky
+    hmn: ["hlawv", "ɬaɨ˨˦"],  // WOLD (World Loanword Database), White Hmong vocabulary (Ratliff), meaning 'to burn(1)' "to burn(1) | hlawv | hl/l̥ aɯ ³⁴" https://wold.clld.org/word/76151732420312737; IPA: WOLD segments hl/l̥ aɯ ³⁴, written in the row's RPA style (hl→ɬ, aw→aɨ, -v→˨˦, as in plawv /plaɨ˨˦, hli /ɬi˧)
+    kr: ["maltə", "maltə"],  // WOLD, Central Kanuri vocabulary, meaning 'to burn(1)' "to burn(1) | máltə́ | m á/a l t ə́/ɨ" https://wold.clld.org/; IPA: WOLD segmentation with tones dropped, as the row does (dry ngámdə́ → ngamdə /ŋɡamdə)
+    rif: ["ⵛⵎⴻⴹ", "ʃməðˤ"],  // WOLD, Tarifiyt Berber vocabulary, meaning 'to burn(2)' (intransitive; the causative ssšməđ’ is 'to burn(1)') "to burn(2) | šməđ’ | ʃ m ə ðˤ (no evidence for borrowing); ħā’q is 'clearly borrowed'" https://wold.clld.org/; IPA: WOLD segments ʃ m ə ðˤ; Tifinagh by the row's spelling (ⴻ for ə, ⴹ for ðˤ as in ⴰⴹⵓ /aðˤu)
+    ki: ["gũcina", "ɣoɕina"],  // T. G. Benson, Kikuyu-English Dictionary (1964), archive.org kikuyu-english-dictionary-tg-benson "cina, v.t. (1), 1. burn, singe, set on fire; (N.K.) char, toast, grill, roast; ~ makara, make charcoal" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Infinitive gũ- by Dahl's law before a voiceless consonant (as in the row's gũtheka, gũkoma); ũ→o and c→ɕ as in the row (mũcuthĩ /moɕuðe, cũcũ /ɕoːɕo)
+    ak: ["hye", "ɕe"],  // Evans, English-Tshi (Asante) Dictionary (1909), archive.org englishtshiasant00evaniala "burn, v. hye, hyeu, hyehye." https://archive.org/details/englishtshiasant00evaniala; IPA: Akan hy→ɕ as in the row's wiemhyɛn /ɥiemɕɛɲ; e→e as in sere /sere
+    yue_ts: ["烧", "siau˧˧"],  // English Wiktionary 燒, Taishanese (Taicheng) pronunciation via kaikki.org; MCPDict 台山 sieu1 as second source "燒 'to burn' — Cantonese, Taishanese, Taicheng, Sinological IPA /siau³³/" https://kaikki.org/dictionary/Chinese/meaning/%E7%87%92/%E7%87%92/%E7%87%92.jsonl; IPA: Sinological IPA stated in the source, converted to tone letters (33 → ˧˧) like the row's 水 /sui˥˥/
+    hsn_hy: ["烧", "ɕiau˦˦˥"],  // English Wiktionary 燒, Xiang (Hengyang) pronunciation via kaikki.org; MCPDict 衡陽 ɕiau1 as second source "燒 'to burn' — Xiang, Hengyang, Sinological IPA /ɕi̯ɑʊ̯⁴⁴⁵/" https://kaikki.org/dictionary/Chinese/meaning/%E7%87%92/%E7%87%92/%E7%87%92.jsonl; IPA: Tone 445 → ˦˦˥, the same contour as the row's 妈 ma˦˦˥. The vowels are written plain, as MCPDict ɕiau has them and as the Han Map hsn_hy row writes 毛 mau
+    wuu_hz: ["烧", "sɔ˧˧"],  // MCPDict 杭州 (Hangzhou) 燒 sɔ1; English Wiktionary 燒 Northern Wu readings (Hangzhou among the tagged lects) via kaikki "杭州 燒 sɔ1" https://kaikki.org/dictionary/Chinese/meaning/%E7%87%92/%E7%87%92/%E7%87%92.jsonl; IPA: Hangzhou tone 1 = ˧˧, the same as the Han Map wuu_hz value for 天 tʰiᴇ̃˧˧ (MCPDict tʰiᴇ̃1)
+    yue_zs: ["燒", "siu˥˥"],  // MCPDict 中山 (Shiqi) 燒 siu1; Wiktionary 燒 'to burn' "中山 燒 siu1" https://en.wiktionary.org/wiki/%E7%87%92; IPA: Zhongshan tone 1 = ˥˥, the same as the Han Map yue_zs value for 天 tʰin˥˥ / 心 sɐm˥˥ (MCPDict tone 1)
+    mdr: ["tunu", "tunu"],  // English Wiktionary, entry 'tunu' (Mandar), citing Sagitta p.24 "tunu — IPA /tunu/ — to burn" https://en.wiktionary.org/wiki/tunu; IPA: Wiktionary pronunciation section
+    lld: ["brujé / erde", "bruˈʒe / ˈɛrde"],  // IE-CoR (lexibank iecor), Ladin, meaning BURN (two lexemes) "Ladin burn: brujé — bruˈʒe; erde — ˈɛrdɛ" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic. Final e written as in the row
+    kgp: ["pũn", "pũn"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 76 "pũn v.tr.sg. queimar. Ijapỹ pũn inh huri. Já queimei a minha roça." https://archive.org/details/kaingangdicionario; IPA: Row orthography; tilde = nasal, read from the page image
+    ixl: ["kʼachoʼm", "kʼatʃoʔm"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 58 "K'. N. K'acho'm, TX'. K'atcho'm. VT. Quemar. Ve't unk'ach vib'. Me quemé." https://archive.org/details/vocabulario-ixil; IPA: Row orthography: kʼ = kʼ, ch = tʃ, ʼ = ʔ. Nebaj/Cotzal form
+    tkl: ["huhunu", "huhunu"],  // POLLEX-Online, Tokelau reflex of OC *sunu citing Simona 1986 Tokelau Dictionary "OC.SUNU.2 — Tokelau: Hu/hunu — Burn, set alight (Simona 1986)" https://pollex.eva.mpg.de/language/tokelau/; IPA: Regular Tokelauan orthography, surface = IPA as in the row (vai /vai/, afi /afi/); the slash in POLLEX only marks the reduplication
+    djr: ["nhära", "n̪aːɻa"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry id 6640 "nhära — Meaning: burn (of fire, wood, etc.), be cooking (food) ... Language notes: B, Moiety: Both moieties or no specific ownership implied; Part of speech: V-4-in" https://yolngudictionary.cdu.edu.au/word_details.php?id=6640; IPA: Row's regular Yolŋu orthography: nh = n̪, ä = aː, single r = ɻ (gurtha /ɡuɻt̪a/); dictionary headword form as the row's ḻuka/belama
+    adx: ["འབར", "mbar"],  // French Wiktionary Amdo entry mbar (kaikki.org frwiktionary Amdo dump) "mbar — Du tibétain ɦbar (« brûler »). Verbe: Brûler. Forme du parler de Xiahe" https://fr.wiktionary.org/wiki/mbar; IPA: fr.wiktionary Xiahe transcription \mbar\; spelling is the etymon ɦbar = འབར; bare verb root as the row's འཐུང /tʰoŋ/
+    pmay: ["*kʼat", "kʼat"],  // Kaufman 2003, Preliminary Mayan Etymological Dictionary (FAMSI), BURN section, pp. 520-521: 'pM *k'at' (K'iche' k'at vt quemar; Kaqchikel k'a"t vt quemar; Q'eqchi' k'at vi quemarse, arder; Tzotzil/Tzeltal/Tojolabal k'at-in vt quemar) "pM *til — pCh *til vi // to burn [K&N 519]; TZE tihl vi arder; TOJ til.il vi arder bien, crepitar; TEK tiil-u- vi arder; KCH til v alumbrar" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's notation needs no change here: t, i, l are plain IPA [verifier: *til is real but thin: pCh *til 'to burn' plus Tzeltal, Tojolabal and Tektitek (the last marked 'diffused'), and K'iche' til means 'alumbrar'. In the same BURN ]
+    ohu: ["égni", "eːɡni"],  // Új magyar etimológiai szótár (ÚESz), entry ég¹ (uesz-E.pdf) "ég¹ A: 1211 ? Egueteu [sz.]; 1372 u./ egnekuala (JókK. 3–4) J: 1. 1222 '〈tűz ... tárgy〉 lángol, parázslik, világít; tűzben megsemmisül | (ver)brennen'" https://uesz.nytud.hu/files/uesz-E.pdf; IPA: Infinitive, as the row cites verbs (harapni /hɒrɒpni/, ènni). é = eː. The 1372 citation egnek shows the stem
+    pmh: ["जल", "dʒala"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 349 (DSAL) "जल jala अक ज्वल् १ जलना, दग्ध होना। २ चमकना। जलइ (महा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%9C%E0%A4%B2&searchhws=yes; IPA: Regular Devanagari reading; verb given as the bare stem like the row's die मर /mara
   }
 };

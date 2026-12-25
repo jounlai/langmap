@@ -733,6 +733,31 @@ WORDS.long = {
     p_aav: "plain",
     xqa: "urin",
     nmn: "plain",
+    su: "plain",
+    xh: "plain",
+    kr: "plain",
+    ki: "plain",
+    zne: "plain",
+    ach: "plain",
+    shy: "plain",
+    tem: "plain",
+    tcy: "plain",
+    urh: "plain",
+    kaa: "urin",
+    lez: "plain",
+    xmf: "plain",
+    gsw_als: "dlongh",
+    hif: "lamba",
+    kjg: "plain",
+    her: "plain",
+    mwl: "largus",
+    frr_amr: "dlongh",
+    nrf_gg: "dlongh",
+    adx: "sring",
+    pmay: "plain",
+    p_toc: "plain",
+    xng: "urtu",
+    pmh: "dlhgh",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1440,5 +1465,30 @@ WORDS.long = {
     p_aav: ["*ɟləːŋ", "ɟləːŋ"],  // Sidwell & Rau 2015 via ABVD Proto-Austroasiatic (lang 1561) "1561 155_long *ɟləːŋ ; 155_long *ɟliːŋ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; first of the two printed variants
     xqa: ["uzun", "uzun"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *uŕɨ-n Meaning: 1 long ... Karakhanid: uzun 1 (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=long; IPA: transliteration, regular
     nmn: ["ǃʔám", "ǃʔam"],  // StarLing Taa etymology database (xooet), Traill 1994 "Proto-Taa: *!ʔam / *!ʔã Meaning: tall, long, deep ... !Xoong: !ʔám (ń) -sà (sg.), !ʔã̄ (kā) (pl.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=long; IPA: singular form; click ǃ as in row, tone dropped
+    su: ["panjang", "pandʒaŋ"],  // Jonathan Rigg, A Dictionary of the Sunda Language of Java (1862), p. 370 (Wikisource transcription) "Panjang, long, lengthy. Lĕungan panjang, long-handed, means a thief. Sa panjang jalan, the whole length of the road" https://en.wikisource.org/wiki/Page:A_dictionary_of_the_Sunda_language_of_Java.djvu/370; IPA: Phonemic Sundanese orthography as the row uses it (indung /induŋ/, cai /tʃai/): j = dʒ, ng = ŋ.
+    xh: ["de", "dɛ"],  // English Wiktionary: Xhosa entry 'de' (adj., 'tall', from Proto-Bantu *-dàì) and the 'long/translations' table (sense 'having much distance from one point to another': Xhosa de) "===Adjective=== {{xh-adj|de}} # tall — From Proto-Bantu *-dàì; translations of long ('having much distance from one point to another'): Xhosa: de" https://en.wiktionary.org/wiki/de#Xhosa; IPA: Regular Xhosa orthography. The row cites adjective stems bare (khulu, tsha, ncinci), so de gives /de/. [verifier: The word is confirmed. The Wiktionary Xhosa entry 'de' is an adjective meaning 'tall'. The long/translations table, under the distance sense, lists 'Xhosa: {{t|]
+    kr: ["kuruwu", "kuruwu"],  // WOLD, Central Kanuri vocabulary, meaning 'long' "long | kùrúwù | k ù/u r ú/u w ù/u (also dátə̀à)" https://wold.clld.org/; IPA: WOLD segments, tones dropped as in the row's heavy kurwowu (WOLD kùrwówù)
+    ki: ["raihu", "ɾaihu"],  // T. G. Benson, Kikuyu-English Dictionary (1964) "-raihu, a. (iv), long, tall, far distant. [raiha]" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Bare adjective stem as for nene/nini; r→ɾ by the row's rule
+    zne: ["gigiza", "ɡiɡiza"],  // Rosetta Project, Zande Swadesh List "long: gbaŋa / long: gigiza / long: gigiza" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta list gives phonemic transcription (gigiza listed twice)
+    ach: ["mabor", "mabor"],  // Rosetta Project, Acholi Swadesh List "long: (ma)bor" https://archive.org/details/rosettaproject_ach_swadesh-1; IPA: Rosetta transcription; ma- adjectival form like row's manyen 'new'
+    shy: ["azirar", "azirar"],  // Rosetta Project, Shawiya (Chaouia) Swadesh List "long: azirar / long: zegrer" https://archive.org/details/rosettaproject_shy_swadesh-1; IPA: Rosetta transcription; a- adjective like the row's atrar, ameẓyan
+    tem: ["bɔli", "bɔli"],  // Rosetta Project, Temne Swadesh List "long: bɔli / long: bɔli kɑ˗sɑ́ŋɑ" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription
+    tcy: ["ನೀಟ", "niːʈa"],  // Rosetta Project, Tulu Swadesh List "long: nīṭa" https://archive.org/details/rosettaproject_tcy_swadesh-1; IPA: Rosetta ISO-style transliteration (ī long, ṭ retroflex), put into Kannada script letter by letter
+    urh: ["grogro", "ɡɾoɡɾo"],  // Ukere, Urhobo-English Dictionary (ed. Blench 2005) "grogro a. long/tall" https://archive.org/details/urhobodictionaryweb; IPA: Phonemic orthography; r = ɾ as in the row's erhanre /eɾanɾe
+    kaa: ["uzın", "uˈzɯn"],  // Wiktionary Appendix:Karakalpak Swadesh list; Appendix:Kipchak Swadesh lists "28 long: uzın" https://en.wiktionary.org/wiki/Appendix:Karakalpak_Swadesh_list; IPA: Row rule: ı = ɯ, final stress (janıw ʒaˈnɯw)
+    lez: ["яргъи", "jarʁi"],  // Wiktionary Appendix:Nakh-Dagestanian Swadesh lists (Lezgin column) "28 long ... Lezgin: яргъи" https://en.wiktionary.org/wiki/Appendix:Nakh-Dagestanian_Swadesh_lists; IPA: Regular Lezgian Cyrillic: я = ja, гъ = ʁ; the row marks no stress
+    xmf: ["გირძე", "ɡirdze"],  // Wiktionary Appendix:Mingrelian Swadesh list; Appendix:Kartvelian Swadesh lists "28 long: გირძე (girʒe) [Kartvelian list: გჷნძე, გინძე, გჷრძე, გირძე]" https://en.wiktionary.org/wiki/Appendix:Mingrelian_Swadesh_list; IPA: Regular Georgian-script reading (ძ = dz)
+    gsw_als: ["làng", "lɒŋ"],  // Wiktionary Appendix:Alsatian Swadesh list "28 long: làng" https://en.wiktionary.org/wiki/Appendix:Alsatian_Swadesh_list; IPA: à = ɒ as in the row's Wàsser /vɒsər; ng = ŋ
+    hif: ["lamba", "ləmbaː"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "28 long: lamba" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: Row rule: medial a = ə, final a = aː (amma /əmːaː)
+    kjg: ["waːŋ", "waːŋ"],  // Wiktionary Appendix:Austroasiatic Swadesh lists (Khmu column) "33 long ... Khmu: waːŋ" https://en.wiktionary.org/wiki/Appendix:Austroasiatic_Swadesh_lists; IPA: Phonemic transcription in the source
+    her: ["re", "re"],  // Kolbe, An English-Herero Dictionary (1883); Viehe, Grammatik des Otjiherero nebst Wörterbuch (1897) "Kolbe: 'Long, a. & adv. -re ... a long beam, omuti omure'; Viehe: 're, Adj., lang; repara lang sein'" https://archive.org/details/grammatikdesotj00viehgoog; IPA: bare adjective stem as row gives good=wa, big=nene; Herero orthography transparent
+    mwl: ["lhargo", "ˈʎaɾɣu"],  // pt.wiktionary lhargo (Mirandês) via kaikki.org ptwiktionary dump "lhargo (mwl) adj: largo, comprido" https://pt.wiktionary.org/wiki/lhargo; IPA: Row orthography: lh = ʎ, r before a consonant = ɾ (urso /ˈuɾsu/), g after a consonant = ɣ, final o = u
+    frr_amr: ["lung", "lʊŋ"],  // English Wiktionary North Frisian entry lung, tagged Föhr-Amrum and Mooring (kaikki.org dump) "lung adj (Föhr-Amrum, Mooring): long; from Old Frisian long" https://en.wiktionary.org/wiki/lung; IPA: Row orthography: short u = ʊ (gud /ɡʊd/, hunert /ˈhʊnɐt/), ng = ŋ (hönang /ˈhønaŋ/)
+    nrf_gg: ["laong", "lɔ̃"],  // English Wiktionary Norman entry laong, tagged Guernsey (kaikki.org Norman dump) "laong adj (Guernsey): long; from Old French long" https://en.wiktionary.org/wiki/laong; IPA: Row orthography: aon = ɔ̃ (maisaon /mɛˈzɔ̃/, païssaon /pajˈsɔ̃/), final g silent
+    adx: ["རིང་པོ", "raŋwo"],  // French Wiktionary Amdo entry raŋ wo (kaikki.org frwiktionary Amdo dump) "raŋ wo — Du tibétain riŋ po (« long »). Adjectif: Long. Forme du parler de Xiahe (variant raŋ kə, arik)" https://fr.wiktionary.org/wiki/raŋ_wo; IPA: fr.wiktionary Xiahe transcription, syllable space dropped as the row does (སྐམ་པོ་ /hkambo/); -po → -wo as the row's ཆེན་པོ /tɕʰewo/; spelling is the etymon riŋ po
+    pmay: ["*najt", "naxt"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section LONG, p. 1382 "LONG — pM *najt `far' [+ TK 1978 7a]; YUK na*ch aj largo, lejos; LAK nach largo; CHR najt largo; TZO nat largo; POP nahat largo; KCH najt largo"; IPA: Kaufman's pM notation; j = velar fricative /x/ (distinct from h). Note Kaufman glosses the pM form 'far' but files it under LONG and most reflexes mean 'largo'
+    p_toc: ["*pärk(ä)re", "pərkre"],  // English Wiktionary, Tocharian B pärkare (ref. Adams, Dictionary of Tocharian B) "From Proto-Tocharian *pärk(ä)re, from Proto-Indo-European *bʰr̥ǵʰ-ro-. Compare Tocharian A pärkär ... # long # wide"; IPA: ä = ə per row convention (*yä́sar → jə́sar); optional (ä) omitted as in existing *t(ŭ)kācēr → tkaːtseːr
+    xng: ["ᠤᠷᠲᠤ", "urtu"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *urtu | Meaning: 1 long 2 formerly | Written Mongolian: urtu 1 (L 884) | Middle Mongolian: urdu (HY 52), urtu (SH), ortu (IM), urtu (MA) 1"; IPA: Secret History form urtu, phonemic
+    pmh: ["दीह", "diːha"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 465 (DSAL) "दीह dīha वि दीर्घ १ आयत, लम्बा (ठा ४, २; प्राप्र; कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%A6%E0%A5%80%E0%A4%B9&searchhws=yes; IPA: Regular Devanagari reading as in the row
   }
 };

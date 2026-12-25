@@ -790,6 +790,33 @@ WORDS.hair = {
     moh: "plain",
     ptai: "prom",
     pban: "plain",
+    fr_cm: "capillus",
+    pt_ao: "capillus",
+    mwr: "plain",
+    es_cr: "capillus",
+    es_hn: "capillus",
+    es_ni: "capillus",
+    es_sv: "capillus",
+    es_bo: "capillus",
+    es_py: "capillus",
+    fr_sn: "capillus",
+    pt_mz: "capillus",
+    nl_be: "hera",
+    nan_pn: "mao",
+    wuu_jh: "fa",
+    hsn_hy: "fa",
+    ses: "plain",
+    xsr: "skra",
+    bzj: "plain",
+    tok: "plain",
+    mwl: "pilus",
+    niu: "plain",
+    djr: "plain",
+    adx: "skra",
+    win: "plain",
+    cro: "plain",
+    p_viet: "sukq",
+    pmay: "plain",
   },
   family2: {
     an: "capillus",
@@ -1566,5 +1593,32 @@ WORDS.hair = {
     moh: ["onónhkwis", "onṹhkwis"],  // French Wiktionary, translation table of 'cheveu' (Mohawk) "* {{T|moh}} : {{trad|moh|onónhkwis}}"; IPA: orthography rule the row uses (on before a consonant = ũ, as in oʼnhónhsa /oʔnhṹhsa)
     ptai: ["*prɤm", "prɤm"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai, language 698 "698 | 26_hair | *prɤm A" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation; tone letter dropped as in the row (*nam, *wɤj)
     pban: ["*-cʊkɪ́", "-cʊkɪ́"],  // Schadeberg 2003 (based on BLR2) via English Wiktionary Appendix:Proto-Bantu Swadesh list "'[[hair]] || *lʊ=cʊkɪ́ || N 11/10 || ABC––––HjKL–––R–'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation read as IPA, class prefix lʊ= replaced by the row's stem hyphen (*-ncè, *-bókò)
+    fr_cm: ["cheveu", "ʃəvø"],  // Wiktionary cheveu (standard French, as in the fr/fr_af/fr_be cells) "cheveu /ʃəvø/ 'a hair (of the head)'" https://en.wiktionary.org/wiki/cheveu; IPA: Wiktionary IPA, identical to the fr/fr_af rows
+    pt_ao: ["cabelo", "kɐˈbelu"],  // Wiktionary cabelo (standard Portuguese) "cabelo /kɐˈbe.lu/ (Portugal) 'hair (of the head)'" https://en.wiktionary.org/wiki/cabelo; IPA: Wiktionary Portugal IPA, identical to the pt cell
+    mwr: ["बाळ", "baːɭ"],  // en.wiktionary Module:Swadesh/data/mwr item 71 "m[71] {{term = "बाल"}, {term = "बाळ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading; the ळ spelling is chosen because the row writes ळ (बादळ, फळ)
+    es_cr: ["cabello", "kaˈβeʝo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "cabello IPA: /kaˈbeʝo/, [kaˈβ̞e.ʝo] … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary phonetic IPA in row style (β as in avión aˈβjon, ʝ as camello); same lemma as es_mx/es_gt rows
+    es_hn: ["cabello", "kaˈβeʝo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "cabello IPA: /kaˈbeʝo/, [kaˈβ̞e.ʝo] … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary IPA, row style
+    es_ni: ["cabello", "kaˈβeʝo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "cabello IPA: /kaˈbeʝo/, [kaˈβ̞e.ʝo] … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary IPA, row style
+    es_sv: ["cabello", "kaˈβeʝo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "cabello IPA: /kaˈbeʝo/, [kaˈβ̞e.ʝo] … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary IPA, row style
+    es_bo: ["cabello", "kaˈβeʎo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "/kaˈbeʎo/, [kaˈβ̞e.ʎo] … -eʎo (… Bolivia, Paraguay …) … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary IPA labelled Bolivia; row ll = ʎ (camello kaˈmeʎo)
+    es_py: ["cabello", "kaˈβeʎo"],  // en.Wiktionary 'cabello' (Spanish), via kaikki.org "/kaˈbeʎo/, [kaˈβ̞e.ʎo] … -eʎo (… Bolivia, Paraguay …) … hair (mass of hairs)" https://kaikki.org/dictionary/Spanish/meaning/c/ca/cabello.html; IPA: Wiktionary IPA labelled Paraguay; row ll = ʎ
+    fr_sn: ["cheveu", "ʃəvø"],  // en.Wiktionary 'cheveu' (French), via kaikki.org "cheveu IPA: /ʃə.vø/ … a headhair" https://kaikki.org/dictionary/French/meaning/c/ch/cheveu.html; IPA: Wiktionary IPA; same as fr/fr_ci rows
+    pt_mz: ["cabelo", "kɐˈbelu"],  // en.Wiktionary 'cabelo' (Portuguese), via kaikki.org "cabelo IPA: /kaˈbe.lu/ [Brazil], /kɐˈbe.lu/ [Portugal] — hair, head of hair" https://kaikki.org/dictionary/Portuguese/meaning/c/ca/cabelo.html; IPA: Wiktionary Portugal IPA (row European norm)
+    nl_be: ["haar", "ɦaːr"],  // en.Wiktionary 'haar' (Dutch), via kaikki.org "haar IPA: /ɦaːr/ — (uncountable) hair (collection of hairs)" https://kaikki.org/dictionary/Dutch/meaning/h/ha/haar.html; IPA: Wiktionary IPA; same as nl row
+    nan_pn: ["頭毛", "tʰau˨˧ mɔ˨˧"],  // en.wiktionary 頭毛 zh-pron (Penang) + Module:dialect synonyms/zh/頭髮 (Malaysia-MN 頭毛) "thâu-mô͘ ... Sinological IPA (Penang): /tʰau²³⁻²¹ mɔ²³/; dial-syn ["Malaysia-MN"] = { "頭毛" }" https://en.wiktionary.org/wiki/頭毛; IPA: Wiktionary Penang IPA, citation tone 23 in both syllables (as in row 熊 him˨˧)
+    wuu_jh: ["头发", "diu˧˩˧ fɤa˥˥"],  // Module:dialect synonyms/zh/頭髮 (Jinhua 頭髮) + en.wiktionary 頭髮 zh-pron (Jinhua) + MCPDict 金華 (頭 tiu/diu, 髮 fɤa5) "["Jinhua"] = { "頭髮" }; (Jinhua) Wugniu: 1 tieu 2 -foea 5, Sinological IPA (Jinhua): /tiu³³ fɤa⁵⁵/" https://en.wiktionary.org/wiki/頭髮; IPA: citation tones in the row's style: 头 diu˧˩˧ as in the row's 骨头/鼻头涴 cells (the row notes diu2, not the sandhi tiu); 发 fɤa˥˥ from Wiktionary/MCPDict tone 5 = 55 (cf. row 血 ɕyɤ˥˥)
+    hsn_hy: ["头发", "təu˩˩˨ fa˨˨"],  // Module:dialect synonyms/zh/頭髮 (Hengyang 頭髮) + MCPDict 衡陽 (頭 təu2, 发 fa7) "["Hengyang"] = { "頭髮" }; MCPDict 衡陽: 頭 təu2; 发 fa7" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/頭髮; IPA: MCPDict tone categories in the row's tone letters: tone 2 = ˩˩˨ (row 骨头 təu˩˩˨), tone 7 = ˨˨ (row 黑 xe˨˨)
+    ses: ["himbirii", "himbiriː"],  // fr.wiktionary 'himbirii' (Songhaï koyraboro senni) "'''himbirii''' # Cheveu. [Catégorie: Lexique en songhaï koyraboro senni de l’anatomie]" https://fr.wiktionary.org/wiki/himbirii; IPA: Regular phonemic orthography: a doubled vowel is long, as in the row's kaaray /kaːraj/
+    xsr: ["སྲ", "ʂa"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.155 + index p.183 + phonology p.47 "hair སྐྲ། shrā, དབུ་སྐྲ ūtra (H); phonology: 'shr ... retroflex fricative. Ex.: shra hair'" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: dictionary states shr = retroflex fricative [verifier: Rendered pages show the headword is སྲ (sa with subscript ra), not སྐྲ. The phonology section says the same: 'subscript ra is pronounced /shrā/. Ex.: སྲ /shrā/ ]
+    bzj: ["hyaa", "hjaː"],  // English Wiktionary 'hyaa' (Belizean Creole), citing Crosbie et al. 2007 Kriol-Inglish Dikshineri p.152 "Etymology 2, noun: hyaa — hair (ref. Kriol-Inglish Dikshineri, 2007, p.152)" https://en.wiktionary.org/wiki/hyaa; IPA: homograph of row's hear hyaa /hjaː/; same orthography
+    tok: ["linja", "ˈlinja"],  // Linku Toki Pona dictionary API (api.linku.la/v1/words/linja), pu verbatim gloss "linja — core NOUN — pu: 'long and flexible thing; cord, hair, rope, thread, yarn'; Linku: 'long, flexible thing, e.g. rope, yarn, hair, fur, line, strand'" https://api.linku.la/v1/words/linja; IPA: Toki Pona spelling is phonemic (j = /j/) and stress falls on the first syllable (row style /ˈtelo/)
+    mwl: ["pelo", "ˈpelu"],  // pt.wiktionary pelo (Mirandês) via kaikki.org ptwiktionary dump "pelo (mwl) noun: pelo, cabelo; pelo branco 'cãs, cabelo branco'" https://pt.wiktionary.org/wiki/pelo; IPA: Row orthography: paroxytone, final o = u (urso /ˈuɾsu/)
+    niu: ["lauulu", "lauulu"],  // POLLEX-Online, Niue reflex of PN *lau-qulu citing Sperlich 1997 "PN.LAU-QULU — Niue: Lauulu — Hair (of the head) (Sperlich 1997)" https://pollex.eva.mpg.de/language/niue/; IPA: Regular Niuean orthography, surface = IPA as in the row
+    djr: ["marra", "mara"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry id 5102 "marra — Meaning: hair (of head or on yams), leaf; synonyms djamarriny, djuŋgaḻiny, marwat" https://yolngudictionary.cdu.edu.au/word_details.php?id=5102; IPA: Row's regular Yolŋu orthography: rr = r (trill). Pan-Yolŋu entry with no dialect restriction (same footing as the row's menydjuṉ)
+    adx: ["སྐྲ", "htɕa"],  // French Wiktionary Amdo entry htɕa (kaikki.org frwiktionary Amdo dump), from Huang Bufan et al. Tibeto-Burman Lexicon "htɕa — Du tibétain skra (« cheveu »). Nom commun: Cheveu. Forme du parler de Xiahe (variant rcçæ, parler arik)" https://fr.wiktionary.org/wiki/htɕa; IPA: fr.wiktionary Xiahe transcription \htɕa\; spelling is the etymon skra = སྐྲ (same method as the row's mar མར)
+    win: ["peešjį́", "peːʃˈdʒĩ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "peešjį́ n. hair of head (as collectivity). ... They used to pull my hair. 'Peešjį́ hįrutirešųnų.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ee = eː, š = ʃ, j = dʒ, į = ĩ; accent as ˈ like the row
+    cro: ["ií", "ií"],  // Comparative Siouan Dictionary, Crow, set 'hair, fur, feathers' (RG; GG: 75) "hair, fur, feathers — Crow ií — 'hair' (RG; GG: 75)" https://csd.clld.org/values/cr-737-1-1; IPA: Row writes the vowel as given, accent kept (iluú /iluú/)
+    p_viet: ["*-suk", "-suk"],  // English Wiktionary, Reconstruction:Proto-Vietic/-suk "From Proto-Mon-Khmer *suk ~ *suuk ~ *suək ~ *sək 'hair'. Noun: headhair, hair, feather. Descendants: Arem utʰʊk; Rục usuk⁷; Sách usuk⁷; Malieng usuk⁷; Cuối Chăm suk⁷ ... Vietnamese tóc" https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/-suk; IPA: Reconstruction as printed, keeping the presyllable hyphen the same way the row does (fire *-laːs /-laːs).
+    pmay: ["*xiʔ", "ʃiʔ"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section HAIR, p. 289 "pM *xi7, xi7-iil: WASw xi7(-iil) s 'cabello'; MCH xi7 'pelo, cabello'; TUZ xi7 'pelo'; AWA xi7 'pelo'; IXL xi7-l 'vellos'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Mayan x is written ʃ and 7 as ʔ, as the row does (*xikin /ʃikin; *xaq /ʃaq).
   }
 };

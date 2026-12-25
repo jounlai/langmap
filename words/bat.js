@@ -866,6 +866,11 @@ WORDS.bat = {
     myp: "plain",
     evn: "plain",
     h_vedic: "plain",
+    arq: "plain",
+    tly: "plain",
+    pnt: "nykteris",
+    gsw_als: "mouse",
+    fax: "mouse",
   },
   family2: {
     zh_hf: "mouse",
@@ -1698,5 +1703,10 @@ WORDS.bat = {
     myp: ["hoahói", "hoahói"],  // French Wiktionary, Pirahã entries (kaikki.org frwiktionary), words from D. Everett "hoahói noun :: Chauve-souris."; IPA: Regular Pirahã orthography as used in the row (x=ʔ, g=ɡ, tones as acute); no x/g here
     evn: ["кучиду", "kutʃidu"],  // Russian Wiktionary, Evenki entry (kaikki.org ruwiktionary) "кучиду (Эвенкийский, сущ.) :: летучая мышь"; IPA: Regular Evenki Cyrillic as in row (ч=tʃ, cf. чӯка tʃuːka)
     h_vedic: ["जतू", "dʑɐtuː"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), p. 409 "jatu (ūs), f. (Pāṇ. iv, 1, 71; Pat.) a bat, VS. xxiv, 25 and 36; AV. ix, 2, 22" https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=jatu&filter=roman&noLit=off&transLit=slp1; IPA: Regular Devanagari reading as the row: ज = ɟ (ज्वलति /ɟʋɐ́lɐti), a = ɐ, ū = uː; MW prints no accent, so unaccented like the row's पिप्पलि /pippɐli [verifier: MW p.409: jatū f. 'a bat', VS. xxiv, 25 and 36; AV. ix, 2, 22. Word confirmed. But the row writes ज as dʑ in 5 of 7 cells (बीजम्, जिह्वा, राजा, जानाति, रज्जुः),]
+    arq: ["طوير الليل", "tˤwiːr əlliːl"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Chauve-souris, طوير الليل t'ouir ellil (also earlier entry t'eir ellil)"; IPA: Ben Sedira's transcription t'ouir ellil (t' = tˤ)
+    tly: ["şəvkü / şəppər", "ʃəvky / ʃəppəɾ"],  // Russian Wiktionary, Talysh entries шәвкү and шәппәр (kaikki.org ruwiktionary Talysh extract) "шәвкү (noun) — летучая мышь; шәппәр (noun) — летучая мышь" https://kaikki.org/ruwiktionary/Талышский/; IPA: Cyrillic→Talysh Latin as the row (ш=ş=ʃ, ә=ə, ү=ü=y, r=ɾ)
+    pnt: ["νυχτερίδα", "nixteˈriða"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4299 (idiom Σταυρί) "νυχτερίδα (η) [Ουσιαστικό] Γραφή στην Ποντιακή: νυχτερίδα Προφορά: νυχτερίδα — νυχτερίδα; Ιδίωμα: Σταυρί" https://linguapontica.gr/word/?id=4299; IPA: Source pronunciation field; regular Greek reading, stress on ί
+    gsw_als: ["Flëdermus", "flædərmys"],  // Martin & Lienhart, ElsWB, entry Flëdermus (lemid M01316) with head entry Mus I (lemid M01311) "Flëdermus allg., Pflëppermus Dachstn. f. 1. Fledermaus. — Mus I [Mýs O. Bf. Barr Str. ...] f. 1. Maus." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=M01316; IPA: Compound read from ElsWB: Mus = Mýs Str.; ElsWB lemma ë = Strasbourg æ (as the row's Nëbel /nævl/, gën /ɡæn/)
+    fax: ["morcéganu", "moɾˈθeɡanu"],  // Valeš, Diccionariu de A Fala (2022) "murciélago m. morcéganu [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The guide says c before e = /θ/ as in Castilian; the accent marks stress
   },
 };

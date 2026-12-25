@@ -302,6 +302,11 @@ WORDS.goosebumps = {
     et: "bird",
     yi: "bird",
     io: "bird",
+    pt_ao: "bird",
+    ar_lb: "plain",
+    ar_sy: "plain",
+    acf: "other",
+    ami: "plain",
   },
   family2: {
     ko_jeju: "bird",
@@ -554,5 +559,10 @@ WORDS.goosebumps = {
     et: ["kananahk", "ˈkɑnɑˌnɑhk"],  // EKI, Eesti õigekeelsussõnaraamat ÕS 2018 and EKSS (eki.ee/dict/qs, eki.ee/dict/ekss), entry kananahk "ÕS: "kana+n`ahk (inimesel). Kananahk tuleb peale v ihule"; EKSS: "...nahapinna kerge krobelisus inimesel (külmast, hirmust tingituna)"" https://www.eki.ee/dict/qs/index.cgi?Q=kananahk; IPA: Regular Estonian orthography in the row's style: compound stress as in tarkusehammas /ˈtɑrkuseˌhɑmˑɑs/, and nahk as in the row's skin cell /nɑhk/
     yi: ["גענדזענע הױט", "ˈɡɛndzənə hɔɪ̯t"],  // de.wiktionary Gänsehaut, translation table "{{Ü|yi|גענדזענע הױט|d=gendzene hoyt}}"; IPA: YIVO romanization gendzene hoyt given by source; regular YIVO values (e=ɛ/ə, oy=ɔɪ̯) as row uses (ˈvasər, ˈfaɪ̯ər)
     io: ["ganso-pelo", "ˈɡansoˈpelo"],  // French Wiktionary (kaikki.org frwiktionary, Ido) "ganso-pelo noun :: Chair de poule. \ˈɡan.sɔ.ˈpɛ.lɔ\"; IPA: Source IPA, adapted to row style (e/o as in ˈplena, ˈakwo)
+    pt_ao: ["pele de galinha", "ˈpɛlɨ dɨ ɡɐˈliɲɐ"],  // Dicionário Priberam, entry pele, phrase pele de galinha "pele de galinha: Pele arrepiada, geralmente pelo frio ou por medo. [informal]" https://dicionario.priberam.org/pele; IPA: European-norm IPA as the row uses (the pt cell's pɛlɨ dɨ ɡɐliɲɐ, with stress marks added)
+    ar_lb: ["قشعريرة", "ʔaʃaʕɾiːɾe"],  // de.wiktionary 'Gänsehaut', Libanesisch-Arabisch line, citing Bauer, Wörterbuch der arabischen Umgangssprache (Palästina/Libanon/Syrien), entry 'Gänsehaut', p. 121 "Libanesisch-Arabisch: قشعريرة (qašaʿrīra; mundartnah: qašaʿrīre, städtisch zumeist nur: ʾašaʿrīre)" https://de.wiktionary.org/wiki/G%C3%A4nsehaut; IPA: Bauer's urban dialect transcription ʾašaʿrīre; ɾ as in the row's نار /naːɾ
+    ar_sy: ["قشعريرة", "ʔaʃaʕriːre"],  // de.wiktionary 'Gänsehaut', Syrisch-Arabisch line, citing Bauer, Wörterbuch der arabischen Umgangssprache, entry 'Gänsehaut', p. 121 "Syrisch-Arabisch: قشعريرة (qašaʿrīra; mundartnah: qašaʿrīre, städtisch zumeist nur: ʾašaʿrīre)" https://de.wiktionary.org/wiki/G%C3%A4nsehaut; IPA: Bauer's urban dialect transcription ʾašaʿrīre; r as in the row's نار /naːr
+    acf: ["fwison", "fwisõ"],  // Kwéyòl Dictionary (SIL/Ministry of Education, Saint Lucia 2001), English–Kwéyòl section "goosebumps N fwison. (Kwéyòl–English: fwison N 1) chill ... 2) chill (as a result of fear) [< Fr. frisson])" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Dictionary's own sound table (on=[õ] nasal, w=[w]); row writes nasals as manman /mãmã/. Note: the headword sense is 'chill/shiver'; the English index gives it as the word for goosebumps
+    ami: ["kalotoman", "kalotoman"],  // 阿美語萌典 Amis Moedict (index) "kalotoman：疙瘩，雞皮疙瘩。 / cikalotomen：身上起雞皮疙瘩。 Cikalotomen kako a pakatengil to sowal iso. 我聽了你的話身上起雞皮疙瘩。" https://amis.moedict.tw/s/index.json; IPA: Regular Amis spelling (no c, d or e in the word)
   },
 };

@@ -1402,5 +1402,77 @@
     "proto": "ptai",
     "ruling": "inherited",
     "note": "Sukhothai Thai; nok, taa, plaa, haa, sii, rooy, saam are ordinary Thai words that have not changed since the inscriptions, and Proto-Tai is reconstructed from the modern languages rather than from Sukhothai. Row-level ruling."
+  },
+  "okz|see": {
+    "form": "jɔl",
+    "proto": "p_aav",
+    "ruling": "inherited",
+    "note": "Old Khmer aññ, securely attested in the inscriptions; ʔaɲ is the only sensible IPA for it, so the agreement with PAA *ʔaɲ carries no information."
+  },
+  "omx|year": {
+    "form": "cnam",
+    "proto": "p_aav",
+    "ruling": "inherited",
+    "note": "Old Mon attests the word unchanged from the Austroasiatic reconstruction (Shorto 1971; r45 slice 1). Ruled 2026-10-03 (round 45)."
+  },
+  "otk|language": {
+    "form": "til",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Old Turkic (Orkhon and Yenisei inscriptions) is the primary witness FOR Proto-Turkic; the reconstruction is built on it, so agreement is the method, not a copy. Ruled at ROW level on that structural ground — individual cells were not re-verified against a dictionary."
+  },
+  "sukh|die": {
+    "form": "taːj",
+    "proto": "ptai",
+    "ruling": "inherited",
+    "note": "Sukhothai Thai; nok, taa, plaa, haa, sii, rooy, saam are ordinary Thai words that have not changed since the inscriptions, and Proto-Tai is reconstructed from the modern languages rather than from Sukhothai. Row-level ruling."
+  },
+  "sukh|year": {
+    "form": "piː",
+    "proto": "ptai",
+    "ruling": "inherited",
+    "note": "Sukhothai Thai; nok, taa, plaa, haa, sii, rooy, saam are ordinary Thai words that have not changed since the inscriptions, and Proto-Tai is reconstructed from the modern languages rather than from Sukhothai. Row-level ruling."
+  },
+  "xng|horn": {
+    "form": "eber",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol (Secret History) and Classical Mongolian are the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "xng|long": {
+    "form": "urtu",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol (Secret History) and Classical Mongolian are the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "xng|man": {
+    "form": "ere",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol (Secret History) and Classical Mongolian are the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "xng|who": {
+    "form": "ken",
+    "proto": "pmng",
+    "ruling": "circular",
+    "note": "Middle Mongol (Secret History) and Classical Mongolian are the basis of the Proto-Mongolic reconstruction. Row-level ruling on the structural relationship."
+  },
+  "xqa|bite": {
+    "form": "ïsïr-",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|skin": {
+    "form": "teri",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "xqa|stand": {
+    "form": "tur-",
+    "proto": "ptrk",
+    "ruling": "circular",
+    "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
   }
 }

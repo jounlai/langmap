@@ -341,6 +341,26 @@ WORDS.economy = {
     su: "household",
     shy: "plain",
     hak_hl: "order_people",
+    zh_cq: "order_people",
+    zh_tj: "order_people",
+    zh_lz: "order_people",
+    zh_zz: "order_people",
+    zh_jh: "order_people",
+    zh_wh: "order_people",
+    zh_xa: "order_people",
+    zh_db: "order_people",
+    zh_sc: "order_people",
+    zh_cd: "order_people",
+    hsn: "order_people",
+    gan: "order_people",
+    cjy: "order_people",
+    mnp: "order_people",
+    lg: "plain",
+    sc: "household",
+    ssw: "plain",
+    nbl: "plain",
+    gcf: "household",
+    rcf: "household",
   },
   family2: {
     sr: "household",
@@ -635,6 +655,26 @@ WORDS.economy = {
         su: "loan",
         shy: "plain",
         hak_hl: "loan",
+        zh_cq: "loan",
+        zh_tj: "loan",
+        zh_lz: "loan",
+        zh_zz: "loan",
+        zh_jh: "loan",
+        zh_wh: "loan",
+        zh_xa: "loan",
+        zh_db: "loan",
+        zh_sc: "loan",
+        zh_cd: "loan",
+        hsn: "loan",
+        gan: "loan",
+        cjy: "loan",
+        mnp: "loan",
+        lg: "plain",
+        sc: "loan",
+        ssw: "plain",
+        nbl: "plain",
+        gcf: "loan",
+        rcf: "loan",
       },
       family2: {
         cs: "own",
@@ -925,6 +965,26 @@ WORDS.economy = {
         su: "econ",
         shy: "plain",
         hak_hl: "keizai",
+        zh_cq: "keizai",
+        zh_tj: "keizai",
+        zh_lz: "keizai",
+        zh_zz: "keizai",
+        zh_jh: "keizai",
+        zh_wh: "keizai",
+        zh_xa: "keizai",
+        zh_db: "keizai",
+        zh_sc: "keizai",
+        zh_cd: "keizai",
+        hsn: "keizai",
+        gan: "keizai",
+        cjy: "keizai",
+        mnp: "keizai",
+        lg: "plain",
+        sc: "econ",
+        ssw: "plain",
+        nbl: "plain",
+        gcf: "econ",
+        rcf: "econ",
       },
       family2: {
         cs: "gospod",
@@ -1216,5 +1276,25 @@ WORDS.economy = {
     su: ["ékonomi", "ekonomi"],  // su.wiktionary ékonomi (cites Danadibrata's Kamus Basa Sunda) "élmu ngatur cara ngagunakeun jeung ngatur kabeungharan (utamina duit) jeung rumah tangga nagara ... basa serapan Perancis; tarjamahan en: economy" https://su.wiktionary.org/wiki/ékonomi; IPA: Regular Sundanese spelling: é = e (plain e would be ə)
     shy: ["tadams", "tadams"],  // French Wiktionary (fr.wiktionary + Kaikki frwiktionary Chaoui dump), entry 'tadams' (chaoui), Lingua Libre audio from Batna "tadams {{pron|tædæms|shy}} # Économie (ber-formes: تدامس, tadams, ⵜⴰⴷⴰⵎⵙ)" https://fr.wiktionary.org/wiki/tadams; IPA: Wiktionary gives \tædæms\; written with plain a, as the row writes a (aman /aman)
     hak_hl: ["經濟", "kin˥˧ tsi˩˩"],  // 教育部臺灣客家語常用詞辭典 (g0v moedict-data-hakka export), entry 經濟, 海陸 reading "經濟 海⃞gin⁵³zi¹¹ — 通常指一個國家國民的生產、銷售及分配關係或狀態" https://github.com/g0v/moedict-data-hakka; IPA: Hailu romanization converted with the same mapping as this row's 221 existing cells (g→k, z→ts; tone 53→˥˧, 11→˩˩). It was checked against those cells (e.g. 水 shui²⁴ → ʃui˨˦)
+    zh_cq: ["经济", "tɕin˥ tɕi˨˩˧"],  // MCPDict 重慶 (osfans/MCPDict tools/tables/output/重慶.tsv) "經 tɕin1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Chongqing readings; tone 1=˥, tone 5=˨˩˧ as the row writes them (手机 tɕi˥, 树 su˨˩˧). Same method as the row's 语言 cell
+    zh_tj: ["经济", "tɕiŋ˨˩ tɕi˥˧"],  // MCPDict 天津 "經 tɕiŋ1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Tianjin; row tone 1=˨˩, 5=˥˧ (手机 tɕi˨˩, 克 kʰɤ˥˧)
+    zh_lz: ["经济", "tɕiə̃˧˩ tɕi˩˧"],  // MCPDict 蘭州 "經 tɕiə̃1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Lanzhou; row tone 1=˧˩, 5=˩˧. The row writes ə̃ the same way in 冰 piə̃˧˩
+    zh_zz: ["经济", "tɕiəŋ˨˦ tɕi˧˩˨"],  // MCPDict 開封 (Kaifeng, which the row already uses for 语言) "經 tɕiəŋ1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Kaifeng; row tone 1=˨˦, 5=˧˩˨
+    zh_jh: ["经济", "tɕiŋ˧˩ tsi˦˦"],  // MCPDict 南京 "經 tɕiŋ1; 濟 tsi4" https://github.com/osfans/MCPDict; IPA: MCPDict Nanjing; row 陰平 ˧˩, 去 ˦˦ (树 su˦˦)
+    zh_wh: ["经济", "tɕin˥˥ tɕi˧˥"],  // MCPDict 武漢 "經 tɕin1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Wuhan; row tone 1=˥˥, 5=˧˥
+    zh_xa: ["经济", "tɕiŋ˨˩ tɕi˥˥"],  // MCPDict 西安 (經 tɕiɣ̃1; 濟 tɕi5), final written in row style iŋ as in 冰 piŋ "經 tɕiɣ̃1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Xi'an; row tone 1=˨˩, 5=˥˥. MCPDict's final is kept as given (the row writes 星 ɕiŋ from Wiktionary) [verifier: MCPDict 西安 經 tɕiɣ̃1, 濟 tɕi5 confirmed. But the row writes this -ing rhyme as iŋ (冰 piŋ, 星 ɕiŋ) and never uses MCPDict's ɣ̃, so the final is put into row style. ]
+    zh_db: ["经济", "tɕiŋ˦ tɕi˥˧"],  // MCPDict 哈爾濱 "經 tɕiŋ1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Harbin; row tone 1=˦, 5=˥˧ (手机 tɕi˦)
+    zh_sc: ["经济", "tɕin˥ tɕi˨˩˧"],  // MCPDict 成都 "經 tɕin1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Chengdu; zh_sc writes tone 1 as ˥ and tone 5 as ˨˩˧
+    zh_cd: ["经济", "tɕin˥˥ tɕi˨˩˧"],  // MCPDict 成都 "經 tɕin1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Chengdu; zh_cd writes tone 1 as ˥˥ and tone 5 as ˨˩˧
+    hsn: ["经济", "tɕin˧˧ tsi˦˥"],  // MCPDict 長沙 "經 tɕin1; 濟 tsi5" https://github.com/osfans/MCPDict; IPA: MCPDict Changsha; row tone 1=˧˧, 陰去 5=˦˥
+    gan: ["经济", "tɕin˦˨ tɕi˦˥"],  // MCPDict 南昌 "經 tɕin1 (also tɕiaŋ1, colloquial); 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Nanchang; row tone 1=˦˨, 5=˦˥ (言 ȵiɛn˦˥ in the row's 语言)
+    cjy: ["经济", "tɕiŋ˩ tɕi˦˥"],  // MCPDict 太原 "經 tɕiŋ1; 濟 tɕi5" https://github.com/osfans/MCPDict; IPA: MCPDict Taiyuan; row 平 ˩, 去 ˦˥
+    mnp: ["经济", "keiŋ˥˦ tsi˦˨"],  // MCPDict 建甌 "經 keiŋ1; 濟 tsi8" https://github.com/osfans/MCPDict; IPA: MCPDict Jian'ou; row tone 1=˥˦, 8=˦˨ (力 li˦˨ in the row's 巧克力)
+    lg: ["ebyenfuna", "ebjenfuna"],  // English-Luganda Dictionary v2.0 (archive.org English-lugandaDictionary); Luganda Wikipedia article 'Ebyenfuna mu Buganda Eyedda' "economics ebyenfuna" https://archive.org/details/English-lugandaDictionary; IPA: Regular Luganda orthography, written as the row does (by→bj, as in okulya /okulja)
+    sc: ["economía", "ekonoˈmia"],  // Mario Puddu, Ditzionàriu in línia de sa limba e de sa cultura sarda "economía , nf : acolomia* Definition totu su chi pertocat su trebballu, totu is atividades de trebballu, su produire ... Translations French économie English economy" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/economia; IPA: Regular orthography: c before o = k, the accent marks stress (row elétricu /eˈletriku/).
+    ssw: ["umnotfo", "umnotfo"],  // Multilingual Parliamentary Political Terminology List, South Africa (archive.org); second source: English Wiktionary umnotfo (Swazi) 'economy' "black economic empowerment ... Siswati kuniketa labamnyama emandla kutemnotfo ; socio-economic strategy ... indlelasu yetemnotfonhlalo" https://archive.org/details/multilingual-parliamentary-political-terminology-list-south-africa; IPA: Regular orthography with tf kept as tf, as in the row (umntfwana /umntfwana/). Tone and length are not marked, matching the row.
+    nbl: ["umnotho", "umnotʰo"],  // South African Government, isiNdebele speech page (gov.za/nr/speeches/minister-gugile-nkwint-economic-sectors-employment-and-infrastructure-development-cluster); also the Multilingual Parliamentary Political Terminology List (ngokomnotho, ighinga lezomnotho) "black economic empowerment ... IsiNdebele ukuthuthukiswa kwabanzima ngokomnotho" https://archive.org/details/multilingual-parliamentary-political-terminology-list-south-africa; IPA: Noun umnotho, inside ngoko-mnotho 'economically'. Row conventions: th=tʰ (ithambo /itʰambo/). [verifier: The parliamentary list only has the word inside compounds (ngokomnotho). The isiNdebele gov.za page has the bare noun: 'Umnotho wephasi solo usaqalene namawuruw]
+    gcf: ["lékonomi", "lekonomi"],  // French Wiktionary, translation table of économie (Guadeloupean Creole) "{{trad|gcf|lékonomi}} {{trad|gcf|ékonomi}}" https://fr.wiktionary.org/wiki/économie; IPA: Phonemic GEREC orthography as in the row (difé /dife/): é=/e/, other letters one to one
+    rcf: ["lékonomi", "lekonomi"],  // French Wiktionary, translation table of économie (Réunion Creole) "{{trad|rcf|lékonomi}}" https://fr.wiktionary.org/wiki/économie; IPA: Phonemic Réunion Creole spelling as in the row (dofé /dofe/): é=/e/, other letters one to one
   }
 };

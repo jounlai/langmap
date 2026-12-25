@@ -185,6 +185,10 @@ WORDS.usbstick = {
     fr_be: "key",
     nl_be: "stick",
     eo: "other",
+    mn: "flash",
+    sl: "key",
+    gl: "memory",
+    ca_va: "other",
   },
   family2: {
     en_my: "pen",
@@ -312,5 +316,9 @@ WORDS.usbstick = {
     fr_be: ["clé USB", "kle y ɛs be"],  // fr.wiktionary 'clé USB' (standard French, no regional label) "'''clé USB''' {{pron|kle y.ɛs.be|fr}} {{f}} # Dispositif portable de stockage de données informatiques ayant la taille d'une clé" https://fr.wiktionary.org/wiki/cl%C3%A9_USB; IPA: fr.wiktionary {{pron}}; same as fr cell
     nl_be: ["USB-stick", "y ɛsˈbeːˌstɪk"],  // nl.wiktionary 'USB-stick' "/yʔɛsˈbeʔstɪk/; # klein langwerpig voorwerp dat in een USB-poort wordt gestoken om er gegevens uit te raadplegen of in op te slaan" https://nl.wiktionary.org/wiki/USB-stick; IPA: nl.wiktionary IPA, written like the nl row's cell
     eo: ["memorbastoneto", "memorbastoˈneto"],  // German Wiktionary 'USB-Stick', translation table; ReVo 'memoro' has the related usage 'uzi USB-memorilon' "*{{eo}}: {{Ü|eo|memorbastoneto}} (for: Massenspeicher mit Flash-Speicherchip, über die USB-Schnittstelle verbunden)" https://de.wiktionary.org/wiki/USB-Stick; IPA: Esperanto spelling is fully phonemic, with fixed stress on the second-to-last syllable (row: akvo /ˈakvo, patrino /paˈtrino)
+    mn: ["флаш", "faɮaːʃ"],  // Mongolian Wiktionary (mn.wiktionary.org), entry флаш "флаш — нэр. компь. Компьютер дэх мэдээ мэдээллийг авч явах, хадгалах, зөөвөрлөх зориулалттай төхөөрөмж. Үндэсний бичиг ᠹᠯᠠᠱ; дуудлага [fala:ʃĭ]" https://mn.wiktionary.org/wiki/флаш; IPA: Pronunciation given in the entry, written in the row's style: л=/ɮ/ (халуун /xaɮʊːŋ) [verifier: The entry exists. It is marked 'нэр. компь.' and defined as a device for carrying and storing computer data. Its pronunciation line is [fala:ʃĭ], with an epenth]
+    sl: ["ključek", "ˈkljuːtʃək"],  // Fran.si — SSKJ² (Slovar slovenskega knjižnega jezika, 2nd ed.) s.v. ključek; Sinonimni slovar s.v. USB-ključek "kljúček -čka m (ú) ... 2. prenosna pomnilniška naprava s priklopom USB: podatki so shranjeni na ključku; pomnilniški, spominski ključek / ključek USB" https://fran.si/iskanje?View=1&Query=klju%C4%8Dek; IPA: SSKJ accent kljúček (ú = long stressed u); fleeting e (gen. -čka) is schwa, as in the row's ogenj /ˈɔːɡən/. Route: key
+    gl: ["memoria USB", "meˈmɔɾja u ˈɛse ˈbe"],  // Real Academia Galega, Dicionario s.v. memoria (Memoria USB); IPA: gl.wiktionary memoria /meˈmɔɾja̝/; en.wiktionary Galician letter names ese {{gl-pr|èse}}, be {{gl-pr|bê}} "Memoria USB — Informática. Dispositivo portátil que utiliza un tipo de memoria que se pode reescribir ... que permite almacenar datos e transferilos por medio da súa inserción nun porto USB." https://academia.gal/dicionario/-/termo/busca/memoria; IPA: kaikki/Wiktionary Galician memoria /meˈmɔɾja/; USB read as Galician letter names u, ese, be (same format as the ca/eu rows). Route: memory [verifier: RAG confirms 'Memoria USB — Informática. Dispositivo portátil ...'. The IPA for memoria is confirmed. The letter name ese has an open e: Wiktionary gives gl-pr ]
+    ca_va: ["llapis de memòria", "ˈʎapis de meˈmɔɾia"],  // Acadèmia Valenciana de la Llengua, Diccionari normatiu valencià s.v. llapis (sense 6) and memòria "llapis [ʎápis] ... 6. llapis de memòria m. INFORM. Dispositiu portàtil de dimensions reduïdes que permet emmagatzemar i transportar dades i transferir-les d'un ordinador a un altre." https://www.avl.gva.es/lexicval/?paraula=llapis; IPA: DNV gives the pronunciation [ʎápis] and memòria [memɔ́ɾia]; Valencian de = [de]. Route: pen (pencil)
   },
 };

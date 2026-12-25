@@ -752,6 +752,14 @@ WORDS.small = {
     pban: "plain",
     p_dra: "plain",
     pmng: "plain",
+    gil: "plain",
+    tvl: "plain",
+    fit: "peeni",
+    en_my: "smal",
+    es_pa: "plain",
+    auj: "plain",
+    tru: "saghir",
+    p_kor: "cyak",
   },
   family2: {
     en_sco: "plain",
@@ -1482,5 +1490,13 @@ WORDS.small = {
     pban: ["*-kéè", "-kéè"],  // BLR2 (Bastin, Coupez & Mann 1999) as quoted in Bostoen 2019; Schadeberg 2003; via English Wiktionary Appendix:Proto-Bantu Swadesh list "Bostoen (2019): '74 || *kéè || little, small || 3'; Schadeberg (2003): '[[small]] || *=(kée)kée || Adj. || –BCD––GHJ–LM–P––'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation with tone marks kept, stem hyphen as in the row (*-nénè big)
     p_dra: ["*čin-", "tʃin"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *čin- Meaning: small; Proto-South Dravidian *čin-, Proto-Telugu *cinn-, Proto-Kolami-Gadba *ćin-, Brahui cun-ak" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=small&method_meaning=substring; IPA: Reconstruction notation; č = tʃ
     pmng: ["*baga", "baɡa"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *baga Meaning: young, small; Written Mongolian: baɣa (L 67); Khalkha: baga" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=small&method_meaning=substring; IPA: Reconstruction notation; g = ɡ as in row's fire *gal /ɡal
+    gil: ["uarereke", "uaɾeɾeke"],  // Trussel, Kiribati-English Dictionary (Bingham + Sabatier), archived "uarereke B uaréreke. a. small, little, not much. O uarereke. a. small, puny, not tall, not big." http://web.archive.org/web/2025/https://www.trussel.com/kir/dic/dic_u.htm; IPA: Regular Kiribati spelling; r=ɾ as in the row (ran /ɾan/, raoiroi /ɾaoiɾoi/)
+    tvl: ["fōliki", "foːliki"],  // Wiktionary Appendix:Tuvaluan Swadesh list (no. 32) "32 | small | fōliki" https://en.wiktionary.org/wiki/Appendix:Tuvaluan_Swadesh_list; IPA: row uses macron for long vowels (fetū /fetuː/, tafolā /tafolaː/), no stress
+    fit: ["pieni", "ˈpieni"],  // Wiktionary Appendix:Meänkieli Swadesh list (no. 32) "32 | small | pieni" https://en.wiktionary.org/wiki/Appendix:Meänkieli_Swadesh_list; IPA: regular orthography; row writes ie as ie (siemen /ˈsiemen/, kieli /ˈkieli/)
+    en_my: ["small", "smɔːl"],  // English Wiktionary 'small' "small /smɔːl/ [smoːɫ] (RP)" https://en.wiktionary.org/wiki/small; IPA: Wiktionary RP IPA; row's 'all' /ɔːl/
+    es_pa: ["pequeño", "peˈkeɲo"],  // English Wiktionary 'pequeño' (Spanish) "pequeño — small; little" https://en.wiktionary.org/wiki/pequeño; IPA: Regular Spanish spelling, row style
+    auj: ["məššə́k", "məˈʃːək"],  // Wiktionary Appendix:Awjila Swadesh list (after van Putten 2014) "32 small — məššə́k (stative verb); cf. 185 good — bàhi (stative verb)" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: Row convention (aqəṭṭùš /aqəˈtˤːuʃ/); stative verb like the row's good bàhi
+    tru: ["ܙܥܘܪܐ", "zʕuro"],  // English Wiktionary, Turoyo entry ܙܥܘܪܐ "ܙܥܘܪܳܐ — small, little; IPA /zʕuro/ (sg.), /zʕurto/ (f.), /zʕure/ (pl.)" https://en.wiktionary.org/wiki/ܙܥܘܪܐ; IPA: Wiktionary IPA
+    p_kor: ["*cyak-", "tʃjak"],  // Starostin, Dybo & Mudrak EDAL, StarLing Korean etymology database (koret), citing Nam 419, 425 and KED 1386 "Proto-Korean: *čjāk-, *čjǝ̄k- Meaning: small Russian meaning: маленький Modern Korean: čak- Middle Korean: čjāk-, čjǝ̄k- Comments: Nam 419, 425, KED 1386." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=small&method_meaning=substring; IPA: Written the way the row writes koret forms: pitch and length marks dropped, č written c (row *cu- /tʃu), j written y in the surface and j in the IPA (row *spyə /spjə), and the stem hyphen dropped from the IPA. The first variant is used.
   }
 };

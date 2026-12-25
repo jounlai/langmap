@@ -1203,6 +1203,7 @@ WORDS.sleep = {
     mpt: "plain",
     dsh: "plain",
     pkar: "plain",
+    awa: "swep",
   },
   family2: {
     gu: "plain",
@@ -2456,5 +2457,6 @@ WORDS.sleep = {
     mpt: ["ãra", "ãra"],  // Lexibank transnewguineaorg (CLDF forms.csv, Mian, concept 85_tosleep), underlying source McElhanon & Voorhoeve 1970 (The Trans-New Guinea Phylum: Explorations in Deep-Level Genetic Relationships) "mian,85_tosleep,ãra, segments 'ã r a', Source mcelhanon_and_voorhoeve1970 (same list gives mother awok, water ok)" https://github.com/lexibank/transnewguineaorg/blob/master/cldf/forms.csv; IPA: IPA from the dataset segments ã r a. The row's other cells match this list's style (mother awǒk/awok, eat dowon). Caveat: the row's water aai /aˤiː follows Fedden's later Mian grammar, which this cell could not be checked against.
     dsh: ["ɗiinab", "ɗiːnab"],  // Daasanach Dictionary (Webonary) "ʼdíínab V You(sg) sleep! lala BV IMP(SG); ʼdiináa you all sleep" https://www.webonary.org/daasanach/; IPA: dictionary ʼd = ɗ (its own IPA ʼdabáan ɗə̀báː̀n), row writes ɗ (kuɗ); double vowel → ː; dictionary citation form (imperative sg)
     pkar: ["*ʒ́in-", "dzin"],  // StarLing Kartvelian etymology database (/data/kart/kartet) "Proto-Kartvelian: *ʒ́in- / *ʒ́il- ... English meaning: to sleep Georgian: ʒin- 'to sleep', ʒil- 'sleep (n.)' Megrel: (n)ǯir- ..." https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2fkart%2fkartet&text_meaning=sleep&method_meaning=substring; IPA: Reconstruction notation; row renders ʒ as dz (*ʒec₁xl- → dzetsxl) and drops the series mark/hyphen
+    awa: ["सोइब", "soːib"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "सोइब क्रि० अ० सोना [the OCR reads घोना]; प्रे०-वाइब,-उब; सं० स्वप्; also अन (न)--सोइब (सोना)" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading; same -इब form as धोइब
   },
 };

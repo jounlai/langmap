@@ -1228,6 +1228,7 @@ WORDS.head = {
     gmy: "kerh",
     yug: "plain",
     elx: "plain",
+    pafa: "ras",
   },
   family2: {
     zh_kf: "nao",
@@ -2478,5 +2479,6 @@ WORDS.head = {
     gmy: ["𐀏𐀨𐀀𐀠", "kraːhapʰi"],  // IE-CoR (iecor.clld.org), meaning 'head', Greek: Mycenaean, lexeme ka-ra-a-pi, cognate set *k̑er- (PIE) "Greek: Mycenaean | ka-ra-a-pi | kraːhat-pʰi | *k̑er- [Proto-Indo-European]" https://iecor.clld.org/parameters/head; IPA: Phonemic form from IE-CoR, 'kraːhat-pʰi'. I removed the morpheme hyphen and the underlying stem-final -t-, which is not written in ka-ra-a-pi, giving the usual reading krāhaphi. This is an inflected form (instrumental plural), and the row already uses one: foot = po-de /podei, a dative. Linear B signs: ka 𐀏, ra 𐀨, a 𐀀, pi 𐀠.
     yug: ["чыʼ", "tʃɨʔ"],  // StarLing Yenisseian etymological database (Starostin, /data/yenisey/yenet), entry PY *c[ɨ]ʔG- 'head', citing Werner 1, 167 and SSE 214 "Proto-Yenisseian: *c[ɨ]ʔG- ... Meaning: head Ket: tɨʔ Yug: čɨʔ Kottish: tagai, takai" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cyenisey%5Cyenet&first=1&text_meaning=head&method_meaning=substring; IPA: Phonemic transcription in the source (čɨʔ); č rendered tʃ and ʔ written as ʼ in Cyrillic, following the row's existing convention (чип /tʃip, биʼӈ /biʔŋ)
     elx: ["𒊌𒆪", "ukːu"],  // IDS (Intercontinental Dictionary Series), Elamite list by Václav Blažek, item 4.200 'head', underlying source Hinz & Koch 1987 Elamisches Wörterbuch (EW 1209–1210) "head: ukku; uk-ku (ME); uk-gi = ukku.e (NE, AchE) — 'Source: EW 1209-1210.'" https://ids.clld.org/contributions/216; IPA: IDS phonemic form ukku. The geminate is written kː the way this row writes eye 𒌅𒆠 /tukːi. The cuneiform follows the Middle Elamite spelling uk-ku that IDS gives: sign UG/UK 𒊌 (U+1228C, values ug/uk) plus KU 𒆪.
+    pafa: ["*raʔ(i)s-", "raʔ(i)s"],  // StarLing Afroasiatic etymology database (afaset, Militarev/Stolbova) "Proto-Afro-Asiatic: *raʔ(i)s- Meaning: head Semitic: *raʔ(i)š- 'head'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=head&method_meaning=substring; IPA: Reconstruction notation with the hyphen dropped; the optional vowel stays in brackets, as the p_sit row does (ti(j)). Low-medium: the database lists only a Semitic reflex for this entry. The alternative *gVl(gVl)- 'head; skull' has the unspecified vowel V.
   },
 };

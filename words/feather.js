@@ -697,6 +697,27 @@ WORDS.feather = {
     ar_ps: "rish",
     xqa: "plain",
     nmn: "plain",
+    ar_lev: "rish",
+    ar_gulf: "rish",
+    ar_sd: "rish",
+    arq: "rish",
+    bem: "plain",
+    lg: "plain",
+    kri: "peth",
+    bew: "bulu",
+    yue_zs: "mao",
+    nan_pn: "mao",
+    xsr: "plain",
+    kfa: "plain",
+    rm: "pluma",
+    xal: "plain",
+    yai: "plain",
+    atj: "mikwana",
+    egy_dem: "plain",
+    cop: "plain",
+    ohu: "tulka",
+    p_kor: "cich",
+    pafa: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1366,5 +1387,26 @@ WORDS.feather = {
     ar_ps: ["ريشة", "ˈriːʃe"],  // Spoer & Haddad, Manual of Palestinean Arabic for Self-Instruction (Jerusalem 1909), archive.org manualofpalestin00spoeuoft "English-Arabic glossary: "feather reeshe"; vocabulary list: "reeshe — feather"" https://archive.org/details/manualofpalestin00spoeuoft; IPA: Spoer's transcription reeshe (ee = long i). The row writes ta marbuta as -e (ˈʕadˤme, ˈʔahwe)
     xqa: ["yüg", "jyɡ"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *jüg Meaning: feather Russian meaning: перо Karakhanid: jüg (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=feather; IPA: row writes j as y (yi- /ji); ü = y
     nmn: ["gǀqhùã", "ɡǀqʰuã"],  // StarLing xooet *ɡ|qhu-ã 'hair, feather' (Traill) "Proto-Taa: *ɡ|qhu Stems: *ɡ|qhu-ã Meaning: hair, feather ... !Xoong: ɡ|qhùã, ɡ|qhûã 2 II" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=feather; IPA: h after click = aspiration (row ǃqhàa /ǃqʰaː), tone dropped; one word for hair and feather [verifier: Word confirmed: !Xoong ɡ|qhùã. The row writes the voiced click prefix in the surface with ASCII g (breast gǂqhèẽ /ɡǂqʰeẽ), so the surface ɡ (U+0261) becomes g. ]
+    ar_lev: ["ريشة", "ˈriːʃe"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), English-Arabic vocabulary "feather, n. rishi p. rish c. p. riesh." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: source transcription rīshi; ta marbuta as -e per row (فراشة faˈɾaːʃe)
+    ar_gulf: ["ريشة", "riːʃa"],  // Rosetta Project, Gulf Arabic (afb) Swadesh list "feather: riiʃa" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: source transcription riiʃa
+    ar_sd: ["ريش", "riːʃ"],  // Amery, English-Arabic Vocabulary for the Anglo-Egyptian Sudan (Cairo 1905) "Feather. Rish; — duster. Manafid rish" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transcription Rish (collective)
+    arq: ["ريشة", "riːʃa"],  // Rosetta Project, Algerian Spoken Arabic Swadesh list "feather: riʃa" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; yāʾ written long iː per row (كبير kbiːr)
+    bem: ["isako", "isako"],  // GATITOS en_bem.tsv (Jones et al. 2023) "feather isako" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bem.tsv; IPA: Bemba spelling read letter for letter, as the row does (ifupa ifupa)
+    lg: ["ekyoya", "etʃoja"],  // GATITOS en_lg.tsv "feather ekyoya" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_lg.tsv; IPA: row rule ky = tʃ (ekitabo etʃitabo, kyokoleeti tʃokoleːti)
+    kri: ["fɛda", "fɛda"],  // GATITOS en_kri.tsv "feather fɛda" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling; no stress mark, as the row's bɔta bɔta
+    bew: ["bulu", "bulu"],  // GATITOS en_bew.tsv "feather bulu" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: Betawi spelling read letter for letter
+    yue_zs: ["毛", "mou˥˩"],  // MCPDict 中山 毛 mou4; Wiktionary Module:dialect synonyms/zh/毛 'hair; fur; feather' "中山 毛 mou4" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E6%AF%9B; IPA: The same reading as the Han Map yue_zs value for 毛 mou˥˩. One word for hair, fur and feather, which the meaning note allows
+    nan_pn: ["毛", "mɔ˨˧"],  // MCPDict 檳城閩南話 毛 mɔ̃2 (nasality after m- is predictable; written mɔ as in the row's 頭毛 /tʰau˨˧ mɔ˨˧/ and 紅毛茄, and en.wiktionary Penang IPA mɔ²³) https://en.wiktionary.org/wiki/%E6%AF%9B; IPA: Penang tone 2 = ˨˧
+    xsr: ["སྤུ", "pu"],  // Tournadre et al. 2009 Sherpa dictionary (main entries) "སྤུ། pû [n.] fur, feather" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; diacritic marks tone only (cf. chhù 'water' = row ཆུ /tɕʰu/)
+    kfa: ["ಪುಕ್ಕ", "pukka"],  // Kaipudi Pustaka (Kodava-Kannada-English), p.49 (birds; same page gives row's ಮುಟ್ಟೆ egg) "ಪುಕ್ಕ | ಪುಕ್ಕ | Feather" https://archive.org/details/dli.language.0404; IPA: Kannada-script reading
+    rm: ["plima", "ˈplima"],  // Pledari Grond, Rumantsch Grischun, search 'Feder' "Feder → plima (also penna); Federball → ballaplimas" https://www.pledarigrond.ch/rumantschgrischun/; IPA: RG orthography, penultimate stress
+    xal: ["өдн", "ødn̩"],  // Russian Wiktionary entry өдн (Kalmyk) + English Wiktionary 'feather' translation table "өдн — (зоол.) перо; en.wiktionary feather: Kalmyk өдн (ödn)" https://ru.wiktionary.org/wiki/өдн; IPA: Kalmyk Cyrillic ө=ø, final -н syllabic as in row үүлн /yːln̩, усн /usn̩
+    yai: ["bol", "bol"],  // English Wiktionary бол (Yaghnobi), citing Andreev & Peshchereva Yaghnobi texts/dictionary "бол — 1. wing 2. feather (alt. form бал, Kashi)" https://en.wiktionary.org/wiki/бол; IPA: same word as the row's wing cell bol /bol
+    atj: ["mikon", "mikon"],  // French Wiktionary, entry plume, translations table "Atikamekw : {{trad-|atj|mikon}} (under plume 'feather')" https://fr.wiktionary.org/wiki/plume; IPA: Atikamekw Latin orthography is phonemic and the row reads it letter for letter (nipi /nipi, okawi /okawi); m-i-k-o-n → /mikon/
+    egy_dem: ["mḥj.t", "meːhe"],  // Coptic Dictionary Online (TLA), entry C2305 ⲙⲏϩⲉ, etymology field (TLA Demotic lemma d2626) "ⲙⲏϩⲉ / ⲙⲉϩⲉ (S), ⲙⲉϩⲓ (B) 'feather'; etym: egy_lemma mḥ.t, demo_num d2626, demo_lemma mḥj(.t), english 'feather', german 'Feder; Wedel'" https://coptic-dictionary.org/entry/C2305; IPA: Voiced through the Sahidic Coptic outcome ⲙⲏϩⲉ, following the row convention (rmṯ /roːme/)
+    cop: ["ⲙⲏϩⲉ", "meːhe"],  // Coptic Dictionary Online (TLA), entry C2305 (Crum CD 211a; KoptHWb 110) "ⲙⲏϩⲉ (S), ⲙⲉϩⲉ (S), ⲙⲉϩⲓ (B): 'feather ; lancet'" https://coptic-dictionary.org/entry/C2305; IPA: The row reads Sahidic letters regularly: ⲏ = eː and final ⲉ = e (ⲣⲱⲙⲉ /roːme/), ϩ = h
+    ohu: ["toll", "tolː"],  // Új magyar etimológiai szótár (ÚESz), entry toll (uesz-T.pdf) "toll A: 1316 ? Tulus [szn.]; 1395 k. toul (BesztSzj. 1221.); 1405 k. tal (SchlSzj. 1808.); 1416 u./¹ tollain (BécsiK. 324) J: 1. 'a szárnyasok testét borító képződmény | Feder 〈der Vögel〉'" https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Regular spelling. Double ll is a geminate, written with ː as the row writes ènni /ɛnːi/
+    p_kor: ["*cicʰ", "tʃitʃʰ"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 445, 446 "Proto-Korean: *číčh Meaning: feather Russian meaning: перо Middle Korean: čís, číčh" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=feather&method_meaning=substring; IPA: Tone dropped; č → c/tʃ and h-aspiration → ʰ as in the row (*čhắ- → *cʰʌ- / tʃʰʌ; *níph → *nipʰ)
+    pafa: ["*ball-", "ball"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *ball- Meaning: feather, wing Semitic: *nu-ball- 'eagle's feather' Berber: *bulbul 'feather' ... Saho-Afar: *bal- 'feather' ... High East Cushitic: *ball(aʔ)- 'feather' Omotic: *bal- 'feather'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=feather&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
   }
 };

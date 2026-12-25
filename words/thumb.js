@@ -811,6 +811,9 @@ WORDS.thumb = {
     tiw: "plain",
     egy_dem: "plain",
     fax: "pollex",
+    zh_han: "plain",
+    p_tun: "plain",
+    pkar: "plain",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1580,5 +1583,8 @@ WORDS.thumb = {
     tiw: ["kirikurti", "kiɾikuɾti"],  // Tiwi Lexicon (AuSIL, ausil.org/Dictionary/Tiwi/lexicon), printed copy on archive.org 'tiwidictionary' "kirikurti Variant: kirikuti. noun, thumb. Morph: kiri-'hand' +-kurti 'digit'." https://archive.org/details/tiwidictionary; IPA: The row's regular orthography mapping (rr/r→ɾ, rt→ɾt, as in pulaɾti, kiluwaɾti)
     egy_dem: ["ꜥn(e).t", "iːne"],  // Coptic Dictionary Online (KELLIA/TLA), entry C932 ⲉⲓⲛⲉ, etymology field (TLA Demotic lemma d983) "C932 ⲉⲓⲛⲉ N 'thumb; great toe'; etym: egy_lemma ꜥn.t, demo_lemma 'ꜥn(e).t' d983, english 'claw; talon; thumb' (de 'Nagel; Kralle; Daumen')" https://coptic-dictionary.org/entry.cgi?tla=C932; IPA: Coptic reflex ⲉⲓⲛⲉ read as the cop row's thumb cell /iːne/; surface is TLA's Demotic lemma as given
     fax: ["pulgar", "pulˈɡaɾ"],  // Valeš, Diccionariu de A Fala (2022), archive.org "pulgar m. [LMV] pulgar. | pulgar m. pulgar [LMV]" https://archive.org/details/diccionariu-a-fala-2022; IPA: Regular spelling: final-consonant word with final stress, like the row's cumel kuˈmel and bebel beˈbel
+    zh_han: ["拇", "m(h)wā́"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 拇 ... Western Han Chinese: m(h)wā́ Eastern Han Chinese: m(h)wā́ ... English meaning: big toe Russian meaning[s]: большой палец" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E6%8B%87; IPA: Starostin's Eastern Han reading copied as printed, as the row does (e.g. 地震 lheh ćǝnh)
+    p_tun: ["*peru-", "peru"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 354 "Proto-Tungus-Manchu: *peru- Meaning: thumb Russian meaning: большой палец Evenki: huruɣučēn ... Literary Manchu: ferxe ... Nanai: perxe" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=thumb&method_meaning=substring; IPA: Reconstruction notation, read as written; root hyphen dropped in IPA as in the row (*xürgü → xyrɡy)
+    pkar: ["*ćer-", "tser"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 228, EWK 461-462 "Proto-Kartvelian: *ćer- Russian meaning: большой палец English meaning: thumb Georgian: cer- Megrel: čanǯ-i-ḳit- Svan: čer-šd-ōl" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=thumb&method_meaning=substring; IPA: Reconstruction notation; ć → ts as in the row
   },
 };

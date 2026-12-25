@@ -839,6 +839,11 @@ WORDS.monkey = {
     p_tun: "plain",
     pmng: "becin",
     p_jpn: "saru",
+    sg: "plain",
+    her: "plain",
+    lld: "simia",
+    gay: "plain",
+    juc: "plain",
   },
   family2: {
     ln: "nkima",
@@ -1636,5 +1641,10 @@ WORDS.monkey = {
     p_tun: ["*bońa", "boɲa"],  // Starostin, Dybo & Mudrak, EDAL Tungus-Manchu etymology (starlingdb.org /data/alt/tunget) "Proto-Tungus-Manchu: *bońa Meaning: a big monkey ... Spoken Manchu: moni 'monkey'; Literary Manchu: bońo, mońo; Jurchen: bo-noŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=monkey&method_meaning=substring; IPA: Row converts ń → ɲ (*tuńga → tuɲɡa)
     pmng: ["*mečin", "metʃin"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *mečin ... Meaning: monkey. Written Mongolian: meči(n) (L 531) Middle Mongolian: sor-mǝči (IM) Khalkha: meč Buriat: meše(n) ... Monguor: mećin (SM 237)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=monkey; IPA: Reconstruction as printed; row writes č as tʃ (blood *čisun /tʃisun)
     p_jpn: ["*saru", "saru"],  // Martin 1987 (JLTT 518) via StarLing Japanese etymology database (japet) "Proto-Japanese: *sàrû ... Meaning: monkey. Old Japanese: saru Middle Japanese: sàrú Tokyo: sáru Kyoto: sàrû Comments: JLTT 518." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\japet&text_meaning=monkey; IPA: Segmental reconstruction; row writes no accent marks, so Martin's pitch marks are left out
+    sg: ["makâko", "makako"],  // SIL Webonary Sango dictionary "makâko [ma.ka.ko] n :: singe (expr. kobêla tî makâko)" https://cloud-api.webonary.org/v1/search/entry/sango?text=singe; IPA: Dictionary phonetic form ma.ka.ko; tone mark kept in the surface as the row does (dutï, kötä)
+    her: ["ondjima", "ondʒima"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Monkey, n. O-ndyima." https://archive.org/details/11646920bsb; IPA: Kolbe's dy is modern dj = /dʒ/ in the row (ondjuwo /ondʒuwo/, ondjira /ondʒira/)
+    lld: ["scimia", "ˈʃimia"],  // Vocabolar dl ladin leterar, Wikisource, entry scimia "scimia ... grd. scimia ... Ⓘ scimmia Ⓓ Affe" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/Sa-se; IPA: sc before i=/ʃ/ (pësc /pəʃ/), -ia as in the row's India /ˈindia/ and domenia /doˈmenia/
+    gay: ["muni", "muni"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), example sentences under buntut and rupa "monyet == panjang. muni muki nam; ... seperti monyet ... lagu muni" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_I.pdf; IPA: plain vowels and consonants, read as the row reads them
+    juc: ["bonong", "bonoŋ"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *bońa, Jurchen after Kiyose no. 151 "Proto-Tungus-Manchu: *bońa Meaning: a big monkey Russian meaning: большая обезьяна Spoken Manchu: moni 'monkey' (2212) ... Literary Manchu: bońo, mońo Jurchen: bo-noŋ (151)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=monkey&method_meaning=substring; IPA: Kiyose's transcription bo-noŋ, hyphen dropped. The surface writes ŋ as ng, as the row does (giranggi /ɡiraŋɡi/).
   },
 };

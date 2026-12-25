@@ -705,6 +705,28 @@ WORDS.hear = {
     bdq: "plain",
     pmng: "plain",
     juc: "doldi",
+    acw: "samaa",
+    es_cr: "audire",
+    es_hn: "audire",
+    es_ni: "audire",
+    es_sv: "audire",
+    es_bo: "audire",
+    es_py: "audire",
+    fr_sn: "intendere",
+    pt_mz: "audire",
+    pmy: "deger",
+    pnt: "hauz",
+    gsw_als: "hauz",
+    mdr: "plain",
+    abs: "deger",
+    an: "sentire",
+    nrf: "audire",
+    niu: "deger",
+    swb: "plain",
+    pmay: "plain",
+    pkar: "plain",
+    p_kor: "tut",
+    pmh: "klew",
   },
   routes: {
     hauz: {"color":"#2563eb","emoji":"👂","en":"Proto-Indo-European *h₂ḱh₂owsyéti (hear, hören, ακούω)","ja":"印欧祖語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","ko":"인도유럽 조어 *h₂ḱh₂owsyéti (hear, hören, ακούω)","zh":"原始印欧语 *h₂ḱh₂owsyéti (hear, hören, ακούω)","yue":"原始印歐語 *h₂ḱh₂owsyéti (hear, hören, ακούω)","vi":"tiếng Ấn-Âu nguyên thủy *h₂ḱh₂owsyéti (hear, hören, ακούω)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂ḱh₂owsyéti (hear, hören, ακούω)","id":"Proto-Indo-Eropa *h₂ḱh₂owsyéti (hear, hören, ακούω)","hi":"आदि-हिंद-यूरोपीय *h₂ḱh₂owsyéti (hear, hören, ακούω)","de":"urindogermanisch *h₂ḱh₂owsyéti (hear, hören, ακούω)","fr":"le proto-indo-européen *h₂ḱh₂owsyéti (hear, hören, ακούω)","it":"il protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","es":"el protoindoeuropeo *h₂ḱh₂owsyéti (hear, hören, ακούω)","pt":"o proto-indo-europeu *h₂ḱh₂owsyéti (hear, hören, ακούω)","ru":"праиндоевропейское *h₂ḱh₂owsyéti (hear, hören, ακούω)","uk":"праіндоєвропейське *h₂ḱh₂owsyéti (hear, hören, ακούω)","ar":"الهندية الأوروبية الأم *h₂ḱh₂owsyéti (hear، hören، ακούω)","he":"הפרוטו-הודו-אירופית *h₂ḱh₂owsyéti (hear, hören, ακούω)","sw":"Kihindi-Kiulaya asilia *h₂ḱh₂owsyéti (hear, hören, ακούω)"},
@@ -1380,5 +1402,27 @@ WORDS.hear = {
     bdq: ["kơtơ̆ng", "kətəŋ"],  // Banker, Banker & Siu Mo 1979, Bahnar Dictionary (SIL), via SEAlang Mon-Khmer Languages Database "hear | kətəŋ | Bahnar [Golar] / [Kontum] / [Pleiku] | Ban1979:C:888" http://sealang.net/monkhmer/database/; IPA: IPA kətəŋ from Banker 1979, the same in all three dialects. The surface is the Bahnar spelling (ơ = ə, breve on the short vowel, ng = ŋ). It is written by rule because the database gives only IPA.
     pmng: ["*sonos-", "sonos"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *sonos- ... Meaning: hear ... Written Mongolian: sonus- Middle Mongolian: sonos- (HY 32, SH)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=hear; IPA: reconstruction notation
     juc: ["doldi", "doldi"],  // StarLing Tungus-Manchu etymology database (tunget), Jurchen forms after Kiyose 1977 "Proto-Tungus-Manchu: *dōldī- Meaning: to hear ... Jurchen: doldi-sun (351), doldi-u (354)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=to%20hear; IPA: Jurchen transliteration stem, row style (dedu /dədu, umi /umi)
+    acw: ["يسمع", "jismaʕ"],  // FSI, Saudi Arabic Urban Hijazi Dialect: Basic Course, Vocabulary Notes "simi9, yisma9 — hear; 'I heard simi9t'" https://archive.org/details/micro_IA41153006_0711; IPA: Imperfect yisma9 (9 = ʕ); row cites imperfect (ياكل jaːkil)
+    es_cr: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org Spanish extract "oír Verb IPA: /oˈiɾ/, [oˈiɾ] … Inherited from Old Spanish oir, from Latin audīre" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA; pan-Hispanic standard verb, same as sibling es_mx/es_gt rows (oˈiɾ); infinitive as row's comer
+    es_hn: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org "oír Verb IPA: /oˈiɾ/, [oˈiɾ]" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA; no regional variants for this word
+    es_ni: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org "oír Verb IPA: /oˈiɾ/, [oˈiɾ]" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA
+    es_sv: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org "oír Verb IPA: /oˈiɾ/, [oˈiɾ]" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA
+    es_bo: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org "oír Verb IPA: /oˈiɾ/, [oˈiɾ]" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA (no ll/s in the word, so no Andean variant)
+    es_py: ["oír", "oˈiɾ"],  // en.Wiktionary 'oír' (Spanish), via kaikki.org "oír Verb IPA: /oˈiɾ/, [oˈiɾ]" https://kaikki.org/dictionary/Spanish/meaning/o/oí/oír.html; IPA: Wiktionary IPA
+    fr_sn: ["entendre", "ɑ̃tɑ̃dʁ"],  // en.Wiktionary 'entendre' (French), via kaikki.org French extract "entendre — IPA: /ɑ̃.tɑ̃dʁ/ — to hear" https://kaikki.org/dictionary/French/meaning/e/en/entendre.html; IPA: Wiktionary IPA without syllable dot; row reproduces metropolitan forms (fr/fr_ci have entendre ɑ̃tɑ̃dʁ)
+    pt_mz: ["ouvir", "oˈviɾ"],  // en.Wiktionary 'ouvir' (Portuguese), via kaikki.org "ouvir … /o(w)ˈviɾ/ [Portugal] … (transitive) to hear (to perceive with the ear, without necessarily paying attention to it)" https://kaikki.org/dictionary/Portuguese/meaning/o/ou/ouvir.html; IPA: Wiktionary Portugal IPA (row follows European norm, as pt row ouvir oˈviɾ); infinitive as row's comer
+    pmy: ["dengar", "dɛˈŋɐr"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "dengar dɛ.ˈŋɐr̥ v.bi hear" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA (devoicing diacritic dropped)
+    pnt: ["ακούω", "aˈkuo"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 13130 "ακούω [Ρήμα] Γραφή στην Ποντιακή: ακούω Προφορά: ακούω — ακούω, εισακούω" https://linguapontica.gr/word/?id=13130; IPA: Source gives pronunciation (Προφορά) ακούω; regular Greek reading with stress on ού
+    gsw_als: ["heere", "heːrə"],  // Martin & Lienhart, ElsWB I 368b, entry hören (Wörterbuchnetz lemid H01308) "hören [hérə fast allg.; hêrə M. Str. Wh.] 1. hören. Er hört üwel Z." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=H01308; IPA: ElsWB Strasbourg form hêrə (ê = long e); surface is the Alsatian respelling of that form, as the row's gën respells kæn
+    mdr: ["mappeqranni", "mapːeʔranːi"],  // English Wiktionary, entry 'mappeqranni' (Mandar), citing Sagitta's Mandar word list p.18 "mappeqranni — IPA /mapːeʔranːi/ — verb: to hear" https://en.wiktionary.org/wiki/mappeqranni; IPA: Wiktionary pronunciation section; matches the row's style (q=ʔ, long consonants as ː)
+    abs: ["dangar", "daŋar"],  // English Wiktionary, entry 'dangar' (Ambonese Malay) "dangar — verb — to hear, listen to. 'Ada dangar dia manyanyi sa.' Just listening to him singing." https://en.wiktionary.org/wiki/dangar; IPA: Regular Ambon Malay orthography as the row uses it (ng = ŋ), e.g. bulang /bulaŋ/
+    an: ["sentir", "senˈtiɾ"],  // Wiktionary Appendix:Aragonese Swadesh list (no. 102) "102 | to hear | sentir" https://en.wiktionary.org/wiki/Appendix:Aragonese_Swadesh_list; IPA: regular Aragonese orthography, infinitive pattern as in row (dormir /doɾˈmiɾ/)
+    nrf: ["ouï", "wi"],  // English Wiktionary via Kaikki (Norman dump), entry ouï tagged Jersey "ouï verb: to hear (Jersey). From Old French oïr, from Latin audīre" https://kaikki.org/dictionary/Norman/; IPA: row spelling rule ou before a vowel = w (ouothelle /wɔðɛl/, ouaîsé /wɛze/). No dictionary IPA
+    niu: ["logona", "loŋona"],  // POLLEX-Online (Greenhill & Clark), Niue reflex of AN *ROGO.1A, citing Sperlich 1997 Niue Dictionary "Niue | AN.ROGO.1A | Logona | To hear, sense" https://pollex.org.nz/search/?query=hear&field=entry; IPA: Regular Niuean spelling as the row already uses it: g = /ŋ/ (lagi /laŋi/), the other letters as written
+    swb: ["ukia", "ukia"],  // French Wiktionary entry ukia (shimaoré, from ylangue import); English Wiktionary translation table of 'hear' (Maore Comorian: kia, alt=ukia) "ukia (verbe, swb) # Entendre." https://fr.wiktionary.org/wiki/ukia; IPA: Regular Latin orthography as the row uses it for verbs in u- infinitive (ula /ula, unwa /unwa).
+    pmay: ["*ʔabʼ.i", "ʔaɓi"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section HEAR, p. 210 "HEAR — pM *7ab'.i [multiple reconstructions]: TZO a7i vt 'oír, sentir'; CHJ ab'i vt 'oír, sentir'; MCH 7ab'i7 vt 'oir, escuchar, entender, sentir'; MAM b'i vt 'oír, sentir'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 is written ʔ and b' as bʼ→ɓ, and the morpheme dot is dropped in IPA. This follows the row's existing Kaufman cells (*tyaq.iinh /tʲaqiːŋ; *bʼaaq /ɓaːq).
+    pkar: ["*sem-", "sem"],  // Starostin, StarLing Kartvelian etymology database (kartet; ЭСКЯ 164-165, EWK 296-297) "Proto-Kartvelian: *sem- ... Russian meaning: слышать English meaning: to hear Georgian: sem-, sm- Megrel: sim-, sǝm- Svan: sǝm-, sim-, sm- Laz: sim-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=hear&method_meaning=substring; IPA: Reconstruction notation as printed
+    p_kor: ["*tɨd-", "tɨd"],  // Starostin, StarLing Korean etymology database (koret; Nam 173, KED 532) "Proto-Korean: *tɨ̀d- ... Meaning: to hear Russian meaning: слышать Modern Korean: tɨt- (-r-) Middle Korean: tɨ̀t- (-r-)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&first=1&text_meaning=hear&method_meaning=substring; IPA: Reconstruction as printed, tone dropped; verb root with hyphen like the row's *ɨrp- 'sing'
+    pmh: ["सुण", "suɳa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 914 (DSAL) "सुण suṇa सक श्रु सुनना। सुणइ, सुणेइ (हे ४, ५८; २४१; महा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%B8%E0%A5%81%E0%A4%A3&searchhws=yes; IPA: Regular Devanagari reading; verb stem like the row's मर /mara
   }
 };

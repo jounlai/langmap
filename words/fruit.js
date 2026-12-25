@@ -680,6 +680,23 @@ WORDS.fruit = {
     liv: "plain",
     cay: "plain",
     p_dra: "plain",
+    wuu: "guo",
+    hak_cn: "guo",
+    ar_lev: "fakiha",
+    hak_hl: "guo",
+    gwc: "plain",
+    ksh: "fructus",
+    her: "plain",
+    nch: "plain",
+    lzz: "plain",
+    rup: "plain",
+    pmt: "buaq",
+    cak: "plain",
+    itz: "plain",
+    lkt: "plain",
+    p_viet: "plej",
+    p_aav: "plej",
+    pmh: "phala",
   },
   family2: {
     tl: "fructus",
@@ -1330,5 +1347,22 @@ WORDS.fruit = {
     liv: ["pūvīļa", "ˈpuːˌviːʎɑ"],  // GiellaLT dict-fin-liv (N_finliv.xml) + English Wiktionary 'pūvīļa' "fin-liv: hedelmä → pūvīļa; Wiktionary: pūvīļa, noun, fruit (that grows on trees, bushes, etc.), /ˈpuːˌviːʎɑ/, pū (tree) + vīļa (crop)" https://github.com/giellalt/dict-fin-liv; IPA: Wiktionary pronunciation
     cay: ["ohyaʼ", "ohjaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, Noun dictionary "[ahya] ohyaˀ ‘fruit’" https://langsci-press.org/catalog/book/398; IPA: Cayuga orthography as in row (y = j, ˀ = ʔ)
     p_dra: ["*kāj-", "kaːj"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *kāj- Meaning: fruit; bear fruit" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=fruit&method_meaning=substring; IPA: Reconstruction notation; j = j as in row's hair *majir /majir
+    wuu: ["水果", "sz̩˧˧ ku˦˦"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Shanghai) + en.wiktionary 水果 zh-pron (Wu, Shanghai) "["Shanghai"] = { "水果" }; 水果 (Shanghai) Wugniu: 5sy-ku5; Sinological IPA (Shanghai): /sɹ̩³³ ku⁴⁴/" https://en.wiktionary.org/wiki/水果; IPA: Wiktionary Shanghai IPA with tone sandhi (33-44), as the row's other compounds (背脊 pe˧˧ tɕiɪʔ˦˦); syllabic ɹ̩ written sz̩ as in the row's 水 sz̩˧˥
+    hak_cn: ["生果", "saŋ˦ kuo˧˩"],  // en.wiktionary Module:dialect synonyms/zh/水果 (Meixian) + en.wiktionary 生果 zh-pron (Hakka, Meixian); MCPDict 梅縣 生 saŋ1, 果 kuo3 "["Meixian"] = { "生果", "青果", "果作", "水果" }; 生果 (Meixian, Guangdong): sang1 guo3, Sinological IPA: /saŋ⁴⁴⁻³⁵ kuo³¹/" https://en.wiktionary.org/wiki/生果; IPA: Wiktionary Meixian IPA, citation tones (陰平 44 written ˦ as in the row's 阿姆 a˦ me˦; 上聲 31 = ˧˩ as row 水 sui˧˩)
+    ar_lev: ["فاكهة", "ˈfæːkhɛ"],  // en.wiktionary فاكهة (South Levantine Arabic): tr. fākha, IPA [ˈfɛkhɛ], [ˈfæːkhɛ], 'fruit' "South Levantine Arabic فاكهة (fākha) noun: fruit — [ˈfɛkhɛ], [ˈfæːkhɛ]" https://en.wiktionary.org/wiki/فاكهة; IPA: Wiktionary South Levantine phonetic transcription (long-vowel variant), stress mark dropped as row samples have none on naːɾ/ʔimm [verifier: Confirmed. I put the stress mark back to match Wiktionary and the row, which marks stress on two-syllable words (ˈsama, ˈsane, ˈneʒme). The sibling ar_jo row al]
+    hak_hl: ["果子", "ko˨˦ tsɨ˨˦"],  // 教育部臺灣客語辭典, entry 果子, 海陸腔 "果子 音讀 go ˊ zii ˊ / go 24 zii 24 釋義 草木的果實，多指可食用者而言。相似詞 水果" https://hakkadict.moe.edu.tw/search_result/?id=2159&accent=2; IPA: Hailu tone values 24 24 given by the dictionary; zii = tsɨ as in row's 自 tsʰɨ
+    gwc: ["ماٞواٞ", "maːwaː"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "ماٞواٞ H(L) nmasc میوا fruit (also ماوہ n پھل fruit)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=fruit; IPA: Row orthography: اٞ = /aː/ (پُراٞل /puraːl/, بُوماٞل /buːmaːl/)
+    ksh: ["Frooch", "fʁoːx"],  // English Wiktionary, Central Franconian 'Frooch' (via kaikki.org) "Frooch noun (Ripuarian, feminine) — grain; corn (uncountable); fruit (sweet edible part of a plant) (countable) /fʀoːx/" https://en.wiktionary.org/wiki/Frooch; IPA: Wiktionary IPA /fʀoːx/, with uvular r written ʁ as in most of the row (Brot /bʁoːt/)
+    her: ["otjihape", "otʃihape"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Fruit, n. Otyi-hape; ovi-hape; ovi-kuria ovihape (OCR shows 'Olyi-hape')" https://archive.org/details/11646920bsb; IPA: Kolbe's ty is modern tj = /tʃ/ in the row (otjikamba /otʃikamba/, taken from Kolbe 'Otyi-kamba'). Plural ovihape confirms class 7 otji-.
+    nch: ["koatlajtli", "koaˈtɬahtɬi"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "koatlajtli (sust.) Fruta. /ko.aˈt͡ɬah.t͡ɬi/" https://es.wiktionary.org/wiki/koatlajtli; IPA: Stated IPA, tie bars dropped to match the row (tlitl /tɬitɬ/)
+    lzz: ["ხილა", "xila"],  // English Wiktionary, Laz 'ხილა' (via kaikki.org) "ხილა (xila) noun — synonym of მეჲვა (meyva, 'fruit'). Borrowed from Georgian ხილი (xili)." https://en.wiktionary.org/wiki/ხილა; IPA: Georgian script is phonemic: ხ=x, ი=i, ლ=l, ა=a (row წკარი /tsʼkʼari/)
+    rup: ["poamã", "ˈpo̯amə"],  // English Wiktionary, Aromanian 'poamã' "poamã noun — fruit (pl. poami, poame). From Latin pōma. Compare Romanian poamă." https://en.wiktionary.org/wiki/poamã; IPA: Aromanian orthography: oa = /wa/, ã = /ə/, stress on the penult like the row's apã /ˈapə/, mumã /ˈmumə/ [verifier: The word is confirmed: Aromanian noun, f., pl. poami/poame, 'fruit', from Latin pōma. For the IPA, the row writes the oa diphthong as o̯a, not wa (floari /ˈflo̯]
+    pmt: ["hua", "hua"],  // POLLEX-Online, Tuamotuan reflex of AN *fua.3A "Tuamotu | AN.FUA.3A | Hua | Fruit" https://pollex.org.nz/search/?query=hua&field=entry; IPA: transparent Tuamotuan orthography, row style (vai /vai/)
+    cak: ["jiqʼobʼäl", "xiqʼoˈɓəl"],  // Living Dictionaries — Kaqchikel "Jiq'ob'äl [χi.ʛo.'ɓɐl̥] noun — fruta / fruit" https://livingdictionaries.app/kaqchikel/entry/9lKezi9kbcMA8hBuYUw0; IPA: dictionary phonetic transcription normalised to row style (q' as qʼ, ä as ə as in abäj /aˈɓəx/)
+    itz: ["wich cheʼ", "witʃ tʃeʔ"],  // Living Dictionaries — Itza' (also Swarthmore Itza Talking Dictionary #57) "Wich che' [wit͡ʃ t͡ʃeɁ] inal.n — fruit / fruta" https://livingdictionaries.app/itza/entry/geKYBeLBclvIxHn4WmCx; IPA: dictionary phonetic transcription
+    lkt: ["waskúyeča", "waskújetʃa"],  // English Wiktionary entry waskúyeča (Lakota), via kaikki.org Lakota dump; also translation table of 'fruit' (waskuyeca) "Lakota, Noun: waskúyeča — 1. fruit 2. dessert" https://en.wiktionary.org/wiki/wask%C3%BAye%C4%8Da; IPA: Regular LLC Lakota orthography as the row uses it (accent kept, č → tʃ, y → j; cf. wašté /waʃté, wičháȟpi /witʃʰáχpi).
+    p_viet: ["*p-leːʔ", "p-leːʔ"],  // StarLing Viet-Muong etymology database (vimet), note citing Ferlus 1997; also English Wiktionary trái, Etymology 2 "vimet: Proto-Viet-Muong *lVjʔ, p- Meaning: fruit ... Notes: F-97: *p-le:ʔ. Wiktionary: Northern blái 'fruit' (1651), from {{inh|vi|mkh-vie-pro|*p-leːʔ}}, from Proto-Austroasiatic *pleʔ 'fruit'" https://en.wiktionary.org/wiki/tr%C3%A1i; IPA: Ferlus reconstruction notation, keeping the hyphen as in the row's other cells (e.g. *p-lɔː /p-lɔː)
+    p_aav: ["*pleʔ", "pleʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/pleʔ, citing Sidwell (2024) '500 Proto Austroasiatic Etyma' #AA043; Shorto 2006 #1524 *pləjʔ "Proto-Austro-Asiatic: *laj ; Meaning: fruit ; Proto-Katuic: *laj / *lɛj ; Proto-Bahnaric: *lǝj ; Proto-Vietic: *la:jʔ ; Proto-Palaungic: *laiʔ ; Proto-Khmu: *leʔ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=fruit; IPA: reconstruction as printed (Peiros's notation, not Sidwell's like the rest of the row) [verifier: Peiros's aaet *laj 'fruit' does exist, but the row is built on Sidwell 2024. Sidwell has a PAA 'fruit' etymon: Wiktionary gives 'Proto-Austroasiatic: *pleʔ (Sid]
+    pmh: ["फल", "pʰala"],  // Wiktionary/Kaikki Prakrit 𑀨𑀮 (phala) (Maharastri-based standard Prakrit) "𑀨𑀮 (phala, फल) noun: fruit; inherited from Ashokan Prakrit 𑀨𑀮" https://en.wiktionary.org/wiki/𑀨𑀮; IPA: regular Prakrit transliteration as in the row
   }
 };

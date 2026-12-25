@@ -619,6 +619,14 @@ WORDS.full = {
     arp: "plain",
     ptai: "plain",
     pmng: "plain",
+    shi: "plain",
+    nch: "plain",
+    cr: "plain",
+    frr: "plhnos",
+    djr: "plain",
+    kwk: "plain",
+    mrq: "penuq",
+    pmh: "plhnos",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1195,5 +1203,13 @@ WORDS.full = {
     arp: ["hííxoxónee", "híːxoxóneː"],  // Arapaho Lexical Dictionary (CU Boulder, Cowell et al.), English search 'full' "verb hiixoxonee- (vai) "full" underlying form: hííxoxónee- morphemes: iix-oxon2-ee- senses: (1) "full, filled"; also hiixoxonee- (vii) "full"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Row style: underlying accented form of the stem without hyphen (cf. row laugh hoxóoní); doubled vowels long (cf. noocóó noːtʃóː)
     ptai: ["*k.tem", "ktem"],  // Pittayaporn 2009, Table 5-29 (Etyma with PT *eC); glossary index 'full' "Table 5-29 Etyma with PT *eC — Gloss ‘full’ ‘needle’ ‘child (young person)’ ... PT *k.temA *qemA *ɗekD ... (SI temA1)" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction as printed; tone letter dropped; specified presyllable kept and joined in IPA as the row does (die *p.taːj /ptaːj, feather *q.pɯl /qpɯl)
     pmng: ["*düɣüre-", "dyɣyre"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *düɣüre- ... Meaning: 1 to be full, complete 2 full. Russian meaning: 1 быть полным, совершенным 2 полный" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=full; IPA: Reconstruction as printed; row writes ü as y (milk *sün /syn, die *ükü- /yky)
+    shi: ["ⵉⴽⵜⵓⵔ", "iktur"],  // Wiktionary (en) entry iktur (Tashelhit), via Kaikki Tashelhit dump "iktur verb — to be full, to be filled; to fill; IPA /iktur/" https://kaikki.org/dictionary/Tashelhit/; IPA: Source IPA /iktur/. Written in Tifinagh letter by letter (ⵉⴽⵜⵓⵔ). Same i- stative form as the row's adjectives (ⵉⵎⵖⵓⵔ imɣur)
+    nch: ["temitok", "teˈmitok"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "temitok (adj.) Lleno, pleno. /teˈmi.tok/" https://es.wiktionary.org/wiki/temitok; IPA: Stated IPA
+    cr: ["ᓵᑲᐢᑭᓀᐤ", "saːkaskineːw"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (2001) "sâkaskinêw — sâkaskinê- it is full; s/he is full [CW]" https://itwewina.altlab.app/search?q=s%C3%A2kaskin%C3%AAw; IPA: SRO phonemic; same form as the crk row's full cell ᓵᑲᐢᑭᓀᐤ /saːkaskineːw
+    frr: ["ful", "fʊl"],  // English Wiktionary ful (North Frisian, Mooring) "ful — IPA [fʊl] (Mooring); Adjective (Mooring): full; alt. fol (Föhr-Amrum, Sylt)" https://en.wiktionary.org/wiki/ful; IPA: dictionary IPA, Mooring variety
+    djr: ["dhaŋaŋʼ", "d̪aŋaŋʔ"],  // Yolŋu Matha Dictionary (CDU), entry id 1832 "dhaŋaŋ' Meaning: full many, lots, plenty (of) ... dhaŋaŋdhirri (V-3a-in) become full" https://yolngudictionary.cdu.edu.au/word_details.php?id=1832; IPA: row orthography rules: dh=d̪, '=ʔ
+    kwk: ["ḵut̓a", "qutʼa"],  // FirstVoices Kwak̓wala dictionary "ḵut̓a :: full, (something) e.g. - bowl, pail, car etc.; ḵut̓a'mida ła̱ḵ̕wa :: the basket is full" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=full; IPA: row orthography: ḵ=q, t̓=tʼ
+    mrq: ["henu", "henu"],  // POLLEX-Online, PPN *fonu.1 'full', Marquesas reflex from Lesson/Lch (MQN form) "Marquesas | Fenu (MQS), henu (MQN) | Entèrement plein Phonologically Irregular | (Lch)" https://pollex.eva.mpg.de/entry/fonu.1/; IPA: North Marquesan form (ISO mrq = North Marquesan; row mōuka/ʻenana are northern); phonemic orthography
+    pmh: ["पुण्ण", "puɳːa"],  // Wiktionary Prakrit 𑀧𑀼𑀡𑁆𑀡 puṇṇa (kaikki.org Prakrit dump) "𑀧𑀼𑀡𑁆𑀡 (puṇṇa, पुण्ण) adj — full. Inherited from Sanskrit pūrṇá"; IPA: Regular Devanagari reading, geminate ː
   }
 };

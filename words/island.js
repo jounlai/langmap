@@ -859,6 +859,8 @@ WORDS.island = {
     bdq: "plain",
     lld: "insula",
     yur: "plain",
+    djr: "plain",
+    otk: "otrug",
   },
   family2: {
     ceb: "insula",
@@ -1678,5 +1680,7 @@ WORDS.island = {
     bdq: ["bŏl đak", "bɔl ɗaːk"],  // Banker et al. 1979 Bahnar dictionary (Ban1979:C:993-1), SEAlang MKCD "Ban1979:C:993-1 | bɔl ɗaak | bŏl đak | island | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: phonemic form in the source; ɗaak matches the row's water đak /ɗaːk
     lld: ["isola", "ˈizola"],  // de.wiktionary 'Insel', translations (Ladinisch) "*{{lld}}: {{Ü|lld|isola}}" https://de.wiktionary.org/wiki/Insel; IPA: regular Ladin orthography: intervocalic s = z, stress on the first syllable (as in Italian isola ˈi.zo.la)
     yur: ["pekwtehl", "pekʷteɬ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'island' "pekwtehl island" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Regular Yurok orthography as in the row: kw=kʷ, hl=ɬ
+    djr: ["runuʼ", "ɻunuʔ"],  // Yolŋu Matha Dictionary (CDU), entry id 7112 "runu' Meaning: island Derived forms of runu' are: runu'puy (N) Islanders" https://yolngudictionary.cdu.edu.au/word_details.php?id=7112; IPA: row orthography rules: single r=ɻ, '=ʔ (cf. ŋarkula /ŋaɻkula, ganyuʼ /ɡaɲuʔ)
+    otk: ["𐰆𐱃𐰺𐰆𐰍", "otruɣ"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *otrug "Proto-Turkic: *otrug Meaning: island. Old Turkic: otruɣ (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=island; IPA: Old Uyghur form written in runic letters using back-vowel consonants (o 𐰆, t 𐱃, r 𐰺, u 𐰆, ɣ 𐰍). This matches the row's xqa twin otruğ /otruɣ/. The runic spelling is a transliteration and needs checking
   },
 };

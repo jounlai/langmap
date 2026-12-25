@@ -536,6 +536,7 @@ WORDS.korea = {
     ff: "other",
     wo: "goryeo",
     mtq: "other",
+    ar_tn: "goryeo",
   },
   family2: {
     tlh: "hanguk",
@@ -1014,5 +1015,6 @@ WORDS.korea = {
     ff: ["Koree", "koɾeː"],  // Unicode CLDR, Fula (ff) territory names, KR/KP "KR: Koree Worgo (South Korea); KP: Koree Rewo (North Korea)" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/ff/territories.json; IPA: Regular Fula orthography: r = ɾ, doubled vowel = length
     wo: ["Kore", "kɔrɛ"],  // Unicode CLDR, Wolof (wo) territory names + wo.wikipedia article 'Kore gu Bëj-saalum' "KP: Kore Noor; wo.wikipedia title Kore gu Bëj-saalum (South Korea)" https://wo.wikipedia.org/wiki/Kore_gu_Bëj-saalum; IPA: Regular Wolof spelling: o = ɔ, e = ɛ (the row's dex dɛx, Sapoŋ sapɔŋ)
     mtq: ["Hanh Kwuốc", "haɲ kwuək"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry Hanh Kwuốc "Hanh Kwuốc — name — Hàn Quốc." https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: -nh = /ɲ/ (bunh /buɲ/), uô = /uə/, k/w as written; no tone. Same name as the Vietnamese cell Hàn Quốc
+    ar_tn: ["كوريا", "kuːrja"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977) "KOREA (ku:rya)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: source transcription ku:rya
   },
 };

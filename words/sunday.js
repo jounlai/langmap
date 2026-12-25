@@ -837,6 +837,12 @@ WORDS.sunday = {
     dak: "holy",
     ses: "count",
     pqm: "sun",
+    th_isan: "sun",
+    ar_iq: "count",
+    ext: "lord",
+    frp: "plain",
+    kjh: "plain",
+    iu: "plain",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1614,5 +1620,11 @@ WORDS.sunday = {
     dak: ["Aŋpetuwakaŋ", "ãpetuwakã"],  // J. P. Williamson, An English-Dakota Dictionary (1902), archive.org djvu text "Sunday, n. Aŋpetuwakaŋ. Sunday-school, n. Aŋpetuwakaŋ ..."; IPA: Spelt and transcribed like the row's monday cell Aŋpetutokaheya /ãpetutokaheja/ (same source style, no accents): aŋ = ã.
     ses: ["alhadi", "alhadi"],  // fr.wiktionary alhadi (ses) "=== nom ses === '''alhadi''' # Dimanche."; IPA: regular orthography as row
     pqm: ["sonte", "sonte"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "sonte 1 Sunday, week … (from English, Sunday) … it is Sunday; it is a week" https://pmportal.org/dictionary/search?query=Sunday; IPA: same form style as row Monday kissonte /kissonte/; letters read as written
+    th_isan: ["วันอาทิตย์", "wan˧˥˨ʔaː˨˩tʰit̚˦"],  // Typhoon Isan phonetic dictionary + the row's own wednesday cell "Typhoon: วัน w a n ˧˥˨; อาทิตย์ ʔ aː ˨˩ . tʰ i t̚ ˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon IPA
+    ar_iq: ["الأحد", "ilaħħad"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Days of the Week "yoom l-ahhad Sunday" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration (il-)ahhad. Article written as in the row's السبت issabit [verifier: The word is confirmed: 'yoom l-ahhad Sunday', where the OCR has dropped the dot of ḥ, so ḥḥ = ħħ. The source writes no glottal stop after the article (l-ahhad),]
+    ext: ["domingu", "doˈmiŋɡu"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Extremeño) "domingu (sust.) Domingo. /doˈmin.gu/" https://es.wiktionary.org/wiki/domingu; IPA: Stated IPA, with n before g written ŋ
+    frp: ["demendze", "dəˈmɛndzə"],  // French Wiktionary (via kaikki.org frwiktionary, Francoprovençal), entry demendze; also listed under demê̱zhe variants "demendze \də.ˈmɛn.d͡zə\ — Dimanche. (valdôtain d'Arnad, Charvensod, Courmayeur, Introd, Valgrisenche)" https://fr.wiktionary.org/wiki/demendze; IPA: Stated IPA (tie bar dropped). Valdôtain form. Savoyard demê̱zhe \də.mɛð\ is another option.
+    kjh: ["позырах", "pozɯˈrax"],  // Russian Wiktionary (via Kaikki ruwiktionary extract), Khakas entry 'позырах', category Дни недели/kjh "позырах — Хакасский, существительное: воскресенье (category: Дни недели/kjh)" https://ru.wiktionary.org/wiki/позырах; IPA: Regular Khakas Cyrillic as the row uses it: п=/p/ (пала /paˈla/), ы=/ɯ/, х=/x/, final-syllable stress (тобырах /tobɯˈrax/).
+    iu: ["ᓈᑦᓰᖑᔭᖅ", "naːtsiːŋujaq"],  // Tusaalanga (Pirurvik Centre), Inuktitut lesson 12 'Are you working today?' vocabulary "Sunday: naatsiingujaq (ᓈᑦᓰᖑᔭᖅ); Monday: naggajjau (ᓇᒡᒐᔾᔭᐅ) …" https://www.tusaalanga.ca/lesson/12; IPA: The source gives a standard Roman spelling. Mapped as the row does: doubled vowels = long (ᐊᓈᓇ /anaːna/), ng=/ŋ/, q=/q/, ts as in ᐊᓈᓇᑦᓯᐊᖅ /anaːnatsiaq/.
   },
 };

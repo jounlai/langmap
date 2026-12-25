@@ -240,6 +240,7 @@ WORDS.blessyou = {
     vec: "health",
     co: "health",
     wym: "other",
+    ar_ma: "god",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"🙏","en":"God · blessing · mercy","ja":"神・祝福・慈悲","ko":"신 · 축복 · 자비","zh":"神 · 祝福 · 怜悯","yue":"神 · 祝福 · 憐憫","vi":"Chúa · phúc lành · lòng thương xót","th":"พระเจ้า · พร · ความเมตตา","id":"Tuhan · berkat · rahmat","hi":"ईश्वर · आशीर्वाद · रहम","de":"Gott · Segen · Erbarmen","fr":"Dieu · bénédiction · miséricorde","it":"Dio · benedizione · misericordia","es":"Dios · bendición · misericordia","pt":"Deus · bênção · misericórdia","ru":"Бог · благословение · милость","uk":"Бог · благословення · милість","ar":"الله · البركة · الرحمة","he":"האל · ברכה · רחמים","sw":"Mungu · baraka · rehema"},
@@ -424,5 +425,6 @@ WORDS.blessyou = {
     vec: ["salute", "saˈlute"],  // Giuseppe Boerio, Dizionario del dialetto veneziano (1867), s.v. SALUTE "Salute, Dio vi salvi; Dio vi aiuti, Maniere che s'usano dire a chi starnuta." https://archive.org/details/dizionariodeldi00boergoog; IPA: Regular Venetian spelling, read as in the row (sangue /ˈsaŋɡwe/, tuto /ˈtuto/)
     co: ["salute", "saˈlute"],  // INFCOR (Banca di dati di a lingua corsa, ADECEC) "salute ... Interghj. ... Auguru à chì sternuta: salute! (PRUNUNCIA salu.te)" https://infcor.adecec.net/; IPA: INFCOR pronunciation field marks stress salu.te; regular Corsican orthography
     wym: ["Gȫthyłf", "ˈɡøːthɨwf"],  // pl.wiktionary entry Gȫthyłf (Wymysorys) "Gȫthyłf … wykrzyknik (1.1) daj Boże zdrowie, na zdrowie! (przy kichaniu)" https://pl.wiktionary.org/wiki/Gȫthyłf; IPA: row orthography (macron = long vowel as kȳz /kyːs/, y→ɨ, ł→w); literally 'God help'
+    ar_ma: ["يرحمك الله", "irəħmək llah"],  // Harrell & Sobelman, A Dictionary of Moroccan Arabic: English-Moroccan (Georgetown), entry 'God' (archive.org ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan) "God — llah (in a certain number of fixed expressions, llah). God forbid! llah yehfed! — Thank God! l-hemdullah! — God bless you! irehmek llah!" https://archive.org/details/ADictionaryOfMoroccanArabicMoroccanEnglishEnglishMoroccan; IPA: Harrell's phonemic transcription: e = ə, h (dotted) = ħ; no vowel length in Moroccan as in the row (lma, mmi)
   },
 };

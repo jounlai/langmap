@@ -896,6 +896,28 @@ WORDS.woman = {
     p_kor: "plain",
     p_dra: "plain",
     pmay: "plain",
+    bar: "frawjon",
+    awa: "awrat",
+    es_cr: "mulier",
+    es_hn: "mulier",
+    es_ni: "mulier",
+    es_sv: "mulier",
+    es_bo: "mulier",
+    es_py: "mulier",
+    fr_sn: "femina",
+    nl_be: "frawjon",
+    pt_mz: "mulier",
+    kmb: "plain",
+    pt_cv: "mulier",
+    de_lu: "frawjon",
+    fr_lu: "femina",
+    chf: "plain",
+    huv: "plain",
+    crn: "plain",
+    djr: "plain",
+    kwk: "plain",
+    win: "plain",
+    juc: "plain",
   },
   family2: {
     sd: "awrat",
@@ -1770,5 +1792,27 @@ WORDS.woman = {
     p_kor: ["*kyəcip", "kjəcip"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *kjǝ̄-čìp Meaning: woman Modern Korean: kjēǯip Middle Korean: kjǝ̄čìp" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=woman&method_meaning=substring; IPA: Row conventions: ǝ → ə, č → c (*čà- → *ca-), glide y/j (*syəm /sjəm), accents and morpheme hyphen dropped (*s-kòrí → *skori)
     p_dra: ["*peṇ", "peɳ"],  // English Wiktionary (via kaikki.org) Reconstruction:Proto-Dravidian/peṇ and Tamil பெண் etymology; StarLing dravet *peṇ- 'female' "*peṇ Noun [Proto-Dravidian] female; Tamil பெண்: From Proto-Dravidian *peṇ. Cognate with Old Kannada ಪೆಣ್ (peṇ), Kannada ಹೆಣ್ಣು (heṇṇu), Malayalam പെൺ (peṇ), Tulu ಪೊಣ್ಣು (poṇṇu)" https://kaikki.org/dictionary/All%20languages%20combined/meaning/p/pe/peṇ.html; IPA: ṇ = ɳ as the row's *kaṇ /kaɳ
     pmay: ["*ʔix", "ʔiʃ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 80 "pM *7ix WASw 7ix=, 7ux= hembra; CHJ ix mujer, esposa // woman; QAN ix mujer // woman; AKA ix mujer; POP ix mujer // woman" http://www.famsi.org/reports/01051/pmed.pdf; IPA: 7 = ʔ; x = ʃ as the row's *xikin → ʃikin
+    bar: ["Frau", "fraʊ"],  // en.wiktionary Module:Swadesh/data/bar item 36 "m[36] {{term = "Frau", ipa = "/frau̯/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bar; IPA: Swadesh IPA; diphthong written in row style (aʊ)
+    awa: ["औरत", "əurət"],  // en.wiktionary Module:Swadesh/data/awa item 36 "m[36] {{term = "औरत"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/awa; IPA: Regular Devanagari reading; the row marks long mid vowels (गोड़ ɡoːɽ), so औ = ɔː [verifier: Swadesh awa m[36] औरत confirmed. But the awa row reads औ as əu (सौ səu), not ɔː, so the IPA follows the row's own rule.]
+    es_cr: ["mujer", "muˈheɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org Spanish extract "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; 1. woman (ant. hombre); 2. wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA, with the row's Central American /x/→[h] as in es_cr pájaro ˈpahaɾo and es_gt hoja ˈoha. Standard pan-Hispanic word with no regional label.
+    es_hn: ["mujer", "muˈheɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; woman; wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA, with the row's /x/→[h] (es_hn pájaro ˈpahaɾo).
+    es_ni: ["mujer", "muˈheɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; woman; wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA, with the row's /x/→[h] (es_ni pájaro ˈpahaɾo).
+    es_sv: ["mujer", "muˈheɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; woman; wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA, with the row's /x/→[h] (es_sv pájaro ˈpahaɾo).
+    es_bo: ["mujer", "muˈxeɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; woman; wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA as given. The row keeps [x] (es_bo pájaro ˈpaxaɾo).
+    es_py: ["mujer", "muˈxeɾ"],  // en.Wiktionary mujer (Spanish), via kaikki.org "mujer f — IPA /muˈxeɾ/ [muˈxeɾ]; woman; wife" https://kaikki.org/dictionary/Spanish/meaning/m/mu/mujer.jsonl; IPA: Wiktionary IPA as given. The row keeps [x] (es_py pájaro ˈpaxaɾo).
+    fr_sn: ["femme", "fam"],  // en.Wiktionary femme (French), via kaikki.org "femme noun — /fam/; woman; wife" https://kaikki.org/dictionary/French/meaning/f/fe/femme.jsonl; IPA: Wiktionary IPA. Same form as the fr / fr_ci / fr_cm cells (fam). Standard French word.
+    nl_be: ["vrouw", "vrɔu"],  // en.Wiktionary vrouw (Dutch) "vrouw f (plural vrouwen) — IPA /vrɑu̯/ — woman; 'Een blonde vrouw. A blonde woman.'" https://en.wiktionary.org/wiki/vrouw; IPA: Wiktionary /vrɑu̯/, written with the row's Belgian [ɔu] for /ɑu/ (nl_be blauw blɔu).
+    pt_mz: ["mulher", "muˈʎɛɾ"],  // en.Wiktionary mulher (Portuguese) "mulher — (Portugal) IPA /muˈʎɛɾ/; from Old Galician-Portuguese muller, from Latin mulierem 'woman; wife'" https://en.wiktionary.org/wiki/mulher; IPA: Wiktionary Portugal IPA. This is the European norm the pt_mz row uses, and it matches pt_ao mulher muˈʎɛɾ.
+    kmb: ["muhatu", "muhatu"],  // J. Pereira do Nascimento, Diccionario Portuguez-Kimbundu (1903), archive.org diccionarioport00nascgoog; confirmed by A. da Silva Maia, Dicionário Complementar Português-Kimbundu-Kikongo (1961) "Mulher, s., muhatu, I; mumama ... (Maia: Mulher, s. f. Kimb.: Muhatu, muhetu)" https://archive.org/details/diccionarioport00nascgoog; IPA: The row's own orthography rule. Kimbundu spelling is phonemic and the row writes IPA the same as the spelling (dizulu /dizulu/, diala /diala/)
+    pt_cv: ["mulher", "muˈʎɛɾ"],  // Dicionário Priberam (pt-pt) mulher + en.Wiktionary mulher (via kaikki) "Priberam: "mulher nome feminino 1. Ser humano do sexo feminino ou do género feminino"; Wiktionary: woman (adult female human), IPA /muˈʎɛɾ/" https://dicionario.priberam.org/pt-pt/mulher; IPA: Wiktionary Portugal IPA, same as pt/pt_ao rows
+    de_lu: ["Frau", "fʁaʊ̯"],  // Duden online Frau + en.Wiktionary Frau (via kaikki) "Duden: "Frau ... erwachsene Person weiblichen Geschlechts"; Wiktionary: woman (adult female human), IPA /fʁaʊ̯/" https://www.duden.de/rechtschreibung/Frau; IPA: Wiktionary IPA; Standard German row, same as de row
+    fr_lu: ["femme", "fam"],  // Larousse en ligne femme + en.Wiktionary femme (via kaikki) "Larousse: "femme 1. Être humain du sexe féminin. 2. Adulte de sexe féminin"; Wiktionary: woman, IPA /fam/" https://www.larousse.fr/dictionnaires/francais/femme; IPA: Wiktionary IPA; Standard French row, same as fr/fr_be/fr_ch
+    chf: ["ixik", "iʃik"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "mujer f 1. ixic 2. xoc (vocativo)" https://archive.org/details/chontaltabascodiccionario; IPA: Dictionary c is respelled k as in the row (jixik chʼok 'daughter'); x=/ʃ/
+    huv: ["najtaj", "nahtah"],  // Diccionario Huave de San Mateo del Mar (SIL 1981) "mujer f najtaj, mintajaran" https://archive.org/details/huavesanmateodiccionario; IPA: j=/h/ as in the row (kiej /kʲeh/)
+    crn: ["ɨ́taʼa", "ˈɨtaʔa"],  // McMahon, Vocabulario Cora (ILV 1959) "mujer (s.) ʌ́ta'a (pl.) auca [OCR renders the dictionary's ʌ as 'A', cf. árbol CAyé = row cɨyej, cerro jArí = row jɨrí]" https://archive.org/details/coradiccionario; IPA: The dictionary's ʌ vowel = row ɨ; accent = stress; ' = /ʔ/
+    djr: ["miyalk", "mijalk"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry id 5548 "miyalk Meaning: woman, girl, lady wife female ... A synonym of miyalk is: baṯami, dhäyka" https://yolngudictionary.cdu.edu.au/word_details.php?id=5548; IPA: regular Yolŋu orthography as used in the row (y=j)
+    kwk: ["t̕sa̱daḵ", "tsʼədaq"],  // FirstVoices Kwak̓wala dictionary "t̕sa̱daḵ :: woman (audio: 121woman.mp3)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=woman; IPA: U'mista orthography as in row: t̕s=tsʼ, a̱=ə, ḵ=q (cf. t̕sa̱lt̕sa̱lka /tsʼəltsʼəlka)
+    win: ["hinų́k", "hinũk"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary, Hocąk–English section "hinų́k n. lady, girl, female, woman. person — Hinųkra waširenąą. 'The women danced.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: same form/IPA as row's daughter cell hinų́k /hinũk
+    juc: ["hehe", "xəxə"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen 178_womann); also StarLing tunget *eKe / *keKe (Jurchen xexe-e, no. 299) "Jurchen-178_womann-1,,Jurchen,178_womann,xəxə,xəxə,x ə x ə,,Kane1989;Oskolskaya2021 | StarLing: Proto-Tungus-Manchu *eKe / *keKe Meaning: 1 woman, wife 2 elder sister ... Literary Manchu: xexe 1 Jurchen: xexe-e (299) 1" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. The surface writes x as h and ə as e, as the row does (bitehe /bitəxə).
   }
 };

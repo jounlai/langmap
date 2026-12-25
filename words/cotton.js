@@ -694,6 +694,10 @@ WORDS.cotton = {
     wls: "plain",
     chy: "plain",
     p_sit: "plain",
+    quc: "plain",
+    fj: "plain",
+    sm: "plain",
+    p_dra: "parutti",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1376,5 +1380,9 @@ WORDS.cotton = {
     wls: ["vavae", "vavae"],  // Rensch 1984, Dictionnaire wallisien-français, p. 434 "vavae — s. Coton, cotonnier, kapok, Gossypium; fu'u vavae kapokier." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography; Rensch marks length in brackets for neighbours (vava [va:va:]) but none for vavae
     chy: ["vóhpeeva", "vóhpeeva"],  // Cheyenne Dictionary (Leman et al.), cheyennelanguage.org lexicon "vóhpeeva na. cotton. vóhpeévaho cotton (gramm. pl.) Category: material. Lit: white-rope" https://www.cheyennelanguage.org/dictionary/index.html; IPA: Row orthography: ee = eː (cf. row náhkoʼéehe náhkoʔéːhe) [verifier: Confirmed 'vóhpeeva na. cotton', so the word stands. Only the IPA changes: Cheyenne has no long vowels, and the row's only ː (náhkoʼéehe → éːh) comes after an a]
     p_sit: ["*b-la", "b-la"],  // STEDT (Matisoff), etymon #2387, PTB "'2387 | 61 records | b-la | COTTON | PTB | KEEP'" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=cotton; IPA: Reconstruction notation, kept as printed, like the row's other STEDT cells (*ta-y, *g-wa-t)
+    quc: ["bʼot", "ɓot"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "bot (n) white cotton (on plant) ; met (n) brown cotton" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b (his q’ab = the row's qʼabʼ). It is respelled bʼ with IPA ɓ, as in the row's bʼaqʼwach /ɓaqʼwatʃ/.
+    fj: ["vauvau", "βauβau"],  // D. Hazlewood, A Fijian and English and an English and Fijian Dictionary (2nd ed. 1872/1890), archive.org fijianenglishand00hazl "Vauvau, gossypium herbaceum, or cotton tree, which has been introduced into Fiji, and flourishes well. / Cotton, raw, vauvau" https://archive.org/details/fijianenglishand00hazl; IPA: Standard Fijian orthography: v = /β/, as in the row's vinaka /βinaka/.
+    sm: ["vavae", "vavae"],  // G. Pratt, A Grammar and Dictionary of the Samoan Language (1893), archive.org agrammaranddict00pratgoog "Cotton, n. la'au alala, vavae." https://archive.org/details/agrammaranddict00pratgoog; IPA: Regular Samoan orthography, the row's style (vai /vai).
+    p_dra: ["*part-", "part"],  // Starostin, Tower of Babel / StarLing, Dravidian etymology database (dravet) "Proto-Dravidian: *part- Meaning: cotton. Proto-South Dravidian: *parut-i; Proto-Telugu: *pratt-i; Proto-Gondi-Kui: *part-"; IPA: reconstruction notation as printed
   },
 };

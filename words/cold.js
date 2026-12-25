@@ -668,6 +668,26 @@ WORDS.cold = {
     psem: "plain",
     paus: "plain",
     p_kor: "plain",
+    tum: "plain",
+    shn: "plain",
+    sat: "plain",
+    shi: "plain",
+    rmy: "plain",
+    yua: "plain",
+    ja_oki: "plain",
+    frp: "frigidus",
+    her: "plain",
+    kj: "plain",
+    djr: "plain",
+    kwk: "plain",
+    moh: "plain",
+    tkl: "plain",
+    wbp: "plain",
+    abe: "plain",
+    p_ine: "kaldaz",
+    pban: "plain",
+    p_tun: "plain",
+    pmh: "plain",
   },
   family2: {
     mr: "plain",
@@ -1299,5 +1319,25 @@ WORDS.cold = {
     psem: ["*ḳʷirr-", "qʷirr"],  // Starostin, Tower of Babel: Semitic etymology (semet) #1725 "Proto-Semitic: *ḳʷirr- Meaning: 'cold' Hebrew: qor Aramaic: qur- Arabic: qurr-, qirr- Geʕez (Ethiopian): qʷǝr Tigre: ḳǝrur" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=cold&method_meaning=substring; IPA: reconstruction notation; ḳ→q as in the row's *ḳarn- /qarn
     paus: ["*ramig", "ramig"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD online), cognateset 32370 "PAN *ramig cold (of weather) — Pazeh lamik 'cold (of weather, water)'; Casiguran Dumagat me-lamig 'cold (of an object which feels cold)'; Kalamian Tagbanwa lamig 'cold (as water)'" https://acd.clld.org/cognatesets/32370; IPA: reconstruction notation as printed (row style *daNum /daNum)
     p_kor: ["*cʰʌ-", "tʃʰʌ"],  // Starostin, Tower of Babel: Korean etymology (koret), *čhắ- 'cold' (Nam 447, KED 1561) "Proto-Korean: *čhắ- Meaning: cold ... Modern Korean: čha- Middle Korean: čhắ- Comments: Nam 447, KED 1561" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=cold&method_meaning=substring; IPA: ă→ʌ as in the row's notation; pitch marks dropped [verifier: The word is confirmed. The surface is rewritten in the row's notation: pitch dropped, ă→ʌ, č→c, and aspiration written ʰ as in blood *pʰi.]
+    tum: ["zizimu", "zizimu"],  // Wiktionary (en) entry zizimu (Tumbuka), via Kaikki Tumbuka dump "zizimu adj — cold (cf. -zizima verb “to be cold”)" https://kaikki.org/dictionary/Tumbuka/; IPA: Tumbuka spelling is phonemic. The row writes IPA the same as the spelling for such letters (kuseka /kuseka, kuza /kuza)
+    shn: ["ၵတ်း", "kat˥"],  // Wiktionary (en) entry ၵတ်း (Shan), via Kaikki Shan dump "ၵတ်း (kát) adj — cool, cold; IPA /kat̚˥/" https://kaikki.org/dictionary/Shan/; IPA: Source IPA /kat̚˥/; the unreleased mark is dropped to match the row (လဵၵ်ႉ lek˦˨ˀ)
+    sat: ["ᱨᱟᱵᱟᱝ", "rabaŋ"],  // Wiktionary (en) entry ᱨᱟᱵᱟᱝ (Santali), via Kaikki Santali dump "ᱨᱟᱵᱟᱝ (rabaṅ) adj — cold; IPA [rabaŋ]" https://kaikki.org/dictionary/Santali/; IPA: Source IPA [rabaŋ]; the row writes plain phonemic IPA (ᱢᱟᱨᱟᱝ maraŋ)
+    shi: ["ⵉⵙⵎⵉⴹ", "ismidˤ"],  // Wiktionary (en) entry ismiḍ (Tashelhit), via Kaikki Tashelhit dump "ismiḍ verb — to be cold; IPA /ismidˤ/ (verbal noun asmmiḍ “cold, coldness”)" https://kaikki.org/dictionary/Tashelhit/; IPA: Source IPA /ismidˤ/. Written in Tifinagh letter by letter (i-s-m-i-ḍ → ⵉⵙⵎⵉⴹ). This is the same stative i- form the row uses for adjectives (ⵉⵎⵥⵉⵢ imzˤij, ⵉⴼⵓⵍⴽⵉ ifulki)
+    rmy: ["šudro", "ʃudro"],  // English Wiktionary (via kaikki.org Romani dump), entries śudro / šudro "šudro adj — Pan-Vlax spelling of śudro (“cold”); śudro adj: cold (forms śudri, śudre, shudro, šudro)" https://en.wiktionary.org/wiki/%C5%A1udro; IPA: Pan-Vlax spelling read letter for letter as the row does (š=ʃ, as in mišto /miʃto)
+    yua: ["keʼel", "keʔel"],  // French Wiktionary (kaikki.org frwiktionary Maya yucatèque dump), entry ke’el; also the translation table of froid "ke’el (adj) — Froid." https://fr.wiktionary.org/wiki/ke’el; IPA: Row orthography: ʼ = /ʔ/ (naʼ /naʔ/, jaʼ /haʔ/). The apostrophe is changed to the row's ʼ.
+    ja_oki: ["冷じゅるさん", "ɸidʑuɾusaɴ"],  // JLect entry 1962 'fijurusan' (Ryukyu, Okinawa), https://www.jlect.com/entry/1962/fijurusan "冷じゅるさん ふぃじゅるさん fijurusan [ɸid͡ʑuɾusaŋ̍] Sa-adjective: Cold (to the touch); cool; chilly. つめたい【冷たい】; Variant: ひじゅるさん hijurusan; Clifford 1818 'Feézeeroo Meezee' = Cold water" https://www.jlect.com/entry/1962/fijurusan; IPA: IPA given by the source as [ɸid͡ʑuɾusaŋ̍]. Written with the row's conventions: final moraic nasal as ɴ (熱さん /ʔatɕisaɴ/) and r for ɾ. Surface written as kanji plus kana, like the row's 熱さん. This is the touch/water sense ('cold water'), as the word definition asks. [verifier: I reopened the JLect page. It gives 冷じゅるさん ふぃじゅるさん, IPA [ɸid͡ʑuɾusaŋ̍], meaning 'Cold (to the touch); cool; chilly', and cites Clifford 1818 'Feézeeroo Meezee' ]
+    frp: ["frêd", "freː"],  // en.wiktionary 'frêd' (Franco-Provençal, ORB spelling), citing DFP 'froid' and LTA 20688 "frêd — Adjective {{tlb|frp|orbl}} # cold; antonym chôd; References: DFP froid; LTA 20688" https://en.wiktionary.org/wiki/fr%C3%AAd; IPA: Pronunciation follows the row's ORB rules: ê = /eː/ (nê /neː/, mêson /meːzɔ̃/) and final d is silent (pied /pje/, vèrd /vɛr/).
+    her: ["tarazu", "tarazu"],  // F. W. Kolbe, An English-Herero Dictionary (1883), archive.org 11646920bsb, entry 'Cold' ""Cold, a. -tarazu: cold water, omeva omatarazu" (the OCR reads '-Zarazu' but the example shows omatarazu)" https://archive.org/details/11646920bsb; IPA: Herero spelling is phonemic and the row writes surface = IPA (green tarazu /tarazu/). The adjective stem is given bare, as the row gives nene and zorondu. The same stem also means 'green' in the row.
+    kj: ["talala", "talala"],  // H. Tönjes, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (1910), archive.org wrterbuchderov00toenuoft ""talala, Adj., kühl, kalt; omeva matalala kühles Wasser, osifima sialala kalter Brei, outalala Kälte"" https://archive.org/details/wrterbuchderov00toenuoft; IPA: Kwanyama spelling is phonemic and the row writes surface = IPA (nene, laula). The word has no letters that differ between the 1910 and modern spelling (s/x).
+    djr: ["guyiŋarr", "ɡujiŋar"],  // Yolŋu Matha Dictionary (CDU), entry id 4345 "guyiŋarr Meaning: cold The opposite to guyiŋarr is: gorrmur(') ... Language notes: most" https://yolngudictionary.cdu.edu.au/word_details.php?id=4345; IPA: row orthography rules: g=ɡ, y=j, rr=r
+    kwk: ["ʼwa̱da", "ʔwəda"],  // FirstVoices Kwak̓wala dictionary "'wa̱da :: cold, something; 'wa̱da'sti da 'wap :: That water is cold; 'wa̱dalida t̓łasano'yi :: it is cold outside" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=cold; IPA: row orthography: initial ʼ=ʔ, a̱=ə (cf. ʼwap /ʔwap)
+    moh: ["iowísto", "jowísto"],  // FirstVoices Kanien'kéha (Mohawk) [Eng] "Satahtá:nawenhst ase'kénh iowísto nón:wa. :: Dress warm because it's cold today.; "Í:ion nà:kon tié:iens í:satst, iowísto nátste'." :: 'It's cold outside, wear long underwear.'" https://api.firstvoices.com/api/1.0/sites/kanienkeha-mohawk-en/search?q=cold; IPA: row conventions: word-initial i before a vowel = j, accent kept (cf. iókste /jókste); st cluster, so no voicing
+    tkl: ["makalili", "makalili"],  // POLLEX-Online, MP *maka-lili, Tokelau reflex from Simona (Sma) "Tokelau | MP.MAKA-LILI | Makalili | Cold; shiver" https://pollex.eva.mpg.de/search/?field=entry&query=cold; IPA: phonemic Polynesian orthography, surface = IPA
+    wbp: ["walyka", "waʎka"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "walyka nm. 1 • cold, fresh, cool. 2 • peaceful. Category: nature." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Row convention: ly = ʎ (row yalyu /jaʎu/)
+    abe: ["tka", "tka"],  // Jos. Laurent, New Familiar Abenakis and English Dialogues (1884) "Wlôda. Heat; there is—. / Tka. Cold; it is—. / Tkawansen. Cool air; it is cool." https://archive.org/details/cihm_08895; IPA: Laurent spelling as the row uses it; plain letters equal IPA
+    p_ine: ["*gel-", "ɡel"],  // Wiktionary Reconstruction:Proto-Indo-European/gel- (kaikki dump), checked against Pokorny / Tower of Babel PIE database (piet) "Wiktionary: *gel- root 'to be cold, to freeze'. Tower of Babel piet: 'Proto-IE: *gelǝ- Meaning: cold'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Indo-European/gel-; IPA: reconstruction notation; a bare root, as the row also uses for adjectives (white=*h₂erǵ-, green=*ǵʰelh₃-)
+    pban: ["*-póda", "-póda"],  // Bantu Lexical Reconstructions 3 (BLR3) main 2589, and Wiktionary Reconstruction:Proto-Bantu/-póda "BLR3: MAIN | 2589 | *-pód- | H | V | be cold, cool down; be quiet | zones A B D E F G H J K L M N P R S. Wiktionary: *-póda verb 'to be cold; to cool down; to be quiet'" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR/Wiktionary notation; the verb form with final -a, as the row writes verbs (*-dɪ́a eat, *-kúa die). Proto-Bantu has no separate adjective for this
+    p_tun: ["*gil-", "ɡil"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 1, 151) "Proto-Tungus-Manchu: *gil- ... Meaning: cold Russian meaning: холодный Evenki: gildi ... Udighe: gilihi" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=cold&method_meaning=substring; IPA: Reconstruction notation as printed
+    pmh: ["सीअल", "siːala"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 907 (DSAL) "सीअल sīala पुं शीतल ... ३ वि. ठंढा (हे ३, १०; कुमा; गउड; रयण ५७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%B8%E0%A5%80%E0%A4%85%E0%A4%B2&searchhws=yes; IPA: Regular Devanagari reading as in the row (ī = iː)
   }
 };

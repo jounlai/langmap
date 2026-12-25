@@ -752,6 +752,30 @@ WORDS.die = {
     mwl: "mer",
     wbp: "plain",
     tlh: "plain",
+    ar_iq: "mawut",
+    bci: "plain",
+    th_n: "ptaj",
+    pmy: "acay",
+    mni: "sij",
+    ve: "kwwu",
+    pt_gw: "mer",
+    tji: "sij",
+    frp: "mer",
+    lld: "mer",
+    gay: "acay",
+    djr: "plain",
+    cak: "plain",
+    itz: "plain",
+    win: "plain",
+    lkt: "plain",
+    cro: "plain",
+    cjs: "ol",
+    orh: "plain",
+    ude: "plain",
+    ybe: "ol",
+    ave: "mer",
+    sukh: "ptaj",
+    xto: "plain",
   },
   family2: {
     nl: "plain",
@@ -1479,5 +1503,29 @@ WORDS.die = {
     mwl: ["morrer", "muˈreɾ"],  // Portuguese Wiktionary (via kaikki.org ptwiktionary Mirandês), morrer "morrer (Mirandês) — Verbo: morrer" https://pt.wiktionary.org/wiki/morrer; IPA: Read on the pattern of the row's comer /kuˈmeɾ/: unstressed o=u, final -er=ˈeɾ, rr=r
     wbp: ["palimi", "palimi"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "palimi vs1i. ... 3 • ... die. As of living things." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Regular Warlpiri spelling; the row writes IPA the same as the surface for plain letters (pinyi /piɲi/)
     tlh: ["Hegh", "xɛɣ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-05-H.xml), source TKD "Hegh | v:t,klcp1 | die | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Regular Klingon orthography as the row already uses it: H=/x/ (Hom /xom/), e=/ɛ/ (bo'Degh /boʔɖɛɣ/), gh=/ɣ/
+    ar_iq: ["يموت", "jmuːt"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Arabic-English glossary "maat, ymuut (HV) — to die" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Imperfect ymuut as printed; row cites imperfect 3sg
+    bci: ["wu", "wu"],  // fr.wiktionary (Baoulé) wu, via kaikki.org frwiktionary Baoulé dump "wu (verbe) — Mourir." https://fr.wiktionary.org/wiki/wu; IPA: Row orthography rule: the letters read as written (row: di /di/ 'eat').
+    th_n: ["ต๋าย", "taːj˩˧"],  // th.wiktionary (คำเมือง) ᨲᩣ᩠ᨿ, with the phonetic Thai-script spelling ต๋าย, via kaikki.org thwiktionary Northern Thai dump "ᨲᩣ᩠ᨿ (คำกริยา) /taːj˨˦/ (เชียงใหม่) — ตาย; ต๋าย — รูปแบบอื่นของ ᨲᩣ᩠ᨿ (ตาย)" https://th.wiktionary.org/wiki/ต๋าย; IPA: Source IPA /taːj˨˦/, with ˨˦ written ˩˧. The row uses phonetic tone-marked spellings (กิ๋น, ใจ๋).
+    pmy: ["mati", "ˈmatɪ"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix; §11.2.2 "mati ˈma.tɪ v.mo(dy) die" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    mni: ["ꯁꯤꯕ", "sibə"],  // English Wiktionary, Manipuri entry ꯁꯤ (Kaikki Manipuri extract) "ꯁꯤ verb — to die [si]" https://kaikki.org/dictionary/Manipuri/index.html; IPA: Wiktionary IPA [si] + the row's nominal -bə citation form (ꯇꯥꯕ tábə, ꯇꯧꯕ təubə)
+    ve: ["u fa", "u fa"],  // English Wiktionary, Venda entry fa "Venda: From Proto-Bantu *-kúa. Verb: fa — to die" https://en.wiktionary.org/wiki/fa; IPA: transparent Venda orthography; infinitive u + stem as in the row's u ḽa /u l̪a/, u nwa /u nwa/
+    pt_gw: ["muri", "muri"],  // English Wiktionary, Guinea-Bissau Creole entry muri "Guinea-Bissau Creole: From Portuguese morrer. Cognate with Kabuverdianu móri. Verb: to die" https://en.wiktionary.org/wiki/muri; IPA: phonemic Kriol orthography; stress left unmarked, as in the row's kume /kume/
+    tji: ["se", "se˧˥"],  // STEDT: Brassett 2006 (Northern Tujia) se²; Tian 1986 (Northern Tujia) se³⁵; Chen 1986 se³⁵ "se² | die | Tujia (Northern) | Brassett 06; se³⁵ | die | Tujia (Northern) | Tian 86" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=die&lg=Tujia; IPA: IPA se³⁵ from Tian (Northern); Brassett tone 2 = 35 as in the row's ga /ka˧˥/
+    frp: ["morir", "mɔˈrir"],  // en.wiktionary 'morir' (Franco-Provençal, ORB), citing DFP 'mourir', LTA 20104, ALF 882 "morir — Verb {{tlb|frp|orbl}} # to [[die]]; antonym vivre; References: DFP mourir; LTA 20104" https://en.wiktionary.org/wiki/morir; IPA: Built exactly like the row's -ir infinitive dromir /drɔˈmir/: o = /ɔ/ and final -ir = /ir/ with stress on the last syllable.
+    lld: ["murì", "muˈri"],  // Vocabolar dl ladin leterar, Wikisource, entry morì "morì Ⓔ MORĪRE ... grd. murì ... Ⓘ morire, perire Ⓓ sterben" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/M; IPA: same pattern as the row's durmì /durˈmi/ and vegnì /veˈɲi/
+    gay: ["mate", "matə"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), entry mati "ma.ti v 1 mate" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: final e=/ə/ as in the row's ate /atə/ and kude /kudə/
+    djr: ["dhiŋgama", "d̪iŋɡama"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry ID 2070 (Zorc_1) "dhiŋgama Meaning: die ... Part of speech: V-2(a)-in" https://yolngudictionary.cdu.edu.au/word_details.php?id=2070; IPA: Yolŋu orthography as used in row: dh→d̪ (dharpa /d̪aɻpa/), ŋg→ŋɡ (wuŋgan /wuŋɡan/)
+    cak: ["kamïk", "kaˈmɪk"],  // Living Dictionaries — Kaqchikel (Living Tongues Institute) "Kamïk [ka.'mɪk] v.n — morir / die" https://livingdictionaries.app/kaqchikel/entry/IzYCw4gBCHuVVCWJaOWe; IPA: dictionary phonetic transcription; matches row's infinitive form (qumunïk /qumuˈnɪk/)
+    itz: ["kimil", "kimil"],  // Living Dictionaries — Itza' (also Swarthmore Itza Talking Dictionary #189) "kimil [kimil] intransitive verb — die / morir" https://livingdictionaries.app/itza/entry/rKNhzgoAoiLOMdPKrVqG; IPA: dictionary phonetic transcription
+    win: ["tʼée", "tʼeː"],  // Helmbrecht & Lehmann (eds.) 2006, Hocąk Learner's Dictionary (ASSidUE 21) "die v.intr. t'ée. (2h) (cée/hįt'é, šjée/nį't'é) ... If you don't take good care of your body you're going to be sick and die." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ee = eː, t' = ejective tʼ (row keeps ʼ as in waʒã huːxaʃʼok)
+    lkt: ["tʼá", "tʼá"],  // Comparative Siouan Dictionary, Lakota, set 'die' (RTC) "die — Lakota tʔá — 'die' (RTC)" https://csd.clld.org/; IPA: CSD tʔ = ejective written tʼ in the row (iȟátʼa /iχátʼa/); accent kept
+    cro: ["shée", "ʃéː"],  // Comparative Siouan Dictionary, Crow, set 'die' (Gordon & Graczyk GG: 55; RG) "die — Crow šÉE — [die] (RG; GG: 55)" https://csd.clld.org/values/cr-912-1-1; IPA: CSD š written sh in the row's Crow orthography (CSD šúa → row shúa /ʃúa/); ée = éː as in bilée /biléː/
+    cjs: ["ӧл", "øl"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Shor; ru.wiktionary Shor ӧлӱм 'смерть' (same root) "Shor | die (v.) | öl" https://github.com/lexibank/robbeetstriangulation; IPA: Row Cyrillic rule ӧ = ø (кӧй /køj/); verb stem
+    orh: ["bu", "bu"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Oroqen "Oroqen | die (v.) | bu-" https://github.com/lexibank/robbeetstriangulation; IPA: Phonemic transcription as the row writes its verb stems (dʒəb 'eat')
+    ude: ["будэ", "budə"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Udihe "Udihe | die (v.) | budə-" https://github.com/lexibank/robbeetstriangulation; IPA: Source phonemic form; Cyrillic э = ə as in the row (гэптэ /ɡəptə/); verb stem as the row's ӈуа 'sleep'
+    ybe: ["jul", "jul"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "WestYugur | die (v.) | yul, (yül, öl)" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets y written j in the row (jür /jyr/, jaɣ /jaɣ/)
+    ave: ["𐬨𐬀𐬭", "mar"],  // Tower of Babel PIE database (piet, Pokorny-based), Avestan reflexes of *mer- (after Bartholomae) "Proto-IE: *mer- Meaning: to die ... Avestan: miryeite `stirbt', mǝrǝta- `gestorben, tot', amǝša- `unsterblich'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/ie/piet&text_meaning=to%20die&method_meaning=substring; IPA: the row gives verbs as roots (eat 𐬓𐬀𐬭 xʷar, drink 𐬞𐬁 paː); root mar- written letter for letter in Avestan script
+    sukh: ["ตาย", "taːj"],  // Ram Khamhaeng inscription (Sukhothai Inscription No. 1), text in ประชุมจารึกสยาม ภาคที่ 1 หลักที่ 1 (Thai Wikisource) ""...กูเอามาเวรแก่พ่อกู พ่อกูตาย ยังพี่กู..." and "ลูกเจ้าลูกขุนผู้ใดแล้ ล้มตายหายกว่า"" https://th.wikisource.org/wiki/ประชุมจารึกสยาม/ภาคที่_1/หลักที่_1; IPA: regular Thai orthography, no tone marks, as in the row (กิน /kin, นอน /nɔːn)
+    xto: ["𑀦𑀼𑀢𑁆", "nut"],  // English Wiktionary, Tocharian A entry nut- (kaikki.org Tocharian A dump) "nut- verb: to die, perish, cease. From Proto-Tocharian *näut- (whence Tocharian B naut-)" https://en.wiktionary.org/wiki/nut-; IPA: Bare root, as the row gives other verbs (drink 𑀬𑁄𑀓𑁆 /jok/, see 𑀮𑀓𑁆 /lək/). Spelling is regular.
   }
 };

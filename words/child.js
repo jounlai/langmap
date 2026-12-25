@@ -766,6 +766,20 @@ WORDS.child = {
     cjs: "bala",
     p_sit: "plain",
     pmng: "plain",
+    ar_sd: "plain",
+    arq: "tifl",
+    doi: "bacce",
+    ay: "plain",
+    sc: "plain",
+    kha: "plain",
+    ksh: "kintha",
+    aae: "plain",
+    kgp: "plain",
+    crn: "plain",
+    ixl: "plain",
+    nrf_gg: "infans",
+    slr: "bala",
+    niv: "plain",
   },
   family2: {
     zu: "plain",
@@ -1514,5 +1528,19 @@ WORDS.child = {
     cjs: ["пала", "paˈla"],  // Russian Wiktionary (via kaikki.org ruwiktionary, Шорский), entry пала "пала noun [paˈla] :: ребёнок, дитя" https://kaikki.org/ruwiktionary/Шорский/index.html; IPA: Dictionary transcription [paˈla] stated in the entry
     p_sit: ["*za-n", "za-n"],  // STEDT etyma database (Matisoff), tag #1012; Wiktionary Reconstruction:Proto-Sino-Tibetan/tsəʔ "1012 PTB 1.1 190 records za-n | CHILD / OFFSPRING / PERSON / NOUN SUFFIX; Wiktionary: Proto-Tibeto-Burman: *tsa-n ~ za-n ("child") (Matisoff, STEDT); *za (Benedict, 1972)" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=child; IPA: STEDT notation as used in the row (night *ya-n /ja-n); letters equal IPA
     pmng: ["*köw", "køw"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *köw, *köw-ɣün, *kewken Meaning: child, son Russian meaning: ребенок, сын Written Mongolian: köü, köbekün, keüken ... Middle Mongolian: ko'un (HY 29, SH)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=child&method_meaning=substring; IPA: Reconstruction notation, ö = ø as row (*köl / køl); first form printed
+    ar_sd: ["شافع", "ʃaːfiʕ"],  // Dickins, Sudanese Arabic dictionary (xlsx), line 9695 "child\boy? — ∫aafi9, pl. ∫uffa9"; IPA: source transcription ∫aafi9 (9 = ʕ)
+    arq: ["طفل", "tˤfəl"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (1910) "Enfant, ouled, pl. aulad, — t'fel, pl. etfal, — (coll.) d'erari" https://archive.org/details/dictionnaire-francais-arabe-dialecte-d-al; IPA: Ben Sedira transcription t'fel (t' = ط)
+    doi: ["बच्चा", "bətʃːaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "बच्चा--पु०+वि० 5 बच्चा। ; बालक--पु० 1. बच्चा । जागत | ; शिशु--पु० 1. ज्याना। बच्चा।" https://archive.org/details/dli.language.2363; IPA: Row conventions: short a=ə, geminate च्च=tʃː (मच्छी /mətʃːʰiː/), final आ=aː.
+    ay: ["wawa", "ˈwawa"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano–Aymara, archive.org "NIÑO, ÑA. adj. y s. Que se halla en la niñez. Wawa." https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography, penultimate stress (row uma /ˈuma/).
+    sc: ["pitzinnu", "piˈtsinnu"],  // Mario Puddu, Ditzionàriu in línia de sa limba e de sa cultura sarda; second source: G. Spano, Vocabolariu Sardu-Italianu "[picinnu ...] pitzinnu Definition chi o chie est piticu de tempus: si narat de pipiu, de piciocu ... Translations ... Italian giovanile , bambino German jugendlich , Kind ; Spano: "pizzinnu, m. Log. Sett. ragazzo, fanciu" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/bambino; IPA: Logudorese pitzinnu (Campidanese is pipiu). Row conventions: tz=ts (Tzina /ˈtsina/), double consonants as geminates (abba /ˈabba/).
+    kha: ["khynnah", "kʰənːaʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org khasienglishdict00singrich "Khynnah, n. a child, a boy or girl. [Imit. khynnah-khynluug.]" https://archive.org/details/khasienglishdict00singrich; IPA: Row conventions: kh=kʰ (khraw /kʰraw/), y=ə (jyrngam /dʒərŋam/, lymbit /ləmbit/), final h=ʔ (baroh /baroʔ/, kpoh /kpoʔ/). [verifier: Singh (1906): 'Khynnah, n. a child, a boy or girl.' The word is confirmed. The row writes double consonants as long consonants (pylleng /pəlːeŋ/, 'dewlynnong /d]
+    ksh: ["Kind", "kɪnt"],  // de.wiktionary 'Kind' translation table (Kölsch line) "*[[Kölsch]]: [?] Kind, Panz, Puut, Stropp, (Pl.: Kinder, [[Pänz]], Puute, Ströpp)" https://de.wiktionary.org/wiki/Kind; IPA: Pronunciation follows the row's spelling rules: final d is devoiced (Hand /hant/, Gold /jolt/) and short i is /ɪ/ (drinke /ˈdʁɪŋkə/). The first form listed was chosen.
+    aae: ["currubil", "tsuruˈbil"],  // English Wiktionary (kaikki Albanian dump), currubil "currubil (Arbëresh, masculine): child; from curru- + bil (archaic variant of bir); IPA /t͡suruˈbil/" https://en.wiktionary.org/wiki/currubil; IPA: Wiktionary IPA, written without the tie bar as the row does (macja /matsja/)
+    kgp: ["gĩr", "ŋĩɾ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 21 "gĩr sub. criança. Gĩr ag tóg ver, rãnhrãj kufy han ... As crianças não podem fazer serviço" https://archive.org/details/kaingangdicionario; IPA: Row rules: initial g = ŋ (ga /ŋa/), r = ɾ. Tilde read from the page image
+    crn: ["páʼarɨʼɨ", "ˈpaʔaɽɨʔɨ"],  // McMahon & McMahon 1959, Vocabulario cora (SIL), archive.org coradiccionario "niña, niño pá'arʌ'ʌ; pá'arʌ'ʌ niño, niña — tʌ'Arií niños, niñas" https://archive.org/details/coradiccionario; IPA: ʌ → ɨ, r = ɽ, ʼ = ʔ, and the accent gives stress, all following the row
+    ixl: ["xaak", "ʂaːk"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 124 "K'. Xiak, Tx', N. Xaak. Sus inv. Niño. Atil ma'l tal xiak tu b'ey. En la calle hay un niño." https://archive.org/details/vocabulario-ixil; IPA: Row rules: x = ʂ, doubled vowel long. Nebaj/Chajul form; Cotzal says xiak
+    nrf_gg: ["effànt", "ɛˈfɑ̃"],  // English Wiktionary Norman entry effànt, tagged Guernsey (kaikki.org Norman dump) "effànt noun (Guernsey, masculine): child" https://en.wiktionary.org/wiki/effànt; IPA: Row orthography: àn = ɑ̃ (grànd /ɡrɑ̃/), final t silent, e before a double consonant = ɛ
+    slr: ["bala", "pɑlɑ"],  // English Wiktionary Salar entry bala (kaikki.org Salar dump) "bala noun [pɑlɑ]: child" https://en.wiktionary.org/wiki/bala; IPA: Wiktionary phonetic transcription [pɑlɑ]
+    niv: ["оғла", "oɣla"],  // English Wiktionary, Nivkh entry оғла (via Kaikki extract); also listed under ru.wiktionary ребёнок translations (niv: оғла; эӻлӈ) "оғла (oγla) noun: child; son [Amur, North Sakhalin] — pronunciation /oɣla/" https://en.wiktionary.org/wiki/оғла; IPA: IPA given in the source's pronunciation line /oɣla/
   }
 };

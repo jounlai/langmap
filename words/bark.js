@@ -582,6 +582,24 @@ WORDS.bark = {
     p_tun: "plain",
     pban: "plain",
     pmng: "plain",
+    ko_kp: "plain",
+    bar: "rindo",
+    ps: "plain",
+    sd: "plain",
+    ug: "plain",
+    mwr: "plain",
+    bho: "plain",
+    jam: "barkuz",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    nrf: "scortea",
+    izh: "koori",
+    psem: "plain",
+    p_dra: "plain",
+    xqa: "plain",
+    yug: "plain",
+    pkar: "plain",
+    pmh: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1123,5 +1141,23 @@ WORDS.bark = {
     p_tun: ["*subgu", "subɡu"],  // en.wiktionary Reconstruction:Proto-Tungusic/subgu, citing Cincius 1977 Сравнительный словарь тунгусо-маньчжурских языков vol. 2 pp. 115-116 "Noun *subgu fishnet layer like fishnet, scales skin, bark ... Evenki: субгу (subgu), Nanai: согбо (sogbo), Manchu: ᠰᡠᡴᡡ (sukū)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/subgu; IPA: Reconstruction notation; g→ɡ as in the row (*toga /toɡa)
     pban: ["*-gʊda", "-ɡʊda"],  // Bantu Lexical Reconstructions 3 (RMCA Tervuren online), MAIN 4600 "MAIN 4600 (N 5) English: bark; French: écorce; Total Distribution Regions: 4: NW SW Ce NE; Zones: 6: C F H K L" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR3 form gʊda as printed (no tone given for this entry, so no tone mark); stem written with leading hyphen as in the row (*-jíjɪ̀)
     pmng: ["*kolta-su", "koltasu"],  // StarLing / EDAL Mongolic etymology database (monget), citing KW 182, 183 "Proto-Mongolian: *kolta-su, *koli- Meaning: 1 tree bark 2 scales ... Written Mongolian: qoltusu(n), qoltasu(n) 1 (L 960) ... Khalkha: xoltos 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=bark&method_meaning=substring; IPA: Reconstruction notation as printed, hyphen dropped in IPA as the row does (*hüne-sü / hynesy)
+    ko_kp: ["나무껍데기", "namuk͈ʌp̚t͈eɡi"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan-197_barkn-1 namwukkepteyki; SouthernPyongan-197_barkn-1 namwukkepteyki" https://github.com/lexibank/robbeetsaltaic; IPA: Yale namwu-kkepteyki = 나무껍데기; standard Korean reading with tensing after ㅂ, in the style of the ko row's 나무껍질 namuk͈ʌp̚t͈ɕil
+    bar: ["Rindn", "ˈrindn"],  // en.wiktionary Module:Swadesh/data/bar item 58 "m[58] {{term = "Rindn", ipa = "/ˈrind̥n/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bar; IPA: Swadesh IPA with the lenis devoicing mark dropped (row style)
+    ps: ["پوستکۍ", "pustakəj"],  // en.wiktionary Module:Swadesh/data/ps item 58 "m[58] {{term = "پوستکۍ", tr = "pustakəy", ipa = "/pustakəj/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/ps; IPA: Swadesh IPA
+    sd: ["ڇوڏو", "tʃʰoɗo"],  // en.wiktionary Module:Swadesh/data/sd item 58 "m[58] {{term = "ڇوڏو", tr = "choᶑo"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/sd; IPA: Transliteration choᶑo read by the row's rules: ڇ = tʃʰ, ڏ = ɗ (row وڏو ʋəɗo), final o as in ڪارو kaːro
+    ug: ["قوۋزاق", "qowˈzɑq"],  // en.wiktionary Module:Swadesh/data/ug item 58 "m[58] {{term = "قوۋزاق"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/ug; IPA: Regular Uyghur Arabic script (ق q, ۋ w, ا ɑ), final stress as the row marks it (يېمەك jeˈmɛk)
+    mwr: ["छाल", "tʃʰaːl"],  // en.wiktionary Module:Swadesh/data/mwr item 58 "m[58] {{term = "छाल"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading as the row uses (छ tʃʰ, आ aː)
+    bho: ["छाल", "tʃʰaːl"],  // en.wiktionary Module:Swadesh/data/bho item 58 "m[58] {{term = "छाल"}, {term = "खाल"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bho; IPA: Regular Devanagari reading as the row uses
+    jam: ["baak", "baːk"],  // Wiktionary Appendix: Jamaican Creole Swadesh list "wrd058 (bark) = baak" https://en.wiktionary.org/wiki/Appendix:Jamaican_Creole_Swadesh_list; IPA: Cassidy–Le Page spelling the row already uses: aa = aː (daag /daːɡ, waak /waːk)
+    gwc: ["پِر", "pir"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "پِر 2 Hy nfem درخت کی چھال bark of a tree" https://cloud-api.webonary.org/v1/search/entry/gawri?text=bark; IPA: Row orthography: ِ = /i/ (پِشِیر /piɕiːr/)
+    dtp_kzj: ["kuhit", "kuhit"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "kuhit skin, hide, rind, shell kulit; example under sasapon: 'Sasapon po iho' kuhit do kazu. Cut off the bark of that tree.'" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=skin; IPA: Row rule: read as written
+    nrf: ["êcorche", "ɛːkɔrʃ"],  // English Wiktionary (Kaikki): êcorche, Norman "êcorche f (Jersey) — bark" https://en.wiktionary.org/wiki/%C3%AAcorche; IPA: the project's Jèrriais row (fra_jer) reads êcorche /ɛːkɔrʃ/; the row is anchored at Saint Helier
+    izh: ["koori", "ˈkoːri"],  // English Wiktionary 'koori' (Ingrian section), seen in the kaikki.org Ingrian extract and the live page; it cites Tetjurev 1937, Loonnontiito oppikirja "koori — bark (of a tree); skin, peel (of a fruit). Koivun koori. IPA (Soikkola) /ˈkoːri/" https://en.wiktionary.org/wiki/koori; IPA: Phonemic IPA stated in the source (Soikkola /ˈkoːri/), the same style as the row's /ˈʋesi/
+    psem: ["*ḳ(ʷ)alip-", "qalip"],  // Militarev/Kogan, Semitic etymology (Tower of Babel semet) "Proto-Semitic: *ḳ(ʷ)alip- Meaning: scale; shell; (hard) skin; foreskin (?); peel; bark of tree ... Akkadian quliptu '... husk, rind, bark, peel'; Arabic ḳilf- 'écorce d'arbre'; only 'bark of a tree' is preserved in ZWY a" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=bark&method_meaning=substring; IPA: reconstruction notation; ḳ→q as in the row (*ḳʷirr- /qʷirr), optional labialisation left out
+    p_dra: ["*paṭ-ai", "paʈai"],  // Starostin, Tower of Babel Dravidian etymology (dravet) "Proto-Dravidian: *paṭ-ai Meaning: bark (of tree); Proto-South Dravidian *paṭ-ai; Proto-Telugu *paṭṭ-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=bark%20(of%20tree)&method_meaning=substring; IPA: reconstruction notation; ṭ = ʈ as in the row (*kuṭi /kuʈi)
+    xqa: ["qaḏız", "qaðɯz"],  // Starostin, Tower of Babel Turkic etymology (turcet), citing Mahmud al-Kashgari (MK) "Proto-Turkic: *Kaŕ, *Kaŕ-dɨŕ Meaning: 1 bark ...; Old Turkic: qadɨz 1 (OUygh.); Karakhanid: qaz, qaδɨz 1 (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=bark&method_meaning=substring; IPA: source qaδɨz respelled in the row's style (δ→ḏ, ɨ→ı as in uḏı- /uðɯ); IPA follows the row's rules
+    yug: ["ын", "ɨːn"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔɨGɨn "Proto-Yenisseian: *ʔɨGɨn (~x-,-ʔ-,-χ-) Meaning: bark Ket: ɨ:n, (Castr. ɨ̄gen) Yug: ɨ:n Comments: ССЕ 196. Werner 2, 433 <*ɨgen>." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=bark&method_meaning=substring; IPA: Database transcription ɨ:n, with length as ː. Cyrillic: ɨ → ы, and the row does not mark length (ха /xaː/). Note: the spelling looks the same as the row's ын /ɨn/ 'two' and differs only in length. The ket row has ыын.
+    pkar: ["*ṭep-", "tʼep"],  // StarLing Kartvelian etymology database (kartet) "Proto-Kartvelian: *ṭep- Russian meaning: ремень, кора English meaning: strap; bark Georgian: ṭep- "leather strap", ṭep-a "bark, hide, sole" Svan: ṭep- Svan meaning (Eng.): birch bark; ṭup 'skin, hide'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&text_meaning=bark&method_meaning=substring; IPA: Reconstruction notation: ṭ = ejective tʼ, as the row writes ḳ → kʼ (*ḳb- /kʼb/). Hyphen dropped. The database also gives *kurć- 'bark, husk', but its daughter forms are only verbs meaning 'to peel'.
+    pmh: ["छल्ली", "tʃʰalːiː"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 336 (DSAL) "छल्ली challī स्त्री दे त्वचा, वल्कल, छाल (दे ३, २४; जी १३; गा ११५; ठा ४, १, णाया १, १३)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=छल्ली&searchhws=yes; IPA: A deśī word meaning bark (वल्कल, छाल), cited from the Gāhāsattasaī. ch = tʃʰ as the row writes छार /tʃʰaːra/; ll = lː; ī = iː.
   }
 };

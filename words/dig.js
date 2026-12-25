@@ -648,6 +648,25 @@ WORDS.dig = {
     ie: "fodere",
     xqa: "karz",
     nmn: "plain",
+    hak_tw: "plain",
+    ti: "plain",
+    ak: "plain",
+    hak_hl: "plain",
+    lhu: "plain",
+    tji: "plain",
+    acf: "fodere",
+    nv: "plain",
+    kjh: "plain",
+    ch: "plain",
+    an: "cavare",
+    fit: "kajwa",
+    nrf: "fodere",
+    cak: "plain",
+    win: "plain",
+    rtm: "plain",
+    cjs: "plain",
+    p_viet: "daw",
+    xng: "malta",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1264,5 +1283,24 @@ WORDS.dig = {
     ie: ["fossar", "foˈsar"],  // Kemp & Pope, English-Interlingue Dictionary (1958), ne-alinome digital edition "DIG#v.#fossar#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Row conventions: infinitive stressed on final syllable (morder /morˈder/), double consonant written single (blatte /ˈblate/)
     xqa: ["qazı-", "qazɯ"],  // StarLing Turkic etymology database (turcet) "Proto-Turkic: *Kaŕ- Meaning: 1 to dig 2 to scrape, scratch ... Karakhanid: qaz- (KB), qazɨ- (MK) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=dig; IPA: row writes ɨ as ı /ɯ (yaqšı /jaqʃɯ), verb stem with hyphen (oltur-)
     nmn: ["qàla", "qala"],  // StarLing Bushman (Taa) etymology database (xooet), after Traill 1994 !Xóõ dictionary p.178 "Proto-Taa: *qàra Meaning: to dig !Xoong: qàla -sà ... References: Bleek 257, 299; Traill 178" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=to%20dig; IPA: Traill orthography; row drops tone marks (ǃqhàa /ǃqʰaː)
+    hak_tw: ["掘", "kʰut˥"],  // 臺灣客家語常用詞辭典 (教育部), entry 掘 (via moedict.tw/h) "掘 — 四⃞kud⁵ ... 例: 掘窟 (dig a hole); 釋義: 挖" https://www.moedict.tw/h/掘; IPA: Sixian reading kud⁵ given in the dictionary; Taiwan Hakka Pinyin k = /kʰ/; Sixian tone 5 (yang entering) = ˥, matching row style (水 sui˧˩)
+    ti: ["ምኵዓት", "mɨkʷʕat"],  // Wiktionary (en) entry ኰዓተ, via Kaikki Tigrinya dump (conjugation table) "ኰዓተ (kʷäʿatä) — to dig; infinitive: ምኵዓት" https://kaikki.org/dictionary/Tigrinya/; IPA: Infinitive form ምኵዓት comes from the source's conjugation table. Read by the row's verbal-noun pattern mɨ-C1C2aC3 (ምብላዕ mɨblaʕ, ምስሓቕ mɨsħaxʼ) with ኰ = kʷ (row uses ɡʷ in ነጐድጓድ) and ዓ = ʕa
+    ak: ["tu", "tu"],  // Wiktionary (en) entry tu (Akan), via Kaikki Akan dump "tu verb — to fly, soar; to uproot, pluck; to dig; to gouge" https://kaikki.org/dictionary/Akan/; IPA: Akan spelling is phonemic and the row writes IPA the same as the spelling without tones (nom /nom, kum /kum); bare verb as in the row (didi, nom)
+    hak_hl: ["掘", "kʰut˨"],  // 教育部臺灣客語辭典 (hakkadict.moe.edu.tw), entry 掘, 海陸腔 "掘 音讀 kud ˋ (海陸, tone value 2) 釋義 動 1.挖。例：掘泥（挖泥土）、掘番薯（挖番薯）、掘窟仔（挖洞）" https://hakkadict.moe.edu.tw/search_result/?id=11204&accent=2; IPA: Hailu reading kud, yang-ru tone value 2 given by the dictionary; PFS k = kʰ; row writes yang-ru as ˨ (e.g. 食 ʃit˨)
+    lhu: ["qɔ̂", "qɔ̂"],  // STEDT: Sun Hongkai 1991 ZMYY (Lahu (Black)); Huang & Dai 1992 TBL (Lahu, Lancang) "qɔ⁵³ | dig | Lahu (Black) | Sun H 91 ZMYY; qɔ⁵³ | dig | Lahu (Lancang) | Huang and Dai 92 TBL" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=dig&lg=Lahu; IPA: Two sources agree on qɔ⁵³; tone 53 = Lahu high-falling, written ˆ in the row's Matisoff-style notation (cf. câ 'eat')
+    tji: ["ga", "ka˥˧"],  // STEDT: Brassett 2006 (Northern Tujia) ga⁴; Huang & Dai 1992 / Sun 1991 ka⁵³ "ga⁴ | dig | Tujia (Northern) | Brassett 06; ka⁵³ | dig / excavate | Tujia | Huang and Dai 92 TBL; ka⁵³ | dig | Sun H 91" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=dig&lg=Tujia; IPA: IPA ka⁵³ from Huang&Dai/Sun; Brassett tone 4 = 53 as in the row's mi /mi˥˧/; g = k
+    acf: ["fouyé", "fuje"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank), Ministry of Education, Saint Lucia / SIL 2001 "fouyé1 V 1) to dig. I ka fouyé twou yanm. He's digging yam holes. [< Fr. fouiller]; English index: dig V fouyé1." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Dictionary's own sound table (ou=[u], y=[j], é=[e]); it says the spelling is phonemic, one letter per sound
+    nv: ["haashgééd", "hɑ̀ːʃkéːt"],  // English Wiktionary via Kaikki: Navajo haigééd / haashgééd "haigééd: he/she is digging it up, out; he/she is mining it. haashgééd: first-person singular imperfective of haigééd" https://kaikki.org/dictionary/Navajo/; IPA: Phonemic Navajo spelling with tone marks; g=/k/, final d=/t/ as in the row's azid /ʔɑ̀zɪ̀t/; aa unmarked = low long
+    kjh: ["хазарға", "xazarˈɣa"],  // Wiktionary Appendix:Khakas Swadesh list (no. 118) "118 | to dig | хазарға (xazarɣa)" https://en.wiktionary.org/wiki/Appendix:Khakas_Swadesh_list; IPA: row infinitive in -арға with final stress (узирға /uzirˈɣa/), х = x as in хар /xar/
+    ch: ["guaddok", "ˈɡwaddok"],  // Wiktionary Appendix:Chamorro Swadesh list and Appendix:Austronesian Swadesh lists (no. 118) "118 | to dig | guaddok" https://en.wiktionary.org/wiki/Appendix:Chamorro_Swadesh_list; IPA: row conventions gu+V = ɡw (guafi /ɡwafi/), doubled consonant kept (addeng /ˈaddeŋ/), penultimate stress
+    an: ["cavar", "kaˈβaɾ"],  // Wiktionary Appendix:Aragonese Swadesh list (no. 118) "118 | to dig | cavar, excavar" https://en.wiktionary.org/wiki/Appendix:Aragonese_Swadesh_list; IPA: row conventions: intervocalic b/v = β (beber /beˈβeɾ/), infinitive final -r = ɾ with final stress
+    fit: ["kaivaa", "ˈkɑiʋɑː"],  // Wiktionary Appendix:Meänkieli Swadesh list (no. 118) "118 | to dig | kaivaa" https://en.wiktionary.org/wiki/Appendix:Meänkieli_Swadesh_list; IPA: row conventions a = ɑ, v = ʋ, double vowel = long (vaara /ˈʋɑːrɑ/, taivas /ˈtɑiʋɑs/)
+    nrf: ["foui", "fwi"],  // English Wiktionary via Kaikki (Norman dump), entry foui tagged Jersey "foui verb: to dig (Jersey). From Old French fouir, from Latin fodiō" https://kaikki.org/dictionary/Norman/; IPA: row spelling rule ou before a vowel = w; -i infinitive = i (mangi /mɑ̃ʒi/). No dictionary IPA
+    cak: ["kʼotïk", "kʼotɪk"],  // Kaqchikel Talking Dictionary (Swarthmore 2014), English search 'dig' "K’otïk [ k’o.’tɪk ] verbo infinitivo dig (Spanish) cavar" https://talkingdictionary.swarthmore.edu/kaqchikel/?fields=english&q=dig; IPA: dictionary IPA; infinitive in -ïk is the same form as the row's give yaʼïk /jaʔɪk/
+    win: ["kʼee", "kʼeː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "dig v.tr. k'ee. (1) (hak'é, rak'é) physical contact manipulation — They dug the grave." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (cf. thunder kʼoo /kʼoː)
+    rtm: ["ạʻu", "ɔʔu"],  // Howard, English–Rotuman Wordlist (Churchward-based) "dig, to — a'u / ạ‘u (also: dig up, to — ạ‘u)" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography (ạ=ɔ, ʻ=ʔ)
+    cjs: ["қаз", "qaz"],  // Russian Wiktionary (Kaikki ruwiktionary Шорский extract), entry қазарға "қазарға (verb) — копать, рыть" https://ru.wiktionary.org/wiki/қазарға; IPA: row cites verb stems (чии, иш, тур); stem қаз- from infinitive қаз-арға; Shor Cyrillic regular (қ=q, as қар /qar)
+    p_viet: ["*daːw", "daːw"],  // English Wiktionary, Vietnamese đào (etymology 2) "From {{inh|vi|mkh-vie-pro|*daːw}}. # to dig up, to unearth" https://en.wiktionary.org/wiki/%C4%91%C3%A0o; IPA: reconstruction notation as printed
+    xng: ["ᠮᠠᠯᠲᠠ", "malta"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *malta- | Meaning: to dig | Written Mongolian: malta- (L 524) | Middle Mongolian: malta- (SH)"; IPA: Secret History form malta-, verb stem without hyphen as in row ᠵᠠᠭᠤ / dʒau
   }
 };

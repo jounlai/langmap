@@ -631,6 +631,28 @@ WORDS.wash = {
     p_hmx: "plain",
     p_viet: "raawh",
     p_kor: "sista",
+    mai: "dhauvati",
+    bho: "dhauvati",
+    awa: "dhauvati",
+    hne: "dhauvati",
+    arq: "ghasala",
+    pcm: "waskan",
+    sn: "plain",
+    om: "plain",
+    pmy: "plain",
+    mni: "plain",
+    acf: "lewh",
+    nv: "plain",
+    abs: "plain",
+    fit: "pese",
+    rm: "lewh",
+    an: "lewh",
+    crk: "plain",
+    cr: "plain",
+    tkl: "plain",
+    stq: "waskan",
+    pmay: "plain",
+    xto: "plain",
   },
   family2: {
     rw: "joga",
@@ -1233,5 +1255,27 @@ WORDS.wash = {
     p_hmx: ["*ntsæwˣ", "ntsæw"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), §3.4 PHM *nts- "PHM *nts- … 2. 澡 wash (hands) *ntsæwX sa3 ntsa3 ntsua3 … da:u5 … ; Chinese loans: '澡 zǎo ‘to wash (hands)’ > HM *ntsæwX'; index: 'ntxuav wash (hands) *ntsæwX'" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Row convention for Ratliff: tone X written ˣ, dropped in IPA
     p_viet: ["*rɨah", "rɨah"],  // StarLing Viet-Muong etymology database (vimet), refs NTF54, TC126 "Proto-Viet-Muong: *rɨah // *rɨh Meaning: to wash ... Vietnamese: rửa Vietnamese meaning: to wash (PH) ... Proto-Ruc: *rɨ.4" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=wash&method_meaning=substring; IPA: Reconstruction notation as printed (first form)
     p_kor: ["*sis-", "sis"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 322 "Proto-Korean: *sìs-, *sɨ́s- Meaning: 1 to wash 2 to cleanse, wipe off Russian meaning: 1 мыть ... Modern Korean: s:it- [s:is-] 1, 2 Middle Korean: sìs- 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=wash&method_meaning=substring; IPA: Tone mark dropped as the row does; first form (sense 1 'to wash'); verb stem with hyphen as the row's verbs (*mek- / mek)
+    mai: ["धोअब", "dʱoəb"],  // Yadava et al., Maithili–Nepali–English Dictionary (archive.org scan); Maithili Bible (eBible mai) MAT 15:2 हाथ नहि धोइत अछि "धोअब [dho'ab] सः क्रिः धुनु vt. to wash" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Dictionary transliteration; the row's -ब verb form (खाएब kʰaːeb, सुतब sutəb)
+    bho: ["धोअल", "dʱoəl"],  // Arjun Tiwari, Bhojpuri–Hindi Shabdkosh "धोअल सक० पानी से साफ करना …" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading, in the row's -ल verb form (पिअल pɪəl, सुतल sutəl)
+    awa: ["धोइब", "dʱoːib"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "धोइब क्रि० स० धोना; पीटना, खूब मारना" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading. The Kosh lists verbs in -इब; the row's two verbs use -ई (खाई, पीई)
+    hne: ["धोना", "dʱoːnaː"],  // Chhattisgarhi Bible (eBible hne), Matthew 15:2 "खाना खाय के पहिली, ओमन अपन हांथ ला नइं धोवंय।" https://ebible.org/find/details.php?id=hne; IPA: Stem धो- is attested; citation form in the row's -ना pattern (खाना, पीना, सुतना)
+    arq: ["غسل", "ɣsəl"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan); Algerian Arabic NT (eBible arq) MAT 15:2 "Laver. Je lave, nar'sel ; j'ai lavé, r'selt ; il a lavé, r'sel; Bible: ما يَغَّسلوش يَدّيهُم قْبَل ما ياكلو" https://ebible.org/find/details.php?id=arq; IPA: Ben Sedira's transcription r'sel (r' = ɣ), in the row's 3sg perfect verb form (شرب ʃrəb, رقد rɡəd)
+    pcm: ["wosh", "wɔʃ"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Matthew 15:2; Exodus 30:19 (201 uses) "Dem nor dey wosh dia hand before dem chop." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: Naijá spelling (o = ɔ as in kom kɔm)
+    sn: ["kushamba", "kuʃamba"],  // Shona Bible (eBible sna), Exodus 30:19; Matthew 15:2 (Havashambi maoko avo) "Aroni navanakomana vake vanofanira kushamba maoko avo netsoka dzavo nemvura." https://ebible.org/find/details.php?id=sna; IPA: Regular Shona orthography (sh = ʃ); ku- infinitive as in the row (kudya kudja)
+    om: ["dhiquu", "ɗikʼuː"],  // Oromo Bible (eBible gaz), John 13:5; Mark 7:4 "JOH 13:5 … miilla barattootaa dhiquu fi fooxaa mudhiitti hidhate sanaanis haquu jalqabe; MAR 7:4 … xoofoo dhiquu" https://ebible.org/find/details.php?id=gaz; IPA: Regular Oromo orthography as in the row (dh = ɗ, q = kʼ, doubled vowel = long)
+    pmy: ["cuci", "ˈtʃutʃi"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "cuci ˈtʃu.tʃi v.bi wash" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    mni: ["ꯆꯥꯝꯕ", "tʃambə"],  // English Wiktionary, Manipuri entry ꯆꯥꯝ (Kaikki Manipuri extract) "ꯆꯥꯝ verb — to wash, rinse [t͡ʃam]" https://kaikki.org/dictionary/Manipuri/index.html; IPA: Wiktionary IPA + row's -bə suffix after a nasal (ꯇꯨꯝꯕ túmbə)
+    acf: ["lavé", "lave"],  // Kwéyòl Dictionary (SIL/Ministry of Education, Saint Lucia 2001) "lavé V to wash. I ka lavé lanmen'y. She's washing her hands. [< Fr. laver]; English index: wash V lavé." http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Dictionary's own phonemic sound table (é=[e])
+    nv: ["tánásgis", "tʰɑ́nɑ́skɪ̀s"],  // English Wiktionary via Kaikki: Navajo tánéígis paradigm "tánéígis: he/she is washing it (something impermeable); tánásgis [first-person imperfective singular]" https://kaikki.org/dictionary/Navajo/; IPA: Phonemic Navajo spelling: acute = high tone, unmarked = low; g=/k/, t=/tʰ/, i=/ɪ/ as in the row's azid /ʔɑ̀zɪ̀t/. 1sg imperfective as for eat and bite. 'Impermeable object' fits wash a cup
+    abs: ["cuci", "tʃutʃi"],  // Bahasa Ambon–English Dictionary (ed. Chaumont B. Devin), Univ. Pattimura online edition, archived "ada v. ... 2. is busy. Ontua ada cuci tangang. = He is busy washing his hands." http://web.archive.org/web/2026/https://dict.unpatti.ac.id/?page=1; IPA: Regular Malay spelling c=/tʃ/, the same rule as the row's j=/dʒ/ (ujang /udʒaŋ/). Taken from a usage example; the c-section headword page was not archived
+    fit: ["pestä", "ˈpestæ"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok "tvätta (verb) → pessa, pestä; 'tvätta för hand' → 'käsissä pestä'" https://sprak.isof.se/meankieli/; IPA: phonemic orthography
+    rm: ["lavar", "laˈvar"],  // Pledari Grond, Rumantsch Grischun, search 'waschen' "waschen → lavar; die Hände waschen → lavar ils mauns" https://www.pledarigrond.ch/rumantschgrischun/; IPA: RG orthography, infinitive -ar stressed (cf. row spidar /ʃpiˈdar)
+    an: ["lavar", "laˈβaɾ"],  // Aragonario, es→an search 'lavar' "lavar — verbo: lavar (modelo conjugación: trobar); Ansotano: lavar" https://aragonario.aragon.es/search/?q=lavar&l=es-ar; IPA: intervocalic v = /β/ as in row (avión /aˈβjon)
+    crk: ["ᑭᓰᐯᑭᓇᒼ", "kisiːpeːkinam"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey, Cree: Words (2001) "kisîpêkinam — kisîpêkin- s/he washes s.t. (e.g. clothing) [CW]" https://itwewina.altlab.app/search?q=kis%C3%AEp%C3%AAkinam; IPA: SRO kisîpêkinam is phonemic (î=iː, ê=eː); syllabics ki-sî-pê-ki-na-m as in row (ᐚᐸᐦᑕᒼ)
+    cr: ["ᑭᓰᐯᑭᓇᒼ", "kisiːpeːkinam"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (2001) "kisîpêkinam — kisîpêkin- s/he washes s.t. (e.g. clothing) [CW]" https://itwewina.altlab.app/search?q=kis%C3%AEp%C3%AAkinam; IPA: SRO phonemic; the cr row mirrors the Plains Cree (crk) forms and syllabics
+    tkl: ["fufulu", "fufulu"],  // POLLEX-Online, Tokelau reflex of MP *FULU.2 (Sma = Simona 1986 Tokelau Dictionary) "Tokelau | MP.FULU.2 | Fu/fulu | (of body or objects, excluding clothes) Wash (with water)" https://pollex.org.nz/search/?query=wash&field=entry; IPA: Regular Tokelauan spelling, written as pronounced (as in the row: vai /vai, afi /afi)
+    stq: ["waaske", "ˈvaːskə"],  // English Wiktionary entry waaske (Saterland Frisian), via kaikki.org dump "waaske verb :: to wash" https://en.wiktionary.org/wiki/waaske; IPA: Regular Saterland Frisian orthography per row convention (w → v as in Woater /ˈvɔːtər; aa = aː; final -e = ə as in iete /ˈitə).
+    pmay: ["*chʼaj", "tʃʼax"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section WASH, p. 541 "WASH — pM *ch'aj: POP tx'ah v 'lavar'; MCH ch'aj vt 'lavar'; MAMt tz'e ttx'ajo7n 'lo lavó'; AWA tx'aj v 'lavar'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: ch' is written tʃʼ. Kaufman's j is the velar fricative /x/, distinct from his h. Some existing pmay cells render j as j (e.g. *juun /juːn), so the reviewer should settle the j convention.
+    xto: ["𑀬𑀭𑁆", "jər"],  // English Wiktionary, Tocharian A entry yär- (kaikki.org Tocharian A dump) "yär- verb: to wash. From Proto-Indo-European *h₂er-; cognate with Hittite arra- 'wash'" https://en.wiktionary.org/wiki/yär-; IPA: The row gives verbs as bare roots (eat 𑀰𑀯𑁆 /ɕəw/, drink 𑀬𑁄𑀓𑁆 /jok/). ä is written /ə/, as in water 𑀯𑀭𑁆 /wər/. Brahmi spelling follows the same pattern.
   }
 };

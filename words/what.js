@@ -762,6 +762,19 @@ WORDS.what = {
     pkar: "plain",
     pban: "plain",
     psem: "ma",
+    mag: "plain",
+    awa: "plain",
+    arq: "ayshay",
+    pcm: "kwid",
+    dag: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    ksh: "kwid",
+    her: "plain",
+    frr_amr: "kwid",
+    ar_sa: "ayshay",
+    p_kor: "plain",
+    pmh: "kwid",
   },
   family2: {
     zh_km: "plain",
@@ -1494,5 +1507,18 @@ WORDS.what = {
     pkar: ["*ma-", "ma"],  // Starostin, Kartvelian etymology database (starlingdb.org /data/kart/kartet; ЭСКЯ 124, EWK 226-227) "Proto-Kartvelian: *ma- Russian meaning: что English meaning: what ... Megrel: mu- Svan: mä-j, ma-j Laz: mu-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=what&method_meaning=substring; IPA: Row writes the root without asterisk and hyphen (*deda- → deda)
     pban: ["*-í", "-í"],  // Bantu Lexical Reconstructions 3 (BLR3, RMCA Tervuren), main reconstruction 6432 "6432 | í | H (N 7) | what ?" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR notation as in the row; glyph iA = í (high tone), cited as a stem with hyphen like other pban cells
     psem: ["*ma(h)", "ma(h)"],  // StarLing Tower of Babel, Semitic etymology (semet) no. 3094 "Proto-Semitic: *ma(h) ... Meaning: what? Akkadian: mā 'what!' Ugaritic: mh Phoenician: m Hebrew: mā" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=what; IPA: Reconstruction notation as printed, optional h kept in brackets
+    mag: ["की", "kiː"],  // en.wiktionary Magahi 𑂍𑂲 (Kaithi script), via kaikki.org Magahi extract; written here in Devanagari, as the row does for its other Kaithi entries "𑂍𑂲 (kī) pronoun (interrogative pronoun): what. From Sanskrit किम् (kim)" https://kaikki.org/dictionary/Magahi/index.html; IPA: Regular Devanagari reading (ी = iː)
+    awa: ["का", "kaː"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "का सर्व० क्या, बै० काव, द्वि० का-का, क्या-क्या … (also काव सर्व० क्या)" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading
+    arq: ["واش", "waʃ"],  // Algerian Arabic NT (eBible arq) MAT 6:31; cf. Ben Sedira 'Quoi? ach' "Quoi? آش ach. Ce que, ما ma. A quoi? لاش lach. Avec quoi, باش bach."; IPA: Ben Sedira's transcription ach [verifier: Ben Sedira (1886) does give 'Quoi? ach'. But the modern Algerian Arabic Bible uses واش as the standalone 'what' (410+ uses; آش never appears alone, only inside ]
+    pcm: ["wetin", "wɛtin"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019, eBible pcm), Genesis 3:13 (3,440 uses) "Den Oga God tell di woman. "Wetin bi dis wey yu don do so?"" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: Naijá spelling read phonemically (e = ɛ as in lɛɡ, bɛd)
+    dag: ["bo", "bo"],  // R. Blench (ed.), Dagbani-English Dictionary, circulation draft (Tamale 2004), archive.org dagbanidictionarycd "bo int. 1. what; usually followed by 'ka' when introducing a question ... [Bo ka o nig da? What is he doing?]" https://archive.org/details/dagbanidictionarycd; IPA: The current Dagbani spelling is phonemic and the row writes IPA the same as the spelling (kom /kom/, ma /ma/)
+    gwc: ["کٞنا", "kanɑː"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کٞنا 2 H(L) pron itg کیا what" https://cloud-api.webonary.org/v1/search/entry/gawri?text=what; IPA: Row orthography: ٞ = /a/, final ا = /ɑː/ (پالا /pɑːlɑː/)
+    dtp_kzj: ["nunu / onu", "nunu / onu"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "nunu what apa — Nunu o pokibohizan nu dogo'? 'What do you want me to buy for you?'; onu what apa, oonu what apakah" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=what; IPA: Row rule: read as written
+    ksh: ["wat", "vat"],  // German Wiktionary 'was', dialect-forms table (Kölsch line) "Kölsch: [1–3] wat [2] jet [jɛt]" https://de.wiktionary.org/wiki/was; IPA: Row orthography: w = /v/ (Wasser /ˈvasɐ/), short a = /a/. No stated IPA for wat itself, so this is weaker than the other ksh cells.
+    her: ["tjike", "tʃike"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "What, pron. Tyike (= tyi ke = it what): what (thing) is this? … what do you want? movanga tyike" https://archive.org/details/11646920bsb; IPA: Kolbe ty = modern tj = /tʃ/ (row rule)
+    frr_amr: ["wat", "vat"],  // English Wiktionary North Frisian entry wat, tagged Föhr-Amrum (kaikki.org dump) "wat pron (Föhr-Amrum, Mooring, Sylt): what (which thing); from Old Frisian hwet" https://en.wiktionary.org/wiki/wat; IPA: Row Öömrang orthography: w = v (weeder /ˈveːdər/), short a = a (fask /fask/)
+    ar_sa: ["وش", "wɪʃ"],  // English Wiktionary entry وش, Najdi Arabic section "Najdi Arabic: clipping of ويش, from أَيْشٍ ... head tr=wɪʃ/wʊʃ # what — وش اسمك؟ 'What's your name?'" https://en.wiktionary.org/wiki/%D9%88%D8%B4; IPA: Transliteration given in the entry (wɪʃ/wʊʃ); first variant used.
+    p_kor: ["*mɨ", "mɨ"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 225, KED 663 "Proto-Korean: *mɨ̀ ; Meaning: what ; Modern Korean: muǝt ; Middle Korean: mɨ̀-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=what; IPA: Starostin notation; tone accent dropped [verifier: Confirmed: koret has *mɨ̀ 'what' (MK mɨ̀-, Modern Korean muǝt). The tone grave is removed from the surface, as the row does for every koret form (*tɨ̀ŋ → *tɨŋ).]
+    pmh: ["किं", "kin"],  // Wiktionary/Kaikki Prakrit 𑀓𑀺𑀁 (kiṃ) "𑀓𑀺𑀁 (kiṃ) pron: who?, what?" https://en.wiktionary.org/wiki/𑀓𑀺𑀁; IPA: final anusvara written n as in the row (तुमं tuman)
   }
 };

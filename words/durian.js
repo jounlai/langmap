@@ -190,6 +190,8 @@ WORDS.durian = {
     is: "other",
     lbe: "english",
     gd: "duri",
+    bg: "english",
+    ca_va: "duri",
   },
   family2: {
     su: "duri",
@@ -326,5 +328,7 @@ WORDS.durian = {
     is: ["dáraaldin", "ˈtauːraˌaltɪn"],  // Icelandic Wikipedia, article Dáraaldin "Dáraaldin er ávöxtur trjáa af ættkvíslinni Durio sem vaxa í Suðaustur-Asíu ... þyrnóttu hýði." https://is.wikipedia.org/wiki/Dáraaldin; IPA: Regular Icelandic orthography as used in the row (d=/t/, á=/au/, long vowel in an open stressed syllable, ld=/lt/ as in eldur /ˈɛltʏr/)
     lbe: ["дуриан", "durian"],  // Russian Wiktionary 'дуриан', Lak section (kaikki.org ruwiktionary Lak extract) "дуриан — сущ. (лакский) — дуриан (аналогично русскому слову)" https://ru.wiktionary.org/wiki/дуриан; IPA: Russian loan written as in Russian; row writes Russian loans phonemically without stress (самолет samalʲot, Китай kitaj)
     gd: ["durian", "ˈd̪uɾian"],  // Am Faclair Beag (faclair.com), entry durian "durian /durian/ fir. iol. -aichean durian (genus durio); có dhibh a dh'ith an durian? which of you two ate the durian?" https://www.faclair.com/?txtSearch=durian; IPA: Source IPA /durian/ (Faclair d = unaspirated dental, r = tap), written in the row's en.wiktionary-style notation with initial stress
+    bg: ["дуриан", "doriˈan"],  // en.Wiktionary 'дуриан' (Bulgarian), via kaikki.org; also English 'durian' translation table: дуриа́н (durián) [masculine] (Bulgarian) "дуриан Noun IPA: [doriˈan] … Borrowed from English durian, from Malay durian" https://kaikki.org/dictionary/Bulgarian/meaning/д/ду/дуриан.html; IPA: Wiktionary Bulgarian IPA (unstressed u→o reduction given by source)
+    ca_va: ["durian", "duɾiˈan"],  // en.wiktionary 'durian' (Catalan section), pronunciation labelled for Valencia "IPA: (Northern, Balearic, Central, Valencia, Northwestern) [du.ɾiˈan] Noun durian m (plural durians) durian" https://en.wiktionary.org/wiki/durian#Catalan; IPA: Wiktionary pronunciation explicitly naming Valencian; converted to the row's phonemic slash style
   },
 };

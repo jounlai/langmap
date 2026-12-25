@@ -661,6 +661,36 @@ WORDS.many = {
     p_jpn: "opo",
     p_kor: "plain",
     p_dra: "plain",
+    afb: "plain",
+    ar_sd: "kathir",
+    pam: "plain",
+    doi: "plain",
+    fj: "plain",
+    lij: "plain",
+    ho: "plain",
+    xsr: "plain",
+    tsz: "plain",
+    nmf: "plain",
+    chf: "plain",
+    tar: "plain",
+    huv: "plain",
+    crn: "plain",
+    shp: "plain",
+    agr: "plain",
+    yur: "plain",
+    djr: "plain",
+    mrq: "plain",
+    cak: "plain",
+    itz: "plain",
+    stq: "plain",
+    p_ryu: "opo",
+    pura: "plain",
+    psem: "plain",
+    p_tun: "plain",
+    pafa: "plain",
+    pmh: "bahu",
+    ko_em: "plain",
+    okz: "plain",
   },
   family2: {
     cs: "plain",
@@ -1297,5 +1327,35 @@ WORDS.many = {
     p_jpn: ["*əpə-", "əpə"],  // StarLing Japanese etymology database (EDAL, citing JLTT 838) "Proto-Japanese: *ǝ̀pǝ̀- Meaning: big; many Russian meaning: большой; много Old Japanese: opo-; opo(ki)- ... Shuri: úFú- ... Comments: JLTT 838." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=many&method_meaning=substring; IPA: Accents dropped as the row does; ǝ = ə; the row's big is *əpə /əpə, and the batch asks for many in the form the row uses for big
     p_kor: ["*man(h)-", "man(h)"],  // StarLing Korean etymology database (EDAL, citing Nam 199, KED 578) "Proto-Korean: *mān(h)- Meaning: many Russian meaning: много Modern Korean: mān- [mānh-] Middle Korean: mān-hắ- Comments: Nam 199, KED 578." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=many&method_meaning=substring; IPA: Length mark dropped as the row does (*sāi becomes *sai); the optional (h) is kept as printed
     p_dra: ["*pal-", "pal"],  // StarLing Dravidian etymology database (dravet, Starostin) "Proto-Dravidian : *pàl- Meaning : many ... Proto-South Dravidian: *păl- Proto-Telugu : *pal- Proto-North Dravidian : *pal-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=many&method_meaning=substring; IPA: Accent mark dropped; stem hyphen kept in the surface only, as the row's *kāṇ- /kaːɳ
+    afb: ["وايد", "waːjid"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman), 2008, glossary "waayid intens. very; very much; many" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-uae-and-oman; IPA: source transcription waayid
+    ar_sd: ["كتير", "katiːr"],  // Dickins, Sudanese Arabic dictionary (xlsx) lines 16157/16169; Amery 1905 "a lot of\many\large number of — katiyr min; Amery: Many. Ketir" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transcription katiyr
+    pam: ["dakal", "dəˈkal"],  // en.Wiktionary 'dakal' (Kapampangan), kaikki.org Kapampangan dump "dakal adj /dəˈkal/ [dəˈxal] — many; much" https://kaikki.org/dictionary/Kapampangan/meaning/d/da/dakal.html; IPA: Wiktionary phonemic IPA; row writes ə likewise (maragul məɾəˈɡul)
+    doi: ["मता", "mətaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "बहुत--वि० 1. बौहत | मता | ज्यादा।" https://archive.org/details/dli.language.2363; IPA: Row conventions: short a=ə, final आ=aː. I chose मता over बौहत because बौहत carries the tonal ह, which the row's IPA does not model.
+    fj: ["levu", "leβu"],  // English Wiktionary, Fijian entry levu (via kaikki.org dump) "levu — big, large (in size); much, many (to a great extent); great, important. IPA /ˈleβu/" https://en.wiktionary.org/wiki/levu; IPA: Stated IPA /ˈleβu/; the row writes it unstressed (big = levu /leβu/)
+    lij: ["tànto", "ˈtaŋtu"],  // English Wiktionary, Ligurian entry tànto (via kaikki.org dump) "tànto adj — so much, so many; much, many; such. IPA /ˈtaŋtu/" https://en.wiktionary.org/wiki/t%C3%A0nto; IPA: Stated IPA /ˈtaŋtu/
+    ho: ["momo", "momo"],  // A Dictionary of Police Motu (SIL, Brett et al. 1962) "many; momo" https://archive.org/details/police-motu; IPA: row writes IPA = orthography
+    xsr: ["མང་སྨུ", "maŋmu"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.123 "mangmu [adj.] a lot, many; lot (quite a _) ... མང་མུ། mangmu" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization [verifier: Zoomed render of the headword 'mangmu [adj.] a lot, many' shows the second syllable is སྨུ (sa over ma), not མུ. IPA is right.]
+    tsz: ["uánikua", "ˈwanikʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007), archive.org/details/purepechadiccionario "uanikua muchos; muchos uanikua" https://archive.org/details/purepechadiccionario; IPA: orthography table in dictionary (u+V = w, kua = kʷa), matching row [verifier: The PDF text layer has 'uánikua  muchos' and 'muchos  uánikua', with the accent that the djvu OCR dropped. The row writes accents and stress (chpíri /ˈtʃpʰiɾi/)]
+    nmf: ["khatak", "kʰatak"],  // Arokianathan, Tangkhul-English-Hindi Dictionary (CIIL 1980s) "khatak vi. to be many (in number)" https://archive.org/details/dli.language.2296; IPA: orthography as row (kh = kʰ, e.g. meikhut /meikʰut/); prefixed form like row big kazoka
+    chf: ["kʼen", "kʼen"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "mucho 1. adj q'uen, max q'uen 2. adj muc' (lluvia)" https://archive.org/details/chontaltabascodiccionario; IPA: q'ue respelled kʼe as in the row's orthography
+    tar: ["wiká", "wika"],  // Hilton, Diccionario Tarahumara de Samachique (SIL), p.34 "2 huica adj mucho ... huicabe muchísimos" https://archive.org/details/tarahumaradiccionario; IPA: hu respelled w, c=/k/, as in the row's orthography [verifier: Page scan (p.34): '²huicá adj mucho; huicabé muchísimos'. The Spanish index also has 'mucho adj huaru (sing.), huica (pl.)', so this is the plural 'many' form. ]
+    huv: ["xeyay", "ʃejaj"],  // Diccionario Huave de San Mateo del Mar (SIL 1981) "mucho adj, adv 1. xeyay, xowuy 2. lajneaj tam (más enfático)" https://archive.org/details/huavesanmateodiccionario; IPA: x=/ʃ/, y=/j/ as in the row (xiül /ʃiɨl/, yow /jow/)
+    crn: ["muiʼí", "muiˈʔi"],  // McMahon, Vocabulario Cora (ILV 1959) "mucho jeihua / muchos mui'í" https://archive.org/details/coradiccionario; IPA: Accent = stress, ' = /ʔ/, following the row's style
+    shp: ["icha", "itʃa"],  // Diccionario Shipibo–Castellano (ILV 1993) "icha adj. ichan 1: mucho ... 2: muchos" https://archive.org/details/shipibodiccionario; IPA: ch=/tʃ/ as in the row (chii /tʃiː/)
+    agr: ["kuashat", "kuaʃat"],  // Larson, Vocabulario Aguaruna de Amazonas (Serie Lingüística Peruana 3, ILV 1966), via archive.org "kuashat - bastante, mucho ... mucho - kuashat, iman" https://archive.org/details/aguarunadiccionario; IPA: Same orthography as the row (nugka, yumi); sh=/ʃ/
+    yur: ["tenoo", "tenɔː"],  // Yurok Language Project dictionary (UC Berkeley), English search 'many' "tenoo be much, be many; teno' there's a lot, there are many" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row orthography rule: o→ɔ, oo→ɔː (tepoo /tepɔː/, ʼowook /ʔɔwɔːk/)
+    djr: ["dharrwa", "d̪arwa"],  // Yolŋu Matha Dictionary (CDU), entry ID 1971 (Zorc_1) "dharrwa Meaning: many lots (of) often ... The opposite to dharrwa is: ḻurrkun' (few) ... Part of speech: NUM, Adj" https://yolngudictionary.cdu.edu.au/word_details.php?id=1971; IPA: row orthography: dh→d̪, rr→r (ḻirra /ɭira/)
+    mrq: ["tini", "tini"],  // POLLEX-Online, Marquesan reflex of EP *tini.1B "Marquesas | EP.TINI.1B | Tini | Nombre indefini, innombrable, beaucoup" https://pollex.org.nz/search/?query=tini&field=entry; IPA: transparent Marquesan orthography, row style (nui /nui/)
+    cak: ["kʼïy", "kʼɪj"],  // Living Dictionaries — Kaqchikel "K'ïy [k'ɪj̥] adjective — muchos / many" https://livingdictionaries.app/kaqchikel/entry/ZrgdTU4QlCVZVUPAku9w; IPA: dictionary phonetic transcription
+    itz: ["yaabʼilooʼ", "jaːɓiloːʔ"],  // Living Dictionaries — Itza' "Yaab'iloo' [ja:.ɓi.lo:Ɂ] adjective — many / muchos" https://livingdictionaries.app/itza/entry/kMSW3KSR8tbnyYoyBDce; IPA: dictionary phonetic transcription
+    stq: ["fúul", "fuːl"],  // English Wiktionary, Saterland Frisian entry 'fúul' (kaikki.org extract) "fúul (determiner) /fuːl/ — many, much, a lot of; comparative moor /moːr/" https://en.wiktionary.org/wiki/f%C3%BAul; IPA: Wiktionary pronunciation section /fuːl/
+    p_ryu: ["*opo", "opo"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/opo (kaikki.org extract) "*opo adj: 1. big, large; 2. many. From Proto-Japonic *əpə (“big, large; many”). The retention of *p is unexpected." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/opo; IPA: Reconstruction as printed. The row already uses this form for big (big.js p_ryu *opo), and the source gives 'many' as a separate sense.
+    pura: ["*mone", "mone"],  // Rédei UEW via StarLing Uralic etymology database (uralet) no. 556; also English Wiktionary Reconstruction:Proto-Uralic/mone "Proto: *mone (*mune). English meaning: a certain quantity, many. German meaning: eine gewisse Quantität, viel. Finnish: moni ... monet 'viele, viel'; Estonian: mõni; Saam (N) moanâk 'a good many'" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=\data\uralic\uralet&first=1&text_meaning=many&method_meaning=substring; IPA: Reconstruction as printed. The row writes Uralic reconstructions letter for letter (water *wete /wete).
+    psem: ["*ŝaggīʔ-", "ɬaɡɡiːʔ"],  // StarLing Tower of Babel, Semitic etymology (semet) no. 3169 "Number: 3169 Proto-Semitic: *ŝaggīʔ- Meaning: many. Phoenician: šgy(-t); Aramaic: Pal. saggī; Biblical Aramaic: ŝaggīʔ; Syrian Aramaic: saggī" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=many&method_meaning=substring; IPA: Reconstruction as printed. Starostin's ŝ is the Proto-Semitic lateral *ś, which the row writes as ɬ (ṣ̂abāb- /ɬˤabaːb). Note that the reflexes are Northwest Semitic only.
+    p_tun: ["*gere-n", "ɡeren"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 1, 182) "Proto-Tungus-Manchu: *gere-n ... Meaning: 1 many 2 all Russian meaning: 1 много 2 все Spoken Manchu: gerǝn 1 Literary Manchu: geren 1 Ulcha: gere(n) 1 Orok: gere(n) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=many&method_meaning=substring; IPA: Reconstruction notation as printed, morpheme hyphen dropped
+    pafa: ["*gi/ud-", "ɡi/ud"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev), the same database as the row's *maʔ- 'water' "Proto-Afro-Asiatic: *gi/ud- Meaning: be big, be many Semitic: *gidd- 'many, much' Berber: *gud- 'many' ... Western Chadic: *gVd- ... 'many' Central Chadic: *gVḍ- ... 'many'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=many&method_meaning=substring; IPA: Reconstruction notation as printed (slash alternation kept, as in p_sit m(r/j)a)
+    pmh: ["बहु", "bahu"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 632 (DSAL) "बहु bahu वि बहु १ प्रचुर, प्रभूत, अनेक, अनल्प (ठा ३, १; भग; प्रासू ४१; कुमा; श्रा २७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%AC%E0%A4%B9%E0%A5%81&searchhws=yes; IPA: Regular Devanagari reading as in the row
+    ko_em: ["만ᄒᆞ다", "manhʌda"],  // 우리말어휘역사사전 (NIKL), 많다 (etymNo 748) "출현 순서: 만ᄒᆞ다 > 만흐다 > 많다 ... 만ᄒᆞ다 15~19세기 용례 있음 ... 17세기 ... 몸미 ᄎᆞ고 ᄯᆞᆷ이 만ᄒᆞ니ᄂᆞᆫ ≪1608 언해두창집요≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=748; IPA: Row convention as in 노래ᄒᆞ다 /noɾɛhʌda (ᄒᆞ = hʌ, 다 = da)
+    okz: ["អនេក", "ʔəˈnɛːk"],  // English Wiktionary, Old Khmer អនេក (kaikki.org Old Khmer dump) "អនេក (ʼaneka) verb: to be more than one, several, various, different, many; /ʔəˈnɛːk/; borrowed from Sanskrit अनेक or Pali aneka" https://en.wiktionary.org/wiki/%E1%9E%A2%E1%9E%93%E1%9F%81%E1%9E%80; IPA: Wiktionary IPA, same stress-mark style as the row's មាតា /maˈɗaː
   }
 };

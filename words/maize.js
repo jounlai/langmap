@@ -766,6 +766,13 @@ WORDS.maize = {
     toj: "ixim",
     chf: "ixim",
     tlh: "plain",
+    ar_tn: "plain",
+    kea: "grain",
+    tly: "plain",
+    ho: "grain",
+    enq: "plain",
+    djr: "plain",
+    niu: "plain",
   },
   family2: {
     zh_tj: "other",
@@ -1517,5 +1524,12 @@ WORDS.maize = {
     toj: ["ʼixim", "ʔiʃim"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "maíz, ‘ixim, ‘iximal. - No tenemos maíz, mey kiximtik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: x = ʃ as in the row's mix /miʃ/, ʼ = ʔ
     chf: ["ixim", "iʃim"],  // Diccionario Chontal de Tabasco (SIL) "ixim s maíz Ya ca xe ca mane' ..." https://archive.org/details/chontaltabascodiccionario; IPA: x = ʃ as in the row's yäx /jɨʃ/
     tlh: ["meyIS tIr", "mɛjɪʂ tʰɪr"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source TNK "meyIS tIr | n:food,terran | sweet corn (Terran grain) | note: This is what Klingons would call Terran sweet corn (maize). | TNK" https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: e=ɛ, y=j, I=ɪ, S=ʂ, t=tʰ; space kept like the airplane cell muD Duj
+    ar_tn: ["قطانية", "qtˤaːnjə"],  // en.wiktionary قطانية (Tunisian Arabic): qṭānyə [ˈqtˤɐː.njə], '(collective) corn; kernels' "Peace Corps: "CORN (4) n.f.coll. (qTa:nya)"; Wiktionary Tunisian Arabic قطانية qṭānyə [ˈqtˤɐː.njə] 'corn; kernels'" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Peace Corps transcription T = tˤ, a: = aː; agrees with Wiktionary [ˈqtˤɐː.njə]; broad phonemic as row (naːɾ) [verifier: The word and its meaning are confirmed on Wiktionary. The cited URL is wrong: it points to Harrell's Moroccan dictionary, not the Peace Corps Tunisian one, and ]
+    kea: ["midju", "ˈmidʒu"],  // French Wiktionary (via kaikki.org frwiktionary, Créole du Cap-Vert), entry midju "midju — Nom commun: Maïs." https://fr.wiktionary.org/wiki/midju; IPA: ALUPEC orthography: dj=/dʒ/, penultimate stress as the row writes it (agu /ˈaɡu, fogu /ˈfoɡu)
+    tly: ["məkə", "məkə"],  // Russian Wiktionary (Викисловарь), Talysh entry мәкә (via kaikki.org ruwiktionary dump) "мәкә — существительное (талышский): кукуруза" https://ru.wiktionary.org/wiki/%D0%BC%D3%99%D0%BA%D3%99; IPA: Cyrillic мәкә turned letter for letter into the row's Latin (ә = ə); the row's orthography is phonemic
+    ho: ["koni", "koni"],  // Dutton & Voorhoeve, Beginning Hiri Motu (PL D-24, 1974) "koni Lw corn / finder list: corn koni" https://openresearch-repository.anu.edu.au/items/000a6b42-aa99-4c9f-b7bc-07835183db48; IPA: Phonemic Hiri Motu orthography. Lw marks an English loanword.
+    enq: ["kanopa", "kanopa"],  // Lang, Enga Dictionary (PL C-20, 1973) "*kanópa K (M) n corn/maize; kanapa (T). / English index: corn/maize *kanapa, *kanopa" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Phonemic Enga orthography. The row does not write tone, so the accent is left out. The asterisk marks a loan item.
+    djr: ["birrali", "birali"],  // Yolŋu Matha Dictionary (CDU), entry ID 808 (Zorc_1) "birrali Meaning: corn, maize, wheat (any small seeds or grains) ... Etymology: Mkr biraälle maize" https://yolngudictionary.cdu.edu.au/word_details.php?id=808; IPA: row orthography: rr→r
+    niu: ["hana", "hana"],  // POLLEX-Online, Niuean reflex of PN *sana.2 "Niue | PN.SANA.2 | Hana | Maize" https://pollex.org.nz/search/?query=maize&field=entry; IPA: transparent Niuean orthography, row style (lahi /lahi/)
   },
 };

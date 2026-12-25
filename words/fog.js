@@ -662,6 +662,23 @@ WORDS.fog = {
     smj: "plain",
     liv: "plain",
     psem: "dabab",
+    kri: "fog",
+    gn: "plain",
+    ti: "plain",
+    bew: "kabut",
+    nan_pn: "kiri",
+    tly: "plain",
+    pdt: "nebhos",
+    nxq: "plain",
+    dzg: "plain",
+    maw: "plain",
+    ckt: "plain",
+    niv: "plain",
+    uby: "plain",
+    pkar: "plain",
+    p_tun: "plain",
+    ja_chu: "kiri",
+    ota: "plain",
   },
   family2: {
     zh_km: "plain",
@@ -1292,5 +1309,22 @@ WORDS.fog = {
     smj: ["murkko", "ˈmurkːuɔ"],  // Giellatekno Norwegian–Lule Sámi dictionary (giellalt/dict-nob-smj) "tåke => murkko" https://github.com/giellalt/dict-nob-smj; IPA: row style geminate as Cː (giergge /ˈkierɡːe/, vuoppta /ˈvuɔpːta/), initial stress [verifier: giellalt dict-nob-smj src/N_nobsmj.xml re-fetched: 'tåke' → 'murkko' is confirmed. The row writes final -o as /uɔ/ (bárkko /ˈparkːuɔ/, mánno /ˈmanːuɔ/, gáhtto /]
     liv: ["u’d", "uˀd"],  // Wiktionary Livonian entry ud/u’d via kaikki.org (the declension comes from the Livonian dictionary template) "u’d (noun) — fog, mist; pronunciation /ˈuˀd/ [ˈuˀd̥]; nom. pl. udūd, part. sg. u’ddõ" https://kaikki.org/dictionary/Livonian/; IPA: pronunciation given in the source /ˈuˀd/; written like the row's one-syllable ve’ž /vɛˀʒ (no stress mark)
     psem: ["*ṣ̂abāb-", "ɬˤabaːb"],  // StarLing Tower of Babel, Semitic etymology (semet) no. 910 "Proto-Semitic: *ṣ̂abāb- ... Meaning: 'fog'. Arabic: ḍabāb-at-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=fog; IPA: Reconstruction as printed; ṣ̂ is the emphatic lateral, which the row writes ɬˤ (egg *bayṣ́at- /bajɬˤat); ā = aː
+    kri: ["fɔg", "fɔɡ"],  // GATITOS en_kri.tsv "fog fɔg" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling (row dɔg dɔɡ)
+    gn: ["tatatĩna", "tataˈtĩna"],  // GATITOS en_gn.tsv + ru.wiktionary 'туман' (Guarani tatatína) "fog tatatĩna; ru.wiktionary: |gn=[[tatatína]]" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_gn.tsv; IPA: Guaraní spelling: the tilde marks the stressed nasal vowel, and ru.wiktionary's tatatína puts the stress on the same syllable; row style (kangue kãŋɡʷe)
+    ti: ["ግመ", "ɡɨmɐ"],  // GATITOS en_ti.tsv "fog ግመ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ti.tsv; IPA: Ge'ez syllable values as the row uses them (6th order ግ = ɡɨ, 1st order መ = mɐ, cf. ደም dɐm)
+    bew: ["kabut", "kabut"],  // GATITOS en_bew.tsv "fog kabut" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: Betawi spelling read letter for letter
+    nan_pn: ["霧", "bu˨˩"],  // MCPDict 檳城閩南話 (Penang Hokkien) 霧 bu6 "檳城閩南話 霧 bu6" https://en.wiktionary.org/wiki/%E9%9C%A7; IPA: Penang tone 6 = ˨˩, the same as the Han Map nan_pn values for 二 dzi˨˩ and 地 te˨˩ (MCPDict tone 6)
+    tly: ["çən / hır", "tʃən / hɨɾ"],  // Russian Wiktionary, Talysh entries чән and һыр (kaikki.org ruwiktionary Talysh extract) "чән (noun) — туман; һыр (noun) — туман" https://kaikki.org/ruwiktionary/Талышский/; IPA: Cyrillic→Talysh Latin as the row (ч=ç=tʃ, ә=ə, һ=h, ы=ı=ɨ, r=ɾ as xərs /xəɾs/); same procedure as the row's lüz/papü cells
+    pdt: ["Näwel", "ˈnevəl"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Näwel ˈne.vəl nevel n m ... fog; mist; pall; haze ... De Näwel wia soo dick, daut wie langsam foaren musten. The fog was so thick that we had to drive slowly." https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=fog; IPA: Dictionary IPA ˈne.vəl (syllable dots removed)
+    nxq: ["jilsee", "ci˥sɿ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "jilsee ci⁵⁵sɿ³³ DYZ 名 n 雾 fog, mist syn jerlser qilsee" https://cloud-api.webonary.org/v1/search/entry/naxi?text=fog; IPA: Dictionary IPA, tones converted as the row (55→˥, 33→˧)
+    dzg: ["oloso", "ɔlɔsɔ"],  // Dazaga–French–English dictionary (SIL Chad), Webonary (webonary.org/dazaga) "oloso ɔlɔsɔ n. brouillard, brume fog, mist ollosu" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=fog; IPA: Dictionary pronunciation ɔlɔsɔ (no tones given there)
+    maw: ["pa'ari", "paʔari"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "pa'ari cf pa'ai 3 n mist, fog ... kaman asuba pa'ari 'they will be like the morning mist'" https://cloud-api.webonary.org/v1/search/entry/mampruli?text=fog; IPA: Row rule ' = ʔ (lungɔ'a /luŋɡɔʔa/)
+    ckt: ["йыӈэйыӈ", "jəŋejəŋ"],  // Russian Wiktionary Chukchi entry йыӈэйыӈ (kaikki.org ruwiktionary Чукотский dump) "йыӈэйыӈ (Чукотский), существительное: туман" https://ru.wiktionary.org/wiki/йыӈэйыӈ; IPA: Row's regular Chukchi Cyrillic reading: ы = ə, э = e (кэԓикэԓ /keɬikeɬ/), ӈ = ŋ
+    niv: ["чалу", "tʃʰalu"],  // English Wiktionary, Nivkh entry 'чалу' (kaikki.org extract) "чалу (ț’alu) noun /cʰalu/ — fog" https://en.wiktionary.org/wiki/%D1%87%D0%B0%D0%BB%D1%83; IPA: Wiktionary IPA /cʰalu/, written in the row's own convention, where ч = tʃʰ (row sample чаӽ /tʃʰaχ)
+    uby: ["naːbˤa / tsʼətʰʷa", "naːbˤa / tsʼətʰʷa"],  // English Wiktionary, Ubykh нааб'а and ҵыҭәа (kaikki extract) "нааб'а (naaḅa) noun, plural нааб'аԯа: fog. IPA [naːbˤa]. ҵыҭәа (cʼətʷa) noun: fog. IPA [tsʼətʰʷa]"; IPA: IPA printed by the source; the surface is written as IPA, as the row does (tear blaʃʷa)
+    pkar: ["*nisl-", "nisl"],  // Starostin, Tower of Babel, Kartvelian etymological database (kartet), after Fähnrich EWK 266 "Proto-Kartvelian: *nisl- ; English meaning: mist ; Georgian: nisl- ; Megrel: nirs-, nǝrs- ; EWK 266" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=mist; IPA: reconstruction notation; row strips * and -
+    p_tun: ["*sig-", "siɡ"],  // Starostin, Tower of Babel, Tungus-Manchu etymological database (tunget) "Proto-Tungus-Manchu: *sig- ; Meaning: 1 deep fog, mist 2 to cover (of fog, mist) 3 autumn ; Literary Manchu: siGan 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=fog; IPA: reconstruction; row strips * and - (fruit *tube- → tube)
+    ja_chu: ["霧", "kiɾi"],  // 精選版 日本国語大辞典 'きり【霧】' (kotobank) "きり【霧】… 古くは四季を通じて用いたが、平安時代以降は春立つものを霞、秋立つものを霧という…［初出の実例］万葉集…古事記…人情本（1839）" https://kotobank.jp/word/霧; IPA: kana reading きり; ɾ as in the row (氷 koɸoɾi) and ja_heian 霧 kiɾi
+    ota: ["دومان", "duˈman"],  // Kaikki/Wiktionary Ottoman Turkish دومان (duman) "دومان noun: smoke, roke; fog, haze; fume, vapour — [duˈmɑn]" https://kaikki.org/dictionary/Ottoman%20Turkish/; IPA: pronunciation from the source; written in the row's style (row smoke دومان duˈman)
   }
 };

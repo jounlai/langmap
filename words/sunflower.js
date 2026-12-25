@@ -441,6 +441,9 @@ WORDS.sunflower = {
     wym: "plain",
     tlh: "plain",
     ie: "turn",
+    sc: "turn",
+    jbo: "plain",
+    arp: "plain",
   },
   family2: {
     zh_lz: "other",
@@ -835,5 +838,8 @@ WORDS.sunflower = {
     wym: ["słuənečnik", "ˈswuənɛtʃnik"],  // pl.wiktionary entry słuənečnik (Wymysorys) and 'słonecznik' translation table "słuənečnik ({{język wilamowski}}) … (1.2) Helianthus annuus, słonecznik zwyczajny" https://pl.wiktionary.org/wiki/słuənečnik; IPA: row orthography (ł→w, č→tʃ, e→ɛ)
     tlh: ["Du'QamHom", "ɖuʔqχɑmxom"],  // boQwI' Klingon dictionary data (klingon-assistant-data), source qep'a' 29 (2022) "Du'QamHom | n:deriv | type of flower, sunflower — This is the closest Klingon equivalent to a sunflower." https://github.com/De7vID/klingon-assistant-data; IPA: Row mapping: D→ɖ (Dub /ɖub/), Q→qχ (meQ /mɛqχ/), H→x (Hom /xom/), a→ɑ, '→ʔ
     ie: ["tornasole", "tornaˈzole"],  // Kemp & Pope, English-Interlingue Dictionary (1958) "SUNFLOWER#n.#tornasole#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue stress on the vowel before the last consonant (cortice /korˈtitse/); single intervocalic s = /z/ as in row caseo /ˈkazeo/
+    sc: ["girasòle", "dʒiraˈzole"],  // Mario Puddu, Ditzionàriu in línia de sa limba e de sa cultura sarda; second source: G. Spano, Vocabolariu Sardu-Italianu (archive.org) "girasòle, girasòli, girassòle, girassòli , nm : zirassole Definition erba de soli, genia de erba chi faet frore grogo ... Translations ... English sunflower ; Spano: "girasòle, m. Log., -li Mer. Sett. girasole, clizia."" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/girasole; IPA: Row conventions: gi=dʒ (brugiare /bruˈdʒare/), intervocalic s=z (cabagasu /kabaˈɡazu/), the accent marks stress.
+    jbo: ["solxrula", "solˈxrula"],  // jbovlaste, lujvo solxrula "valsi solxrula type lujvo ... x1 is a sunflower of species/variety x2" https://jbovlaste.lojban.org/dict/solxrula; IPA: Lojban phonemic orthography, penultimate stress
+    arp: ["niihooneʼeinouʼu kokiyeixoo", "niːhoːneʔeinouʔu kokijeixoː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "SUNFLOWER niihoone'einou'u kokiyeixoo ("yellow-headed weed-flower")" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: ' = ʔ (written ʼ), doubled vowel = long, y = j
   },
 };

@@ -764,6 +764,24 @@ WORDS.grass = {
     p_aav: "plain",
     p_tun: "plain",
     psem: "plain",
+    zh_jh: "cao",
+    nan_te: "cao",
+    skr: "ghasa",
+    mwr: "ghasa",
+    lij: "herba",
+    rue: "trava",
+    cab: "plain",
+    ho: "plain",
+    xsr: "tsu",
+    tsz: "plain",
+    lzz: "plain",
+    pdc: "grasaz",
+    cak: "plain",
+    eve: "plain",
+    cjs: "plain",
+    izh: "plain",
+    okz: "plain",
+    h_tagalog: "plain",
   },
   family2: {
     pt: "plain",
@@ -1498,5 +1516,23 @@ WORDS.grass = {
     p_aav: ["*(kn)ɓatʔ", "(kn)ɓatʔ"],  // Sidwell, Paul (2024), '500 Proto Austroasiatic Etyma: Version 1.0', JSEALS 17(1), #AA185, as cited in en.wiktionary Reconstruction:Proto-Austroasiatic/(kn)ɓatʔ (also Shorto 2006 #1034 PMK *kbat ~ ɓat) "Proto-Austroasiatic: *(kn)ɓatʔ (Sidwell, 2024, #AA185) Proto-Mon-Khmer: *kbat ~ ɓat (Shorto, 2006, #1034) ... Noun *(kn)ɓatʔ grass ... Old Mon: kambat" https://en.wiktionary.org/wiki/Reconstruction:Proto-Austroasiatic/(kn)%C9%93at%CA%94; IPA: Reconstruction notation as printed; asterisk dropped in IPA as in the row (*ɗaːkʔ /ɗaːkʔ), optional prefix in brackets as p_sit *ti(y)
     p_tun: ["*orākta", "oraːkta"],  // en.wiktionary Reconstruction:Proto-Tungusic/orākta, citing Benzing 1955 Die tungusischen Sprachen p. 72 and Cincius 1977 Сравнительный словарь тунгусо-маньчжурских языков vol. 2 p. 24 "Noun *orākta grass. Synonym: *payīkta dry grass, hay ... Evenki: орокто (orokto), Nanai: орокта (orokta), Manchu: ᠣᡵᡥᠣ (orho)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tungusic/or%C4%81kta; IPA: Reconstruction notation; macron → ː as in the row (*mū /muː)
     psem: ["*daṯʔ-", "daθʔ"],  // Wiktionary Reconstruction:Proto-Semitic/daṯʔ- (cites Huehnergard 2019, p. 57); also Starling semet, which prints Militarev's *dit_ʔ- 'grass, new grass' "Proto-Semitic *daṯʔ- Noun: grass. Descendants: Akkadian dīšum; Hebrew דֶּשֶׁא déshe; Jewish Palestinian Aramaic דִּתְאָה diṯʾā" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/daṯʔ-; IPA: Reconstruction notation. ṯ is written θ, as in the row's *ṯalg- /θalɡ
+    zh_jh: ["草", "tsʰɔ˨˩˨"],  // en.wiktionary Module:Swadesh/data/cmn/Nanjingnese, item 60 "m[60] {{term = "草", tr = "cao3", ipa = "tsʰɔ²¹²"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmn/Nanjingnese; IPA: Swadesh IPA, tone 212 = row ˨˩˨
+    nan_te: ["草", "tsʰo˥˨"],  // en.wiktionary 草, Teochew "Peng'im co2 / cao2; Sinological IPA /t͡sʰo⁵²/, /t͡sʰau⁵²/; co2 - vernacular; cao2 - literary" https://en.wiktionary.org/wiki/草; IPA: Wiktionary Teochew vernacular reading; tone 52 = row ˥˨ (水 tsui˥˨). MCPDict 潮州 has 草 tsʰo2 (with tsʰau2 marked 文)
+    skr: ["گھاہ", "ɡʱaːɦ"],  // en.wiktionary Module:Swadesh/data/skr item 60 "m[60] {{term = "گھاہ", tr = "ghāh"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration ghāh; final ہ = ɦ as in the row's بھاہ bʱaːɦ
+    mwr: ["घास", "ɡʱaːs"],  // en.wiktionary Module:Swadesh/data/mwr item 60 "m[60] {{term = "घास"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading
+    lij: ["èrba", "ˈɛrba"],  // Casaccia, Dizionario genovese-italiano (1876); English Wiktionary 'grass' translations "Casaccia: 'Èrba limona, Erba limonea. Limonella, Melissa'; en.wiktionary grass: {{t|lij|èrba|f}}" https://archive.org/details/dizionariogenove00casauoft; IPA: Genoese è = /ɛ/. Stressed syllable is closed, so the vowel is short, like the row's bàrba /ˈbarba/.
+    rue: ["трава", "ˈtrava"],  // English Wiktionary 'grass' translation table (Rusyn) "{{t|rue|трава|f}}" https://en.wiktionary.org/wiki/grass; IPA: Rusyn has fixed penultimate stress (the row's вода /ˈvoda/). Regular Cyrillic letter-to-sound.
+    cab: ["sagadi", "saɡadi"],  // Garüdia: Garifuna Trilingual Dictionary (archive.org/details/garudia) "sagadi (sa-ga-di), n. grass, n. hierba, n." https://archive.org/details/garudia; IPA: regular Garifuna orthography as used in row (g=ɡ, no stress marked)
+    ho: ["rei", "rei"],  // A Dictionary of Police Motu (SIL 1962) "rei: grass [OCR 'orass']; rei gabuna: grassland; to cut grass: rei utua" https://archive.org/details/police-motu; IPA: orthography = IPA in row
+    xsr: ["རྩྭ", "tsa"],  // Tournadre, Lhakpa Norbu Sherpa et al. 2009, Sherpa-English and English-Sherpa Dictionary (page images, English-Sherpa index p.173) "grass རྩྭ། tsā" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: dictionary romanization + its phonology section (ts = unaspirated [ts]); tone not marked, per row
+    tsz: ["uitsakua", "witsakʷa"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007) "uitsakua zacate; zacate uitsakua" https://archive.org/details/purepechadiccionario; IPA: orthography table
+    lzz: ["თიფი", "tʰipʰi"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "çimen Bot. tipi. Eng. grass, lawn" https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin t, p (no caron) = თ, ფ aspirated
+    pdc: ["Graas", "ɡraːs"],  // English Wiktionary via Kaikki (Pennsylvania German) "Graas noun: grass" https://kaikki.org/dictionary/Pennsylvania%20German/; IPA: row spelling rule: aa = /aː/ (row Haar /haːr/, Naas), gross /ɡroːs/
+    cak: ["qʼayïs", "qʼajɪs"],  // Kaqchikel Talking Dictionary (Swarthmore 2014), English search 'grass' "Q’ayïs [ ʛa.’jɪs ] sustantivo grass (Spanish) pasto" https://talkingdictionary.swarthmore.edu/kaqchikel/?fields=english&q=grass; IPA: dictionary IPA [ʛa.'jɪs]; the implosive uvular is written /qʼ/ to match the row (qʼaqʼ /qʼaqʼ/)
+    eve: ["нё̄чэ̄", "ɲoːtʃəː"],  // English Wiktionary, Even entry 'нё̄чэ̄' (via kaikki.org Even dump) "нё̄чэ̄ (ņōcə̄) noun: grass" https://en.wiktionary.org/wiki/нё̄чэ̄; IPA: romanization ņōcə̄ in the source and the row's spelling rules: э=/ə/ (төгэчин /tøɡətʃin/), macron = long, ч=/tʃ/, palatal н before ё = /ɲ/
+    cjs: ["ӧлең", "øleŋ"],  // Russian Wiktionary (ru.wiktionary), entry ӧлең (Шорский), via kaikki.org ruwiktionary extract "ӧлең — Шорские существительные; значение: «трава»" https://ru.wiktionary.org/wiki/ӧлең; IPA: Regular Shor Cyrillic orthography, used the same way elsewhere in the row (ӧ=ø, ң=ŋ, e.g. селеңе /seleŋe/, кӧшке /køʃke/)
+    izh: ["roho", "ˈroho"],  // English Wiktionary, Ingrian entry roho (kaikki.org Ingrian extract) "roho — noun: grass (small wild green plant); green. IPA /ˈroho/, [ˈro̞ho̞ˑ]" https://en.wiktionary.org/wiki/roho; IPA: Wiktionary pronunciation section /ˈroho/, the same phonemic style the row uses (vesi /ˈʋesi/)
+    okz: ["ស្មៅ", "smɤw"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), s.v. smau ~ smo "smau ~ smo /smɤw/. [Ang. smau; mod. ស្មៅ smau /smaw/ 'n. grass, generic term for grasses and grass-like plants'; ifx /-m-/ + *sau /sɤw/]. 1. n. Generic term for grasses. ... smau: K.109N:22 (A.D. 655)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
+    h_tagalog: ["ᜇᜋᜓ", "daˈmo"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (Manila 1754), s.v. Damo "Damo. pc. Yerva. Mag, criarse. (archive.org OCR reads 'pe.')" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pc. = final stress, the same rule the row uses (row die Patay pc. /paˈtaj); Baybayin spelling as in the row
   }
 };

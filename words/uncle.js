@@ -718,6 +718,26 @@ WORDS.uncle = {
     pura: "split",
     psem: "split",
     paus: "unknown",
+    awa: "split",
+    arq: "split",
+    sn: "unknown",
+    ug: "unknown",
+    qu: "unknown",
+    rif: "unknown",
+    lus: "split",
+    huv: "unknown",
+    shp: "split",
+    agr: "split",
+    hch: "split",
+    fax: "unknown",
+    mwl: "one",
+    ckt: "unknown",
+    djr: "unknown",
+    win: "split",
+    lkt: "unknown",
+    dak: "unknown",
+    ptrk: "unknown",
+    emy: "one",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's brother ≠ mother's brother","ja":"父の兄弟と母の兄弟で別の語","ko":"아버지의 형제와 어머니의 형제가 다른 낱말","zh":"父亲的兄弟和母亲的兄弟用不同的词","yue":"老豆嘅兄弟同阿媽嘅兄弟用唔同嘅詞","vi":"anh em của cha ≠ anh em của mẹ","th":"พี่น้องชายของพ่อกับของแม่เป็นคนละคำ","id":"saudara ayah ≠ saudara ibu","hi":"पिता का भाई ≠ माँ का भाई","de":"Bruder des Vaters ≠ Bruder der Mutter","fr":"frère du père ≠ frère de la mère","it":"fratello del padre ≠ fratello della madre","es":"hermano del padre ≠ hermano de la madre","pt":"irmão do pai ≠ irmão da mãe","ru":"брат отца ≠ брат матери","uk":"брат батька ≠ брат матері","ar":"أخو الأب ≠ أخو الأم","he":"אחי האב ≠ אחי האם","sw":"kaka wa baba ≠ kaka wa mama"},
@@ -1378,5 +1398,25 @@ WORDS.uncle = {
     pura: ["*ćečä", "tɕetʃæ"],  // StarLing Uralic etymology database (uralet, after Rédei UEW), No. 61 "Proto: *ćečä ... English meaning: uncle German meaning: Onkel Finnish: setä 'Onkel, Oheim (väterlicherseits)' Saam (Lapp): čäcce (N) 'father's brother, paternal uncle'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Curalic%5Curalet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Reconstruction notation with the row's values ć = tɕ (*ićä / itɕæ), č = tʃ (*čäke / tʃæke), ä = æ; father's brother, as the split rule wants
     psem: ["*ʕamm-", "ʕamm"],  // Militarev, StarLing Semitic etymology database (semet), No. 26 "Proto-Semitic: *ʕamm- Meaning: 'relative' 1, 'uncle' 2, 'ancestor' 3 Hebrew: ʕam 1 Arabic: ʕamm- 2 Mehri: ʔom 3" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=uncle&method_meaning=substring; IPA: Reconstruction notation in the row's style (*ʔimm- / ʔimm); Arabic ʕamm is the father's brother, as the split rule wants
     paus: ["*mamah", "mamah"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD), cognate set 30906 "PAN *mamah father's brother ... Atayal mama uncle, brother of father or mother ... PMP *mama parent's younger sibling, junior uncle" https://acd.clld.org/cognatesets/30906; IPA: Reconstruction notation as printed; father's brother, as the split rule wants
+    awa: ["काका", "kaːkaː"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "काका सं० पु० चाचा, पिता का छोटा भाई; स्त्री०-की (also चचा सं० पु० चाचा)" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading. This is the father's brother, which is what the row's rule asks for
+    arq: ["عم", "ʕamm"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Oncle (paternel), عم ämm, pl. عمومة ämoum. || (maternel), خال khal, pl. khoual"; IPA: Ben Sedira's transcription ämm (ä = ʕa). Father's brother; the mother's brother is خال
+    sn: ["babamunini", "babamunini"],  // Shona Bible (eBible sna), Leviticus 10:4; 1 Samuel 10:14 "LEV 10:4 … vanakomana vaUzieri, babamunini vaAroni; 1SA 10:14 Zvino babamunini vaSauro vakamubvunza" https://ebible.org/find/details.php?id=sna; IPA: Regular Shona orthography as in the row (mvura mʋura). Father's (younger) brother, the first word in the source
+    ug: ["تاغا", "tɑˈʁɑ"],  // Uyghur Bible, Arabic script (eBible uigara), Leviticus 10:4; 1 Samuel 10:14 "LEV 10:4 مۇسا ھارۇننىڭ تاغىسى ئۇززىئەلنىڭ ئوغۇللىرى …; 1SA 10:14 سائۇلنىڭ تاغىسى ئۇنىڭدىن … سورىدى" https://ebible.org/find/details.php?id=uigara; IPA: Regular Uyghur Arabic orthography (غ = ʁ, ا = ɑ); final stress as in the row (ئانا ɑˈnɑ). Used here for the father's brother (Uzziel, Ner)
+    qu: ["kaku", "ˈkaku"],  // en.Wiktionary 'kaku' (Quechua), kaikki.org Quechua dump "kaku noun — maternal uncle" https://kaikki.org/dictionary/Quechua/meaning/k/ka/kaku.html; IPA: Regular Quechua orthography with fixed penultimate stress, as row (yaku ˈjaku, hatun ˈhatun)
+    rif: ["ⵄⵣⵉⵣⵉ", "ʕzɪzɪ"],  // en.Wiktionary 'ɛzizi' (Tarifit), kaikki.org Tarifit dump "ɛzizi noun [ʕzɪ.zɪ] — paternal uncle" https://kaikki.org/dictionary/Tarifit/meaning/ɛ/ɛz/ɛzizi.html; IPA: Wiktionary phonetic IPA without dot; Tifinagh letter for letter as row (ɛ = ⵄ, cf. ⴰⵔⴱⵄⴰ arbʕa; same form already in row as ⵄⵣⵉⵣⵉ ʕzɪzɪ)
+    lus: ["pu", "pu"],  // J. H. Lorrain & F. W. Savidge, A Grammar and Dictionary of the Lushai Language (1898), archive.org grammardictionar00lorr "Uncle, (s.) (paternal) pa, (maternal aunt's husband) pa, (maternal) pu. / Pu, (s.) a grandfather ... a maternal uncle's son, a maternal uncle ..." https://archive.org/details/grammardictionar00lorr; IPA: Plain Mizo letters, no tone, the row's style (nu /nu, pa /pa). Only the maternal-uncle word is given, because paternal 'pa' is the same word as father.
+    huv: ["mikoj naxey", "mikoh naʃej"],  // Diccionario Huave de San Mateo del Mar (SIL 1981) "tío m micoj naxey" https://archive.org/details/huavesanmateodiccionario; IPA: c respelled k, j=/h/, x=/ʃ/, y=/j/, following the row's spelling (mikʷal in 'littlefinger')
+    shp: ["koka / epa", "koka / ɨpa"],  // Diccionario Shipibo–Castellano (ILV 1993) "tío s. m. (+ materno): coca (+ paterno): epa ... epa s. epan 1: tío paterno" https://archive.org/details/shipibodiccionario; IPA: Maternal / paternal split given as 'A / B'; c respelled k, e=/ɨ/
+    agr: ["diich", "diːtʃ"],  // Larson, Vocabulario Aguaruna de Amazonas (ILV 1966), kinship list "apag - padre, tío paterno (hermano del padre) / diich - tío materno (hermano de la madre)" https://archive.org/details/aguarunadiccionario; IPA: ii = long /iː/ as in the row (jii /hiː/); ch=/tʃ/. The specific uncle term is given; the paternal one is the same word as father
+    hch: ["tata", "tata"],  // McIntosh & Grimes, Niuqui 'iquisicayari: Vocabulario Huichol–Castellano, Castellano–Huichol (ILV 1954), via archive.org "tío tata, tatasi / tío político neiqui, neiquixivi" https://archive.org/details/huicholdiccionario; IPA: Transparent; spelled the same in the modern orthography
+    fax: ["tíu", "ˈtiu"],  // Valeš, Diccionariu de A Fala (2022) "tío, a m. y f. titu, ta [V], chu, cha [L], tíu, a [LMV], tí [L]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The accent marks a hiatus with stressed í (dictionary accent rules)
+    mwl: ["tiu", "ˈtiu"],  // pt.wiktionary tiu (Mirandês) via kaikki.org ptwiktionary dump "tiu (mwl) noun: senhor | marido | homem | tio" https://pt.wiktionary.org/wiki/tiu; IPA: Row orthography, same pattern as friu /ˈfɾiu/
+    ckt: ["ынйив", "ənjiw"],  // Russian Wiktionary Chukchi entry ынйив (kaikki.org ruwiktionary Чукотский dump) "ынйив (Чукотский), существительное: дядя; гипероним ройыръын" https://ru.wiktionary.org/wiki/ынйив; IPA: Row's regular Chukchi Cyrillic reading: ы = ə (мимыԓ /miməɬ/), й = j, в = w (нувӄин /nuwqin/)
+    djr: ["ŋapipi", "ŋapipi"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry id 6231 "ŋapipi — Meaning: uncle MB, father-in-law (of man) ... The reciprocal of this kin term is: waku; synonym gawal, ŋanakal" https://yolngudictionary.cdu.edu.au/word_details.php?id=6231; IPA: Row's regular Yolŋu orthography (ŋ = ŋ, other letters as IPA). Mother's brother term; the father's brother is called bäpa 'father' (entry 374), so there is no separate FB uncle word
+    win: ["hiʼą́c / hiték", "hiˈʔãtʃ / hiˈtek"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "uncle (father's brother) n. hi'ą́c. social kin / uncle (mother's brother) n. Téega, hiték. ... 'Hitek raaga ...'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ' = ʔ (row hiʼųnį́ /hiʔũnĩ/), c = tʃ, ą = ã; accent as ˈ. Two side-specific everyday words, both in the same source
+    lkt: ["lekší", "lekʃí"],  // Comparative Siouan Dictionary, Lakota, set 'uncle, mother's brother' (RTC) "uncle, mother's brother — Lakota lekší (RTC)" https://csd.clld.org/values/la-88-1-1; IPA: Row orthography: š = ʃ, accent kept
+    dak: ["dekší", "dekʃí"],  // Comparative Siouan Dictionary, Dakota (Riggs SRR: 108) "uncle, mother's brother — Dakota dekší (SRR: 108)" https://csd.clld.org/values/da-88-1-1; IPA: Row orthography: š = ʃ (čuŋkší /tʃũkʃí/), accent kept
+    ptrk: ["*dāj-", "daːj"],  // StarLing Turkic etymology database (Starostin, /data/alt/turcet) "Proto-Turkic: *dāj- | Meaning: uncle | Old Turkic: taɣaj 'maternal uncle' (OUygh.) | Karakhanid: taɣaj 'maternal uncle' (MK) | Turkish: dajɨ | Turkmen: dājɨ"; IPA: Starostin notation, ā = aː as in row *ōt → oːt
+    emy: ["ichan", "itʃan"],  // Boot 2009, The Updated Preliminary Classic Maya–English Vocabulary (Mesoweb), s.v. ichan "ichan n. mother's brother » yi-cha-ni > yichan[il] "the mother's brother" YAX Lintel 58: C1 ... » 'a-wi-CHAN-na > awichan "your mother's brother" PMT Panel 2 Fragment; English index: uncle ichan" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: ch = tʃ, as in the row's ich /itʃ. This is the maternal uncle only; no father's-brother term is attested.
   },
 };

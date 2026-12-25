@@ -548,6 +548,10 @@ WORDS.cockroach = {
     gag: "plain",
     pqm: "cucaracha",
     ptai: "plain",
+    kha: "plain",
+    rue: "plain",
+    toj: "plain",
+    tkl: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1053,5 +1057,9 @@ WORDS.cockroach = {
     gag: ["kara böcek", "kaˈra bøˈdʒek"],  // French Wiktionary (kaikki frwiktionary Gagaouze) "kara böcek noun :: Blatte."; IPA: regular Gagauz Latin orthography (c=dʒ, ö=ø), row's final stress (ateş aˈteʃ, ana aˈna)
     pqm: ["kahkolucis", "kahkolutʃis"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "kahkolucis cockroach … (from English, cockroach)" https://pmportal.org/dictionary/search?query=cockroach; IPA: row orthography rule c = tʃ (ocis /otʃis/, cahkolet /tʃahkolet/)
     ptai: ["*saːp", "saːp"],  // Pittayaporn 2009, The Phonology of Proto-Tai, Appendix B (Glossary of reconstructed PT etyma), no. 140 "Gloss ... 138 butterfly 139 centipede 140 cockroach / PT ... *q.sipD *sa:pD / Siamese ... kʰepDS1 sa:pDL1" https://ecommons.cornell.edu/bitstream/handle/1813/13855/Pittayaporn,%20Pittayawat.pdf; IPA: Tone letter dropped and : written ː as in the row's Pittayaporn cells
+    kha: ["'ñiangkalaw", "ɲiaŋkalaw"],  // Singh, Khasi-English Dictionary (1906); English-Khasi Dictionary (1920), archive.org in.ernet.dli.2015.42078 "'ñiangkalaw, ka, n. a cockroach. / Cockroach n. Ka 'ñiang kalaw." https://archive.org/details/in.ernet.dli.2015.42078; IPA: The row's rule: ñ = /ɲ/ (shñiuh /ʃɲoːʔ/), a leading apostrophe is dropped in IPA ('tikmie /tikmie/), aw = /aw/. The scans show the ñ as 'fi' or 'n'; both dictionaries agree on the word
+    rue: ["шваб", "ʃvab"],  // И. Керча, Русско-русинский словарь (2012), archive.org RussianRusyn2012 (vol. 2), entry таракан ""таракан (зоол Blattoidea) =шваб; кухнёвый хробак"; "таракан|ий =швабськый"" https://archive.org/details/RussianRusyn2012; IPA: Monosyllable, regular Cyrillic reading (ш = ʃ, в = v); no final devoicing written, as row's хлїб /xlʲib, бріх
+    toj: ["lach", "latʃ"],  // Lenkersdorf, Diccionario español–tojolabal (2010) "cucaracha. lach. - Cucaracha grande. tewal." https://www.rebelion.org/docs/123767.pdf; IPA: ch=/tʃ/ as in the row's chan /tʃan/
+    tkl: ["mogamoga", "moŋamoŋa"],  // POLLEX-Online, Tokelauan (Simona, Sma), PN.MOGAMOGA "PN.MOGAMOGA | Mogamoga | Cockroach | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography, g = /ŋ/ (the same convention as the existing Niuean mogamoga /moŋamoŋa/ cell)
   },
 };

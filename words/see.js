@@ -759,6 +759,24 @@ WORDS.see = {
     p_toc: "plain",
     p_kor: "pota",
     gez: "plain",
+    fr_cm: "weyd",
+    pt_ao: "weyd",
+    mwr: "drksati",
+    doi: "plain",
+    quz: "plain",
+    gsw_als: "sekw",
+    urh: "plain",
+    dzg: "plain",
+    cab: "plain",
+    ho: "plain",
+    xsr: "mtang",
+    tsz: "plain",
+    lzz: "plain",
+    kfa: "plain",
+    pmay: "il",
+    sukh: "tran",
+    okz: "plain",
+    pmh: "drksati",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1497,5 +1515,23 @@ WORDS.see = {
     p_toc: ["*wäwén-", "wəwén"],  // English Wiktionary Reconstruction:Proto-Tocharian/wäwén-, citing Adams 2013, Dictionary of Tocharian B pp. 76–77 (s.v. ūwe) "*wäwén-: to see, know" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tocharian/wäwén-; IPA: Row convention: ä = ə, hyphen dropped (cf. *stäm- /stəm, *yä́sar /jə́sar)
     p_kor: ["*po-", "po"],  // StarLing Korean etymology database (EDAL, citing Nam 259, KED 788) "Proto-Korean: *pò- Meaning: to see Russian meaning: видеть Modern Korean: po- Middle Korean: pò-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=see&method_meaning=substring; IPA: Tone dropped and verb-stem hyphen kept in the surface only, as the row writes *mek- /mek and *o- /o
     gez: ["ርእየ", "rəʔja"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. rəʾya (archive.org djvu text) "rəʾya (yəre') ‘see, observe, look, look at, look on, regard, contemplate, consider, watch, have a vision, take notice of, notice, behold, perceive, explore’ ... Semitic: Ar. raʾā ‘see’, SAr. rʾy, Heb. rāʾā" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: 3sg perfect citation like the row (ሰትየ /satja, በልዐ /balʕa); ʾ = ʔ, y = j
+    fr_cm: ["voir", "vwaʁ"],  // Wiktionary voir (standard French, as in the fr/fr_af/fr_be cells) "voir /vwaʁ/ 'to see'" https://en.wiktionary.org/wiki/voir; IPA: Wiktionary IPA, identical to the fr/fr_af rows
+    pt_ao: ["ver", "veɾ"],  // pt.wiktionary ver / en.wiktionary pt-IPA (Portugal), the same cell as pt_mz "ver: perceber seres e objetos através da visão; IPA /veɾ/" https://pt.wiktionary.org/wiki/ver; IPA: European-norm IPA, as in the pt and pt_mz cells
+    mwr: ["देखणौ", "dekʰɳɔ"],  // en.wiktionary Module:Swadesh/data/mwr item 101 "m[101] {{term = "देखणौ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading (ए = e as in the row's खे kʰe). The row spells infinitives -णो, so this spelling may need normalising
+    doi: ["दिक्खना", "dikːʰnaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363; Dogri Dictionary vol. 1 (Ramnath Shastri, 1979) also has the headword दिक्खना "देखना--स० क्रि० दिक्खना।" https://archive.org/details/dli.language.2363; IPA: Row conventions: short इ=i (बिल्ली /bilːiː/), geminate aspirate written kːʰ (मच्छी /mətʃːʰiː/), and the -ना infinitive is /naː/ (खाना /kʰaːnaː/).
+    quz: ["rikuy", "ˈɾikuj"],  // Academia Mayor de la Lengua Quechua, Diccionario Quechua–Español–Quechua (Cusco), archive.org; second source: Wiktionary rikuy /ˈɾi.kuj/ "ver. v. Rikuy. ; presenciar. v. Rikuy, qhaway. ; rikukuy. v. Mirarse, observarse a sí mismo." https://archive.org/details/Diccionario-de-la-Academia-Mayor-de-la-Lengua-Quechua; IPA: Wiktionary IPA /ˈɾi.kuj/ with the dot removed. Matches the row style (kiru /ˈkiɾu/, mikhuy /ˈmikʰuj/).
+    gsw_als: ["sëhn", "sæn"],  // Martin & Lienhart, ElsWB, entry sëhn, sëhnen (Wörterbuchnetz lemid S00445) "sëhn, sëhnen [sá Mü. ...; sán U.; sǽn u. sǽnə Str.; ...]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S00445; IPA: ElsWB Strasbourg infinitive sǽn; ElsWB lemma kept as surface as the row does (gën, Nëbel)
+    urh: ["mrẹ", "mɾɛ"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "mrẹ 1 Transitive verb see" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=see; IPA: Row orthography rules: ẹ=ɛ, r=ɾ; bare verb root like the row's eat re, drink da
+    dzg: ["tururi", "tʊ̀rʊ̀rɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary (webonary.org/dazaga) "tururi tʊ̀rʊ̀rɪ́ 1 v.2 voir see 2 n. vision, vue, regard" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=see; IPA: Dictionary pronunciation; verb citation form as the dictionary gives it
+    cab: ["ariha", "aɾiha"],  // Garüdia: Garifuna Trilingual Dictionary "ariha (a-ri-ha), tr.v. see, tr.v. ver, v." https://archive.org/details/garudia; IPA: orthography; verb in same dictionary citation form as row's eat éiga / drink ata
+    ho: ["itaia", "itaia"],  // A Dictionary of Police Motu (SIL 1962) "itaia: to see, to look" https://archive.org/details/police-motu; IPA: orthography = IPA in row
+    xsr: ["མཐོང", "tʰoŋ"],  // Tournadre et al. 2009 Sherpa dictionary "see, to མཐོང། thōng; thong [v.inv.reg.] to see" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; th aspirated per phonology notes
+    tsz: ["exeni", "eʃeni"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007) "exeni [eseni] ver; ver exeni, eskani" https://archive.org/details/purepechadiccionario; IPA: orthography table, x=ʃ; -ni infinitive like row tʼireni
+    lzz: ["ოძირუ", "odziru"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "görmek oziru. → Zirems." https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin to Georgian 1:1 [verifier: The page image reads 'görmek ožiru. → žirems'. The letter is the caron/ʒ letter (ძ), not plain z: the djvu OCR lost it. Wiktionary ძირომს (żiroms) 'to see' conf]
+    kfa: ["ನೋಟ್", "noːʈɨ"],  // Kaipudi Pustaka (Kodava-Kannada-English), Verbs p.137 "ನೋಟ್‌ | ನೋಡು | See, Look" https://archive.org/details/dli.language.0404; IPA: Kannada script; final ್‌ = ɨ as in row ನೀರ್ /niːrɨ/
+    pmay: ["*ʔil", "ʔil"],  // Kaufman, Preliminary Mayan Etymological Dictionary (FAMSI 2003), entry SEE, p. 204-205 "SEE / pM *7il — YUK #il vt ver, mirar; TZO il vt ver, mirar; KCH //il// vt ver, mirar; ... pCh *7il-@ vt // to see"; IPA: Kaufman's reconstruction notation, with 7 written as ʔ, as the row does (*ʔukʼ louse)
+    sukh: ["เห็น", "hen"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "เห็นข้าวท่านบ่ใคร่พิน เห็นสินท่านบ่ใคร่เดือด"; IPA: the row's regular reading rule (ห /h, short e), no tones (cf. หิน /hin)
+    okz: ["យល៑", "jɔl"],  // Wiktionary Old Khmer យល៑ (yal), etymology citing Shorto 2006 #1696 "យល៑ /jɔl/ — to see, perceive; to recognize, know. From Proto-Mon-Khmer *jɔl ('to see') (Shorto 2006, #1696)"; IPA: IPA /jɔl/ printed in the entry
+    pmh: ["देक्ख", "dekːʰa"],  // Wiktionary Prakrit 𑀤𑁂𑀓𑁆𑀔𑀇 dĕkkhaï (kaikki.org Prakrit dump) "𑀤𑁂𑀓𑁆𑀔𑀇 (dĕkkhaï, देक्खइ) — to see"; IPA: Verb stem; short e before a geminate; aspirated geminate written kːʰ as in the row's हत्थ hatːʰa
   }
 };

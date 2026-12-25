@@ -830,6 +830,7 @@ WORDS.n99 = {
     ja_edo: "mult",
     kea: "dec",
     ja_oki: "mult",
+    oj: "mult",
   },
   routes: {
     dec: {
@@ -1673,5 +1674,6 @@ WORDS.n99 = {
     ja_edo: ["九十九", "kɯʑɯːkɯ"],  // 精選版 日本国語大辞典 (kotobank) くじゅう‐く【九十九】 "くじゅう‐くクジフ‥【九十九】〘名詞〙百より一つ少ない数。" https://kotobank.jp/word/九十九; IPA: As the row's 二十 /niʑɯː and 百 /hʲakɯ (ɯ for u)
     kea: ["noventi-nóvi", "noˈvẽti ˈnɔvi"],  // French Wiktionary (Kaikki frwiktionary Créole du Cap-Vert dump), entry noventi-nóvi "noventi-nóvi adj: "Quatre-vingt-dix-neuf, nonante-neuf."" https://kaikki.org/frwiktionary/Cr%C3%A9ole%20du%20Cap-Vert/index.html; IPA: Row orthography rules: en before a consonant is nasal (simenti /siˈmẽti/), ó=ɔ (ósu /ˈɔsu/); compound written as two stressed words, like tremor di téra
     ja_oki: ["九十九", "kudʑuːku"],  // French Wiktionary (Okinawaïen) entry くじゅーく / 九十九, plus fr.wiktionary 'quatre-vingt-dix-neuf' translation table "くじゅーく (num) — Quatre-vingt-dix-neuf. ; translation table: {{trad|ryu|九十九}}, {{trad|ryu|くじゅーく|tr=kujuuku}}" https://fr.wiktionary.org/wiki/くじゅーく; IPA: Regular reading of the kana くじゅーく in the row's style (二十 /nidʑuː/, 百 /çaːku/); written in kanji to match the row's 二十 and 百
+    oj: ["zhaangasimidana ashi-zhaangaswi", "ʒaːnɡasimidana aʃi ʒaːnɡaswi"],  // Ojibwe People's Dictionary: zhaangasimidana (ninety); ashi-zhaangaswi (and nine) "ninety: zhaangasimidana qnt num; and nine: ashi-zhaangaswi qnt num" https://ojibwe.lib.umn.edu/search?q=ninety&type=english; IPA: double-vowel orthography as the row uses it: aa=/aː/, zh=/ʒ/, medial ng=/nɡ/ as in ingodwaak /inɡodwaːk/. Built from OPD's tens + ashi- pattern (like midaaswi ashi-zhaangaswi, 19)
   }
 };

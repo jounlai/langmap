@@ -1048,6 +1048,16 @@ WORDS.wife = {
     pura: "woman",
     pmng: "woman",
     p_ryu: "own",
+    ar_iq: "zawja",
+    afb: "zawja",
+    pcc: "own",
+    anp: "own",
+    gsw_als: "woman",
+    dzg: "woman",
+    ksh: "woman",
+    ixl: "own",
+    tkl: "spouse",
+    okz: "own",
   },
   family2: {
     zh_db: "other",
@@ -2069,5 +2079,15 @@ WORDS.wife = {
     pura: ["*naje", "naje"],  // Starostin, Tower of Babel: Uralic etymology (uralet) #590 (UEW-based) "Proto: *naje English meaning: woman, wife; to marry ... Finnish: nainen 'Frau, Weib' ... Estonian: naine ... Khanty (Ostyak): näj" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/uralic/uralet&text_meaning=wife&method_meaning=substring; IPA: reconstruction notation as printed (row style *wete /wete). Note: the database's 'Proto' is Finno-Ugric level for this set
     pmng: ["*eme", "eme"],  // Starostin, Tower of Babel: Mongolian etymology (monget) "Proto-Mongolian: *eme Meaning: 1 woman 2 wife ... Written Mongolian: eme ... Middle Mongolian: eme 1, emegu'un 2 (HY 30, SH) ... Khalkha: em 1, emgen 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=wife&method_meaning=substring; IPA: reconstruction notation as printed
     p_ryu: ["*tozi", "tozi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/tozi "Cognate with Old Japanese 刀自 to₁zi 'matron'. Noun # wife — Okinawan 刀自 tuji, Miyako tuzï, Yonaguni tun" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/tozi; IPA: reconstruction notation as printed
+    ar_iq: ["زوجة", "zoːdʒa"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, family vocabulary "zooj ukhut (sister's husband); zoojat akh (brother's wife)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration zooja(t) (j = dʒ)
+    afb: ["زوجة", "zoːdʒa"],  // Feghali, Gulf Arabic (2008), lexicon "zoojah زوجه f.n. (pl. -aat) wife" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration zoojah (j = dʒ, per the book's ج section: 'zooj husband')
+    pcc: ["yah", "ja˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "yah 2 n :: Wife. syn maixyah; maixyah n :: Wife. syn baex 2, yah 2" https://cloud-api.webonary.org/v1/search/entry/bouyei?text=wife; IPA: Spelling rules the row already uses: y = j, tone h = ˧
+    anp: ["घोरवाली / कनिया", "ɡʱoːrʋaːliː / kənijaː"],  // SIL Angika dictionary (Webonary) "घोरवाला, घोरवाली/ कन्या — जे मरदाना से एक जलानी के बियाह भयले ... हमरो कनिया खूब बढ़ियाँ छै। (4.1.9.2.1 पति, पत्नी)" https://cloud-api.webonary.org/v1/search/entry/angika?text=पत्नी; IPA: Devanagari spelling rules the row already uses: घ = ɡʱ, ओ = oː (गोड़ /ɡoːɽ), medial व = ʋ (हवा /ɦəʋaː), य = j. Both words come from the same entry: the headword and its example sentence
+    gsw_als: ["Frau", "frɑu"],  // Martin & Lienhart, ElsWB I 175b, entry Frau (Wörterbuchnetz lemid F01354) "Frau [Fràù Sier.; ... Fraù Str. Wörth; Frœy K. Z. ...] f. Frau, Gattin, Ehefrau." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=F01354; IPA: ElsWB Strasbourg form Fraù; diphthong written ɑu as the row's blau /blɑu/
+    dzg: ["adii", "àdɪ̀ɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary (webonary.org/dazaga) "adii àdɪ̀ɪ́ arii 3 n. femme woman, wife Adii ai aya Jîbril ŋa." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=wife; IPA: Dictionary pronunciation àdɪ̀ɪ́; one word for woman and wife
+    ksh: ["Frau", "fʀɔu̯"],  // English Wiktionary, Central Franconian 'Frau' (via kaikki.org) "Frau noun (Ripuarian, feminine) — woman, wife /fʀɔu̯/" https://en.wiktionary.org/wiki/Frau; IPA: Wiktionary IPA. Identical to the row's existing woman cell Frau /fʀɔu̯/
+    ixl: ["ixqel", "iʂqel"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 42 "K'. TX'. N. Ixqel. Sus. Inv. Esposa. Tixqel naj Me'k ixoj Ki't. Margarita es esposa de Miguel." https://archive.org/details/vocabulario-ixil; IPA: Row rule: x = ʂ (xamal /ʂamal/)
+    tkl: ["tokalua", "tokalua"],  // POLLEX-Online, Tokelauan (Simona, Sma), PN.TOKO-RUA "PN.TOKO-RUA | Tokalua | Spouse, husband or wife | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography; surface = IPA. One word for either spouse, which the word definition allows
+    okz: ["កន្តៃ", "kənˈɗɤy"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), s.v. kantai ~ kantaiy "kantai ~ kantaiy /kənˈɗɤy/. [Ang. kantai ~ kantaiy; cf. mod. កន្សៃ kansai 'n. wife / consort'; analogic pfx /kəɴ-/ + tai /ɗɤy/]. 1. n. Female person, woman, esp. commoner. 2. n. Wife. kantaiy: K.54:11 (A.D. 629)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner (stress mark as in the row's cloud /wrəˈwɔːk/)
   },
 };

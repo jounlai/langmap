@@ -993,6 +993,10 @@ WORDS.yellow = {
     szy: "plain",
     yur: "plain",
     p_kor: "nor",
+    dyu: "plain",
+    ksh: "ghel",
+    her: "plain",
+    juc: "plain",
   },
   family2: {
     sd: "pita",
@@ -1943,5 +1947,9 @@ WORDS.yellow = {
     szy: ["takuliyaw", "takulijaw"],  // 原住民族語言線上詞典 (ILRDF), 撒奇萊雅語 "takuliyaw | 黃色" https://e-dictionary.ilrdf.org.tw/; IPA: row orthography: y→j (ayam /ajam/)
     yur: ["teeʼnpʼeloy", "tiʔnpʼelɔj"],  // Yurok Language Project online dictionary (UC Berkeley) "tee'np'eloy be yellow" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row rules ee = i (kopeen /kɔpin/), o = ɔ, y = j, ' = ʔ, p' = pʼ; same -oy colour stative as pekoyoh 'red'
     p_kor: ["*nurɨ-", "nurɨ"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 114, KED 357 "Proto-Korean: *nùrɨ́- Meaning: yellow Russian meaning: желтый Modern Korean: nurɨ-, norɨ- Middle Korean: nùrɨ́-" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=yellow&method_meaning=substring; IPA: Tone marks dropped as the row does; stem hyphen kept in the surface only (*kɨh- / kɨh)
+    dyu: ["nɛrɛmuguman", "nɛrɛmuɡuman"],  // GATITOS en_dyu.tsv "yellow nɛrɛmuguman" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_dyu.tsv; IPA: Dyula spelling read letter for letter; a final n is kept as the row does (bulaman bulaman)
+    ksh: ["jääl", "jɛːl"],  // de.wiktionary 'gelb' translation table (Kölsch line) "*Kölsch: jääl" https://de.wiktionary.org/wiki/gelb; IPA: Pronunciation follows the spelling rule the row already uses: ää = /ɛː/ (Ääd /ɛːt/, Pääd /pɛːt/) and Kölsch j = /j/ (jruß /jʁuːs/, Jold /jolt/).
+    her: ["rumbu", "rumbu"],  // F. W. Kolbe, An English-Herero Dictionary (1883), entry 'Yellow' ""Yellow, a. -rumbu: yellow things, ovina ovirumbu; a yellow dress, ombanda ondumbu"" https://archive.org/details/11646920bsb; IPA: Spelling is phonemic and the row writes surface = IPA (rovazu, zorondu). The bare adjective stem is given, as in the row.
+    juc: ["sogian", "soɡian"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *sō-, Jurchen after Kiyose no. 618 "Proto-Tungus-Manchu: *sō- Meaning: yellow Russian meaning: желтый Spoken Manchu: sujan, suajan (2423) Literary Manchu: suwajan, soχon Jurchen: so-gian (618) ..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=yellow&method_meaning=substring; IPA: Kiyose's transcription so-gian with the syllable hyphen dropped, as the row does (bu-če-xie → buce). g → ɡ.
   },
 };

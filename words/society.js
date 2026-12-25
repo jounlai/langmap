@@ -419,6 +419,8 @@ WORDS.society = {
     gag: "gather",
     dsb: "plain",
     tlh: "plain",
+    ay: "plain",
+    haw: "plain",
   },
   family2: {
     nl_be: "companion",
@@ -793,6 +795,8 @@ WORDS.society = {
         gag: "loan",
         dsb: "plain",
         tlh: "plain",
+        ay: "plain",
+        haw: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1156,6 +1160,8 @@ WORDS.society = {
         gag: "plain",
         dsb: "plain",
         tlh: "plain",
+        ay: "plain",
+        haw: "plain",
       },
       routes: {
         societ: {"color":"#dc2626","emoji":"🏛️","en":"Latin societās or its base socius 'companion' (society, sociedad, sòisealtas)","ja":"ラテン語 societās、またはそのもとの socius「仲間」（society、sociedad、sòisealtas）","ko":"라틴어 societās 또는 그 바탕인 socius '동료' (society, sociedad, sòisealtas)","zh":"拉丁语 societās 或其词根 socius“同伴”（society、sociedad、sòisealtas）","yue":"拉丁文 societās，或者佢嘅詞根 socius「同伴」（society、sociedad、sòisealtas）","vi":"tiếng Latin societās hoặc gốc của nó, socius 'bạn đồng hành' (society, sociedad, sòisealtas)","th":"ละติน societās หรือคำต้นทาง socius 'เพื่อนพ้อง' (society, sociedad, sòisealtas)","id":"Latin societās atau kata dasarnya socius 'kawan' (society, sociedad, sòisealtas)","hi":"लैटिन societās या उसका मूल socius 'साथी' (society, sociedad, sòisealtas)","de":"lateinisch societās oder dessen Grundwort socius „Gefährte“ (society, sociedad, sòisealtas)","fr":"latin societās ou sa base socius « compagnon » (society, sociedad, sòisealtas)","it":"latino societās o la sua base socius «compagno» (society, sociedad, sòisealtas)","es":"latín societās o su base socius «compañero» (society, sociedad, sòisealtas)","pt":"latim societās ou a sua base socius «companheiro» (society, sociedad, sòisealtas)","ru":"латинское societās или его основа socius «товарищ» (society, sociedad, sòisealtas)","uk":"латинське societās або його основа socius «товариш» (society, sociedad, sòisealtas)","ar":"اللاتينية societās أو أصلها socius «رفيق» (society، sociedad، sòisealtas)","he":"societās הלטינית או הבסיס שלה socius „חבר” (society, sociedad, sòisealtas)","sw":"Kilatini societās au shina lake socius 'mwenzi' (society, sociedad, sòisealtas)"},
@@ -1524,5 +1530,7 @@ WORDS.society = {
     gag: ["toplum", "topˈlum"],  // French Wiktionary 'société' translation table (gagaouze: toplum) + 'toplum' Gagauz entry (kaikki frwiktionary Gagaouze) "toplum — Nom commun (gagaouze) — Société." https://fr.wiktionary.org/wiki/toplum; IPA: Regular Gagauz Latin orthography; final stress as the row (bulut buˈlut, kemik keˈmik)
     dsb: ["towarišnosć", "ˈtɔwariʃnɔstɕ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), entry Gesellschaft "Gesellschaft 1. sozial-ökonomisch towarišnosć f ... die bürgerliche Gesellschaft bergaŕska towarišnosć" https://www.dolnoserbski.de/dnw/woerterbuch/gesellschaft; IPA: regular Lower Sorbian orthography, initial stress; matches the row's style (kósć /kɛstɕ/) and the Upper Sorbian cognate already in the map (towaršnosć /ˈtɔwarʃnɔstɕ/)
     tlh: ["nugh", "nuɣ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data, based on Okrand's The Klingon Dictionary) "nugh | n | society (group of people with shared culture)" https://github.com/De7vID/klingon-assistant-data; IPA: regular Klingon romanisation: gh = /ɣ/ (row style: qul /qʰul, bIQ /bɪqχ)
+    ay: ["tanta jaqi", "tanta xaqi"],  // Paytani Arupirwa, Diccionario Bilingüe Aymara-Castellano (2020), s.v. tanta jaqi "tanta jaqi. [tanta-háqe]. s. neol. Sociedad. Conjunto de personas e instituciones organizadas." https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Regular Aymara orthography as row uses it (j=x as in jallu /ˈxaʎu; two-word cells unstressed as in laka chʼakha); a neologism in the dictionary
+    haw: ["ʻahahui", "ʔahahui"],  // English Wiktionary via Kaikki (Hawaiian dump), entry ʻahahui "ʻahahui | noun | society, club, organization" https://kaikki.org/dictionary/Hawaiian/; IPA: regular Hawaiian orthography as used in the row (ʻ = ʔ, e.g. ʻohu /ʔohu/), no stress marks as in the row
   }
 };

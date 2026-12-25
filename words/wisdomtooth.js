@@ -307,6 +307,8 @@ WORDS.wisdomtooth = {
     mos: "other",
     ce: "other",
     dsb: "other",
+    pqm: "other",
+    sma: "other",
   },
   routes: {
     wisdom: {"color":"#7c3aed","emoji":"🦉","en":"wisdom · sense","ja":"知恵・分別","ko":"지혜 · 분별","zh":"智慧 · 理智","yue":"智慧 · 理智","vi":"trí khôn · sự hiểu biết","th":"ปัญญา · ความรู้คิด","id":"kebijaksanaan · akal","hi":"बुद्धि · अक़्ल","de":"Weisheit · Verstand","fr":"sagesse · raison","it":"saggezza · giudizio","es":"sabiduría · juicio","pt":"sabedoria · siso","ru":"мудрость · разум","uk":"мудрість · розум","ar":"الحكمة · العقل","he":"חוכמה · בינה","sw":"busara · akili"},
@@ -557,5 +559,7 @@ WORDS.wisdomtooth = {
     mos: ["yaab-yẽnde", "jaːbjẽnde"],  // SIL Webonary Mooré dictionary "yaab-yẽnde: dent de sagesse | wisdom tooth (also yaang yẽnde)" https://cloud-api.webonary.org/v1/search/entry/moore?text=wisdom%20tooth; IPA: Row orthography rule: doubled vowel = ː, y = j, hyphen joined (bĩis-kaam bĩːskaːm). Literally 'grandparent's tooth'.
     ce: ["кхетам-кхела", "qetam qela"],  // Matsiev, A. G. (1961) Чеченско-русский словарь, under кхетам ""кхетам-кхела зуб мудрости."" https://archive.org/details/matsiev-akhmat-g.; IPA: Row orthography rule кх→q (докх /doq/, оттйокх /otːjoq/); hyphenated compound written with a space as in нана-пӏелг /nana pʼelɡ/
     dsb: ["slězny crjonak", "ˈslɪznɨ ˈtsrʲɔnak"],  // Starosta, Hannusch & Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), dolnoserbski.de "Weisheitszahn — slězny crjonak m 19" https://www.dolnoserbski.de/dnw/suche?wuraz=Weisheitszahn; IPA: Row's Lower Sorbian conventions: ě after non-palatal consonant → ɪ (klěb /klɪp/), y → ɨ (suchy /ˈsuxɨ/), c → ts (carny /ˈtsarnɨ/), rj → rʲ (brjuch /brʲux/), initial stress
+    pqm: ["ʼcelapit", "tʃelapit"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "'celapit — noun inanimate (dependent) — Definition h/ wisdom tooth ... All night he had a biting pain in his wisdom tooth." https://pmportal.org/dictionary/c/celapit; IPA: Row rules c = tʃ; initial apostrophe not in IPA (row ʼpahkam /pahkam/, ʼcalokoss /tʃalokoss/)
+    sma: ["mïetskebaenie", "ˈmɨɛtskɛˌpæːniɛ"],  // Giellatekno Norwegian–South Sámi dictionary (giellalt/dict-nob-sma, N_nobsma.xml) "visdomstann -> mïetskebaenie" https://github.com/giellalt/dict-nob-sma; IPA: Row orthography rules: ïe = ɨɛ (gïeke /ˈkɨɛkɛ/), b = p, ae = æː, ie = iɛ (laejpie /ˈlæːjpiɛ/), final e = ɛ; compound secondary stress as biejjielåbloe /ˈpiɛjːiɛˌlɔbluʌ/
   },
 };

@@ -1134,6 +1134,8 @@ WORDS.snake = {
     cay: "plain",
     pkar: "plain",
     p_kor: "pojam",
+    shy: "plain",
+    srr: "plain",
   },
   family2: {
     zh_xa: "other",
@@ -2230,5 +2232,7 @@ WORDS.snake = {
     cay: ["osháihsdaʼ", "osháihsdaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[shaihsda] osháihsdaˀ ‘snake’ (also: ohsháihsdaˀ, sháihsdaˀ ‘snake’)" https://langsci-press.org/catalog/book/398; IPA: modified Henry orthography; book's Table 2.1: <sh> = [sʰ] (s + h), not ʃ
     pkar: ["*gwel-", "ɡwel"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 61-62 and EWK 83-84 "Proto-Kartvelian: *gwel- Russian meaning: змея English meaning: snake Georgian: gvel- Megrel: gver-, ngver- Svan: hiǯw, wiǯ (?) Laz: mgver- Notes and references: ЭСКЯ 61-62, EWK 83-84." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=snake&method_meaning=substring; IPA: g written ɡ as in the row's *gugul- / ɡuɡul
     p_kor: ["*payam", "pajam"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pắjàm Meaning: snake Modern Korean: pǟm Middle Korean: pắjàm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=snake&method_meaning=substring; IPA: Accents dropped; glide written y in surface, j in IPA as the row (*sjǝ̄m → *syəm /sjəm)
+    shy: ["azrem", "azrəm"],  // Rosetta Project, Shawiya (Chaouia) Swadesh List "snake: azrem" https://archive.org/details/rosettaproject_shy_swadesh-1; IPA: Rosetta transcription; row writes e as /ə/ (yemma /jəmːa)
+    srr: ["ɓod", "ɓod"],  // Rosetta Project, Serer Swadesh List "snake: ɓod" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta transcription; row uses ɓ in spelling (ɓem, ɓox)
   },
 };

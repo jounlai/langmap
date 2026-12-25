@@ -645,6 +645,10 @@ WORDS.tomato = {
     koi: "apple",
     huv: "other",
     cay: "other",
+    bo: "foreign",
+    crk: "other",
+    gay: "other",
+    mwl: "nahuatl",
   },
   family2: {
     de_at: "nahuatl",
@@ -1279,5 +1283,9 @@ WORDS.tomato = {
     koi: ["помидор", "pomiˈdor"],  // ru.wiktionary 'помидор' translation table, Komi-Permyak line "|koi=[[помидор]]" https://ru.wiktionary.org/wiki/помидор; IPA: Russian loan read with regular Cyrillic values and Russian stress; the row marks stress on loans (кофе /ˈkofe)
     huv: ["chipin", "tʃipin"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "chipin s el tomate, el jitomate (planta y fruta)" https://archive.org/details/huavesanmateodiccionario; IPA: ch = tʃ; regular orthography
     cay: ["ohyaga̱hǫʼ", "ohjaɡḁhõʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, ch. on noun incorporation "ohyaga̱hǫ́ˀ gayę́:twęh ‘tomato field’ cf. ohyaga̱hǫˀ ‘tomato’ (verb functioning as a “noun”)" https://langsci-press.org/catalog/book/398; IPA: row orthography; underlined (devoiced) vowel as ring below (ga̱ → ɡḁ as in row)
+    bo: ["ཞི་ཧུང་ཧྲི", "ɕi˥ huŋ ʂi"],  // en.Wiktionary 'ཞི་ཧུང་ཧྲི' (Tibetan), kaikki.org Tibetan dump "ཞི་ཧུང་ཧྲི noun /ɕi˥˥.huŋˑ.ʂiˑ/ [Lhasa] — tomato" https://kaikki.org/dictionary/Tibetan/meaning/ཞ/ཞི/ཞི་ཧུང་ཧྲི.html; IPA: Wiktionary Lhasa IPA in row style (˥˥ → ˥, toneless half-long syllables unmarked, as ཕྲུ་གུ ʈʂʰu˥ ku)
+    crk: ["ᑭᐦᒋ ᐅᑭᓂᕀ", "kihtʃi okinij"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (2001) "kihci-okiniy ... tomato CW Cree: Words" https://itwewina.altlab.app/search?q=tomato; IPA: SRO to syllabics with final y written ᕀ as in the row (ᓂᐱᕀ /nipij/); c=/tʃ/ as in ᑭᐦᒋᑲᒥᕀ /kihtʃikamij/
+    gay: ["terong padul", "tərɔŋ padul"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), entry tomat "to.mat n terong padul; tomat" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: e=/ə/; o in a closed syllable=/ɔ/ as in the row's tanoh /tanɔh/ and ipon /ipɔn/; ng=/ŋ/
+    mwl: ["tomate / tomato", "tuˈmatɨ / tuˈmatu"],  // pt.wiktionary (Mirandês sections) via kaikki.org ptwiktionary dump "tomate (mwl) noun: tomate (Solanum lycopersicum); tomato (mwl) noun: tomate, fruto do tomateiro (Solanum lycopersicum)" https://pt.wiktionary.org/wiki/tomate; IPA: Row orthography rules: pretonic o = u, final e = ɨ, final o = u (choclate /tʃuˈklatɨ/, fuogo /ˈfwoɣu/)
   },
 };

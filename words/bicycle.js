@@ -456,6 +456,15 @@ WORDS.bicycle = {
     ch: "two",
     pms: "plain",
     lkt: "plain",
+    ar_sd: "two",
+    tum: "plain",
+    sg: "plain",
+    dyu: "horse",
+    rom: "plain",
+    min: "plain",
+    bug: "plain",
+    zdj: "plain",
+    pqm: "plain",
   },
   family2: {
     de: "wheel",
@@ -866,6 +875,15 @@ WORDS.bicycle = {
         ch: "loan",
         pms: "plain",
         lkt: "plain",
+        ar_sd: "loan",
+        tum: "plain",
+        sg: "plain",
+        dyu: "own",
+        rom: "plain",
+        min: "plain",
+        bug: "plain",
+        zdj: "plain",
+        pqm: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1264,6 +1282,15 @@ WORDS.bicycle = {
         ch: "bicyclette",
         pms: "plain",
         lkt: "plain",
+        ar_sd: "bicyclette",
+        tum: "plain",
+        sg: "plain",
+        dyu: "plain",
+        rom: "plain",
+        min: "plain",
+        bug: "plain",
+        zdj: "plain",
+        pqm: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1671,5 +1698,14 @@ WORDS.bicycle = {
     ch: ["bisikleta", "bisiˈkleta"],  // fr.wiktionary 'bisikleta' (Chamorro section); fr.wiktionary bicyclette translations "== {{langue|ch}} == # La bicyclette, la bécane, le vélo." https://fr.wiktionary.org/wiki/bisikleta; IPA: regular Chamorro orthography with penultimate stress, as in the row (hånom /ˈhɑnom); the same Spanish loan is given as bisiˈklɛta/bisiˈkleta for Tagalog and Tetum on de.wiktionary
     pms: ["bici", "ˈbitʃi"],  // Piedmontese Wikipedia, article on the bicycle (interlanguage link from en:Bicycle) "pms: Bici" https://pms.wikipedia.org/wiki/Bici; IPA: Regular Piedmontese orthography: c before i = tʃ (Cin-a /ˈtʃiŋa/), i = i, penultimate stress
     lkt: ["kahómni núŋpa", "kahómni nṹpa"],  // English Wiktionary, Lakota entry kahómni núŋpa (kaikki.org Lakota extract) "kahómni núŋpa — noun — bicycle, bike" https://en.wiktionary.org/wiki/kahómni_núŋpa; IPA: Row's Lakota orthography rule: vowel+ŋ → nasal vowel (tȟáŋka /tˣã́ka/), acute = stress/high pitch kept
+    ar_sd: ["بيسكليت", "biːsklajt"],  // Dickins, Sudanese Arabic dictionary (xlsx), line 2335 "bicycle — biysklayt, pl. –aat"; IPA: source transcription biysklayt (iy = iː)
+    tum: ["njinga", "ndʒiŋɡa"],  // GATITOS en_tum.tsv "bike njinga (bicycle njnga [typo])" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tum.tsv; IPA: nj = ndʒ, ng = ŋɡ (row ngamila ŋɡamila)
+    sg: ["velöo", "veloo"],  // SIL Webonary Sango dictionary velöo [ve.loo] 'vélo' + GATITOS en_sg.tsv (bicycle\tvelo) "bicycle velo" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_sg.tsv; IPA: Sango spelling read letter for letter [verifier: Confirmed. The dictionary spells it velöo, with the phonetic form ve.loo. The surface and IPA follow the dictionary.]
+    dyu: ["nɛgɛso", "nɛɡɛso"],  // GATITOS en_dyu.tsv + en.wiktionary nɛgɛso (Bambara, 'iron horse') "bicycle nɛgɛso; Wiktionary: 'From nɛgɛ iron + so horse # bicycle'" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_dyu.tsv; IPA: Mande spelling read letter for letter, without tones
+    rom: ["bićiklèta", "bitʃiˈkleta"],  // GATITOS en_rom.tsv "bicycle bićiklèta" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_rom.tsv; IPA: Romani common orthography: ć = tʃ; the grave accent marks the stress, as in the row's ćokolàta tʃokoˈlata
+    min: ["sapeda", "sapeda"],  // GATITOS en_min.tsv "bike sapeda (bicycle saperda)" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_min.tsv; IPA: Minangkabau spelling read letter for letter (row mantega manteɡa)
+    bug: ["sapéda", "sapeda"],  // GATITOS en_bug.tsv "bicycle sapéda" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bug.tsv; IPA: é = e (row mantéga manteɡa)
+    zdj: ["bisikileti", "bisikileti"],  // French Wiktionary 'bicyclette' translation table (Comorian) "{{trad|zdj|bisikileti}}" https://fr.wiktionary.org/wiki/bicyclette; IPA: Regular Comorian orthography; all letters have their plain values.
+    pqm: ["yalikopomut", "jalikopomut"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "yalikopomut, yalipokomut … I bought a bicycle. … bicycle" https://pmportal.org/search?query=bicycle; IPA: Row orthography; y = j
   }
 };

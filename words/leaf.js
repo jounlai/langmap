@@ -794,6 +794,31 @@ WORDS.leaf = {
     cay: "plain",
     pmng: "labci",
     pura: "lehti",
+    fr_cm: "folium",
+    pt_ao: "folium",
+    bar: "bladaz",
+    awa: "plain",
+    es_cr: "folium",
+    es_hn: "folium",
+    es_ni: "folium",
+    es_sv: "folium",
+    es_bo: "folium",
+    es_py: "folium",
+    fr_sn: "folium",
+    nl_be: "bladaz",
+    pt_mz: "folium",
+    rif: "waraq",
+    shy: "plain",
+    gsw_als: "bladaz",
+    fit: "lehti",
+    djr: "plain",
+    kwk: "plain",
+    rap: "dahun",
+    tkl: "dahun",
+    pqm: "plain",
+    egy_dem: "plain",
+    pafa: "plain",
+    pmh: "parnam",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1560,5 +1585,30 @@ WORDS.leaf = {
     cay: ["onráhdaʼ", "onráhdaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, Noun dictionary "[nrahda] onráhdaˀ ‘leaf’" https://langsci-press.org/catalog/book/398; IPA: row orthography; matches row's green onráhda̱ʼę:ʼ /onráhdḁʔɛ̃ːʔ
     pmng: ["*labči", "labtʃi"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *labči ... Meaning: leaf. Russian meaning: лист. Written Mongolian: nabči(n) (L 555) Middle Mongolian: nabučin" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=leaf; IPA: Reconstruction as printed; č = tʃ as in the row
     pura: ["*lešte", "leʃte"],  // Rédei, Uralisches Etymologisches Wörterbuch, via StarLing Uralic etymology (uralet) "Proto: *lešte English meaning: leaf German meaning: Blatt Finnish: lehti (gen. lehden) 'Blatt' Estonian: leht Saam (Lapp): lâs'tâ 'Blatt, Laub' Mari (Cheremis): lǝštäš" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=leaf; IPA: Reconstruction as printed; row writes š as ʃ (green *wiša /wiʃa, star *täštä /tæʃtæ). Finno-Ugric-level item, as some other cells of this row are
+    fr_cm: ["feuille", "fœj"],  // Wiktionary feuille (standard French, as in the fr/fr_af/fr_be cells) "feuille /fœj/ 'leaf'" https://en.wiktionary.org/wiki/feuille; IPA: Wiktionary IPA, identical to the fr/fr_af rows
+    pt_ao: ["folha", "ˈfoʎɐ"],  // Wiktionary folha (standard Portuguese) "folha /ˈfo.ʎɐ/ 'leaf'" https://en.wiktionary.org/wiki/folha; IPA: Wiktionary IPA, identical to the pt cell
+    bar: ["Bladl", "ˈblaːdl̩"],  // en.wiktionary Bladl (Bavarian) + Module:Swadesh/data/bar item 56 "Bladl: From Middle High German blat + diminutive suffix -erl. IPA /ˈb̥laːd̥l̩/ # leave # sheet (of paper); Swadesh m[56] Bladl /ˈb̥laːd̥l̩/" https://en.wiktionary.org/wiki/Bladl; IPA: Wiktionary IPA with the lenis devoicing marks dropped, because the row writes lenis stops plain (Bam /baːm/, Hand /hɔnd/)
+    awa: ["पाती", "paːtiː"],  // en.wiktionary Module:Swadesh/data/awa item 56 "m[56] {{term = "पाती"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/awa; IPA: Regular Devanagari reading
+    es_cr: ["hoja", "ˈoha"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf (usually green and flat organ that is the most prominent feature of most vegetative plants)" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA with the row's /x/→[h]. Identical to es_gt hoja ˈoha.
+    es_hn: ["hoja", "ˈoha"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA with the row's /x/→[h] (es_hn pájaro ˈpahaɾo).
+    es_ni: ["hoja", "ˈoha"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA with the row's /x/→[h] (es_ni pájaro ˈpahaɾo).
+    es_sv: ["hoja", "ˈoha"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA with the row's /x/→[h] (es_sv pájaro ˈpahaɾo).
+    es_bo: ["hoja", "ˈoxa"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA as given (row keeps [x], e.g. pájaro ˈpaxaɾo).
+    es_py: ["hoja", "ˈoxa"],  // en.Wiktionary hoja (Spanish), via kaikki.org "hoja noun — /ˈoxa/ [ˈo.xa] — leaf" https://kaikki.org/dictionary/Spanish/meaning/h/ho/hoja.jsonl; IPA: Wiktionary IPA as given (row keeps [x], e.g. pájaro ˈpaxaɾo).
+    fr_sn: ["feuille", "fœj"],  // en.Wiktionary feuille (French), via kaikki.org "feuille noun — /fœj/ — leaf (of a plant); sheet (of paper)" https://kaikki.org/dictionary/French/meaning/f/fe/feuille.jsonl; IPA: Wiktionary IPA, as in fr_ci feuille fœj.
+    nl_be: ["blad", "blɑt"],  // en.Wiktionary blad (Dutch) "blad n — IPA /blɑt/ — (plural bladeren) leaf of a plant; (plural bladen) a sheet of paper" https://en.wiktionary.org/wiki/blad; IPA: Wiktionary IPA, as in the nl row's blad blɑt.
+    pt_mz: ["folha", "ˈfoʎɐ"],  // en.Wiktionary folha (Portuguese) "folha f (plural folhas) — leaf (green plant organ); sheet; (Portugal) IPA /ˈfo.ʎɐ/" https://en.wiktionary.org/wiki/folha; IPA: Wiktionary Portugal IPA (European norm of the row), as in the pt row's folha ˈfoʎɐ.
+    rif: ["ⵜⴰⵡⵔⵉⵇⵜ", "θawɾˤiqθ"],  // WOLD, Tarifiyt Berber vocabulary (Kossmann), via lexibank/wold CLDF forms.csv "TarifiytBerber | the leaf | ŧawr’iqŧ | segments θ a w ɾˤ i q θ (also ŧifāšŧ)" https://wold.clld.org/vocabulary/6; IPA: WOLD segments. Written in Tifinagh like the rest of the row: ⵜ for θ (ⵜⵔⵓⵙⵙⵉ θrusːi), ⵔ for ɾˤ (ⴰⵎⴻⵇⵇⵔⴰⵏ aməqːɾˤan).
+    shy: ["tifercit", "tifərʃit"],  // French Wiktionary, Chaoui entry tifercit (Lingua Libre audio, Batna; via kaikki.org frwiktionary Chaoui dump) "tifercit (chaoui), Nom commun: Feuille." https://fr.wiktionary.org/wiki/tifercit; IPA: row orthography rule: c = ʃ (row cadi ʃadi, acer aʃər), e = ə
+    gsw_als: ["Blàtt", "blɒt"],  // French Wiktionary (kaikki frwiktionary, Alémanique alsacien) Blàtt + Martin & Lienhart, ElsWB II 168b, entry Blatt (Wörterbuchnetz lemid P03405) "fr.wikt: Blàtt — Nom commun — Feuille. ElsWB: Blatt, Blett [Plàt Fisl. Steinb. Obhergh. Bf. Str. Hf. Wh.; ...] n. 1. Blatt. [ə Plèt Loip ein Laubblatt M.]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=P03405; IPA: ElsWB Strasbourg form Plàt; ElsWB P = lenis written b in the row; à = ɒ as the row's Wàsser /vɒsər/
+    fit: ["lehti", "ˈlehti"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok "löv (substantiv) → lehti; 'samla löv' → 'panna lehtiä'" https://sprak.isof.se/meankieli/; IPA: phonemic orthography
+    djr: ["manʼtjarr", "manʔcar"],  // Yolŋu Matha Dictionary (CDU), entry id 4971 "man'tjarr Meaning: leaf (generic) mangrove leaves Ext tealeaves ... Language notes: most" https://yolngudictionary.cdu.edu.au/word_details.php?id=4971; IPA: row orthography rules: '=ʔ, tj=c, rr=r
+    kwk: ["mamiʼma", "mamiʔma"],  // FirstVoices Kwak̓wala dictionary "mami'ma :: leaf" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=leaf; IPA: row orthography: '=ʔ
+    rap: ["raupā", "ɾaupaː"],  // POLLEX-Online, PPN *lau.1a 'leaf', Easter Island reflex from Fuentes "Easter Island | Rau/paa | Leaf | (Fts)" https://pollex.eva.mpg.de/entry/lau.1a/; IPA: Pollex aa = long a; row uses macron and r=ɾ (pātiri /paːtiɾi)
+    tkl: ["lau", "lau"],  // POLLEX-Online, PPN *lau.1a, Tokelau reflex from Simona (Sma, Tokelau Dictionary) "Tokelau | Lau | Leaf; thatch made of pandanus leaf; blade (of knife, paddle etc.) | (Sma)" https://pollex.eva.mpg.de/entry/lau.1a/; IPA: phonemic Polynesian orthography, surface = IPA
+    pqm: ["mip", "mip"],  // Peskotomuhkati-Wolastoqey Language Portal (Francis & Leavitt dictionary, UNB), keyword 'leaf' "mip — leaf — leaf (of a plant)" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=749; IPA: row orthography (phonemic spelling)
+    egy_dem: ["gbꜣ.t", "kʲoːbe"],  // Coptic Dictionary Online etymology block for C7560 ϭⲱⲱⲃⲉ, linking TLA Demotic lemma d6767 "C7560 ϭⲱⲱⲃⲉ 'leaf (of a plant)'; etym: egy_lemma gꜣb.t, demo_num d6767, demo_lemma gbꜣ.t, english 'leaf; (lotus) petal', german 'Blatt (einer Pflanze)'"; IPA: Coptic reflex ϭⲱⲱⲃⲉ /kʲoːbe (as the cop row writes it)
+    pafa: ["*ʕal-", "ʕal"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *ʕal- Meaning: leaf Semitic: *ʕāl- 'leaf, foliage' ... Western Chadic: *Hʷal- ... Low East Cushitic: SOM ʕáléen ... South Cushitic: IRQ loʕo" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=leaf&method_meaning=substring; IPA: Reconstruction notation as printed
+    pmh: ["पण्ण", "paɳːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 532 (DSAL) "पण्ण paṇṇa न पर्ण पत्र पुत्ता, पत्तो (कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%AA%E0%A4%A3%E0%A5%8D%E0%A4%A3&searchhws=yes; IPA: Regular Devanagari reading as in the row (ण = ɳ, gemination ː, e.g. थण /tʰaɳa)
   }
 };

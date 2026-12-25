@@ -740,6 +740,22 @@ WORDS.tail = {
     fkv: "hanta",
     chr: "plain",
     pkar: "plain",
+    ve: "mukida",
+    lld: "cauda",
+    kgp: "plain",
+    crn: "plain",
+    ixl: "plain",
+    toj: "plain",
+    hch: "plain",
+    xav: "plain",
+    cic: "plain",
+    en_my: "tagla",
+    es_pa: "cauda",
+    auj: "plain",
+    win: "plain",
+    arp: "plain",
+    koy: "plain",
+    p_jpn: "plain",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1459,5 +1475,21 @@ WORDS.tail = {
     fkv: ["häntä", "ˈhæntæ"],  // Giellatekno Kven–Norwegian dictionary (dict-fkv-nob N_fkvnob.xml) "<l pos="N">häntä</l> <stem>hännä</stem> ... <t pos="N">hale</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Phonemic spelling as the row uses it (äiti /ˈæiti/); ä = æ, initial stress
     chr: ["ᎦᏂᏓᏛ", "ɡanidaʔdə̃"],  // Cherokee-English Dictionary online (cherokeedictionary.net): CED ᎦᏂᏓᏛᎢ ganidatvi ga.2ni3da.?2dv4i 'his tail'; Cherokee Nation list ᎦᏂᏓᏛ 'Tail' "ᎦᏂᏓᏛᎢ | ganidatvi | ga.2ni3da.?2dv4i | his tail | ced | n ; ᎦᏂᏓᏛ | Tail | cn" https://www.cherokeedictionary.net/jsonsearch/en/tail; IPA: Romanization and tone (ga2ni3da2dv) give d; v→ə̃ as in the row (ᏂᎦᏛ /niɡadə̃/) [verifier: Word confirmed: the cn list has ᎦᏂᏓᏛ 'Tail' and CED has ᎦᏂᏓᏛᎢ 'his tail'. The draft IPA left out a sound. The CED tone form 'ga.2ni3da.?2dv4i' has '?', a glotta]
     pkar: ["*ḳwad-", "kʼwad"],  // StarLing kartet, citing Klimov ЭСКЯ 117, EWK 192 "'Proto-Kartvelian: *ḳwad- (*ḳud-) Russian meaning: хвост English meaning: tail Georgian: ḳud- Megrel: ḳud-el- Svan: haḳwäd-'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1; IPA: Row convention: ḳ = kʼ (row *ḳac₁- → kʼats)
+    ve: ["mutshila", "mutʃʰila"],  // English Wiktionary (via kaikki.org), entry mutshila (Venda) "mutshila (plural mitshila) — tail (of an animal); from Proto-Bantu *mʊ̀kɪ́dà" https://en.wiktionary.org/wiki/mutshila; IPA: Venda orthography read as the row does: tsh=tʃʰ (tshanḓa /tʃʰan̪d̪a, mutshelo /mutʃʰelo)
+    lld: ["coda", "ˈkoda"],  // IE-CoR (lexibank iecor), Ladin, meaning TAIL "Ladin tail: coda — ˈkoda" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic
+    kgp: ["my", "mɨ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 63 "my sub.dep. rabo. Gato my jẽtẽg ã mũ. Você está apertando o rabo do gato!" https://archive.org/details/kaingangdicionario; IPA: Row rule: y = ɨ (krygféj /kɾɨŋɸɛj/). This is a dependent noun
+    crn: ["acɨ́tepuʼu", "aˈkɨtepuʔu"],  // McMahon & McMahon 1959, Vocabulario cora (SIL), archive.org coradiccionario "acʌ́tepu'u rabo (Spanish side: rabo acʌtepu'u)" https://archive.org/details/coradiccionario; IPA: McMahon's ʌ is the Cora high central vowel, which the row writes ɨ (ɨka). c = k, ʼ = ʔ, and the accent gives stress, all as in the row. Read from the page image
+    ixl: ["jee", "χeː"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 46 "K'. TX'. N. Jee. Sus. Inv. Cola. Atil ijee u k'oy. El mono tiene cola." https://archive.org/details/vocabulario-ixil; IPA: Row rules: j = χ (uʼuj /uʔuχ/), a doubled vowel is long
+    toj: ["nejal", "nehal"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "cola. 1 - nejal. - Cola de caballo, snej kawuj. / rabo, nejal. - Rabo del perro, snej ts'i'." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Row rule: j = h
+    hch: ["kwaxi", "kʷari"],  // McIntosh & Grimes 1954, Vocabulario huichol–castellano (SIL), archive.org huicholdiccionario: 'cuaxi,-te s. cola de animal' "cuaxi,-te s. cola de animal (Spanish side: cola de animal cuaxi)" https://archive.org/details/huicholdiccionario; IPA: Respelled into the row's orthography as an earlier hch cell does (McIntosh c = k, cu = kw). The row reads x as /r/ (xuriya /ruɾija/) [verifier: Entry confirmed ('cuaxi,-te s. cola de animal' and 'cola de animal cuaxi'). The row's IPA writes kw as kʷ (kwita /kʷita/, kwie /kʷie/, kwika /kʷika/, hekwa /hek]
+    xav: ["bö", "bə"],  // English Wiktionary, Xavante entry bö "bö — Pronunciation [bə]; Noun: 1. tail 2. penis; from Proto-Central Jê *bə 'tail, penis'" https://en.wiktionary.org/wiki/bö; IPA: Wiktionary IPA [bə]
+    cic: ["hasimbish", "hasimbiʃ"],  // English Wiktionary, Chickasaw entry hasimbish ikshoꞌ "From hasimbish ('tail') + iksho ('to not be there') + -ꞌ; IPA /ha.sim.biʃ ik.ʃoʔ/ — bobtail" https://en.wiktionary.org/wiki/hasimbish_ikshoꞌ; IPA: Wiktionary IPA for the compound gives the hasimbish part as /ha.sim.biʃ/
+    en_my: ["tail", "teːl"],  // English Wiktionary 'tail' "tail /ˈteɪ̯l/ (RP, GA); /ˈteːl/ (monophthongization)" https://en.wiktionary.org/wiki/tail; IPA: Wiktionary monophthongal IPA, matching row's FACE vowel (rain /ɹeːn/)
+    es_pa: ["cola", "ˈkola"],  // English Wiktionary 'cola' (Spanish) "cola f — (anatomy) tail" https://en.wiktionary.org/wiki/cola; IPA: Pan-Hispanic standard word; regular Spanish spelling, no seseo or yeísmo issue
+    auj: ["azìf", "aˈzif"],  // Wiktionary Appendix:Awjila Swadesh list (after van Putten 2014, A Grammar of Awjila Berber) "69 tail — azìf" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: Row convention: grave accent marks stress (afìw /aˈfiw/)
+    win: ["sį́įc", "sĩːtʃ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21), English index "tail n. sį́įc. physical somatic body part animal ... 'Šųųknąągre sįįcra ...' (I don't like it when they cut the dogs' tails short)" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography as the row uses it: į = ĩ, doubled vowel = long, c = tʃ; monosyllable accent not marked (hų́ųc /hũːtʃ/). Second source: hotcakencyclopedia Hocąk lexicon 'sįc — tail'
+    arp: ["betihii", "betihiː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "TAIL (be)tihii, pl. (be)tihiino; its tail: hitihii; bird's tail: hinookoo3" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: ii = iː; unpossessed be- form as in the row's bé3en 'breast'
+    koy: ["kʼikaaʼ", "kʼikaːʔ"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (ANLC 1992; ERIC ED395488) "tail — a tail k'ikaa', k'ikaala' (pronunciation guide: bikaala' ~ bikaal 'his tail')" https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: kʼ ejective, aa = aː, final ʼ = ʔ; k'i- unpossessed form as the row's kʼitʼonʼ 'flower'
+    p_jpn: ["*bo", "bo"],  // English Wiktionary 尾, Japanese etymology 1 (お, 'tail') "From Old Japanese 尾 (wo), from Proto-Japonic *bo. First attested in the Kojiki of 712 CE in the senses "tail" and "foot of a mountain"" https://en.wiktionary.org/wiki/尾; IPA: Reconstruction letters as IPA, in Wiktionary's Proto-Japonic notation, the same notation the row uses (*mentu, *poy).
   }
 };

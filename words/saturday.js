@@ -792,6 +792,10 @@ WORDS.saturday = {
     ses: "plain",
     wls: "eve",
     tlh: "plain",
+    mai: "saturn",
+    bgc: "saturn",
+    mic: "plain",
+    lkt: "wash",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1526,5 +1530,9 @@ WORDS.saturday = {
     ses: ["asibti", "asibti"],  // French Wiktionary 'samedi', translations "* {{T|ses}} : {{trad|ses|asibti}}" https://fr.wiktionary.org/wiki/samedi; IPA: Regular orthography, letter by letter as the row does
     wls: ["moeaki", "moeaki"],  // Rensch 1984, Dictionnaire wallisien-français, p. 282 (tokonaki p. 'vieux terme pour samedi') "moeaki — s. Samedi; veille, vigile; ko te moeaki 'o te 'ahotapu c'est la veille au dimanche." https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography, no glottal or length marked in headword
     tlh: ["ghInjaj / lojmItjaj", "ɣɪndʒɑdʒ / lodʒmɪtʰdʒɑdʒ"],  // klingon-assistant-data (boQwI'), entries ghInjaj and lojmItjaj, source Saarbrücken qepHom'a' 2013 "ghInjaj n. Saturday ... lojmItjaj tends to be used on formal occasions, while both it and ghInjaj are used, seemingly indiscriminately, otherwise." https://github.com/De7vID/klingon-assistant-data/blob/master/mem-04-gh.xml; IPA: Row orthography: gh=ɣ, I=ɪ, j=dʒ, a=ɑ, t=tʰ (cf. row buqjaj buqʰdʒɑdʒ, DaSjaj ɖɑʂdʒɑdʒ)
+    mai: ["शनि दिन", "ʃəni din"],  // Unicode CLDR, Maithili (mai) Gregorian calendar day names "days.format.wide: sun रवि दिन, mon सोम दिन ... fri शुक्र दिन, sat शनि दिन" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/main/mai/ca-gregorian.json; IPA: Regular Devanagari reading matching the row's existing CLDR day cells (शुक्र दिन ʃukrə din, सोम दिन soːm din)
+    bgc: ["शनिवार", "ʃəniʋaːɾ"],  // Unicode CLDR, Haryanvi (bgc) Gregorian calendar day names "days.format.wide: sun ऐतवार, mon सोमवार ... fri शुक्रवार, sat शनिवार" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/bgc/ca-gregorian.json; IPA: Regular Devanagari reading matching the row's existing CLDR day cells (शुक्रवार ʃukɾəʋaːɾ, बुधवार budʱʋaːɾ)
+    mic: ["gespʼteg", "ɡespədek"],  // Mi'gmaq Online Talking Dictionary (mikmaqonline.org), entry gesp'teg "gesp'teg ... Translation: Saturday ... Pronunciation Guide: ges·pê·dek" https://www.mikmaqonline.org/entries/g/gesp'teg/gesp'teg.html; IPA: Dictionary pronunciation guide ges·pê·dek (ê = schwa). Row convention: medial ʼ between consonants = ə (ugsʼtuaqan /uksəduaxan), final g = k.
+    lkt: ["Owáŋkayužažapi", "owã́kajuʒaʒapi"],  // English Wiktionary translation table for 'Saturday'; cognate with the Dakota row's Owaŋkayužažapi "* Lakota: {{t|lkt|Owáŋkayužažapi}}, {{t|lkt|Aŋpétu Šákpe}}" https://en.wiktionary.org/wiki/Saturday; IPA: Regular Lakota orthography per row convention (aŋ → ã, ž → ʒ, y → j; cf. Aŋpétu Wakȟáŋ /ãpétu wakˣã́).
   },
 };

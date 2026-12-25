@@ -1135,6 +1135,7 @@ WORDS.book = {
     dta: "bitig",
     deg: "plain",
     cjm: "plain",
+    dlg: "kniga",
   },
   family2: {
     ne: "pustaka",
@@ -2263,5 +2264,6 @@ WORDS.book = {
     dta: ["bitəxə", "bitəxə"],  // Samuel E. Martin, Dagur Mongolian: Grammar, Texts and Lexicon (1961), English–Dagur index p. 246; Wikipedia (Dagur language) also gives the genitive битегей biteg+ei 'of the book' "book — bitehe (variant bitege)" https://altaica.ru/LIBRARY/Martin_dagur.pdf; IPA: Martin's e = schwa and h = velar fricative /x/; spelled with the row's ə and x (row: ǯurəgə, xar). The variant bitege would be /bitəɡə/
     deg: ["ụḅi", "ʊɓi"],  // UCLA Phonetics Lab Archive, Degema word list 1994 (deg_word-list_1994_01), entry 82 "82 | ʊ̀ɓí | book / leaf" https://archive.phonetics.ucla.edu/Language/DEG/deg_word-list_1994_01.html; IPA: IPA from the UCLA list, tones dropped as in the row; spelled in the row's orthography (ụ = ʊ, ḅ = ɓ, as in uḅuwo /uɓuwo/). The same word means leaf (polysemy)
     cjm: ["ꨓꨚꨭꩀ", "tapuʔ"],  // Sakaya & Arai, チャム語教程 (Cham textbook, ILCAA TUFS 2014), classroom vocabulary "本: Tapuk tp~K; 教科書: Tapuk bac; 辞書（語彙集）: Tapuk inâlang" https://www.aa.tufs.ac.jp/wp-content/uploads/2024/02/2014Cham1.pdf; IPA: EFEO romanization tapuk in Cham script; final -k = /ʔ/ by the row's own rule (ꨝꨪꨓꨭꩀ bituk /bituʔ/)
+    dlg: ["кинигэ", "kinige"],  // French Wiktionary, entry кинигэ (Dolgan section) "== {{langue|dlg}} == ... '''кинигэ''' ... # Livre." https://fr.wiktionary.org/wiki/кинигэ; IPA: Regular Dolgan Cyrillic orthography (к=k, и=i, н=n, г=ɡ, э=e), the same letter-to-sound reading the row already uses (иньэ /inʲe, уот /uot)
   }
 };

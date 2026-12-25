@@ -810,6 +810,29 @@ WORDS.year = {
     aae: "plain",
     p_hmx: "plain",
     p_dra: "plain",
+    xh: "jaka",
+    pmy: "taqun",
+    krj: "plain",
+    pt_gw: "annus",
+    pnt: "plain",
+    gsw_als: "jera",
+    pdc: "jera",
+    her: "plain",
+    kj: "plain",
+    dng: "nian",
+    win: "plain",
+    bm: "sanat",
+    swb: "jaka",
+    p_viet: "cnam",
+    sukh: "pi",
+    yug: "plain",
+    pkar: "plain",
+    pafa: "sanat",
+    omx: "cnam",
+    okz: "cnam",
+    pmh: "varsa",
+    p_kor: "hoy",
+    juc: "aniga",
   },
   family2: {
     arq: "sanat",
@@ -1601,5 +1624,28 @@ WORDS.year = {
     aae: ["vit", "vit"],  // fr.wiktionary 'an', translations (arbërèche) "{{trad|aae|vit}}, {{trad|aae|vjet}}" https://fr.wiktionary.org/wiki/an; IPA: regular Albanian orthography, as in the row (ujë /ujə)
     p_hmx: ["*hɲu̯əŋᴴ", "hɲu̯əŋ"],  // Ratliff 2010, Hmong-Mien Language History, via lexibank ABVD Proto-Hmong-Mien (language 739) "739 | 169_year | *hɲu̯əŋH" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Tone H written superscript ᴴ in surface and dropped in IPA, as in the row (*dəjᴴ / dəj, *hməŋᴴ / hməŋ)
     p_dra: ["*jānḍ-", "jaːnɖ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *jānḍ- Meaning: year; Proto-South Dravidian *jōnḍ-, Proto-Telugu *jānḍ-, Proto-Kolami-Gadba *janḍ, Proto-Gondi-Kui *jōnḍ-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=year&method_meaning=substring; IPA: Reconstruction notation; ḍ = ɖ as in row's knee *manḍ- /manɖ; ā = aː
+    xh: ["umnyaka", "umɲaːka"],  // en.wiktionary umnyaka (Xhosa) "Xhosa umnyaka [úḿ̩ɲâːka] noun: year" https://en.wiktionary.org/wiki/umnyaka; IPA: Wiktionary Xhosa IPA with tones and syllabicity dropped, penult length kept, as the row writes (umama umaːma, ukuhamba ukuhaːmba)
+    pmy: ["taung", "ˈtaʊn"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix + Table 5.6 time units "taung ˈta.ʊn n year" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    krj: ["tuig", "tuʔiɡ"],  // English Wiktionary, Kinaray-a entry tuig "Kinaray-a: From Proto-Bisayan *tuqig. Pronunciation {{krj-IPA|tu7ig}}. Noun: year" https://en.wiktionary.org/wiki/tuig; IPA: Wiktionary pronunciation template (7 = glottal stop); row writes no stress (kaʔɨn)
+    pt_gw: ["anu", "ˈanu"],  // English Wiktionary, Guinea-Bissau Creole entry anu "Guinea-Bissau Creole: From Portuguese ano. Cognate with Kabuverdianu ánu. Noun: year; birthday" https://en.wiktionary.org/wiki/anu; IPA: phonemic Kriol orthography; initial stress as in the etymon ano and the kea cognate ánu
+    pnt: ["χρόνος", "ˈxronos"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 7690 "χρόνος (ο) Προφορά: χρόνος — χρόνος, καιρός ... Παράδειγμα: Χρόνοι έρθαν κι εδέβανε, καιροί έρθαν και πάγ'νε." https://linguapontica.gr/word/?id=7690; IPA: Source pronunciation field; regular Greek reading. Gloss is MG χρόνος (year/time); the example uses the plural 'years came and passed'
+    gsw_als: ["Johr", "jor"],  // French Wiktionary (kaikki frwiktionary, Alémanique alsacien) Johr + ElsWB I 409a, entry Jahr (lemid J00165) "fr.wikt: Johr — Nom commun, neutre — Année. ElsWB: Jahr [Jór fast allg.; Jûr Co.; ...] n. Jahr. Gen. s Johrs jährlich" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=J00165; IPA: ElsWB 'fast allgemein' form Jór, transcribed as given
+    pdc: ["Yaahr", "jaːr"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), archive.org dictionaryofnone00lamb; en.wiktionary 'Yaahr' (Pennsylvania German) for the modern spelling "Lambert: "johr["], n, year. G Jahr."; en.wikt Yaahr: "Noun, g=n, plural Yaahre — # year"" https://archive.org/details/dictionaryofnone00lamb; IPA: Modern Wiktionary spelling, matching the row (Daadi, Baawoll). Pronunciation follows the row's rule aa = /aː/ (Daadi /ˈdaːdi/), with Y = /j/.
+    her: ["ombura", "ombura"],  // F. W. Kolbe, An English-Herero Dictionary (1883), entry 'Year' ""Year, n. O-mbura; past —, (ombura) ouvari; — before last, two years ago, ouvariona"" https://archive.org/details/11646920bsb; IPA: Spelling is phonemic, surface = IPA as in the row. This is the same form as the row's rain cell, ombura /ombura/.
+    kj: ["omudo", "omudo"],  // H. Tönjes, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (1910) ""omudo, Jahr; ove ou nomido dingapi wie viele Jahre hast du = wie alt bist du?"" https://archive.org/details/wrterbuchderov00toenuoft; IPA: Phonemic spelling, surface = IPA as in the row (odula /odula/). The spelling is the same in the modern orthography.
+    dng: ["нян", "niæ̃˨˦"],  // English Wiktionary 年, zh-pron Dungan field; Russian Wiktionary Dungan entry нян "年 zh-pron: |dg=нян1 ; ruwiktionary (Дунганский) нян — год" https://en.wiktionary.org/wiki/年; IPA: Dungan tone 1 = ˨˦ (row ма /ma˨˦). The final -ян is written iæ̃ as in the row's дян /tiæ̃˦/ and нянҗин /niæ̃˥˩tɕiŋ˨˦/
+    win: ["mąą", "mãː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "year n. mąą. time The little boy just became 10 years old. 'Hocįcįgra mąąkerepanąįžą jiije.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ąą = ãː (row's earth mąą /mãː/ is the same form)
+    bm: ["san", "san"],  // Bamadaba (Vydrin et al.), Bambara-French lexicon, letter S (Wayback copy) "sàn → Source : ar: sana = id. n. année. jí, sánji. sàn wɛ́rɛ l'an prochain" https://web.archive.org/web/2025/https://cormand.huma-num.fr/Bamadaba/lexicon/s.htm; IPA: Phonemic orthography; the row drops tones (belly fùrú → furu)
+    swb: ["mwaha", "mwaha"],  // French Wiktionary, Shimaoré entry mwaha (via kaikki.org frwiktionary extract) "mwaha (Shimaoré) nom commun — Année." https://fr.wiktionary.org/wiki/mwaha; IPA: Regular Shimaoré orthography; plain letters equal IPA as in the row (mama /mama/, moro /moro/)
+    p_viet: ["*c-n-əm", "c-n-əm"],  // English Wiktionary, Vietnamese năm (etymology 2, 'year') "From Proto-Vietic *c-n-əm, from Proto-Austroasiatic *c<n>am ~ *c<n>ɨm. Cognate with Muong năm, Kha Phong sənam¹, Khmer ឆ្នាំ (chnam)"; IPA: Proto-Vietic reconstruction notation, hyphenated presyllable kept as the row does (*s-laːʔ leaf)
+    sukh: ["ปี", "piː"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "๑๒๑๔ ศก ปีมะโรง พ่อขุนรามคำแหง ... ; ๑๒๐๗ ศก ปีกุน"; IPA: the row's regular reading rule (ป /p, long iː), no tones (cf. ปลา /plaː)
+    yug: ["сы", "sɨː"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *s[ɨ]Ga "Proto-Yenisseian: *s[ɨ]Ga Meaning: year Ket: śɨ̄ Yug: sɨ̄ Kottish: šēga Arin: šhej Pumpokol: ciku Comments: ССЕ 275." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=year&method_meaning=substring; IPA: Database transcription sɨ̄, with the macron shown as length ː as the row does (ха /xaː/). Cyrillic: ɨ → ы, no length mark in the spelling, as in the row. The ket row has сыы /sɨː/.
+    pkar: ["*c̣el-", "tsʼel"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 242-243 and Fähnrich EWK 498-499 "Proto-Kartvelian: *c̣el- Russian meaning: год English meaning: year Georgian: c̣el- Megrel: c̣i / c̣ǝ ... Laz: ham c̣o ... Notes and references: ЭСКЯ 242-243, EWK 498-499." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&text_meaning=year&method_meaning=substring; IPA: Reconstruction notation; c̣ = tsʼ and the hyphen is dropped, as in the row's water *c̣q̇al- /tsʼqʼal/.
+    pafa: ["*san-", "san"],  // StarLing Afroasiatic etymology database (afaset, Militarev/Stolbova) "Proto-Afro-Asiatic: *san- Meaning: year Semitic: *šan- 'year' Western Chadic: *wa-sun- 'year' 1, 'rainy season' 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=year&method_meaning=substring; IPA: Reconstruction notation with the hyphen dropped, as the row does (*maʔ- /maʔ/).
+    omx: ["သၞာံ", "cnam"],  // StarLing Monic etymology database (monet), ref. N235; SEAlang Mon dictionary (Shorto) for the written form "Proto-Monic: *na:m Meaning: year Presyllable: cǝ- ... Modern Mon: cna:m, sna:m Old Mon: cna:m Middle Mon: cna:m Nyakur: khǝna:m.L References: N235 | SEAlang Mon: "သၞာံ hnam noun Year. ... cnāṁ, snāṁ"" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/monet&text_meaning=year&method_meaning=substring; IPA: Old Mon cna:m, written without length as the row does (ဍာက် /ɗaik/, msun). The surface is the modern Mon spelling, matching the mnw cell သၞာံ, as the row does.
+    okz: ["ឆ្នាំ", "cʰnaːm"],  // StarLing Khmer etymology database (kmret), refs. P177 (Pou), JP67 (Jenner & Pou) "Khmer: chna:ṃ Meaning: year ... Old Khmer: chnam, chna:m Old Khmer Meaning: year Comments: JP derive the word from ca:ṃ to wait for > period of time waited out References: P177, JP67" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/kmret&text_meaning=year&method_meaning=substring; IPA: Old Khmer chnāṃ: ch = cʰ, as the row writes ឆ្កេ /cʰkɛː/; ā = aː; final ṃ = m, as in ប្រំ /pram/. The surface is the Khmer-script spelling ឆ្នាំ of chnāṃ.
+    pmh: ["वरिस", "ʋarisa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 748 (DSAL) "वरिस varisa पुंन वर्ष १ वृष्टि, वर्षा (कुमा; कप्पू; भवि) २ संवत्सर, साल (कुमा; सुपा ४५२; नव ९; दं २७; कप्पू; कम्म १, १८)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=वरिस&searchhws=yes; IPA: Sense 2 is 'year' (संवत्सर, साल). Read by the row's rules: v = ʋ (णवणीअ /ɳaʋaɳiːa/).
+    p_kor: ["*hʌy", "hʌj"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 482, KED 1808 "Proto-Korean: *hắi Meaning: sun; year Russian meaning: солнце; год Modern Korean: hä Middle Korean: hắi Comments: Nam 482, KED 1808." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=year&method_meaning=substring; IPA: The row's koret conversion: ắi → ʌy, IPA ʌj, as in *čắi → *cʌy /tʃʌj/ 'ashes'. The same database has *sǝ̄r / *sằr 'year, age' (modern 살 'years of age'). I chose the 'year' word.
+    juc: ["ania", "ania"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *ańŋa, Jurchen after Kiyose no. 79 "Proto-Tungus-Manchu: *ańŋa Meaning: year Russian meaning: год ... Literary Manchu: ańa Jurchen: ania (79) ..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=year&method_meaning=substring; IPA: Kiyose's Jurchen transcription as the database cites it. Latin surface, as the row uses.
   }
 };

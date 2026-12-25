@@ -351,6 +351,7 @@ WORDS.cheers = {
     rsk: "health",
     am: "other",
     gsw_als: "other",
+    vro: "health",
   },
   family2: {
     gsw_als: "health",
@@ -650,5 +651,6 @@ WORDS.cheers = {
     rsk: ["наздраве", "naˈzdravɛ"],
     am: ["መልካም", "məlkam"],  // en.wiktionary cheers translations (toast when drinking): Amharic መልካም, lit. "good, fine" (Feleke Semitic mǝlkam "beautiful")
     gsw_als: ["’s gilt / G’sundheit", "sɡilt / ɡsundheit"],  // French Wiktionary (via Kaikki), Alémanique alsacien interjections '’s gilt' and 'G’sundheit' "’s gilt! — Interjection — À votre santé! ; G’sundheit ! — Interjection — À votre santé!" https://fr.wiktionary.org/wiki/%E2%80%99s_gilt; IPA: Row orthography: plain i=/i/ (wiss /vis/), plain u=/u/ (Dunner /dunər/), ei=/ei/ (Stein /ʃtein/)
+    vro: ["tervü pääle", "tervy pæːle"],  // Synaq.org Võro–Estonian dictionary, entry tervis "terviseks! tervü pääle! v tervüses! v tehrü pääle!" https://www.synaq.org/index.php?vaade=raamat&syna=tervis&suund=ev; IPA: Regular Võro spelling: ü=/y/, ä=/æ/, a doubled vowel is long
   },
 };

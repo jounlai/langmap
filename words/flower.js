@@ -779,6 +779,23 @@ WORDS.flower = {
     rsk: "kvetu",
     psem: "plain",
     p_kor: "plain",
+    skr: "phulla",
+    mwr: "phulla",
+    bo: "mentog",
+    pmy: "buna",
+    pt_gw: "flos",
+    urh: "plain",
+    tll: "plain",
+    lij: "plain",
+    hsb: "kvetu",
+    fit: "kukka",
+    nrf: "flos",
+    tok: "plain",
+    djr: "plain",
+    kwk: "plain",
+    egy_dem: "plain",
+    sukh: "plain",
+    txg: "plain",
   },
   family2: {
     ku: "gul",
@@ -1528,5 +1545,22 @@ WORDS.flower = {
     rsk: ["квет", "kvɛt"],  // English Wiktionary via kaikki (Pannonian Rusyn) "квет noun :: flower :: [ˈkvɛt]"; IPA: Source IPA (monosyllable, no stress mark as in мац /mats/)
     psem: ["*piraḫ-", "piraχ"],  // Starostin, Tower of Babel: Semitic etymology (semet) #1861 "Proto-Semitic: *piraḫ- Meaning: 'sprout' 1, 'flower' 2 ... Hebrew: peraḥ 2 Syrian Aramaic: parḥ- 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=flower&method_meaning=substring; IPA: reconstruction notation; ḫ→χ as in the row's *ḫamš- /χamʃ
     p_kor: ["*koc", "kotʃ"],  // Starostin, Tower of Babel: Korean etymology (koret), *kòč 'flower' (Nam 54, KED 174) "Proto-Korean: *kòč Meaning: flower ... Modern Korean: k:ot [k:očh] Middle Korean: kòč Comments: Nam 54, KED 174" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=flower&method_meaning=substring; IPA: reconstruction notation; pitch marks dropped [verifier: The word is confirmed. Pitch mark dropped and č→c to match the row's notation.]
+    skr: ["پُھل", "pʰʊl"],  // en.wiktionary Module:Swadesh/data/skr item 59 "m[59] {{term = "پُھل", tr = "phul"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration phul; short u = ʊ as in the row's کتا kʊtːaː
+    mwr: ["फूल", "pʰuːl"],  // en.wiktionary Module:Swadesh/data/mwr item 59 "m[59] {{term = "फूल"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading (ऊ = uː as in भालू bʱaːluː)
+    bo: ["མེ་ཏོག", "me˩˨to˥˨"],  // English Wiktionary, entry མེ་ཏོག (Tibetan) "མེ་ཏོག — # flower, blossom; Lhasa IPA: /me˩˨.to˥˨/" https://en.wiktionary.org/wiki/མེ་ཏོག; IPA: Lhasa IPA as Wiktionary gives it (syllable dot dropped, as in the row's སྒལ་པ /kɛː˩˨paˑ/). Only one source
+    pmy: ["bunga", "ˈbuŋa"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "bunga ˈbu.ŋa n flower" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    pt_gw: ["flur", "flur"],  // English Wiktionary, Guinea-Bissau Creole entry flur "Guinea-Bissau Creole: From Portuguese flor. Cognate with Kabuverdianu flór. Noun: flower" https://en.wiktionary.org/wiki/flur; IPA: phonemic Kriol orthography, one syllable
+    urh: ["ododo", "ododo"],  // Ukere, Urhobo-English Dictionary (ed. Blench 2005) "ododo n. flower" https://archive.org/details/urhobodictionaryweb; IPA: Phonemic orthography
+    tll: ["dembo", "dembo"],  // Dictionnaire Otetela-Anglais (Museu, Ukunda, Chappell) "dembo, alembo, n.35, flower; headdress made of parrot's feathers" https://archive.org/details/20240917_20240917_0156; IPA: Regular Tetela orthography
+    lij: ["sciô", "ʃuː"],  // Wiktionary Appendix:Ligurian Swadesh list "59 flower: sciô" https://en.wiktionary.org/wiki/Appendix:Ligurian_Swadesh_list; IPA: Genoese spelling: sc = ʃ, ô = uː
+    hsb: ["kwětka", "ˈkwɪtka"],  // Wiktionary Appendix:Upper Sorbian Swadesh list (no. 59); ru.wiktionary via Kaikki has kwět 'цветок' "59 | flower | kwětka" https://en.wiktionary.org/wiki/Appendix:Upper_Sorbian_Swadesh_list; IPA: row convention ě = ɪ (hwězda /ˈɦwɪzda/, wětr /wɪtr/); en.wiktionary gives kwět /ˈkwʲɪt/
+    fit: ["kukka", "ˈkukːɑ"],  // Wiktionary Appendix:Meänkieli Swadesh list (no. 59) "59 | flower | kukka" https://en.wiktionary.org/wiki/Appendix:Meänkieli_Swadesh_list; IPA: row conventions geminate = ː, a = ɑ (tukka /ˈtukːɑ/)
+    nrf: ["flieur", "fljœr"],  // English Wiktionary via Kaikki (Norman dump), entry flieur tagged Jersey "flieur noun: flower (Jersey, feminine)" https://kaikki.org/dictionary/Norman/; IPA: Jèrriais French-based spelling as the row uses it: ie = jɛ/j (fielle /fjɛl/), eu before r = œ, final r kept (pièrre /pjɛr/). No dictionary IPA
+    tok: ["kasi kule", "kasi kule"],  // Wiktionary Appendix:Toki Pona Swadesh list (no. 59) "59 | flower | kasi (kule)" https://en.wiktionary.org/wiki/Appendix:Toki_Pona_Swadesh_list; IPA: Toki Pona spelling is phonemic; row writes multi-word cells without stress (telo sewi /telo sewi/)
+    djr: ["wurrki", "wurki"],  // Yolŋu Matha Dictionary (CDU), entry id 7800 "wurrki Meaning: flower, foliage ... Moiety: Dhuwa" https://yolngudictionary.cdu.edu.au/word_details.php?id=7800; IPA: row orthography rules: rr=r
+    kwk: ["pa̱lawas", "pəlawas"],  // FirstVoices Kwak̓wala dictionary "pa̱lawas :: flowers; ixp̓alux̱ da pa̱lawsex̱ :: The flowers, which are nearby, smell good" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=flower; IPA: row orthography: a̱=ə
+    egy_dem: ["ḥrrj", "hreːre"],  // Coptic Dictionary Online etymology block for C6808 ϩⲣⲏⲣⲉ, linking TLA Demotic lemma d4237 "C6808 ϩⲣⲏⲣⲉ 'flower'; etym: egy_lemma ḥrr.t, demo_num d4237, demo_lemma ḥrrj, english 'flower', german 'Blume; Blüte'"; IPA: Coptic reflex ϩⲣⲏⲣⲉ /hreːre (as the cop row writes it)
+    sukh: ["ดอกไม้", "ʔdɔːk maːj"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "มีพนมเบี้ย มีพนมหมาก มีพนมดอกไม้ (original transcription: มพนํดอกไม๋)"; IPA: the row's regular reading rule: ด = /ʔd/ (ดี /ʔdiː), ไม้ = /maːj/ as the row already writes it; a two-syllable compound written with a space as in ลูกสาว /luːk saːw
+    txg: ["𗤻", "wja˧"],  // English Wiktionary, Tangut 𗤻 (kaikki extract), with the derived term 𗤻𗑗 "𗤻 character: flower. Derived: 𗤻𗑗 *wjạ¹ sej¹"; IPA: reading *wjạ¹ from the source's derived compound; tone 1 written ˧ and vowel diacritics dropped, as the row does (𗜐 mə̱¹ → mə˧)
   }
 };

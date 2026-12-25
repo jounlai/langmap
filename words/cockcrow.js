@@ -624,5 +624,7 @@ WORDS.cockcrow = {
     rm: ["chicherichi", "kikeriˈki"],
     kn: ["ಕೊಕ್ಕೊಕ್ಕೋ", "kokːokːoː"],  // Wiktionary cock-a-doodle-doo (imitating the cry of the rooster) trans ಕೊಕ್ಕೊಕ್ಕೋ. IPA from spelling; the word has no routes block
     vec: ["cucurucù", "kukuruˈku"],  // Giuseppe Boerio, Dizionario del dialetto veneziano (1867), s.v. CUCURUCÙ "CUCURUCÙ, Cuccurucù e Chicchirichì, Voce che manda fuori il gallo quando canta." https://archive.org/details/dizionariodeldi00boergoog; IPA: Regular Venetian spelling; the final accent marks the stress, as in the row's cucù /kuˈku/
+    nv: ["iʼííʼą́óó", "ʔìʔíːʔɑ̃́óː"],  // English Wiktionary, entry 'cock-a-doodle-doo', translation table "* Navajo: {{t|nv|iʼííʼą́óó}}" https://en.wiktionary.org/wiki/cock-a-doodle-doo; IPA: Regular Navajo orthography as the row uses it: unmarked vowel = low tone (grave), acute = high, doubled vowel = long, ʼ = ʔ, ogonek = nasal; a word-initial vowel takes ʔ as in Wiktionary's ajéídíshjool /ʔɑ̀…/
+    gag: ["kukurigu", "kukuriˈɡu"],  // English Wiktionary, entry 'cock-a-doodle-doo', translation table "* Gagauz: {{t|gag|kukurigu}}" https://en.wiktionary.org/wiki/cock-a-doodle-doo; IPA: Regular Gagauz Latin orthography with final stress, as the row does (yaamur /jaːˈmur/, kelebek /keleˈbek/)
   },
 };

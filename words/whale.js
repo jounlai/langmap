@@ -600,6 +600,10 @@ WORDS.whale = {
     mtq: "fish",
     lzz: "other",
     p_kor: "gorae",
+    pcm: "hwal",
+    aa: "plain",
+    her: "plain",
+    mns: "ketos",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1157,5 +1161,9 @@ WORDS.whale = {
     mtq: ["cả way", "kaː waj"],  // Vietnamese Wiktionary, Mường entry 'cả way' (via kaikki.org viwiktionary dump) "cả way (danh từ) — cá voi." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: a = aː (con cải /kɔn kaːj/), short a before y = a (Vietnamese-type ay), w = w (woi /wɔj/)
     lzz: ["ვეშაპი", "veʃapʼi"],  // fr.wiktionary 'ვეშაპი' (Laz), citing GMLS p.109 "'''ვეშაპი''' {{pron||lzz}} # {{cétacés|lzz}} Baleine. ... {{R:GMLS|p=109}}" https://fr.wiktionary.org/wiki/ვეშაპი; IPA: regular Georgian-script Laz orthography (პ = pʼ), as in the row's წკარი /tsʼkʼari
     p_kor: ["*korai", "korai"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret) "Proto-Korean: *kòrài Meaning: whale Middle Korean: kòrài" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=whale&method_meaning=substring; IPA: Reconstruction as printed, tone accents dropped as in the row (*kúi → kui)
+    pcm: ["whale", "wel"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Psalm 104:26 "Di ship dey travel on-top sea and Yu still make whale dey swim and play for der too." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá (eɪ becomes e)
+    aa: ["nabaru", "naˈbaru"],  // en.wiktionary nabaru (Afar) via kaikki.org Afar dump; French Wiktionary nabaru (afar) "en: nabaru noun /naˈbaru/ [nʌˈbʌɾʊ] — sperm whale; fr: nabaru (afar) — La baleine." https://en.wiktionary.org/wiki/nabaru; IPA: phonemic IPA stated in en.wiktionary
+    her: ["ongandu", "oŋɡandu"],  // Kolbe, An English-Herero Dictionary (1883) "Whale, n. O-ngandu (the milking or spouting animal, r. kanda = to milk)" https://archive.org/details/11646920bsb; IPA: orthography; row writes ng as ŋɡ (ongu /oŋɡu, ongara /oŋɡara)
+    mns: ["кит", "kit"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian dictionary, src/N_mnshun.xml) "<l pos="N">кит</l> … rus: кит; hun: bálna"; IPA: Row's regular Mansi Cyrillic reading (вит /wit)
   },
 };

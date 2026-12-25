@@ -474,6 +474,15 @@ WORDS.freedom = {
     ar_ps: "plain",
     liv: "plain",
     ptrk: "will",
+    ar_iq: "plain",
+    ar_lev: "plain",
+    afb: "plain",
+    ar_sd: "plain",
+    arq: "plain",
+    tzm: "plain",
+    crk: "plain",
+    cr: "plain",
+    tlh: "plain",
   },
   family2: {
     hi: "noble",
@@ -900,6 +909,15 @@ WORDS.freedom = {
         ar_ps: "plain",
         liv: "plain",
         ptrk: "own",
+        ar_iq: "plain",
+        ar_lev: "plain",
+        afb: "plain",
+        ar_sd: "plain",
+        arq: "plain",
+        tzm: "plain",
+        crk: "plain",
+        cr: "plain",
+        tlh: "plain",
       },
       routes: {
         own: {"color":"#16a34a","emoji":"🔨","en":"built from the language's own words","ja":"その言語自身の言葉で組み立てた","ko":"그 언어 자신의 말로 만듦","zh":"用本语言自己的词构成","yue":"用自己語言嘅詞砌成","vi":"tạo từ các từ của chính ngôn ngữ đó","th":"สร้างจากคำในภาษานั้นเอง","id":"dibentuk dari kata bahasa itu sendiri","hi":"भाषा के अपने शब्दों से बना","de":"aus eigenen Wörtern der Sprache gebildet","fr":"formé avec les mots de la langue elle-même","it":"formato con parole della lingua stessa","es":"formado con palabras de la propia lengua","pt":"formado com palavras da própria língua","ru":"образовано из слов самого языка","uk":"утворено зі слів самої мови","ar":"مركبة من كلمات اللغة نفسها","he":"בנויה ממילים של השפה עצמה","sw":"limeundwa kwa maneno ya lugha yenyewe"},
@@ -1318,6 +1336,15 @@ WORDS.freedom = {
         ar_ps: "plain",
         liv: "plain",
         ptrk: "erk",
+        ar_iq: "plain",
+        ar_lev: "plain",
+        afb: "plain",
+        ar_sd: "plain",
+        arq: "plain",
+        tzm: "plain",
+        crk: "plain",
+        cr: "plain",
+        tlh: "plain",
       },
       routes: {
         liber: {"color":"#dc2626","emoji":"🏛️","en":"Latin līber ‘free’ (libertad, liberté, libertà)","ja":"ラテン語 līber「自由な」（libertad、liberté、libertà）","ko":"라틴어 līber '자유로운' (libertad, liberté, libertà)","zh":"拉丁语 līber“自由的”（libertad、liberté、libertà）","yue":"拉丁文 līber「自由嘅」（libertad、liberté、libertà）","vi":"tiếng Latin līber 'tự do' (libertad, liberté, libertà)","th":"ละติน līber 'เป็นอิสระ' (libertad, liberté, libertà)","id":"Latin līber 'bebas' (libertad, liberté, libertà)","hi":"लैटिन līber 'स्वतंत्र' (libertad, liberté, libertà)","de":"lateinisch līber „frei“ (libertad, liberté, libertà)","fr":"latin līber « libre » (libertad, liberté, libertà)","it":"latino līber «libero» (libertad, liberté, libertà)","es":"latín līber «libre» (libertad, liberté, libertà)","pt":"latim līber «livre» (libertad, liberté, libertà)","ru":"латинское līber «свободный» (libertad, liberté, libertà)","uk":"латинське līber «вільний» (libertad, liberté, libertà)","ar":"اللاتينية līber «حرّ» (libertad، liberté، libertà)","he":"הלטינית līber „חופשי” (libertad, liberté, libertà)","sw":"Kilatini līber 'huru' (libertad, liberté, libertà)"},
@@ -1744,5 +1771,14 @@ WORDS.freedom = {
     ar_ps: ["حرية", "ħurˈrijje"],  // Spoer & Haddad, Manual of Palestinean Arabic (1909), English-Arabic glossary p.205 ""freedom hŭrrīye 163" (OCR 'hdbrriye'); "liberty hŭrrīye" (OCR 'hdorrive'); "free adj. hurr 163"" https://archive.org/details/manualofpalestin00spoeuoft; IPA: Spoer's transcription: ḥ, geminate rr, long ī with y (= -ijj-), final -e, which matches the row's feminine -e
     liv: ["brīõz", "ˈbriːəz"],  // livonian.tech Livonian dictionary (Livonian–Latvian–Estonian–English, Univ. of Latvia Livonian Institute) ""brīõz {brīõz} noun 190 freedom"" https://www.livonian.tech/en/search-results/?search=br%C4%AB%C3%B5z&style=dict&lang=liv; IPA: Regular orthography as the row uses it: ī = iː, õ = ə (jamstõ ˈjɑmstə, lēba ˈleːbɑ), initial stress
     ptrk: ["*ärk", "ærk"],  // English Wiktionary Reconstruction:Proto-Turkic/ärk (via kaikki.org dump), Nişanyan cited "*ärk noun: 1. authority 2. free will, independence. Descendants: Turkish erk, Turkmen erk, Karakhanid erk > Uzbek erk, Uyghur erk; Bashkir ирек, Tatar ирек" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/%C3%A4rk; IPA: ä written æ as in the row's *kökräk / køkræk
+    ar_iq: ["حرية", "ħurˈrijja"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown 2006), media vocabulary + glossary "qanaat / qanawaat — (TV) channel/s; hurriyya / hurriyyaat — freedom/s; example: aku hurriyyat sahaafa bil-9iraaq il-yoom" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: source transcription hurriyya (ḥ = ħ, doubled consonants kept)
+    ar_lev: ["حرية", "ħurˈrijje"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "freedom, n. hurriyi. / liberty, n. hurriyi." https://archive.org/details/arabicmanualcoll00crowuoft; IPA: source transcription hurriyi; final -i = row's -e (عضمة ʕadˤme, بسّة bisse)
+    afb: ["حرية", "ħurrijja"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, the UAE and Oman (Dunwoody 2008), glossary "hurriyyah f.n. (pl. -aat) freedom" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-uae-and-oman; IPA: source transcription hurriyyah (ḥ), pausal -ah = -a as row
+    ar_sd: ["حرية", "ħurrijja"],  // Dickins, Sudanese Arabic dictionary (xlsx) line 3982; Amery, English-Arabic Vocabulary for the Anglo-Egyptian Sudan (1905) "freedom\liberty\independence? — Hurriyya, pl. –aat (Dickins); Freedom. Hurriya. Fakka (Amery)" https://archive.org/details/englisharabicvoc00ameriala; IPA: source transcription Hurriyya (H = ħ)
+    arq: ["حرية", "ħurrija"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (5th ed. 1910) "Liberté, [el] h'orriya. || (mise en liberté) tesrih" https://archive.org/details/dictionnaire-francais-arabe-dialecte-d-al; IPA: Ben Sedira transcription h'orriya (h' = ħ, o→u as row's كل kull from 'koull')
+    tzm: ["ⵜⵉⵍⴻⵍⵍⵉ", "tilelːi"],  // French Wiktionary 'liberté', translation table (tzm: tilelli); en.Wiktionary 'tilelli' (Berber neologism from Tuareg eləlli, Achab 2013) "{{trad|tzm|tilelli}} under liberté; tilelli: freedom, borrowed from Tuareg eləlli 'free, noble'" https://fr.wiktionary.org/wiki/liberté; IPA: Same word and IPA already in the zgh and kab rows (ⵜⵉⵍⴻⵍⵍⵉ /tilelːi); Tifinagh is phonemic
+    crk: ["ᑎᐯᔨᒥᓱᐏᐣ", "tipeːjimisowin"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (CW, 2001); Maskwacîs Dictionary (1998) "tipêýimisowin- liberty, freedom, independence — CW Cree: Words ... Independence. — MD; WordNet (n) freedom#1 (n) liberty#2; syllabics ᑎᐯᔨᒥᓱᐏᐣ" https://itwewina.altlab.app/_search_results/freedom/; IPA: SRO is phonemic, with ê = /eː/ and y = /j/ as in the row's ᐃᐢᑯᑌᐤ /iskoteːw and ᓂᐱᕀ /nipij; tipêyimisowin -> /tipeːjimisowin/
+    cr: ["ᑎᐯᔨᒥᓱᐏᐣ", "tipeːjimisowin"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (CW, 2001) "tipêýimisowin- liberty, freedom, independence — CW Cree: Words" https://itwewina.altlab.app/_search_results/freedom/; IPA: The cr row's samples are the same as crk's (Plains Cree in syllabics); SRO tipêyimisowin -> /tipeːjimisowin/
+    tlh: ["tlhab", "tɬɑb"],  // The Klingon Dictionary (Okrand), via the boQwI' database (De7vID/klingon-assistant-data, mem-17-tlh.xml) "tlhab | n | freedom, independence | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Regular Klingon orthography, used the same way as the row samples (Q→qχ, S→ʂ): tlh=/t͡ɬ/, a=/ɑ/, b=/b/
   }
 };

@@ -438,6 +438,21 @@ WORDS.fart = {
     hak_hl: "pi",
     an: "peditum",
     fkv: "plain",
+    hmn: "plain",
+    nds: "plain",
+    tll: "plain",
+    dv: "plain",
+    nij: "plain",
+    ses: "plain",
+    cab: "plain",
+    xsr: "plain",
+    kos: "plain",
+    sjd: "plain",
+    p_viet: "plain",
+    p_jpn: "plain",
+    p_dra: "plain",
+    pmng: "plain",
+    cmg: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -824,5 +839,20 @@ WORDS.fart = {
     hak_hl: ["屁", "pʰi˩˩"],  // 教育部臺灣客語辭典 (hakkadict.moe.edu.tw), entries 打屁 (id 6965) and 臭屁, 海陸腔 "打屁 海 da ˊ pi ˇ / da 24 pi 11 — 釋義 1.放屁。例：番薯當好食，毋過食昶多會緊打屁。; 臭屁 海 chiu 11 pi 11" https://hakkadict.moe.edu.tw/search_result/?id=6965; IPA: Dictionary gives Hailu pitch values (pi 11); Taiwan Hakka romanization p = /pʰ/
     an: ["pedo", "ˈpeðo"],  // Aragonario, Gobierno de Aragón dictionary, entry pedo "pedo sustantivo masculino: pedo; (sin ruido) bufa (f.)" https://aragonario.aragon.es/search/?q=pedo&l=es-ar; IPA: Regular Aragonese spelling with the row's intervocalic lenition d→ð
     fkv: ["pieru", "ˈpieru"],  // Giellatekno Kven–Norwegian dictionary source (giellalt/dict-fkv-nob, src/N_fkvnob.xml) "<l pos="N">pieru</l> ... <t pos="N">fjert</t>" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Row Finnic orthography, initial stress (tuli ˈtuli)
+    hmn: ["paus", "pau˨˩"],  // en.wiktionary 'fart' (Noun translations) + fr.wiktionary 'pet' "en: 'White Hmong: {{t|mww|paus}}' (noun, an emission of flatulent gases); fr 'pet': '{{T|mww}} : {{trad|mww|paus}}'" https://en.wiktionary.org/wiki/fart; IPA: RPA orthography as the row writes it: -s tone = ˨˩ (row dais dai˨˩, mis mi˨˩)
+    nds: ["Fiest", "fiːst"],  // de.wiktionary 'Furz', translation table "*{{nds}}: {{Ü|nds|Fiest}} {{m}}" https://de.wiktionary.org/wiki/Furz; IPA: regular Low German spelling: ie = iː (as the row's bieten ˈbiːtn̩)
+    tll: ["difudi", "difudi"],  // Dictionnaire Otetela-Anglais (Museu, Ukunda, Chappell) "difudi, afudi, n. 3, wind from bowels" https://archive.org/details/20240917_20240917_0156; IPA: Regular Tetela orthography
+    dv: ["ފޮޑި", "foɖi"],  // Abdulla & O'Shea, English-Dhivehi Dictionary v1.0 (2005), archive.org maldives_dictionary: 'fart, n, fodi' / 'fodi, n, fart' "fart, n, fodi / fodi, n, fart" https://archive.org/details/maldives_dictionary; IPA: Malé Latin fodi = Thaana ފޮދި; regular reading [verifier: The word is confirmed, but the Thaana was converted wrongly. In Malé Latin 'd' is retroflex ޑ and 'dh' is dental ދ. The same dictionary writes bodu for ބޮޑު. So]
+    nij: ["ketut", "ketut"],  // Hardeland, Dajacksch-deutsches Wörterbuch (1859) "KETUT, Winde, (welche man von sich lässt). Mangetut, Winde lassen." https://archive.org/details/dajackschdeutsc00hardgoog; IPA: Regular orthography
+    ses: ["fuu", "fuː"],  // fr.wiktionary 'fuu' (songhaï koyraboro senni); fr.wiktionary 'pet' translations "fuu — nom: Pet. verbe: Péter." https://fr.wiktionary.org/wiki/fuu; IPA: Doubled vowel = long, as in the row's nuune /nuːne
+    cab: ["aberechuni", "abeɾetʃuni"],  // Garüdia: Garifuna Trilingual Dictionary "aberechuni (a-be-re-chu-ni), n. fart, n. pedo, n." https://archive.org/details/garudia; IPA: orthography; r=ɾ, ch=tʃ as in row
+    xsr: ["སྤེན", "pen"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.111 + index p.179 "fart སྤྱིན། pēn; pen [n.] fart, gas" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; p unaspirated per phonology notes [verifier: Rendered headword is སྤེན (vowel e, the same stack as སྤེན་པ 'Penpa/Saturn' on the same page, matching romanization pēn), not སྤྱིན. Word and IPA confirmed.]
+    kos: ["eng", "eːŋ"],  // English Wiktionary, Kosraean entry eng "eng — (vulgar) fart, flatulence, wind (emission of digestive gases); IPA /eːŋ/" https://en.wiktionary.org/wiki/eng; IPA: Wiktionary IPA
+    sjd: ["юсс", "jusː"],  // English Wiktionary, Kildin Sami entry юсс (via Kaikki extract) "юсс (juss) — From Proto-Sami *jusë. noun: fart" https://en.wiktionary.org/wiki/юсс; IPA: Regular Kildin Cyrillic orthography as the row uses it: initial iotated vowel = j+vowel (е̄ннҍ /jeːɲː), doubled consonant = long (то̄лл /toːlː), so юсс → /jusː/
+    p_viet: ["*k-səmʔ", "k-səmʔ"],  // English Wiktionary, Vietnamese rắm (etymology) "From Proto-Vietic *k-səmʔ ("to fart"), from Proto-Austroasiatic *pɕuːm ("to fart") ... # (Northern Vietnam) fart" https://en.wiktionary.org/wiki/r%E1%BA%AFm; IPA: reconstruction notation as printed; note the proto root is glossed 'to fart' (verbal root), its Vietnamese reflex is the noun
+    p_jpn: ["*pe", "pe"],  // English Wiktionary, Reconstruction:Proto-Japonic/pe "Likely an onomatopoeia. Noun # flatus, fart. Alternative reconstructions *pay. Descendants: Japanese 屁 (he), Proto-Ryukyuan *pe"; IPA: reconstruction notation as printed, same style as *poy / *papa
+    p_dra: ["*pīt-", "piːt"],  // English Wiktionary, Reconstruction:Proto-Dravidian/pīt- (refs DL; DED 4167) "Verb # to fart. Alternative reconstructions *pitt-. Descendants Kurukh पीतना, Gondi పీత్, Kui ପୀତା, Telugu పిత్తు; References DED 4167"; IPA: ī = iː as in row *nīr → niːr; note the root is glossed as a verb (Telugu pittu is the noun)
+    pmng: ["*huŋga-su", "huŋɡasu"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget) "Proto-Mongolian: *huŋga-su | Meaning: fart | Written Mongolian: uŋɣasu(n), uŋɣusu(n) (L 876) | Middle Mongolian: xuŋši'ut (pl.) (SH) | Khalkha: uŋgas(an) | Buriat: ungaha(n)"; IPA: reconstruction notation as printed (morpheme hyphen dropped in IPA)
+    cmg: ["ᠤᠩᠭᠠᠰᠤ", "uŋɣasu"],  // StarLing Mongolic etymology database (EDAL), Written Mongolian form citing Lessing p. 876; Wiktionary Mongolian унгас 'flatulence' "Meaning: fart | Written Mongolian: uŋɣasu(n), uŋɣusu(n) (L 876)"; IPA: transliteration uŋɣasu read by the row's script rule (ɣ as in ᠵᠠᠭᠤ- dʒaɣu-)
   },
 };

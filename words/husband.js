@@ -1036,6 +1036,12 @@ WORDS.husband = {
     ar_ye: "zawj",
     ne: "own",
     p_sit: "man",
+    ar_iq: "zawj",
+    pcc: "own",
+    anp: "own",
+    dtp_kzj: "spouse",
+    p_dra: "own",
+    p_kor: "own",
   },
   family2: {
     zh_tw: "other",
@@ -2045,5 +2051,11 @@ WORDS.husband = {
     ar_ye: ["زوج", "zawdʒ"],  // Qafisheh, Yemeni Arabic I (1984), Sanaani Arabic, drills and texts "zawj -- zawjata; ... Hagg zawji ('my husband's')" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Source transcription; one syllable
     ne: ["लोग्ने", "loɡne"],  // ru.wiktionary муж, Nepali translation + en.wiktionary लोग्ने (refs: Nepal Academy dictionary, Schmidt) "ru: |ne=[[लोग्ने]]; en: लोग्ने Noun # (informal) husband; syn श्रीमान, बुढा" https://en.wiktionary.org/wiki/लोग्ने; IPA: Regular Devanagari reading as in the row (पानी paːniː, आगो aːɡo); the entry uses the ne-IPA module
     p_sit: ["*pa", "pa"],  // English Wiktionary Reconstruction:Proto-Sino-Tibetan/pa (kaikki extract) "*pa noun: male; man; husband. Descendants: Chinese 夫, Proto-Kuki-Chin *paa, Proto-Central Naga *pa, Proto-Karen *phaᴬ …" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/pa; IPA: Reconstruction notation as printed
+    ar_iq: ["زوج", "zoːdʒ"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (pronunciation chapter and glossary) "oo ... zooj (husband); Iraqi diphthongs 'ay' and 'aw' as in zooj for zawj (husband); glossary: zooj / azwaaj (M)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription zooj, with oo = /oː/ as the book's vowel chart states and j = /dʒ/.
+    pcc: ["guaanl", "kuaːn˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "guaanl n :: Husband. ... guaanlbax np :: Husband and wife. 'gahdamx lix guaanlbax diz haux' — there was only a husband and wife pounding rice" https://cloud-api.webonary.org/v1/search/entry/bouyei?text=husband; IPA: Spelling rules the row already uses: g = k, aa = aː, tone l = ˨˦. The same source also lists gooiz and jaauc for 'husband'
+    anp: ["घोरवाला", "ɡʱoːrʋaːlaː"],  // SIL Angika dictionary (Webonary) "घोरवाला, घोरवाली/ कन्या — जे मरदाना से एक जलानी के बियाह भयले, जे जलानी से एक मरदाना के बियाह भयले (4.1.9.2.1 पति, पत्नी)" https://cloud-api.webonary.org/v1/search/entry/angika?text=पति; IPA: Devanagari spelling rules the row already uses (घ = ɡʱ, ओ = oː, medial व = ʋ)
+    dtp_kzj: ["savo", "savo"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "savo spouse, husband or wife pasangan, suami atau isteri … Guminavo zou di savo ku. 'I love my husband.'" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=husband; IPA: Row rule: read as written
+    p_dra: ["*kaṇṭanṯu", "kaɳʈanʈu"],  // English Wiktionary, Reconstruction:Proto-Dravidian/kaṇṭanṯu, citing Krishnamurti, The Dravidian Languages p. 525 and DED 1173 "*kaṇṭ- + *-anṯu. Noun: husband, warrior. Descendants: Malayalam കണ്ടൻ, Tamil கண்டன். References: R:dra:DL page=525; R:dra:DED 1173" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/ka%E1%B9%87%E1%B9%ADan%E1%B9%AFu; IPA: Reconstruction as printed. ṇṭ is written ɳʈ, and the row writes ṯ as ʈ (*mūnṯu /muːnʈu; *niṯ- /niʈ). Note that only South Dravidian (Tamil, Malayalam) reflexes are listed.
+    p_kor: ["*syaoŋ", "sjaoŋ"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 297 "Proto-Korean: *sjā'òŋ ; Meaning: husband ; Middle Korean: sjā'òŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=husband; IPA: Starostin notation; length/tone marks and syllable-boundary apostrophe dropped [verifier: Confirmed: koret has *sjā'òŋ 'husband' (MK sjā'òŋ). Following the row's koret normalization, length and tone marks and the apostrophe are removed and j becomes ]
   },
 };

@@ -695,6 +695,7 @@ WORDS.potato = {
     duu: "other",
     kmb: "papa",
     ik: "other",
+    mns: "other",
   },
   family2: {
     zh_tj: "other",
@@ -1379,5 +1380,6 @@ WORDS.potato = {
     duu: ["xɯbiʔ", "xɯbiʔ"],  // Sun Hongkai et al. 1991 via lexibank/suntb "Trung | potato | xɯ⁵⁵bĭʔ⁵⁵" https://github.com/lexibank/suntb; IPA: Sun 1991; tones and breve dropped
     kmb: ["mbatata", "mbatata"],  // Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Batata, cará, s. f. e m. KIMB.: Mbatata, mbonzo, kikuá, mbuende ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: regular Kimbundu orthography as in the row
     ik: ["utqiq", "utqiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "utqiq n. potato. Syn: asiaġruaq; asriaġruaq. See: masru." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography read as written
+    mns: ["карто̄пка", "ˈkartoːpka"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian dictionary, src/N_mnshun.xml) "<l pos="N">карто̄пка</l> … rus: картофель / картошка; hun: krumpli, burgonya"; IPA: Row's Mansi Cyrillic rules (о̄ = oː as in на̄й /naːj); initial stress as in row's loan суббота /ˈsubbota/
   },
 };

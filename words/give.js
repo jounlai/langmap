@@ -704,6 +704,19 @@ WORDS.give = {
     p_kor: "cwu",
     p_jpn: "plain",
     p_ryu: "plain",
+    kr: "plain",
+    mfe: "deh",
+    nbl: "paa",
+    nd: "paa",
+    mrw: "beray",
+    wal: "plain",
+    pcd: "baiul",
+    chf: "plain",
+    tar: "plain",
+    shp: "plain",
+    fax: "deh",
+    p_toc: "plain",
+    juc: "bu",
   },
   family2: {
     rw: "plain",
@@ -1385,5 +1398,18 @@ WORDS.give = {
     p_kor: ["*cu-", "tʃu"],  // Starostin, Tower of Babel: Korean etymology (koret), *čú- 'to give' (Liu 670, 673, HMCH 332, KED 435) "Proto-Korean: *čú- Meaning: to give ... Modern Korean: ču- Middle Korean: čù- 'give' Comments: Liu 670, 673, HMCH 332, KED 435" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=give&method_meaning=substring; IPA: verb in the row's *mek- form; pitch marks dropped [verifier: The word is confirmed. Pitch mark dropped and č→c to match the row (sleep *ca-). The verb hyphen follows eat *mek-.]
     p_jpn: ["*kur-", "kur"],  // English Wiktionary, Reconstruction:Proto-Japonic/kur- "Verb (infinitive *kuri) # to give — Descendants: Old Japanese 呉 kuru > Japanese 呉れる kureru; Proto-Ryukyuan *kure" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kur-; IPA: reconstruction notation; verb stem with hyphen as in the row's *kupa- / *nəm-
     p_ryu: ["*kure", "kure"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/kure "From Proto-Japonic *kuru 'to give'. Verb # to give — Descendants: Okinawan 呉ゆん kwiyun, Miyako 呉ーㇲ゙ fīz, Yaeyama 呉ーるん hīrun" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/kure; IPA: reconstruction notation as printed (row style *midu /midu)
+    kr: ["yio", "jio"],  // WOLD, Central Kanuri vocabulary, meaning 'to give' "to give | yìò | j ì/i ò/o" https://wold.clld.org/; IPA: WOLD segments, tones dropped as the row does (eat bù → bu)
+    mfe: ["donn", "dɔn"],  // LALIT Mauritian Creole–English dictionary, letter d "donn (v) Variation(s): done 1. to give 2. to supply ..." https://www.lalitmauritius.org/en/dictionary.html?letter=d; IPA: phonemic Kreol Morisien orthography (Diksioner Morisien spelling), o in a closed syllable = ɔ, as the row derives its other cells
+    nbl: ["ukupha", "ukupʰa"],  // en.wiktionary -pha (Southern Ndebele) via kaikki.org Southern Ndebele dump "pha, verb, -phá: to give. From Proto-Bantu *-páa." https://en.wiktionary.org/wiki/pha; IPA: infinitive uku- + stem as the row cites verbs (ukudla, ukusela); ph = pʰ (cf. Northern Ndebele row ukunatha ukunatʰa)
+    nd: ["ukupha / ukunika", "ukupʰa / ukunika"],  // en.wiktionary pha and nika (Northern Ndebele) via kaikki.org Northern Ndebele dump "nd: pha verb — to give; nika verb — to give" https://en.wiktionary.org/wiki/nika; IPA: row's infinitive form (ukudla, ukunatha ukunatʰa); regular Nguni orthography, ph = pʰ
+    mrw: ["begay", "bəɡaj"],  // en.wiktionary begay (Maranao) via kaikki.org Maranao dump "begay (Maranao) verb: to give. From Proto-Malayo-Polynesian *bəʀay, compare Tagalog bigay and Malay beri." https://en.wiktionary.org/wiki/begay; IPA: row orthography: e = ə (row kabeg kabəɡ), y = j; bare root as in the row's verb cells (kan, minom)
+    wal: ["imma", "imːa"],  // en.wiktionary imma (Wolaytta) via kaikki.org Wolaytta dump "imma (Wolaytta) verb: give, provide something abstract or concrete to someone or something or somewhere" https://en.wiktionary.org/wiki/imma; IPA: regular Wolaytta Latin orthography, double consonant = long (row ubbaa ubːaː, zokkuwa zokːuwa)
+    pcd: ["bailler", "baje"],  // fr.wiktionary 'bailler' (Picard), citing Jouancoux 1880, vol. I "'''bailler''' {{pron|ba.je|pcd}} {{t|pcd}} # Donner, fournir." https://fr.wiktionary.org/wiki/bailler; IPA: Dictionary pronunciation on the fr.wiktionary entry (syllable dot dropped). Infinitive form, like the row's minger/boère.
+    chf: ["akʼeʼ", "akʼeʔ"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "dar vt aq'ue'" https://archive.org/details/chontaltabascodiccionario; IPA: Transitive -eʼ citation form, like the row's eat kʼuxeʼ /kʼuʃeʔ/; q'u respelled kʼ
+    tar: ["nijá", "niha"],  // Hilton, Diccionario Tarahumara de Samachique (SIL), p.52 "nija vt dar, entregar Riosi nija huabe gara rahue. Dios da el día bueno. ... dar 1. vt nija, 'ya" https://archive.org/details/tarahumaradiccionario; IPA: j=/h/ as in the row (nejé /nehe/) [verifier: Page scan (p.52): 'nijá vt dar, entregar'. Accent restored to match the row.]
+    shp: ["meniti", "mɨniti"],  // Diccionario Shipibo–Castellano (ILV 1993) "meniti v. t. menia [del ship. me- en la mano + ...]: dar <Patoronínra jahuen jonibo coríqui menique...>" https://archive.org/details/shipibodiccionario; IPA: -ti infinitive like the row's eat piti; e=/ɨ/ as in the row (jene /hɨnɨ/)
+    fax: ["dal", "dal"],  // Valeš, Diccionariu de A Fala (2022) "dar v.* dal [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: Infinitive in -l like the row's eat cumel /kuˈmel/; monosyllable
+    p_toc: ["*āi-", "aːi"],  // English Wiktionary, Tocharian B ai- (ref. Adams, Dictionary of Tocharian B, pp. 106–107) "Cognate with Tocharian A e-, from Proto-Tocharian *āi-, from Proto-Indo-European *h₂ey- ('to give'). # to give"; IPA: ā = aː per row convention
+    juc: ["bu", "bu"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen 53_givev) "Jurchen-53_givev-1,,Jurchen,53_givev,bu,bu,b u,,Kane1989;Oskolskaya2021" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. A bare stem, like the row's other verbs (jefu, umi, dedu).
   }
 };

@@ -685,6 +685,35 @@ WORDS.rope = {
     liv: "plain",
     evn: "plain",
     ptai: "cuak",
+    ckb: "plain",
+    mak: "plain",
+    tll: "plain",
+    ses: "plain",
+    kaa: "plain",
+    krc: "plain",
+    udm: "plain",
+    hif: "rasmi",
+    tly: "plain",
+    sgs: "plain",
+    ami: "plain",
+    gwc: "plain",
+    her: "plain",
+    lld: "chorda",
+    iu: "plain",
+    vro: "plain",
+    gv: "plain",
+    tkl: "plain",
+    mrq: "taura",
+    dng: "sheng",
+    ckt: "plain",
+    gld: "plain",
+    p_viet: "plain",
+    pmay: "plain",
+    goh: "saila",
+    es_sgl: "plain",
+    pkar: "plain",
+    p_kor: "plain",
+    pafa: "plain",
   },
   family2: {
     sr: "plain",
@@ -1343,5 +1372,34 @@ WORDS.rope = {
     liv: ["kieuž", "ˈkieuʒ"],  // livonian.tech Livonian dictionary ""cord a) kieuž s 112 (rope, cord) [One] spins a rope... Kīeta kie'ddõrtõb"; also "coil of rope kieud|leņtš"" https://www.livonian.tech/en/search-results/?search=cord&style=dict&lang=eng; IPA: Orthography: ie diphthong as in the row's tīeratõks ˈtiːerɑtəks; ž = ʒ (ve'ž vɛˀʒ)
     evn: ["хэркэвун", "xərkəwun"],  // Vasilevich, Эвенкийско-русский словарь (1940), archive.org ""хэркэвун верёвка, завязка"; "хэркэ-мй связать, завязать"" https://archive.org/details/evenkijskorusskijtungusskorusskijslo1; IPA: Row conventions: х = x, э = ə, в = w (тэве̄н təweːn)
     ptai: ["*ɟɤːk", "ɟɤːk"],  // Pittayaporn, P. (2009) The Phonology of Proto-Tai, Cornell PhD diss., Appendix glossary item 336 "336 rope, cord ... PT ... *ɟɤ:k (Siamese cʰɯəkDL2)" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction notation as printed; tone letter dropped and ':' written ː as the row does elsewhere (e.g. *wɤjA -> *wɤj)
+    ckb: ["گوریس", "ɡuɾiːs"],  // ku.wiktionary (Soranî) گوریس and gurîs, via kaikki.org kuwiktionary Soranî dump "گوریس (navdêr) — werîs, bizîng; gurîs (navdêr) — werîs" https://ku.wiktionary.org/wiki/گوریس; IPA: Latin form gurîs (u short, î long). Row rules: single و = u, ی = iː, single r = ɾ (هەموو /hamuː/, ئاگر /ʔaːɡɪɾ/).
+    mak: ["otereʼ", "ˈotereʔ"],  // English Wiktionary (via kaikki.org Makasar dump), entry otereʼ "otereʼ noun /ˈotereʔ/ — a rope, cord (length of twisted strands); cognate Malay untir 'to plait, twist'" https://en.wiktionary.org/wiki/otere%CA%BC; IPA: Wiktionary phonemic IPA
+    tll: ["okodi", "okodi"],  // Dictionnaire Otetela-Anglais (Museu, Ukunda, Chappell) "okodi, ekodi, n. 2, vine, rope" https://archive.org/details/20240917_20240917_0156; IPA: Regular Tetela orthography
+    ses: ["karfu", "karfu"],  // fr.wiktionary 'karfu' (koyraboro senni); fr.wiktionary 'corde' translations "karfu — nom: Corde." https://fr.wiktionary.org/wiki/karfu; IPA: Regular orthography
+    kaa: ["jip", "ʒip"],  // Wiktionary Appendix:Karakalpak Swadesh list; Appendix:Kipchak Swadesh lists "61 rope: jip" https://en.wiktionary.org/wiki/Appendix:Karakalpak_Swadesh_list; IPA: Row rule: j = ʒ (jawın ʒaˈwɯn)
+    krc: ["аркъан", "arˈqan"],  // Wiktionary Appendix:Kipchak Swadesh lists (Karachay-Balkar column) "61 rope ... Karachay-Balkar: arqan, jip, bau" https://en.wiktionary.org/wiki/Appendix:Kipchak_Swadesh_lists; IPA: Translit. arqan = Cyrillic аркъан (къ = q); Turkic final stress as in the row's ана /aˈna
+    udm: ["гозы", "ɡoˈzɨ"],  // Wiktionary Appendix:Udmurt Swadesh list "61 rope: гозы (gozy)" https://en.wiktionary.org/wiki/Appendix:Udmurt_Swadesh_list; IPA: Regular Cyrillic reading; final stress as in the row (гондыр ɡonˈdɨr)
+    hif: ["rassi", "rəsːi"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "61 rope: rassi" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: Row rule: a = ə, doubled consonant = long (amma /əmːaː)
+    tly: ["jiə", "ʒiə"],  // Wiktionary Appendix:Talysh Swadesh list "61 rope: jiə" https://en.wiktionary.org/wiki/Appendix:Talysh_Swadesh_list; IPA: Talysh Latin j = ʒ; ə as in the row's muə /muə
+    sgs: ["šniurs", "ʃnʲurs"],  // Wiktionary Appendix:Samogitian Swadesh list "61 rope: šniurs, štrekis" https://en.wiktionary.org/wiki/Appendix:Samogitian_Swadesh_list; IPA: Lithuanian-type spelling: š = ʃ, ni before u = nʲ
+    ami: ["calay", "tsalaj"],  // 蔡中涵 Amis–Chinese dictionary (amis.moedict.tw/s) "calay — 繩子，繩索。Calay no paliding. 牛車的纜繩。" https://amis.moedict.tw/s/calay.json; IPA: Row orthography rules c=ts, y=j (row koliciw /kolitsiw/, tomay /tomaj/)
+    gwc: ["کھاٞریٹ", "kʰaːreːʈ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کھاٞریٹ 1 H(L) nfem رسی rope" https://cloud-api.webonary.org/v1/search/entry/gawri?text=rope; IPA: Row orthography: کھ = /kʰ/, اٞ = /aː/, plain ی = /eː/ (دید /deːd/), ٹ = /ʈ/ (اُوٹ /uːʈ/)
+    her: ["ongoze", "oŋɡoze"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Rope, n. O-ngoze." https://archive.org/details/11646920bsb; IPA: Row rule ng = ŋɡ (ongu /oŋɡu/, ongara /oŋɡara/)
+    lld: ["corda", "ˈkorda"],  // Videsott, Vocabolar dl ladin leterar (2020), Wikisource, entry 'corda' "corda … gad. corda mar. corda grd. corda fas. corda … s.f. … treccia di fili attorcigliati, usata per legare, tirare, sostenere … Ⓘ corda, fune Ⓓ Schnur, Seil" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/Co-cu; IPA: Regular orthography: c+o = /k/; o before r written /o/ as in the row's amor /aˈmor/; stress on the penultimate syllable.
+    iu: ["ᐊᑦᑐᓈᖅ", "atːunaːq"],  // Tusaalanga (Pirurvik Centre) Inuktitut glossary "attunaaq | ᐊᑦᑐᓈᖅ | rope" https://www.tusaalanga.ca/glossary?search=rope; IPA: The source gives a Roman spelling. Geminate tt = /tː/ as in the row's ᑭᑦᑐᓯᖅ /kitːusiq/; aa = /aː/.
+    vro: ["köüdś", "køydsʲ"],  // Võro–Estonian dictionary, synaq.org (Jüvä Sullõv et al.), Estonian→Võro lookup 'köis' "köis — köüdś köüdse köüst 39 … poiss ronib köit mööda üles — poisś roni köüst piten üles" http://synaq.org/dict/index.php?vaade=raamat&syna=k%C3%B6is&suund=ev; IPA: Regular Võro orthography as the row uses it: ö=/ø/, ü=/y/, ś = palatalised /sʲ/ (cf. täüs' /tæysʲ/, Śaksamaa /sʲɑksɑmɑː/).
+    gv: ["tead", "teːd"],  // English Wiktionary, Manx entry 'tead' (via kaikki.org Manx dump) "tead noun /teːd/ — rope | string (of musical instrument) | line | guy" https://en.wiktionary.org/wiki/tead; IPA: Wiktionary pronunciation /teːd/
+    tkl: ["maea", "maea"],  // POLLEX-Online, Tokelauan (Simona, Sma), PN.MAEA.1 "PN.MAEA.1 | Maea | Rope, cord | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular Tokelauan spelling; surface = IPA as in the row (vai, afi)
+    mrq: ["touʻa", "touʔa"],  // POLLEX-Online, Marquesas (Dordillon, Dln; Atl), PN.TAURA "PN.TAURA | Touʔa | Corde, grosse corde. Corde, rope [Northwest Marquesan Dialect] (Atl) | (Dln)" https://pollex.eva.mpg.de/language/marquesas/; IPA: source ʔ written ʻ as the row does (kiʻi /kiʔi/); NW Marquesan form
+    dng: ["шынзы", "ʂəŋ˨˦ tsɹ̩˥˩"],  // English Wiktionary 繩子, zh-pron Dungan field "繩子 zh-pron: |dg=шын1зы2" https://en.wiktionary.org/wiki/繩子; IPA: tone 1 = ˨˦ and tone 2 = ˥˩. -ын = əŋ as in вынхуа /vəŋ˨˦ xua˥˩/, and -зы = tsɹ̩ as in хэзы /xɛ˨˦ tsɹ̩˥˩/
+    ckt: ["ӈилгын", "ŋilɣən"],  // Russian Wiktionary, Chukchi entry ңилгын (via kaikki.org ruwiktionary) "ңилгын (noun) — верёвка" https://ru.wiktionary.org/wiki/ңилгын; IPA: regular Chukchi Cyrillic: ӈ = ŋ, г = ɣ, ы = ə (row: мимыԓ /miməɬ/, ытԓьа /ətɬʔa/). Wiktionary's ң is normalised to the row's ӈ
+    gld: ["топто / соптанги", "topto / soptanɡi"],  // Russian Wiktionary, entry топто (Нанайский); English Wiktionary, entry соптанги (Nanai), both via kaikki.org extracts "топто — Нанайские существительные: «верёвка»; соптанги (soptangi) — noun: rope; from Proto-Tungusic *subi 'to tie'" https://en.wiktionary.org/wiki/соптанги; IPA: Wiktionary transliteration soptangi, and Nanai Cyrillic as the row already writes it (нг → nɡ, as in минган /minɡan/ and а̄нгиа /aːnɡia/)
+    p_viet: ["*ʒaːk", "ʒaːk"],  // StarLing Viet-Muong etymology database (vimet), citing Ferlus 1997 "Proto-Viet-Muong: *ʒa:k Meaning: rope. Vietnamese: chạc 'piece of rope'; Muong dialect: cak.5; Proto-Ruc: *ca:k.4 ... Ruc meaning: rope. Notes: F-97: *ʒa:k" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/vimet&first=1&text_meaning=rope&method_meaning=substring; IPA: Ferlus's reconstruction as printed. The vowel length colon is written as ː, as the row does (water *ɗaːk).
+    pmay: ["*kʼahaanh", "kʼahaːŋ"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section ROPE, p. 960 "ROPE — pM *k'ahaanh, etc. [multiple reconstructions]; pYu *k'ahn < *k'ajnh: YUK kaan 'mecate, cuerda, lazo, soga'; MOP k'an 'mecate, cuerda, lazo'; pCh *ch'ajan 'rope, vine'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: nh is written ŋ and aa as aː, as the row does (*nhaah /ŋaːh; *kaʔnh /kaʔŋ). Kaufman marks this as one of several possible reconstructions.
+    goh: ["seil", "seil"],  // Köbler, Althochdeutsches Wörterbuch (online), entry seil "seil 57, ahd., st. N. (a): nhd. Seil, Schnur (F.) (1), Strick (M.) (1), Tau (N.), stärkeres Seil ... ne. rope (N.), string (N.); ÜG.: lat. funiculus Gl, N, funis Gl, N, NGl, restis Gl, N, rudens Gl" http://www.koeblergerhard.de/ahd/ahd_s.html; IPA: Regular OHG orthography as the row writes it, with the diphthong spelled out (guot /ɡuot; fiur /fiur).
+    es_sgl: ["soga", "ˈsoɣa"],  // Cervantes, Don Quijote (Project Gutenberg #2000), Part II ch. 22 "llevaba determinado de entrar en ella, era menester proverse de sogas, para atarse y descolgarse en su profundidad" https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Regular Spanish orthography. Intervocalic g is written ɣ as the row does (agua /ˈaɣwa; fuego /ˈfweɣo).
+    pkar: ["*bac̣-", "batsʼ"],  // Starostin, StarLing Kartvelian etymology database (kartet) "Proto-Kartvelian: *bac̣- ... Russian meaning: веревка English meaning: rope Georgian: bac̣ari; bac̣ḳi 'dünner Faden'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction as printed; c̣ = tsʼ as in the row's *c̣q̇al- /tsʼqʼal
+    p_kor: ["*pa", "pa"],  // Starostin, StarLing Korean etymology database (koret; KED 701) "Proto-Korean: *pa ... Meaning: rope, string Russian meaning: веревка Modern Korean: pa" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction notation as printed
+    pafa: ["*sib-", "sib"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *sib- Meaning: rope Semitic: *šibb- 'belt' 1, 'rope, thin cloth' 2 East Chadic: *sib- 'rope' 1 ... High East Cushitic: *sib- 'string, rope'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction notation as printed
   }
 };

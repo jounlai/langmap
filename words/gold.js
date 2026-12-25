@@ -997,6 +997,9 @@ WORDS.gold = {
     arp: "plain",
     jbo: "plain",
     moh: "plain",
+    nl_be: "yellow",
+    zh_han: "jin",
+    pmh: "suvarna",
   },
   family2: {
     kn: "other",
@@ -1948,5 +1951,8 @@ WORDS.gold = {
     arp: ["beʼbeiʼci3eʼ", "beʔbeiʔtʃiθeʔ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry GOLD "GOLD be'bei'ci3e' (means: "red iron, metal")" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, 3 = θ, ' = ʔ
     jbo: ["solji", "ˈsolʒi"],  // jbovlaste Lojban dictionary, solji "x1 is a quantity of/contains/is made of gold (Au); [metaphor: valuable, heavy, non-reactive]. gold" https://jbovlaste.lojban.org/dict/solji; IPA: Lojban's fixed spelling (j=ʒ) and stress on the second-to-last syllable, as in the row's djacu /ˈdʒaʃu/
     moh: ["ohwistanó:ron", "ohwistanóːrũ"],  // English Wiktionary (via Kaikki), Mohawk entry ohwistanó꞉ron "ohwistanó꞉ron noun :: gold"; IPA: orthography rule the row uses (: = ː; final on = ũ as in kéntsion /kʌ̃́tsjũ); colon written as ASCII ':' like the row's other cells
+    nl_be: ["goud", "ɣɔut"],  // en.Wiktionary 'goud' (Dutch), via kaikki.org "goud IPA: /ɣɑu̯t/ — (chemistry) gold" https://kaikki.org/dictionary/Dutch/meaning/g/go/goud.html; IPA: Wiktionary IPA adapted by the row's own ou rule: nl zout zɑu̯t ↔ nl_be zout zɔut, so goud → ɣɔut
+    zh_han: ["金", "kǝm"],  // Starostin, Tower of Babel, Chinese characters database (bigchina), entry 金 "Character: 金 ... Eastern Han Chinese: kǝm ... Russian meaning[s]: 1) золото; деньги ... 7) золотой, желтый" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Fchina%2Fbigchina&first=1&text_character=%E9%87%91&method_character=substring; IPA: Eastern Han reading copied as printed. The row already copies Starostin's Eastern Han notation the same way (水 ćwǝ́j, 母 mǝ̄́, 火 m̥ǝ̄́j, checked against the same database).
+    pmh: ["सुवण्ण", "suʋaɳːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 922 (DSAL) "सुवण्ण suvaṇṇa न सुवर्ण १ सोना, हेम (उवा; महा; णाया १, १७; गउड) ..." https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=सुवण्ण&searchhws=yes; IPA: Cited from Gaüḍavaho (गउड), a Mahārāṣṭrī poem. Read by the row's rules: v = ʋ, ṇṇ = ɳː (कण्ण /kaɳːa/).
   },
 };

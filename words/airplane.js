@@ -502,6 +502,14 @@ WORDS.airplane = {
     yua: "other",
     nhw: "bird",
     ses: "plain",
+    shu: "flyer",
+    ady: "plain",
+    dar: "plain",
+    pdc: "ship",
+    rm: "plain",
+    kwk: "flyer",
+    pqm: "plain",
+    ko_jeju: "machine",
   },
   family2: {
     km: "ship",
@@ -962,6 +970,14 @@ WORDS.airplane = {
         yua: "own",
         nhw: "loan",
         ses: "plain",
+        shu: "loan",
+        ady: "plain",
+        dar: "plain",
+        pdc: "own",
+        rm: "plain",
+        kwk: "own",
+        pqm: "plain",
+        ko_jeju: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1409,6 +1425,14 @@ WORDS.airplane = {
         yua: "plain",
         nhw: "avion",
         ses: "plain",
+        shu: "plain",
+        ady: "plain",
+        dar: "plain",
+        pdc: "plain",
+        rm: "plain",
+        kwk: "plain",
+        pqm: "plain",
+        ko_jeju: "hikoki",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1865,5 +1889,13 @@ WORDS.airplane = {
     yua: ["péepen kʼáakʼ", "peːpen kʼaːkʼ"],  // Spanish Wiktionary (via Kaikki eswiktionary), Maya yucateco 'péepen' (idiom 'péepen kʼáakʼ') "péepen /péː.pen/ … idioms: péepen kʼáakʼ — avión." https://es.wiktionary.org/wiki/p%C3%A9epen; IPA: Entry IPA /péː.pen kʼáːkʼ/. Tone accents dropped as in the row (kʼáakʼ /kʼaːkʼ/)
     nhw: ["tepostototl", "teposˈtototɬ"],  // Spanish Wiktionary 'avión', translations: {{t|nhw|t1=tepostototl}} "{{t|nhw|t1=tepostototl}}" https://es.wiktionary.org/wiki/avi%C3%B3n; IPA: Row orthography: tl=/tɬ/, stress on the second-to-last syllable (tototl /ˈtototɬ/) [verifier: Word confirmed on es.wiktionary avión (nhw). The draft IPA stressed the last syllable. The row stresses the next-to-last syllable (tototl /ˈtototɬ/), and in te.]
     ses: ["beenehii", "beːnehiː"],  // French Wiktionary 'avion', translations for 'Véhicule volant' "* {{T|ses}} : {{trad|ses|beenehii}}" https://fr.wiktionary.org/wiki/avion; IPA: Row orthography: double vowel = long vowel (beene /beːne/)
+    shu: ["طيارة", "tajːaːra"],  // SIL Chadian Arabic–English Lexicon (2016) "tayyaara nf. airplane; pl: tayyaaraat" https://archive.org/details/20241206_20241206_1441; IPA: lexicon transcription (yy geminate, aa long)
+    ady: ["къухьэлъат", "qʷəħaɬaːt"],  // English Wiktionary via kaikki.org West Circassian dump, entry къухьэлъат; Adyghe Wikipedia article 'Къухьлъат' (Wikidata Q197 sitelink) "къухьэлъат (noun) — airplane [qʷəħaɬaːt]; ady.wikipedia: Къухьлъат" https://en.wiktionary.org/wiki/къухьэлъат; IPA: The source gives the IPA [qʷəħaɬaːt].
+    dar: ["сабарцан", "sabartsan"],  // Russian Wiktionary, translation table of самолёт (Dargwa) "|dar=[[сабарцан]], [[айроплан]]" https://ru.wiktionary.org/wiki/самолёт; IPA: Row's Cyrillic orthography: ц=/ts/ (row's арцан /artsan/), plain letters read one to one
+    pdc: ["Luftschiff", "ˈlʊftʃɪf"],  // M. B. Lambert, Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), under luft ""luft || loch[*~], n, air-hole; -reehr[*"], f, wind-pipe; -schiff[*~], n, balloon, aeroplane"" https://archive.org/details/dictionaryofnone00lamb; IPA: Pronunciation follows the row's spelling rules: short u = /ʊ/ (Hund /hʊnt/), sch = /ʃ/, short i = /ɪ/ (Fisch /fɪʃ/). Caution: this is a 1924 attestation and also covers 'balloon'.
+    rm: ["aviun", "aˈvjun"],  // Pledari Grond (Lia Rumantscha), Rumantsch Grischun, German→Romansh search 'Flugzeug' "Flugzeug → aviun (also eroplan)" https://www.pledarigrond.ch/rumantschgrischun/; IPA: RG orthography: -iun = /jun/ (as in naziun); stress on final syllable
+    kwk: ["p̓a̱tła", "pʼətɬa"],  // FirstVoices Kwak̓wala dictionary "p̓a̱tła :: airplane, to fly; duḵwa̱la'masi x̱a p̓a̱tła? :: do you see the airplane?" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=airplane; IPA: row orthography: p̓=pʼ, a̱=ə, tł=tɬ
+    pqm: ["pemituwiyewik", "pemituwijewik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "pemituwiyewik plane, airplane airplane" https://pmportal.org/dictionary/search/advanced?definition=airplane; IPA: Regular P-M orthography following row convention y → j (petakiyik /petakijik).
+    ko_jeju: ["비헹기", "piheŋɡi"],  // English Wiktionary entry 비헹기 (Jeju); also translation table of 'airplane' (Jeju: 비헹기, 비엥기) "Jeju — Alternative forms: 비얭기, 비옝기, 비영게, 비행기, 비엥기 ... Noun: airplane, aeroplane. Cognate to Korean 비행기" https://en.wiktionary.org/wiki/%EB%B9%84%ED%97%B9%EA%B8%B0; IPA: Hangul reading by regular Korean phonology as the row uses it (intervocalic voicing: 크다 /kʰɯda); ㅔ = e.
   }
 };

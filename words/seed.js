@@ -660,6 +660,26 @@ WORDS.seed = {
     psem: "zara",
     p_viet: "plain",
     p_kor: "psi",
+    zh_jh: "zhong",
+    wuu: "zhong",
+    hak_cn: "zhong",
+    bar: "sehmn",
+    skr: "bija",
+    awa: "bija",
+    ay: "plain",
+    sc: "sehmn",
+    lhu: "plain",
+    nxq: "plain",
+    kac: "plain",
+    tji: "plain",
+    enq: "plain",
+    nv: "plain",
+    hop: "plain",
+    ppl: "plain",
+    win: "plain",
+    chr: "plain",
+    mjg: "hure",
+    pmay: "plain",
   },
   family2: {
     tl: "plain",
@@ -1288,5 +1308,25 @@ WORDS.seed = {
     psem: ["*ḏarʕ-", "ðarʕ"],  // Militarev, StarLing Semitic etymology database (semet), No. 3069 "Proto-Semitic: *d_arʕ- Meaning: seed Ugaritic: d/d_rʕ 'simiente, grano de siembra ... semilla' Judaic Aramaic: ... darʕ- 'seed, produce, offspring'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=seed&method_meaning=substring; IPA: Militarev's ASCII d_ is ḏ, written ḏ as the row does (*ʔuḏn- / ʔuðn), so ḏ = ð
     p_viet: ["*hat", "hat"],  // StarLing Viet-Muong etymology database (vimet) "Proto-Viet-Muong: *hat Meaning: seed ... Vietnamese: hạt Thomon: ho:t.34 Phong: hɛ:k.21 Tum: hɛ:c.212" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=seed&method_meaning=substring; IPA: Reconstruction notation as printed
     p_kor: ["*psi", "psi"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 326, KED 1032 "Proto-Korean: *psí Meaning: seed Russian meaning: семя Modern Korean: s:i Middle Korean: psí" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=seed&method_meaning=substring; IPA: Tone mark dropped as the row does (*kúi → *kui)
+    zh_jh: ["种子", "tʂoŋ˨˩˨ tsɿ"],  // en.wiktionary Module:Swadesh/data/cmn/Nanjingnese, item 55 "m[55] {{term = "種子", tr = "zhong3 zy3", ipa = "tʂoŋ²¹² tsɿ⁰"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmn/Nanjingnese; IPA: Swadesh IPA; 212 written as the row's 上声 ˨˩˨; neutral tone left unmarked
+    wuu: ["种子", "tsoŋ˧˧ tsz̩˦˦"],  // en.wiktionary 種子, Wu (Northern: Shanghai) "Wugniu 5tson-tsy; Sinological IPA /t͡soŋ³³ t͡sɹ̩⁴⁴/" https://en.wiktionary.org/wiki/種子; IPA: Wiktionary Shanghai IPA (sandhi values, as in the row's 头发); row writes ɹ̩ as z̩
+    hak_cn: ["种", "tsuŋ˧˩"],  // en.wiktionary Module:Swadesh/data/hak item 55 + MCPDict 梅縣 "m[55] {{term = "種", tr = "chúng", ipa = "tsung³¹"}}; MCPDict 梅縣 種 tsuŋ3" https://en.wiktionary.org/wiki/Module:Swadesh/data/hak; IPA: MCPDict Meixian, tone 3 = row ˧˩ (水 sui˧˩)
+    bar: ["Såma", "ˈsɒːmɐ"],  // en.wiktionary Module:Swadesh/data/bar item 55 "m[55] {{term = "Såma", ipa = "/ˈsɒːmɐ/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bar; IPA: Swadesh IPA
+    skr: ["بِیج", "biːdʒ"],  // en.wiktionary Module:Swadesh/data/skr item 55 "m[55] {{term = "بِیج", tr = "bīj"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration bīj
+    awa: ["बिआ", "biaː"],  // en.wiktionary Module:Swadesh/data/awa item 55 "m[55] {{term = "बिआ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/awa; IPA: Regular Devanagari reading
+    ay: ["jatha", "ˈxatʰa"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano–Aymara, archive.org "SEMILLA. s. Cada uno de los cuerpos que forman parte del fruto que da origen a una nueva planta. Jatha, muju." https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular Aymara orthography as used in the row: j=x (jachʼa /ˈxatʃʼa/), th=tʰ (jikhani /xiˈkʰani/), penultimate stress.
+    sc: ["sèmene", "ˈsemene"],  // Mario Puddu, Ditzionàriu in línia de sa limba e de sa cultura sarda; second source: G. Spano, Vocabolariu Sardu-Italianu "sèmena , nf, nm : sèmene , sèmini Definition sa parte (upm) de unu css. frutu chi tenet sa capacidade de fàere unu fundhu nou ... English seed ; Spano: "sèmen, m. Log., sìémini Mer. Sett. seme."" https://ditzionariu.nor-web.eu/en/tradutzione/italianu/seme; IPA: Logudorese form sèmene (the row is Logudorese/LSC: bènnere, mandigare). The accent marks stress, and the row writes è as e (nèula /ˈneula/).
+    lhu: ["ɔ̀-yɔ̂", "ɔ̀jɔ̂"],  // STEDT database: Matisoff 1988, The Dictionary of Lahu (Lahu (Black)) "ɔ̀-yɔ̂ | seed | Lahu (Black) | Matisoff 88 DL" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=seed&lg=Lahu; IPA: Matisoff orthography converted as the row does (y→j; tone marks kept, e.g. ɔ̀-yâ → ɔ̀jâ)
+    nxq: ["lerl", "lɚ˥"],  // STEDT: Huang & Dai 1992 TBL (Naxi); Sun Hongkai 1991 ZMYY (Naxi, Lijiang) "lɚ⁵⁵ | seed | Naxi | Huang and Dai 92 TBL; ləɹ⁵⁵ | seed | Naxi (Lijiang) | Sun H 91 ZMYY" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=seed&lg=Naxi; IPA: IPA from source; Naxi Pinyin er = ɚ, final l = high tone ˥ (cf. row lafzerq /lɑ˩˧tsɚ˨˩/, mil /mi˥/)
+    kac: ["li", "li˧"],  // STEDT: Huang & Dai 1992 TBL; Sun Hongkai 1991 ZMYY; Liu 1984 (Jingpho) "li³³ | seed | Jingpho | Huang and Dai 92 TBL; li³³ | seed | Sun H 91 ZMYY; li³³~n̩³³li³³ | seed | Liu 84" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=seed&lg=Jingpho; IPA: Three sources agree li³³; row writes 33 as ˧ (e.g. si /si˧/)
+    tji: ["nielang", "ȵie˥˥lan˥˥"],  // STEDT: Brassett 2006 Tujia dictionary (Northern Tujia) nie¹lang¹; Huang & Dai 1992 / Sun 1991 ȵie⁵⁵lan⁵⁵ "nie¹lang¹ | seed | Tujia (Northern) | Brassett 06; ȵie⁵⁵lan⁵⁵ | seed | Tujia | Huang and Dai 92 TBL" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=seed&lg=Tujia; IPA: IPA from Huang&Dai/Sun (agrees with Brassett tone 1 = 55); surface is Brassett spelling without tone numbers as in the row (niebi)
+    enq: ["wai", "wai"],  // Lang, Enga Dictionary (PL C-20, 1973) "wai2 K (M) n seed, sucker, sprout; waingi." https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Phonemic Enga orthography, as in the row. (M) marks the Mai (Mae) dialect.
+    nv: ["kʼeelyéí", "kʼèːljéí"],  // English Wiktionary, Navajo kʼeelyéí (kaikki.org Navajo dump) "kʼeelyéí noun — seed (of a cultivated plant)" https://en.wiktionary.org/wiki/k%CA%BCeely%C3%A9%C3%AD; IPA: Regular Navajo orthography in the row's style (sédá /sɛ́tɑ́/, shimá /ʃìmá/): e = ɛ, a doubled vowel is long, y = j, low tone is marked with a grave and high tone with an acute. [verifier: The word is confirmed: kʼeelyéí is a noun meaning 'seed (of a cultivated plant)'. Wiktionary gives no IPA, so the IPA has to follow the row's own spelling rules]
+    hop: ["poosi", "poːsi"],  // English Wiktionary, Hopi entry poosi "poosi (plural poovosi) — 1. eye 2. seed, kernel 3. knot; from Proto-Uto-Aztecan *punsi" https://en.wiktionary.org/wiki/poosi; IPA: Same word as the row's eye cell poosi /poːsi/
+    ppl: ["ish", "iʃ"],  // English Wiktionary, Pipil ix (alt. form ish) "ix — seed, grain; IPA /iʃ/ (standard)" https://en.wiktionary.org/wiki/ix; IPA: Wiktionary IPA [verifier: The word is confirmed: sense 2 is seed, grain, IPA /iʃ/. But the row spells /ʃ/ as 'sh' (eye = ish, mishti, shuchit), so the surface must be the listed alternat]
+    win: ["súu", "suː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "súu n. seed. plant part Wazą́ hožura suu hoi'erašąną hiire! 'When you plant something, just scatter the seeds!'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: uu = uː (monosyllable, no stress mark)
+    chr: ["ᎤᎩᏔ", "ukta"],  // Cherokee-English Dictionary (Feeling, CED) via cherokeedictionary.net "ᎤᎩᏔ ugita — pronunciation u2kta — '1. grain, 2. seed' (ced); 'Gvgisdi unikta dalsinhdisgoi. She saves watermelon seeds.'" https://www.cherokeedictionary.net/jsonsearch/en/seed; IPA: CED phonetic form u2kta (tone digit dropped as the row writes no tone)
+    mjg: ["furai", "furai"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | seed (n.) | furai (Minhe: huru)" https://github.com/lexibank/robbeetstriangulation; IPA: Row orthography = IPA for these letters (fuudi /fuːdi/)
+    pmay: ["*bʼaqʼ", "ɓaqʼ"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section SEED, p. 1052 "pM *b'aq' [1] — pCh *b'@k' s // seed [K&N 39]; CHL b'@k' s pepita; QAN b'aq' s pepita; MAM b'aq' s pepita" https://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman notation converted using the row's own rules (b'→ɓ, q'→qʼ), as in existing pmay cells such as *bʼaaq /ɓaːq
   }
 };

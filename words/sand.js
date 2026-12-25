@@ -777,6 +777,24 @@ WORDS.sand = {
     p_dra: "plain",
     psem: "plain",
     pmng: "elesun",
+    ckb: "plain",
+    rmy: "plain",
+    quy: "plain",
+    sgs: "plain",
+    ho: "plain",
+    enq: "plain",
+    frr: "samdaz",
+    toj: "plain",
+    cak: "plain",
+    hop: "plain",
+    nrf_gg: "sabulum",
+    p_ryu: "plain",
+    orv: "pesuku",
+    egy_dem: "plain",
+    ohu: "kum",
+    p_kor: "plain",
+    yug: "plain",
+    juc: "plain",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1527,5 +1545,23 @@ WORDS.sand = {
     p_dra: ["*isuk-", "isuk"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *isuk- Meaning: sand; Proto-South Dravidian *usik-, Proto-Telugu *usuk-/*isuk-, Proto-Kolami-Gadba *usk-, Proto-Gondi-Kui *usik-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; hyphen dropped as in row (*nīr /niːr)
     psem: ["*ḥāl-", "ħaːl"],  // StarLing Semitic etymology database (semet, Militarev & Kogan) "Proto-Semitic: *ḥāl- Meaning: sand, mud; Hebrew: ḥōl 'sand, mud'; Arabic: ḥāl 'black mud'" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; ḥ = ħ as in row's dig *ḥapar- /ħapar
     pmng: ["*ele-sü", "elesy"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ele-sü Meaning: sand; Written Mongolian: elesü(n) (L 308); Khalkha: els(en)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=sand&method_meaning=substring; IPA: Reconstruction notation; ü = y, hyphen dropped as in *hüne-sü /hynesy
+    ckb: ["لم", "lɪm"],  // Sorani Wiktionary (ckb.wiktionary.org), entry لم "لم — ناو: خیزی زۆر ورد (very fine gravel); syn. خیز، ڕەمل، زیخ" https://ckb.wiktionary.org/wiki/لم; IPA: Regular Sorani orthography; unwritten short vowel /ɪ/ between consonants as in the row (ئاگر /ʔaːɡɪɾ, دایک /daːjɪk)
+    rmy: ["kišaj", "kiʃaj"],  // English Wiktionary (via kaikki.org Romani dump), entry kiśaj "kiśaj noun — sand (forms kiśaja, kishaj, kišaj)" https://en.wiktionary.org/wiki/ki%C5%9Baj; IPA: Pan-Vlax spelling kišaj (the listed form) read by the row's rule: š=ʃ, j=j
+    quy: ["aqu", "aqu"],  // Soto Ruiz 1976, Diccionario quechua Ayacucho-Chanca, via lexibank CrossAndean (Ayacucho); English Wiktionary 'aqu' "CrossAndean Ayacucho-79_sand: 'aqo' [a χ o], source soto1976; Wiktionary Quechua aqu 'sand'" https://raw.githubusercontent.com/lexibank/crossandean/master/cldf/forms.csv; IPA: Written in the row's three-vowel spelling (as in the row's pisqu). /q/ follows the row's own IPA (qara /qaɾa/). Soto's [χ] is the phonetic value of /q/.
+    sgs: ["smėltės", "smʲeːltʲeːs"],  // Samogitian Wikipedia article title 'Smėltės' (langlink of en 'Sand'); Russian Wiktionary песок table "ru.wiktionary песок: |sgs=[[smėltės]]; [[smielis]]; bat-smg.wikipedia title: Smėltės" https://bat-smg.wikipedia.org/wiki/Smėltės; IPA: Row orthography: ė after a consonant = /ʲeː/ (akės /akʲeːs/, naktės /ˈnaktʲeːs/)
+    ho: ["miri", "miri"],  // Dutton & Voorhoeve, Beginning Hiri Motu (PL D-24, 1974) "miri sand, beach / finder list: sand miri; beach kone, miri" https://openresearch-repository.anu.edu.au/items/000a6b42-aa99-4c9f-b7bc-07835183db48; IPA: Phonemic Hiri Motu orthography, as the row uses it.
+    enq: ["ipa kee", "ipa keː"],  // Lang, Enga Dictionary (PL C-20, 1973) "ipa kee S np sand, gravel; endakí kea, kea, kee. / English index: sand n (endakí) kea, (ipa) kee" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Row rule ee = /eː/ (na pee /na peː/). ipa is the row's word for water.
+    frr: ["sönj", "sœɲ"],  // English Wiktionary: sönj, North Frisian "sönj n — (Mooring) sand" https://en.wiktionary.org/wiki/s%C3%B6nj; IPA: this is a Mooring row (stiinj, hönj); ö=/œ/ and final nj=/ɲ/ as in hönj /hœɲ/
+    toj: ["jijkabʼ", "hihkaɓ"],  // Lenkersdorf, Diccionario español–tojolabal (2010) "arena. jijkab', 'arena, 'arina." https://www.rebelion.org/docs/123767.pdf; IPA: j=/h/, bʼ=/ɓ/ as in the row
+    cak: ["sanayiʼ", "sanajiʔ"],  // Kaqchikel Talking Dictionary (Swarthmore 2014), English search 'sand' "Sanayi’ [ sa.na.’jiʔ ] sustantivo sand (Spanish) arena" https://talkingdictionary.swarthmore.edu/kaqchikel/?fields=english&q=sand; IPA: dictionary IPA; syllable dots and stress mark dropped (row has no stress on most cells)
+    hop: ["tuuva", "tɨːva"],  // English Wiktionary, Hopi entry 'tuuva' "==Hopi== ===Noun=== tuuva # sand" https://en.wiktionary.org/wiki/tuuva; IPA: regular Hopi orthography used by the row: u=/ɨ/, doubled vowel = long (tuusaqa /tɨːsaqa/, tuukwi /tɨːkʷi/)
+    nrf_gg: ["sabllaon", "saˈbʎɔ̃"],  // English Wiktionary, Norman 'sabllaon' (Guernsey) "sabllaon m (plural sabllaons) (Guernsey) sand; alternative forms: sablloun, sablion, sabyõ" https://en.wiktionary.org/wiki/sabllaon; IPA: the phonetic alternative spelling sabyõ given in the entry, plus the row's -aon=/ɔ̃/ (mouissaon /muiˈsɔ̃/). Note: the row has pllie /pʎi/, so a reviewer may prefer /sabʎɔ̃/ [verifier: The word is confirmed: '{{lb|nrf|Guernsey}} sand'. But the drafter based the IPA on 'sabyõ', which the entry labels as Sark, not Guernsey, so it does not suppor]
+    p_ryu: ["*yone", "jone"],  // en.wiktionary Reconstruction:Proto-Ryukyuan/yone (kaikki extract) "*yone noun: 1. grain (of rice); 2. sand (synonym *suna). From Proto-Japonic *yənay. Okinawan yuni, yuna" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/yone; IPA: Reconstruction notation, with y written as j as the row does (*midu /midu/, *amma)
+    orv: ["пѣсъкъ", "pʲesŭkŭ"],  // en.wiktionary Reconstruction:Proto-Slavic/pěsъkъ (Derksen EDSIL 398; Vasmer) "*pě̄sъ̀kъ m. 'sand' ... Descendants: East Slavic: Old East Slavic пѣсъкъ" https://en.wiktionary.org/wiki/Reconstruction:Proto-Slavic/p%C4%9Bs%D1%8Ak%D1%8A; IPA: The row's transcription writes ѣ after a consonant as ʲe (горѣти /ɡorʲeti/) and ъ as ŭ (великъ /velikŭ/)
+    egy_dem: ["šꜥ", "ʃoː"],  // Coptic Dictionary Online (TLA), entry C5735 ϣⲱ, etymology field (TLA Demotic lemma d5832) "ϣⲱ (S, B) 'sand (desert)'; etym: egy_lemma šꜥy, demo_num d5832, demo_lemma šꜥ, english 'sand'" https://coptic-dictionary.org/entry/C5735; IPA: The row voices Demotic through its Sahidic Coptic outcome (ḏmꜥ /tʃoːme/, šy /ʃa/). ϣⲱ gives /ʃoː/
+    ohu: ["homok", "homok"],  // Új magyar etimológiai szótár (ÚESz), entry homok (uesz-H.pdf) "homok A: 1055 humca, humuc, kumuc (TA.); 1230 k. homoc ... J: 'apró kőszemcsékből álló, porszerű anyag | Sand(boden)'" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Hungarian spelling read regularly (o = o), as the row's nagy /nɒɟ/. First attested in the 1055 Tihany charter
+    p_kor: ["*mor'ai", "morai"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 218 and KED 629 "Proto-Korean: *mòr'ái Meaning: sand Russian meaning: песок Modern Korean: morä Middle Korean: mòr'ái Comments: Nam 218, KED 629." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=sand&method_meaning=substring; IPA: Pitch marks are dropped, as in the row. StarLing's apostrophe (a syllable break, from the Middle Korean ㅇ) stays in the surface and is dropped from the IPA.
+    yug: ["хэʼс", "xɛʔs"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *qeʔs, citing ССЕ 257 and Werner 2, 84 "Proto-Yenisseian: *qeʔs (~χ-) Meaning: sand, sandy shore Ket: qɛʔś, pl. qɛŕeŋ 5 ... Yug: xɛʔs, (Werner 2, 84) pl. χɛ́d́iŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=sand&method_meaning=substring; IPA: Database transcription. Cyrillic by the row's rules x → х, ɛ → э, ʔ → ʼ (хэʼ /xɛʔ/ big).
+    juc: ["sirhe / joro", "sirxə / dʒoro"],  // StarLing Tungus-Manchu etymology database (tunget), *siru- 'sand', Jurchen sir-xe (Kiyose no. 67); Kane 1989 via lexibank oskolskayatungusic (Jurchen 60_sandn) for joro "Proto-Tungus-Manchu: *siru- Meaning: sand ... Negidal: sijun Jurchen: sir-xe (67) Ulcha: siru(n) Nanai: siro(n) ... Comments: ТМС 2, 96. | Jurchen-60_sandn-1,,Jurchen,60_sandn,ʤoro,ʤoro,dʒ o r o,,Kane1989;Oskolskaya2021" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=sand&method_meaning=substring; IPA: Under the row's conventions, StarLing x becomes h in the surface and x in the IPA, e becomes ə (bitehe /bitəxə), and ʤ becomes j / dʒ. The two editions of the same glossary give two different sand words, so both are listed.
   }
 };

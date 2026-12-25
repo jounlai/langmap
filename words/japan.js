@@ -583,6 +583,8 @@ WORDS.japan = {
     dtp_kzj: "hokkien",
     ff: "other",
     lzz: "europe",
+    ny: "europe",
+    en_sg: "europe",
   },
   routes: {
     nihon: {"color":"#dc2626","emoji":"☀️","en":"reads 日本 itself","ja":"漢字 日本 を自分で読む","ko":"한자 日本을 직접 읽음","zh":"自己读汉字\"日本\"","yue":"自己讀漢字「日本」","vi":"tự đọc chữ 日本","th":"อ่านอักษร 日本 เอง","id":"membaca aksara 日本 sendiri","hi":"日本 को ख़ुद पढ़ना","de":"liest 日本 selbst","fr":"lit 日本 lui-même","it":"legge 日本 da sé","es":"lee 日本 por sí mismo","pt":"lê 日本 por si","ru":"своё чтение 日本","uk":"власне читання 日本","ar":"يقرأ 日本 بنفسه","he":"קורא את 日本 בעצמו","sw":"husoma 日本 yenyewe"},
@@ -1108,5 +1110,7 @@ WORDS.japan = {
     dtp_kzj: ["Jipun", "dʒipun"],  // SIL Webonary Kadazan dictionary, example under angkat 1 / magangkat "Magangkat iho' kapal do tumau kumaa id pogun Jipun. The ship is transporting the oil to Japan. Kapal itu mengangkut minyak ke Jepun." https://www.webonary.org/kadazan/; IPA: row rule j=dʒ (row lajaʼ /ladʒaʔ/)
     ff: ["Sapoo", "sapoː"],  // Unicode CLDR, Fula (ff) territory names, JP "JP: Sapoo" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-localenames-full/main/ff/territories.json; IPA: Regular Fula orthography: doubled vowel = length, as in the row's kuuran kuːɾan
     lzz: ["ჟაპონია", "ʒapʼonia"],  // Polish Wiktionary, 'Japonia', translations section "* lazyjski: (1.1) [[ჟაპონია]] / Jap’onia"; IPA: Regular reading of Mkhedruli: ჟ = ʒ and პ = pʼ (ejective; the transliteration gives Jap’onia).
+    ny: ["Japani", "dʒapani"],  // Paas, Chichewa-English Dictionary (online edition), entry Japani "Japani: Japan; ndi dziko lopezeka ku Asiya = it is a country in Asia" https://translate.chichewadictionary.org/; IPA: Regular Chichewa orthography, j = dʒ (row: njinga ndʒiŋɡa)
+    en_sg: ["Japan", "dʒəˈpɛn"],  // en.Wiktionary 'Japan' (English), via kaikki.org "Japan IPA: /d͡ʒəˈpæn/ [RP, GA] … /d͡ʒəˈpɛn/ [New-Zealand] — A country in East Asia. Capital and largest city: Tokyo." https://kaikki.org/dictionary/English/meaning/J/Ja/Japan.html; IPA: Wiktionary /dʒəˈpæn/ with the row's systematic æ→ɛ (cat kɛt, man mɛn, black blɛk)
   },
 };

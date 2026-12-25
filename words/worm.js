@@ -667,6 +667,19 @@ WORDS.worm = {
     xqa: "kurt",
     myz: "plain",
     nmn: "plain",
+    doi: "kita",
+    ay: "plain",
+    quc: "plain",
+    tly: "plain",
+    pdc: "wrmis",
+    ltg: "plain",
+    cak: "plain",
+    yur: "plain",
+    slr: "plain",
+    p_toc: "plain",
+    p_ryu: "plain",
+    xng: "plain",
+    p_hmx: "plain",
   },
   family2: {
     uk: "plain",
@@ -1305,5 +1318,18 @@ WORDS.worm = {
     xqa: ["qurt", "qurt"],  // StarLing Turkic etymology database (turcet), Karakhanid from Mahmud al-Kashgari (MK) and Kutadgu Bilig (KB) "Proto-Turkic: *Kūrt Meaning: worm ... Old Turkic: qurt (OUygh.) Karakhanid: qurt (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=worm; IPA: Karakhanid transliteration, regular row rule
     myz: ["ࡕࡅࡋࡉࡕࡀ", "tulita"],  // StarLing Semitic etymology database (semet), PS *tawliʕat-, citing Drower-Macuch Mandaic Dictionary p. 483 "Proto-Semitic: *tawliʕat- Meaning: worm ... Mandaic Aramaic: tulita 'worm' [DM 483]" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=worm; IPA: Mandaic plene spelling t-u-l-i-t-a; row reads letters directly (ࡌࡉࡀ /mia)
     nmn: ["gǃqṵ̄ã", "ɡǃqṵã"],  // StarLing xooet *ɡ!qṵ̄ã 'worm', Traill 87 "Proto-Taa: *ɡ!qṵ̄ã Meaning: worm !Xoong: ɡ!qṵ̄ã 2 I, pl. -te/-nî 2 II References: Traill 87" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=worm; IPA: creaky voice kept as in row (ǃnà̰a̰ /ǃna̰a̰), tone dropped [verifier: Word confirmed: !Xoong ɡ!qṵ̄ã. The surface uses ASCII g to match the row (gǂqhèẽ). IPA keeps creaky voice and drops tone, as in the row.]
+    doi: ["कीड़ा", "kiːɽaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "कीड़ा--पु० 5 कीड़ा। / कीड़ी--स्त्री० 1. लौहका कीड़ा। (the '5' is OCR of the dictionary's same-word sign; केंचुआ--पु० 1. बिसकल। गंडोआ।)" https://archive.org/details/dli.language.2363; IPA: The same word as hi/pa/ur कीड़ा /kiːɽaː/. The row writes ड़ as ɽ (घोड़ा /ɡʱoɽaː/).
+    ay: ["laqʼu", "ˈlaqʼu"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano–Aymara, archive.org "Gusano. // fig. Animales. // s. fig. Zorro. s. Laq'u. ; Gusano pequeño de la papa que está dentro de la tierra. Ch’uqi laq’u." https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: qʼ is an ejective uvular (row chʼakha /ˈtʃʼakʰa/ style); penultimate stress.
+    quc: ["juxjut", "xuʃxut"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "juxjut (n) worm ; ixjut (n) maggot; worm" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography: j=x (row jaʼ /xaʔ/, tijow /tixow/), x=ʃ.
+    tly: ["kem", "kem"],  // Russian Wiktionary (Викисловарь), Talysh entry кем (via kaikki.org ruwiktionary dump) "кем — существительное (талышский): червяк (synonyms in the same source: мелы, мүнҹүл)" https://ru.wiktionary.org/wiki/%D0%BA%D0%B5%D0%BC; IPA: Cyrillic кем turned letter for letter into the row's Latin; the orthography is phonemic
+    pdc: ["Warrem", "ˈvarəm"],  // M. B. Lambert, Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924) ""warm|~], warrem[*“], m, worm. G Wurm."; also "-warm{*~~], m, earth-worm"" https://archive.org/details/dictionaryofnone00lamb; IPA: Lambert's two-syllable form, capitalised as the row writes nouns. Pronunciation follows the row's rules: w = /v/ (Wolk /vɔlk/) and the svarabhakti vowel = ə, as in schtarewe /ˈʃtarəvə/.
+    ltg: ["tuorps", "tuɔ̯rps"],  // pl.wiktionary 'tuorps' (język łatgalski), citing IE-CoR Latgalian "tuorps (język łatgalski) — wymowa: IPA tuɔrps; rzeczownik, rodzaj męski: (1.1) robak; etymologia: łot. tārps" https://pl.wiktionary.org/wiki/tuorps; IPA: The source gives IPA tuɔrps. The diphthong is written uɔ̯ as in the row's luocs /luɔ̯tsʲsʲ/ and gruomota /ˈɡruɔ̯mɔta/. One syllable, so no stress mark (as with sunʲtsʲ). The en.wiktionary 'worm' translations also give Latgalian tuorps.
+    cak: ["jut", "xut"],  // Kaqchikel Talking Dictionary (Swarthmore 2014), English search 'worm' "Jut [ χutʰ ] sustantivo generalmente no poseido worm (Spanish) gusano" https://talkingdictionary.swarthmore.edu/kaqchikel/?fields=english&q=worm; IPA: dictionary IPA [χutʰ]; written /x/ for j to match the row (jolom /xolom/, kej /kex/)
+    yur: ["ʼyekwhl", "ˀjekʷɬ"],  // English Wiktionary, Yurok entry ''yekwhl' (via kaikki.org Yurok dump) "'yekwhl noun: worm — IPA /ˀjekʷɬ/" https://en.wiktionary.org/wiki/'yekwhl; IPA: Wiktionary IPA /ˀjekʷɬ/; surface apostrophe written ʼ like the row (ʼwarkwech /ˀweɹkʷetʃ/)
+    slr: ["qut", "qutʰ"],  // English Wiktionary, Salar entry 'qut' (via kaikki.org Salar dump) "qut noun: worm — IPA /qut(ʰ)/, /qʰut(ʰ)/" https://en.wiktionary.org/wiki/qut; IPA: Wiktionary IPA; the row's final-aspiration style is kept (at /ɑtʰ/, bulut /pulutʰ/)
+    p_toc: ["*wʼēl", "wʲeːl"],  // English Wiktionary, Tocharian B yel (etymology) "yel: From Proto-Tocharian *w'ēl, ultimately from Proto-Indo-European *welH- ('turn, twist'). # worm"; IPA: Proto-Tocharian notation: w' = palatalised w, ē = long e (row style *mācer → maːtser)
+    p_ryu: ["*mosi", "mosi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/mosi (Etymology 2) "From Proto-Japonic *mosi ('insect, bug; worm'). Noun # insect, bug # worm; descendants Okinawan 虫 mushi, Miyako musï, Yonaguni muchi"; IPA: reconstruction notation as printed
+    xng: ["ᠬᠣᠷᠣᠬᠠᠢ", "qoroqaj"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *koro-kai | Meaning: worm, insect | Written Mongolian: qoroqai (L 970) | Middle Mongolian: qoroxai (HY 12), qorɣi (IM), qoraɣaj (MA)"; IPA: Hua-yi yiyu form qoroqai; q kept as in row ᠬᠠᠷ᠎ᠠ / qara
+    p_hmx: ["*N-cuŋ", "ncuŋ"],  // Ratliff 2010, Hmong-Mien Language History, via ABVD Proto-Hmong-Mien (language 739) "739-107_wormearthworm-1 | 107_wormearthworm | *N-cuŋ | earthworm" https://abvd.eva.mpg.de/austronesian/language.php?id=739; IPA: Reconstruction letters as IPA; N- prefix written n as the row's *N-təu /ntəu and *N-poˣ /npo; tone A unmarked
   }
 };

@@ -204,6 +204,8 @@ WORDS.booger = {
     dtp: "plain",
     yua: "plain",
     dsb: "plain",
+    fr_cm: "nosedung",
+    tsg: "nosedung",
   },
   routes: {
     nosedung: {"color":"#92400e","emoji":"💩","en":"the nose's dung (鼻屎, crotte de nez, tahi hidung)","ja":"鼻のふん (鼻屎, crotte de nez, tahi hidung)","ko":"코의 똥 (鼻屎, crotte de nez, tahi hidung)","zh":"鼻子的屎 (鼻屎, crotte de nez, tahi hidung)","yue":"鼻嘅屎 (鼻屎, crotte de nez, tahi hidung)","vi":"phân của mũi (鼻屎, crotte de nez, tahi hidung)","th":"ขี้ของจมูก (鼻屎, crotte de nez, tahi hidung)","id":"tahi hidung (鼻屎, crotte de nez, tahi hidung)","hi":"नाक की टट्टी (鼻屎, crotte de nez, tahi hidung)","de":"der Kot der Nase (鼻屎, crotte de nez, tahi hidung)","fr":"la crotte du nez (鼻屎, crotte de nez, tahi hidung)","it":"la cacca del naso (鼻屎, crotte de nez, tahi hidung)","es":"la caca de la nariz (鼻屎, crotte de nez, tahi hidung)","pt":"o cocó do nariz (鼻屎, crotte de nez, tahi hidung)","ru":"носовой помёт (鼻屎, crotte de nez, tahi hidung)","uk":"носовий послід (鼻屎, crotte de nez, tahi hidung)","ar":"براز الأنف (鼻屎، crotte de nez، tahi hidung)","he":"צואת האף (鼻屎, crotte de nez, tahi hidung)","sw":"mavi ya pua (鼻屎, crotte de nez, tahi hidung)"},
@@ -356,5 +358,7 @@ WORDS.booger = {
     dtp: ["dungot", "duŋot"],  // Malay Wiktionary (via Kaikki mswiktionary), Kadazandusun 'dungot' "dungot — noun — tahi hidung — /dʊ.ŋɔt/" https://ms.wiktionary.org/wiki/dungot; IPA: Entry IPA /dʊ.ŋɔt/, written in the row's broad style (o, u)
     yua: ["síim", "siːm"],  // Spanish Wiktionary, Maya yucateco 'síim' "síim — Sustantivo — Moco. /síːm/" https://es.wiktionary.org/wiki/s%C3%ADim; IPA: Entry IPA, tone dropped as in the row
     dsb: ["bobjel", "ˈbɔbʲɛl"],  // Deutsch-Niedersorbisches Wörterbuch (DNW), entry Popel "Popel bobjel m 21" https://www.dolnoserbski.de/dnw/woerterbuch/popel; IPA: regular Lower Sorbian orthography (bj = /bʲ/, plain l = /l/, initial stress), the same as the row's popjeł /ˈpɔpʲɛw/
+    fr_cm: ["crotte de nez", "kʁɔt də ne"],  // fr.wiktionary crotte de nez "Mucus séché évacué par le nez. — \kʁɔt də ne\" https://fr.wiktionary.org/wiki/crotte_de_nez; IPA: fr.wiktionary IPA; the same standard French phrase as the fr, fr_af and fr_be cells
+    tsg: ["tayꞌ ilung", "tajʔ ˈʔiluŋ"],  // Malay Wiktionary, Suluk (Tausug) entry tay' ilung (kaikki mswiktionary extract) "tay' ilung (Kata nama) — tahi hidung. Kata majmuk dari tay' ('tahi') + ilung ('hidung')" https://kaikki.org/mswiktionary/Bahasa%20Suluk/; IPA: Built from the row's own IPA for both parts: poop tayꞌ /tajʔ/ and nose ilung /ˈʔiluŋ/. Spelled with the row's ꞌ for the glottal stop
   },
 };

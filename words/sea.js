@@ -1160,6 +1160,8 @@ WORDS.sea = {
     lep: "plain",
     tsi: "plain",
     p_kor: "pada",
+    p_dra: "plain",
+    pafa: "plain",
   },
   family2: {
     en_south: "plain",
@@ -2297,5 +2299,7 @@ WORDS.sea = {
     lep: ["ᰊᰜᰤᰦᰌᰶ", "təljadə"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰊᰜᰤᰦᰌᰶ "ᰊᰜᰤᰦᰌᰶ \tə.lja.də\ (lepcha, nom) — Mer, océan." https://fr.wiktionary.org/wiki/ᰊᰜᰤᰦᰌᰶ; IPA: pronunciation stated in the entry
     tsi: ["moon", "moːn"],  // IDS (Key) Tsimshian, 1-320 sea "sea | moon" https://ids.clld.org/; IPA: IDS form; row writes doubled vowel as long (noo noː)
     p_kor: ["*pata-h", "patah"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 236, 238, KED 703 "Proto-Korean: *pàtá-h, *pàdắr Meaning: sea Russian meaning: море Modern Korean: pada Middle Korean: pàtá (pàtáh-), pàrắr" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=sea&method_meaning=substring; IPA: First form printed, tone marks dropped as the row does; hyphen dropped in IPA
+    p_dra: ["*kaḍal-", "kaɖal"],  // StarLing Dravidian etymology database (dravet, G. Starostin, based on DEDR) "Proto-Dravidian : *kaḍal- Meaning : sea Proto-South Dravidian: *kaḍal Proto-Telugu : *kaḍal-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%5Cdata%5Cdrav%5Cdravet&text_meaning=sea; IPA: Reconstruction notation, with ḍ→ɖ as in the row's other cells (e.g. *poṭ- /poʈ) [verifier: Refetched: the entry reads 'Proto-Dravidian: *kaḍal- Meaning: sea; Proto-South Dravidian: *kaḍal'. This row is Proto-Dravidian and keeps the trailing hyphen in ]
+    pafa: ["*yam-", "jam"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *yam- Meaning: sea, water Semitic: *yamm- 'sea' Egyptian: ỉm (18) 'sea' (<Sem) Central Chadic: *yam- 'water'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=sea&method_meaning=substring; IPA: Reconstruction notation; y → j as in the row (*ʕayn- → ʕajn)
   }
 };

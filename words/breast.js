@@ -693,6 +693,16 @@ WORDS.breast = {
     rsk: "pirsi",
     psem: "tdy",
     pmay: "plain",
+    sg: "plain",
+    yue_ts: "nai",
+    wa: "plain",
+    tly: "psten",
+    acf: "plain",
+    krl: "rinta",
+    cak: "plain",
+    hop: "plain",
+    pqm: "plain",
+    okz: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1360,5 +1370,15 @@ WORDS.breast = {
     rsk: ["перш", "pɛrʃ"],  // English Wiktionary via kaikki (Pannonian Rusyn) "перш noun :: breast (female milk-producing organ) :: [ˈpɛrʃ]"; IPA: Source IPA
     psem: ["*ṯa/ud-", "θa/ud"],  // Militarev & Kogan, Semitic Etymological Dictionary I, via StarLing Tower of Babel 'Semitic etymology' (semet) no. 2229 "Proto-Semitic: *t_a/ud- ... Meaning: (woman's) breast. Ugaritic: t_d 'weibl. Brust, Euter'; Hebrew: šād (du. šādayim) 'Brust'; Syrian Aramaic: tǝdā 'mamma'; Arabic: t_ady-, t_idy- 'mamelle, téton (de femme)'; Mehri: t_ód" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=breast; IPA: Reconstruction notation as printed (StarLing t_ = ṯ); row writes ṯ as θ (snake *baṯan- /baθan, snow *ṯalg- /θalɡ); the a/u vowel alternative kept as the source gives it
     pmay: ["*ʔiim", "ʔiːm"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), TIT section pp. 376-379 "pM *7iim — WASw 7im.il 'teta, chichi, pecho de mujer'; YUK iim 'teta, chichi, pecho de mujer'; QAN im ...; MCH 7i:m 'teta, chiche'; TUZ 7i:m // breast [ETR]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman writes the glottal stop as 7; row writes ʔ (*ʔukʼ, *ʔutz) and a doubled vowel as long (*tyaq.iinh /tʲaqiːŋ)
+    sg: ["me", "mɛ"],  // SIL Webonary Sango dictionary "me/1 [mɛ] :: fr: sein | fr: mamelle" https://cloud-api.webonary.org/v1/search/entry/sango?text=sein; IPA: Dictionary phonetic form [mɛ]
+    yue_ts: ["𢆡", "nen˨˩˥"],  // Module:dialect synonyms/zh/乳房 (Taishan 𢆡) + en.wiktionary 𢆡 zh-pron (Taishanese, Taicheng) "["Taishan"] = { "𢆡" }; (Taishanese, Taicheng) Wiktionary: nen4* Sinological IPA: /ⁿden²¹⁻²¹⁵/" https://en.wiktionary.org/wiki/𢆡; IPA: Wiktionary Taicheng IPA with the changed tone 215 (as in the row's 曱甴 tʰat˨˩˥); prenasalised ⁿd written n as in most of the row's cells (女 nui, 泥 nai)
+    wa: ["tete", "tɛt"],  // Wikisionaire walon (wa.wiktionary.org), entry tete "tete — prononçaedje: tɛːt | tɛt; sustantif f.: … les tetes, i gn a les glandes ki dnèt li laecea (the glands that give milk); 2. Ces glandes la." https://wa.wiktionary.org/wiki/tete; IPA: Stated pronunciation in source /tɛt/
+    tly: ["pışton", "pɨʃton"],  // Russian Wiktionary (Викисловарь), Talysh entry пыштон (via kaikki.org ruwiktionary dump) "пыштон — существительное (талышский): женская грудь" https://ru.wiktionary.org/wiki/%D0%BF%D1%8B%D1%88%D1%82%D0%BE%D0%BD; IPA: Cyrillic пыштон turned letter for letter into the row's Latin (ы = ı /ɨ/, ш = ş /ʃ/), as the row writes nanqır /nanqɨɾ/
+    acf: ["tété", "tete"],  // Kwéyòl Dictionary (Crosbie, Frank, Leon, Samuel; ed. D. Frank; Saint Lucia Ministry of Education 2001), PDF archived at web.archive.org "tété V to nurse, to suck, to suckle. Ti manmay-la vlé tété. ... N breast. Madanm-lan pwan an kou an tété'y. The woman took a blow on her breast. / English index: breast N tété." https://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Phonemic Kwéyòl orthography, as the row uses it (difé /dife/): é = /e/.
+    krl: ["rinda", "ˈrindɑ"],  // English Wiktionary via Kaikki (Karelian dump), entry rinda; Livvi cognate rindu 'breast' "rinda | noun | breast" https://kaikki.org/dictionary/Karelian/; IPA: regular Karelian orthography; row a = ɑ, initial stress (vihma /ˈvihmɑ/); no palatalization marked before i, as in kivi /ˈkivi/
+    cak: ["tzʼumaj", "tsʼumax"],  // Kaqchikel Talking Dictionary (Swarthmore 2014), English search 'breast' "Tz’umaj [ t͡s’u.’maχ ] sustantivo inalienable breast (Spanish) seno" https://talkingdictionary.swarthmore.edu/kaqchikel/?fields=english&q=breast; IPA: dictionary IPA; j written /x/ to match the row (pamaj /pamax/)
+    hop: ["piihu", "piːhɨ"],  // English Wiktionary, Hopi entry 'piihu' "piihu # breast (mammary gland)" https://en.wiktionary.org/wiki/piihu; IPA: regular orthography the row uses: ii=/iː/, u=/ɨ/ (sihu /sihɨ/)
+    pqm: ["nusakonol", "nusakonol"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "nusakonol — noun animate — Definition her breast — Plural: nusakon her breasts ... Matolen utomeyakunol nusakonol. Madeline's breast is bothering her." https://pmportal.org/dictionary/n/nusakonol; IPA: Row orthography = IPA (3rd-person possessed headword, like the row's wihton 'h/ nose')
+    okz: ["តោះ", "ɗɔh"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics, 2009), s.v. toḥ "toḥ /ɗɔh/. [Ang. toḥ; mod. ដោះ ṭoḥ /ɗɑh/ 'n. breast(s), udder']. 1. n. Breast (mamma). 2. n. Udder (of female animal). K.90S:2 ... dik toḥ (K.90S:2), 'milk'." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
   }
 };

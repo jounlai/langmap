@@ -993,6 +993,7 @@ WORDS.butterfly = {
     rbb: "plain",
     khq: "plain",
     ts: "plain",
+    gsw_als: "fifalda",
   },
   family2: {
     hu: "plain",
@@ -1966,5 +1967,6 @@ WORDS.butterfly = {
     rbb: ["klaɁ", "klaʔ"],  // IDS (Intercontinental Dictionary Series), language Rumai (Rumai Palaung, glottocode ruma1248), compiled by Ilya Peiros "Rumai | butterfly | klaʔ.55" https://ids.clld.org/; IPA: Phonetic transcription from IDS. The tone mark .55 is dropped and the glottal stop is written Ɂ in the surface form, because the row writes no tones and uses Ɂ (water Ɂɛm /ʔɛm, louse saiɁ /saiʔ).
     khq: ["talaala", "talaːla"],  // Lexibank polyglottaafricana, doculect Tumbúktu (glottocode koyr1240, Koyra Chiini), from Koelle, S. W. 1854, Polyglotta Africana "XII-C-2 | Butterfly | tálāla (also gán·gam) | Koelle1854" https://github.com/lexibank/polyglottaafricana; IPA: Koelle's macron marks a long vowel. The row writes long vowels doubled (nuune /nuːne, which is Koelle's nū́nẹ for 'fire'), so ā becomes aa. Koelle's accent marks are dropped because the row writes no tone. The second Koelle form gán·gam was not used: its nasal (n· = ŋ?) is unclear.
     ts: ["phaphatana", "pʰapʰatana"],  // Cuenod 1962 via ICULD-0022 "phaphatana | 5 | LHHH | 4 | butterfly" https://icu.repo.nii.ac.jp/record/5033/files/ICULD-0022_Xitsonga-Cuenod.pdf; IPA: Row rule: h after a stop marks aspiration (tsh = tsʰ in the row), so ph = pʰ
+    gsw_als: ["Pfiffholder", "pfifholtər"],  // Martin & Lienhart, ElsWB, entry Pfiffholder (Wörterbuchnetz lemid H00591) "Pfiffholder [Pfifholtər Ostwald Betschd. Rothb. Lohr] m. Schmetterling, Nachtfalter." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=H00591; IPA: ElsWB transcription Pfifholtər (Lower Alsace localities)
   },
 };

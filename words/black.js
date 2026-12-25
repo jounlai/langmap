@@ -1230,6 +1230,7 @@ WORDS.black = {
     com: "plain",
     omc: "plain",
     xlu: "plain",
+    p_kor: "kamta",
   },
   family2: {
     rmt: "kala",
@@ -2536,5 +2537,6 @@ WORDS.black = {
     com: ["tuhupi", "tuhupi"],  // UT Austin Hunter-Gatherer Language Database, Comanche (lexibank/huntergatherer CLDF; data after Robinson & Armagost 1990) "Comanche | black | tu-, tuh-, tuhupI" https://raw.githubusercontent.com/lexibank/huntergatherer/master/cldf/forms.csv; IPA: The free form tuhupI is taken (tu-/tuh- are combining forms). The final capital I is written as i, following the row's existing conversion from this database (paapI to paapi). This is the only source; the Webonary Comanche dictionary was unreachable.
     omc: ["chafka", "tʃafka"],  // Middendorf (1892), as given in Urban (2021) Lexis 50(2), Cuadro 1. Carrera's column is empty for this word "black | negro | Montjoy <Chafca> | De la Carrera (1644) — | Middendorf (1892) <chafka> | Lehmann (1931) <fāk>, <tšā́fkă>, <chafca> | Brüning (2004) <cháfko>, <ts̆áfko>" https://www.redalyc.org/journal/126/12678200002/html/; IPA: ch = /tʃ/, as in the row (woman mecherræc /metʃeræk, we mæich /mæitʃ). Lehmann's tšā́fkă confirms the reading
     xlu: ["dakkui-", "ˈdakːui"],  // IE-CoR (lexibank/iecor), Luvian, meaning 'black' "'black | dakkui- | native da-ak-ku-ú-i-iš (CL)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row convention: double consonant as length, initial stress (row tummant- → ˈtumːant)
+    p_kor: ["*kəm-", "kəm"],  // StarLing Korean etymology database (koret, EDAL), citing Liu 48, HMCH 278, KED 101 "Proto-Korean: *kǝ̄m- Meaning: black Russian meaning: черный Modern Korean: kǝ̄m-, k:ǝ̄m-, kām-, k:ām- Middle Korean: kǝ̄m-, kǝ̀m-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=black&method_meaning=substring; IPA: Length dropped; ǝ written ə as in the row (*sjǝ̄m → *syəm/sjəm)
   },
 };

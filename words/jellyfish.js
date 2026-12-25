@@ -354,6 +354,7 @@ WORDS.jellyfish = {
     gcf: "plain",
     hai: "plain",
     rsk: "medusa",
+    tkl: "plain",
   },
   family2: {
     pt: "medusa",
@@ -664,5 +665,6 @@ WORDS.jellyfish = {
     gcf: ["brilan", "bʁilã"],  // fr.wiktionary méduse, translation table "gcf: brilan"; IPA: GEREC orthography as in row: r=ʁ (loraj /loʁaʒ), an=ã (van /vã)
     hai: ["g̱áayuu tsʼahwáldaangaa", "ɢɑ́ːjuː tsʼahwáldaːŋaː"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute 2010), ANLA HAA004L2010, p.108 "g̱áayuu ts'ahwáldaangaa n-cpd. jellyfish DEF: g̱áayuu ts'ahwáldaangaa(gaa)y." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row's Alaskan Haida orthography: g̱=ɢ, áa=ɑ́ː, uu=uː, ng=ŋ, aa=aː (cf. row tsʼáanuu tsʼɑ́ːnuː, g̱ándl ɢándl)
     rsk: ["медуза", "mɛˈduza"],  // English Wiktionary, jellyfish, translation table (Pannonian Rusyn) "* Pannonian Rusyn: {{t|rsk|медуза|f}}" https://en.wiktionary.org/wiki/jellyfish; IPA: Regular Pannonian Rusyn Cyrillic with fixed penultimate stress, as in row вода /ˈvɔda; е=ɛ
+    tkl: ["pakipaki", "pakipaki"],  // POLLEX-Online, Tokelauan (Simona, Sma), CP.PAKI-PAKI "CP.PAKI-PAKI | Pakipaki | A stinging jellyfish | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography; surface = IPA
   },
 };

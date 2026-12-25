@@ -887,6 +887,11 @@ WORDS.grandmother = {
     yrl: "unknown",
     ptrk: "unknown",
     paus: "unknown",
+    anp: "split",
+    gsw_als: "one",
+    pdt: "one",
+    xsr: "unknown",
+    tsz: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1718,5 +1723,10 @@ WORDS.grandmother = {
     yrl: ["aría", "aˈɾia"],  // Navarro 2016 glossary, CompLin/nheengatu data/glossary.txt "aría (s.) - avó (also: aria (s.) - avó)" https://github.com/CompLin/nheengatu/blob/main/data/glossary.txt; IPA: accent marks stress; r→ɾ
     ptrk: ["*ǟpä", "æːpæ"],  // en.Wiktionary Reconstruction:Proto-Turkic/ǟpä (kaikki.org Proto-Turkic extract) "'*ǟpä' noun: 'grandmother'" https://kaikki.org/dictionary/Proto-Turkic/; IPA: Row convention: ǟ = æː, ä = æ (row *ǟr → æːr, *täbä → tæbæ)
     paus: ["*baqi", "baqi"],  // Blust & Trussel, Austronesian Comparative Dictionary (ACD), cognate set 29829 "PAN *baqi grandmother ... Tsou baʔi grandmother, Amis faʔi grandmother, Pangasinan bái grandmother ... 'undeniably points to a PAn term for grandmother'" https://acd.clld.org/cognatesets/29829; IPA: Reconstruction notation as printed, as the row (*ina / ina)
+    anp: ["दादी", "daːdiː"],  // SIL Angika dictionary (Webonary) "दादा, दादी, नाना, नानी n — दादा,दादी- बाबा के माँय-बाप, नाना,नानी- माँय के माँय-बाप।" https://cloud-api.webonary.org/v1/search/entry/angika?text=दादी; IPA: Devanagari spelling rule the row already uses (बेटी /beʈiː). Father's mother, as in the hi and mai cells; the mother's mother is नानी naːniː (same entry)
+    gsw_als: ["Grossmüeter", "ɡrosmyətər"],  // Martin & Lienhart, ElsWB, entry Grossmueter (lemid M01582) with gross (lemid G01846) "Grossmueter f. Grossmutter, alte Frau überhaupt. — gross [krós, krûs fast allg.; ...] Adj." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=M01582; IPA: gross = krós (ElsWB k = lenis, written ɡ in the row) + the row's own Müeter /myətər/
+    pdt: ["Groossmame", "ˈɡɾəʊsmamə"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Groossmame ˈɡɾəʊs.ma.mə ... n f Groossmutta; eenem sien Voda siene Mutta ooda eenem siene Mutta äare Mutta grandmother abuela" https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=grandmother; IPA: Dictionary IPA (syllable dots removed)
+    xsr: ["རྨ་རྨ་རྒ་རྒ", "mama ɡaɡa"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.126 + index p.181 "grandmother མ་མ་ག་ག། māma gaga, ... hama gaga" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization [verifier: Rendered index line 'grandmother རྨ་རྨ་རྒ་རྒ། māma gaga'. The dictionary writes ra-superscript stacks (encoded O = རྨ as in རྨ་བྱ peacock, G = རྒ as in grape), ]
+    tsz: ["naandi kʼeri", "nɑndi kʰeɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007) "naandi k’eri [nandi k'eri] abuela; abuela nanita, naandi k’eri" https://archive.org/details/purepechadiccionario; IPA: dictionary's bracketed original transcription [nandi k'eri]; kʼ = aspirated as in row kʼéri /kʰeɾi/ [verifier: PDF: "naandi k’eri [nändi k'eri]  abuela". The AFI table gives aa (original ä) as a back ɑ with a tone mark, not plain a. Tone dropped, as in the row.]
   },
 };

@@ -718,6 +718,21 @@ WORDS.back = {
     pmng: "plain",
     p_viet: "klang",
     p_kor: "tung",
+    th_isan: "hlang",
+    ar_iq: "zahr",
+    afb: "zahr",
+    ckb: "prsth",
+    ar_lb: "zahr",
+    th_n: "hlang",
+    lhu: "plain",
+    kac: "plain",
+    lzz: "plain",
+    ch: "plain",
+    bbl: "plain",
+    szy: "plain",
+    slr: "arka",
+    p_dra: "plain",
+    pmh: "prsth",
   },
   family2: {
     it_dan: "skina",
@@ -1409,5 +1424,20 @@ WORDS.back = {
     pmng: ["*aru", "aru"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *aru Meaning: back, behind, North Russian meaning: спина, задняя сторона, север Written Mongolian: aru (L 54) Middle Mongolian: aru (HY 11, SH 9)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=back&method_meaning=substring; IPA: Reconstruction notation as printed
     p_viet: ["*-ləŋ", "-ləŋ"],  // StarLing Viet-Muong etymology database (vimet), note citing Ferlus 1997 "Proto-Viet-Muong: Meaning: back ... Vietnamese: lưng Vietnamese meaning: back Nguon dialect (1): lɨŋ.1 Phong: lɨŋ.1 Notes: F-97: *-lǝŋ" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=back&method_meaning=substring; IPA: Ferlus's starred form as printed, with presyllable hyphen kept as the row does (*-laːs / -laːs)
     p_kor: ["*tɨŋ", "tɨŋ"],  // StarLing / EDAL Korean etymology database (koret), citing Liu 255, KED 546 "Proto-Korean: *tɨ̀ŋ Meaning: back Russian meaning: спина Modern Korean: tɨŋ Middle Korean: tɨ̀ŋ" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=back&method_meaning=substring; IPA: Tone mark dropped, the row's usual way of writing koret forms (*kúi → *kui)
+    th_isan: ["หลัง", "laŋ˨˦"],  // Typhoon (SCB 10X) Isan phonetic dictionary 2025 "หลัง l a ŋ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA
+    ar_iq: ["ظهر", "ðˤahaɾ"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, medical vocabulary "wija9 zahar — backache (alongside wija9 asnaan toothache, wija9 galub heart pain)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration zahar for ظهر. The book's z for ظ is read as emphatic ðˤ, with r as ɾ per the row
+    afb: ["ظهر", "ðˤahr"],  // Feghali, Gulf Arabic (2008), lexicon "ẓahr ظهر n. back" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration ẓahr; same as the existing ar_gulf cell
+    ckb: ["پشت", "pɪʃt"],  // ku.wiktionary (Soranî) پشت, via kaikki.org kuwiktionary Soranî dump "پشت (navdêr) — pişt" https://ku.wiktionary.org/wiki/پشت; IPA: Regular Sorani orthography: an unwritten short vowel between consonants is ɪ (row: مردن /mɪɾdɪn/).
+    ar_lb: ["ضهر", "dˤahɾ"],  // de.wiktionary (Levantinisches Arabisch, apc = North Levantine: Lebanon/Syria) ضهر; also F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation, 1901) "de.wikt: ضهر ḍahr [ˈdˤah(ɪ)r] — Rücken. Crow: "back, n. dahr; behind my back wara dahr-i"" https://de.wiktionary.org/wiki/ضهر; IPA: de.wiktionary IPA [dˤahr], with the row's ɾ for single r (نار /naːɾ/).
+    th_n: ["หลัง", "laŋ˩˧"],  // th.wiktionary (คำเมือง) ᩉᩖᩢᨦ / หลัง, via kaikki.org thwiktionary Northern Thai dump "ᩉᩖᩢᨦ (คำนาม) /laŋ˨˦/ (เชียงใหม่) — หลัง; หลัง: รูปแบบอื่นของ ᩉᩖᩢᨦ" https://th.wiktionary.org/wiki/หลัง; IPA: Source IPA /laŋ˨˦/, with its rising tone ˨˦ written ˩˧ as in this row (wikt หมา /maː˨˦/ = row maː˩˧; กิ๋น kin˨˦ = row kin˩˧).
+    lhu: ["qhɔ̀ʼ-nɔ́", "qʰɔ̀ʔnɔ́"],  // STEDT: Matisoff 1987 Body Parts (Lahu (Black)) "qhɔ̀ʔ-nɔ́ | back | Lahu (Black) | Matisoff 87 BP" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=back&lg=Lahu; IPA: Row conversion qh→qʰ, glottal ʼ→ʔ (cf. mɔ̀ʼ-qɔ → mɔ̀ʔqɔ)
+    kac: ["shingma", "ʃiŋ˧ma˧"],  // STEDT: Liu 1984; Sun Hongkai 1991 ZMYY; Matisoff 1987 BP (shing◦ma) "ʃiŋ³³ ma³³ | back (of body) | Jingpho | Liu 84; ʃin³³ma³³ | back (of body) | Sun H 91; shing◦ma | back | Matisoff 87 BP" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=back&lg=Jingpho; IPA: IPA ʃiŋ³³ma³³ from Liu/Sun (Huang&Dai gives ʃiŋ³¹ma³³); orthography shing-ma from Matisoff
+    lzz: ["ჯინიქი", "dʒiniki"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015); Turkish Wiktionary Lazca ciniki "sırt Ant. ciniki. Sırtım ağrıyor. Ciniki matzkunen. Eng. back (of the body)" https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin→Georgian (c=ჯ, k=ქ); row IPA style unaspirated plain letters
+    ch: ["tataloʼ", "taˈtaloʔ"],  // Wiktionary Appendix:Chamorro Swadesh list and Appendix:Austronesian Swadesh lists (no. 88) "88 | back | tatalo'" https://en.wiktionary.org/wiki/Appendix:Chamorro_Swadesh_list; IPA: row writes glottal stop as ʼ = ʔ (kånnoʼ /ˈkɑnnoʔ/), penultimate stress as in achoʼ /aˈtʃoʔ/
+    bbl: ["ბუყ", "buqʼ"],  // English Wiktionary Bats entry ბუყ (kaikki.org Bats dump) "ბუყ noun /ˈbuqʼ/: back. Inherited from Proto-Nakh *buq̇; cognates Chechen букъ, Ingush букъ" https://en.wiktionary.org/wiki/ბუყ; IPA: Wiktionary IPA, stress mark dropped as in the row
+    szy: ["kulul", "kulul"],  // English Wiktionary Sakizaya entry kulul (kaikki.org Sakizaya dump) "kulul noun /ku.ˈlul/ [ku.ˈlul]: back" https://en.wiktionary.org/wiki/kulul; IPA: Wiktionary IPA with the syllable dots and stress dropped, as the row writes nanum /nanum/
+    slr: ["arxa", "ɑrχɑ"],  // English Wiktionary Salar entry arxa (kaikki.org Salar dump) "arxa noun /ɑrχɑ/: back" https://en.wiktionary.org/wiki/arxa; IPA: Wiktionary IPA; same ɑ convention as the row (ama /ɑmɑ/)
+    p_dra: ["*verin-", "verin"],  // Starostin, Tower of Babel Dravidian etymology (dravet) "Proto-Dravidian: *verin- Meaning: back; Proto-South Dravidian *vern-; Proto-Telugu *ven(n)-; Proto-Kolami-Gadba *ven; Proto-Gondi-Kui *ven-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=back&method_meaning=substring; IPA: reconstruction notation as printed
+    pmh: ["पिट्ठ", "piʈːʰa"],  // Wiktionary Prakrit 𑀧𑀺𑀝𑁆𑀞 piṭṭha (kaikki.org Prakrit dump) "𑀧𑀺𑀝𑁆𑀞 (piṭṭha, पिट्ठ; alt. 𑀧𑀼𑀝𑁆𑀞, 𑀧𑀝𑁆𑀞) noun n. — back. From Sanskrit पृष्ठ pṛṣṭhá"; IPA: Regular Devanagari reading, aspirated geminate as in हत्थ hatːʰa
   }
 };

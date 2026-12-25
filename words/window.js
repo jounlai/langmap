@@ -889,6 +889,12 @@ WORDS.window = {
     nus: "plain",
     zdj: "door",
     ty: "plain",
+    th_n: "plain",
+    shn: "plain",
+    nrf_gg: "fenestra",
+    abe: "plain",
+    xqa: "plain",
+    juc: "plain",
   },
   family2: {
     nl_be: "fenestra",
@@ -1733,5 +1739,11 @@ WORDS.window = {
     nus: ["wärnyi̱n", "wərɲin"],  // Nuer Lexicon, English-Nuer dictionary 'window' → wärnyi̱n (noun) "wärnyi̱n noun 'window'" https://nuerlexicon.com/search.php?id=2038; IPA: Row spelling rules: ä = ə (mäc /məc), ny = ɲ; the breathy-voice mark on i̱ is dropped as the row drops it
     zdj: ["ɗirisha", "ɗiriʃa"],  // fr.wiktionary 'fenêtre' translations "* {{T|zdj}} : {{trad|zdj|ɗirisha}}" https://fr.wiktionary.org/wiki/fen%C3%AAtre; IPA: Phonemic spelling: ɗ is implosive and sh = /ʃ/, as in the row (nɗema, shio /ʃio)
     ty: ["haʻamāramarama", "haʔamaːɾamaɾama"],  // Russian Wiktionary 'окно' translation table "окно … таитянский: haʻamāramarama" https://ru.wiktionary.org/wiki/окно; IPA: Tahitian orthography rule the row uses: ʻ = ʔ, macron = long, r = ɾ, no stress (ʻōpū ʔoːpuː, faraoa faɾaoa)
+    th_n: ["ป่อง", "pɔŋ˨˩"],  // th.wiktionary (คำเมือง) ᨸᩖᩬ᩵ᨦ / ป่อง, via kaikki.org thwiktionary Northern Thai dump "ᨸᩖᩬ᩵ᨦ (คำนาม) /pɔŋ˨˩/ (เชียงใหม่) — ปล่อง; หน้าต่าง. ป่อง /pɔŋ˨˩/ — รูปแบบอื่นของ ᨸᩖᩬ᩵ᨦ" https://th.wiktionary.org/wiki/ป่อง; IPA: Source IPA /pɔŋ˨˩/. Tone ˨˩ is identical in the row (ก่ำ kam˨˩).
+    shn: ["ပတႅင်းပွၵ်ႈ", "pa˨˦tɛŋ˥pɔk˧˨"],  // th.wiktionary (ไทใหญ่) ပတႅင်းပွၵ်ႈ, via kaikki.org thwiktionary Shan dump "ပတႅင်းပွၵ်ႈ (คำนาม) /pa˨˦.tɛŋ˥.pɔk̚˧˧˨/ — หน้าต่าง" https://th.wiktionary.org/wiki/ပတႅင်းပွၵ်ႈ; IPA: Source IPA mapped to the row's notation: ̚ dropped and ˧˧˨ written ˧˨ (wikt ႁၢၵ်ႈ haːk̚˧˧˨ = row haːk˧˨; compound written without spaces as in သတၢင်း sʰa˨˦taːŋ˥).
+    nrf_gg: ["f'nête", "fnɛːt"],  // English Wiktionary, Norman entry f'nête (Guernsey) "f'nête — feminine (Guernsey) window" https://en.wiktionary.org/wiki/f'nête; IPA: row orthography rule (ê = ɛ, final -e silent, as in terre /tɛr/); the apostrophe marks a dropped vowel [verifier: en.wiktionary f'nête (Norman) is labelled '(Guernsey) window' but gives no IPA. The row writes ê as long ɛː (tête /tɛːt/), and apostrophe syncope as a bare clus]
+    abe: ["tawzogan", "tawzoɡan"],  // Jos. Laurent, New Familiar Abenakis and English Dialogues (1884), dialogues "Towôdana klôgan, tawzogan. — Open the door, the window. / Kebaha kléganal ta tawzoganal. — Shut the doors and the windows." https://archive.org/details/newfamiliaraben00laurgoog; IPA: Laurent spelling as the row uses it; z kept as z as in the row's chiz /tʃiz/; g = ɡ
+    xqa: ["tüŋlük", "tyŋlyk"],  // Starostin, Tower of Babel / StarLing, Turkic etymology database (turcet), citing MK (also Clauson EDT 520) "Proto-Turkic: *tüŋ- Meaning: funnel, window (Russian: дымовое отверстие, окно) ... Karakhanid: tüŋlük (MK), t/dünlük (IM)"; IPA: the Karakhanid form as printed, with ü = /y/ as in the row (kün /kyn). Note: the word means the smoke-hole window of a house
+    juc: ["faha", "faxa"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 2, 31, 308), Jurchen after Kiyose 1977 "Proto-Tungus-Manchu: *paga, -ča, -kī ... Meaning: 1 box, birch vessel, scoop 2 window, window frame ... Literary Manchu: fa 2 Jurchen: fah-ha (209) 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=window&method_meaning=substring; IPA: Row convention h = x (šaha /ʃaxa, liwaha /liwaxa)
   },
 };

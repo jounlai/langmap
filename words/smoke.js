@@ -789,6 +789,25 @@ WORDS.smoke = {
     p_aav: "plain",
     pban: "mujiki",
     pmng: "hutuga",
+    bar: "raukiz",
+    skr: "dhuhmos",
+    mwr: "dhuhmos",
+    bho: "dhuhmos",
+    pcc: "plain",
+    jam: "smuko",
+    fon: "plain",
+    lhu: "plain",
+    nxq: "plain",
+    kac: "plain",
+    pdc: "plain",
+    ty: "plain",
+    toj: "plain",
+    bbl: "plain",
+    slr: "tutun",
+    en_my: "smuko",
+    es_pa: "dhuhmos",
+    rap: "qasu",
+    abe: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1545,5 +1564,24 @@ WORDS.smoke = {
     p_aav: ["*ptoʔ", "ptoʔ"],  // Sidwell & Rau 2015, 'Austroasiatic Comparative-Historical Reconstruction: An Overview' (Handbook of Austroasiatic Languages), via ABVD Proto-Austroasiatic (lang 1561, source 315) "1561 145_smoke *ptoʔ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction notation as printed
     pban: ["*-jíkì", "-jíkì"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 3442 "MAIN 3442 *jíkì HL (N 3) English smoke — French fumée — Regions 5, Zones 16: A B C D E F G H J K L M N P R S (Gt 2054)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=smoke; IPA: BLR notation, stem with hyphen as in row
     pmng: ["*hutuɣa", "hutuɣa"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *hutuɣa ... Meaning: 1 smoke 2 to smoke, fumigate ... Written Mongolian: utuɣa(n) ... Khalkha: utā(n) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=smoke; IPA: reconstruction notation
+    bar: ["Rauch", "raʊx"],  // en.wiktionary Module:Swadesh/data/bar item 166 "m[166] {{term = "Rauch", ipa = "/rau̯x/"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bar; IPA: Swadesh IPA; diphthong written as the row writes its diphthongs (Feia fɔɪɐ, Mai maɪ)
+    skr: ["دُھواں", "dʱũːãː"],  // en.wiktionary Module:Swadesh/data/skr item 166 "m[166] {{term = "دُھواں", tr = "dhū̃ā̃"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration dhū̃ā̃
+    mwr: ["धुंवौ", "dʱũʋɔ"],  // en.wiktionary Module:Swadesh/data/mwr item 166 "m[166] {{term = "धुंवौ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading; औ = ɔ as in the row's काळौ
+    bho: ["धुआँ", "dʱuãː"],  // en.wiktionary Module:Swadesh/data/bho item 166 "m[166] {{term = "धुआँ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/bho; IPA: Regular Devanagari reading (आँ = ãː as in the row's आँखि ãːkʰɪ)
+    pcc: ["honz", "xon˩˩"],  // Luodian Bouyei Dictionary (SIL, Webonary) "honz :: Smoke. (iangx :: To smoke (meat).)" https://cloud-api.webonary.org/v1/search/entry/bouyei?text=smoke; IPA: Spelling rules the row already uses: h = x (honl /xon˨˦), tone z = ˩˩
+    jam: ["sumuok", "sumuok"],  // Wiktionary Appendix: Jamaican Creole Swadesh list "wrd166 (smoke) = sumuok" https://en.wiktionary.org/wiki/Appendix:Jamaican_Creole_Swadesh_list; IPA: Row spelling rule: uo = uo (suop /suop, buon /buon)
+    fon: ["azɔ̀", "azɔ̀"],  // French Wiktionary (via kaikki.org frwiktionary, Fon), entry azɔ "azɔ — Nom commun: Cigarette, fumée, tabac." https://fr.wiktionary.org/wiki/az%C9%94; IPA: same word as the row's existing tobacco cell azɔ̀ /azɔ̀ (Fon uses one word for smoke and tobacco); Fon orthography is phonemic; tone copied from that cell
+    lhu: ["mû-qhɔ̂", "mûqʰɔ̂"],  // STEDT: Matisoff 1974 TJLB and Matisoff 1978 MLBM (Lahu (Black)) "mû-qhɔ̂ | smoke | Lahu (Black) | Matisoff 74 TJLB; mû-qhɔ̂ | smoke | Matisoff 78 MLBM" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=smoke&lg=Lahu; IPA: Row conversion qh→qʰ (cf. nā-qhɔ̂ → nȁqʰɔ̂)
+    nxq: ["meelkeeq", "mɯ˥kʰɯ˨˩"],  // STEDT: Huang & Dai 1992 TBL (Naxi); Sun Hongkai 1991 ZMYY (Naxi, Lijiang) "mɯ⁵⁵khɯ²¹ | smoke | Naxi | Huang and Dai 92 TBL; mɯ⁵⁵khɯ³¹ | smoke | Naxi (Lijiang) | Sun H 91" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=smoke&lg=Naxi; IPA: IPA from source; Naxi Pinyin ee = ɯ, k = kʰ, l = ˥, q = ˨˩ (cf. row kee /kʰɯ˧/)
+    kac: ["wan hkut", "wan˧˩ kʰut˧˩"],  // STEDT: Liu 1984; Huang & Dai 1992 TBL; Sun Hongkai 1991 (Jingpho) "wan³¹khut³¹ | smoke | Jingpho | Liu 84 / Huang and Dai 92 TBL / Sun H 91 ZMYY" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=smoke&lg=Jingpho; IPA: Three sources agree; Jingpho orthography hk = kʰ (cf. row hka /kʰaː˧/), tone 31 = ˧˩
+    pdc: ["Schmook", "ʃmɔːk"],  // Dutch Wiktionary (nl.wiktionary), Pennsylvania-Duits entry Schmook (via kaikki nlwiktionary) "Schmook /ʃmɔːk/ — rook" https://nl.wiktionary.org/wiki/Schmook; IPA: IPA given in the entry
+    ty: ["auauahi", "auauahi"],  // Russian Wiktionary, дым, translation table (Таитянский) "|ty=[[auauahi]]" https://ru.wiktionary.org/wiki/дым; IPA: Tahitian orthography transparent, no glottal or long vowels written; row fire auahi /auahi
+    toj: ["tabʼ", "taɓ"],  // Lenkersdorf, Diccionario español–tojolabal (2010) "humo. tab'. - Hay mucho humo. jel ja tab'i." https://www.rebelion.org/docs/123767.pdf; IPA: bʼ=/ɓ/ as in the row's kʼabʼ /kʼaɓ/
+    bbl: ["კურ", "kʼur"],  // English Wiktionary (via kaikki.org), Bats entry კურ "კურ noun — smoke; IPA /ˈkʼur/; inherited from Proto-Nakh *ḳur (cf. Chechen кӏур)" https://en.wiktionary.org/wiki/კურ; IPA: Wiktionary IPA
+    slr: ["tüdün", "tʰydyn"],  // English Wiktionary (via kaikki.org), Salar entry tüdün "tüdün noun — smoke; IPA /tʰydyn/ (Xunhua, Qinghai), /tʰytyn/ (Ili); inherited from Proto-Turkic *tütün" https://en.wiktionary.org/wiki/tüdün; IPA: Wiktionary IPA (Xunhua)
+    en_my: ["smoke", "smoːk"],  // English Wiktionary 'smoke' "smoke /sməʊk/ (RP), /smoʊk/ (GA)" https://en.wiktionary.org/wiki/smoke; IPA: Row's GOAT vowel as monophthong oː (stone /stoːn/)
+    es_pa: ["humo", "ˈumo"],  // English Wiktionary 'humo' (Spanish) "humo — smoke; steam; fume" https://en.wiktionary.org/wiki/humo; IPA: Regular Spanish spelling (silent h), row style
+    rap: ["ʻau", "ʔau"],  // English Wiktionary, Rapa Nui entry ꞌau "ꞌau — smoke (with rap-pr pronunciation template)" https://en.wiktionary.org/wiki/ꞌau; IPA: Regular Rapa Nui spelling; glottal letter written ʻ as in the row (matuʻa /matuʔa/)
+    abe: ["pekeda", "pekeda"],  // Jos. Laurent, New Familiar Abenakis and English Dialogues (Quebec 1884), vocabulary 'fire' section "Skweda. Fire, flame. / Chekelas. Spark. / Pekeda. Smoke. / Wiboda. Soot." https://archive.org/details/cihm_08895; IPA: Laurent spelling as the row uses it (skweda /skʷeda/); plain letters equal IPA
   }
 };

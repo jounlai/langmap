@@ -825,6 +825,12 @@ WORDS.elephant = {
     sma: "plain",
     mns: "slon",
     gld: "plain",
+    hne: "hasti",
+    pcm: "elephas",
+    quz: "elephas",
+    sgs: "other",
+    szl: "elephas",
+    her: "plain",
   },
   family2: {
     fi: "elephas",
@@ -1597,5 +1603,11 @@ WORDS.elephant = {
     sma: ["eellefaante", "ˈeːlːɛfɑːntɛ"],  // giellalt/dict-sma-mul aejvie.xml "eellefaante — elefant" https://github.com/giellalt/dict-sma-mul; IPA: row orthography rule (ee→eː as in tjeehpes, aa→ɑː as in maana, ll→lː)
     mns: ["слон", "slon"],  // giellalt/dict-mns-mul N_mnshun.xml "<l>слон</l> … слон, elefánt" https://github.com/giellalt/dict-mns-mul; IPA: row Cyrillic rule
     gld: ["сопан", "sopan"],  // Russian Wiktionary, слон, translation table (Nanai) "|gld=[[сопан]]; слон" https://ru.wiktionary.org/wiki/слон; IPA: Regular Nanai Cyrillic, as in the row (cf. тава tava)
+    hne: ["हाथी", "ɦaːtʰiː"],  // Chhattisgarhi Bible (eBible hne), 1 Kings 10:22, Revelation 18:12 "सोन, चांदी अऊ हाथी-दांत ले बने सामान (ivory = 'elephant-tooth')" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading; ह = ɦ as in the row (हांथ ɦãːtʰ)
+    pcm: ["elefant", "ɛlɛfant"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Song of Solomon 5:14 "en body bi like elefant horn wey dey shine like safaya stone." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: Naijá spelling read phonemically
+    quz: ["ilihanti", "iliˈhanti"],  // Spanish Wiktionary (es.wiktionary), Cusco Quechua entry ilihanti (variant ilijanti), via the kaikki eswiktionary extract "ilihanti (Sustantivo) — Elefante. Del español elefante. Alternative: ilijanti" https://kaikki.org/eswiktionary/Quechua%20cuzque%C3%B1o/; IPA: Regular Cusco Quechua rules the row uses: stress on the second-to-last syllable (ˈhatun, ˈmikʰuj), and h = /h/
+    sgs: ["dromblīs", "drɔmbliːs"],  // Russian Wiktionary, entry dromblīs (Samogitian section); also the translation table of слон "= {{-sgs-}} = ... dromblīs ... Значение: # [[слон]]" https://ru.wiktionary.org/wiki/dromblīs; IPA: Row orthography: o=/ɔ/ (ognės /ɔɡneːs/), ī=/iː/ (arklīs /ɐrˈkliːs/)
+    szl: ["elefant", "ɛˈlɛfant"],  // Russian Wiktionary, translation table of слон (Silesian) "|szl=[[elefant]]" https://ru.wiktionary.org/wiki/слон; IPA: Silesian orthography with stress on the second-to-last syllable, as in the row (kamela /kaˈmɛla/): e=/ɛ/
+    her: ["ondjou", "ondʒou"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "how big was the elephant? ondyou ai tu pi? lit., elephant - it - reached - where; Ivory, n. Oma-yo oondyou = tusks of the elephant" https://archive.org/details/11646920bsb; IPA: Kolbe dy = modern dj = /dʒ/ (row ondjuwo /ondʒuwo/)
   },
 };

@@ -771,6 +771,22 @@ WORDS.belly = {
     fit: "plain",
     slr: "plain",
     psem: "batn",
+    ar_iq: "batn",
+    mag: "petta",
+    chf: "plain",
+    shp: "plain",
+    pbb: "plain",
+    fax: "barriga",
+    bbl: "plain",
+    auj: "plain",
+    tru: "plain",
+    win: "plain",
+    swb: "plain",
+    xng: "plain",
+    p_viet: "bung",
+    ohu: "plain",
+    txg: "plain",
+    pmh: "plain",
   },
   family2: {
     sr: "plain",
@@ -1532,5 +1548,21 @@ WORDS.belly = {
     fit: ["vatta / maha", "ˈʋɑtːɑ / ˈmɑhɑ"],  // Isof Meänkieli–svenska–meänkieli ordbok, m_swefit.xml and b_swefit.xml "<l pos="s">mage</l> → vatta, maha; <l pos="s">buk</l> → maha, vatta, kue (To)" https://sprakresurser.isof.se/meankieli/m_swefit.xml; IPA: row orthography rules (ʋ for v, ɑ for a, geminate ː)
     slr: ["damaq", "tɑmɑχ"],  // English Wiktionary via kaikki (Salar) "damaq :: belly, stomach (including derogatory meaning) [tɑmɑχ]; inherited from Proto-Turkic *tāmgak"; IPA: Source IPA
     psem: ["*baṭn-", "batˤn"],  // Starostin/Militarev, Tower of Babel Semitic etymology database (starling.rinet.ru /data/semham/semet), record 2024; based on SED "Proto-Semitic: *baṭn- ... Meaning: (big) belly ... Hebrew: bäṭän ... 'belly' [KB 121] ... Arabic: baṭn- 'ventre' [BK 1 138]" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Csemet&first=1&text_meaning=belly&method_meaning=substring; IPA: Reconstruction notation as printed. ṭ is written tˤ, as the row already does (*maṭar- /matˤar). Note: Militarev says it is attested 'Only C. SEM.'
+    ar_iq: ["بطن", "batˤin"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, health vocabulary + glossary "batin / butuun — abdomen/s, stomach/s (list: alam pains, batin abdomen, stomach, iltihaab infection, mi9da stomach)" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: source transcription batin; ط = tˤ
+    mag: ["पेट", "peːʈ"],  // IE-CoR (lexibank/iecor CLDF), Magahi "Magahi | belly | peṭ | पेट" https://iecor.clld.org/; IPA: regular Devanagari reading as the row (ए = eː, ट = ʈ, final schwa deleted)
+    chf: ["nakʼ", "nakʼ"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "barriga f nac'" https://archive.org/details/chontaltabascodiccionario; IPA: c' respelled kʼ as in the row's modern orthography (kʼakʼ /kʼakʼ/)
+    shp: ["poko", "poko"],  // Diccionario Shipibo–Castellano (ILV 1993) "poco s. pocon 1: estómago: barriga ... barriga s. m.: poco; poro" https://archive.org/details/shipibodiccionario; IPA: Old c respelled k as in the row's modern orthography (makan, rekin)
+    pbb: ["tutx", "tutʲ"],  // Diccionario Páez–Español, Español–Páez (ILV) "barriga (f) tuty ... panza (f) tuty" https://archive.org/details/paezdiccionario; IPA: Final y = palatalisation → x /ʲ/ as in the row (ipx /ipʲ/)
+    fax: ["barriga", "baˈriɡa"],  // Valeš, Diccionariu de A Fala (2022) "barriga f. [LMV] barriga" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: ACANF spelling–sound rules (rr=/r/); g kept as ɡ as in the row (agua /ˈaɡwa/)
+    bbl: ["გაგაჸო", "ɡaɡaʔŏ"],  // English Wiktionary (via kaikki.org), Bats entry გაგაჸო "გაგაჸო noun — belly, stomach; IPA /ˈɡaɡaʔŏ/; inherited from Proto-Nakh *gag (cf. Chechen гай)" https://en.wiktionary.org/wiki/გაგაჸო; IPA: Wiktionary IPA; stress mark dropped to match row (ხი /xi)
+    auj: ["tədùšt", "təˈduʃt"],  // Wiktionary Appendix:Awjila Swadesh list (after van Putten 2014) "85 belly — tədùšt" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: Row convention: accent = stress, š = ʃ (təbədùqt /təbəˈduqt/)
+    tru: ["ܓܘܐ", "ɡawo"],  // English Wiktionary, Turoyo entry ܓܘܐ (ref. Shlomo Surayt) "ܓܰܘܳܐ m, pl. ܓܰܘܶܐ — (anatomy) belly; from Aramaic gawwā" https://en.wiktionary.org/wiki/ܓܘܐ; IPA: Vowel-pointed headword ܓܰܘܳܐ = g-a-w-o (row reads final -ā as -o: ܡܝܐ /maje, ܐܡܐ /emo)
+    win: ["nįįxá", "nĩːˈxa"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "belly n. nįįxá. physical somatic body part; stomach n. nįįxá." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography (įį = ĩː); word-final accent shown as stress as in the row's taaxú /taːˈxu/, hiicgé /hiːˈtʃɡe/
+    swb: ["mimba", "mimba"],  // French Wiktionary, Shimaoré entry mimba (via kaikki.org frwiktionary extract) "mimba (Shimaoré) nom commun — Ventre, sein." https://fr.wiktionary.org/wiki/mimba; IPA: Regular Shimaoré orthography; plain letters equal IPA
+    xng: ["ᠬᠡᠪᠡᠯᠢ", "keeli"],  // 華夷譯語 (Hua-Yi yiyu, 1389, Huo Yuanjie), body section, zh.wikisource "腹 客額黎" https://zh.wikisource.org/wiki/華夷譯語; IPA: Read from the Chinese transcription 客額黎 ke-e-li (Middle Mongol ke'eli, with medial b already lost). The row drops the hiatus mark (naur, daula). The surface is the conservative Uyghur-Mongol script spelling kebeli.
+    p_viet: ["*buːŋʔ", "buːŋʔ"],  // English Wiktionary, Vietnamese bụng, etymology "Inherited from Proto-Vietic *buːŋʔ ... belly" https://en.wiktionary.org/wiki/bụng; IPA: The reconstruction letters are IPA, asterisk dropped, as in the row (*ɗaːk /ɗaːk).
+    ohu: ["has", "hɒʃ"],  // Új magyar etimológiai szótár (UESz), entry has (uesz-H.pdf) "has A: 1372 u./ haſſa (JókK. 125–126) ... J: 1. 1372 u./ 'az emberi és állati törzs mellső oldalának, deréktól lefelé eső része ... | Bauch'" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Hungarian orthography as the row reads it: a = ɒ, s = ʃ (szarv /sɒrv/, hal /hɒl/).
+    txg: ["𘀟", "ʔo˧"],  // English Wiktionary 𘀟 (Tangut) "Gong Hwang-cherng: *ˑo¹; Li Fanwen 2008: *ꞏo¹ — belly, abdomen, stomach" https://en.wiktionary.org/wiki/𘀟; IPA: The glottal onset ˑ/ꞏ is written ʔ as in the row (𗉟 ʔja˧). Tone 1 is ˧.
+    pmh: ["जढर", "dʒaɖʱara"],  // English Wiktionary, Prakrit entries 𑀚𑀠𑀭 / जढर jaḍhara (kaikki.org Prakrit dump) "𑀚𑀠𑀭 (jaḍhara) noun: belly, stomach; जढर: devanagari script form of 𑀚𑀠𑀭 ('belly')" https://en.wiktionary.org/wiki/𑀚𑀠𑀭; IPA: Romanization jaḍhara from the source, converted with the row's conventions: ज = /dʒ/ as in जिब्भा /dʒibːʱaː/; retroflex ढ = /ɖʱ/.
   }
 };

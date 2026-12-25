@@ -698,6 +698,23 @@ WORDS.nail = {
     ptai: "plain",
     p_kor: "plain",
     gez: "tupr",
+    ar_jo: "tupr",
+    zh_cd: "krap",
+    zh_sc: "krap",
+    mai: "nakha",
+    mag: "nakha",
+    awa: "plain",
+    hne: "naxs",
+    sn: "plain",
+    ami: "kuskus",
+    rap: "kuskus",
+    dng: "krap",
+    myp: "plain",
+    cop: "plain",
+    pban: "plain",
+    pkar: "plain",
+    p_sit: "plain",
+    pafa: "tupr",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1365,5 +1382,22 @@ WORDS.nail = {
     ptai: ["*lep", "lep"],  // Pittayaporn 2009, Table 4-34 (Etyma with PT *C̬.l-) and Table 5-29; glossary item 29 "Gloss ‘to pull, drag’ ‘to steal’ ‘fingernail, toenail’ ‘wind’ ‘to lick’ / PT *C̬.la:kD *C̬.lakD *C̬.lepD *C̬.lɯmA *C̬.liəA" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction as printed; the row drops the unspecified C̬. presyllable and the tone letter (cf. wind *C̬.lɯmA written *lɯm in the row)
     p_kor: ["*topʰ", "topʰ"],  // StarLing Korean etymology database (EDAL, citing Nam 459, KED 1708) "Proto-Korean: *tòph Meaning: finger-nail, toe-nail Russian meaning: ноготь Modern Korean: son-thop Middle Korean: thòp" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=nail&method_meaning=substring; IPA: Tone dropped; StarLing ph = aspirated pʰ (MK thòp, modern 톱) [verifier: StarLing *tòph 'finger-nail, toe-nail' confirmed; the row writes StarLing aspirates as ʰ in the surface too (leaf *nipʰ, blood *pʰi), so surface *toph -> *topʰ.]
     gez: ["ጽፍር", "sˤəfr"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. ṣəfr (archive.org djvu text) "ṣəfr (pl. ṣafar, ʾaṣfār, ṣafrāt) ‘fingernail, claw’; ṣaf(f)ara ‘pare the nails’ ... Semitic: Ar. ẓufr, ẓufur ‘fingernail’, ... Heb. ṣippor-en ‘fingernail’, Aram.-Syr. ṭeprā, Akk. ṣupru. ETHIOPIC: Te. ṣəfər ‘fingernail’" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Row rule ṣ = sˤ (መጽአ /masˤʔa); the 6th order is ə, as in ክንፍ /kənf
+    ar_jo: ["أضفر", "ˈʔudˤfar"],  // en.wiktionary أضفر (South Levantine Arabic), via kaikki.org South Levantine Arabic extract "أضفر noun 'nail' /ʔudˤ.far/ [ˈʔʊdˤ.fɑrˤ] (ʔuḍfar)" https://kaikki.org/dictionary/South%20Levantine%20Arabic/index.html; IPA: Wiktionary phonemic IPA; stress as in the phonetic form. Same South Levantine section the row already uses for lake
+    zh_cd: ["指甲", "tsɿ˥˧ tɕia˨˩"],  // zh.wiktionary 指甲, pronunciation (四川話 zi3 jia2) "(成都話) 四川話拼音：zi3 jia2 … 國際音標：/t͡sz̩⁵³ t͡ɕia²¹/; the dialect table also gives 成都: 指甲兒, 指甲蓋蓋" https://zh.wiktionary.org/wiki/%E6%8C%87%E7%94%B2; IPA: Wiktionary Chengdu IPA [verifier: zh.wiktionary 指甲 has m-s=zi3 jia2 (Chengdu/Sichuanese), so the word and tones are confirmed. The zh_cd row writes the apical vowel as ɿ (指 in 幺指拇儿 tsɿ˥˧, 狮子 sɿ˥]
+    zh_sc: ["指甲", "tsɹ̩˥˧ tɕia˨˩"],  // zh.wiktionary 指甲, pronunciation (四川話 zi3 jia2) "(成都話) 四川話拼音：zi3 jia2; 四川話拉丁化新文字：z gia; 國際音標：/t͡sz̩⁵³ t͡ɕia²¹/" https://zh.wiktionary.org/wiki/%E6%8C%87%E7%94%B2; IPA: Wiktionary Chengdu/Sichuanese IPA, the same basis as the row's other Chengdu cells [verifier: Same source as zh_cd (m-s=zi3 jia2). The zh_sc row writes 指 and 子 with ɹ̩ (幺指拇儿 tsɹ̩˥˧, 狮子 sɹ̩˥ tsɹ̩˥˧), so the vowel is changed to match.]
+    mai: ["नह", "nəɦ"],  // Yadava et al., Maithili–Nepali–English Dictionary (archive.org scan) + IE-CoR Maithili NAIL (नाह) "नह्‌ [nah] … नङ n. fingernail, toenail; index: fingernail नख, नङ, नह [nah]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Dictionary transliteration [nah]; regular Devanagari reading as the row does (ह = ɦ, as in हाथ ɦaːtʰ)
+    mag: ["नोह", "noːɦ"],  // IE-CoR (Indo-European Cognate Relationships), Magahi NAIL "Magahi | nail | noh | नोह | phon noh" https://iecor.clld.org/; IPA: IE-CoR phonetic form, with the row's oː and ɦ (बड़गो bəɽɡoː, कुहासा kuɦaːsaː)
+    awa: ["नह", "nəh"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "नह सं० पु० नाखून;-न्नी, नाखून काटने का हथियार; नहे नह, प्रत्येक नख में (also नखून सं० पु० नाखून)" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading; the row writes ह as h (हाथ haːtʰ)
+    hne: ["नाखून", "naːkʰuːn"],  // Chhattisgarhi Bible (eBible hne), Deuteronomy 21:12 "ओकर मुड़ के बाल के मुंडन करबे अऊ ओकर नाखूनमन ला कतर देबे (-मन is the plural)" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading
+    sn: ["nzara", "nzara"],  // Shona Bible (eBible sna), Deuteronomy 21:12 "Uya naye mumba mako ugomuveura musoro, ugogurira nzara dzake" https://ebible.org/find/details.php?id=sna; IPA: Regular Shona orthography
+    ami: ["kanoos", "kanoos"],  // English Wiktionary, entry 'kanoos' (Amis), via kaikki.org Amis extract "kanoos — noun — (anatomy) fingernail; toenail (alt. form kano'os; from PMP *kaNuSkuS)" https://en.wiktionary.org/wiki/kanoos; IPA: Regular Amis orthography as the row uses it (k n o s are as written; no c/d/e/'/^ in this word), e.g. water=nanom /nanom/
+    rap: ["maikuku", "maikuku"],  // POLLEX-Online, Easter Island, NP.MAQI-KUKU (Englert, Egt; Fuentes, Fts) "Easter Island || Maikuku || Una, pezuna || (Egt); Maʔikuku || Casco, pezuna, una. Fingernail, claw (Wbr) || (Fts)" https://pollex.eva.mpg.de/entry/maqi-kuku/; IPA: transparent Rapa Nui orthography. Englert's form has no glottal stop (Fuentes has maʔikuku)
+    dng: ["зыҗя", "tsɹ̩˨˦tɕia˨˦"],  // English Wiktionary 指甲, zh-pron Dungan field "指甲 zh-pron: |dg=зы1җя1" https://en.wiktionary.org/wiki/指甲; IPA: tones 1/1 = ˨˦. зы = tsɹ̩, and җ = tɕ as in җидан /tɕi˨˦tæ̃˨˦/
+    myp: ["xopói", "ʔopói"],  // English Wiktionary translation table for 'fingernail' "* Pirahã: {{t|myp|xopói}}" https://en.wiktionary.org/wiki/fingernail; IPA: Row orthography rule x = ʔ, tone accents kept (xoái /ʔoái, baíxi /baíʔi).
+    cop: ["ⲉⲓⲃ", "iːb"],  // Coptic Dictionary Online (Crum-based lexicon, entry C882) "C882 ⲉⲓⲃ N; forms ⲉⲓⲃ (S), ⲉⲓⲉⲓⲃ (S), ⲉⲓⲉⲃ (S), ⲓⲉⲃ (B), ⲓⲏⲃ (B): hoof | claw | sting | nail" https://coptic-dictionary.org/entry.cgi?tla=C882; IPA: row rule: ⲉⲓ before a consonant = iː (row ⲉⲓⲛⲉ /iːne), ⲃ = b
+    pban: ["*-jádà", "-jádà"],  // Bantu Lexical Reconstructions 3 (BLR3, Royal Museum for Central Africa), main reconstruction 1558 "MAIN | 1558 | *-jádà | HL | N 5/6, 11/10 | finger-nail; toe-nail; claw | zones A B C D E G H J K L M R S" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR notation with tones (j&ad`a = jádà, HL), same style as the row's *-jíjɪ̀
+    pkar: ["*prcx-", "prtsx"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 191, EWK 63-64 "Proto-Kartvelian: *prcx- Russian meaning: ноготь; чесать English meaning: finger nail; to scratch Georgian: prcx-, prčx-, prcxen- Megrel: bircx- ... Svan: cxa" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=nail&method_meaning=substring; IPA: Reconstruction notation; c → ts as in the row (*cic(o)- → tsitso)
+    p_sit: ["*m-(t)syen", "m-(t)sjen"],  // STEDT etymon #512 (Matisoff; STC#074 revised) "512 | 245 records | Nail | PTB *m-(t)syen | NAIL / CLAW | STC#074; revised version of #511" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=nail&f=; IPA: PTB notation; y → j as in the row (*ti(y) → ti(j))
+    pafa: ["*č̣ipar-", "tʃʼipar"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *č̣ipar- Meaning: finger nail Semitic: *t_̣ip(V)r- 'finger nail' ... South Cushitic: *č̣araf- 'finger nail'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=nail&method_meaning=substring; IPA: Reconstruction notation; dotted (glottalic) consonant → ejective as in the row (*c̣ir → tsʼir, *ḳas- → kʼas)
   }
 };

@@ -807,6 +807,27 @@ WORDS.road = {
     tvl: "zalan",
     wym: "wegaz",
     ptai: "plain",
+    sg: "plain",
+    kri: "raido",
+    tiv: "plain",
+    bew: "zalan",
+    mad: "plain",
+    bug: "plain",
+    yue_zs: "lu",
+    pt_cv: "strata",
+    de_lu: "strata",
+    fr_lu: "rupta",
+    rue: "dorga",
+    an: "camminus",
+    chf: "beeh",
+    shp: "plain",
+    pbb: "plain",
+    fax: "plain",
+    ar_ye: "tariq",
+    cmg: "plain",
+    xng: "plain",
+    uby: "plain",
+    pmh: "marga",
   },
   family2: {
     zh_jn: "lu",
@@ -1606,5 +1627,26 @@ WORDS.road = {
     tvl: ["alatuu", "alatuː"],  // POLLEX-Online entry hala, Tuvalu reflex 'Ala/tuu | Road, path (Rby)' "hala | Tuvalu | Ala/tuu | Road, path | (Rby)" https://pollex.org.nz/entry/hala/; IPA: Row orthography, letters read as written [verifier: POLLEX gives the Tuvalu form as Ala/tuu, which is the compound alatuu, not bare ala. In this row, uu is long ː (tuu /tuː/, fakamuu /fakamuː/).]
     wym: ["wag", "vak"],  // pl.wiktionary 'wag' (język wilamowski), Gara audio; variant waeǵ, ref. Latosiński 1909 p.286 "wag — rzeczownik, rodzaj męski: (1.1) droga; ortografie: waeǵ • vǡḱ • wȧg; por. niem. Weg" https://pl.wiktionary.org/wiki/wag; IPA: Row orthography: w = v (wynd /vɪnt/), final devoicing g→k (aojg /aɔjk/, fretaog /ˈfrɛtaɔk/)
     ptai: ["*ʰrwɤn", "ʰrwɤn"],  // Pittayaporn 2009 via lexibank ABVD Proto-Tai (lang 698) and en.Wiktionary Thai หน etymology "ABVD 698 '6_roadpath,*ʰrwɤn A'; Wiktionary หน: 'tai-pro|*ʰrwɤnᴬ||road'" https://en.wiktionary.org/wiki/หน; IPA: Reconstruction notation with the tone letter dropped, as the row does (*ʰlaŋ, *ʰluəŋ)
+    sg: ["lêgë", "leɡe"],  // GATITOS en_sg.tsv (road\tlege) + SIL Webonary Sango dictionary lêgë [le.ge] chemin/route "road lege; path lege" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_sg.tsv; IPA: Sango spelling read letter for letter, without tones [verifier: Confirmed. Webonary gives lêgë with the phonetic form le.ge, which settles e and not ɛ. The surface is written with the dictionary's tone marks to match the row]
+    kri: ["rod", "rod"],  // GATITOS en_kri.tsv "road rod; path rod" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling
+    tiv: ["gbenda", "ɡbenda"],  // GATITOS en_tiv.tsv "road gbenda" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tiv.tsv; IPA: Tiv spelling read letter for letter (row kokombo kokombo)
+    bew: ["jalan", "dʒalan"],  // GATITOS en_bew.tsv "road jalan ; jalanan; path jalan" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: j = dʒ (row jakun dʒakun)
+    mad: ["jhâlân", "dʒʱɤlɤn"],  // GATITOS en_mad.tsv "road jhâlân" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_mad.tsv; IPA: row rules â = ɤ and aspirated h = ʱ (bhudhâjâ bʱuɖʱɤdʒɤ)
+    bug: ["laleng", "laleŋ"],  // GATITOS en_bug.tsv "road laleng; path laleng" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bug.tsv; IPA: ng = ŋ (row meong meoŋ)
+    yue_zs: ["路", "lu˧˧"],  // MCPDict 中山 路 lu3; Wiktionary dialect synonyms of 路 'road; path' (Module:dialect synonyms/zh/路: Cantonese points 路) "中山 路 lu3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/%E8%B7%AF; IPA: Zhongshan tone 3 = ˧˧, the same as the Han Map yue_zs values for 四 si˧˧ and 二 ŋi˧˧ (MCPDict tone 3)
+    pt_cv: ["estrada", "iʃˈtɾadɐ"],  // Dicionário Priberam (pt-pt) estrada + en.Wiktionary estrada (via kaikki) "Priberam: "estrada nome feminino 1. Caminho geralmente alcatroado ou empedrado que vai de um ponto a outro, onde podem transitar veículos, pessoas ou animais"; Wiktionary: road, IPA /(i)ʃˈtɾa.dɐ/" https://dicionario.priberam.org/pt-pt/estrada; IPA: Wiktionary Portugal IPA, same as pt row iʃˈtɾadɐ
+    de_lu: ["Straße", "ˈʃtʁaːsə"],  // Duden online Straße + en.Wiktionary Straße (via kaikki) "Duden: "befestigter Verkehrsweg für Fahrzeuge und (besonders in Städten, Ortschaften) Fußgänger"; Wiktionary: street; road, IPA /ˈʃtʁaːsə/" https://www.duden.de/rechtschreibung/Strasze; IPA: Wiktionary IPA; Standard German row, same as de row
+    fr_lu: ["route", "ʁut"],  // Larousse en ligne route + en.Wiktionary route (via kaikki) "Larousse: "route 1. Voie de communication terrestre carrossable établie en dehors des agglomérations"; Wiktionary: road, IPA /ʁut/" https://www.larousse.fr/dictionnaires/francais/route; IPA: Wiktionary IPA; Standard French row, same as fr/fr_be/fr_ch
+    rue: ["дорога", "doˈroha"],  // И. Керча, Русско-русинский словарь (2012), archive.org RussianRusyn2012 (vol. 1), entry дорога; en.Wiktionary 'road' translation table rue доро́га "Kercha: "дорога =дорога; драга (обл); *(асфальтовая) =Асфалтка"; Wiktionary table: "rue | доро́га | doróha"" https://archive.org/details/RussianRusyn2012; IPA: Stress from Wiktionary доро́га; г = h as row's нога /ˈnoha, голова /hoˈlova
+    an: ["camín", "kaˈmin"],  // Aragonario, diccionario castellano–aragonés (Gobierno de Aragón) "camino — sustantivo masculino (s. m.) camín, camino, carrerón, endrezera" https://aragonario.aragon.es/search/?q=camino&l=es-ar; IPA: Aragonese spelling is regular: c before a = /k/, and the written accent marks final stress, matching the row's stress-marked style (augua /ˈawɡwa/)
+    chf: ["bij", "bih"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL, Vocabularios Indígenas 36, 1997), via archive.org "camino m bij ... su camino u biji, u bijle" https://archive.org/details/chontaltabascodiccionario; IPA: Row orthography j=/h/ (jaʼ /haʔ/)
+    shp: ["bai", "bai"],  // Loriot, Lauriault & Day, Diccionario Shipibo–Castellano (Serie Lingüística Peruana 31, ILV 1993), via archive.org "bai s. bain 1: trocha ... 2: carretera" https://archive.org/details/shipibodiccionario; IPA: Transparent spelling
+    pbb: ["dxiʼj", "dʲiʔh"],  // Slocum, Gerdel & Cobo, Diccionario Páez–Español, Español–Páez (ILV Colombia), via archive.org "dyi'j (s) el camino ... Dyi'j peesune'nga." https://archive.org/details/paezdiccionario; IPA: Old y after a consonant = palatalisation, written x in the row's modern orthography (ipx /ipʲ/, dxikthe /dʲiktʰe/); ' = /ʔ/
+    fax: ["camiñu", "kaˈmiɲu"],  // Miroslav Valeš, Diccionariu de A Fala: lagarteiru, mañegu, valverdeñu (CIDLeS, web ed. Nov 2022) "camino m. camiñu [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The dictionary says the ACANF spelling fully specifies pronunciation (ñ=/ɲ/, c=/k/); stress follows Spanish-type accent rules
+    ar_ye: ["طريق", "tˤariːɡ"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "Tariig (Turug) way; road" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription: T = /tˤ/, ii = /iː/, g = /ɡ/ (ق).
+    cmg: ["ᠵᠠᠮ / ᠮᠥᠷ", "dʒam / mør"],  // English Wiktionary Mongolian зам (mn-noun|ᠵᠠᠮ) 'way, road'; StarLing Mongolic etymology database (EDAL) *mör, Written Mongolian mör (L 548) "зам {{mn-noun|ᠵᠠᠮ}} # way, road; Proto-Mongolian: *mör | Meaning: road, track | Written Mongolian: mör (L 548)"; IPA: script reading per row rule (ǰ → dʒ as in ᠭᠠᠵᠠᠷ ɡadʒar; ö → ø as in ᠵᠡᠭᠦᠨ dʒeɡyn)
+    xng: ["ᠮᠥᠷ", "mør"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget) "Proto-Mongolian: *mör | Meaning: road, track | Written Mongolian: mör (L 548) | Middle Mongolian: mor (HY 4, SH), mor (IM), mur (MA)"; IPA: Secret History / Hua-yi yiyu form mör (Haenisch-style 'mor' = mör); script as row (Uyghur-Mongolian)
+    uby: ["məğʲa", "məʁʲa"],  // English Wiktionary Ubykh мыӷьа (kaikki.org Ubykh dump) "мыӷьа (məğʲa) [məʁʲa] noun: route, road, path"; IPA: IPA printed in the source
+    pmh: ["मग्ग", "maɡːa"],  // Wiktionary Prakrit 𑀫𑀕𑁆𑀕 magga (kaikki.org Prakrit dump; Maharastri declension template pra-mah-decl-noun) "𑀫𑀕𑁆𑀕 (magga, मग्ग) m. — road, way, path. Inherited from Ashokan Prakrit 𑀫𑀕 (maga)"; IPA: Regular Devanagari reading, geminate ː as in अग्गि aɡːi
   }
 };

@@ -692,6 +692,13 @@ WORDS.kiss = {
     p_sit: "plain",
     pmng: "plain",
     p_dra: "plain",
+    kha: "sound",
+    pt_cv: "sound",
+    sah: "plain",
+    fax: "sound",
+    yur: "plain",
+    uby: "plain",
+    xct: "plain",
   },
 
   family2: {
@@ -1319,6 +1326,13 @@ WORDS.kiss = {
         p_sit: "plain",
         pmng: "plain",
         p_dra: "muttu",
+        kha: "plain",
+        pt_cv: "kus",
+        sah: "plain",
+        fax: "basium",
+        yur: "plain",
+        uby: "plain",
+        xct: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1950,5 +1964,12 @@ WORDS.kiss = {
     p_sit: ["*m-pup", "m-pup"],  // STEDT (Matisoff), etymon #3450 "[3450,83,"Breast",...,"m-pup ⪤ pip","KISS / SUCK / SUCKLE",2,"PTB"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=kiss; IPA: STEDT protoform as written, hyphen kept (*m-kul → m-kul). First alternant.
     pmng: ["*oǯu-", "odʒu"],  // Starostin, Tower of Babel Mongolic etymology database (/data/alt/monget) "Proto-Mongolian: *oǯu- Meaning: 1 to kiss 2 penis. Written Mongolian: oǯu-, oǯi- 1 (L 626). Middle Mongolian: oǯu- 1 (IM), uǯa- 1 (MA)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=kiss&method_meaning=substring; IPA: Reconstruction notation. ǯ is written dʒ, as in the row's *ǰïgasun /dʒiɡasun
     p_dra: ["*mud-", "mud"],  // Starostin, Tower of Babel Dravidian etymology database (/data/drav/dravet) "Proto-Dravidian: *mud- Meaning: kiss. Proto-South Dravidian: *mudd-; Proto-Telugu: *mudd-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=kiss&method_meaning=substring; IPA: Reconstruction notation as printed
+    kha: ["doh", "doʔ"],  // U Nissor Singh, Khasi-English Dictionary (1906), archive.org khasienglishdict00singrich "Doh, v. to kiss. [Imit. doh-dait.] — ka, n. flesh, meat." https://archive.org/details/khasienglishdict00singrich; IPA: Final h=ʔ as in the row (baroh /baroʔ/). A bare verb root fills the cell, as in the isolating vi hôn / km ថើប / my နမ်း rows.
+    pt_cv: ["beijo", "ˈbɐjʒu"],  // Dicionário Priberam (pt-pt) beijo + en.Wiktionary beijo (via kaikki) "Priberam: "beijo nome masculino 1. Toque de lábios, pressionando ou fazendo leve sucção, geralmente em demonstração de amor"; Wiktionary: kiss (touch with the lips), IPA /ˈbɐj.ʒu/ (Portugal)" https://dicionario.priberam.org/pt-pt/beijo; IPA: Wiktionary Portugal IPA, same as pt row (row uses European Portuguese IPA)
+    sah: ["убурааһын", "uburaːˈhɯn"],  // SakhaTyla.ru Russian–Yakut dictionary 'поцелуй' + ru.Wiktionary поцелуй translation table "SakhaTyla: "поцелуй м. убурааһын ... поцеловать сов. кого-что убураа"; ru.wiktionary поцелуй: "|sah=[[убурааһын]]"" https://sakhatyla.ru/translate?q=поцелуй; IPA: Regular Sakha orthography as the row uses it: аа = aː (хаан /xaːn), һ = h (эһэ /eˈhe), ы = ɯ (кыра /kɯˈra); final stress as in row (улахан /ulaˈxan)
+    fax: ["beixhu", "ˈbejʒu"],  // Valeš, Diccionariu de A Fala (2022) "beso m. beixu [V], beixhu [LM]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The dictionary's sibilant table: XH = /ʒ/ (prepalatal voiced, LM). The row is L/M (mother mairi [LM])
+    yur: ["negechkwekʼ", "neɣetʃkʷekʼ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'kiss' "negech kiss, neck, smooch, kiss; negechkwek' I kiss" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row conventions: g→ɣ (hoogech /hɔːɣetʃ/), ch→tʃ, kw→kʷ (rookw /ɹɔːkʷ/), 1sg -ekʼ verb form like nepekʼ
+    uby: ["gʷədź", "ɡʷədʑ"],  // English Wiktionary, Ubykh гәыӡь (kaikki.org Ubykh extract) "гәыӡь (gʷədź) verb: to kiss [ɡʷədʑ]. Cognate with Abkhaz агәыӡра" https://en.wiktionary.org/wiki/гәыӡь; IPA: Wiktionary IPA. The surface is the Latin romanization, as in the row (bzə, dwa).
+    xct: ["འོ", "o"],  // Jäschke 1881, A Tibetan-English Dictionary, s.v. 'o (II. sbst.) "'o ... II. sbst. 1. ... kiss, 'o byed-pa to kiss Lt., kha-la on the mouth Pth.; ... 'o bton-ba Cs." https://archive.org/details/tibetanenglishdi00jaesuoft; IPA: The noun 'kiss' (the verb is 'o byed-pa), marked literary (Lt.). The a-chung base carries the vowel o; read /o/ under the row's transliteration practice.
   },
 };

@@ -772,6 +772,9 @@ WORDS.wednesday = {
     shy: "plain",
     fon: "plain",
     ltg: "count",
+    arq: "count",
+    ksh: "middle",
+    moh: "other",
   },
   routes: {
     god: {"color":"#db2777","emoji":"🐦‍⬛","en":"Woden's day (Wednesday, woensdag, onsdag)","ja":"ウォーデンの日（Wednesday, woensdag, onsdag）","ko":"보탄의 날 (Wednesday, woensdag, onsdag)","zh":"沃登之日（Wednesday、woensdag、onsdag）","yue":"沃登嘅日（Wednesday、woensdag、onsdag）","vi":"ngày của thần Woden (Wednesday, woensdag, onsdag)","th":"วันของเทพโวเดน (Wednesday, woensdag, onsdag)","id":"hari Dewa Woden (Wednesday, woensdag, onsdag)","hi":"वोडेन का दिन (Wednesday, woensdag, onsdag)","de":"Wodans Tag (Wednesday, woensdag, onsdag)","fr":"jour de Wotan (Wednesday, woensdag, onsdag)","it":"giorno di Wotan (Wednesday, woensdag, onsdag)","es":"día de Wotan (Wednesday, woensdag, onsdag)","pt":"dia de Wotan (Wednesday, woensdag, onsdag)","ru":"день Вотана (Wednesday, woensdag, onsdag)","uk":"день Вотана (Wednesday, woensdag, onsdag)","ar":"يوم وودن (Wednesday, woensdag, onsdag)","he":"יומו של וודן (Wednesday, woensdag, onsdag)","sw":"siku ya Woden (Wednesday, woensdag, onsdag)"},
@@ -1482,5 +1485,8 @@ WORDS.wednesday = {
     shy: ["ahad", "ahad"],  // French Wiktionary, entry 'ahad' (chaoui), Catégorie:Jours de la semaine en chaoui (acer, ahad, amhad, aram, arim, sad, sam), Lingua Libre audio from Batna "ahad # Mercredi." https://fr.wiktionary.org/wiki/ahad; IPA: Plain orthography; the same category already gives this row sad, sam and acer
     fon: ["Azǎngagbe", "azã̌ɡaɡbe"],  // French Wiktionary, entry 'Azǎngagbe' (Fon), Catégorie:Jours de la semaine en fon, Lingua Libre audio (Bénin) "Azǎngagbe # Mercredi." https://fr.wiktionary.org/wiki/Az%C7%8Engagbe; IPA: Row rules: a vowel before n is nasalised and gb = ɡb, as in row Axɔ́súzángbé /axɔ́súzã́ɡbé/ and zǎnzǎnhwe /zã̌zã̌ɦʷe/
     ltg: ["trešdīne", "ˈtrʲæʒdʲiːnʲæ"],  // Russian Wiktionary entry trešdīne (Latgalian, via kaikki ruwiktionary) "trešdīne: среда (день недели)" https://ru.wiktionary.org/wiki/trešdīne; IPA: row's Latgalian orthography rule (r before e palatalised, e=/æ/, final -e=/æ/); š→ʒ before d as in Latvian trešdiena /ˈtrɛʒdiɛna/
+    arq: ["لاربعا", "larbʕa"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Mercredi, نهار لاربعا nehar larbäa (cf. Mardi, nehar ettelata)"; IPA: Ben Sedira's transcription larbäa; nehar 'day of' left out
+    ksh: ["Mettwoch", "ˈmɛtvɔx"],  // de.wiktionary 'Mittwoch' translations (Kölsch line); ksh.wikipedia article 'Mettwoch'; en.wiktionary 'Mettwoch' (Central Franconian) for the pronunciation "de.wikt Mittwoch: "*[[Kölsch]]: [[Mettwoch]]"; ksh.wikipedia: "Dä Mettwoch, Medvoch, oddo Wuunßdaach eß dä dette Daach enn_dor Woch"; en.wikt: IPA /ˈmetˌʋɔx/ — [[Wednesday]]" https://en.wiktionary.org/wiki/Mettwoch; IPA: The source gives /ˈmetˌʋɔx/. I wrote it with the row's conventions: short e as ɛ (Fesch /fɛʃ/) and w as v (schwatz /ʃvats/). The secondary stress mark is dropped.
+    moh: ["Soséhne", "soséhne"],  // English Wiktionary, Mohawk entry 'Soséhne' (via kaikki.org Mohawk dump) "Soséhne: Wednesday. From the locative of Só꞉se ('Joseph'), in relation to Saint Joseph's Day" https://en.wiktionary.org/wiki/Soséhne; IPA: regular Mohawk orthography the row uses (accent kept as in óniehte /ónjehte/); no nasal vowel or voicing context in this word
   },
 };

@@ -618,6 +618,21 @@ WORDS.ice = {
     tvl: "isa",
     fit: "jane",
     p_jpn: "plain",
+    quc: "plain",
+    gsw_als: "isa",
+    ibg: "gelu",
+    fj: "isa",
+    ksh: "isa",
+    her: "plain",
+    lld: "plain",
+    bbl: "plain",
+    slr: "bur",
+    eve: "plain",
+    win: "plain",
+    rtm: "plain",
+    kw: "plain",
+    xct: "plain",
+    pmh: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1206,5 +1221,20 @@ WORDS.ice = {
     tvl: ["aisa / poloka", "aisa / poloka"],  // A Dictionary of the Tuvaluan Language & Culture (Kinjo Gakuin, tuvalu.aa-ken.jp) "aisa n. 1. ice 名 1. 氷 n. 2. refrigerator, freezer ... [E] ice; poloka n. 1. ice 名 1.氷 adj./v. 2. frozen" https://tuvalu.aa-ken.jp/en/search/?jpneng_word=%E6%B0%B7&lang=EN; IPA: regular orthography, as row samples
     fit: ["jää", "jæː"],  // Meänkieli–svenska–meänkieli ordbok (Isof / Svenska Tornedalingars Riksförbund), sprakresurser.isof.se/meankieli/i_swefit.xml "<l pos="s">is</l> → <t>jää</t>" https://sprakresurser.isof.se/meankieli/i_swefit.xml; IPA: regular Finnic orthography following the row's style (äiti /ˈæiti, initial stress, ː for doubled vowels) [verifier: Confirmed: is → jää. The IPA needs a fix because the row puts no stress mark on one-syllable words (maa /mɑː, kuu /kuː). So /jæː, not /ˈjæː.]
     p_jpn: ["*pi", "pi"],  // StarLing Japanese etymology database (japet), after Martin 1987 "Proto-Japanese: *pìjá-, *pì ... Meaning: 1 to freeze 2 ice, hail. Old Japanese: pji 2 Middle Japanese: fìja- 1, fì 2" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\japet&text_meaning=ice; IPA: Segmental reconstruction of the noun *pì; accent mark left out as in the rest of the row
+    quc: ["abäj tew", "aːɓax teːʋ"],  // en.wiktionary abäj tew (Kʼicheʼ) via kaikki.org Kʼicheʼ dump "abäj tew noun /aːˈɓax tʰeːʋ/ — ice" https://en.wiktionary.org/wiki/abäj_tew; IPA: Wiktionary phonemic IPA; stress mark and aspiration left out to match the row (tijow tixow, ukʼaaj ukʼaːx)
+    gsw_als: ["Iss", "is"],  // Wiktionary Appendix:Alsatian Swadesh list; de.wiktionary Eis (gsw Iis) "165 ice: Iss" https://en.wiktionary.org/wiki/Appendix:Alsatian_Swadesh_list; IPA: Regular Alsatian spelling (short vowel before a double consonant)
+    ibg: ["yelo", "jelo"],  // Wiktionary Appendix:Malayo-Polynesian Swadesh lists (Ibanag column) "165 ice ... Ibanag: yelo" https://en.wiktionary.org/wiki/Appendix:Malayo-Polynesian_Swadesh_lists; IPA: y = j, as in the row's yena /jena
+    fj: ["aisi", "aisi"],  // Wiktionary Appendix:Fijian Swadesh list "165 ice: aisi waicevata" https://en.wiktionary.org/wiki/Appendix:Fijian_Swadesh_list; IPA: Regular Fijian orthography (vowels as written)
+    ksh: ["Ies", "iːs"],  // English Wiktionary, Central Franconian 'Ies' (via kaikki.org) "Ies noun (Ripuarian, neuter) — ice; ice cream /iːs/ (contrast Moselle-Franconian Eis /ei̯s/)" https://en.wiktionary.org/wiki/Ies; IPA: Wiktionary IPA
+    her: ["omakende", "omakende"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Ice, n. Oma-kende; a piece of —, e-kende." https://archive.org/details/11646920bsb; IPA: Read as written, like the row (omeva /omeva/)
+    lld: ["dlacia", "ˈdlatʃa"],  // Videsott, Vocabolar dl ladin leterar (2020), Wikisource, entry 'glacia' "glacia … gad. dlacia mar. dlacia Badia dlacia grd. dlacia fas. giacia … s.f. … acqua nello stato di aggregazione solido … Ⓘ ghiaccio Ⓓ Eis" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/G; IPA: Regular Gherdëina spelling as the row already uses it: dl as in urëdla /uˈrədla/, cia = /tʃa/ as in bocia /ˈbotʃa/, stress on the penultimate syllable. en.Wiktionary (Kaikki) also lists Ladin dlacia 'ice'.
+    bbl: ["ფშა", "pʃa"],  // English Wiktionary Bats entry ფშა (kaikki.org Bats dump) "ფშა noun /ˈpʃa/: ice. Inherited from Proto-Nakh *pša" https://en.wiktionary.org/wiki/ფშა; IPA: Wiktionary IPA /ˈpʃa/, stress mark dropped as in the row (ხი /xi/)
+    slr: ["muz", "muz"],  // English Wiktionary Salar entry muz (kaikki.org Salar dump) "muz noun /muz/, /mɨz/: ice" https://en.wiktionary.org/wiki/muz; IPA: Wiktionary IPA (first variant)
+    eve: ["вөкес", "vøkes"],  // English Wiktionary Even entry вөкес (kaikki.org Even dump); IPA by the row's regular Cyrillic reading (в = v, ө = ø) "вөкес (wökes) noun: ice" https://en.wiktionary.org/wiki/вөкес; IPA: Romanization wökes given in the entry; regular Even Cyrillic as the row reads it (мө /mø/, эгден /əɡdʒen/) [verifier: вөкес noun 'ice' is confirmed in the enwiktionary Even dump, but the dump gives no IPA. The row always reads Cyrillic в as v, never w (тинив /tiniv/, ме̄вун /me]
+    win: ["nų́ųx", "nũːx"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "ice n. nų́ųx. physical mass — ...all the ice will melt." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (ų nasal, doubled long, x=x)
+    rtm: ["mạtit mamasa", "mɔtit mamasa"],  // Howard, English–Rotuman Wordlist (Churchward-based) "ice, hail — mạtit mamasa" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography (ạ=ɔ; cf. row cold mạtiti /mɔtiti, dry mamasa)
+    kw: ["yey", "jɛɪ"],  // English Wiktionary (Kaikki Cornish extract), entry yey "yey (noun) — ice" https://en.wiktionary.org/wiki/yey; IPA: row orthography rule: ey = /ɛɪ/, y- = /j/ (cf. row yeyn /jɛɪn, keyn /kɛɪn)
+    xct: ["འཁྱགས་པ", "kʰjakspa"],  // Kaikki/Wiktionary Tibetan འཁྱགས་པ ('khyags pa) "འཁྱགས་པ ('khyags pa) noun: ice" https://kaikki.org/dictionary/Tibetan/; IPA: the row's reading of the written form (འབྲུག → bruk with 'a-prefix dropped; dgu tshigs → dɡutsʰiks with -gs → -ks)
+    pmh: ["हिम", "hima"],  // Wiktionary/Kaikki Prakrit 𑀳𑀺𑀫 (hima) "𑀳𑀺𑀫 (hima, हिम) noun: dew; ice, snow; cold, coldness" https://en.wiktionary.org/wiki/𑀳𑀺𑀫; IPA: transliteration, same as the row's snow हिम hima (one word for ice and snow)
   }
 };

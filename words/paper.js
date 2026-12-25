@@ -845,6 +845,14 @@ WORDS.paper = {
     atj: "plain",
     nrf_gg: "papyrus",
     nan_pn: "chinese",
+    zh_sc: "chinese",
+    zh_jh: "chinese",
+    zh_lz: "chinese",
+    zh_zz: "chinese",
+    pmy: "charta",
+    lld: "papyrus",
+    pmng: "caxasun",
+    p_kor: "tyohoy",
   },
   family2: {
     sd: "kaghaz",
@@ -1674,5 +1682,13 @@ WORDS.paper = {
     atj: ["masinahikanickwemokw", "masinahikaniʃkwemokʷ"],  // French Wiktionary Atikamekw masinahikanickwemokw (kaikki.org frwiktionary Atikamekw extract) "masinahikanickwemokw — nom: Du papier." https://fr.wiktionary.org/wiki/masinahikanickwemokw; IPA: Row orthography: c = ʃ, final kw = kʷ, as row masinahikan /masinahikan/
     nrf_gg: ["papier", "paˈpje"],  // English Wiktionary Norman papier, labelled Guernsey (kaikki.org Norman dump) "papier (Guernsey) masculine: paper" https://en.wiktionary.org/wiki/papier; IPA: Row orthography: -ier = je as row mangier /mɑ̃ˈʒje/, marchier /marˈʃje/
     nan_pn: ["紙", "tsua˦˦˥"],  // Timothy Tye, English–Penang Hokkien vocabulary + MCPDict 檳城閩南話 "paper : (noun) cua4 [tsua]; MCPDict 檳城: 紙 tsua3" https://www.penang-traveltips.com/hokkien/eph.htm; IPA: Tone 3 = ˦˦˥ as row 水 tsui˦˦˥
+    zh_sc: ["纸", "tsɹ̩˥˧"],  // en.wiktionary Module:dialect synonyms/zh/紙 (Chengdu) + MCPDict 成都 紙 tsɿ3 "["Chengdu"] = { "紙" }; MCPDict 成都 紙 tsɿ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/紙; IPA: MCPDict Chengdu, tone 3=˥˧ in this row [verifier: Dial-syn lists 紙 for Chengdu and MCPDict 成都 has 紙 tsɿ3, both confirmed. But zh_sc writes the apical vowel as ɹ̩ (四 sɹ̩˨˩˧, 种子 tsɹ̩˥˧), not ɿ.]
+    zh_jh: ["纸", "tʂʅ˨˩˨"],  // en.wiktionary Module:dialect synonyms/zh/紙 (Jianghuai: Yangzhou, Hefei) + MCPDict 南京 "["Yangzhou"] = { "紙" }, ["Hefei"] = { "紙" }; MCPDict 南京 紙 tʂʅ3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/紙; IPA: MCPDict Nanjing, 上声 ˨˩˨ as the row writes it
+    zh_lz: ["纸", "tʂʅ˦˦˨"],  // MCPDict 蘭州 "紙 tʂʅ3" https://github.com/osfans/MCPDict; IPA: MCPDict Lanzhou, tone 3=˦˦˨. Dial-syn leaves Lanzhou blank; every other Mandarin point has 紙
+    zh_zz: ["纸", "tʂʅ˥˧"],  // MCPDict 開封 "紙 tʂʅ3" https://github.com/osfans/MCPDict; IPA: MCPDict Kaifeng, tone 3=˥˧. Dial-syn leaves Zhengzhou/Kaifeng blank; every other Mandarin point has 紙
+    pmy: ["kertas", "kɛrˈtɐs"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "kertas kɛ̞r.ˈtɐs n paper" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA (lowering diacritic dropped)
+    lld: ["papier", "paˈpjer"],  // Vocabolar dl ladin leterar, Wikisource, entry papier "papier ... grd. papier ... Ⓘ carta Ⓓ Papier" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/P; IPA: -ier as in the row's inier /iˈnjer/
+    pmng: ["*čaɣalsu", "tʃaɣalsu"],  // Starostin, Tower of Babel / StarLing, Mongolic etymology database (monget) "Proto-Mongolian: *čaɣal-su Meaning: paper. Written Mongolian: čaɣasu(n), čaɣalsun; Middle Mongolian: ča'alsun (HY 20, SH); Khalkha: cās; Kalmuck: cāsṇ"; IPA: reconstruction notation, with č read as tʃ (the source writes a morpheme hyphen: *čaɣal-su)
+    p_kor: ["*cyohʌi", "tʃjohʌi"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 432, KED 1486 "Proto-Korean: *čjòhắi ; Meaning: paper ; Modern Korean: čoŋi ; Middle Korean: čjòhắi" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=paper; IPA: Starostin notation; tone accents dropped, č → tʃ and ă → ʌ as in the row (*koc → kotʃ, *mʌzʌm) [verifier: Confirmed: koret has *čjòhắi 'paper' (Modern Korean čoŋi). The row keeps no tone or length marks in koret-derived surfaces. It writes č as c, ă as ʌ and j as y ]
   },
 };

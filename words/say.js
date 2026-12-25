@@ -719,6 +719,24 @@ WORDS.say = {
     pkar: "plain",
     akk: "plain",
     nmn: "plain",
+    zh_tj: "shuo",
+    hil: "plain",
+    bik: "plain",
+    tum: "plain",
+    kg: "plain",
+    ki: "plain",
+    bci: "plain",
+    kri: "sekw",
+    dyu: "plain",
+    bug: "plain",
+    efi: "plain",
+    ho: "plain",
+    enq: "plain",
+    nv: "plain",
+    cak: "plain",
+    itz: "plain",
+    txg: "plain",
+    h_tagalog: "plain",
   },
   family2: {
     zh_tw: "jiang",
@@ -1423,5 +1441,23 @@ WORDS.say = {
     pkar: ["*ṭuw-", "tʼuw"],  // English Wiktionary Reconstruction:Proto-Kartvelian/ṭuw-, citing Fähnrich KEW p. 408 "Root: to speak, say. Descendants: Old Georgian ტუვა, Laz იტუჲ, Svan ლიტუ̄ლი. Ref: KEW page 408" https://en.wiktionary.org/wiki/Reconstruction:Proto-Kartvelian/ṭuw-; IPA: Row convention: dot-under ejective → ʼ (cf. *c̣q̇al- /tsʼqʼal), hyphen dropped in IPA
     akk: ["𒂵𒁍𒌑𒌝", "qabuːm"],  // English Wiktionary qabûm (Akkadian) "qabûm verb: to say, tell, speak, report, recite … phon=𒂵𒁍𒌑𒌝 qa₂-bu-u₂-um; sum=𒅗 DUG₄" https://en.wiktionary.org/wiki/qabûm; IPA: Normalised qabûm read regularly (û = uː)
     nmn: ["tám", "tam"],  // StarLing Taa etymology database (xooet), Traill 1994 p.155 "Proto-Taa: *tám Meaning: to say it, mean !Xoong: tám References: Traill 155" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/bush/xooet&text_meaning=to%20say; IPA: tone dropped as in row
+    zh_tj: ["说", "suo˨˩"],  // en.wiktionary Module:dialect synonyms/zh/說 (Tianjin) + MCPDict 天津 (天津话音档) "export.meaning = "to say, to speak"; ["Tianjin"] = { "說" }; MCPDict 天津: 説 ʂuo1 (1) / suo1 (2)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/說; IPA: MCPDict 天津 陰平 reading; the row writes Tianjin 陰平 as ˨˩ (灰 xuei˨˩) and uses the s- variant for retroflexes (水 suei˩˧), so suo˨˩
+    hil: ["hambal", "ˈhambal"],  // en.wiktionary 'hambal' (Hiligaynon) + GATITOS en_hil.tsv "Wiktionary: '{{hil-verb|hámbal}} # to say, to talk, to speak'; GATITOS: 'say hambal'" https://en.wiktionary.org/wiki/hambal; IPA: stress from Wiktionary's accented headword hámbal; row style (hugas ˈhuɡas)
+    bik: ["sabi", "ˈsabi"],  // en.wiktionary 'sabi' (Central Bikol) + GATITOS en_bik.tsv "Wiktionary: '{{bcl-verb|sábi|pl=sarabi}} # to say'; GATITOS: 'say sabi'" https://en.wiktionary.org/wiki/sabi; IPA: stress from the accented headword sábi; row style (hugas ˈhuɡas)
+    tum: ["kuyowoya", "kujowoja"],  // GATITOS en_tum.tsv "say yowoya" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tum.tsv; IPA: row's ku- infinitive (kurya, kuseka); y = j
+    kg: ["kutuba", "kutuba"],  // GATITOS en_kg.tsv "say kutuba" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kg.tsv; IPA: Kikongo spelling read letter for letter; row ku- infinitive (kudia, kunua)
+    ki: ["kuuga", "kuːɣa"],  // GATITOS en_ki.tsv "say kuuga" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ki.tsv; IPA: row rules g = ɣ (gũtheka ɣoðɛka); a double vowel is long (kĩĩhuruta keːhuɾuːta)
+    bci: ["kan", "kã"],  // GATITOS en_bci.tsv "say kan" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bci.tsv; IPA: row rule: a final n nasalises the vowel (nɔn nɔ̃)
+    kri: ["se", "se"],  // GATITOS en_kri.tsv "say se" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling
+    dyu: ["fɔ", "fɔ"],  // GATITOS en_dyu.tsv "say fɔ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_dyu.tsv; IPA: Dyula spelling read letter for letter, without tones, as the row does
+    bug: ["makkeda", "makkəda"],  // GATITOS en_bug.tsv "say makkeda" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bug.tsv; IPA: unaccented e = ə (row ellung əlːuŋ); kk kept as the row's makkae makkae
+    efi: ["dọhọ", "dɔhɔ"],  // Rev. F. X. Una, Efik Language, verb list and usage note on TIN and DOHO; archive.org efiklanguage00unafrich "Doho — say ... Tin means 'tell' and may not be used to translate 'say'. Doho means say but it is not as rigid as 'tin'." https://archive.org/details/efiklanguage00unafrich; IPA: Efik ọ = /ɔ/, the same as the row's mmọñ /m̩mɔŋ/. The OCR dropped the dots under the vowels; the standard spelling dọhọ appears in the Efik Bible (ọdọhọ 'he said')
+    ho: ["gwau", "ɡwau"],  // Dutton & Voorhoeve, Beginning Hiri Motu (Pacific Linguistics D-24, 1974), vocabulary and English finder list "gwau, gwo (W go) to say. Often introduces a quotation ... / finder list: say, to gwau" https://openresearch-repository.anu.edu.au/items/000a6b42-aa99-4c9f-b7bc-07835183db48; IPA: Phonemic Hiri Motu orthography, as the row uses it (ranu /ranu/).
+    enq: ["lenge", "leŋɡe"],  // Lang, Enga Dictionary with English Index (Pacific Linguistics C-20, 1973) "lenge1 v to speak, to utter. / English index: say "no" daa lenge; speak (pir) lenge" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Row rule ng = /ŋɡ/ (endangi /endaŋɡi/, wee lenge /weː leŋɡe/). One verb covers say and speak. Verbs are cited in the habitual -nge form, like the row's nenge 'eat'.
+    nv: ["dishní", "tɪ̀ʃnɪ́"],  // English Wiktionary, Navajo dishní (first-person singular imperfective of ní), via kaikki.org Navajo dump "dishní verb — first-person singular imperfective of ní [ní: he/she says]; IPA /tɪ̀ʃnɪ́/" https://en.wiktionary.org/wiki/dishn%C3%AD; IPA: Wiktionary pronunciation /tɪ̀ʃnɪ́/. The 1sg imperfective matches the row's eat yishą́.
+    cak: ["bʼijtanïk", "ɓixtaˈnɪk"],  // Living Dictionaries — Kaqchikel "B'ijtanïk [ɓiχ.ta.'nɪk] verbo infinitivo — decir / say" https://livingdictionaries.app/kaqchikel/entry/WeiEkHAb1Y0GbL02eZnN; IPA: dictionary phonetic transcription; χ written x as in row (qʼij /qʼix/)
+    itz: ["aʼlik", "aʔlik"],  // Living Dictionaries — Itza' "A'lik [ɁaɁ.'likʰ] transitive verb — say / decir" https://livingdictionaries.app/itza/entry/rxgTfigJjJRmQuDOUuQi; IPA: dictionary phonetic transcription; row omits word-initial glottal stop (ok /ok/, ich /itʃ/)
+    txg: ["𘒣", "da̱˧˥"],  // English Wiktionary 𘒣 (Tangut) "Gong Hwang-cherng: *dạ²; Li Fanwen (2008): *dạ² — to say; to talk; to report; words, language" https://en.wiktionary.org/wiki/𘒣; IPA: The tense-vowel underdot is written with a macron below as in the row (kio̱˧). Tone 2 is ˧˥ (𗋽 zjɨr˧˥).
+    h_tagalog: ["ᜐᜊᜒ", "ˈsabi"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Sabi "Sabi. pp. Dicho, dezir, Vm. Si mucho, Mag." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable, as the row reads pp. (row breast Soso pp. /ˈsuso); root form like the row's eat ᜃᜁᜈ᜔ kain
   }
 };

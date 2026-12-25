@@ -262,6 +262,7 @@ WORDS.hangover = {
     fax: "resaca",
     vot: "pohmel",
     dsb: "plain",
+    doi: "khumar",
   },
   routes: {
     hangover: {"color":"#2563eb","emoji":"🥴","en":"English hangover","ja":"英語 hangover","ko":"영어 hangover","zh":"英语 hangover","yue":"英語 hangover","vi":"tiếng Anh hangover","th":"ภาษาอังกฤษ hangover","id":"bahasa Inggris hangover","hi":"अंग्रेज़ी hangover","de":"englisch hangover","fr":"l’anglais hangover","it":"l’inglese hangover","es":"el inglés hangover","pt":"o inglês hangover","ru":"английское hangover","uk":"англійське hangover","ar":"الإنجليزية hangover","he":"אנגלית hangover","sw":"Kiingereza hangover"},
@@ -477,5 +478,6 @@ WORDS.hangover = {
     fax: ["resaca", "reˈsaka"],  // DICCIONARIU A FALA (2021) "resaca f. [LMV] resaca." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography (initial r trilled)
     vot: ["pohmelo", "ˈpohmelo"],  // Vadja keele sõnaraamat (EKI Votic dictionary), s.v. pohmelo "pohmelo M Lu J-Tsv. pohmõlo (P), g pohmeloo J pohmelus | vn похмелье J suurõõ juumizõõ perält oŋ kõva pohmelo" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=pohmelus&F=V&C06=et; IPA: Votic orthography is phonemic; initial stress like the row (tuhka ˈtuhka)
     dsb: ["barcata głowa", "ˈbartsata ˈɡwɔwa"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW), entry Kater (2) 'Unwohlsein' "Kater Unwohlsein — barcata głowa f 1; Er hat einen Kater: Wón ma barcatu głowu." https://www.dolnoserbski.de/dnw/woerterbuch/kater2; IPA: Row's head cell głowa /ˈɡwɔwa/; c = /ts/ by regular Sorbian orthography; stress on the first syllable
+    doi: ["खमार", "kʰəmaːr"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy of Art, Culture and Languages), archive.org dli.language.2363 "खुमार--पु० 1. खमार। 2. ईश्वर कन्नै लगन" https://archive.org/details/dli.language.2363; IPA: Hindi खुमार / Punjabi ਖ਼ੁਮਾਰ / Urdu خمار (the hangover word in the hi/pa/ur rows) is glossed with the Dogri form खमार. IPA follows the row's spelling rules: ख=kʰ, short a=ə, आ=aː, final र=r (row पैर /pɛːr/).
   },
 };

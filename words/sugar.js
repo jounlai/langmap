@@ -941,6 +941,7 @@ WORDS.sugar = {
     mkz: "other",
     nmn: "sharkara",
     tpn: "assukkar",
+    la_late: "sharkara",
   },
   family2: {
     te: "other",
@@ -1872,5 +1873,6 @@ WORDS.sugar = {
     mkz: ["gasi-fani", "ɡasi fani"],  // Correia, Adérito J. (2011) Describing Makasae: a Trans-New Guinea language of East Timor. PhD thesis, University of West.
     nmn: ["sūkulī", "sukuli"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     tpn: ["asukiri", "asukiˈɾi"],  // en.wiktionary asukiri (Old Tupi), via kaikki.org Old Tupi extract "asukiri [a.su.kiˈɾi] — noun: sugar. Borrowed from Portuguese açucre" https://en.wiktionary.org/wiki/asukiri; IPA: Wiktionary phonetic transcription, written in the row's phonemic style with stress (tatá taˈta)
+    la_late: ["saccharon", "ˈsakkaron"],  // Wiktionary Latin saccharon (Pliny, Naturalis Historia 12.32; Lewis & Short; Gaffiot) "saccharum noun [ˈsak.ka.rum] — sugar" https://kaikki.org/dictionary/Latin/meaning/s/sa/saccharum.html; IPA: Entry IPA [ˈsak.ka.rum], with final -um written -om as the row does (dorsum ˈdɔrsom) [verifier: Wiktionary labels saccharum 'New Latin', so it does not fit a Late Latin row. The ancient form is saccharon: 'a syrupy liquid that exudes from bamboo, a kind of]
   },
 };

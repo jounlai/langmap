@@ -964,6 +964,11 @@ WORDS.thousand = {
     nl_be: "strong",
     wuu_jh: "qian",
     yue_gz: "qian",
+    pmy: "ribu",
+    her: "plain",
+    lld: "mille",
+    gay: "ribu",
+    p_kor: "plain",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1880,5 +1885,10 @@ WORDS.thousand = {
     nl_be: ["duizend", "ˈdœy̯zənt"],  // nl.wiktionary 'duizend'; en.wiktionary 'duizend' "nl: {{IPA-nl-standaard|ˈdœyzənt}}; en: {{IPA|nl|/ˈdœy̯.zənt/}}" https://nl.wiktionary.org/wiki/duizend; IPA: Wiktionary IPA; Belgian Dutch uses the standard word (row convention)
     wuu_jh: ["千", "tsʰia˥˥"],  // en.wiktionary 千 zh-pron (Wu, Jinhua) via kaikki.org + MCPDict 金華 "千 (Jinhua) Sinological IPA /t͡sʰia⁵⁵/, /t͡sʰiã⁵⁵/; MCPDict 金華: 千 tsʰia5 (1) / tsʰiã5 (2)" https://en.wiktionary.org/wiki/千; IPA: Colloquial reading tsʰia (note 1, first in Wiktionary); tone 55 = ˥˥; t͡s written ts as in row
     yue_gz: ["千", "tʰin˥˨"],  // MCPDict 化州 output table (《粤西湛茂地区粤语语音研究》) "化州: 千 tʰin1" https://github.com/osfans/MCPDict/blob/master/tools/tables/output/化州.tsv; IPA: MCPDict point reading; tone 1 = ˥˨ as in row 灰 fʋ̩j˥˨, 东 ɗuŋʷ˥˨; 千 is the only Chinese word for 1000
+    pmy: ["ribu", "ˈribu"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "ribu ˈri.bu num.c thousand" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    her: ["eyovi", "ejovi"],  // Viehe, Grammatik des Otjiherero (1897); Kolbe, English-Herero Dictionary (1883) "Viehe: 'ejovi rimue ein Tausend, omajovi jevari zwei Tausende'; Kolbe: 'Thousand, a. Eyovi: four thousand, omayovi yane'" https://archive.org/details/grammatikdesotj00viehgoog; IPA: orthography (old j = modern y = /j/), row style omeva /omeva
+    lld: ["mile", "ˈmile"],  // Vocabolar dl ladin leterar, Wikisource, entry mile "mile Ⓔ it. mille ‹ MĪLLE ... grd. mile ... Ⓘ mille Ⓓ tausend" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/M; IPA: plain spelling, penultimate stress as in the row's pere /ˈpere/
+    gay: ["seribu", "səribu"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), Gayo example sentences "tun seribu sembilan ratus empat puluh lime ...; muber iuren seribu repie sebulen" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_I.pdf; IPA: same pattern as the row's seratus /səratus/ (hundred)
+    p_kor: ["*cɨmɨn", "tʃɨmɨn"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 437 "Proto-Korean: *čɨ́mɨ́n Meaning: thousand Russian meaning: тысяча Middle Korean: čɨ́mɨ́n" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=thousand&method_meaning=substring; IPA: Tones dropped; č → c / tʃ as in the row (*čú- → *cu- / tʃu)
   },
 };

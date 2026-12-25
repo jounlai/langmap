@@ -646,6 +646,12 @@ WORDS.littlefinger = {
     ko_mid: "child",
     qwc: "child",
     mdf: "plain",
+    mai: "small",
+    bho: "small",
+    arq: "khinsir",
+    udm: "plain",
+    her: "plain",
+    pqm: "plain",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1243,5 +1249,11 @@ WORDS.littlefinger = {
     ko_mid: ["삿기손ᄭᅡ락", "saskisonskaɾak"],  // NIKL 우리말어휘역사사전, entry 새끼손가락 (etymNo 1004) "환 지ᅀᅮᄆᆞᆯ 삿기손ᄭᅡ락 귿마곰 ᄒᆞ야. ≪1517 창진방촬요 36ㄴ-37ㄱ≫ — 새끼손가락의 옛말인 삿기손ᄭᅡ락과 삿기손가락은 16세기부터 나타난다" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=1004; IPA: Row's Middle Korean reading: ㅅ coda s (다ᄉᆞᆺ /tasʌs/), ᄭ = sk (ᄭᅩ·리 /skoɾi/), intervocalic ㄹ = ɾ; 16th-c. text without tone dots (row has untoned cells such as 걷다, 앉다)
     qwc: ["sullka rukana", "suʎka ɾukana"],  // Diego González Holguín, Vocabulario de la lengua general de todo el Peru (1608), archive.org vocabulariodelal01gonz: 'Dedo meñique. Sullca rukana' "Dedo meñique. Sullca rukana (González Holguín 1608); Dedo meñique, sullca rucana (1586); Sullca. el menor." https://archive.org/details/vocabulariodelal01gonz; IPA: ll = ʎ, c/k = k, matching the row's thumb hatun rukana; r = ɾ as elsewhere in the row [verifier: Confirmed in the González Holguín 1608 text: 'Sullca. El menor', 'Dedo meñique' under Sullca, and part 2 'Dedo meñique. sullca rukana'. The 1586 citation was no]
     mdf: ["вяшкяня", "ˈvʲaʃkʲanʲa"],  // Russian Wiktionary (Мокшанский), via kaikki.org/ruwiktionary extract "вяшкяня (noun) — анат. мизинец" https://ru.wiktionary.org/wiki/вяшкяня; IPA: Regular Moksha Cyrillic reading in the row's style: initial stress, я after a palatalised consonant written ʲa as in the row's тядя /ˈtʲadʲa/ and пяльхкя /ˈpʲalʲ̥kʲa/
+    mai: ["कनगुरिया औँरी", "kənəɡurijaː əũriː"],  // Yadava et al., Maithili–Nepali–English Dictionary (archive.org scan) "कनगुरिया [kanaguriya] (finger) little … औँरी … n. little finger; index: little finger कनगुरिया औंरी [kanaguriya aunri]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Dictionary transliteration [kanaguriya aunri]; ई = iː as the row does (हाथी ɦaːtʰiː)
+    bho: ["कनगुरिआ", "kənəɡuriaː"],  // Arjun Tiwari, Bhojpuri–Hindi Shabdkosh "कनगुरिआ स्त्री० (कनिष्ठिका) सबसे छोटी अँगुली।" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading, keeping schwa as the row does (बड़हन bəɽəɦən)
+    arq: ["الخنصر", "lxənsˤər"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Auriculaire (le petit doigt), الخنصر elkhencer"; IPA: Ben Sedira's transcription elkhencer; article kept as the row does (الما lma)
+    udm: ["чольы", "tɕoˈʎɨ"],  // ru.wiktionary чольы (Udmurt noun); ru.wiktionary мизинец translation table "чольы — анат. мизинец; |udm=[[чольы]]" https://ru.wiktionary.org/wiki/чольы; IPA: Regular reading: ч = tɕ, ль = ʎ, ы = ɨ; Udmurt final stress
+    her: ["okariona", "okariona"],  // F. W. Kolbe, An English-Herero Dictionary (1883), entry 'Finger' ""Finger, n. Omu-nue; fore —, prop. little pointer, oka-tyiurike; middle —, oka-tyopokati; little —, oka-riona; thumb, oka-tyimunene"" https://archive.org/details/11646920bsb; IPA: The hyphen marking the class prefix is dropped. The word has no ty/tj spelling to modernise. Phonemic spelling, surface = IPA as in the row.
+    pqm: ["esqekapuwik", "eskʷekapuwik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "esqekapuwik — noun inanimate — Definition little finger, pinky — Plural: esqekapuwikil" https://pmportal.org/dictionary/e/esqekapuwik; IPA: Row rule q = kʷ (samaqan /samakʷan/)
   },
 };

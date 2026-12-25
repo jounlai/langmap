@@ -706,6 +706,22 @@ WORDS.lake = {
     ale: "plain",
     hai: "plain",
     abe: "plain",
+    hne: "plain",
+    syl: "plain",
+    pcm: "plain",
+    kr: "plain",
+    tem: "plain",
+    gsw_als: "saiwiz",
+    pdt: "plain",
+    nxq: "plain",
+    her: "plain",
+    kwk: "plain",
+    yur: "plain",
+    mic: "plain",
+    pqm: "plain",
+    p_kor: "plain",
+    gez: "plain",
+    emy: "plain",
   },
   family2: {
     en_sco: "loku",
@@ -1382,5 +1398,21 @@ WORDS.lake = {
     ale: ["hanix̂", "haniχ"],  // fr.wiktionary 'hanix̂' (aléoute); fr 'lac' translations (ale: hanix̂) "hanix̂ — nom 1 — (géographie) Lac. atkan d'Alaska, attuan d'Alaska et oriental." https://fr.wiktionary.org/wiki/hanix%CC%82; IPA: Row rule x̂ = χ (sax̂ /saχ/); form stated for Eastern Aleut, the row's variety
     hai: ["súu", "súː"],  // Lachler, Dictionary of Alaskan Haida (2010) "súu (2) nn. <g̱a> lake, pond, pool, puddle, body of water; English index: lake, pond, pool, puddle, body of water: súu (2)." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row orthography: úu = úː
     abe: ["nebes", "nebes"],  // Joseph Laurent, New Familiar Abenakis and English Dialogues (1884), vocabulary (archive.org Ayer_PM551_L3_1884) "Nebes, (——ek) | A lake; (at, to the—.) Nebessis. A pond." https://archive.org/details/Ayer_PM551_L3_1884; IPA: Row orthography is phonemic and letter-for-letter (cf. nebi /nebi, nigawes /niɡawes)
+    hne: ["झील", "dʒʱiːl"],  // Chhattisgarhi Bible (eBible hne), Luke 5:1, 8:22 "LUK 5:1 एक दिन यीसू गन्नेसरत झील के तीर म ठाढ़े रहय; LUK 8:22 हमन झील के ओ पार चलन" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading
+    syl: ["আওর", "aoɾ"],  // Sylheti Bible, Bengali script (eBible syl), Luke 5:1, 8:22 "LUK 5:1 এক দিন ইছা গালিল আওরর পারো উবা আছলা; LUK 8:22 আমরা আওরর হপারো যাই" https://ebible.org/find/details.php?id=syl; IPA: The row's Sylheti reading (h dropped: আওর for Bengali হাওর 'haor, wetland lake'; diphthong written as in লউ lou)
+    pcm: ["lake", "lek"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Isaiah 35:7 "di hot groun go turn to lake and wota go kover all di dry land." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English eɪ becomes e (eartkweke ɛtkwek)
+    kr: ["kuluwu", "kuluwu"],  // WOLD, Central Kanuri vocabulary, meaning 'the lake' "the lake | kùlúwù | k ù/u l ú/u w ù/u" https://wold.clld.org/; IPA: WOLD segments, tones dropped as the row does
+    tem: ["a-bɔŋka", "abɔŋka"],  // Rosetta Project, Temne Swadesh List "lake: ɑ˗bɔ́ŋkɑ" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription; row hyphen prefix convention (a-bant /abant)
+    gsw_als: ["See", "se"],  // French Wiktionary (kaikki frwiktionary, Alémanique alsacien) See + ElsWB II 316a, entry See (lemid S00029) "fr.wikt: See — Nom commun, masculin — Lac. ElsWB: See [Sé K. Z.; Siè M.; Siə Sulzern] m. See" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S00029; IPA: ElsWB form Sé (Kochersberg, Zabern), transcribed as given (no length mark)
+    pdt: ["Likj", "lɪkʲ"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Likj lɪkʲ Likjen n m een grootet Stakj Wota, waut romto von Launt es lake lago See" https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=lake; IPA: Dictionary IPA lɪkʲ
+    nxq: ["heel", "hɯ˥"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "heel 1 hɯ⁵⁵ COM ➡ heelnaq 1 名 n 湖 lake 2 名 n 海 sea 3 量 cls 个（用于湖）" https://cloud-api.webonary.org/v1/search/entry/naxi?text=lake; IPA: Dictionary IPA, 55→˥
+    her: ["omuvare", "omuvare"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Lake, n. Omu-vare; otyi-rambo." https://archive.org/details/11646920bsb; IPA: Read as written, like the row
+    kwk: ["dza̱ʼlał", "dzəʔlaɬ"],  // FirstVoices Kwak̓wala dictionary "dza̱'lał :: lake" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=lake; IPA: row orthography: a̱=ə, '=ʔ, ł=ɬ
+    yur: ["ketʼoh", "ketʼɔh"],  // Yurok Language Project online dictionary (UC Berkeley) "ket'oh there is a lagoon, body of still water, lake, lagoon; ket'ue'l it forms a pool, it forms a lake" https://linguistics.berkeley.edu/~yurok/lexicon.php?style=query&type=yurok; IPA: row orthography: o=ɔ, C' = ejective (cf. kaapʼ /kaːpʼ)
+    mic: ["qospem", "xospem"],  // Mi'gmaq Online Talking Dictionary (mikmaqonline.org), entry qospem "qospem ... Translation: Lake ... Meanings: lake ... Pronunciation Guide: hgos·pem" https://www.mikmaqonline.org/entries/q/qospem/qospem.html; IPA: Dictionary pronunciation guide; row writes q as x (ugqosiʼl /ukxosiːl).
+    pqm: ["kuspem", "kuspem"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "kuspem lake lake (also Kci-kuspem, Kci-qospem 'Big Lake')" https://pmportal.org/dictionary/search/advanced?definition=lake; IPA: Regular P-M orthography as the row uses it (row keeps letters as IPA, e as e: nipawset /nipawset).
+    p_kor: ["*kʌrʌm", "kʌrʌm"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 11 "Proto-Korean: *kằrắm Meaning: lake, big river Russian meaning: озеро, большая река Middle Korean: kằrắm Comments: Nam 11." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=lake&method_meaning=substring; IPA: StarLing ă = arae-a, written ʌ, with pitch dropped, as in the row (*mằrằ- → *mʌrʌ-). The other koret record *mós is glossed 'pond, lake, swamp', so this one, glossed 'lake' first, was chosen.
+    gez: ["ዐይግ", "ʕajɡ"],  // Leslau 1987, Comparative Dictionary of Geʿez, s.v. ʿyg (English index: 'lake baḥr, ʿaql, ʿayg') "ʿayg (pl. ʾaʿyəg) 'lake, pond, pool, marsh'; matyag (Gr.470) 'pond'; ... Te. ʿayg 'pond, swamp', Tna. ʿəyag" https://archive.org/details/leslau-comparative-dictionary-of-geez; IPA: ʿ = ʕ and y = j, as in the row's balʕa. Written in fidel ዐ-ይ-ግ. ʿayg is chosen because baḥr is the sea word.
+    emy: ["nab", "nab"],  // Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb) "nab (1) n pool, body of water » NAB > nab "pool, body of water" » NAH/na-bi > nab » na-bi > nab ... English–Classic Maya index: lake nab" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration read as IPA, as the row does (pat /pat). The same word appears in the row's sea cell kʼahkʼ nab.
   }
 };

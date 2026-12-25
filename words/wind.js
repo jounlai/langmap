@@ -1225,6 +1225,7 @@ WORDS.wind = {
     squ: "plain",
     bfq: "gali",
     lhm: "rlung",
+    p_kor: "poronom",
   },
   family2: {
     bn: "hawa",
@@ -2439,5 +2440,6 @@ WORDS.wind = {
     squ: ["spáhim̓", "spahimʔ"],  // Guerrero, Norman (2024) How to Gloss the Squamish Language into English from our Squamish Legends, MA project, Simon Fra.
     bfq: ["ga˞ːi˞", "ɡa˞ːi˞"],  // UCLA Phonetics Lab Archive, Badaga word list 1990 (bfq_word-list_1990_01), entry 57 "57 | ɡa˞ːi˞ | wind" https://archive.phonetics.ucla.edu/Language/BFQ/bfq_word-list_1990_01.html; IPA: IPA from the UCLA list; ˞ marks half-retroflexion as the list's note explains. The surface repeats the source, as other phonetic-only bfq cells do (ɦəɳə, koɭəppə)
     lhm: ["རླུང་", "luŋ˥"],  // Lhomi–Nepali–English Dictionary (SIL International Nepal / NELHOS 2022), Webonary "ॱलुङ् lúŋ noun 1. the atmosphere (वायुमण्डल) 2. wind (हावा); also ॱलुङ्बु lúŋbu 'air; wind'" https://www.webonary.work/lhomi/?s=wind&search=Search&key=en; IPA: Dictionary romanization lúŋ with acute (= ॱ high-tone mark) → ˥; surface is the Tibetan-script spelling of the cognate (WT rlung)
+    p_kor: ["*pʌrʌm", "pʌrʌm"],  // Starostin, StarLing Korean etymology database (koret; Nam 241, KED 704) "Proto-Korean: *pằrằm ... Meaning: wind Russian meaning: ветер Modern Korean: param Middle Korean: pằrằm" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&first=1&text_meaning=wind&method_meaning=substring; IPA: Reconstruction as printed; ă written ʌ and tone marks dropped, as in the row's ash *cʌy (Starostin *čắi)
   },
 };

@@ -721,6 +721,31 @@ WORDS.skin = {
     ptai: "nang",
     p_sit: "plain",
     pura: "plain",
+    ar_iq: "gild",
+    arq: "gild",
+    mai: "carma",
+    pcc: "plain",
+    jam: "skinn",
+    mak: "plain",
+    gsw_als: "kewhtis",
+    pdt: "kewhtis",
+    ets: "plain",
+    dzg: "plain",
+    acf: "plain",
+    pdc: "kewhtis",
+    lzz: "plain",
+    fit: "plain",
+    yrk: "plain",
+    ja_rys: "plain",
+    ja_mvi: "plain",
+    bbl: "plain",
+    win: "plain",
+    arp: "plain",
+    ik: "plain",
+    myp: "plain",
+    xqa: "teri",
+    pban: "plain",
+    p_kor: "plain",
   },
   family2: {
     rue: "koza",
@@ -1413,5 +1438,30 @@ WORDS.skin = {
     ptai: ["*ʰnaŋ", "ʰnaŋ"],  // Wiktionary Thai หนัง etymology (Proto-Tai after Pittayaporn 2009) "From Proto-Tai *ʰnaŋᴬ (“skin”)" https://en.wiktionary.org/wiki/หนัง; IPA: Pittayaporn notation; row drops tone-category letters (*ʰmaːk, *ʰluəŋ)
     p_sit: ["*m/s-k-rəy", "m/s-k-rəj"],  // STEDT etyma database (Matisoff), tag #596 "[596, 315 records, "Skin", 1.6.5, seq 1.0, "m/s-k-rəy", "SKIN", PTB]" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=skin; IPA: STEDT notation as used in the row (night *ya-n = STEDT #2784); row renders y as j (*ti(y) → ti(j))
     pura: ["*kete", "kete"],  // Wiktionary Reconstruction:Proto-Uralic/kete (via the kaikki.org Proto-Uralic dump); also Starling Uralic database (UEW) record 279, *keδ́e 'skin' "Wiktionary: *kete 'skin, hide'; descendants Proto-Samoyedic *ket, Proto-Mordvinic *keď, Proto-Sami *këtë, Proto-Finnic *keci. UEW/Starling: 'Proto: *keδ́e English meaning: skin German meaning: Haut, Fell, Leder, Schale'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/kete; IPA: Reconstruction notation in the same (Aikio/Wiktionary) style as the row's *wete /wete. The Samoyedic reflex makes it Proto-Uralic, not only Finno-Ugric
+    ar_iq: ["جلد", "dʒilid"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, reading-text vocabulary + glossary "ahtaaj — I need; jilid / jluud (S/P) — skin/s, leather/s" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: source transcription jilid (Baghdadi epenthetic copy vowel as row's رجل ridʒil)
+    arq: ["جلد", "ʒəld"],  // Rosetta Project, Algerian Spoken Arabic Swadesh list; Ben Sedira 1910 "skin: ʤəld (Rosetta); Peau, jeld, pl. jeloud (Ben Sedira)" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; row writes ج as ʒ (جمل ʒməl, جبن ʒbən)
+    mai: ["चमरा", "tʃəməraː"],  // IE-CoR (lexibank/iecor CLDF), Maithili "Maithili | skin | camarā | चमरा (phon. tʃəmərɑ)" https://iecor.clld.org/; IPA: IE-CoR phonetic form; final ā as aː per row
+    pcc: ["nangl", "nɐŋ˨˦"],  // Luodian Bouyei Dictionary (SIL, Webonary) "nangl :: Skin." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=skin; IPA: Spelling rules the row already uses: short a before ng = ɐ (ndangl /ɗɐŋ˨˦), tone l = ˨˦
+    jam: ["skin", "skɪn"],  // Wiktionary Appendix: Jamaican Creole Swadesh list "wrd062 (skin) = skin" https://en.wiktionary.org/wiki/Appendix:Jamaican_Creole_Swadesh_list; IPA: Row spelling rule: short i = ɪ (fish /fɪʃ, big /bɪɡ)
+    mak: ["bukkuleng", "buˈkːuleŋ"],  // English Wiktionary (via kaikki.org Makasar dump), entry bukkuleng "bukkuleng noun /buˈkːuleŋ/ — skin (of humans and animals); peel; rind" https://en.wiktionary.org/wiki/bukkuleng; IPA: Wiktionary phonemic IPA; matches row style (geminate written ː, stress mark)
+    gsw_als: ["Hüt", "hyt"],  // Martin & Lienhart, ElsWB I 389b, entry Hut 'Haut' (Wörterbuchnetz lemid H01683) "Hut [Hyt allg.; Hùt Dehli.; Pl. Hit] f. 1. Haut von Menschen und Tieren." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=H01683; IPA: ElsWB general form Hyt; spelled ü as the row's Müeter /myətər/
+    pdt: ["Hut", "hyt"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Hut hyt hût n f de Schal aum Kjarpa ... skin; human skin ... De kolde Wint muakj siene Hut drieech un rau." https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=skin; IPA: Dictionary IPA hyt
+    ets: ["ofegbe", "ofeɡbe"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Ofegbe / Ufiaegbe /ofeɡbe/, /ufiæɡbe/ n Skin" https://cloud-api.webonary.org/v1/search/entry/etsako?text=skin; IPA: Dictionary IPA /ofeɡbe/
+    dzg: ["aši", "àʃɪ́"],  // Dazaga–French–English dictionary (SIL Chad), Webonary (webonary.org/dazaga) "aši 2 àʃɪ́ n. peau skin, hide, leather Mûsa aši ai guwurci. Moussa a tanné cette peau." https://cloud-api.webonary.org/v1/search/entry/dazaga?text=skin; IPA: Dictionary pronunciation àʃɪ́
+    acf: ["lapo", "lapo"],  // Kwéyòl Dictionary (Frank ed., Ministry of Education, Saint Lucia, 2001) "lapo N 1) skin. Lapo'y té blan. His skin was white. 2) bark (of a tree)." https://web.archive.org/web/2020id_/http://www.saintluciancreole.dbfrank.net/dictionary/KweyolDictionary.pdf "lapo (n) goatskin, hide" https://archive.org/details/kweyol-anngle; IPA: Kwéyòl phonemic orthography; row already writes lapo /lapo. Skin/hide word per brief. Note: Dominica Kwéyòl source (ISO acf) [verifier: The word is confirmed. I replaced the Dominica source with the Saint Lucian Frank dictionary, which glosses it directly as 'skin': 'lapo N 1) skin. Lapo'y té bl]
+    pdc: ["Haut", "haʊt"],  // English Wiktionary, Pennsylvania German Haut; Dutch Wiktionary Schlangehaut /ˈʃlaŋəhaut/ "Haut: skin, hide; Schlangehaut /ˈʃlaŋəhaut/ — slangenhuid" https://en.wiktionary.org/wiki/Haut; IPA: pronunciation of -haut in nl.wiktionary compound; row writes au as aʊ (Haus /haʊs)
+    lzz: ["ტკები", "tʼkʼebi"],  // Turkish Wiktionary Lazca ťǩebi; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: ťǩebi — kabuk | deri; Bucaklişi: deri ťǩebi, ťebi. Eng. skin, leather" https://tr.wiktionary.org/wiki/ťǩebi; IPA: Laz Latin→Georgian (ť=ტ, ǩ=კ); row marks ejectives tʼ kʼ (კაჲი /kʼaji)
+    fit: ["iho", "ˈiho"],  // Wiktionary Appendix:Meänkieli Swadesh list (no. 62) "62 | skin | iho" https://en.wiktionary.org/wiki/Appendix:Meänkieli_Swadesh_list; IPA: regular Finnic orthography, initial stress as in row
+    yrk: ["хоба", "xoba"],  // Wiktionary Appendix:Samoyedic Swadesh lists (Tundra Nenets хоба) and Appendix:Uralic Swadesh lists (Tundra Nenets 'xobə') "Tundra Nenets | skin | хоба" https://en.wiktionary.org/wiki/Appendix:Samoyedic_Swadesh_lists; IPA: Uralic appendix gives the transcription (xobə); row writes final -а as a (салаба /salaba/)
+    ja_rys: ["皮", "kaː"],  // Wiktionary Appendix:Ryukyuan Swadesh lists, Yaeyama column "Yaeyama 八重山物言 | skin | 皮 (かー)" https://en.wiktionary.org/wiki/Appendix:Ryukyuan_Swadesh_lists; IPA: kana reading かー stated in the source; row writes kanji with the IPA of its reading (水 /midzɨ/)
+    ja_mvi: ["皮", "kaː"],  // Wiktionary Appendix:Ryukyuan Swadesh lists, Miyako column "Miyako 宮古口 | skin | 皮 (かー)" https://en.wiktionary.org/wiki/Appendix:Ryukyuan_Swadesh_lists; IPA: kana reading かー stated in the source; row writes kanji with the IPA of its reading
+    bbl: ["ჭარ", "tʃʼar"],  // English Wiktionary, Bats entry 'ჭარ' (via kaikki.org Bats dump) "ჭარ (č̣ar) class dd — skin" https://en.wiktionary.org/wiki/ჭარ; IPA: romanization č̣ar and regular Georgian-script values the row uses (ejectives written ʼ, e.g. ჲოპყ /jopʼqʼ/)
+    win: ["xúu", "xuː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "skin1 n. xúu. physical somatic body part human My skin is soft. 'Xuura hįšąwą.' / skin2 n. haa. ... animal" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: doubled vowel = long; human-skin sense chosen (skin1)
+    arp: ["wonox", "wonox"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "SKIN anim. and inan. noun; wonox; pl. wonoxno', wonox(o)no; my skin: nonox; his (her) skin: hinox" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: x = x, all other letters as IPA; unpossessed w- form like the row's wonót 'belly'
+    ik: ["uviñiq", "uviɲiq"],  // Wolf A. Seiler, Iñupiatun Eskimo Dictionary (SIL International 2012) "uviñiq n. human skin, epidermis. (amiq n. 1) animal hide, animal skin)" https://archive.org/details/inupiatuneskimodictionary; IPA: Regular Iñupiaq orthography: ñ = ɲ, q = q, other letters as IPA (row imiq /imiq/)
+    myp: ["xaoóí", "ʔaoóí"],  // French Wiktionary, Pirahã entry xaoóí (via kaikki.org frwiktionary extract) "xaoóí (Pirahã) nom commun — Peau." https://fr.wiktionary.org/wiki/xaoóí; IPA: Row convention: x = ʔ, accents kept (baíxi /baíʔi/)
+    xqa: ["teri", "teri"],  // Starostin, Tower of Babel Turkic etymology (turcet), citing Mahmud al-Kashgari (MK) "Proto-Turkic: *dẹri Meaning: skin; Old Turkic: teri (OUygh.); Karakhanid: teri (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=skin&method_meaning=substring; IPA: the row's Latin transliteration reads as IPA letter for letter (qan /qan)
+    pban: ["*-kóbá", "-kóbá"],  // Bantu Lexical Reconstructions 3 (BLR3), main reconstruction 1861 "MAIN | 1861 | *-kóbá | HH | N 3/4, 5/6, 7/8 | skin; strap; girdle | zones A B C D E F G J K L M R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR notation with tones (k&ob&a = kóbá, HH)
+    p_kor: ["*kac", "katʃ"],  // StarLing Korean etymology database (koret, EDAL), citing KED 25, 63, 64, 896 "Proto-Korean: *kàč Meaning: skin Russian meaning: кожа Modern Korean: kaǯuk, sal-gat (sal-gačh-), (arch.) kat (kačh-) Middle Korean: kàčòk, kàčh (kàs)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=skin&method_meaning=substring; IPA: Pitch dropped and č written c / tʃ, as in the row's flower *koc /kotʃ (koret *kòč).
   }
 };

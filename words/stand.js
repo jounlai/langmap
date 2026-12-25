@@ -684,6 +684,29 @@ WORDS.stand = {
     p_kor: "plain",
     uga: "plain",
     fro: "steh",
+    skr: "plain",
+    jam: "steh",
+    kmb: "plain",
+    tyz: "plain",
+    kha: "plain",
+    unr: "plain",
+    de_lu: "steh",
+    rue: "steh",
+    ho: "plain",
+    xsr: "plain",
+    lzz: "plain",
+    kfa: "plain",
+    kwk: "plain",
+    niu: "plain",
+    rap: "plain",
+    win: "plain",
+    rtm: "plain",
+    xqa: "tur",
+    cop: "plain",
+    egy_dem: "plain",
+    sukh: "plain",
+    pkar: "plain",
+    it_dan: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1325,5 +1348,28 @@ WORDS.stand = {
     p_kor: ["*syə-", "sjə"],  // Starostin, Tower of Babel: Korean etymology (koret), *sjǝ́- 'stand' (Nam 303, KED 1023) "Proto-Korean: *sjǝ́- Meaning: stand ... Modern Korean: sɨ-, sǝ- Middle Korean: sjǝ́- Comments: Nam 303, KED 1023" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=stand&method_meaning=substring; IPA: reconstruction notation; IPA without pitch marks as in the row (water *mɨr = Starostin *mɨ́r) [verifier: The word is confirmed. The surface is rewritten in the row's notation: pitch marks dropped (as in road *kirh from Starostin *kírh), sj→sy and ǝ→ə (as in island ]
     uga: ["𐎖𐎎", "qaːma"],  // English Wiktionary, Ugaritic 𐎖𐎎 "Ugaritic Verb {{head|uga|verb|ts=qâma}} # to arise, stand up, get up. Compare Hebrew קָם qām, Arabic قَامَ" https://en.wiktionary.org/wiki/𐎖𐎎; IPA: from the printed vocalized transcription qâma (â = long a), in the row's vocalized style (drink 𐎌𐎚𐎊 /ʃataju)
     fro: ["ester", "esˈter"],  // CNRTL/TLFi, ester (étymologie): 'a. fr. ester « rester, demeurer, se tenir debout »'; Anglo-Norman Dictionary ester1 'to stand'; English Wiktionary Old French ester pronunciation /esˈteːɾ/ "AND: v.n. 1 to stand ♦ to stand up ♦ to stand still, stop ... Wiktionary (Old French ester): IPA /esˈteːɾ/ (early), /eˈteɾ/ (late)" https://anglo-norman.net/entry/ester_1; IPA: Wiktionary Old French pronunciation section (early form) [verifier: Wiktionary's Old French senses are only 'be; stay', and the AND entry is Anglo-Norman. CNRTL confirms the Old French sense 'se tenir debout', so it is added as ]
+    skr: ["کھڑݨ", "kʰəɽəɳ"],  // en.wiktionary Module:Swadesh/data/skr item 125 "m[125] {{term = "کھڑݨ", tr = "khaṛaṇ"}, {term = "اُٹِھیچݨ", tr = "uṭhīcaṇ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration khaṛaṇ; infinitive -əɳ as in the row's eat cell
+    jam: ["tan", "tan"],  // Wiktionary Appendix: Jamaican Creole Swadesh list "wrd125 (to stand) = tan" https://en.wiktionary.org/wiki/Appendix:Jamaican_Creole_Swadesh_list; IPA: Row spelling rule: a = a (man /man)
+    kmb: ["kuimana", "kwimana"],  // Maia, Dicionário Complementar Português-Kimbundu-Kikongo (1961); Nascimento (1903) s.v. Parar "Estar de pé, estático, imóvel ... Kimb.: -Imana, -talama / Em pé, Kimb.: Uimana / Nascimento: Parar, v. n., -imana" https://archive.org/details/portugues-kimbundu-kikongo; IPA: Stem -imana with the row's ku- infinitive. A u before a vowel becomes a glide, as in the row's ditókua /ditokwa/ and tubia /tubja/
+    tyz: ["dặng", "zaŋ˧˨ʔ"],  // Vietnamese Wiktionary (vi.wiktionary), Tày entry dặng, via the kaikki viwiktionary extract "dặng (verb) — đứng. IPA [zaŋ˧˨ʔ] / [jaŋ˩˧]" https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20T%C3%A0y/; IPA: The source gives IPA. The first variant is used, which is the one the row already uses (nặm /nam˧˨ʔ/, mẻ /mɛ˨˩˧/)
+    kha: ["ieng", "ieŋ"],  // U Nissor Singh, Khasi-English Dictionary (Shillong 1906), archive.org khasienglishdict00singrich "Ieng, v. to stand, to rise up. [Imit. ieng-iaid.]" https://archive.org/details/khasienglishdict00singrich; IPA: The row's Khasi spelling rule: ie = /ie/, ng = /ŋ/ (dieng /dieŋ/, bneng /bneŋ/)
+    unr: ["tingun", "tiŋɡun"],  // A Mundari-English Dictionary (1931) "Tingun—to stand (Sant. Tengon)." https://archive.org/details/dli.calcutta.10338; IPA: The row's rule: ng = /ŋ/. Verbs are given as the bare stem, as in the row (jom /dʒom/, nu /nu/) [verifier: The word is confirmed: the OCR has 'Tingu / Tingun {to stand (Sant. Tengon)' with Tingu and Tingun grouped as one entry. The IPA is wrong, though. Between vowel]
+    de_lu: ["stehen", "ˈʃteːən"],  // Duden online stehen + en.Wiktionary stehen (via kaikki) "Duden: "stehen ... sich in aufrechter Körperhaltung befinden; aufgerichtet sein, mit seinem Körpergewicht auf den Füßen ruhen"; Wiktionary: to stand (to be upright), IPA /ˈʃteː.ən/" https://www.duden.de/rechtschreibung/stehen; IPA: Wiktionary IPA; Standard German row, same as de/de_at/de_ch (row's sit=sitzen from standard German)
+    rue: ["стояти", "stoˈjatɪ"],  // И. Керча, Русско-русинский словарь (2012), archive.org RussianRusyn2012 (vol. 2), entry стоять ""стоять =стояти; быти; *-ять на своём =держати / тримати"" https://archive.org/details/RussianRusyn2012; IPA: Row orthography: и = ɪ, -ти infinitive as row's копати /koˈpatɪ; stress on я (penultimate), as row's infinitives in -ати
+    ho: ["gini", "ɡini"],  // A Dictionary of Police Motu (SIL 1962) "(1) to stand: gini ... gini: to stand" https://archive.org/details/police-motu; IPA: orthography, g→ɡ as in row guba /ɡuba/
+    xsr: ["ལང", "laŋ"],  // Tournadre et al. 2009 Sherpa dictionary "ལང། lang [v.vol.] to get up, to stand up" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; bare verb stem like row ཟ za
+    lzz: ["დოდგითუ", "dodɡitʰu"],  // İsmail Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (Lazika 2015), page image checked "ayakta durmak dodgitu, dogutu; dodginu. → dodgitun." https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin alphabet maps 1:1 to Georgian script (t = თ aspirated; no caron on page)
+    kfa: ["ನಿಂದ", "ninda"],  // Kaipudi Pustaka (Kodava-Kannada-English), Verbs p.137 "ನಿಂದ | ನಿಂತುಕೋ | Stand" https://archive.org/details/dli.language.0404; IPA: Kannada-script reading
+    kwk: ["dłax̱wʼi", "dɮaχʷʔi"],  // FirstVoices Kwak̓wala dictionary "dłax̱w'i :: stand up, to; dłax̱w'ida's :: Stand up; dłax̱wała lax̱a ogiwe :: stand at the bow of the vessel" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=stand; IPA: row orthography: dł=dɮ (cf. dłig̱a̱m /dɮiɢəm), x̱w=χʷ, '=ʔ
+    niu: ["tū", "tuː"],  // POLLEX-Online, PAN *tuqu.1 'stand', Niue reflex from Sperlich (Sph) "Niue | Tuu | To stand | (Sph)" https://pollex.eva.mpg.de/entry/tuqu.1/; IPA: Pollex doubled vowel = long vowel; row writes long vowels with macron (fetū /fetuː)
+    rap: ["tuʻu", "tuʔu"],  // POLLEX-Online, *tuqu.1, Easter Island reflex from Fuentes (Fts) "Easter Island | Tuʔu | Stand, arrive; mast, shaft. | (Fts)" https://pollex.eva.mpg.de/entry/tuqu.1/; IPA: source gives the glottal stop; row writes ʻ=ʔ (hetuʻu /hetuʔu)
+    win: ["nąąžį́", "nãːˈʒĩ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "stand v.intr. nąąžį́. (1) ... physical somatic posture — They are standing in a row. 'Hakijere nąąžį́ hire.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (ž=ʒ, nasal vowels, accent as stress)
+    rtm: ["fū", "fuː"],  // Howard, English–Rotuman Wordlist (Churchward-based) "stand, to — fu 1 / fū 1" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography (macron = long, cf. lā /laː)
+    xqa: ["tur-", "tur"],  // Starostin, Tower of Babel / StarLing, Turkic etymology database (turcet), citing Kashgari (MK) "Proto-Turkic: *dur- Meaning: to stand ... Karakhanid: tur- (MK)"; IPA: Karakhanid form as printed; verb stem with hyphen as in the row (kör- see)
+    cop: ["ⲱϩⲉ", "oːhe"],  // Coptic Dictionary Online (KELLIA/TLA), lemma C5640 "C5640 ⲱϩⲉ (V; S ⲱϩⲉ, ⲟϩⲉ, ⲁϩⲉ†; B ⲟϩⲓ†): 'stand, stay, wait' / 'stehen, verweilen, bleiben, warten'; etym. Egyptian ꜥḥꜥ"; IPA: regular Sahidic reading the row uses (ⲟⲩⲱⲙ /uoːm, ⲱⲛⲉ /oːne)
+    egy_dem: ["ꜥḥꜥ", "oːhe"],  // Coptic Dictionary Online etymology block for C5640 ⲱϩⲉ, linking TLA Demotic lemma d1072 "demo_num d1072, demo_lemma ꜥḥꜥ, english 'to stand; to get ready to do (something)', german 'aufstehen' (Coptic reflex ⲱϩⲉ 'stand')"; IPA: the row gives Demotic words the pronunciation of their Coptic reflex (wnm /uoːm = ⲟⲩⲱⲙ); here ⲱϩⲉ /oːhe
+    sukh: ["ยืน", "jɯːn"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "มีพระอัฏฐารศอันหนึ่งลุกยืน ; ยังมีพระอัฏฐารศลุกขึ้นยืน"; IPA: the row's regular reading rule (ย /j, long ɯː as in มือ /mɯː), no tones
+    pkar: ["*deg-", "deɡ"],  // Starostin, Tower of Babel, Kartvelian database (kartet); ЭСКЯ 70-71, EWK 104-105 "Proto-Kartvelian: *deg-/dg- ; English meaning: to stand, put ; Georgian: deg-, dg-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=to%20stand; IPA: reconstruction; g → ɡ per row (*gul- → ɡul)
+    it_dan: ["stare", "ˈstare"],  // Dante, Divina Commedia, Purgatorio V 14 (it.wikisource) "sta come torre ferma, che non crolla" https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_V; IPA: regular Tuscan orthography as used in the row (stella → ˈstella)
   }
 };

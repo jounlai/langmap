@@ -801,8 +801,24 @@ WORDS.cloud = {
     pmng: "plain",
     p_kor: "kurum",
     psem: "plain",
+    lmo: "plain",
+    ar_sy: "ghaym",
+    th_n: "plain",
+    kbd: "plain",
+    pt_cv: "nubes",
+    de_lu: "wulkna",
+    fr_lu: "nubes",
+    ami: "plain",
+    abs: "hawan",
+    fit: "pilwe",
+    cak: "plain",
+    hop: "plain",
+    khw: "plain",
+    cop: "plain",
+    h_tagalog: "plain",
   },
   family2: {
+    th_n: "megha",
     te: "plain",
     ar: "ghaym",
   },
@@ -1585,5 +1601,20 @@ WORDS.cloud = {
     pmng: ["*eɣüle", "eɣyle"],  // StarLing Mongolian etymology database (EDAL) "Proto-Mongolian: *eɣüle Meaning: cloud Russian meaning: облако Written Mongolian: egüle(n) (L 300) Middle Mongolian: e'ulen (HY 1, SH) ... Comments: KW 461, MGCD 685." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=cloud&method_meaning=substring; IPA: Row rule: ü = y, ɣ kept (*eɣükü /eɣyky)
     p_kor: ["*kurum", "kurum"],  // StarLing Korean etymology database (EDAL, citing Nam 59, KED 199) "Proto-Korean: *kúrùm Meaning: cloud Russian meaning: облако Modern Korean: kurɨm Middle Korean: kúrùm" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=cloud&method_meaning=substring; IPA: Tones dropped as in the row (ear *kui from StarLing *kúi)
     psem: ["*ɣayb-", "ɣajb"],  // StarLing Semitic etymology database (semet, Militarev & Kogan SED materials), no. 2719 "Proto-Semitic: *ɣayb- Meaning: 'cloud' Ugaritic: (?) ɣb 'cloud' HAL 773 Hebrew: ʕāb 'cloud(s)' ... Modern Aramaic: Urm ʕayb- 'cloud' Mandaic Aramaic: īb(a) 'cloud' Number: 2719" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/semet&text_meaning=cloud&method_meaning=substring; IPA: Row style: y = j (*šatay- /ʃataj), stem hyphen dropped in the IPA
+    lmo: ["nigula", "ˈniɡula"],  // it.wiktionary (Lombardo) nigula, via kaikki.org itwiktionary Lombardo dump "nigula (noun) /ˈniɡula/ — nuvola" https://it.wiktionary.org/wiki/nigula; IPA: Source IPA /ˈniɡula/
+    ar_sy: ["غيم", "ɣeːm"],  // de.wiktionary (Levantinisches Arabisch, apc) غيم; also F. E. Crow, Arabic Manual (Syrian dialect, 1901) "de.wikt: غيم ġēm [ɣeːm] — Wolken (kollektiv). Crow: "cloud, n. ghaimi p. ghiyum"" https://de.wiktionary.org/wiki/غيم; IPA: de.wiktionary IPA [ɣeːm]
+    th_n: ["ฝ้า / เมฆ", "faː˥˥˨ / meːk˥˧"],  // th.wiktionary (คำเมือง) ᨺ᩶ᩣ / ฝ้า and ᨾᩮ᩠ᨥ / เมฆ, via kaikki.org thwiktionary Northern Thai dump "ᨺ᩶ᩣ (คำนาม) /faː˦˦ʔ/ — เมฆ; ฝ้า: รูปแบบอื่นของ ᨺ᩶ᩣ; ᨾᩮ᩠ᨥ (คำนาม) /meːk˦˨/ — เมฆ" https://th.wiktionary.org/wiki/ฝ้า; IPA: Source IPA mapped to the row's notation: ˦˦ʔ is written ˥˥˨ (wikt อ้าย ʔaːj˦˦ʔ = row ʔaːj˥˥˨), and ˦˨ on a dead long syllable is written ˥˧ (wikt ฮาก haːk˦˨ = row haːk˥˧).
+    kbd: ["пшэ", "pʃa"],  // ru.wiktionary пшэ (Kabardian section); ru.wiktionary облако translations (кабардино-черкесский: пшэ) "= {{-kbd-}} = ... Значение: # {{помета.|kbd}} [[облако]]" https://ru.wiktionary.org/wiki/пшэ; IPA: Regular Kabardian Cyrillic orthography as the row uses it (п=p, ш=ʃ, э=a; cf. мафӏэ /mafʼa, псы /psə)
+    pt_cv: ["nuvem", "ˈnuvɐ̃j̃"],  // Dicionário Priberam (pt-pt) nuvem + en.Wiktionary nuvem (via kaikki) "Priberam: "nuvem nome feminino 1. Conjunto de pequenas partículas de água suspensas na atmosfera, que pode originar chuva ou neve"; Wiktionary IPA /ˈnu.vɐ̃j̃/ (Portugal)" https://dicionario.priberam.org/pt-pt/nuvem; IPA: Wiktionary Portugal IPA, matches row's mãe /mɐ̃j̃ and pt row
+    de_lu: ["Wolke", "ˈvɔlkə"],  // Duden online Wolke + en.Wiktionary Wolke (via kaikki) "Duden: "Wol|ke ... sichtbar in der Erdatmosphäre schwebende Ansammlung, Verdichtung von Wassertröpfchen oder Eiskristallen"; Wiktionary IPA /ˈvɔlkə/" https://www.duden.de/rechtschreibung/Wolke; IPA: Wiktionary IPA; Standard German row, same as de row
+    fr_lu: ["nuage", "nɥaʒ"],  // Larousse en ligne nuage + en.Wiktionary nuage (via kaikki) "Larousse: "nuage 1. Ensemble visible de particules d'eau très fines, liquides ou solides, maintenues en suspension dans l'atmosphère"; Wiktionary IPA /nɥaʒ/" https://www.larousse.fr/dictionnaires/francais/nuage; IPA: Wiktionary IPA; Standard French row, same as fr/fr_be/fr_ch
+    ami: ["cahid", "tsahið"],  // 阿美語萌典 Amis Moedict (Safolu/Poinsot dictionary data) "cahid: 2) 雲，雲彩。 Makapah ko cahid. 彩雲好美。 (syn. kadit, to'em); also en.wiktionary Amis cahid 'cloud'" https://amis.moedict.tw/s/cahid.json; IPA: Amis spelling as the row uses it: c=ts (cidal /tsiðal/), d=ð (tamdaw /tamðaw/)
+    abs: ["awang", "awaŋ"],  // Bahasa Ambon–English Dictionary (ed. Chaumont B. Devin), Univ. Pattimura online edition, archived "awang n. cloud." http://web.archive.org/web/2026/https://dict.unpatti.ac.id/?page=5; IPA: Regular spelling; final ng=ŋ as in the row's bulang /bulaŋ/ and orang /oraŋ/
+    fit: ["pilvi", "ˈpilʋi"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok (sprak.isof.se/meankieli, swe-fit data) "moln (substantiv, meteo.) → pilvi" https://sprak.isof.se/meankieli/; IPA: Meänkieli orthography is phonemic like Finnish; row style ˈ + ʋ (cf. valkea /ˈʋɑlkeɑ)
+    cak: ["sutzʼ", "sutsʼ"],  // Kaqchikel Talking Dictionary (Living Tongues / ALMG, Swarthmore, 2014), entry 219 "Sutz’ [ sut͡s’ ] sustantivo generalmente no poseido cloud (Spanish) nube" https://talkingdictionary.swarthmore.edu/kaqchikel/?entry=219; IPA: dictionary IPA [sut͡s’]; tie bar dropped to match row style (kotzʼiʼj /kotsʼiʔx/)
+    hop: ["oomaw", "oːmaw"],  // English Wiktionary, Hopi entry 'oomaw' (with example sentence) "oomaw # cloud — Okiw as mi' ayám oomaw pewnen inumi kìisi'ytani 'If only that cloud over there would come over to shade me'" https://en.wiktionary.org/wiki/oomaw; IPA: regular orthography the row uses: oo=/oː/ (soohu /soːhɨ/, moosa /moːsa/)
+    khw: ["کھوٹ", "kʰoʈ"],  // English Wiktionary, Khowar entry 'کھوٹ', which cites Bashir, Elena (2023), Khowar-English Lexicon – with Cultural and Grammatical Notes "کھوٹ (khoṭ) noun: cloud. Ref: Bashir 2023" https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D9%88%D9%B9; IPA: The romanization khoṭ in Bashir's system reads regularly as /kʰoʈ/ (kh = aspirated, ṭ = retroflex)
+    cop: ["ⲕⲗⲟⲟⲗⲉ", "kloːle"],  // Coptic Dictionary Online (index.json), entry C1165 ⲕⲗⲟⲟⲗⲉ (S, A; F ⲕⲗⲁⲗⲉ) 'cloud / Wolke / nuage' (CD 104a) "C1165 ⲕⲗⲟⲟⲗⲉ (S, A; F ⲕⲗⲁⲗⲉ): Wolke / cloud / nuage. C7827 ϭⲏⲡⲉ (S; B ϭⲏⲡⲓ; A ⲕⲏⲡⲉ): Wolke / cloud / nuage" https://coptic-dictionary.org/entry/C1165; IPA: Sahidic orthography, transcribed by the row's rules: ⲟⲟ is oː (ⲙⲟⲟⲩ /moːu), ϭ is kʲ (ⲛⲟϭ /nokʲ), ⲏ is eː. Both are Sahidic everyday words for 'cloud', so the cell gives A / B. [verifier: Both entries exist with 'cloud'. But the dictionary's Sahidic corpus count is 168 for ⲕⲗⲟⲟⲗⲉ (rank 598) and only 2 for ϭⲏⲡⲉ (rank 7430). ϭⲏⲡⲉ is mainly the Boha]
+    h_tagalog: ["ᜀᜎᜉᜀᜉ᜔", "alaˈpaap"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Alapaap "Alapaap. pp. Neblina, ó qualquiera nube. Ungmaalapaap ang langit, ly Mag." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable (a.la.ˈpa.ap); no glottal stop written, matching the row's style (ina, apuj)
   }
 };

@@ -665,6 +665,39 @@ WORDS.bite = {
     p_tun: "plain",
     pkar: "plain",
     pmng: "plain",
+    hsn: "plain",
+    fr_cm: "mordere",
+    skr: "plain",
+    mwr: "plain",
+    sg: "plain",
+    pcc: "plain",
+    jam: "bitan",
+    ay: "plain",
+    ga: "plain",
+    ce: "plain",
+    eu: "plain",
+    rue: "kansti",
+    guc: "plain",
+    ami: "plain",
+    lld: "mordere",
+    tar: "plain",
+    ar_ye: "plain",
+    win: "plain",
+    pqm: "plain",
+    lkt: "plain",
+    dak: "plain",
+    cro: "plain",
+    cjs: "isir",
+    mjg: "plain",
+    ybe: "plain",
+    khq: "plain",
+    pmay: "plain",
+    p_viet: "plain",
+    p_ryu: "plain",
+    xqa: "isir",
+    orv: "kansti",
+    p_kor: "plain",
+    pmh: "denk",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1287,5 +1320,38 @@ WORDS.bite = {
     p_tun: ["*kik-", "kik"],  // Starostin, Tungus-Manchu etymology database (StarLing /data/alt/tunget) "Proto-Tungus-Manchu: *kik- Meaning: 1 to bite 2 to cut oneself (by rubbing at a rope) ... Evenki: kik- 1 Even: qịq- 1" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2falt%2ftunget&text_meaning=to+bite&method_meaning=substring; IPA: Reconstruction notation; verb hyphen dropped as in row *ʒep- → dʒep
     pkar: ["*ḳb-", "kʼb"],  // StarLing Kartvelian etymology database (/data/kart/kartet), after Klimov ЭСКЯ 106-107 and Fähnrich EWK 186-187 "Proto-Kartvelian: *ḳb- ... English meaning: to bite Georgian: ḳb-; ḳb-il- 'tooth' Megrel: ḳib- ... Laz: ḳib- ... Notes and references: ЭСКЯ 106-107, EWK 186-187" https://starlingdb.org/cgi-bin/response.cgi?single=1&basename=%2fdata%2fkart%2fkartet&text_meaning=bite&method_meaning=substring; IPA: Klimov notation; ḳ = ejective kʼ (row: č̣ → tʃʼ); verb hyphen dropped as in *č̣am- → tʃʼam
     pmng: ["*ǯaɣu-", "dʒaɣu"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *ǯaɣu- Meaning: to bite; Written Mongolian: ǯaɣu- (L 1024); Khalkha: ʒū-" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=bite&method_meaning=substring; IPA: Reconstruction notation; ǯ = dʒ as in row's earth *gaǰar /ɡadʒar
+    hsn: ["咬", "ŋa˦˥"],  // en.wiktionary Module:Swadesh/data/hsn item 94 + MCPDict 長沙 "m[94] {{term = "咬", ipa = "ŋa⁵⁵"}}; MCPDict 長沙 咬 ŋɑ5 訓讀,本字嚙" https://en.wiktionary.org/wiki/Module:Swadesh/data/hsn; IPA: Colloquial ŋa (both sources); 陰去 tone 5 written as the row writes it, ˦˥ (罩 tsɒu˦˥)
+    fr_cm: ["mordre", "mɔʁdʁ"],  // Wiktionary mordre (standard French, as in the fr/fr_af/fr_be cells) "mordre /mɔʁdʁ/ 'to bite'" https://en.wiktionary.org/wiki/mordre; IPA: Wiktionary IPA, identical to the fr/fr_af rows
+    skr: ["پَٹّݨ", "pəʈːəɳ"],  // en.wiktionary Module:Swadesh/data/skr item 94 "m[94] {{term = "پَٹّݨ", tr = "paṭṭaṇ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration paṭṭaṇ; infinitive in -əɳ like the row's کھاوݨ kʰaːʋəɳ
+    mwr: ["काटणौ", "kaːʈɳɔ"],  // en.wiktionary Module:Swadesh/data/mwr item 94 "m[94] {{term = "काटणौ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading (औ = ɔ as in काळौ kaːɭɔ). The row spells its other infinitives -णो (खाणो, पीणो), so this spelling may need normalising
+    sg: ["te", "tɛ"],  // SIL Webonary Sango dictionary "te [tɛ] :: fr: manger | fr: mordre" https://cloud-api.webonary.org/v1/search/entry/sango?text=mordre; IPA: The dictionary gives [tɛ]. The row's eat cell is the same word but is written te /te/, so the verifier may want to align the two. The same source also has dë [dɛ] 'couper; mordre; picorer'
+    pcc: ["haab", "xaːp˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "haab :: To bite. (aamh :: A bite.)" https://cloud-api.webonary.org/v1/search/entry/bouyei?text=bite; IPA: Spelling rules the row already uses: h = x, aa = aː, a final -b checked syllable gives -p˧ (rib /ðip˧, xib /ɕip˧)
+    jam: ["bait", "bait"],  // Wiktionary Appendix: Jamaican Creole Swadesh list "wrd094 (bite) = bait" https://en.wiktionary.org/wiki/Appendix:Jamaican_Creole_Swadesh_list; IPA: Row spelling rule: ai = ai (nait /nait, wait /wait)
+    ay: ["pʼataña", "pʼaˈtaɲa"],  // Layme Pairumani 2010, s.v. MORDER; Paytani Arupirwa 2020, s.v. p'ataña "Morder. tr. Clavar los dientes en una cosa. Jankhiña, p'ataña (Layme 2010); "p'ataña. v. tr. Morder. Asir con los dientes" (Paytani 2020)" https://archive.org/details/paytani-arupirwa-diccionario-bilingue-aymara-castellano-2020; IPA: Regular Aymara orthography (pʼ ejective, penultimate stress), infinitive like row's umaña /uˈmaɲa/
+    ga: ["bain greim as", "bˠanʲ ɟɾʲiːmʲ asˠ"],  // Foras na Gaeilge, New English-Irish Dictionary (focloir.ie), s.v. bite (verb); en.wiktionary bain / greim / as (Irish pronunciation sections) "verb 1 cut with teeth: transitive greim a bhaint as ... he was bitten by a dog bhain madra greim as" https://www.focloir.ie/en/dictionary/ei/bite; IPA: Wiktionary pronunciations of the parts: bain /bˠanʲ/, greim /ɟɾʲɛmʲ/, as /asˠ/; a verb-phrase cell like the row's die = faigh bás [verifier: focloir.ie confirms 'cut with teeth: transitive greim a bhaint as ... he was bitten by a dog bhain madra greim as'. The draft's greim /ɟɾʲɛmʲ/ is not on Wiktion]
+    ce: ["цергаш йохка", "tserɡaʃ joxka"],  // Matsiev, Chechen-Russian dictionary (1961), s.v. церг; Awde, Chechen dictionary and phrasebook, s.v. bite "церг ... 1) зуб, цергаш йохка кусать (Matsiev 1961); "bite tsergash yokhka" (Awde)" https://archive.org/details/matsiev-akhmat-g.; IPA: Row's transliteration-style IPA (церг /tserɡ, infinitive -а as дижа /diʒa); a verb phrase literally 'stick the teeth in'
+    eu: ["ausiki", "aus̺iki"],  // Euskaltzaindia, Hiztegi Batua / Euskaltzaindiaren Hiztegia, entry 'ausiki' "ausiki¹ du ad. Hozka egin, hozkatu." https://www.euskaltzaindia.eus/index.php?option=com_hiztegianbilatu&task=bilaketa&Itemid=1693&lang=eu&query=ausiki; IPA: Regular Basque orthography as the row already uses it (s = apical /s̺/, as in abestu /abes̺tu/). Participle citation form, like jan and etorri in the row. fr.wiktionary 'mordre' also lists eu ausiki.
+    rue: ["кусати", "kuˈsatɪ"],  // English Wiktionary 'bite' translation table (Rusyn) "{{tt|rue|куса́ти}}" https://en.wiktionary.org/wiki/bite; IPA: The source marks penultimate stress (куса́ти). и = /ɪ/ as in the row's пити /ˈpɪtɪ/. Infinitive, like the row's їсти and пити.
+    guc: ["ojottaa", "ohotːaː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki (2005) "ojottaa v.t. 1. morder. 2. picar / morder v.tr. ojottaa." https://archive.org/details/diccionarioguajirowayuunaiki; IPA: j = /h/, tt = /tː/, as in the row's waraittaa /waraitːaː/.
+    ami: ["mikalat", "mikalat"],  // 阿美語萌典 Amis Moedict "mikalat: 咬，咬傷，中傷。 Mikalat ko 'edo to pawti. 老鼠咬破麻袋。 (stem kalat)" https://amis.moedict.tw/s/mikalat.json; IPA: Regular Amis spelling; mi- actor-focus verb form, same as the row's dig mikarkar and spit misopaʼ
+    lld: ["morde", "ˈmorde"],  // IE-CoR (lexibank iecor), Ladin, meaning BITE "Ladin bite: morde — phonemic ˈmordɛ" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic. The final vowel is written e to match the row's other cells (bever /ˈbever/, pere /ˈpere/)
+    tar: ["ikí", "iki"],  // SIL Diccionario tarahumara, archive.org tarahumaradiccionario "²iquí vt 1. picar. Ripuchí tamí iquiri. Una pulga me picó. 2. morder (Spanish side: morder 1. iquí)" https://archive.org/details/tarahumaradiccionario; IPA: Respelled qu→k as the row does. Accent read from the page image
+    ar_ye: ["لقص", "laɡasˤ"],  // Qafisheh, H. A. 1984. Yemeni Arabic I/II (Sanaani Arabic), Univ. of Arizona (ERIC ED267593), glossary; archive.org qafisheh-h.-a.-yemeni-arabic-1-1984 "lagaS (yalguS) to bite" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh's phonemic transcription: g = /ɡ/ (ق), S = emphatic /sˤ/. The row writes verbs in the perfect 3sg (أكل ʔakal), so lagaS is that form.
+    win: ["haraxják", "haɾaxˈdʒak"],  // Hocąk Encyclopedia, Hocąk lexicon (compiled from Lipkind, Miner, Helmbrecht-Lehmann et al.) "haraxják (A L xttK) (A L HttK) — to bite (something) [r-TB, mn, ki, hl]" https://hotcakencyclopedia.com/ho.HocakLexicon.html; IPA: Row's Hocąk orthography rules: r = ɾ, j = dʒ, the accent shown as ˈ (hiicgé /hiːˈtʃɡe/)
+    pqm: ["pokehtamu", "pokehtamu"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (Francis & Leavitt) "pokehtamu — Part of speech verb ai 1 — Definition s/he bites" https://pmportal.org/dictionary/p/pokehtamu; IPA: Row orthography = IPA; VAI 3sg like the row's mitsu 's/he eats'
+    lkt: ["yaȟtáka", "jaχtáka"],  // Comparative Siouan Dictionary, Lakota (Buechel EB: 620) "strike (4) — Lakota xtáka, ya- — 'bite, to take a hold of with the mouth' (EB: 620)" https://csd.clld.org/values/la-186-1-6; IPA: Buechel x written ȟ in the row's orthography; row rules ȟ = χ, y = j, accent kept (maȟpíya /maχpíja/)
+    dak: ["yaȟtáka", "jaχtáka"],  // Comparative Siouan Dictionary, Dakota (Riggs SRR: 606a) "strike (4) — Dakota yaḣtáka — 'bite' (SRR: 606a)" https://csd.clld.org/; IPA: Riggs ḣ = ȟ in the row's orthography (maȟpiya /maχpija/); ȟ = χ, y = j, accent kept
+    cro: ["dáashia", "dáːʃia"],  // Comparative Siouan Dictionary, Crow, set 'grasp' (RG; GG: 40; RGG: 31) "grasp — Crow -shia, dáa- — 'bite, hold with teeth' (RG; GG: 40; RGG: 31)" https://csd.clld.org/values/cr-762-1-1; IPA: Entry = stem -shia with prefix dáa-; row rules áa = áː, sh = ʃ
+    cjs: ["ызыр", "ɯzɯr"],  // Robbeets et al. 2021 Transeurasian dataset (lexibank robbeetstriangulation), Shor "Shor | bite (v.) | ïzïr" https://github.com/lexibank/robbeetstriangulation; IPA: Row Cyrillic rule ы = ɯ (сырт /sɯrt/); verb stem as the row's eat чии
+    mjg: ["ghaja", "ʁatɕa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | bite (v.) | Gadʑa; dʑauu (Minhe: ghazha, zhao)" https://github.com/lexibank/robbeetstriangulation; IPA: G = ʁ written gh, dʑ written j = tɕ as in the row's ghajari /ʁatɕari/
+    ybe: ["teste", "teste"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "WestYugur | bite (v.) | teste" https://github.com/lexibank/robbeetstriangulation; IPA: Row writes Robbeets notation as is; verb stem as the row's ji 'eat'
+    khq: ["tɔkɔ", "tɔkɔ"],  // lexibank hantganbangime (Heath 2005), Koyra Chiini "Songhai_Kiini | 19_bite | tɔ́kɔ́" https://github.com/lexibank/hantganbangime; IPA: Source IPA; tones dropped as the row writes none (fɛfɛ from fɛ̀fɛ̀)
+    pmay: ["*kʼux", "kʼuʃ"],  // Kaufman, Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 1205, pM *k'ux [1] "pM *k'ux [1] — YUK k'ux vt to bite, gnaw; pCh *k'ux vt // to eat, bite; CHL k'ux vt morder; TOJ k'ux vt morder, comer; TUZ k'ux vt morderlo"; IPA: Kaufman notation: ' = glottalised (ʼ), x = /ʃ/, as the row writes it (*xaq → ʃaq)
+    p_viet: ["*kaɲʔ", "kaɲʔ"],  // English Wiktionary, Vietnamese cắn 'to bite' (etymology) "cắn — From Proto-Vietic *kaɲʔ."; IPA: Proto-Vietic reconstruction notation, same style as the row (*ʔɔːŋʔ drink)
+    p_ryu: ["*kuw-", "kuw"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/kuw- (kaikki extract) "*kuw- verb: to bite | to eat | to get caught (of fish) | to shut (a door)"; IPA: reconstruction notation, verb stem with hyphen as the row does (*kam- eat)
+    xqa: ["ïsïr-", "ɯsɯr"],  // Starostin, Tower of Babel / StarLing, Turkic etymology database (turcet), citing Kashgari (MK) "Proto-Turkic: *ɨsɨr- Meaning: to bite ... Karakhanid: ɨsɨr- (MK)"; IPA: Karakhanid form as printed (ɨ); the row writes this vowel ï /ɯ/ (yïl /jɯl)
+    orv: ["кусати", "kuˈsati"],  // English Wiktionary, Old East Slavic кѫсати (alt. form кусати) "Old East Slavic. Alternative forms кусати (kusati). From Proto-Slavic *kǫsati. IPA: /kõˈsɑti/ → /kuˈsatʲi/ (ca. 11th CE) ... /kuˈsatʲi/ (ca. 13th CE). Verb: to bite"; IPA: IPA printed by the source for the East Slavic form after the loss of nasal vowels, which matches the кусати spelling [verifier: Confirmed: кѫсати 'to bite', alternative form кусати, IPA /kuˈsatʲi/ (ca. 11th–13th c.). The orv row never marks palatalisation in the infinitive -ти (копати ko]
+    p_kor: ["*mɨr-", "mɨr"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 229, KED 677 "Proto-Korean: *mɨ̀r- ; Meaning: to bite ; Modern Korean: mul- ; Middle Korean: mɨ̀r-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=bite; IPA: Starostin notation; tone accent and hyphen dropped [verifier: Confirmed: koret has *mɨ̀r- 'to bite' (Modern Korean mul-). The tone mark is removed from the surface following row convention. The verb hyphen stays in the sur]
+    pmh: ["डस", "ɖasa"],  // Wiktionary/Kaikki Prakrit 𑀟𑀲𑀇 (ḍasaï) "𑀟𑀲𑀇 (ḍasaï, डसइ) verb: to bite, sting; from Sanskrit दशति" https://en.wiktionary.org/wiki/𑀟𑀲𑀇; IPA: verb stem without -ï, like the row (पिब piba)
   }
 };

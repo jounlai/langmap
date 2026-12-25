@@ -665,6 +665,28 @@ WORDS.walk = {
     psem: "halak",
     pmng: "plain",
     zh_wenyan_edu: "xing",
+    ar_jo: "masha",
+    su: "plain",
+    ckb: "plain",
+    kha: "plain",
+    lld: "plain",
+    nrf: "markon",
+    kgp: "plain",
+    tar: "plain",
+    ixl: "plain",
+    toj: "plain",
+    djr: "plain",
+    kwk: "plain",
+    arp: "plain",
+    koy: "plain",
+    myp: "plain",
+    izh: "plain",
+    xng: "plain",
+    cmg: "plain",
+    uby: "plain",
+    ohu: "plain",
+    hit: "plain",
+    gez: "plain",
   },
   family2: {
     es: "andare",
@@ -1303,5 +1325,27 @@ WORDS.walk = {
     psem: ["*halak-", "halak"],  // Wiktionary Reconstruction:Proto-Semitic/halak- "Proto-Semitic *halak- Verb: to go ... Descendants: Akkadian alākum ... (Hebrew הלך 'walk, go')" https://en.wiktionary.org/wiki/Reconstruction:Proto-Semitic/halak-; IPA: Reconstruction notation as printed. It is a *paʕal- verb stem, cited like the row's *ʔakal- 'eat'. The source glosses it 'to go'; its Hebrew reflex הלך is the everyday 'walk' verb (the hbo row's walk is הלך)
     pmng: ["*jabu-", "jabu"],  // Starostin, Tower of Babel Mongolic etymology database (starling.rinet.ru /data/alt/monget) "Proto-Mongolian: *jabu- Meaning: to walk. Written Mongolian: jabu- (L 420). Middle Mongolian: jabu- (HY 34, SH)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=walk&method_meaning=substring; IPA: Reconstruction notation as printed. Starling's j is /j/, the same sound as the row's y in *koyar /kojar
     zh_wenyan_edu: ["行", "hɐŋ˨˩"],  // CUHK 粵語審音配詞字庫 (Lexi-can), entry 行 "h ang 4 ... 詞例: 行動, 實行, 行走 ... 步行 (the colloquial reading haang4 is listed separately)" https://humanum.arts.cuhk.edu.hk/Lexis/lexi-can/search.php?q=%A6%E6; IPA: Jyutping hang4 is /hɐŋ/ with tone 4 = ˨˩, matching the row's 人 /jɐn˨˩. This is the literary reading, the one the row uses (坐 tsɔː˨, not colloquial co5). The zh_han row also gives 行 for walk
+    ar_jo: ["مشى", "ˈmaʃa"],  // en.wiktionary مشى (South Levantine Arabic, i.e. Palestinian–Jordanian) "South Levantine Arabic مشى (maša) verb: to walk — /ma.ʃa/, [ˈma.ʃa]" https://en.wiktionary.org/wiki/مشى; IPA: Wiktionary IPA; perfect 3ms citation with stress mark as in the row (أكل ˈʔakal, أعطى ˈʔaʕtˤa)
+    su: ["leumpang", "lɯmpaŋ"],  // en.wiktionary leumpang (Sundanese) "Sundanese leumpang verb: to walk" https://en.wiktionary.org/wiki/leumpang; IPA: regular Sundanese orthography as the row uses it: eu = ɯ (leutik lɯtik, seuneu sɯnɯ), ng = ŋ; base form as row verbs (dahar)
+    ckb: ["ڕۆیشتن", "roːjɪʃtɪn"],  // Sorani Wiktionary (ckb.wiktionary.org), entry ڕۆیشتن "کار: بریتییە لە بەجێھێشتنێک لە شوێنێکەوە بۆ شوێنێکی تر، یان جووڵانی پێیەکانە بەسەر ڕێگەدا (moving one's feet along the road)" https://ckb.wiktionary.org/wiki/ڕۆیشتن; IPA: Regular Sorani orthography as in the row: ڕ=/r/ (ڕووبار /ruːbaːɾ), ۆ=/oː/ (خۆر /xoːɾ), infinitive -تن /tɪn/ (ھاتن /haːtɪn)
+    kha: ["iaid", "iaid"],  // Singh, Khasi-English Dictionary (1906) "Iaid, v. to walk, to go, to proceed [Imit. iaid-ieng.]" https://archive.org/details/khasienglishdict00singrich; IPA: The row's rule: ia = /ia/, and a final d is kept as d (dud /dud/, thied /tʰied/)
+    lld: ["jì", "ʒi"],  // English Wiktionary (kaikki Ladin dump), jì "jì verb (Fodom, Gherdëina): to go, to walk; IPA /ʒi/" https://en.wiktionary.org/wiki/j%C3%AC; IPA: Wiktionary IPA
+    nrf: ["marchi", "marʃi"],  // English Wiktionary (kaikki Norman dump), marchi "marchi (Jersey): to walk; to march. From Old French marchier" https://en.wiktionary.org/wiki/marchi; IPA: Read from the row's Jèrriais spelling: r = r (nièr /njɛr/), ch = ʃ (chanter /ʃɑ̃te/), final i = i
+    kgp: ["tĩg", "tĩŋ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 86 "tĩg v.i.sg. andar. Ti hẽ tá tĩg? Ele está andando por onde?" https://archive.org/details/kaingangdicionario; IPA: Row rule: final g = ŋ (kãtĩg /kãtĩŋ/). Tilde read from the page image
+    tar: ["simí", "simi"],  // SIL Diccionario tarahumara, archive.org tarahumaradiccionario "²simí vi sg caminar [pl.: simiba; fut.: siméa] (Spanish side: caminar vi 1. simi, ina)" https://archive.org/details/tarahumaradiccionario; IPA: Row orthography, no stress mark in the IPA
+    ixl: ["xaaoʼm", "ʂaːoʔm"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 124 "K'. Xaom, Tx'. Xajo'm, N. Xaao'm. VI. Caminar. Nunxaane' tu b'ey. Estoy caminando en la calle." https://archive.org/details/vocabulario-ixil; IPA: Row rules: x = ʂ, a doubled vowel is long, ʼ = ʔ. Nebaj form
+    toj: ["bʼejyi", "ɓehji"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "caminar. 1 - b'ejyi. - Caminaremos mucho, jel 'oj b'ejyukotik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Row rules: bʼ = ɓ (bʼak /ɓak/), j = h (jaʼ /haʔ/), y = j
+    djr: ["marrtji", "marci"],  // Yolŋu Matha Dictionary (CDU), entry id 5167 "marrtji Meaning (-1): go, come, walk ... marrtjinyamirr(i) (Adj) walking" https://yolngudictionary.cdu.edu.au/word_details.php?id=5167; IPA: row orthography rules: rr=r, tj=c (cf. waltjaṉ /walcaɳ)
+    kwk: ["ḵasa", "qasa"],  // FirstVoices Kwak̓wala dictionary "ḵasa :: walk, to or walking; ḵas'i :: walk, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=walk; IPA: row orthography: ḵ=q
+    arp: ["cebisee", "tʃebiseː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "WALK I am walking: ceebiseenoo; ... I (can) walk: nii'cebiseenoo; ... walk!: cebisee" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: c = tʃ, ee = eː; imperative form as the row's sit ceenoku and come neheic
+    koy: ["ghahot", "ɣahot"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "walk — she's walking ghahot; he's walking uphill hoghahot, haaghahot" https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: gh = ɣ (row ninʼ ghono /ninʔ ɣono/); 3rd-person form as the row's eat kʼahonh
+    myp: ["bigái", "biɡái"],  // French Wiktionary, Pirahã entry bigái (via kaikki.org frwiktionary extract) "bigái (Pirahã) verbe — Marcher." https://fr.wiktionary.org/wiki/bigái; IPA: Row convention: g = ɡ, accents kept (drink gao /ɡao/)
+    izh: ["kävellä", "ˈkæʋelːæ"],  // English Wiktionary, Ingrian entry kävellä (kaikki.org Ingrian extract) "kävellä verb — to walk around; IPA /ˈkæʋelːæ/" https://en.wiktionary.org/wiki/kävellä; IPA: Wiktionary IPA, same style as the row (eat söövvä /ˈsøːʋːæ/)
+    xng: ["ᠶᠠᠪᠤ", "jabu"],  // 華夷譯語 (Hua-Yi yiyu, 1389), human-affairs section, zh.wikisource "行 牙不" https://zh.wikisource.org/wiki/華夷譯語; IPA: Chinese transcription 牙不 ya-bu = Middle Mongol yabu- 'to go, walk'. Bare stem, as in the row's eat ᠢᠳᠡ /ide.
+    cmg: ["ᠠᠯᠬᠤ-", "alqu-"],  // English Wiktionary, Module:Swadesh/data/cmg, item 121 (to walk). The numbering was checked against items 101 see, 102 hear, 107 sleep and 122 come in the same module. "m[121] = {{term = "ᠠᠯᠬᠤᠬᠤ"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/cmg; IPA: Transliteration alqu(qu). Stem with a hyphen, back-vowel ᠬ written q as in the row (qara, noqai, qoltusu).
+    uby: ["gezer", "ɡezer"],  // English Wiktionary, Ubykh гезер (kaikki.org Ubykh extract) "гезер (gezer) verb: to walk; to wander [ɡe̞ze̞r]. From Ottoman Turkish كزمك (gezmek)." https://en.wiktionary.org/wiki/гезер; IPA: Wiktionary IPA [ɡe̞ze̞r], with the lowering diacritic dropped to match the row's broad style.
+    ohu: ["jár", "jaːr"],  // Új magyar etimológiai szótár (UESz), entry jár (uesz-J.pdf) "jár A: 12. sz. vége/ iarov [sz.] (HB.) ... J: 1. 12. sz. vége/ 'vhová megy, járul, jut | vor etw, vor jmdn treten, gelangen; schreiten, gehen' (HB.)" https://uesz.nytud.hu/files/uesz-J.pdf; IPA: Hungarian orthography: j = j, á = aː. Bare verb form, as the row's hal /hɒl/ 'die'. First attested in the Halotti beszéd.
+    hit: ["𒄿𒅀𒀜𒋫𒊑", "ijatːari"],  // Kloekhorst 2008, Etymological Dictionary of the Hittite Inherited Lexicon, s.v. iie/a-tta(ri) "iie/a-tta(ri) (Ig) 'to go, to come, to walk, to proceed, to stride, to march' (Sum. DU): ... 3sg.pres.midd. ia-at-ta (KBo 36.106 obv. 2 (OS)), i-ia-at-ta, i-ia-ad-da, i-ia-at-ta-ri (MH/MS, often)"; IPA: Spelled i-ia-at-ta-ri, the common 3sg present middle; the row cites verbs in the 3sg present, middle ones included (stand 𒅈𒋫𒊑 artari). The double -t- is written as length ː, as in the row (eːtsːatsːi). Signs: I 𒄿, IA 𒅀, AD(=at) 𒀜, TA 𒋫, RI 𒊑. Hittite go is pai-; iya- is the walking verb.
+    gez: ["ተሐውረ", "taħawra"],  // Leslau 1987, Comparative Dictionary of Geʿez, s.v. ḥwr (also English–Geʿez index 'walk, v. (ta)ḥawra') "ḥwr, ḥora (yəḥor, yəḥur) 'go, go forth, proceed ...'; taḥawra, (K*) taḥora 'go, walk' ... English–Geʿez index: walk, v. (ta)ḥawra, salaka" https://archive.org/details/leslau-comparative-dictionary-of-geez; IPA: Fidel ተ-ሐ-ው-ረ read as ta-ħa-w-ra with ḥ = ħ, under the row's regular transliteration (በልዐ balʕa, መጽአ masˤʔa).
   }
 };

@@ -701,6 +701,27 @@ WORDS.river = {
     och: "plain",
     zh_han: "plain",
     zh_wenyan_edu: "plain",
+    ar_iq: "nahar",
+    acw: "nahar",
+    bjn: "plain",
+    pcc: "plain",
+    anp: "plain",
+    mrw: "plain",
+    grt: "plain",
+    sce: "plain",
+    ty: "plain",
+    mrj: "plain",
+    yai: "darya",
+    bbl: "plain",
+    szy: "plain",
+    kim: "plain",
+    kpy: "plain",
+    tsu: "plain",
+    win: "plain",
+    arp: "plain",
+    koy: "plain",
+    xto: "plain",
+    h_tagalog: "plain",
   },
   family2: {
     ta: "nadi",
@@ -1375,5 +1396,26 @@ WORDS.river = {
     och: ["河", "*[C.ɡ]ˤaj"],  // Baxter & Sagart 2014 Old Chinese reconstruction, via en.wiktionary Module:zh/data/och-pron-BS/河 "{ "hé", "ha", "*[C.ɡ]ˤaj", "river" }" https://en.wiktionary.org/wiki/Module:zh/data/och-pron-BS/河; IPA: Baxter–Sagart notation, the row's system (lake 湖 *[ɡ]ˤa, sea 海 *m̥ˤəʔ)
     zh_han: ["河", "ɣǟ"],  // StarLing bigchina (S. Starostin), character 河 "Character: 河 ... Western Han Chinese: ɣāj Eastern Han Chinese: ɣǟ ... Middle Chinese: ɣâ ... English meaning: river; the Yellow River" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/china/bigchina&first=1&text_character=河; IPA: Starostin's Eastern Han reading, the field this row uses (湖 ɣā, 冰 prǝŋ)
     zh_wenyan_edu: ["河", "hɔː˨˩"],  // en.wiktionary 河 (zh-pron Cantonese ho4; sense 'river') "|c=ho4,ho4-2 ... # (by extension) river, especially a smaller river" https://en.wiktionary.org/wiki/河; IPA: Jyutping ho4 = hɔː + tone 4 (21), written ˨˩ as the row writes tone 4 (湖 wuː˨˩)
+    ar_iq: ["نهر", "nahar"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, English-Arabic glossary and Lesson vocabulary "river ~ nahar; 'Nahar Dijla' the Tigris River" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transliteration nahar (epenthetic vowel printed), phonemic
+    acw: ["نهر", "nahar"],  // FSI, Saudi Arabic Urban Hijazi Dialect: Basic Course, Vocabulary Notes (geography lesson) "jabal, jibaal — mountain; nahar, anhaar — river; Saati', Sawaati' — seacoast" https://archive.org/details/micro_IA41153006_0711; IPA: FSI transliteration nahar
+    bjn: ["sungai", "suŋai"],  // SIL Webonary Banjar dictionary "sungai :: id: sungai ; en: river" https://cloud-api.webonary.org/v1/search/entry/banjar?text=river; IPA: Spelling rule the row already uses: ng = ŋ, three-vowel a/i/u (banyu /baɲu)
+    pcc: ["dah", "ta˧"],  // Luodian Bouyei Dictionary (SIL, Webonary) "dah/2 :: River." https://cloud-api.webonary.org/v1/search/entry/bouyei?text=river; IPA: Spelling rules the row already uses: d = t (dal /ta˨˦), tone h = ˧ (rah /ða˧)
+    anp: ["नद्दी", "nəddiː"],  // SIL Angika dictionary (Webonary) "नद्‍दी n ऐसनो खुब्‍भे लंबा गड्‍ढा जेकरा होय कॅ सबदिना या कोय खाश समय मॅ पानी चलतॅ रहै छै — गंगा, जवुना, ब्रहमपुत्रा (1.3.1.3 नदी)" https://cloud-api.webonary.org/v1/search/entry/angika?text=नदी; IPA: Devanagari spelling rule the row already uses: inherent a = ə, ी = iː (पानी /paːniː). The zero-width joiner is dropped from the surface
+    mrw: ["isobaʼ", "isobaʔ"],  // McKaughan & Macaraya, A Maranao Dictionary (1967; ERIC ED013450, archive.org djvu text) + en.wiktionary isoba' (Maranao) "ISOBAQ ... RIVER, CREEK, BROOK. LOMXADAS KAMI KO ISOBAQ, WE SAILED ALONG THE RIVER; Wiktionary: isoba' noun — river" https://archive.org/details/ERIC_ED013450; IPA: dictionary q / Wiktionary ' = glottal stop, written ʼ as in the row (inaʼ inaʔ); other letters regular
+    grt: ["chibima", "tʃibima"],  // en.wiktionary chibima (Garo) via kaikki.org Garo dump "chibima noun — river" https://en.wiktionary.org/wiki/chibima; IPA: regular Garo romanization as in the row: ch = tʃ (row chika tʃika, chi· tʃiʔ)
+    sce: ["moron", "moˈron"],  // English Wiktionary, entry 'moron' (Dongxiang), citing Ma 2012 p.295 "moron — noun — river (from Proto-Mongolic *mören 'river, sea')" https://en.wiktionary.org/wiki/moron; IPA: The row's own spelling-to-IPA rules with final stress: compare qoron /qoˈron/ and jieron /tɕjəˈron/
+    ty: ["ʻānāvai", "ʔaːnaːvai"],  // Russian Wiktionary, entry 'река', translation table "|ty=[[ʻānāvai]]; [[pape]] (pape is the row's word for water; ʻānāvai = river)" https://ru.wiktionary.org/wiki/река; IPA: Regular Tahitian orthography as the row uses it (ʻ=ʔ, macron = long vowel), e.g. ʻōfaʻi /ʔoːfaʔi/
+    mrj: ["ӓнгӹр", "æŋɡɯr"],  // Giellatekno dict-mrj-rus, V_mrjrus.xml (example under коашемӓш) "коашемӓш — мелеть ...; 'ӓнгӹр коашемеш' — река мелеет" https://github.com/giellalt/dict-mrj-rus; IPA: Hill Mari Cyrillic: нг=ŋɡ, ӹ=ɯ; matches row ӓнгӹремшӹ /æŋɡɯremʃɯ
+    yai: ["dayro", "dajro"],  // English Wiktionary дайро (Yaghnobi), citing Rozova & Savina, Словарь географических терминов (1975) "дайро (dayro) — river; from daryo, compare Tajik дарё" https://en.wiktionary.org/wiki/дайро; IPA: Yaghnobi Latin y=/j/ as in row (zōy /zoːj, maymun /majˈmun); stress left unmarked as in many row cells
+    bbl: ["ხი", "xi"],  // English Wiktionary (via kaikki.org), Bats entry ხი "ხი noun — 1. water 2. river 3. brook, stream 4. pond; IPA /ˈxi/" https://en.wiktionary.org/wiki/ხი; IPA: Wiktionary IPA; same as the row's water cell ხი /xi
+    szy: ["talawadaw", "talawadaw"],  // English Wiktionary (via kaikki.org), Sakizaya entry talawadaw "talawadaw noun — creek; river; IPA /ta.la.wa.ˈdaw/" https://en.wiktionary.org/wiki/talawadaw; IPA: Wiktionary IPA; syllable dots and stress removed to match row (nanum /nanum)
+    kim: ["һем", "hʲem"],  // English Wiktionary, Tofa entry һем (ref. Rassadin p. 55) "һем (hem) noun — river; IPA [hʲem]; cognate Tuvan хем" https://en.wiktionary.org/wiki/һем; IPA: Wiktionary IPA
+    kpy: ["вʼэем", "wejem"],  // English Wiktionary, Koryak entry вʼэем (ref. Moll 1960 p. 20); Appendix:Koryak Swadesh list "вʼэем — river; from Proto-Chukotko-Kamchatkan *wæjæm; hyph. вʼэ|ем" https://en.wiktionary.org/wiki/вʼэем; IPA: Row's Koryak rules: вʼ = w (эвʼйик /ewjik/, лэвʼыт /lewət/), е after vowel = je
+    tsu: ["cʼoeha", "tsʔoeha"],  // English Wiktionary, Tsou entry cʼoeha (ref. ODAL) "cʼoeha — Noun: river" https://en.wiktionary.org/wiki/cʼoeha; IPA: Row's Tsou rules: c = ts, ʼ = ʔ (cucʼu /tsutsʔu/)
+    win: ["nįįšą́nąk", "nĩːˈʃãnãk"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "river n. nįįšą́nąk. physical spatial aquatic" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: įį = ĩː, š = ʃ, ą = ã; inner accent as ˈ per row convention. Second source: hotcakencyclopedia lexicon 'nišánąk — river'
+    arp: ["niicii", "niːtʃiː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (Northern Arapaho Tribe, 2012) "RIVER niicii, niicie, pl. niiciihoho; he (she) is walking to the river: noo'oeteiseet" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: doubled vowel = long, c = tʃ; dictionary prints no pitch accent (row has other unaccented cells, e.g. neheic)
+    koy: ["hana", "hana"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "river hana — The river is wide. Han hudibits." https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: plain letters equal IPA
+    xto: ["𑀆𑀧𑁆", "aːp"],  // English Wiktionary, Tocharian A āp (via kaikki.org Tocharian A dump) "āp (noun): water; river. From Proto-Tocharian *āp, from Proto-Indo-European *h₂ep-." https://en.wiktionary.org/wiki/āp#Tocharian_A; IPA: Tocharian transliteration as IPA, ā = aː as in the row's mother 𑀫𑀸𑀘𑀭𑁆 /maːtsar; Brahmi spelling in the row's script
+    h_tagalog: ["ᜁᜎᜓᜄ᜔", "ˈiloɡ"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Ilog and Spanish index Rio "Ilog. pp. Rio. Caylogan, Canal de Rio ... ; Spanish–Tagalog part: 'Rio. Ilog. pp. Bangbang. pc.'" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable (row Soso pp. /ˈsuso); g = ɡ as in the row's water /tubiɡ
   }
 };

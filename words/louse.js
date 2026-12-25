@@ -847,6 +847,23 @@ WORDS.louse = {
     p_hmx: "plain",
     psem: "qaml",
     pmng: "bogesun",
+    bho: "plain",
+    arq: "qaml",
+    pcm: "lus",
+    th_n: "plain",
+    shn: "plain",
+    ssw: "plain",
+    cab: "plain",
+    ho: "kutu",
+    tsz: "plain",
+    crk: "plain",
+    cr: "plain",
+    frr: "lus",
+    tkl: "kutu",
+    p_ryu: "plain",
+    p_jpn: "plain",
+    sux: "plain",
+    p_aav: "cii",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1656,5 +1673,22 @@ WORDS.louse = {
     p_hmx: ["*ntshjeiˣ", "ntsʰjei"],  // Ratliff 2010, Hmong-Mien Language History (cited in Wiktionary Reconstruction:Proto-Hmong-Mien/ntshjeiˣ) "*ntshjeiˣ noun: louse (of head). References: Ratliff, Martha (2010), Hmong-Mien Language History" https://en.wiktionary.org/wiki/Reconstruction:Proto-Hmong-Mien/ntshjeiˣ; IPA: Ratliff notation; row drops tone marks and writes aspiration as ʰ (*S-phreiˣ → S-pʰrei)
     psem: ["*ḳaml-", "qaml"],  // StarLing Semitic etymology database (semet, Militarev & Kogan) "Proto-Semitic: *ḳaml- ~ *ḳalm- Meaning: louse; Eblaitic ga-ma-tum interpreted as /ḳalmatum/ 'pidocchio'" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=louse&method_meaning=substring; IPA: Reconstruction notation; ḳ = q as in row's horn *ḳarn- /qarn; first variant
     pmng: ["*böɣe-sü", "bøɣesy"],  // StarLing Mongolic etymology database (monget, EDAL) "Proto-Mongolian: *böɣe-sü Meaning: louse; Written Mongolian: bögesü(n) (L 125); Khalkha: bȫs(ön)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=louse&method_meaning=substring; IPA: Reconstruction notation; ö = ø, ü = y as in row's ash *hüne-sü /hynesy
+    bho: ["जुआँ", "dʒuãː"],  // Arjun Tiwari, Bhojpuri–Hindi Shabdkosh (archive.org bhojpuri-hindi-shabdkosh) "जुआँ पु० जूँ। (also डील पु० जूँ, बाल में रहने वाला छोटा कीड़ा)" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading; nasal vowel written as the row does (पंख pə̃kʰ)
+    arq: ["قملة", "qamla"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Pou, قملة qamla ou gamla, coll. قمل qmel ou gmel"; IPA: Ben Sedira's transcription qamla
+    pcm: ["lice", "laɪs"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Jeremiah 43:12 "Just as shepad dey kill and remove all di lice wey dey en klot" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word, aɪ as in dry draɪ. Only one attestation
+    th_n: ["เหา", "haw˩˧"],  // th.wiktionary (คำเมือง) ᩉᩮᩢᩣ / เหา, via kaikki.org thwiktionary Northern Thai dump "ᩉᩮᩢᩣ (คำนาม) /haw˨˦/ (เชียงใหม่) — เหา" https://th.wiktionary.org/wiki/เหา; IPA: Source IPA /haw˨˦/, with ˨˦ written ˩˧ as in this row (same mapping as หัว hua˨˦ = row hua˩˧).
+    shn: ["ႁဝ်", "haw˨˦"],  // th.wiktionary (ไทใหญ่) ႁဝ်, via kaikki.org thwiktionary Shan dump "ႁဝ် (คำนาม) /haw˨˦/ — เหา" https://th.wiktionary.org/wiki/ႁဝ်; IPA: Source IPA. The row follows the same notation (ၵိၼ် kin˨˦).
+    ssw: ["intfwala", "intfwala"],  // en.wiktionary intfwala (Swazi) "Noun {{ss-noun|íntfwála|9|10|tíntfwála}} # louse"; IPA: Regular Siswati orthography in the row's style (cf. nd intwala /intʷala, ssw kunatsa /kunatsa); tf kept as written [verifier: Wiktionary raw page confirms '{{ss-noun|íntfwála|9|10|tíntfwála}} # louse'. The draft wrote the IPA as intfʷala, but this row keeps w as written (lwandle /lwand]
+    cab: ["hiñei", "hiɲei"],  // Garüdia: Garifuna Trilingual Dictionary "hiñei (hi-ñei), n. lice, n. piojo, n." https://archive.org/details/garudia; IPA: orthography; ñ=ɲ as in row hiñaru /hiɲaɾu/
+    ho: ["utu", "utu"],  // A Dictionary of Police Motu (SIL 1962) "louse: utu ... utu: lice, nit" https://archive.org/details/police-motu; IPA: orthography = IPA in row
+    tsz: ["ambusï", "ambusɨ"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007), Spanish-Purépecha section "piojo ambusi" https://archive.org/details/purepechadiccionario; IPA: orthography [verifier: The PDF text layer shows 'piojo  ambusï [ambusÄ]'. The final vowel is ï (ɨ per the AFI table, as in row itsï /iˈtsɨ/), not i.]
+    crk: ["ᐃᐦᑿ", "ihkwa"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey, Cree: Words (CW, 2001) and Maskwacîs Dictionary (1998) "ihkwa [syllabics ᐃᐦᑿ] ... NA-4w ... Stem ihkw- ... louse (insect) — CW Cree: Words, Wolvengrey ed.; WordNet (n) louse#1" https://itwewina.altlab.app/_search_results/louse/; IPA: SRO is phonemic and the row already uses it (ᐃᐢᑯᑌᐤ /iskoteːw, ᓂᐱᕀ /nipij); ihkwa -> /ihkwa/. The syllabic spelling comes from itwêwina's Syllabics setting.
+    cr: ["ᐃᐦᑿ", "ihkwa"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey, Cree: Words (CW, 2001) "ihkwa [ᐃᐦᑿ] ... louse (insect) — CW Cree: Words" https://itwewina.altlab.app/_search_results/louse/; IPA: The cr row's samples are the same as crk's (ᓂᐱᕀ /nipij, ᐃᐢᑯᑌᐤ /iskoteːw, ᒦᒋᓱᐤ /miːtʃisow), so it is the same Plains Cree SRO written in syllabics; SRO ihkwa -> /ihkwa/
+    frr: ["lüs", "lyːs"],  // English Wiktionary 'lüs' (North Frisian), via the kaikki.org North Frisian dump "North Frisian ... From Old Frisian lūs ... Noun lüs f # (Föhr-Amrum, Mooring) louse; Alternative forms: Lüs (Sylt)" https://en.wiktionary.org/wiki/lüs; IPA: The row is Mooring (wååder /ˈvɔːdɐ). It writes the same Old Frisian ū reflex in house as hüs /hyːs/, so lüs -> /lyːs/ by the row's own spelling rule
+    tkl: ["kutu", "kutu"],  // POLLEX-Online, entry AN *KUTU.1, Tokelau reflex (Simona 1986) "Tokelau | AN.KUTU.1 | Kutu | Louse; kind of fungus disease like ringworm..." https://pollex.org.nz/search/?query=louse&field=entry; IPA: Regular Tokelauan spelling, written as pronounced
+    p_ryu: ["*sirami", "sirami"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/sirami "*sirami: louse, especially the head louse (Pediculus humanus capitis). From Proto-Japonic *sirami. Descendants: Northern Amami Ōshima shiran, Okinawan shiran, Yonaguni tsan"; IPA: reconstruction notation
+    p_jpn: ["*sirami", "sirami"],  // English Wiktionary, Reconstruction:Proto-Japonic/sirami (headword *siram(O)i) "*siram(O)i: louse, especially the head louse. Descendants: Old Japanese 蝨 sirami; Proto-Ryukyuan *sirami. A compound of *siro ('white') + *-mi"; IPA: reconstruction notation; the page title (canonical form) is sirami, and the head writes the uncertain vowel as (O)
+    sux: ["𒄴", "ex"],  // Wiktionary Sumerian 𒄴 eḫ (kaikki.org Sumerian dump); ePSD2 lemma uḫ 'louse' is the same word "𒄴 (eḫ) noun — 1. insect, bug 2. moth, louse, flea"; IPA: Standard Sumerological transliteration eḫ, with ḫ = /x/
+    p_aav: ["*ciʔ", "ciʔ"],  // Wiktionary Reconstruction:Proto-Austroasiatic/ciʔ, citing Shorto 2006 (Mon-Khmer Comparative Dictionary) and Sidwell 2024 (500 Proto Austroasiatic Etyma) "*ciʔ — head louse (refs: Shorto 2006; Sidwell 2024)"; IPA: Reconstruction notation as printed, the same style as the row's *ɗaːkʔ
   },
 };

@@ -747,6 +747,16 @@ WORDS.come = {
     p_sit: "lay",
     paus: "mari",
     h_vedic: "gwem",
+    ar_gulf: "jaa",
+    ar_iq: "jaa",
+    ay: "plain",
+    lij: "plain",
+    zdj: "plain",
+    lzz: "plain",
+    kfa: "plain",
+    ar_ye: "jaa",
+    p_ryu: "ku",
+    pmay: "tyaal",
   },
   family2: {
     ar: "ata",
@@ -1471,5 +1481,15 @@ WORDS.come = {
     p_sit: ["*la-y", "la-j"],  // STEDT (Matisoff), etymon #3569 (cf. HPTB) "[3569,181,"Movement (general)",...,"la-y ⪤ ra","COME",2,"PTB"]" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=etyma&s=come; IPA: Row renders STEDT y as j and keeps the hyphen (*ta-y → ta-j). First alternant of 'la-y ⪤ ra'.
     paus: ["*um-aRi", "um-aRi"],  // Blust & Trussel, Austronesian Comparative Dictionary (lexibank/acd CLDF cognatesets.csv), etymon 24873 "24873_1 PAN *aRi 'come; toward the speaker; let’s go!' / 24873_2 PAN *um-aRi 'to come'" https://raw.githubusercontent.com/lexibank/acd/main/cldf/cognatesets.csv; IPA: Reconstruction letters copied as the row does (*si-ima /si-ima)
     h_vedic: ["आगच्छति", "áːɡɐttɕʰɐti"],  // Monier-Williams Sanskrit-English Dictionary (Cologne), s.v. ā-√gam, p. 129 "ā- √gam P. -gacchati (... 2. sg. -gahi [frequently, in RV.] ...) to come, make one's appearance, come near from (abl.) or to (acc. or loc.), arrive at, attain, reach, RV.; AV. &c." https://www.sanskrit-lexicon.uni-koeln.de/scans/MWScan/2020/web/webtc/getword.php?key=Agam&filter=roman&transLit=slp1&accent=yes; IPA: 3sg present, as the row's अत्ति /ɐ́tti and पिबति /píbɐti; c = tɕ (पञ्च /pɐ́ɲtɕɐ); preverb ā́ takes the accent in a main clause [verifier: MW ā-√gam P. -gacchati 'to come... RV.' confirmed. The row writes cch as ttɕʰ (पुच्छः /púttɕʰɐɦ), so the IPA tɕtɕʰ -> ttɕʰ.]
+    ar_gulf: ["يجي", "jidʒiː"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman, with Lexicon and Grammar (Dunwoody 2008) "The verb //jaa/yijii// or //yaa/yii// to come is often used with ..." https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source transcription yijii (j = ج /dʒ/, doubled vowel = long). The row uses the 3sg imperfective for verbs (ينسدح jinsidiħ, يطير jtˤiːr). The variant ييي yiyii also exists.
+    ar_iq: ["يجي", "jidʒi"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, glossary "ija, yiji (irregular WV) ... yiji — he comes" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription yiji (j = ج /dʒ/). The row uses the 3sg imperfective, as its fly cell shows (jtˤiːr, also cited to Alkalesi).
+    ay: ["jutaña", "xuˈtaɲa"],  // Félix Layme Pairumani, Diccionario Bilingüe Castellano–Aymara, archive.org "VENIR. intr. Trasladarse o llegar donde está el que habla. Jutaña." https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Row verb form -ña with penultimate stress (manqʼaña /manˈqʼaɲa/, umaña /uˈmaɲa/); j=x.
+    lij: ["vegnî", "veˈɲiː"],  // Casaccia, Dizionario genovese-italiano (1876) "Vegnì v. n. Venire: Andare appressandosi da ..." https://archive.org/details/dizionariogenove00casauoft; IPA: Modern spelling vegnî (î = long stressed /iː/), the same infinitive convention as the row's mangiâ and cantâ. gn = /ɲ/.
+    zdj: ["hudja", "hudʒa"],  // French Wiktionary, entry '-dja' (Shingazidja) "-dja, hudja (cl15) # Venir." https://fr.wiktionary.org/wiki/-dja; IPA: Comorian orthography: dj = /dʒ/ (the row's madji /madʒi/). Class-15 infinitive in hu-, like the row's hula 'eat' and hunwa 'drink'.
+    lzz: ["მოხთიმუ", "moxtʰimu"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "gelmek molva; moxtimu → mulun (şimdiki z.)" https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin to Georgian 1:1 mapping; masdar form like row ოჭკომუ
+    kfa: ["ಬಾ", "baː"],  // Kaipudi Pustaka (Kodava-Kannada-English), Karnataka Kodava Sahitya Academy 1998/2011, Verbs p.137 (page image) "ಬಾ | ಬಾ | Come" https://archive.org/details/dli.language.0404; IPA: Kannada-script reading, as row (imperative stem like ತಿನ್ನ್, ಕುಡಿ)
+    ar_ye: ["جاء", "dʒaːʔ"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "jaa' (yjii') to come." https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription jaa': j = /dʒ/ (the row writes ج as dʒ), aa = /aː/, ' = /ʔ/. Perfect 3sg, matching the row's eat/drink.
+    p_ryu: ["*ki", "ki"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/ki (verb) (kaikki.org extract) "*ki verb: to come. From Proto-Japonic *ku (“to come”)." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ki; IPA: Reconstruction as printed. Written without a hyphen, as the row's verb cells are (eat *kam-), but the source prints no hyphen here.
+    pmay: ["*tyaal", "tʲaːl"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section COME, p. 1296 "COME — pM *tyaal < **tya..: WASw taal 'venir'; LAK tar 'venir'; MOP taal 'venir'; pCh *t@l vi 'to come' [K&N 501]; CHL tal; TZO tal; TZE tal 'venir'; QEQw chal-k 'venir'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: ty is written tʲ and a doubled vowel as long, as the row does (*tyaʔnh /tʲaʔŋ; *tyoq /tʲoq).
   }
 };

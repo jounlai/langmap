@@ -813,6 +813,7 @@ WORDS.coffee = {
     bru: "qahwa",
     com: "other",
     mey: "qahwa",
+    tab: "qahwa",
   },
   routes: {
     qahwa: { color: "#78350f", emoji: "☕", en: "Arabic qahwa, and no split at all", ja: "アラビア語 qahwa・分岐なし", ko: "아랍어 qahwa, 갈라짐 없이", zh: "阿拉伯语 qahwa，全无分歧", yue: "阿拉伯文 qahwa，完全冇分歧", vi: "tiếng Ả Rập qahwa, không hề chia đôi", th: "ภาษาอาหรับ qahwa ไม่แยกสายเลย", id: "bahasa Arab qahwa, tanpa percabangan", hi: "अरबी qahwa, कोई विभाजन नहीं", de: "arabisch qahwa, ganz ohne Spaltung", fr: "arabe qahwa, sans aucune scission", it: "arabo qahwa, senza alcuna scissione", es: "árabe qahwa, sin escisión alguna", pt: "árabe qahwa, sem cisão alguma", ru: "араб. qahwa, без всякого раздвоения", uk: "араб. qahwa, без жодного роздвоєння", ar: "العربية قهوة، دون أي انقسام", he: "ערבית qahwa, ללא שום פיצול", sw: "Kiarabu qahwa, bila mgawanyiko wowote" },
@@ -1547,5 +1548,6 @@ WORDS.coffee = {
     bru: ["caphễ", "kapʰeː"],  // Bru Dictionary (SIL, Webonary) "caphễ ກາເພ້ ka.pʰeː N coffee cà phê" https://www.webonary.work/bru/?s=coffee&search=Search; IPA: dictionary phonemic transcription ka.pʰeː
     com: ["huuba", "huːba"],  // Comanche Dictionary (Webonary) "huuba / wesi huuba / wesi tupaa / tuʔpa coffee (black water) ... huubebi drink coffee" https://www.webonary.work/comanche/?s=coffee&search=Search; IPA: regular orthography; a double vowel is long (row paa /paː/)
     mey: ["قهوة", "qahwa"],  // Basic English-Hassaniya Dictionary, page 15, page image checked "Coffee : Kaava (f) / qahwa (f) كافة – قهوة" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration qahwa. The source's first word Kaava (French café) is left out because its Arabic letter (ڤ/ف) is unclear in the handwriting.
+    tab: ["кофе", "kofe"],  // Russian Wiktionary, кофе, translation table (Табасаранский) "|tab=[[кофе]]" https://ru.wiktionary.org/wiki/кофе; IPA: Tabasaran Cyrillic letter values, as in row (шид /ʃid)
   },
 };

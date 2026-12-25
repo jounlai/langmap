@@ -751,6 +751,13 @@ WORDS.root = {
     pmng: "plain",
     pura: "jowre",
     p_kor: "pulhwuy",
+    eu: "plain",
+    acf: "wrehds",
+    ctu: "plain",
+    tsz: "plain",
+    es_sgl: "wrehds",
+    ptai: "raak",
+    qwc: "saphi",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1472,5 +1479,12 @@ WORDS.root = {
     pmng: ["*ündü-sü", "yndysy"],  // StarLing / EDAL Mongolic etymology database (monget) "Proto-Mongolian: *ündü-sü Meaning: root Russian meaning: корень Written Mongolian: ündüsü(n) (L 1007) ... Khalkha: ündes Buriat: ündehe(n)" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=root&method_meaning=substring; IPA: Reconstruction notation, ü = y, hyphen dropped, as row *hüne-sü / hynesy
     pura: ["*jure", "jure"],  // StarLing Uralic etymology database (uralet, after Rédei UEW), No. 1269 "Proto: *jure ... English meaning: root (end) German meaning: Wurzel(ende) Finnish: juuri (Gen. juuren) 'Wurzel ...' Estonian: juur (Gen. juure) 'Wurzel'" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Curalic%5Curalet&first=1&text_meaning=root&method_meaning=substring; IPA: Reconstruction notation as printed
     p_kor: ["*pɨrhʌi", "pɨrhʌi"],  // StarLing / EDAL Korean etymology database (koret), citing Nam 268, 274, KED 814 "Proto-Korean: *pɨ̀rhắi Meaning: root Russian meaning: корень Modern Korean: p:uri Middle Korean: pɨrhăi, pɨrhɨi, pùrhói, pùrhúi" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=root&method_meaning=substring; IPA: Tone marks dropped and ă = ʌ, the row's usual way of writing koret forms (*stắr → *stʌr, *mằrằ- → *mʌrʌ-)
+    eu: ["erro", "ero"],  // Elhuyar hiztegia (eu>es) erro + en.Wiktionary erro (Basque, via kaikki) "Elhuyar: "erro 1 iz. [landarearena, ilearena...] raíz — zuhaitz handiak erro handiak izan ohi ditu: el árbol grande suele tener raíces grandes"; Wiktionary: erro noun 'root', IPA /ero/" https://hiztegiak.elhuyar.eus/eu/erro; IPA: Wiktionary Basque IPA /ero/, plain phonemic style as row (ur /ur)
+    acf: ["wasin", "wasin"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wasin N root. Yo ja koupé wasin pyé bwa-a. They have cut the tree's roots. [< Fr. racine]"; IPA: Phonemic orthography: final 'in' = nasal ɛ̃ (cf. row bon → bɔ̃) [verifier: Word confirmed: 'wasin N root. Yo ja koupé wasin pyé bwa-a.' and in the English index 'root N wasin'. The IPA was wrong. The dictionary's writing-system section]
+    ctu: ["wiʼ", "wiʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá, Chiapas (ILV, 3rd electronic ed.) "*wi' s raiz ... Spanish index: raiz / 1. *tomel, *wi'"; IPA: Chol practical orthography as the row uses it (' = glottal stop ʔ, cf. teʼ /teʔ/); the * marks a bound (possessed) noun root
+    tsz: ["sïrangua", "sɨɾaŋɡʷa"],  // Lathrop, Vocabulario del idioma purépecha (ILV, 2007) "sïrangua [sAra,gua] raiz ... raiz sirangua [sAra,gua]"; IPA: Lathrop gives a phonetic respelling in brackets: A = ɨ, the comma = velar nasal before g, gu = ɡʷ. The row writes kua as kʷa.
+    es_sgl: ["raíz", "raˈidz"],  // Cervantes, Don Quijote (Project Gutenberg #2000) "ni a piruétanos, ni a raíces de los montes. / — Sepamos qué es esto de raíz —dijo a este tiempo el oidor." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Golden Age z is written dz, following the row's own convention (maíz /maˈidz; nariz /naˈɾidz; arroz /aˈrodz).
+    ptai: ["*raːk", "raːk"],  // Pittayaporn (2009) The Phonology of Proto-Tai, p. 331, as cited in Wiktionary Thai ราก "ราก 'root' — from Proto-Tai *C̬.raːkᴰ ('root') (Pittayaporn 2009: 331)"; IPA: Pittayaporn's reconstruction, written without the C̬. presyllable and tone class, as the row does elsewhere (*nam, *wɤj)
+    qwc: ["sapi", "sapi"],  // González Holguín 1608, Vocabulario (archive.org vocabulariodelal01gonz, Spanish–Quechua part, OCR) "'Rayz verde. Çapi, o pichi.'" https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Holguín ç = /s/, normalized to the row's spelling; regular orthography
   }
 };

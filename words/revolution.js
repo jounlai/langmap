@@ -368,6 +368,9 @@ WORDS.revolution = {
     hak_hl: "mandate",
     rar: "plain",
     wls: "plain",
+    arq: "rise",
+    shy: "plain",
+    acf: "roll",
   },
   family2: {
     fkv: "overturn",
@@ -689,6 +692,9 @@ WORDS.revolution = {
         hak_hl: "shift",
         rar: "plain",
         wls: "plain",
+        arq: "own",
+        shy: "plain",
+        acf: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1001,6 +1007,9 @@ WORDS.revolution = {
         hak_hl: "geming",
         rar: "plain",
         wls: "plain",
+        arq: "plain",
+        shy: "plain",
+        acf: "revolutio",
       },
       family2: {
         lez: "inqilab",
@@ -1317,5 +1326,8 @@ WORDS.revolution = {
     hak_hl: ["革命", "kiet˥ min˧˧"],  // 教育部臺灣客家語常用詞辭典 (via moedict.tw Hakka data), entry 革命 "以武力來推翻舊有之政權或勢力，且建立新有的政權或秩序。 p: 四⃞gied²min⁵⁵ 海⃞gied⁵min³³" https://www.moedict.tw/h/革命.json; IPA: Dictionary Hailu (海) reading gied⁵ min³³, converted with the row's conventions: g = /k/; entering tone 5 = ˥ (as in 雪 siet˥); 33 = ˧˧ (as in 象 sioŋ˧˧)
     rar: ["ʻōrureʻau", "ʔoːɾuɾeʔau"],  // Dictionary of Cook Islands Languages, Rarotonga(n) (Buse & Taringa) "‘ōrure‘au ... 1. Rebel(lion), revolt, mutiny, riot, revolution ... Nāna i ‘akatupu i te ‘ōrure‘au ki taua ‘enua. He brought about the revolution in that country" https://rarotonga.cookislandsdictionary.com/search?keywords=revolution; IPA: regular orthography; row writes ʻ as ʔ and r as ɾ (rā /ɾaː, ʻētū /ʔeːtuː)
     wls: ["maveu", "maveu"],  // Rensch 1984, Dictionnaire wallisien-français, p. 277 "maveu, maveuveu — s. Révolution, révolte, désordre, émeute, trouble. v. stat. Être en désordre, en émoi, confus, agité" https://upload.wikimedia.org/wikipedia/commons/9/95/Karl_Rensch%2C_Dictionnaire_wallisien-fran%C3%A7ais_%281984%29.pdf; IPA: regular orthography. Note: in the PDF text the headwords and definitions sit in separate columns. I matched them by order and checked against Tongan maveu 'uproar, commotion'. A reviewer should confirm on the page image.
+    arq: ["ثورة", "θawra"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Révolution, ثورة thaoura, — قيامة qiama"; IPA: Ben Sedira's transcription thaoura
+    shy: ["tagrawla", "taɡrawla"],  // French Wiktionary, Chaoui entry tagrawla (Lingua Libre audio, Batna; via kaikki.org frwiktionary Chaoui dump) "tagrawla (chaoui), Nom commun, pluriel tigrawliwin: Révolution." https://fr.wiktionary.org/wiki/tagrawla; IPA: regular Berber Latin orthography as the row's other fr.wiktionary Chaoui cells (tamafayt tamafajt, tilelli tiləlːi)
+    acf: ["wévolisyon", "wevolisjɔ̃"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wévolisyon (var: wévolousyon) N ... Some people are waiting for a revolution. [< Fr. révolution]; English index: revolution N wévolisyon."; IPA: Phonemic orthography: é=e, o=o, y=j, final on=ɔ̃
   }
 };

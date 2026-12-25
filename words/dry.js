@@ -695,6 +695,28 @@ WORDS.dry = {
     p_tun: "plain",
     pmng: "plain",
     pura: "kuska",
+    hak_cn: "gan",
+    rif: "plain",
+    ee: "plain",
+    dag: "plain",
+    shu: "plain",
+    sas: "plain",
+    bbc: "plain",
+    tem: "plain",
+    srr: "plain",
+    nus: "plain",
+    dv: "plain",
+    nij: "plain",
+    kaa: "kuru",
+    szl: "sausos",
+    gsw_als: "drugiz",
+    hif: "plain",
+    kjg: "plain",
+    mrq: "plain",
+    win: "plain",
+    de_lut: "drugiz",
+    yug: "plain",
+    pmh: "suskas",
   },
   family2: {
     acw: "nashif",
@@ -1359,5 +1381,27 @@ WORDS.dry = {
     p_tun: ["*xolga", "xolɡa"],  // StarLing tunget (Proto-Tungus-Manchu) "'*xolga Meaning: 1 to dry 2 dry Russian meaning: 1 сохнуть 2 сухой Evenki: olgo- 1, olgokin 2 ... Literary Manchu: olGo- 1, olχon 2'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2ftunget&text_meaning=dry&method_meaning=substring; IPA: Reconstruction notation, with g written ɡ as the row does (*toga → toɡa)
     pmng: ["*kawra-", "kawra"],  // StarLing Mongolian etymology database (monget) "Proto-Mongolian: *kawra- ... Meaning: dry. Russian meaning: сухой. Written Mongolian: qaɣurai, quɣurai (L 910), qawraj (МХТТТ)" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\alt\monget&text_meaning=dry; IPA: Reconstruction as printed; plain segmental letters
     pura: ["*kuśka", "kuɕka"],  // Rédei UEW via StarLing Uralic etymology (uralet); also Janhunen and Sammallahti *kos'ki "Proto: *kuśka (*kośka) ... English meaning: dry; to become dry ... Mordovian: kośke (E) 'trocken, dürr' ... Nenets: χāsūj (O) 'trocken' Enets: kasua 'trocken, dürr' Nganasan: kośụa 'trocken' ... Janhunen's version: (61) " https://starling.rinet.ru/cgi-bin/response.cgi?root=config&basename=\data\uralic\uralet&text_meaning=to%20become%20dry; IPA: Reconstruction as printed; row writes ś as ɕ (belly *śowja /ɕowja, hundred *śata /ɕata)
+    hak_cn: ["乾", "kɔn˦"],  // en.wiktionary Module:dialect synonyms/zh/乾 'dry' (Meixian) + en.wiktionary 乾 zh-pron (Meixian); MCPDict 梅縣 乾 kon1 (gloss 乾燥 elsewhere) "export.meaning = "dry"; ["Meixian"] = { "乾", "燥" }; 乾 (Meixian, Guangdong): gon1, Sinological IPA: /kɔn⁴⁴/" https://en.wiktionary.org/wiki/乾; IPA: Wiktionary Meixian IPA; 陰平 44 written ˦ as in the row (阿姆 a˦ me˦, 灰 foi˦)
+    rif: ["ⴰⵣⴻⵖ", "azəɣ"],  // WOLD, Tarifiyt Berber vocabulary, meaning 'dry' "dry | azəɣ | a z ə ɣ" https://wold.clld.org/; IPA: WOLD segments; Tifinagh by the row's spelling (ⴻ = ə, ⵖ = ɣ)
+    ee: ["fufu", "fufu"],  // D. Westermann, Gbesela Yeye or English-Ewe Dictionary (1930), archive.org gbeselayeyeengli0000dwes "dry a. fufu. v. fu" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Transparent Ewe orthography; a reduplicated adjective like the row's yeye /jeje, yɔyɔ /jɔjɔ
+    dag: ["kuuni", "kuːni"],  // SIL Webonary Dagbani dictionary "'kuuni 2 pl. 'kuma ... 1 adj dry 2 empty" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=dry; IPA: row orthography rule: doubled vowel = long
+    shu: ["يابس", "jaːbis"],  // SIL Chadian Arabic–English Lexicon (2016); also Rosetta Chadian Arabic Swadesh 'dry: jaːbis' "yaabis adj. dry; f: yaabse; pl: yaabsiin" https://archive.org/details/20241206_20241206_1441; IPA: lexicon transcription (aa = long a)
+    sas: ["goro", "ɡoro"],  // Rosetta Project, Sasak Swadesh List "dry: goro" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Rosetta transcription; regular Latin spelling
+    bbc: ["mahiang", "mahiaŋ"],  // Rosetta Project, Toba Batak Swadesh List "dry: ma-hiaŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Rosetta transcription; ng = /ŋ/
+    tem: ["wos", "wos"],  // Rosetta Project, Temne Swadesh List "dry: wos / dry: wóːsi" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription
+    srr: ["wer", "wɛr"],  // Rosetta Project, Serer Swadesh List "dry: wɛr" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta transcription; row spells ɛ as e (ɓem /ɓɛm)
+    nus: ["koot", "koːt"],  // Rosetta Project, Nuer Swadesh List "dry: koot/mi koot; dry: kʰʊːtʰ" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Rosetta orthographic form; doubled vowel = long
+    dv: ["ހިކި", "hiki"],  // Abdulla & O'Shea, English-Dhivehi Dictionary v1.0 (2005); Wiktionary Appendix:Dhivehi Swadesh list "dry, adj, hiki / hiki, adj, dry; Swadesh 195 dry: ހިކި (hiki)" https://archive.org/details/maldives_dictionary; IPA: Regular Thaana reading (h-i-k-i)
+    nij: ["keang", "keaŋ"],  // Hardeland, Dajacksch-deutsches Wörterbuch (1859), archive.org "KEANG, trocken; abgezehrt; leer, ledig. Kaju toh toto keang, dieses Holz ist gut trocken." https://archive.org/details/dajackschdeutsc00hardgoog; IPA: Hardeland's orthography (ng = ŋ; he writes schwa as ä, so e = e)
+    kaa: ["qurǵaq", "qurˈʁaq"],  // Wiktionary Appendix:Karakalpak Swadesh list (қурғақ); Appendix:Kipchak Swadesh lists "195 dry: қурғақ" https://en.wiktionary.org/wiki/Appendix:Karakalpak_Swadesh_list; IPA: Cyrillic қурғақ = Latin qurǵaq; ǵ = ʁ (jarǵanat ʒarʁanat), final stress
+    szl: ["suchy", "ˈsuxɪ"],  // Wiktionary Appendix:Silesian Swadesh list "195 dry: suchy" https://en.wiktionary.org/wiki/Appendix:Silesian_Swadesh_list; IPA: Row rule: y = ɪ (ôgyń /ˈwɔɡɪɲ), penultimate stress
+    gsw_als: ["trucka", "trukə"],  // Wiktionary Appendix:Alsatian Swadesh list "195 dry: trucka" https://en.wiktionary.org/wiki/Appendix:Alsatian_Swadesh_list; IPA: Final unstressed -a = ə in Alsatian spelling (cf. Raga 'rain')
+    hif: ["jhuura", "dʒʱuːraː"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "195 dry: jhuura" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: jh = dʒʱ, uu = uː, final a = aː (row rule)
+    kjg: ["ʰŋat", "ʰŋat"],  // Wiktionary Appendix:Austroasiatic Swadesh lists (Khmu column) "200 dry ... Khmu: ʰŋat" https://en.wiktionary.org/wiki/Appendix:Austroasiatic_Swadesh_lists; IPA: The source gives a phonemic transcription; the row writes the surface in that same form (ʔom /ʔom)
+    mrq: ["moʻo", "moʔo"],  // POLLEX-Online, entry PN *MAROO, Marquesas reflex (Dln = Dordillon; Lch = Lechat; Atl = Académie marquisienne lexicon) "Marquesas | Moʔo. Moʔoo (Lch). | Sec, desséché, aride. ... Tarir, dry up (Atl). | ( Dln )" https://pollex.org.nz/entry/maroo/; IPA: The row writes the glottal stop ʻ = /ʔ/ (ʻaki /ʔaki, keʻa /keʔa); the other letters are as written
+    win: ["wúus", "wuːs"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "dry2 adj. wúus. (3) (hįwús, nįwús) perceptual — My skin is very dry." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (doubled vowel long)
+    de_lut: ["trocken", "ˈtrɔkən"],  // Luther Bible 1545 (luther1545 via getbible API), Hebräer 11:29; 2. Mose 14:29 "Durch den Glauben gingen sie durch das Rote Meer als durch trocken Land (Heb 11:29); Aber die Kinder Israel gingen trocken mitten durchs Meer (Ex 14:29)" https://api.getbible.net/v2/luther1545/58/11.json; IPA: Regular German orthography, in the IPA style the row already uses (Mutter /ˈmʊtər; trincken /ˈtrɪŋkən).
+    yug: ["тохоиӈ", "tɔxɔiŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *qV[G]i- "Proto-Yenisseian: *qV[G]i- Meaning: dry Ket: tōjiŋ 1 , South. tɔʁaiŋ 5 Yug: tɔxɔ́iŋ / tɔxáiŋ; xo- in xobaŋ 1 ... Comments: ССЕ 265. The Ket-Yug form contains a prefixed element tɔ-. Werner 2, 283" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=dry&method_meaning=substring; IPA: Database transcription tɔxɔ́iŋ (first variant), with the accent dropped as the row does. Cyrillic: ɔ → о, x → х, ŋ → ӈ (кисоӈ /kisɔŋ/). It is the same word as the ket row's төиӈ.
+    pmh: ["सुक्ख", "sukːʰa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 913 (DSAL) "सुक्ख sukkha देखो सुक्क = शुष्क (हे २, ५; गा २६३, मा ३१; उप ३२० टी)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=सुक्ख&searchhws=yes; IPA: Means 'dry' (= Skt. śuṣka), cited from the Gāhāsattasaī. Geminate aspirate kkh = kːʰ, as the row writes पक्खि /pakːʰi/.
   }
 };

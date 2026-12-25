@@ -725,6 +725,11 @@ WORDS.soap = {
     mdf: "sapo",
     frp: "sapo",
     ik: "plain",
+    ar_iq: "sabun",
+    aa: "sabun",
+    pt_cv: "sapo",
+    lzz: "sapo",
+    niu: "other",
   },
   family2: {
     zh_cq: "plain",
@@ -1461,5 +1466,10 @@ WORDS.soap = {
     mdf: ["сапонь", "ˈsaponʲ"],  // Russian Wiktionary 'мыло' translation table "мыло … мокшанский: сапонь" https://ru.wiktionary.org/wiki/мыло; IPA: Moksha Cyrillic rule the row uses: -онь = onʲ, initial stress (нармонь ˈnarmonʲ, копорь ˈkopərʲ)
     frp: ["savòn", "saˈvɔ̃"],  // French Wiktionary 'savòn' (francoprovençal), via kaikki.org frwiktionary Francoprovençal extract "savòn \sa.ˈvɔ̃\ nom — Savon. (Du latin sapo)" https://fr.wiktionary.org/wiki/savòn; IPA: Source IPA, syllable dot dropped, as the row writes it (pêsson peˈsɔ̃)
     ik: ["iqaqqun", "iqaqːun"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012); ru.wiktionary 'мыло' translation table (ik: iqaqqun) "iqaqqun n. bar of soap. / soap, bar of ~ n. iqaqqun" https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: row orthography rule; qq→qː as in qimmiq /qimːiq/
+    ar_iq: ["صابون", "sˤaːˈbuːn"],  // Alkalesi, Modern Iraqi Arabic: A Textbook "is-saabuun the soap — abus-saabuun soap vendor" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration saabuun (without the article) [verifier: The word is confirmed: 'is-saabuun the soap', and the glossary has 'saabuun soap (collective)'. In Alkalesi's alphabet, saad ص is the emphatic dotted s; the OCR]
+    aa: ["sabun", "sabun"],  // French Wiktionary, Afar entry sabun (via kaikki.org frwiktionary Afar dump) "sabun (afar), Nom commun: Le savon." https://fr.wiktionary.org/wiki/sabun; IPA: regular Qafar Latin orthography (s, a, b, u, n read as written, as in the row's datá data, bágu baɡu)
+    pt_cv: ["sabão", "sɐˈbɐ̃w̃"],  // Dicionário Priberam (pt-pt) sabão + en.Wiktionary sabão (via kaikki) "Priberam: "sabão nome masculino 1. Produto resultante da transformação de uma substância gorda por um alcali que serve para branquear roupa, para lavar"; Wiktionary: soap, IPA /sɐˈbɐ̃w̃/" https://dicionario.priberam.org/pt-pt/sabão; IPA: Wiktionary Portugal IPA, same as pt/pt_ao/pt_mz rows
+    lzz: ["საპონი", "sapʼoni"],  // Russian Wiktionary, entry 'мыло', translation table "|lzz=[[საპონი]] (sap’oni)" https://ru.wiktionary.org/wiki/мыло; IPA: Regular Georgian-script Laz orthography as the row uses it (პ = pʼ), e.g. პიჯი /pʼidʒi/
+    niu: ["moli", "moli"],  // POLLEX-Online, Niuean (Sperlich 1997, Sph), AN.MOLI.1 "AN.MOLI.1 | Moli | Citrus, orange; soap | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: regular Niuean spelling; surface = IPA as in the row
   },
 };

@@ -569,6 +569,12 @@ WORDS.hiccup = {
     tyv: "plain",
     her: "plain",
     se: "plain",
+    arq: "imitative",
+    fax: "plain",
+    lad: "plain",
+    p_dra: "plain",
+    p_jpn: "plain",
+    xct: "plain",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1088,5 +1094,11 @@ WORDS.hiccup = {
     tyv: ["боостаа эдери", "boːsˈtaː edeˈri"],  // Тенишев Э. Р. (ред.), Тувинско-русский словарь (1968), archive.org tenishev_er_red_tuvinskorusskii_slovar "боостаа глотка, горло; ... боостаа эдери икота" https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: row already writes боостаа as /boːsˈtaː/ (adamsapple борбак-боостаа); эдери by row rule (final stress, as эки /eˈki/)
     her: ["otjisitua", "otʃisitua"],  // Kolbe, An English-Herero Dictionary (1883), archive.org 11646920bsb "Hiccough, vi. Situa. / —, n. Otyi-situa." https://archive.org/details/11646920bsb; IPA: Kolbe's ty = modern tj; row writes tj as tʃ (otjikaiva /otʃikaiva/)
     se: ["njahkanas", "ˈɲahkanas"],  // fr.wiktionary 'njahkanas' (Same du Nord) "'''njahkanas''' {{phono|ˈɲɑhkɑnɑs|se}} # Hoquet." https://fr.wiktionary.org/wiki/njahkanas; IPA: fr.wiktionary phonemic ˈɲɑhkɑnɑs, ɑ written a as in the row (čáhci /ˈtʃaːhtsi)
+    arq: ["فواقة", "fwaːɡa"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Hoquet, فواقة fouaga. Il a le hoquet, حكاته الفواقة"; IPA: Ben Sedira's transcription fouaga (g for ق)
+    fax: ["jipu", "ˈxipu"],  // Valeš, Diccionariu de A Fala (2022) "hipo m. jipu [LM], hipu [MV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The guide says g/j map to /x/ as in Castilian (general); L/M form chosen to match the row
+    lad: ["sangluto", "saŋɡluto"],  // Güler, Portal i Tinoco, Diksionaryo de Ladino a Espanyol (Ladinokomunita), via archive.org "tener sangluto: tener hipo." https://archive.org/details/diccionario-de-ladino-a-espanol; IPA: Phonemic Aki Yerushalayim spelling; the row's style has no stress mark (agua /aɣwa/), and n before g = [ŋ]
+    p_dra: ["*vek-", "vek"],  // Starostin, Tower of Babel Dravidian etymology (dravet) "Proto-Dravidian: *vek- Meaning: to hiccough; Proto-South Dravidian *vik-; Proto-Telugu *vekk-; Proto-Kolami-Gadba *vek-; Proto-Gondi-Kui *vek-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=hiccough&method_meaning=substring; IPA: reconstruction notation as printed (a verb root; the row uses roots, e.g. *kol- kill)
+    p_jpn: ["*sakuri", "sakuri"],  // Starostin, Tower of Babel Japanese etymology (japet; JLTT 517) "Proto-Japanese: *sàkùrì Meaning: hiccough (икота); Middle Japanese: sàkùrì; Tokyo: shakkuri. Comments: JLTT 517." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=hiccough&method_meaning=substring; IPA: reconstruction notation as printed; the grave marks are Starostin's pitch-accent marks [verifier: The word is confirmed: '*sàkùrì Meaning: hiccough; Middle Japanese: sàkùrì; Tokyo: shakkuri'. But the p_jpn row never marks pitch accent (*mentu, *kərəs-, *su⁽ⁿ]
+    xct: ["སྐྱིག་བུ", "skjikbu"],  // Jäschke 1881, A Tibetan-English Dictionary, s.v. skyig-pa "skyig-pa to hickup; skyig-bu the hickup Med." https://archive.org/details/tibetanenglishdi00jaesuoft; IPA: Transliteration-based reading as in the row: ky → kj (ཁྱི kʰji), final g → k (རྒྱ་ནག rɡjanak, ཁུ་བྱུག kʰu bjuk). Marked Med. (medical literature) in Jäschke.
   },
 };

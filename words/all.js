@@ -618,6 +618,31 @@ WORDS.all = {
     p_jpn: "plain",
     p_ryu: "plain",
     psem: "kull",
+    ar_tn: "kull",
+    ar_iq: "kull",
+    kr: "plain",
+    rif: "plain",
+    efi: "plain",
+    tly: "plain",
+    os: "plain",
+    kac: "plain",
+    chf: "plain",
+    tar: "plain",
+    huv: "plain",
+    crn: "plain",
+    shp: "plain",
+    pbb: "plain",
+    fax: "totus",
+    kwk: "plain",
+    niu: "katoa",
+    rap: "katoa",
+    win: "plain",
+    uby: "plain",
+    txg: "plain",
+    yug: "plain",
+    pmh: "sarwas",
+    p_tun: "plain",
+    juc: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1196,5 +1221,30 @@ WORDS.all = {
     p_jpn: ["*mərə", "mərə"],  // English Wiktionary Reconstruction:Proto-Japonic/mərə "Proto-Japonic Noun *mərə all. Descendants: Old Japanese 諸 (moro2), Japanese 諸 (moro), Proto-Ryukyuan *moro" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/mərə; IPA: Reconstruction letters as IPA, ə as the row's *nəm- /nəm
     p_ryu: ["*moro", "moro"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/moro "Etymology: From Proto-Japonic *mərə (“all”). Tone class: A? Noun *moro all. Descendants: Okinawan 諸 (muru), Yaeyama 諸 (muru, mūru), Yonaguni 諸 (mūru, buru)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/moro; IPA: Reconstruction letters as IPA, as the row (*sini /sini)
     psem: ["*kull-", "kull"],  // English Wiktionary Reconstruction:Proto-Semitic/kull- (via kaikki.org) "*kull- Noun [Proto-Semitic] all. Etymology: From Proto-Afroasiatic *ʔa-kʷall-. Forms: kullum [nominative, singular], kullam [accusative], kullim [genitive]" https://kaikki.org/dictionary/All%20languages%20combined/meaning/k/ku/kull-.html; IPA: Reconstruction letters as IPA, stem hyphen dropped as the row's *kalb- /kalb
+    ar_tn: ["كل", "kul"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977, ERIC ED183017) "EVERY (1) ... (kul) Every time (kul marra); ALL (1) adj. (l-kul) ex: He spent all his money" https://archive.org/details/ERIC_ED183017; IPA: Taken from the dictionary's own transcription (kul).
+    ar_iq: ["كل", "kull"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown UP) "bi-kull with all (see below) ... bikull suruur with (all) pleasure ... kullha everything, all" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transcription kull, written in the same style as the row's ʔumm.
+    kr: ["ngaso", "ŋɡaso"],  // WOLD, Central Kanuri vocabulary, meaning 'all' "all | ngâsô | n g â/a s ô/o (also sámmá)" https://wold.clld.org/; IPA: WOLD segments; ng→ŋɡ as in the row's cat ngam /ŋɡam; tones dropped
+    rif: ["ⵎⴰⵔⵔⴰ", "marːa"],  // WOLD, Tarifiyt Berber vocabulary, meaning 'all' "all | marra | m a rː a" https://wold.clld.org/; IPA: WOLD segments; geminate written double, as in the row's ⴷⴷⴻⵅⵅⴰⵏ /dːəxːan
+    efi: ["kpukpru", "kpukpru"],  // Rev. F. X. Una, Efik Language (Uyo: Modern Business Press), vocabulary lists; archive.org efiklanguage00unafrich "kpukpru — all, every" https://archive.org/details/efiklanguage00unafrich; IPA: Efik spelling is phonemic (Una, 'Orthography and Sounds': u as oo in boot); the row writes no tone, e.g. ikañ /ikaŋ
+    tly: ["həmə", "həmə"],  // Russian Wiktionary Talysh entry һәмә (kaikki.org ruwiktionary Talysh extract) "һәмә (Талышский) adj — весь" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Regular mapping һ=h, ә=ə as in the row's otəş
+    os: ["ӕппӕт", "æpːæt"],  // English Wiktionary Ossetian entry ӕппӕт (kaikki.org extract) "ӕппӕт • (æppæt) determiner — all" https://kaikki.org/dictionary/Ossetian/index.html; IPA: Regular Iron Ossetian orthography (ӕ = æ, doubled consonant = geminate; row writes geminates with ː, e.g. bɨtːɨr)
+    kac: ["yong", "joŋ˧˩"],  // STEDT: Liu 1984; Huang & Dai 1992 TBL; Sun Hongkai 1991 (Jingpho) "joŋ³¹ | all / whole, the | Jingpho | Huang and Dai 92 TBL; joŋ³¹ | all / even | Liu 84" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=all&lg=Jingpho; IPA: IPA from sources; Jingpho orthography y = j, ng = ŋ
+    chf: ["upete", "upete"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "todo pron, adj upete ... todos upetejob" https://archive.org/details/chontaltabascodiccionario; IPA: Transparent spelling
+    tar: ["siʼnéami", "siʔneami"],  // Hilton, Diccionario Tarahumara de Samachique (SIL), p.70 "todos m pl si'neami" https://archive.org/details/tarahumaradiccionario; IPA: ' = glottal stop, as in the row (moʼó /moʔo/) [verifier: Page scan (p.70): 'si'néami adj, s todo, toda la gente'. Accent restored to match the row.]
+    huv: ["meawan", "meawan"],  // Diccionario Huave de San Mateo del Mar (SIL 1981) "meawan adj todo Iwiin meawan leaw ... Saca todas las cosas de la casa" https://archive.org/details/huavesanmateodiccionario; IPA: Transparent spelling
+    crn: ["naímiʼi", "naˈimiʔi"],  // McMahon, Vocabulario Cora (ILV 1959) "todo naimi / todos naimi'i" https://archive.org/details/coradiccionario; IPA: ' = /ʔ/; no accent, so no stress mark (row nasi /nasi/) [verifier: The page scan reads 'todos naími'i', with an accent the OCR dropped. Accent added to the surface and stress mark added to the IPA, following the row's style (cu]
+    shp: ["jatibi", "hatibi"],  // Diccionario Shipibo–Castellano (ILV 1993) "todo adj. y pron.: intiro; jatibi" https://archive.org/details/shipibodiccionario; IPA: j=/h/ as in the row (jakon /hakon/)
+    pbb: ["jxuka", "xʲuka"],  // Diccionario Páez–Español, Español–Páez (ILV) "jyuca, jyucay (adj) todo / jyucaysa, jyucasay (s) todos ... todo (adj) jyuca" https://archive.org/details/paezdiccionario; IPA: jy = palatalised j, written jx and read /xʲ/ in the row (wejxa /wexʲa/); c→k
+    fax: ["tó", "to"],  // Valeš, Diccionariu de A Fala (2022) "todo, da adj., pron. tó, toa [MV], tó [L], tó, toa [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The accent is diacritic only (listed under 'con tilde: tó adj., pron. todo'); monosyllable
+    kwk: ["ʼnaxwa", "ʔnaxʷa"],  // FirstVoices Kwak̓wala dictionary "'naxwa :: all; łaxwa̱la'nukwa̱ntłasa̱n 'naxwa sasa̱ma :: I love all my children" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=all; IPA: row orthography: initial ʼ=ʔ, xw=xʷ (cf. ʼna̱m /ʔnəm)
+    niu: ["katoa", "katoa"],  // POLLEX-Online, PPN *katoa 'all, whole', Niue reflex from Sperlich "Niue | Katoa | Whole, all, total | (Sph)" https://pollex.eva.mpg.de/entry/katoa/; IPA: Niuean orthography is phonemic, surface = IPA
+    rap: ["taʻatoʻa", "taʔatoʔa"],  // POLLEX-Online, PPN *katoa, Easter Island reflex from Weber (Wbr) "Easter Island | Ta/ʔatoʔa | All Phonologically Irregular | (Wbr)" https://pollex.eva.mpg.de/entry/katoa/; IPA: source gives the glottal stops; row writes ʻ=ʔ
+    win: ["haną́ąc", "haˈnãːtʃ"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "all adj./pron. haną́ąc. evaluative All of the houses burned up. 'Ciira hanąącįxjį hitak'oire.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ąą = ãː, c = tʃ; accent inside word shown as ˈ as in the row's wagáx /waˈɡax/
+    uby: ["baada", "baːda"],  // English Wiktionary, Ubykh баада (kaikki.org Ubykh extract) "баада (baada) pron: everything, all [baːda]" https://kaikki.org/dictionary/Ubykh/; IPA: Wiktionary IPA, romanization as the surface.
+    txg: ["𗄊", "zji˧˥"],  // English Wiktionary 𗄊 (Tangut) "Gong Hwang-cherng: *zji²; Li Fanwen (2008): *źji² — all" https://en.wiktionary.org/wiki/𗄊; IPA: Gong's reading zji². Tone 2 is ˧˥ as in the row (zjɨr˧˥).
+    yug: ["былʲлʲа", "bɨʎʎa"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *bɨĺ- "Proto-Yenisseian: *bɨĺ- Meaning: all Ket: bɨldǝ 5 Yug: bɨĺĺa 5 Comments: ССЕ 211. Werner 1, 159 <*bǝʎ->" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=all&method_meaning=substring; IPA: Database transcription bɨĺĺa: ɨ → ы, and the double palatal ĺĺ → ʎʎ, written лʲлʲ following the row's palatal rule (хумылʲей /xumɨʎej/). Tone number dropped. Cognate with the ket row's быльдэ.
+    pmh: ["सव्व", "saʋːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 883 (DSAL) "सव्व savva स सर्व १ सब, सकल, समस्त। २ संपूर्ण (हे ३, ५८; ५९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=सव्व&searchhws=yes; IPA: Read by the row's rules: vv = ʋː (पुव्वा /puʋːaː/).
+    p_tun: ["*gemu", "ɡemu"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing Петрова 1967, ТМС 1, 179 "Proto-Tungus-Manchu: *gemu Meaning: all Russian meaning: весь, все Spoken Manchu: gumǝ (2816) Literary Manchu: gemu Jurchen: ŋem-ur (841) Orok: gem" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=all&method_meaning=substring; IPA: Reconstruction notation; g → ɡ in the IPA, as the row does (*gasa /ɡasa/).
+    juc: ["ngemur", "ŋəmur"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *gemu, Jurchen after Kiyose no. 841 "Proto-Tungus-Manchu: *gemu Meaning: all Russian meaning: весь, все Spoken Manchu: gumǝ (2816) Literary Manchu: gemu Jurchen: ŋem-ur (841) Orok: gem" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=all&method_meaning=substring; IPA: Kiyose's transcription ŋem-ur, hyphen dropped. ŋ is written ng in the surface, and e is read ə as the row does (lefu /ləfu/, bitehe /bitəxə/).
   }
 };

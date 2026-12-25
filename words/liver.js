@@ -758,6 +758,35 @@ WORDS.liver = {
     ale: "plain",
     pban: "plain",
     p_jpn: "kimo",
+    acw: "kabid",
+    ar_ma: "kabid",
+    afb: "kabid",
+    arq: "kabid",
+    mai: "plain",
+    tum: "plain",
+    ee: "plain",
+    jam: "libro",
+    kri: "libro",
+    bjn: "qacay",
+    bew: "qacay",
+    min: "qacay",
+    mad: "plain",
+    pmy: "qacay",
+    kpe: "plain",
+    hif: "plain",
+    kjg: "plain",
+    lij: "ficatum",
+    gil: "plain",
+    chf: "plain",
+    crn: "plain",
+    pbb: "plain",
+    dng: "gan",
+    bbl: "plain",
+    izh: "plain",
+    kaw: "qacay",
+    uby: "plain",
+    pafa: "plain",
+    pmh: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1490,5 +1519,34 @@ WORDS.liver = {
     ale: ["aaĝix̂", "aːʁiχ"],  // pl.wiktionary 'wątroba' translations "* aleucki: (1.1) [[agiq]], [[aaĝi-x̂]]" https://pl.wiktionary.org/wiki/w%C4%85troba; IPA: Row rules: aa = aː (aamax /aːmax/), ĝ = ʁ (chidĝilix /tʃiðʁilix/), x̂ = χ; NELex-style hyphen dropped as row does
     pban: ["*-tɪ́mà", "-tɪ́mà"],  // Bantu Lexical Reconstructions 3 (RMCA online), MAIN 2895 "MAIN 2895 *tɪ́mà HL (N 3/4) English heart; liver — French coeur; foie — Zones A B C D E F G H J K L M N P R (Gt 1738)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?Lbl=MAIN&English=liver; IPA: BLR notation (image glyphs t, ɪ-acute, m, a-grave) written as a stem with hyphen like the row's other cells
     p_jpn: ["*kimo", "kimo"],  // English Wiktionary Reconstruction:Proto-Japonic/kimo "Proto-Japonic Noun *kimo innards; internal organs; liver. Descendants: Old Japanese 肝 (ki1mo1), Japanese 肝 (kimo), Proto-Ryukyuan *kimo (“heart; liver”)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Japonic/kimo; IPA: Reconstruction letters as IPA, as the row
+    acw: ["كبد", "kabd"],  // FSI, Saudi Arabic Basic Course: Urban Hijazi Dialect, vocabulary '7. Health' "blood — damm; liver — kabd; kidney — kulya, kalaawi; stomach — mi9da" https://archive.org/details/ArabicBasicCourseUrbanHijaziDialect; IPA: source transcription kabd
+    ar_ma: ["كبدة", "kəbda"],  // Harrell, Fox & Abu-Talib, A Dictionary of Moroccan Arabic (Georgetown) "kebda pl. kbad, kbud (dim. kbida) 1. liver 2. courage; English-Moroccan: liver - kebda pl. -t." https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: Harrell transcription kebda, e = ə
+    afb: ["چبد", "tʃabd"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman), 2008, p.27; Rosetta Gulf Arabic Swadesh "The CA //k// is also realized as //č// ... kabd čabd liver; Rosetta afb: liver: ʧabd" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-uae-and-oman; IPA: source transcription čabd = tʃabd
+    arq: ["كبدة", "kəbda"],  // Rosetta Project, Algerian Spoken Arabic Swadesh list; Ben Sedira, Dictionnaire français-arabe, langue parlée en Algérie (1910) "liver: kəbda (Rosetta); Foie, kebda, pl. -at (Ben Sedira)" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription kəbda
+    mai: ["करेजा", "kəredʒaː"],  // IE-CoR (lexibank/iecor CLDF), Maithili "Maithili | liver | karezā | करेजा (phon. kəredʒɑ)" https://iecor.clld.org/; IPA: IE-CoR phonetic form; final ā as aː per row
+    tum: ["chiwindi", "tʃiwindi"],  // GATITOS en_tum.tsv + en.wiktionary 'liver' translations (Tumbuka) "liver chiwindi; en.wiktionary liver: Tumbuka chiwindi" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tum.tsv; IPA: row rule ch = tʃ (chiyuni tʃijuni)
+    ee: ["aklã", "aklã"],  // GATITOS en_ee.tsv "liver aklã" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ee.tsv; IPA: Ewe spelling read letter for letter, without tones, as the row does (agbalẽ aɡbalẽ)
+    jam: ["liva", "liva"],  // GATITOS en_jam.tsv "liver liva" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_jam.tsv; IPA: JLU spelling read letter for letter (row beli beli)
+    kri: ["liva", "liva"],  // GATITOS en_kri.tsv "liver liva" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling; no stress mark, as the row's bɔta bɔta
+    bjn: ["hati", "hati"],  // GATITOS en_bjn.tsv "liver hati" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bjn.tsv; IPA: Banjar spelling read letter for letter (row darah darah)
+    bew: ["ati", "ati"],  // GATITOS en_bew.tsv "liver ati" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: Betawi spelling read letter for letter
+    min: ["ati", "ati"],  // GATITOS en_min.tsv "liver ati" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_min.tsv; IPA: Minangkabau spelling read letter for letter
+    mad: ["atè", "atɛ"],  // GATITOS en_mad.tsv "liver atè" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_mad.tsv; IPA: è = ɛ (row kèju kɛdʒu)
+    pmy: ["hati", "ˈhati"],  // Kluge, A. 2017. A grammar of Papuan Malay (Language Science Press), lexicon appendix "hati ˈha.ti n liver" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA (syllable dots removed)
+    kpe: ["lii", "liː"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon (Peace Corps, ERIC ED217690, 1981) "-lii liver (center of emotion) ... -lii / -woni (Gbarga) liver" https://archive.org/details/ERIC_ED217690; IPA: The handbook writes long vowels doubled; row nee /neː
+    hif: ["kareja", "kəreːdʒaː"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "91 liver: kareja" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: Row rule: a = ə, final a = aː; e = eː; j = dʒ
+    kjg: ["tlɔːm", "tlɔːm"],  // Wiktionary Appendix:Austroasiatic Swadesh lists (Khmu column) "96 liver ... Khmu: tlɔːm" https://en.wiktionary.org/wiki/Appendix:Austroasiatic_Swadesh_lists; IPA: Phonemic transcription in the source
+    lij: ["figæto", "fiˈɡɛːtu"],  // Wiktionary Appendix:Ligurian Swadesh list "91 liver: figæto" https://en.wiktionary.org/wiki/Appendix:Ligurian_Swadesh_list; IPA: Genoese spelling: æ = ɛː (row ægoa /ˈɛːɡwa), final o = u (row fêugo /ˈføːɡu)
+    gil: ["ato", "ato"],  // Trussel, Kiribati-English Dictionary (combined Bingham 1908 + Sabatier/Oliva), trussel.com/kir/dic, archived "ato ... B áto. n. the liver ... O ato. n. liver, clot of blood, clotted blood. v. e ato: to have a large liver." http://web.archive.org/web/20250210161733/https://www.trussel.com/kir/dic/dic_a.htm; IPA: Regular Kiribati spelling as the row uses it (no ti→si, no r); vowels are read as written
+    chf: ["yolma", "jolma"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "higado m yolma" https://archive.org/details/chontaltabascodiccionario; IPA: y=/j/ as in the row orthography
+    crn: ["neemua", "neːmwa"],  // McMahon, Vocabulario Cora (ILV 1959) "hígado neemua" https://archive.org/details/coradiccionario; IPA: A doubled vowel is long (eeca /eːka/); ua=/wa/ (muájete /mwaˈhete/)
+    pbb: ["meʼkx", "meʔkʲ"],  // Diccionario Páez–Español, Español–Páez (ILV) "hígado (m) me'cy" https://archive.org/details/paezdiccionario; IPA: c→k, final y = palatalisation (x), ' = /ʔ/, following the row's spelling
+    dng: ["ганзы", "kæ̃˨˦ tsɹ̩˨˦"],  // English Wiktionary 肝子, zh-pron Dungan field; Russian Wiktionary Dungan entry ганзы "肝子 zh-pron: |dg=ган1зы1 ; ruwiktionary (Дунганский) ганзы — печень" https://en.wiktionary.org/wiki/肝子; IPA: tone digits 1/1 = ˨˦. -ан = æ̃ as in the row's лан /læ̃˨˦/, and -зы = tsɹ̩ as in лазы /la˨˦ tsɹ̩˨˦/
+    bbl: ["დჵეჸ", "dħeʔ"],  // English Wiktionary, Bats entry დჵეჸ (IPA /ˈdħeʔ/; Kakashvili 2022 p.69a) "დჵეჸ (d'eʾ) class dd — liver; /ˈdʡeʔ/; inherited from Proto-Nakh *daHexu" https://en.wiktionary.org/wiki/დჵეჸ; IPA: Wiktionary /ˈdʡeʔ/; stress mark dropped on the monosyllable as in the row (ხი /xi/) [verifier: en.wiktionary დჵეჸ (Bats) 'liver' is confirmed, but its IPA now reads /ˈdħeʔ/, not /dʡeʔ/. The row also writes ჵ as ħ (მჵაჸო /mħaʔo/). The stress mark is droppe]
+    izh: ["leipäliha", "ˈlei̯pæˌlihɑ"],  // English Wiktionary 'leipäliha' (Ingrian), with reference R:izh:Nirvi:1971 p. 358; quotation from Loonnontiito-2 (1937) p. 83 "leipäliha: From leipä 'bread' + liha 'meat'. # liver — 'Siihe sammaa hoikan soolen ossaa tulloo i sappia, kumpa tekahuu leipälihas.' IPA /ˈlei̯pæˌlihɑ/" https://en.wiktionary.org/wiki/leip%C3%A4liha; IPA: Phonemic IPA stated in the source
+    kaw: ["ꦲꦠꦶ", "hati"],  // English Wiktionary, Old Javanese hati (kaikki.org Old Javanese extract) "hati noun: liver (organ of the body). From Proto-Malayo-Polynesian *qatay, from Proto-Austronesian *qaCay." https://kaikki.org/dictionary/Old%20Javanese/; IPA: Regular Old Javanese orthography, letters read as IPA. The row already writes this same spelling ꦲꦠꦶ /hati/ for heart.
+    uby: ["gʲəcʷaḅa", "ɡʲətɕʰʷabˤa"],  // English Wiktionary, Ubykh гьыцәаб'а (kaikki.org Ubykh extract) "гьыцәаб'а (gʲəcʷaḅa) noun: liver [ɡʲətɕʰʷabˤa]" https://kaikki.org/dictionary/Ubykh/; IPA: Wiktionary IPA, Latin romanization as the surface.
+    pafa: ["*tiraw/ʔ-", "tiraw/ʔ"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *tiraw/ʔ- Meaning: liver ... Western Chadic: *wa-tyarVʔ- 'liver' ... Saho-Afar: *tiraw- 'liver' Low East Cushitic: *tiraw- 'liver' ... South Cushitic: *ʔi-tiraw- 'liver' Omotic: *ti/ur- 'liver'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=liver&method_meaning=substring; IPA: Reconstruction notation as printed
+    pmh: ["जग", "dʒaɡa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 344 (DSAL) "जग jaga न यकृत् पेट की दक्षिण-ग्रन्थि (पणह १, १)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%9C%E0%A4%97&searchhws=yes; IPA: Regular Devanagari reading as in the row (ज = dʒ, e.g. मज्जार /madʒːaːra)
   }
 };

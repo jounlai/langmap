@@ -788,6 +788,30 @@ WORDS.neck = {
     p_dra: "plain",
     pura: "sepa",
     pmay: "plain",
+    ar_iq: "raqaba",
+    es_cr: "collum",
+    es_hn: "collum",
+    es_ni: "collum",
+    es_sv: "collum",
+    es_bo: "collum",
+    es_py: "collum",
+    fr_sn: "collum",
+    pt_mz: "plain",
+    nl_be: "halsaz",
+    zza: "plain",
+    zne: "plain",
+    shu: "raqaba",
+    aa: "plain",
+    pag: "plain",
+    sas: "plain",
+    tem: "plain",
+    nus: "plain",
+    nrf: "collum",
+    p_viet: "koo",
+    txg: "plain",
+    omx: "koo",
+    prg: "plain",
+    txb: "plain",
   },
   family2: {
     zh_nj: "keng",
@@ -1558,5 +1582,29 @@ WORDS.neck = {
     p_dra: ["*kaẓuntt-", "kaɻuntt"],  // English Wiktionary (via kaikki.org): Tamil கழுத்து etymology and Reconstruction:Proto-Dravidian/kaẓuntt-; StarLing dravet *kaẓd- 'neck' as second source for the root "*kaẓuntt- Noun [Proto-Dravidian] neck; Tamil கழுத்து: Inherited from Proto-Dravidian *kaẓuntt- (“neck”). Cognate with Kannada ಕತ್ತು (kattu), Malayalam കഴുത്ത് (kaḻuttŭ) and Tulu ಕಂಟೆಲ್" https://kaikki.org/dictionary/All%20languages%20combined/meaning/k/ka/kaẓuntt-.html; IPA: ẓ = ɻ as the row's *maẓ- /maɻ, *puẓu /puɻu; hyphen dropped
     pura: ["*śepä", "ɕepæ"],  // English Wiktionary Reconstruction:Proto-Uralic/śepä (citing Uralonet #955); StarLing uralet #969 "Proto-Uralic Noun *śepä neck. Descendants: Proto-Khanty *säpəl, Proto-Mansi *šĭp, Komi сьылі, Udmurt силь, Proto-Mari *šü, Proto-Mordvinic *śivə, Proto-Sami *čeapē, Proto-Finnic *sepä. Entry #955 in Uralonet" https://en.wiktionary.org/wiki/Reconstruction:Proto-Uralic/śepä; IPA: ś = ɕ and ä = æ as the row's *śowja /ɕowja, *śilmä /ɕilmæ
     pmay: ["*nuuqʼ", "nuːqʼ"],  // Kaufman, A Preliminary Mayan Etymological Dictionary (FAMSI 2003), NECK "NECK pM *nuuq' WASw nuuk' ~ nuk'- pescuezo, cuello; CHR nuk' pescuezo, cuello; QAN nuq' pescuezo, cuello; POP nuq' pescuezo, cuello; MCH nuuq' pescuezo, cuello" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Double vowel → ː and ejective ʼ as the row (*bʼaaq → ɓaːq, *qʼaʔqʼ)
+    ar_iq: ["رقبة", "ɾuɡba"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Medical Care body-part list "neck rugba" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration rugba. The row writes r as ɾ
+    es_cr: ["cuello", "ˈkweʝo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "cuello Noun IPA: /ˈkweʝo/ … Rhymes: -eʝo (Equatorial Guinea, most of Latin America and Spain) … neck" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary yeísta IPA; row writes ll as ʝ (camello kaˈmeʝo)
+    es_hn: ["cuello", "ˈkweʝo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "IPA: /ˈkweʝo/ … -eʝo (most of Latin America and Spain)" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary IPA; row ll = ʝ (camello kaˈmeʝo)
+    es_ni: ["cuello", "ˈkweʝo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "IPA: /ˈkweʝo/ … -eʝo (most of Latin America and Spain)" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary IPA; row ll = ʝ (camello kaˈmeʝo)
+    es_sv: ["cuello", "ˈkweʝo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "IPA: /ˈkweʝo/ … -eʝo (most of Latin America and Spain)" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary IPA; row ll = ʝ (camello kaˈmeʝo)
+    es_bo: ["cuello", "ˈkweʎo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "/ˈkweʎo/ … -eʎo (rustic northern Spain, northern and central Andes Mountains (except central Ecuador), Bolivia, Paraguay, …)" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary IPA labelled Bolivia; row writes ll as ʎ (camello kaˈmeʎo)
+    es_py: ["cuello", "ˈkweʎo"],  // en.Wiktionary 'cuello' (Spanish), via kaikki.org "/ˈkweʎo/ … -eʎo (… Bolivia, Paraguay, northeastern Argentina, Philippines)" https://kaikki.org/dictionary/Spanish/meaning/c/cu/cuello.html; IPA: Wiktionary IPA labelled Paraguay; row ll = ʎ (camello kaˈmeʎo)
+    fr_sn: ["cou", "ku"],  // en.Wiktionary 'cou' (French), via kaikki.org "cou — IPA: /ku/ — neck" https://kaikki.org/dictionary/French/meaning/c/co/cou.html; IPA: Wiktionary IPA; same as fr/fr_ci rows
+    pt_mz: ["pescoço", "pɨʃˈkosu"],  // en.Wiktionary 'pescoço' (Portuguese), via kaikki.org "pescoço IPA: /pesˈko.su/ [Brazil] … /pɨʃˈko.su/ [Portugal] — neck (part of body)" https://kaikki.org/dictionary/Portuguese/meaning/p/pe/pescoço.html; IPA: Wiktionary Portugal IPA (row follows European norm, e.g. costas ˈkɔʃtɐʃ)
+    nl_be: ["hals", "ɦɑls"],  // en.Wiktionary 'hals' (Dutch), via kaikki.org "hals IPA: /ɦɑls/ — (broad sense) the neck" https://kaikki.org/dictionary/Dutch/meaning/h/ha/hals.html; IPA: Wiktionary IPA; same as nl row
+    zza: ["mıl", "mɨl"],  // en.Wiktionary 'mıl' (Zazaki), kaikki.org Zazaki dump "mıl noun — neck" https://kaikki.org/dictionary/Zazaki/meaning/m/mı/mıl.html; IPA: Regular Zazaki orthography as row uses it (ı = ɨ: adır aˈdɨɾ, gırd ɡɨɾd); monosyllable, no stress mark
+    zne: ["goro / gose", "ɡoro / ɡose"],  // Rosetta Project, Zande Swadesh List "neck: goro / neck: gose" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta list gives phonemic transcription; both forms listed for neck
+    shu: ["رقبة", "raɡaba"],  // SIL Chadian Arabic–English Lexicon (2016) "ragaba nf. neck; pl: rigaab" https://archive.org/details/20241206_20241206_1441; IPA: lexicon's Roman transcription in the Chadian national alphabet
+    aa: ["filla", "filːa"],  // Rosetta Project, Afar Swadesh List "neck: filla" https://archive.org/details/rosettaproject_aar_swadesh-1; IPA: Rosetta transcription; row writes geminates with ː (dummú /dumːu)
+    pag: ["beklew", "ˈbəkləw"],  // Rosetta Project, Pangasinan Swadesh List "neck: béklew" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Rosetta accent marks stress; row writes e as /ə/ (ambelat /ambəlat, lurem /luˈrəm)
+    sas: ["belong", "bəloŋ"],  // Rosetta Project, Sasak Swadesh List "neck: bəloŋ" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Rosetta transcription; row spells ə as e and ŋ as ng (bideng /bidəŋ)
+    tem: ["ka-lim", "kalim"],  // Rosetta Project, Temne Swadesh List "neck: kí˗lim / neck: kɑ˗lim" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription; row writes prefixed nouns with a hyphen (ka-tək /katək)
+    nus: ["ŋuak", "ŋuak"],  // Rosetta Project, Nuer Swadesh List "neck: ŋʷɔːk / neck: nguak" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Rosetta orthographic form nguak; row spells ŋ with ŋ (ŋuaan /ŋwaːn)
+    nrf: ["co", "ko"],  // English Wiktionary co (Norman), Etymology 3 "co (Etym. 3, from Old French col < Latin collum): (Jersey, Guernsey, Normandy, anatomy) neck" https://en.wiktionary.org/wiki/co; IPA: Jèrriais orthography: c before o = /k/, final o = /o/ (cf. row ieau /jo)
+    p_viet: ["*koh", "koh"],  // English Wiktionary, Vietnamese cổ (noun 'neck'), etymology "From Proto-Vietic *koh (“throat; neck”)" https://en.wiktionary.org/wiki/cổ; IPA: The reconstruction letters are IPA, as in the row.
+    txg: ["𗂱", "lə˧"],  // English Wiktionary 𗂱 (Tangut), Li Fanwen 2012 character 3467 "(Gong Hwang-cherng): *lə¹; (Li Fanwen 2008): *lə¹ ... neck" https://en.wiktionary.org/wiki/𗂱; IPA: Gong/Li reconstruction, tone 1 written ˧ as in the row (𗜐 mə˧).
+    omx: ["ကံ", "koʔ"],  // StarLing Monic etymology database (monet), citing Shorto (S-52) and N110; surface from Shorto's Dictionary of Modern Spoken Mon (SEAlang Mon dictionary) "Proto-Monic: *kɔ:ʔ Meaning: neck ... Modern Mon: kaʔ Old Mon: koʔ Middle Mon: kaʔ Nyakur: kɔ:ʔ.L References: N110; S-52 | SEAlang Mon: "ကံ kɔˀ noun Neck, throat."" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/monet&text_meaning=neck&method_meaning=substring; IPA: Old Mon phonemic form koʔ as the database prints it. The surface is the modern Mon spelling ကံ, as the row does (it copies the mnw cell's spelling; the mnw cell is ကံ).
+    prg: ["winsus", "ˈwinsus"],  // StarLing Baltic etymology database (baltet); IE-CoR (lexibank iecor), Old Prussian 'neck' "Proto-Baltic: *winǯ-u- c. Meaning: neck ... Old Prussian: winsus 'Hals' V. 102 | IE-CoR: Old Prussian, neck: winsus" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/ie/baltet&text_meaning=neck&method_meaning=substring; IPA: Regular reading of the Elbing Vocabulary spelling, with initial stress, as the row does (wundan /ˈwundan/, rikisnan /ˈrikisnan/).
+    txb: ["𑀓𑁆𑀭𑀸𑀜𑀺", "kraːɲi"],  // IE-CoR (lexibank iecor forms.csv), Tocharian B 'neck'; English Wiktionary Tocharian B krāñi / krāñiye (via kaikki dump) "IE-CoR: Tocharian B | neck | krāñi | phonemic ˈkraɲi | "Almost an exact match for Gr. κρᾱνίον '(top of the) head'; ultimately connected to ... PIE *k̂r̥h₂sn-." | Wiktionary: krāñi "alternative form of krāñiye ('nape of t" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration krāñi: ā = aː, ñ = ɲ, as the row writes māñcer /maːtɕer/ and kātso /kaːtso/. In the Brahmi surface the virama joins k to r.
   }
 };

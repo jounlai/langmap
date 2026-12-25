@@ -713,6 +713,18 @@ WORDS.fly = {
     p_kor: "plain",
     p_ryu: "plain",
     xqa: "uc",
+    bik: "plain",
+    doi: "uddiyate",
+    quc: "plain",
+    gsw_als: "fleugana",
+    ho: "plain",
+    lzz: "plain",
+    djr: "plain",
+    kwk: "plain",
+    jbo: "plain",
+    txb: "plain",
+    blc: "plain",
+    pmh: "uddiyate",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1394,5 +1406,17 @@ WORDS.fly = {
     p_kor: ["*nʌr-", "nʌr"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *nằr- Meaning: to fly Middle Korean: nằr-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=fly&method_meaning=substring; IPA: ă = ʌ as the row (*mằrằ- → *mʌrʌ-); accent dropped; verb hyphen as *mek-
     p_ryu: ["*tobi", "tobi"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/tobi "Etymology: From Proto-Japonic *tənpu (“to fly”). Verb *tobi to fly. Descendants: Okinawan 飛ぶん (tubun), Yaeyama 飛ぶん (tubun), Miyako 飛びぃ (tubsï)" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/tobi; IPA: Reconstruction as printed, verb in the same -i form as the row's *sini 'die'
     xqa: ["uč-", "utʃ"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Turkic etymology database (turcet) "Proto-Turkic: *uč- Meaning: fly v. Karakhanid: uč- (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=fly&method_meaning=substring; IPA: č = tʃ and verb hyphen as the row's ič- /itʃ
+    bik: ["layog", "ˈlajoɡ"],  // Wiktionary (Central Bikol) layog, bcl-verb láyog "láyog — Verb: to fly; syn. lupad" https://en.wiktionary.org/wiki/layog; IPA: Stress accent láyog given in the entry; regular orthography y=/j/
+    doi: ["उड्डना", "uɖːnaː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "उड़ना--अ०क्रि० 1. उड्डना। 2. झंडे जां कुसै ..." https://archive.org/details/dli.language.2363; IPA: Row conventions: geminate ड्ड=ɖː (हड्डी /həɖːiː/), -ना=/naː/ (मरना /mərnaː/).
+    quc: ["rapapik", "ɾapapik"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "rapapik (v) to fly ; rapinik (v) to fly" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Intransitive -ik form, like the row's petik 'to come' (from the same dictionary). r=ɾ as in the row (war /waɾ/).
+    gsw_als: ["flieje", "fliəjə"],  // fr.wiktionary 'flieje' (Alémanique alsacien), via kaikki frwiktionary "flieje (verb) :: Voler (en l’air)" https://fr.wiktionary.org/wiki/flieje; IPA: Alsatian orthography as the row uses it: ie = /iə/ (compare üe = /yə/ in güet /ɡyət/), final -e = /ə/ (compare ësse /æsə/)
+    ho: ["roho", "roho"],  // A Dictionary of Police Motu (SIL 1962) "(1) to fly: roho, roho loaloa ... roho: to jump, to fly" https://archive.org/details/police-motu; IPA: orthography = IPA in row
+    lzz: ["ოფუთხუ", "opʰutxu"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "uçmak oputxu; oju. → putxun." https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin p (no caron) = ფ /pʰ/, as in row ფესო /pʰeso/
+    djr: ["buthun", "but̪un"],  // Yolŋu Matha Dictionary (CDU), entry id 8503 "buṯ Meaning: fly (away), spread wings for flight Sg Derived forms of buṯ are: buthun (V-1-in)" https://yolngudictionary.cdu.edu.au/word_details.php?id=8503; IPA: row orthography rules: th=t̪ (cf. swim waythun /wajt̪un, the same -thun verb class)
+    kwk: ["p̓a̱tła", "pʼətɬa"],  // FirstVoices Kwak̓wala dictionary "p̓a̱tła :: airplane, to fly" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=fly; IPA: row orthography: p̓=pʼ, a̱=ə, tł=tɬ
+    jbo: ["vofli", "ˈvofli"],  // jbovlaste (official Lojban dictionary), gismu vofli "valsi vofli type gismu ... x1 flies [in air/atmosphere] using lifting/propulsion means x2" https://jbovlaste.lojban.org/dict/vofli; IPA: Lojban orthography is phonemic, penultimate stress (as in row djacu /ˈdʒaʃu)
+    txb: ["𑀧𑁆𑀮𑀼", "plu"],  // Wiktionary/Kaikki Tocharian B plu- (Adams, Dictionary of Tocharian B) "plu- verb | to fly, soar" https://kaikki.org/dictionary/Tocharian%20B/; IPA: Tocharian B transliteration; verb stem like the row (eat 𑀰𑀼𑀯 ɕuwa, drink 𑀬𑁄𑀓𑁆 jok)
+    blc: ["sqʼʷ", "sqʷʼ"],  // Wiktionary/Kaikki Nuxalk sqw’ "sqw’ verb: to fly; Inherited from Proto-Salish *saq’ʷ" https://en.wiktionary.org/wiki/sqw’; IPA: IPA as given for snow in the row (pqʼʷ → pqʷʼ); Nuxalk practical orthography is regular [verifier: Confirmed: Kaikki Nuxalk has sqw’, verb, 'to jump; to fly', IPA /sqʷʼ/, from Proto-Salish *saq’ʷ. The surface is changed to the row's spelling with ʼ and ʷ, mat]
+    pmh: ["उड्डे", "uɖːe"],  // Wiktionary/Kaikki Prakrit 𑀉𑀟𑁆𑀟𑁂𑀇 (uḍḍei) "𑀉𑀟𑁆𑀟𑁂𑀇 (uḍḍei, उड्डेइ) verb: to fly; from Sanskrit उड्डयते" https://en.wiktionary.org/wiki/𑀉𑀟𑁆𑀟𑁂𑀇; IPA: verb stem without the 3sg ending, as the row does (पिब from pibaï); geminate written ː as in the row
   }
 };

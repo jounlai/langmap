@@ -464,6 +464,15 @@ WORDS.newspaper = {
     crk: "plain",
     cr: "plain",
     khw: "news",
+    nxq: "plain",
+    urh: "plain",
+    lzz: "coin",
+    fax: "round",
+    ar_ye: "palm",
+    win: "plain",
+    pqm: "plain",
+    rtm: "plain",
+    tlh: "newssheet",
   },
   family2: {
     so: "other",
@@ -892,6 +901,15 @@ WORDS.newspaper = {
         crk: "plain",
         cr: "plain",
         khw: "loan",
+        nxq: "plain",
+        urh: "plain",
+        lzz: "loan",
+        fax: "learned",
+        ar_ye: "shift",
+        win: "plain",
+        pqm: "plain",
+        rtm: "plain",
+        tlh: "own",
       },
       family2: {
         gu: "loan",
@@ -1307,6 +1325,15 @@ WORDS.newspaper = {
         crk: "plain",
         cr: "plain",
         khw: "khabar",
+        nxq: "plain",
+        urh: "plain",
+        lzz: "gazeta",
+        fax: "periodic",
+        ar_ye: "jarida",
+        win: "plain",
+        pqm: "plain",
+        rtm: "plain",
+        tlh: "plain",
       },
       family2: {
         ar: "plain",
@@ -1736,5 +1763,14 @@ WORDS.newspaper = {
     crk: ["ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ", "aːtʃimowasinahikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "âcimowasinahikan- newspaper CW (ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ, Naming word)" https://itwewina.altlab.app/search?q=newspaper; IPA: SRO → IPA, c=tʃ, â=aː, as in the row (computer tʃikaːsteːpajihtʃikan)
     cr: ["ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ", "aːtʃimowasinahikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words 2001) "âcimowasinahikan- newspaper CW (ᐋᒋᒧᐘᓯᓇᐦᐃᑲᐣ, Naming word)" https://itwewina.altlab.app/search?q=newspaper; IPA: SRO → IPA; the cr row already uses the Plains Cree forms from itwêwina (year ᐊᐢᑭᕀ)
     khw: ["اخبار", "axbar"],  // German Wiktionary, Khowar entry اخبار (ref. Khowar Dictionary, Webonary rachitrali) "Umschrift: axbār ... [1] in der Regel täglich erscheinendes Nachrichtenmedium; Zeitung"; IPA: source transliteration axbār; the row writes Khowar ā as a (انگار /aŋˈɡar); stress left unmarked rather than guessed
+    nxq: ["balzhee", "pɑ˥ʈʂʅ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "balzhee pɑ⁵⁵ʈʂʅ³³ COM 名 n peil 1 报纸 newspaper" https://cloud-api.webonary.org/v1/search/entry/naxi?text=newspaper; IPA: Dictionary IPA, tones converted
+    urh: ["ọberiyẹnrẹn", "ɔbeɾijɛnɾɛ̃"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo); also Ukere ed. Blench 2005 'oberiyenren n. newspaper' "ọberíyẹnrẹn 1 n newspaper" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=newspaper; IPA: Row rules: ọ=ɔ, ẹ=ɛ, y=j, r=ɾ, internal -nr- as nɾ (erhanre /eɾanɾe/), word-final vowel+n = nasal vowel (ukẹn /ukɛ̃/); tones dropped
+    lzz: ["კაზეთა", "kʼazeta"],  // Turkish Wiktionary Lazca ǩazeta; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: ǩazeta — gazete; Bucaklişi: gazete Kazeta. Eng. newspaper" https://tr.wiktionary.org/wiki/ǩazeta; IPA: Laz Latin→Georgian (ǩ=კ, t=თ); ejective marked per row
+    fax: ["periódicu", "peˈɾjodiku"],  // Valeš, Diccionariu de A Fala (2022) "periódico, ca adj., m. periódicu, ca [LMV], m. pedióricu [L]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: Regular spelling; the accent marks stress; single r=/ɾ/ as in the row (mairi /ˈmajɾi/)
+    ar_ye: ["جريدة", "dʒariːda"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "jariida (jaraa'id) newspaper" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription: j = /dʒ/, ii = /iː/.
+    win: ["wagáx", "waˈɡax"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "newspaper n. wagáx. social communication" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: same word/IPA as row's book cell wagáx /waˈɡax
+    pqm: ["nuspehpol", "nuspehpol"],  // Peskotomuhkati-Wolastoqey Language Portal, keyword 'newspaper' "nuspehpol — newspaper — newspaper" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=3944; IPA: row orthography
+    rtm: ["nusu", "nusu"],  // Howard, English–Rotuman Wordlist (Churchward-based) "newspaper — nusu" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography
+    tlh: ["De' chu' ghItlh", "ɖɛʔ tʃuʔ ɣɪtɬ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data, mem-03-D.xml), source TNK "De' chu' ghItlh | n:deriv | newspaper | [1] {TNK:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon orthography as used in row (D=ɖ, '=ʔ, ch=tʃ, gh=ɣ, I=ɪ, tlh=tɬ; cf. De'wI' /ɖɛʔwɪʔ, chu' /tʃuʔ)
   }
 };

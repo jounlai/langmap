@@ -418,6 +418,7 @@ WORDS.octopus = {
     ko_hg: "unknown",
     ko_yb: "unknown",
     esu: "many",
+    djr: "plain",
   },
   routes: {
     eight: {"color":"#2563eb","emoji":"8️⃣","en":"eight feet","ja":"8本の足","ko":"여덟 발","zh":"八条腿","yue":"八隻腳","vi":"tám chân","th":"แปดเท้า","id":"delapan kaki","hi":"आठ पैर","de":"acht Füße","fr":"huit pieds","it":"otto piedi","es":"ocho pies","pt":"oito pés","ru":"восемь ног","uk":"вісім ніг","ar":"ثماني أقدام","he":"שמונה רגליים","sw":"miguu minane"},
@@ -787,5 +788,6 @@ WORDS.octopus = {
     ko_hg: ["문에", "mune"],  // 우리말샘, 문어「001」 지역어(방언) list "문어 지역어(방언): 문애 (강원, 경남), 무니 (경남), 문에 (경상, 전남, 평안, 함경, 중국 길림성, 중국 요령성) … 문뇌 (함남)" https://opendict.korean.go.kr/dictionary/view?sense_no=157306; IPA: Hangul read regularly. 문에 is marked 함경. The source also gives 함남 문뇌
     ko_yb: ["문에", "mune"],  // 우리말샘, 문어「001」 지역어(방언) list "문에 (경상, 전남, 평안, 함경, 중국 길림성, 중국 요령성)" https://opendict.korean.go.kr/dictionary/view?sense_no=157306; IPA: Hangul read regularly. Marked 중국 길림성 (Jilin, where Yanbian is)
     esu: ["ipililria", "ipililʁia"],  // Jacobson, Yup'ik Eskimo Dictionary 2012 "ipililria octopus # literally: 'one with many limbs'; < ipi(k)-lir-lria" https://archive.org/details/yupikeskimodictionaryvol1; IPA: row rules l = l, r = ʁ (mertuq /məʁtuq/), no voicing assimilation marked
+    djr: ["ŋarrpiya", "ŋarpija"],  // Yolŋu Matha Dictionary (CDU), entry ID 6282 (Zorc_1) "ŋarrpiya Meaning: meteor octopus ... Part of speech: n" https://yolngudictionary.cdu.edu.au/word_details.php?id=6282; IPA: row orthography: rr→r, y→j
   },
 };

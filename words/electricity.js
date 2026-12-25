@@ -474,6 +474,12 @@ WORDS.electricity = {
     rar: "lightning",
     rsk: "plain",
     szy: "plain",
+    doi: "lightning",
+    quc: "plain",
+    ho: "amber",
+    vro: "amber",
+    frr_amr: "flow",
+    wym: "plain",
   },
   family2: {
     fr_ci: "flow",
@@ -920,6 +926,12 @@ WORDS.electricity = {
         rar: "shift",
         rsk: "loan",
         szy: "loan",
+        doi: "shift",
+        quc: "plain",
+        ho: "loan",
+        vro: "loan",
+        frr_amr: "loan",
+        wym: "plain",
       },
       family2: {
         de: "shift",
@@ -1360,6 +1372,12 @@ WORDS.electricity = {
         rar: "den",
         rsk: "elektr",
         szy: "den",
+        doi: "den",
+        quc: "plain",
+        ho: "elektr",
+        vro: "elektr",
+        frr_amr: "korent",
+        wym: "plain",
       },
       family2: {
         am: "korent",
@@ -1804,5 +1822,11 @@ WORDS.electricity = {
     rar: ["uira", "uiɾa"],  // Dictionary of Cook Islands Languages (cookislandsdictionary.com), Rarotonga(n) entry uira (Buse & Taringa); also Rarotongan (Savage) uira ""uira Pronunciation Rarotonga(n) 1. Wheel. ... 2. Lightning. ... 3. Electric, electricity. 'E a'i uira tei roto i tōna are. He has electricity in his house; Tē akatūtū poupou a'i uira nei mātou. We are putting up electri" https://rarotonga.cookislandsdictionary.com/search?keywords=electricity; IPA: Regular orthography as the row reads it: r = ɾ (reʻu /ɾeʔu/, rorouira /ɾoɾouiɾa/)
     rsk: ["електрицитет", "ɛlɛktriˈtsitɛt"],  // English Wiktionary (via Kaikki), Pannonian Rusyn entry електрицитет "електрицитет noun [ɛlɛktriˈt͡sitɛt] :: electricity"; IPA: Wiktionary pronunciation; tie bar dropped to match the row (мац /mats)
     szy: ["dingki", "diŋki"],  // English Wiktionary (via Kaikki), Sakizaya entry dingki "dingki noun /diŋ.ˈki/ :: electricity"; IPA: Wiktionary IPA; syllable dot and stress dropped because the row marks neither (nanum /nanum)
+    doi: ["बिजली", "bidʒliː"],  // हिन्दी-डोगरी डिक्शनरी (J&K Academy), archive.org dli.language.2363 "बिजली--स्त्री० 1. 5 बिजली 2. कन्‍नें दा इक गैहना। ... बिजली-घर--पु० 5 बिजली घर।" https://archive.org/details/dli.language.2363; IPA: Row conventions: short इ=i (तितली /titliː/), ज=dʒ (जापान /dʒaːpaːn/), ई=iː.
+    quc: ["qʼaqʼil", "qʼaqʼil"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "q’aq’il (n) electricity" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Built on the row's fire word qʼaqʼ /qʼaqʼ/ plus -il. Regular orthography.
+    ho: ["elektrik paoa", "elektrik paoa"],  // Dutton & Voorhoeve, Beginning Hiri Motu (PL D-24, 1974), government vocabulary list "power - general: paoa, paua, siahu; - electrical: elektrik paoa" https://openresearch-repository.anu.edu.au/items/000a6b42-aa99-4c9f-b7bc-07835183db48; IPA: Phonemic Hiri Motu orthography. It is an English loan phrase.
+    vro: ["elektri", "elektri"],  // Synaq.org Võro–Estonian dictionary (Jüvä Sullõv et al.) "elekter é(e)lektri - -t 1 ... elektrijaam elektrijaam" https://www.synaq.org/index.php?vaade=raamat&syna=elekter&suund=ev; IPA: Regular Võro spelling; the row's IPA has no stress mark (vesi /vesi/)
+    frr_amr: ["struum", "struːm"],  // English Wiktionary (via kaikki.org), North Frisian entry struum (Föhr-Amrum); en 'electricity' translation table "struum m (Föhr-Amrum): 1. river 2. current, stream 3. electric current, electricity; IPA [struːm]" https://en.wiktionary.org/wiki/struum; IPA: Wiktionary IPA
+    wym: ["prond", "pront"],  // Polish Wiktionary (Kaikki extract), język wilamowski entry prond "prond — prąd, ruch ładunków elektrycznych; prąd, energia elektryczna" https://pl.wiktionary.org/wiki/prond; IPA: row orthography (o=o as mon, final devoicing as mönd /mønt)
   }
 };

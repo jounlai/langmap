@@ -654,6 +654,28 @@ WORDS.sing = {
     p_hmx: "plain",
     akk: "plain",
     p_kor: "plain",
+    th_isan: "plain",
+    afb: "plain",
+    bem: "plain",
+    sg: "plain",
+    kri: "singwanan",
+    rom: "plain",
+    bjn: "plain",
+    bew: "plain",
+    min: "plain",
+    mad: "plain",
+    pmy: "plain",
+    guc: "plain",
+    nv: "plain",
+    lld: "keh2n",
+    gay: "plain",
+    dng: "chang",
+    win: "plain",
+    p_viet: "haat",
+    he_mis: "plain",
+    txg: "plain",
+    pafa: "plain",
+    txb: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1269,5 +1291,27 @@ WORDS.sing = {
     p_hmx: ["*Gæw", "ɢæw"],  // Ratliff 2010, Hmong-Mien Language History, §5-6.3 PHM *G- "PHM *G- … 1. 號 sing/cry out *Gæw ken2 - qua2 ha2 ʁiA - - ha:u2 ha:u2 hjau3; '號 háo ‘to shout/cry out’ > HM *Gæw ‘to sing/cry out’'" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Ratliff's G = voiced uvular stop, written ɢ in IPA; no tone letter printed
     akk: ["𒍝𒈠𒊒𒌝", "zamaːrum"],  // English Wiktionary zamārum (Akkadian), citing CAD s.v. zamāru A "zamārum verb: to sing (with or without instrumental accompaniment); phonetic spelling 𒍝𒈠𒊒𒌝 za-ma-ru-um; logograms 𒂡 ŠIR₃, 𒌇 DU₁₂" https://en.wiktionary.org/wiki/zamārum; IPA: Normalised Akkadian zamārum read regularly (ā = aː), mimated form as row's alaːkum
     p_kor: ["*ɨrp-", "ɨrp"],  // StarLing Korean etymology database (EDAL) "Proto-Korean: *ɨrp- Meaning: to chant, sing songs" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=sing&method_meaning=substring; IPA: Reconstruction letters as IPA; verb-stem hyphen kept in the surface only, as the row's *mek- /mek
+    th_isan: ["ขับ", "kʰap̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ขับ แปลว่า ร้อง, ลำ การร้องลำทำเพลงเรียก ขับ … ภาษาอังกฤษ : to sing; Typhoon: ขับ kʰ a p̚ ˨˦" https://esan108.com/dict/view/ขับ; IPA: Typhoon Isan dictionary IPA
+    afb: ["غنى", "ɣanna"],  // Feghali, Gulf Arabic (2008), phonology (realization of غ as q) "ɣassal ~ qassal to wash; ɣanna ~ qanna to sing" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration ɣanna (perfect 3sg, the form the row uses for شرب)
+    bem: ["ukwimba", "ukwimba"],  // en.wiktionary '-imba' (Bemba, after Hoch 1998 p.36) + GATITOS en_bem.tsv "Wiktionary Bemba: '{{head|bem|verb|head=-imba}} # to sing'; GATITOS: 'sing imba'" https://en.wiktionary.org/wiki/imba; IPA: written in the row's infinitive form: uku- becomes ukw- before a vowel (row ukwisa 'come', ukunwa); Bemba spelling read letter for letter
+    sg: ["hë bîâ", "he bia"],  // GATITOS en_sg.tsv (sing\the bia) + SIL Webonary Sango dictionary hë / bîâ "sing he bia" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_sg.tsv; IPA: Sango spelling read letter for letter, without tones, as the row does [verifier: Confirmed. Webonary has 'hë bîâ' = chanter (sing), phonetic [he bi.a]. The surface now uses the dictionary's tone marks, as the row writes kambîri and bê. The I]
+    kri: ["siŋ", "siŋ"],  // GATITOS en_kri.tsv "sing siŋ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling (row drink driŋk)
+    rom: ["gilabel", "ɡilabel"],  // GATITOS en_rom.tsv "sing gilabel" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_rom.tsv; IPA: Romani common orthography read letter for letter; 3sg form, the same as the row's xal 'eats' and phenel 'says'
+    bjn: ["banyanyi", "baɲaɲi"],  // GATITOS en_bjn.tsv "sing banyanyi" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bjn.tsv; IPA: ny = ɲ, as in the row's banyu baɲu
+    bew: ["nyanyi", "ɲaɲi"],  // GATITOS en_bew.tsv "sing nyanyi" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: ny = ɲ (row enyaʼ əˈɲaʔ)
+    min: ["manyanyi", "maɲaɲi"],  // GATITOS en_min.tsv "sing manyanyi" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_min.tsv; IPA: ny = ɲ; ma- verb form as in the row's mambaka
+    mad: ["anyanyi", "aɲaɲi"],  // GATITOS en_mad.tsv "sing anyanyi" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_mad.tsv; IPA: ny = ɲ
+    pmy: ["menyanyi", "mɛˈɲaɲi"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "menyanyi mɛ.ˈɲa.ɲi v.bi sing" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    guc: ["eeʼirajaa", "eːʔiɾahaː"],  // D. M. Captain & L. B. Captain, Diccionario básico ilustrado Wayuunaiki-Español (SIL / Fundación para el Desarrollo de los Pueblos Marginados, 2005), archive.org "ee’irajaa v.i., v.t. cantar. / cantar v.intr., v.tr. ee'irajaa." https://archive.org/details/diccionarioguajirowayuunaiki; IPA: Wayuu orthography as the row uses it: ' = /ʔ/ (written ʼ in the row), j = /h/, doubled vowel = long, r = /ɾ/ as in siruma /siɾuma/. Citation form in -aa like ekaa and antaa.
+    nv: ["hashtaał", "hɑ̀ʃtʰɑ̀ːɬ"],  // English Wiktionary via Kaikki: Navajo hataał (verb) paradigm "hataał verb: he/she is singing, chanting; hashtaał [first-person imperfective singular]; hataał /hɑ̀tʰɑ̀ːɬ/" https://kaikki.org/dictionary/Navajo/; IPA: Wiktionary IPA for hataał /hɑ̀tʰɑ̀ːɬ/ with 1sg sh added. Navajo spelling is phonemic and marks no tone = low tone. The row uses 1sg imperfective forms (yishą́, yiishhash)
+    lld: ["cianté", "tʃanˈte"],  // Vocabolar dl ladin leterar (Micurà de Rü), Wikisource, entry cianté "cianté Ⓔ CANTĀRE ... grd. cianté ... Ⓘ cantare Ⓓ singen" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/Ca-cl; IPA: Gherdëina orthography as the row uses it: ci=/tʃ/ (cian /tʃaŋ/), é=/e/ (dé /de/), final stress marked like maië /maˈjə/
+    gay: ["benyanyi", "bəɲaɲi"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), entry nyanyi "nya.nyi v nyanyi ... bernyanyi v benyanyi" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: Gayo e=/ə/ (row: jema /dʒəma/), ny=/ɲ/ (munyiut /muɲiut/); an intransitive prefixed verb, like the row's muralan and munawé
+    dng: ["чон", "tʂʰɑŋ˦"],  // English Wiktionary 唱, zh-pron Dungan field "唱 zh-pron: |dg=чон3" https://en.wiktionary.org/wiki/唱; IPA: tone 3 = ˦ (row дян /tiæ̃˦/). -он = ɑŋ as in җонфу /tʂɑŋ˦ fu/, and ч = tʂʰ as in чы /tʂʰɻ̩/
+    win: ["nąąwą́", "nãːˈwã"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "sing v.intr. nąąwą́. (1) (nąąwą, nąšnąwą́) perceptual auditory" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography; accent rendered as stress like row (mąąxíwi /mãːˈxiwi)
+    p_viet: ["*haːt", "haːt"],  // English Wiktionary, Vietnamese hát (verb 'to sing'), etymology 1 "Inherited from Proto-Vietic *haːt ... to sing" https://en.wiktionary.org/wiki/hát; IPA: The reconstruction letters are IPA, as in the row.
+    he_mis: ["שר", "ʃar"],  // Jastrow Dictionary (Sefaria lexicon), s.v. שִׁיר I "to sing. Ber. 14ᵇ ושַׁרְנוּ לך and we sang (praises) unto thee. Snh. 91ᵇ ... שָׁר לא נאמר אלא יָשִׁיר" https://www.sefaria.org/api/words/שיר; IPA: Jastrow's pointing שָׁר, the Qal participle. The row gives verbs as participles (אוכל ʔoxel, אומר ʔomer).
+    txg: ["𗀱", "pʰio˧˥"],  // English Wiktionary 𗀱 (Tangut) "Gong Hwang-cherng: *phio²; Li Fanwen (2008): *phio² — to sing; to chant" https://en.wiktionary.org/wiki/𗀱; IPA: ph is written pʰ as in the row (pʰə˧˥). Tone 2 is ˧˥.
+    pafa: ["*sVyVr-", "sVjVr"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *sVyVr- Meaning: sing Semitic: *šVyVr- Western Chadic: *syar- 'song' 1, 'sing' 2 East Chadic: *sVyVr- 'sing' Omotic: *sur-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=sing&method_meaning=substring; IPA: Reconstruction as printed (V = unspecified vowel), y = j
+    txb: ["𑀧𑀺", "pi"],  // English Wiktionary, Tocharian B pi- (kaikki.org Tocharian B dump) "pi- (Tocharian B) verb: to sing" https://en.wiktionary.org/wiki/pi-#Tocharian_B; IPA: Transparent transliteration; verb root given bare as in the row's burn sälp- 𑀲𑀮𑁆𑀧𑁆 /səlp
   }
 };

@@ -695,6 +695,30 @@ WORDS.horn = {
     tlh: "plain",
     ptai: "qaw",
     pmay: "plain",
+    kab: "plain",
+    ee: "plain",
+    lg: "plain",
+    jam: "kerh",
+    kri: "kerh",
+    dyu: "plain",
+    bjn: "plain",
+    bew: "plain",
+    min: "plain",
+    tyz: "plain",
+    unr: "plain",
+    tly: "plain",
+    chf: "plain",
+    crn: "plain",
+    pbb: "cacho",
+    win: "plain",
+    koy: "plain",
+    wbp: "plain",
+    otk: "bunur",
+    xng: "eber",
+    egy_dem: "plain",
+    kaw: "plain",
+    ja_edo: "krew",
+    vi_mid: "kring",
   },
   family2: {
     pt: "kerh",
@@ -1370,5 +1394,29 @@ WORDS.horn = {
     tlh: ["pu'", "pʰuʔ"],  // boQwI' Klingon dictionary data (klingon-assistant-data, mem-11-p.xml), sources KLI mailing list 2018.08.31 and The Little Prince "pu' | n:3,body | horn — This refers to the horn of an animal. ... It takes the plural suffix -Du'." https://github.com/De7vID/klingon-assistant-data; IPA: Row's regular Klingon mapping: p→pʰ (cf. puq /pʰuqʰ/), ' → ʔ
     ptai: ["*qaw", "qaw"],  // English Wiktionary Reconstruction:Proto-Tai/qawᴬ (Pittayaporn notation) "Proto-Tai *qawᴬ Noun # horn; Descendants: Proto-Southwestern Tai *qawᴬ² > Thai เขา, Lao ເຂົາ, Shan ၶဝ်; Northern Tai Zhuang gaeu" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tai/qawᴬ; IPA: Reconstruction notation; tone letter dropped as in the row's other cells
     pmay: ["*ʔuukʼaaʔ", "ʔuːkʼaːʔ"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), HORN section p. 363 "HORN — pM *7uuk'aa7 — WASw 7itx'aam s cuernos; QAN uk'a7 s cuerno, cacho // horn; AKA yuk'a7 cuerno, cacho" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 = ʔ and k' = kʼ, as in the row (fire *qʼaʔqʼ, drink *ʔukʼ); doubled vowels long
+    kab: ["icc", "iʃː"],  // Dallet, Dictionnaire français-kabyle (archive.org dallet-partie-1) "Corne : icc C 70. iccew CW 115." https://archive.org/details/dallet-partie-1; IPA: row orthography rule c→ʃ, double letter = geminate (row amcic amʃiʃ, Ccinwa ʃːinwa)
+    ee: ["lãdzo", "lãdzo"],  // GATITOS en_ee.tsv "horn lãdzo" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ee.tsv; IPA: Ewe spelling read letter for letter (row dzo dzo)
+    lg: ["ejjembe", "edʒːembe"],  // GATITOS en_lg.tsv "horn ejjembe" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_lg.tsv; IPA: row rule jj = dʒː (ekiwojjolo etʃiwodʒːolo)
+    jam: ["haan", "haːn"],  // GATITOS en_jam.tsv "horn haan" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_jam.tsv; IPA: JLU/Cassidy spelling: aa = aː (row aal aːl)
+    kri: ["ɔn", "ɔn"],  // GATITOS en_kri.tsv "horn ɔn" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling
+    dyu: ["biɲɛ", "biɲɛ"],  // GATITOS en_dyu.tsv "horn biɲɛ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_dyu.tsv; IPA: Dyula spelling read letter for letter (row ɲɛ ɲɛ)
+    bjn: ["tanduk", "tanduk"],  // GATITOS en_bjn.tsv "horn tarumpit ; kalaksun ; tanduk (tanduk = the animal horn; the other two are the car horn)" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bjn.tsv; IPA: Banjar spelling read letter for letter; final k = k as the row has it (kalipak kalipak)
+    bew: ["tanduk", "tanduk"],  // GATITOS en_bew.tsv "horn terompet ; klakson ; tanduk (tanduk = the animal horn)" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: Betawi spelling read letter for letter
+    min: ["tanduak", "tanduaʔ"],  // GATITOS en_min.tsv "horn tanduak" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_min.tsv; IPA: final -k = ʔ, as in the row's amak amaʔ and anak anaʔ
+    tyz: ["coóc", "kɔk̚˧˥"],  // Vietnamese Wiktionary, Tày entry coóc (kaikki viwiktionary extract) "coóc (noun) — sừng. IPA [kɔk̚˧˥] / [kɔk̚˦]" https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20T%C3%A0y/; IPA: The source gives IPA. The first variant is used, matching the row's style (moóc /mɔk̚˧˥/)
+    unr: ["diring", "diriŋ"],  // A Mundari-English Dictionary (Calcutta University 1931), archive.org dli.calcutta.10338 "Diring—horn." https://archive.org/details/dli.calcutta.10338; IPA: The row's Mundari spelling rule: ng = /ŋ/ (marang /maraŋ/)
+    tly: ["şox", "ʃox"],  // Russian Wiktionary Talysh entry шох (via kaikki.org ruwiktionary Talysh extract) "шох (Талышский) noun — рог" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Regular Talysh Cyrillic→Latin mapping as in the row (отәш = otəş 'fire', ов = ov 'water' in the same source): ш=ş /ʃ/, о=o, х=x
+    chf: ["xukub", "ʃukub"],  // Keller & Luciano G., Diccionario Chontal de Tabasco (SIL 1997) "xucub s cuerno, tarro, cacho" https://archive.org/details/chontaltabascodiccionario; IPA: x=/ʃ/, c respelled k as in the row
+    crn: ["eʼehuá", "eʔeˈwa"],  // McMahon, Vocabulario Cora (ILV 1959) "cuerno e'ehuá" https://archive.org/details/coradiccionario; IPA: hu=/w/ (cahuaayuʼu /kawaːjuʔu/); accent = stress
+    pbb: ["kaçxu", "katʃu"],  // Diccionario Páez–Español (ILV) "cuerno (m) cachu" https://archive.org/details/paezdiccionario; IPA: Loan from Spanish cacho; c→k, ch=/tʃ/ [verifier: The dictionary has 'cuerno (m) cachu', and ch is the Spanish /tʃ/. The row writes /tʃ/ as çx (çxihme /tʃihme/, teeçx, leçxi), so the surface is now kaçxu.]
+    win: ["hée", "heː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "horn n. hée. physical somatic body part animal Buffalo bulls have sharp horns. 'Ceetosra heera pahire.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: ee = eː; monosyllable, accent not marked as in hų́ųc /hũːtʃ/
+    koy: ["kʼidaaʼ", "kʼidaːʔ"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "horn — horns, antlers k'idaa'. Its antlers are big. Bidaa' nikoh." https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: kʼ ejective, aa = aː, final ʼ = ʔ
+    wbp: ["marlpirntirri", "maɭpiɳʈiri"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "marlpirntirri nm. Marlpirntirri, ngulaji yangka kuja kalu mardarni nanukuturlu, pulukurlu, papulurlu, yipi-yipirli ... yiri-jarra kankarlarra-kari ...; horn." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Row convention: rl = ɭ, rnt = ɳʈ, rr = r (row puturlu /putuɭu/)
+    otk: ["𐰢𐰇𐰘𐰇𐰔", "myjyz"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *bujŋuŕ (*büjŋüŕ) "Proto-Turkic: *bujŋuŕ (*büjŋüŕ) Meaning: horn. Old Turkic: müjüz (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_rusmean=%D1%80%D0%BE%D0%B3; IPA: ü = y as in the row. Attested only in Old Uyghur script; written here in runic letters (m 𐰢, ü 𐰇, front y 𐰘, z 𐰔), the way the row writes all its words. The runic spelling is a transliteration and needs checking
+    xng: ["ᠡᠪᠡᠷ", "eber"],  // StarLing Mongolic etymology database (EDAL, alt/monget), entry Proto-Mongolian *eber "Proto-Mongolian: *eber Meaning: horn. Written Mongolian: eber (L 286). Middle Mongolian: eber (HY 15, SH), äbär (IM), ibär, hibär (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fmonget&first=1&text_meaning=horn; IPA: Middle Mongol eber is attested in the Secret History (SH) and the Hua-Yi yiyu (HY). Written in Mongolian script like the row's ᠡᠭᠡ /eke/
+    egy_dem: ["tp", "tap"],  // Coptic Dictionary Online (TLA), entry C4403 ⲧⲁⲡ, etymology field (TLA Demotic lemma d7233) "ⲧⲁⲡ (S, B) 'horn; trumpet'; etym: egy_lemma db, demo_num d7233, demo_lemma tp, english 'horn; tusk'" https://coptic-dictionary.org/entry/C4403; IPA: Voiced through the Sahidic Coptic outcome ⲧⲁⲡ, following the row convention (rn /ran/, ls /las/)
+    kaw: ["ꦱꦸꦔꦸ", "suŋu"],  // en.wiktionary Old Javanese sungu (kaikki extract) "sungu (noun): horn" https://en.wiktionary.org/wiki/sungu; IPA: Old Javanese romanization read regularly (ng = ŋ), in Javanese script like the row's ꦲꦸꦤ꧀ꦠꦸ /huntu/ and ꦧꦭꦸꦁ /baluŋ/
+    ja_edo: ["角", "tsɯno"],  // 精選版 日本国語大辞典 「角(つの)」 via kotobank "つの【角】〘名詞〙① 特に反芻類などの動物の頭上にある堅い角質または骨質の突出物。... 「草摺を臥木のつのに引掛けて」(義経記（室町中か）五)" https://kotobank.jp/word/%E8%A7%92; IPA: Modern-style kana reading つの, in the row's IPA style (水 /midzɯ/). The word is continuous from Old Japanese through Edo
+    vi_mid: ["sừng", "ʂɨŋ˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR) "sừng: corno: cornu. sừng tê: corno de bada: cornu unicornis." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row conventions: s = ʂ (row sắt /ʂat˧˥), huyền tone = ˨˩ (row vàng /vaːŋ˨˩), ư = ɨ (row sứa /ʂɨə˧˥)
   }
 };

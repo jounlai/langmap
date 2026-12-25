@@ -667,6 +667,11 @@ WORDS.dragon = {
     ia: "draco",
     p_viet: "long",
     p_kor: "plain",
+    th_isan: "makara",
+    av: "plain",
+    lij: "draco",
+    win: "plain",
+    psem: "tannin",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1275,5 +1280,10 @@ WORDS.dragon = {
     ia: ["dracon", "draˈkon"],  // fr.wiktionary 'dragon', de.wiktionary 'Drache', ru.wiktionary 'дракон', pl.wiktionary 'smok' translation tables "{{trad-|ia|dracon}} / {{Ü|ia|dracon}} / |ia=[[dracon]] / interlingua: (1.1) [[dracon]]" https://de.wiktionary.org/wiki/Drache; IPA: Interlingua stress on vowel before final consonant, as row avion /aˈvjon/, coton /koˈton/
     p_viet: ["*-roːŋ", "-roːŋ"],  // English Wiktionary, Reconstruction:Proto-Vietic/-roːŋ "Borrowed from Old Chinese 龍 (*[mə]-roŋ, 'dragon') (B-S) ... # dragon ... Descendants: Cuoi Cham ʐoŋ², Muong, Vietnamese rồng" https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/-roːŋ; IPA: reconstruction notation as printed; the row keeps the prefix hyphen (*-laːs /-laːs)
     p_kor: ["*mirɨ", "mirɨ"],  // Starostin, Tower of Babel: Korean etymology (koret), *mìrɨ́ 'dragon' (Nam 233) "Proto-Korean: *mìrɨ́ Meaning: dragon ... Middle Korean: mìrɨ́ Comments: Nam 233" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=dragon&method_meaning=substring; IPA: reconstruction notation; pitch marks dropped (row water *mɨr) [verifier: The word is confirmed. Pitch marks are dropped from the surface as well, as in the row's road *kirh.]
+    th_isan: ["มังกร", "maŋ˧˥˨kɔːn˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง; คำพูน บุญทวี) + Typhoon Isan phonetic dictionary "มังกร แปลว่า สัตว์จำพวกหนึ่ง รูปร่างคล้ายงู มีตีนมีเขา เรียก มังกร … ภาษาอังกฤษ : dragon; คำพูน: มังกร [มัง-กอน]; Typhoon: กร k ɔː n ˨˩" https://esan108.com/dict/view/มังกร; IPA: กร from Typhoon IPA. มัง is not in Typhoon: low-class unmarked live syllable = ˧˥˨ by the row's tone box (the same value as Typhoon แมง m ɛː ŋ ˧˥˨)
+    av: ["аздагьо", "azdaho"],  // Russian Wiktionary, Avar entry аздагьо (via kaikki.org ruwiktionary Avar dump) "аздагьо (аварский), существительное: дракон" https://ru.wiktionary.org/wiki/аздагьо; IPA: regular Avar Cyrillic orthography as used in the row: гь = h (row гьой hoj, тӏегь tʼeh)
+    lij: ["drago", "ˈdraːɡu"],  // Casaccia, Dizionario genovese-italiano (1876) "Drago s. m. Drago, Draco, Dragone: Animal[e] ... (OCR 'I^rag-o s. m. Drago, Draco, Dragone')" https://archive.org/details/dizionariogenove00casauoft; IPA: Genoese final o = /u/. Stressed vowel in an open penult is long, like the row's naso /ˈnaːzu/.
+    win: ["waakcéxi", "waːkˈtʃexi"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "dragon n. waakcéxi. spiritual" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: aa = aː, c = tʃ; inner accent as ˈ per row convention. This is the Hocąk water-spirit, glossed 'dragon' by the dictionary
+    psem: ["*tVnnVn-", "tVnnVn"],  // StarLing Semitic etymology database (Militarev/Kogan, /data/semham/semet) "Proto-Semitic: *tVnnVn- | Meaning: '(mythical) snake, dragon' | Ugaritic: tnn 'dragón' [DLU 471], /tunnanu/ | Hebrew: tannīn 'sea-monster, sea-dragon; serpent; crocodile'"; IPA: reconstruction notation as printed; V = unspecified vowel (precedent: p_dra *ellV)
   },
 };

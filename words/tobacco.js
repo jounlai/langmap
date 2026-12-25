@@ -738,6 +738,15 @@ WORDS.tobacco = {
     ay: "plain",
     fon: "smoke",
     evn: "plain",
+    mai: "plain",
+    arq: "smoke",
+    anp: "plain",
+    tly: "plain",
+    enq: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    her: "plain",
+    lld: "tabaco",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1451,5 +1460,14 @@ WORDS.tobacco = {
     ay: ["sayri", "ˈsajɾi"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara 2010 ""TABACO. s. Planta originaria de América. Sayri, sayri sayri."" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular orthography, y=j, r=ɾ, penultimate stress
     fon: ["azɔ̀", "azɔ̀"],  // French Wiktionary (Kaikki frwiktionary Fon dump), entry azɔ, Nom commun 2 (canonical form azɔ̀): 'Cigarette, fumée, tabac.' "azɔ noun: "Cigarette, fumée, tabac." Example: "Un na xɔ azɔ : je vais acheter du tabac"" https://kaikki.org/frwiktionary/Fon/index.html; IPA: Fon orthography read as written, as the row does (afin /afĩ/, awa /awa/) [verifier: The word is confirmed, but the tobacco sense belongs to homograph 2, written azɔ̀ with low tone. Homograph 1, azɔ̆, means 'travail'. The row writes tone (xù, tɔ]
     evn: ["дамга", "damɡa"],  // Russian Wiktionary (via Kaikki ruwiktionary), Evenki entry дамга "дамга noun :: табак"; IPA: Evenki Cyrillic orthography as the row uses it (того /toɡo); no palatalising vowel
+    mai: ["तमाकुल", "təmaːkul"],  // Yadava et al., Maithili–Nepali–English Dictionary (archive.org scan) "तमाकुल [tamakul] … सूर्ती n. tobacco; तमाकू, तम्बाकू दे. तमाकुल" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Dictionary transliteration; regular Devanagari reading as in the row
+    arq: ["دخان", "duxxaːn"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Tabac, دخان doukhkhan, || (à priser) … chemma, neffa"; IPA: Ben Sedira's transcription doukhkhan
+    anp: ["तम्बाकु", "təmbaːku"],  // SIL Angika dictionary (Webonary) "तम्बाकु रोपना — तम्बाकु के खेती; हमरा गाव मे तम्बाकु के खेती होय छै (6.2.1.5.2 तंबाकू उगाना)" https://cloud-api.webonary.org/v1/search/entry/angika?text=तंबाकू; IPA: Devanagari spelling rule the row already uses: inherent a = ə, ा = aː, short final u
+    tly: ["taməkü", "taməky"],  // Russian Wiktionary (Викисловарь), Talysh entry тамәкү (via kaikki.org ruwiktionary dump) "тамәкү — существительное (талышский): табак" https://ru.wiktionary.org/wiki/%D1%82%D0%B0%D0%BC%D3%99%D0%BA%D2%AF; IPA: Cyrillic тамәкү turned letter for letter into the row's Latin (ә = ə, ү = ü); the row writes ü as /y/ (lüz /lyz/)
+    enq: ["muti", "muti"],  // SIL Webonary Enga dictionary (cloud-api slug 'enga'; same dictionary has ipa 'water', endangi 'mother' as in the row) "muti 1 [mǔti] n — tobacco; the act of cooking over an open flame; muti nenge 'smoke tobacco'" https://cloud-api.webonary.org/v1/search/entry/enga?text=tobacco; IPA: Row style: surface read as written, tone not marked (row ipa /ipa/, andake /andake/)
+    gwc: ["تٞماکُو", "tamɑːkuː"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "تٞماکُو HL nmasc تمباکو tobacco" https://cloud-api.webonary.org/v1/search/entry/gawri?text=tobacco; IPA: Row orthography: ٞ = /a/, medial ا = /ɑː/ (ران /rɑːn/), ُو = /uː/ (سُوم /suːm/)
+    dtp_kzj: ["sigup", "siɡup"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "sigup tobacco tembakau, rokok" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=tobacco; IPA: Row rule: read as written, g→ɡ
+    her: ["omakaya", "omakaja"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Tobacco, n. Oma-kaya; a piece or leaf of —, e-kaya" https://archive.org/details/11646920bsb; IPA: Row rule y = j (okuya /okuja/); other letters as written
+    lld: ["tabach", "taˈbak"],  // Videsott, Vocabolar dl ladin leterar (2020), Wikisource, entry 'tabach' "tabach … gad. tabach mar. tabach Badia tabach grd. tabach fas. tabach … s.m. … prodotto ottenuto dalle foglie della pianta di tabacco … Ⓘ tabacco Ⓓ Tabak" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/T; IPA: Regular orthography: final ch = /k/ as in the row's cuch /kuk/; final-syllable stress as in tachin /taˈkin/.
   },
 };

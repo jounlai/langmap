@@ -791,6 +791,31 @@ WORDS.who = {
     p_jpn: "ta",
     gez: "mann",
     p_viet: "plain",
+    bem: "plain",
+    tum: "plain",
+    bci: "plain",
+    tiv: "plain",
+    bjn: "siapa",
+    bew: "siapa",
+    yua: "plain",
+    urh: "plain",
+    bum: "plain",
+    gsw_als: "kwis",
+    hif: "kwis",
+    sgs: "kwis",
+    new: "plain",
+    acf: "kwis",
+    tsz: "plain",
+    fit: "plain",
+    cho: "plain",
+    ar_ye: "mann",
+    win: "plain",
+    pqm: "plain",
+    mjg: "ken",
+    xng: "ken",
+    ave: "kwis",
+    egy_dem: "plain",
+    sukh: "plain",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1548,5 +1573,30 @@ WORDS.who = {
     p_jpn: ["*ta", "ta"],  // StarLing Japanese etymology database (EDAL) "Proto-Japanese: *tá Meaning: who" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=who&method_meaning=substring; IPA: Reconstruction letters as IPA, accent dropped as in the row (*nəm-, *kupa-)
     gez: ["መኑ", "mannu"],  // Leslau, Comparative Dictionary of Geʿez (1987), s.v. mannu (archive.org djvu text) "mannu (acc. manna, rarely manna-ha) ‘who?’ (also for the fem. sg., and pl. masc. fem); ... note mannu samaka ‘what is your name?’ ... SEMITIC: Ar. man ‘who?’, Aram. man" https://archive.org/details/leslau-comparative-dictionary-of-geez-1987; IPA: Regular transliteration mannu, with gemination written as a doubled letter like the row's እም /ʔəmm
     p_viet: ["*ʔeː", "ʔeː"],  // en.Wiktionary, Vietnamese ai, etymology "From {{inh|vi|mkh-vie-pro|*ʔeː||who}}. Cognate with {{cog|mtq|ay}}, {{cog|tou|-}} [Cuối Chăm] ''ʔeː¹''." https://en.wiktionary.org/wiki/ai; IPA: Reconstruction notation is already IPA, as the row's *meːʔ /meːʔ
+    bem: ["nani", "nani"],  // GATITOS en_bem.tsv "who nani ; wisa" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bem.tsv; IPA: Bemba spelling read letter for letter
+    tum: ["njani", "ndʒani"],  // GATITOS en_tum.tsv "who njani" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tum.tsv; IPA: nj = ndʒ (row thonje tʰondʒe)
+    bci: ["wan", "wã"],  // GATITOS en_bci.tsv "who wan" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bci.tsv; IPA: row rule: a final n nasalises the vowel (nɔn nɔ̃, sin sĩ)
+    tiv: ["ana", "ana"],  // GATITOS en_tiv.tsv "who Ana" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_tiv.tsv; IPA: Tiv spelling read letter for letter
+    bjn: ["siapa", "siapa"],  // GATITOS en_bjn.tsv "who siapa" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bjn.tsv; IPA: Banjar spelling read letter for letter (three vowels a i u), as the row does
+    bew: ["siape", "siapɛ"],  // GATITOS en_bew.tsv "who siape" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bew.tsv; IPA: Betawi final -e = ɛ, as in the row's dare darɛ
+    yua: ["máax", "maːʃ"],  // es.wiktionary 'máax' (ref. UADY); Wiktionary Appendix:Mayan Swadesh lists (Yucatec) "{{pron-graf|leng=yua|fono=máːʃ}} ... pronombre interrogativo: quién" https://es.wiktionary.org/wiki/m%C3%A1ax; IPA: es.wiktionary fono máːʃ (high tone dropped as in the row's kʼáakʼ /kʼaːkʼ)
+    urh: ["ono", "ono"],  // Ukere, Urhobo-English Dictionary (ed. Blench 2005) "ono int. who (sing.) [amono = who (coll.)]" https://archive.org/details/urhobodictionaryweb; IPA: Phonemic orthography; tones not shown, as in the row
+    bum: ["za", "za"],  // fr.wiktionary 'za' (boulou du Cameroun) "za — pronom interrogatif: qui. « Ô ne za ? » Qui es-tu ? (synonyme: évé)" https://fr.wiktionary.org/wiki/za; IPA: Regular Bulu orthography; tones unmarked, as in the row
+    gsw_als: ["wär", "vær"],  // Wiktionary Appendix:Alsatian Swadesh list "11 who: wär" https://en.wiktionary.org/wiki/Appendix:Alsatian_Swadesh_list; IPA: Alsatian spelling: w = v (row Wàsser /vɒsər), ä = æ
+    hif: ["kon", "kon"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "11 who: kon" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: Regular Fiji Hindi romanization, as in the row (paani /paːni)
+    sgs: ["kas", "kas"],  // Wiktionary Appendix:Samogitian Swadesh list "11 who: kas" https://en.wiktionary.org/wiki/Appendix:Samogitian_Swadesh_list; IPA: Regular Samogitian spelling
+    new: ["सु", "su"],  // Wiktionary Appendix:Swadesh lists for Tibeto-Burman languages of Nepal (Newar column) "6 who ... Newar: su" https://en.wiktionary.org/wiki/Appendix:Swadesh_lists_for_Tibeto-Burman_languages_of_Nepal; IPA: Regular Devanagari reading
+    acf: ["ki moun", "ki mun"],  // Kwéyòl Dictionary (ed. D. Frank, 2001), entry moun "ki moun ki who. Ki moun ki mò? Who died? (syn: kilès ki, sa ki); topi: Ki moun ki fè topi sala ba'w? Who made you that top?"; IPA: Phonemic orthography (ou=u); same pattern as the row's 'what' = ki sa
+    tsz: ["ne", "ne"],  // Lathrop, Vocabulario del idioma purépecha (ILV, 2nd electronic ed. 2007) "ne ¿quien? ... (Spanish-Purépecha) quien ¿ne?"; IPA: Regular Purépecha orthography; a one-syllable word, so no stress mark needed
+    fit: ["kuka", "ˈkukɑ"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok "vem (pronomen) → kuas, kukas, kuka; 'Vem vet?' → 'Kuka tiesi?'" https://sprak.isof.se/meankieli/; IPA: phonemic orthography; a=ɑ as in row (kahvi /ˈkɑhʋi)
+    cho: ["kata", "kata"],  // Byington, A Dictionary of the Choctaw Language (1915), archive.org choctawlanguag00byinrich: 'kata, interrog. pro., who, John 1: 19'; also Choctaw Nation of Oklahoma lesson 'Kvta – Who' "Kvta – Who" https://www.choctawnation.com/about/language-archive/kvta-who/; IPA: Choctaw Nation v = short a; the row writes it with a (cf. ikha̱na for ikhvna) and gives /a/; other letters phonemic [verifier: The word is confirmed, but the cited source spells it Kvta, which does not match the surface 'kata'. Byington spells it exactly 'kata, interrog. pro., who', so ]
+    ar_ye: ["من", "man"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "man? inter. pron. Who?" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh phonemic transcription 'man'.
+    win: ["peežé", "peːˈʒe"],  // Comparative Siouan Dictionary (Miner lexicon KM: 2472); Helmbrecht & Lehmann 2006 Learner's Dictionary "CSD Hooca: 'pee- in: peežé — who (KM: 2472)'; HLD: 'peežé peežéga. / peežéga pron. whoever, who.'" https://csd.clld.org/; IPA: Regular Hocąk orthography: ee = eː, ž = ʒ; accent as ˈ
+    pqm: ["wen", "wen"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "wen — pronoun animate — who, whom; someone, anyone ... Wen kil? Who are you?" https://pmportal.org/dictionary/w/wen-0; IPA: Row orthography = IPA
+    mjg: ["ken", "ken"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | who? | ken (Minhe: kan)" https://github.com/lexibank/robbeetstriangulation; IPA: Row orthography = IPA for these letters
+    xng: ["ᠬᠡᠨ", "ken"],  // Starostin, Tower of Babel / StarLing, Mongolic etymology database (monget) "Proto-Mongolian: *ken, *ka- Meaning: who. Written Mongolian: ken (L 453); Middle Mongolian: ken (SH), kɛn (IM), kin (MA)"; IPA: Middle Mongolian ken (Secret History) as printed, written in the Mongolian script the row uses (Written Mongolian ken = ᠬᠡᠨ)
+    ave: ["𐬐𐬀", "ka"],  // Martínez García & de Vaan 2014, Introduction to Avestan (Brill), p. 76, as cited in English Wiktionary 𐬐𐬀 "Pronoun 𐬐𐬀 (ka) m, f 𐬐𐬁 (kā), n 𐬐𐬀𐬝 (kat̰) (interrogative) who. From Proto-Iranian *káh"; IPA: stem form in Avestan script, as the row gives its other words (𐬁𐬙𐬀𐬭 /aːtar); regular reading of the script
+    egy_dem: ["nm", "nim"],  // Coptic Dictionary Online etymology block for C2473 ⲛⲓⲙ, linking TLA Demotic lemma d3164 "C2473 ⲛⲓⲙ 'Who?'; etym: egy_lemma jn-m, demo_num d3164, demo_lemma nm(e), english 'who? (interrog. pron.)', german 'wer?'"; IPA: Coptic reflex ⲛⲓⲙ /nim (row convention, cop row who=ⲛⲓⲙ /nim)
+    sukh: ["ใคร", "ɡraɯ"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription, 1292), Thai Wikisource "ใครจักใคร่ค้าช้างค้า ใครจักใค่รค้าม้าค้า (original transcription: ใครจกกใคร่ค๋าช๋างค๋า)"; IPA: the row's regular Sukhothai reading rule: low-class ค = voiced /ɡ/ (คน /ɡon), ใ = /aɯ/ (ใจ /tɕaɯ), no tones
   }
 };

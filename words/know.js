@@ -731,6 +731,24 @@ WORDS.know = {
     yux: "plain",
     slr: "plain",
     p_dra: "plain",
+    ar_iq: "arafa",
+    sdh: "gneh",
+    nd: "jijiba",
+    ve: "plain",
+    nxq: "plain",
+    kac: "plain",
+    ho: "plain",
+    cab: "plain",
+    lzz: "plain",
+    fit: "teeta",
+    an: "sapere",
+    en_my: "gneh",
+    es_pa: "sapere",
+    adx: "sjej",
+    pjt: "plain",
+    uby: "plain",
+    pkar: "plain",
+    pafa: "plain",
   },
   family2: {
     zh_nj: "plain",
@@ -1443,5 +1461,23 @@ WORDS.know = {
     yux: ["лэйдиим", "lejdiːm"],  // English Wiktionary, Southern Yukaghir entry лэйдиим "{{yux-IPA}} # know # can (know how to)"; IPA: orthography rule the row uses (doubled vowel = long as in оожии /oːʒiː; э = e)
     slr: ["bilğüsi", "piɣysi"],  // English Wiktionary (via Kaikki), Salar entry bilğüsi "bilğüsi verb /pi(ː)ɣysi/ :: to know"; IPA: Wiktionary IPA (optional length dropped), same pattern as the row's yiğüsi /jiɣysi
     p_dra: ["*aṯV-", "aʈV"],  // English Wiktionary Reconstruction:Proto-Dravidian/aṯV-, citing Krishnamurti, The Dravidian Languages p.14 and DEDR 314 "*aṯV- Verb: to know. Descendants: Malayalam അറിയുക, Tamil அறி, Kannada ಅರಿ, Telugu ఎఱుగు" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/a%E1%B9%AFV-; IPA: Row convention ṯ = ʈ (*niṯ- / niʈ) and V kept as V (*ellV / ellV)
+    ar_iq: ["يعرف / يدري", "juʕruf / jidri"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, English-Arabic glossary (two entries 'know, to') "know, to — 9iraf, yu9ruf (RV); know, to — dira, yidri" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Imperfect forms as printed (9 = ʕ); row cites verbs in imperfect 3sg (eat ياكل jaːkul)
+    sdh: ["زانستن", "zɑːnɪstɪn"],  // ku.wiktionary (Kurdiya başûrî) زانستن / zanistin, via kaikki.org kuwiktionary Southern Kurdish dump "زانستن (lêker) — zanîn; zanistin (lêker) — zanîn" https://ku.wiktionary.org/wiki/زانستن; IPA: Row conventions: ا = ɑː, unwritten short vowel = ɪ, infinitive form as the row's eat/drink (خواردن /xwɑːɾdɪn/, مردن /mɪɾdɪn/).
+    nd: ["ukwazi", "ukwazi"],  // English Wiktionary (via kaikki.org Northern Ndebele dump), entry azi "azi verb (-ázi) — to know; from Proto-Bantu *-jíjɪba" https://en.wiktionary.org/wiki/azi; IPA: infinitive uku- + -azi becomes ukwazi, the usual Nguni infinitive the row uses (ukudla, ukulala); orthography is phonemic
+    ve: ["u ḓivha", "u d̪ivʱa"],  // English Wiktionary (via kaikki.org), entry ḓivha (Venda) "ḓivha verb — to know" https://en.wiktionary.org/wiki/%E1%B8%93ivha; IPA: row rules: ḓ=d̪, vh=vʱ (ḓuvha /d̪uvʱa); citation with u like u ḽa /u l̪a
+    nxq: ["sii", "sɿ˧"],  // STEDT: Huang & Dai 1992 TBL (Naxi); Sun Hongkai 1991 ZMYY (Lijiang sɯ³³) "sɿ³³ | know | Naxi | Huang and Dai 92 TBL" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=know&lg=Naxi; IPA: IPA from source; Naxi Pinyin ii = ɿ, unmarked = mid ˧ (cf. row ggeesee /ɡɯ˧sɿ˧/)
+    kac: ["chye", "tʃe˧"],  // STEDT: Liu 1984; Huang & Dai 1992 TBL; Marrison 1967 (orthographic 'chye') "tʃe̱³³ | know | Jingpho | Liu 84; chye | know | Jingpho | Marrison 67 Naga" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&s=know&lg=Jingpho; IPA: IPA tʃe³³ from Liu/Huang&Dai; Jingpho orthography chy = tʃ (cf. row chyang /tʃaŋ˧/)
+    ho: ["diba", "diba"],  // Dutton & Brown, 'Hiri Motu: the language itself' (Pacific Linguistics C-40, 1977), syllable-structure section "C V C V ... d i b a 'know'" https://openresearch-repository.anu.edu.au/bitstream/1885/253082/1/PL-C40.759.pdf; IPA: phonemic citation in the grammar (open syllables, no stress marks as in row)
+    cab: ["subudi", "subudi"],  // Garüdia: Garifuna Trilingual Dictionary (2012) "subudi (su-bu-di), v. — know, v. (neighbours: subudihabu adj. knowing; subudihabuni n. know-how)" https://archive.org/details/garudia; IPA: orthography with dictionary syllabification; no accent written so no stress mark (row style)
+    lzz: ["ოჩქინუ", "otʃkinu"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015); Turkish Wiktionary Lazca oçkinu "bilmek oçkinu. — uçkin. / tr.wikt: oçkinu — bilmek" https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: Laz Latin→Georgian one-to-one (ç=ჩ, k=ქ); masdar o-…-u like row eat ოჭკომუ; en.wikt უჩქინ 'to know' confirms ჩქ
+    fit: ["tietää", "ˈtietæː"],  // ISOF Meänkieli–svensk/svensk–meänkieli ordbok "veta (verb) → tietaa, tietää; 'Jag vet inte.' → 'Mie en tiejä.'" https://sprak.isof.se/meankieli/; IPA: phonemic orthography, double vowel = long; row style (cf. syä /ˈsyæ)
+    an: ["saper", "saˈpeɾ"],  // Aragonario (Gobierno de Aragón / Academia Aragonesa de la Lengua), es→an search 'saber' "saber — verbo intransitivo/transitivo: saper (var. fon. saber). El verbo saper, de la 2ª conjugación ... IND. pres. sapo, sapes, sape" https://aragonario.aragon.es/search/?q=saber&l=es-ar; IPA: standard Aragonese orthography; infinitive -er stressed (cf. row beber /beˈβeɾ); intervocalic p stays /p/
+    en_my: ["know", "noː"],  // English Wiktionary 'know' "know /nəʊ/ (RP), /no/ (Scotland)" https://en.wiktionary.org/wiki/know; IPA: Row's GOAT vowel as monophthong oː (snow /snoː/, stone /stoːn/)
+    es_pa: ["saber", "saˈβeɾ"],  // English Wiktionary 'saber' (Spanish) "saber — to know, to understand (a fact)" https://en.wiktionary.org/wiki/saber; IPA: Regular Spanish spelling in the row's style (beber /beˈβeɾ/)
+    adx: ["ཤེས་", "ɕi"],  // Wiktionary Appendix:Amdo Tibetan Swadesh list (Yang 2017, Aba dialect) + English Wiktionary Tibetan ཤེས "知道 know — ɕi (Yang 2017); ཤེས: to know, understand, realise" https://en.wiktionary.org/wiki/Appendix:Amdo_Tibetan_Swadesh_list; IPA: Aba Amdo transcription from Yang 2017; spelling from Wiktionary
+    pjt: ["kulini", "ˈkulini"],  // English Wiktionary, Pitjantjatjara entry kulini "kulini — to know, to understand; IPA /ˈkulini/ [ˈkʊlɪnɪ]" https://en.wiktionary.org/wiki/kulini; IPA: Wiktionary IPA; -ni verb form like the row's ngalkuṉi
+    uby: ["ćʼa", "tɕʼa"],  // English Wiktionary, Ubykh ҵьа (kaikki.org Ubykh extract) "ҵьа (ćʼa) verb: to know, to understand; to pick [tɕʼa]" https://en.wiktionary.org/wiki/ҵьа; IPA: Wiktionary IPA, Latin romanization as the surface.
+    pkar: ["*ćan-", "tsan"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 141, 229 and Fähnrich EWK 249-250, 458-459 "Proto-Kartvelian: *ćan- / *ćn- Russian meaning: знать, узнавать English meaning: to know, recognize Georgian: can-, cn-, c- ... Megrel: čin- Laz: čin-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=know&method_meaning=substring; IPA: Reconstruction notation; ć → ts as in the row (*ć̣w- → tsʼw), root hyphen dropped
+    pafa: ["*siwan-", "siwan"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *siwan- Meaning: know ... Berber: *sin- 'know' Egyptian: swn (l) 'know' Western Chadic: *syani- 'know' Central Chadic: *sin-H- 1 'know' East Chadic: *(ʔV-)sVn- 'know'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=know&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
   }
 };

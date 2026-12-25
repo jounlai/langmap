@@ -753,6 +753,21 @@ WORDS.kill = {
     dsb: "plain",
     pkar: "plain",
     pmay: "plain",
+    th_isan: "qaa",
+    kr: "plain",
+    dag: "plain",
+    zne: "plain",
+    kmb: "plain",
+    srr: "plain",
+    nus: "plain",
+    szl: "biti",
+    lzz: "plain",
+    hsb: "biti",
+    nrf: "tutari",
+    cak: "plain",
+    itz: "plain",
+    p_ryu: "plain",
+    pafa: "plain",
   },
   family2: {
     enm: "kill",
@@ -1485,5 +1500,20 @@ WORDS.kill = {
     dsb: ["wusmjerśiś", "ˈusmʲɛrɕiɕ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "töten 1. (sich) den Tod herbeiführen wusmjerśiś (se(bje)) p 79 ... Du sollst nicht töten. Ty njedejš wusmjerśiś." https://www.dolnoserbski.de/dnw/woerterbuch/toeten; IPA: Row's rules: initial wu- = /u/ (wumrěś /ˈumrʲɪɕ/), mj = /mʲ/, ś = /ɕ/ (piś /pʲiɕ/), e = /ɛ/, stress on the first syllable; cited as the infinitive like piś/jěsć
     pkar: ["*ḳal-", "kʼal"],  // StarLing Kartvelian etymology database (kartet), citing EWK 183 "Proto-Kartvelian: *ḳal-/ḳl Russian meaning: убивать English meaning: to kill Georgian: ḳal-, ḳl- Notes and references: EWK 183." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=kill&method_meaning=substring; IPA: ḳ written kʼ as in the row's *ḳac₁- / kʼats; verb root as the row writes verbs
     pmay: ["*kam.esa", "kamesa"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), DIE section p. 1350 "pM *kam.esa — pCh *ch@m-es@ caus // to kill; CHT #cham-ze vt matar; MCH kam-sa' caus matar; TUZ kam.sa7 vt matar [gente] // to kill -- person" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's pM form; morpheme dot kept in the surface as the row does (dry *tyaq.iinh /tʲaqiːŋ), plain letters in the IPA
+    th_isan: ["ฆ่า", "kʰaː˨"],  // Typhoon (SCB 10X) Isan phonetic dictionary 2025 "ฆ่า kʰ aː ˨" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA. Note: esan108 ข้า lists only 'servant / I / tribal people', not 'kill', so ฆ่า was used
+    kr: ["njezo", "ndʒezo"],  // WOLD, Central Kanuri vocabulary, meaning 'to kill' "to kill | njèzò | n dʒ è/e z ò/o" https://wold.clld.org/; IPA: WOLD segments, tones dropped to match the row's toneless verbs (drink nja /ndʒa)
+    dag: ["ku", "ku"],  // SIL Webonary Dagbani dictionary (cloud-api search 'kill') "ku/1 :: to kill | to murder | to suppress, remove, destroy" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=kill; IPA: row orthography rule (letter-for-letter, like di 'eat')
+    zne: ["imo", "imo"],  // Rosetta Project, Zande Swadesh List "kill: imo" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta list gives phonemic transcription
+    kmb: ["kujiba", "kuʒiba"],  // Assis Júnior, Dicionário kimbundu-português (archive.org dicionriokimbu00assiuoft) "Kujiba, v. tr. Assassinar: —mutu. | Matar, abater ... Pôr termo a vida de." https://archive.org/details/dicionriokimbu00assiuoft; IPA: row orthography rule: j = /ʒ/ (heju /heʒu, mbiji /mbiʒi); infinitive ku- like kudya
+    srr: ["war", "war"],  // Rosetta Project, Serer Swadesh List "kill: war" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta transcription; bare verb root like row's ñaam 'eat'
+    nus: ["nak", "nak"],  // Rosetta Project, Nuer Swadesh List "kill: nak / kill: nɛkʰ" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Rosetta transcription; bare verb like row's cam 'eat'
+    szl: ["bić", "bitɕ"],  // English Wiktionary, Silesian entry bić (via kaikki.org dump) "bić — verb: to beat; to slaughter, to cull (to kill animals); to kill; … IPA /ˈbit͡ɕ/" https://en.wiktionary.org/wiki/bi%C4%87; IPA: Stated IPA /ˈbit͡ɕ/, written as the row writes the one-syllable verb pić /pitɕ/
+    lzz: ["ოღურინუ", "oɣurinu"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "öldürmek (insan, arı vb.) oğurinu. → oğurinams." https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: ğ = ღ /ɣ/ as in row დაღი /daɣi/
+    hsb: ["zabić", "ˈzabitʃ"],  // Wiktionary Appendix:Upper Sorbian Swadesh list (no. 110); ru.wiktionary (Kaikki) also lists morić 'убивать, умерщвлять' "110 | to kill | zabić, kóncować" https://en.wiktionary.org/wiki/Appendix:Upper_Sorbian_Swadesh_list; IPA: row convention ć = tʃ (pić /pitʃ/, jěsć /jɪstʃ/), initial stress
+    nrf: ["tuer", "tɥe"],  // English Wiktionary via Kaikki (Norman dump), entry tuer tagged Jersey (with Jersey audio) "tuer verb: to kill (Jersey)" https://kaikki.org/dictionary/Norman/; IPA: row spelling rule infinitive -er = e (laver /lave/); u before a vowel = ɥ as in French-based spelling. No dictionary IPA
+    cak: ["kamisanïk", "kamisaˈnɪk"],  // Living Dictionaries — Kaqchikel "Kamisanïk [ka.mi.sa.'nɪk] verbo infinitivo — matar / kill" https://livingdictionaries.app/kaqchikel/entry/Y3jnPp43iOxqNpyyrBwY; IPA: dictionary phonetic transcription
+    itz: ["kinsaj", "kinsah"],  // Living Dictionaries — Itza' (Firestore entry XRhGIGVofjvt6ew5M1nZ) "Kinsaj [kin.'sax] vt — kill / matar" https://livingdictionaries.app/itza/entry/XRhGIGVofjvt6ew5M1nZ; IPA: dictionary phonetic transcription; x→h per row (j=h)
+    p_ryu: ["*korosi", "korosi"],  // Wiktionary Reconstruction:Proto-Ryukyuan/korosi (read through the kaikki.org dump) "*korosi verb: to kill. From Proto-Japonic *kərəsu. Descendants: Kunigami 殺すん kurusun, Okinawan 殺すん kurusun, Okinoerabu 殺しゅん kurushun, Yoron ..." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/korosi; IPA: reconstruction notation; same -i verb form as the row's die=*sini
+    pafa: ["*ɣal-", "ɣal"],  // StarLing Afroasiatic etymology database (afaset, Militarev/Stolbova) "Proto-Afro-Asiatic: *ɣal- Meaning: kill Semitic: *ɣVwVl- 'make smb. perish quickly' Central Chadic: *ɣwal- 'kill'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=kill&method_meaning=substring; IPA: Reconstruction notation with the hyphen dropped. This is the only one of the database's eight 'kill' roots glossed simply 'kill'; the others are 'break, destroy, kill' and similar.
   }
 };

@@ -617,6 +617,31 @@ WORDS.swim = {
     ptrk: "yuz",
     pban: "plain",
     p_viet: "plain",
+    kr: "plain",
+    hmn: "plain",
+    pmy: "plain",
+    mni: "plain",
+    wa: "navigare",
+    ses: "plain",
+    tly: "plain",
+    ho: "plain",
+    tsz: "plain",
+    lzz: "plain",
+    lld: "sneh",
+    aae: "plain",
+    frr: "swimman",
+    nog: "yuz",
+    kgp: "plain",
+    tar: "plain",
+    ixl: "plain",
+    toj: "plain",
+    kwk: "plain",
+    win: "plain",
+    mic: "plain",
+    rtm: "plain",
+    zh_han: "you",
+    arc: "plain",
+    xct: "plain",
   },
   family2: {
     wuu_jh: "you",
@@ -1199,5 +1224,30 @@ WORDS.swim = {
     ptrk: ["*jüŕ-", "jyŕ"],  // StarLing Turkic etymology database (turcet, EDAL), citing VEWT 214, EDT 984, ЭСТЯ 4, 261 "Proto-Turkic: *jüŕ- Meaning: to swim, float Russian meaning: плавать Old Turkic: jüz- (Orkh., OUygh.) Karakhanid: jüz- (MK) Turkish: jüz- ... Comments: VEWT 214, EDT 984, ЭСТЯ 4, 261." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=swim; IPA: Starostin notation as in the row's StarLing cells (*jǖŕ / jyːŕ, *köŕ / køŕ): ü = y, ŕ kept, stem hyphen dropped
     pban: ["*-jóga", "-jóɡa"],  // Bastin, Coupez & Mann 1999 (BLR2) as quoted in Bostoen 2019, and Schadeberg 2003, via English Wiktionary Appendix:Proto-Bantu Swadesh list "Bostoen (2019) table: '80 || *jóg || bathe; wash; swim || 4'; Schadeberg (2003): '[[swim]], [[bathe]] || *=jóg-a || V || ABCDEFGHJKLMNPR–'" https://en.wiktionary.org/wiki/Appendix:Proto-Bantu_Swadesh_list; IPA: Bantuist notation read as IPA; verb shown with final -a and stem hyphen as in the row's verbs (*-dɪ́a eat, *-nyóa drink)
     p_viet: ["*pəːj", "pəːj"],  // StarLing Viet-Muong etymology database (vimet) "Proto-Viet-Muong: *pǝ:j Meaning: swim ... Vietnamese: bơi Thomon: pǝ:j.33 Khaphong: upǝ:j.33 Tum: pǝ:j.33" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Caas%5Cvimet&first=1&text_meaning=swim&method_meaning=substring; IPA: StarLing writes length with ':'; the row writes it ː (*ɗaːk)
+    kr: ["kambetə", "kambetə"],  // WOLD, Kanuri vocabulary (Löhr & Wolff), via lexibank/wold CLDF forms.csv "Kanuri | to swim | kámbétə́ | segments k á m b é t ə́ (variant kàmbétə́)" https://wold.clld.org/vocabulary/5; IPA: WOLD segments. Tones dropped and the verb given with -tə, as the row already does (tabtə 'dig', tultə 'wash' from WOLD).
+    hmn: ["ua luam dej", "ua˧ lua˨˩ˀ de˥˨"],  // WOLD, White Hmong vocabulary, via lexibank/wold CLDF forms.csv; en.Wiktionary 'swim' translation table (White Hmong: luam dej) "WhiteHmong | to swim | ua luam dej | segments u a ³³ + l u a ²¹³ + d e ⁵³" https://wold.clld.org/vocabulary/25; IPA: WOLD segments, put into the row's RPA tone-letter convention: unmarked ˧ as in ua tsaug ua˧, -m ˨˩ˀ as in tom tɔ˨˩ˀ, -j ˥˨ as in dej de˥˨.
+    pmy: ["bernang", "bɛrˈnɐŋ"],  // Kluge 2017, A grammar of Papuan Malay, lexicon appendix "bernang bɛ̞r.ˈnɐŋ v.mo(dy) swim" https://zenodo.org/api/records/376415/files/final.pdf/content; IPA: source IPA
+    mni: ["ꯏꯔꯣꯏꯕ", "iɾoibə"],  // English Wiktionary, Manipuri entry ꯏꯔꯣꯏ (Kaikki Manipuri extract) "ꯏꯔꯣꯏ verb — to swim [iɾoi]" https://kaikki.org/dictionary/Manipuri/index.html; IPA: Wiktionary IPA + row's -bə citation suffix after a vowel
+    wa: ["naedjî", "nɛˈdʒiː"],  // Wikisionaire walon (wa.wiktionary.org), entry naedjî "naedjî — prononçaedje: nɛ.'ʤiː (also nɛ.'ʤe, na.'ʤiː …); viebe: avancî dins l' aiwe, sins mete li pî å fond; Inglès: to swim" https://wa.wiktionary.org/wiki/naedj%C3%AE; IPA: Stated pronunciation in source (first/standard variant nɛ.ˈʤiː), stress placed as in the row's magnî /maˈɲiː/
+    ses: ["zii", "ziː"],  // French Wiktionary (Wiktionnaire), Songhaï koyraboro senni entry zii (via kaikki.org frwiktionary dump) "zii — verbe: Nager. ; Donner un coup de pied. ; Repousser." https://fr.wiktionary.org/wiki/zii; IPA: Row orthography: doubled vowel = long vowel (ŋaa /ŋaː/, boori /boːri/)
+    tly: ["dənışte", "dənɨʃte"],  // English Wiktionary, Talysh entry dənışte (via kaikki.org dump) "dənışte — verb: to bathe, to take a bath; to swim; to sit inside something. By surface analysis, də- + nışte." https://en.wiktionary.org/wiki/d%C9%99n%C4%B1%C5%9Fte; IPA: Row's Latin orthography: ı = /ɨ/ (nanqır /nanqɨɾ/), ş = /ʃ/ (peşomə /peʃomə/)
+    ho: ["nahu", "nahu"],  // A Dictionary of Police Motu (SIL 1962) "swim, to: nahu ... nahu: to swim" https://archive.org/details/police-motu; IPA: orthography = IPA in row
+    tsz: ["xarhiani", "ʃaɽiani"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007) "xarhiani [saliani] nadar" https://archive.org/details/purepechadiccionario; IPA: orthography table: x=ʃ, rh=ɽ
+    lzz: ["ომჩვირუ", "omtʃviru"],  // Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "yüzmek omçviru, onçviru. → imçvirs." https://archive.org/details/turkuri-lazuri-inglisuri-nenapuna; IPA: ç (no caron) = ჩ aspirated [verifier: Page render: 'yüzmek omçviru, onçviru. → imçvirs'. Wiktionary იმჩვირს agrees. The row writes ჩ as plain tʃ (დაჩხური /datʃxuri/, კინჩი /kʼintʃi/), so tʃʰ → tʃ.]
+    lld: ["nodé", "noˈde"],  // IE-CoR (lexibank iecor), Ladin (language 42), meaning SWIM "Ladin swim: nodé — phonemic noˈde" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic transcription
+    aae: ["ljahem", "ˈʎahɛm"],  // IE-CoR (lexibank iecor), Albanian: Arbëresh, meaning SWIM "Arbëresh swim: ljahem — ˈʎahɛm; 'Non-active of ljanj to wash, i.e. to wash oneself'" https://github.com/lexibank/iecor; IPA: IE-CoR phonemic
+    frr: ["swume", "ˈsvʊmə"],  // English Wiktionary (kaikki North Frisian dump), swume "swume (Mooring): to swim; Föhr sweem, Amrum swääm, Sylt swumi; from Old Frisian swimma" https://en.wiktionary.org/wiki/swume; IPA: Read from the row's Mooring spelling: w = v (wååder /ˈvɔːdɐ/), single u = short ʊ (grut /ɡrʊt/), final e = ə, stress on the first syllable
+    nog: ["юзув", "juˈzuw"],  // English Wiktionary (kaikki Nogai dump), юзув "юзув (yuzuv) verb: to swim. From Proto-Turkic *yüŕ-" https://en.wiktionary.org/wiki/%D1%8E%D0%B7%D1%83%D0%B2; IPA: Read from the regular Nogai Cyrillic as the row does (в = w as in сув /suw/, stress on the last syllable). Wiktionary's romanization yuzuv supports the back vowels
+    kgp: ["tũgnũm", "tũŋnũm"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 89 "tũgnũm v.i. nadar. Kyrũ ag vỹ, tũgnũm há nỹtĩ. Os moços nadam bem." https://archive.org/details/kaingangdicionario; IPA: Row orthography rules: g before a consonant = ŋ (krygféj /kɾɨŋɸɛj/), tilde = nasal. Tildes read from the page image
+    tar: ["aké", "ake"],  // SIL Diccionario tarahumara, archive.org tarahumaradiccionario "²aqué vi nadar (Spanish side: nadar vi 1. aqué)" https://archive.org/details/tarahumaradiccionario; IPA: Respelled qu→k as in the row. IPA has no stress mark, as in the row. Accent read from the page image
+    ixl: ["achiʼm", "atʃiʔm"],  // ALMG Comunidad Lingüística Ixil, Vocabulario Ixil (2nd ed. 2018), archive.org vocabulario-ixil, p. 11 "K'. N. Achi'm, Tx'. Nu'x. VI. Nadar. Ni tachin q'u talaj xiak ti' nim a'. Los niños nadan en el río." https://archive.org/details/vocabulario-ixil; IPA: Row orthography: ch = tʃ, ʼ = ʔ. The form is the Nebaj/Cotzal one; Chajul says nuʼx
+    toj: ["noʼxi", "noʔʃi"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed., archive.org Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf "nadar. 1 - no'xi. - No sabe nadar, mi sna'a no'xel, mi sna'a 'oj no'xuk" https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Row rules: ʼ = ʔ, x = ʃ (kʼuxu /kʼuʃu/). Root form like the row's kʼuxu
+    kwk: ["g̱a̱lḵa", "ɢəlqa"],  // FirstVoices Kwak̓wala dictionary "g̱a̱lḵa :: swimming; g̱a̱lḵa̱n :: swimming, I am..; g̱a̱lḵ̓inux̱w :: good swimmer" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=swimming; IPA: row orthography: g̱=ɢ, a̱=ə, ḵ=q
+    win: ["nį́įp", "nĩːp"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "swim1 v.intr. nį́įp. (1) (hanį́p, ranį́p) physical motion — We swam in the creek." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: orthography rule of row (ąį = nasal, doubled = long; cf. nįį /nĩː)
+    mic: ["tegismit", "deɡisəmit"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry tegismit "tegismit — Verb, animate intransitive — swim; He/she swims; Pronunciation Guide: de·gi·sê·mit" https://www.mikmaqonline.org/entries/t/tegismit/tegismit.html; IPA: dictionary pronunciation guide de·gi·sê·mit (ê = schwa), row's initial-t voicing convention (ntus /ndus)
+    rtm: ["rạpi", "rɔpi"],  // Howard, English–Rotuman Wordlist (based on Churchward 1940), rotuma.net "swim, to (on top of water, not like fish) — rapi / rạpi" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography (ạ = ɔ, as tạnu /ˈtɔnu)
+    zh_han: ["游", "źǝw"],  // Starostin, Tower of Babel, Chinese characters database (bigchina), entry 游 "Character: 游 ... Eastern Han Chinese: źǝw ... English meaning: to float, swim; to wander about, ramble. Russian: 1) плавать, плыть ... Shijing occurrences: 9.1, 26.1, 35.4, 39.4" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Fchina%2Fbigchina&first=1&text_character=%E6%B8%B8&method_character=substring; IPA: Eastern Han reading copied as printed, in the row's existing Starostin notation (食 źǝk, 飲 ʔǝ́m). The other candidate 泳 (EHan w(h)reŋh, 'to wade, swim') was left out because 游 is the general verb.
+    arc: ["סְחָא", "səħaː"],  // Wiktionary Aramaic סחא (kaikki.org Aramaic dump); CAL lemma sḥy V (G pəˁal 'to wash oneself, bathe', Common Aramaic) with derived swimming nouns sḥw 'swimming', saḥḥāy 'swimming' "סחא verb — 1. to swim 2. to wash, to bathe" https://cal.huc.edu/oneentry.php?lemma=sxy%20V&cits=all; IPA: Regular Pe'al perfect 3ms of a final-weak verb, the same pattern as the row's חֲזָא ħazaː and אֲתָא ʔaθaː
+    xct: ["རྐྱལ", "rkjal"],  // THL / KMaps Tibetan terms: Nathan Hill Verbinator (citing Jäschke, Hackett 2003), Rangjung Yeshe, Ives Waldo, bod rgya tshig mdzod chen mo "རྐྱལ rkyal — present rkyal, past brkyal, imperative rkyol; 'To swim, to amuse oneself by swimming (Jä)'; 'swim, skill in crossing rivers'" https://terms.kmaps.virginia.edu/features/8068; IPA: Row's spelling-based reading of Classical Tibetan (e.g. སྒལ་པ zɡalpa, བཟའ bza); verb cited as bare stem like མཐོང mtʰoŋ
   }
 };

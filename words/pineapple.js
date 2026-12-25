@@ -555,6 +555,7 @@ WORDS.pineapple = {
     kha: "other",
     jup: "other",
     co: "nanas",
+    tll: "nanas",
   },
   family2: {
     tpi: "nanas",
@@ -1093,5 +1094,6 @@ WORDS.pineapple = {
     kha: ["soh trun", "sɔʔ trun"],  // U Nissor Singh, Khasi-English Dictionary (Shillong 1906), archive.org "Soh-trun, u, n. a pine-apple." https://archive.org/details/khasienglishdict00singrich; IPA: soh is written /sɔʔ/ in the row (fruit soh /sɔʔ/, orange soh niamtra /sɔʔ niamtra/); trun read from the regular orthography
     jup: ["sãrã̌", "sãrã̌"],  // SIL Webonary Hup dictionary ""sãrã̀ n pineapple — Sãrã̀ dëh ã̀y bɨ́ʼɨ́h. The woman is making pineapple juice. ... borrowed from Tucano"" https://cloud-api.webonary.org/v1/search/entry/hup?text=pineapple; IPA: Webonary practical grave (rising) tone rendered with the WOLD/row caron, as in the pairs tùg/tǔg, yawàç/yawǎç, tö̀k/tǒk; segments read as written
     co: ["ananassu", "anaˈnassu"],  // German Wiktionary 'Ananas', translation table "*{{co}}: {{Ü|co|ananassu}}" https://de.wiktionary.org/wiki/Ananas; IPA: Regular Corsican reading with stress on the second-to-last syllable and a long ss written as a double consonant, as in the row's ossu /ˈɔssu/ and grassa /ˈɡrassa/. Stress follows Italian ananasso.
+    tll: ["manashi", "manaʃi"],  // Dictionnaire Otetela-Anglais (Museu, Ukunda, Chappell) "manashi, ananashi, n. 8, pineapple (Fr.)" https://archive.org/details/20240917_20240917_0156; IPA: sh = ʃ, as in the row's ashi /aʃi
   },
 };

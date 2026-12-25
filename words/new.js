@@ -1205,6 +1205,7 @@ WORDS.new = {
     zh_jiao: "xin",
     xag: "plain",
     egy_dem: "plain",
+    nrf_gg: "newos",
   },
   family2: {
     az: "plain",
@@ -2423,5 +2424,6 @@ WORDS.new = {
     zh_jiao: ["新", "siə̃˨˩˧"],  // English Wiktionary, 新, Dialectal data (character readings by location) "Dialectal data ... 新 ... Qingdao /siə̃²¹³/" https://en.wiktionary.org/wiki/新; IPA: Wiktionary Qingdao reading in tone letters; same source and tone as the row's 千 tsʰiã˨˩˧
     xag: ["eňi", "eɲi"],  // Gippert & Schulze, 'The language of the Caucasian Albanian palimpsests', in Gippert & Dum-Tragut (eds.), Caucasian Albania: An International Handbook (De Gruyter 2023), phonology section and lexicon comparison (en’i ‘new’ ~ Udi ini) "-n’i forming adjectives as in en’i ‘new’ (~ Udi ini ‘id.’), bån’i ‘great’ … ; also in the adjective list: en’i ‘new’ ~ ini ‘id.’" https://titus.uni-frankfurt.de/personal/jg/pdf/jg2022f.pdf; IPA: The handbook writes palatalised /n’/ (described as a phoneme or allophone near palatal vowels), so en’i is read /enʲi/. Latin transliteration as in the row's other cells (xe, cʼe, ne). [verifier: The word is confirmed. The PDF has 'en’i ‘new’ (~ Udi ini ‘id.’)' at the -n’i adjective suffix and again in the lexicon list ('en’i ‘new’ ~ ini ‘id.’'). It also]
     egy_dem: ["brj", "bərːe"],  // Coptic Dictionary Online (TLA) C516 ⲃⲣⲣⲉ, etymology field (TLA Demotic lemma d1743) "ⲃⲣⲣⲉ N 'new, young'; etym: demo_lemma 'brj' d1743, english '[new]', german 'jung, neu'" https://coptic-dictionary.org/details/C516.json; IPA: Coptic reflex ⲃⲣⲣⲉ, written as the cop row's new cell bərːe
+    nrf_gg: ["neuf", "nœf"],  // English Wiktionary Norman entry neuf (adj), tagged Guernsey (kaikki.org Norman dump) "neuf adj (Guernsey, masculine): new; inherited from Old French nuef, from Latin novus" https://en.wiktionary.org/wiki/neuf; IPA: Row orthography: eu in a closed syllable = œ (tchoeur /tʃœr/)
   }
 };

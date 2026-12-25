@@ -625,6 +625,7 @@ WORDS.china = {
     dzg: "cina",
     st: "cina",
     xh: "cina",
+    afb: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1196,5 +1197,6 @@ WORDS.china = {
     dzg: ["Šin", "ʃin"],  // Dazaga–French–English dictionary (SIL Chad), Webonary "Šin ʃin n.pr. Chine China" https://cloud-api.webonary.org/v1/search/entry/dazaga?text=Chine; IPA: Dictionary transcription
     st: ["Tjhaena", "tʃʰaena"],  // Freelang English-Sesotho online dictionary; de.wiktionary China, translation table "Freelang: China Tjhaena | de.wiktionary China: {{Ü|st|Tjhaena}}" https://www.freelang.net/online/sesotho.php; IPA: Row rule tjh = tʃʰ (tjhelete tʃʰelete, ntjha ntʃʰa)
     xh: ["iShayina", "iʃajina"],  // Xhosa Wikipedia article IShayina "{{DISPLAYTITLE:iShayina}} ... '''IShayina''' 中华人民共和国 Zhōnghuá Rénmín Gònghéguó" https://xh.wikipedia.org/wiki/IShayina; IPA: Regular Xhosa orthography sh = ʃ, y = j, as the row (iJapan idʒapan); the zu row's same word iShayina iʃaˈjina
+    afb: ["الصين", "sˤsˤiːn"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon "ssiin الصين 1. China" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription ssiin: the article assimilates to ص. Emphasis is marked with ˤ as in the row's tˤeːr. The book covers Qatar, and this row has cited it 10 times before.
   },
 };

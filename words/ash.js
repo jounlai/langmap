@@ -755,6 +755,22 @@ WORDS.ash = {
     otk: "kul",
     pmay: "plain",
     p_kor: "coy",
+    mai: "plain",
+    bho: "raksa",
+    awa: "plain",
+    hne: "raksa",
+    syl: "plain",
+    pcm: "asko",
+    kea: "cinis",
+    pcd: "cinis",
+    ses: "plain",
+    acf: "cinis",
+    lld: "cinis",
+    nrf: "cinis",
+    pkar: "plain",
+    p_tun: "plain",
+    ko_em: "coy",
+    juc: "plain",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1485,5 +1501,21 @@ WORDS.ash = {
     otk: ["𐰚𐰇𐰠", "kyl"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. 1 kül (archive.org full text) "1 kül 'ashes, cinders'; s.i.a.m.l.g. Uyğ. viii ff. Civ. kül 'ashes' ... Xak. xi kül al-ramād 'ashes' Kaş. I 337" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling k² + ö/ü + l² (same letters as the row's 𐰚𐰇𐰠 köl 'lake'); ü→y as in the row (edgü /ædɡy/)
     pmay: ["*tyaʔnh", "tʲaʔŋ"],  // Kaufman 2003, Preliminary Mayan Etymological Dictionary (FAMSI), section ASHES "pM *tya7nh s ceniza // ashes; cal // quick-lime ... YUK ta7n ceniza, cal ... pCh *tan // lime, ashes" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman 7→ʔ as in the row; ty→tʲ and nh→ŋ as in the row's *tyeeʔ /tʲeːʔ and *huʔnh /huʔŋ
     p_kor: ["*cʌy", "tʃʌj"],  // Starostin, Tower of Babel: Korean etymology (koret), *čắi 'ashes' (Nam 418, KED 1409) "Proto-Korean: *čắi Meaning: ashes ... Modern Korean: čä Middle Korean: čắi Comments: Nam 418, KED 1409" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=ash&method_meaning=substring; IPA: ă = arae-a → ʌ, final i → j, as in the row's sun *hʌy /hʌj; pitch marks dropped [verifier: The word is confirmed. The surface is rewritten in the row's notation: no pitch marks, ă→ʌ, final i→y (as in sun *hʌy /hʌj), and č→c (as in the row's sleep *ca-]
+    mai: ["छाउर", "tʃʰaːur"],  // Yadava et al., Maithili–Nepali–English Dictionary; IE-CoR Maithili ASH; Maithili Bible MAT 11:21 "[cha'ur] … छारो n. ashes; IE-CoR 'Maithili | ash | chāur | छाउर | tʃʰɑʊr'; Bible: चट्टी ओढ़ि छाउर पर बैसि" https://iecor.clld.org/; IPA: IE-CoR phonetic tʃʰɑʊr, written with the row's aː
+    bho: ["राख", "raːkʰ"],  // Arjun Tiwari, Bhojpuri–Hindi Shabdkosh; IE-CoR Bhojpuri ASH gives राखि rɑkhɪ "राख स्त्री० भस्म, विभूति।" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading as in the row
+    awa: ["राखी", "raːkʰiː"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "राखी सं० स्त्री० राख;-करब,-होब … (also छार सं० पु० राख, धूल)" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading
+    hne: ["राख", "raːkʰ"],  // Chhattisgarhi Bible (eBible hne), Jonah 3:6 "अपन राज पोसाक ला उतारिस अऊ बोरा ला ओढ़के राख ऊपर बईठ गीस।" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading
+    syl: ["ছালি", "sali"],  // Sylheti Bible, Bengali script (eBible syl), Jonah 3:6; Hebrews 9:13 "JON 3:6 … ছলার চট ফিন্দিয়া ছালির মাজে বইলা; HEB 9:13 … ডেকি-গরুর জালাইল ছালি ছিটাইয়া" https://ebible.org/find/details.php?id=syl; IPA: The row's Sylheti reading (ছ = s, as in ভৈছাল bɔisal)
+    pcm: ["ashes", "aʃis"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Exodus 9:8–9 (41 uses) "Make una gada ashes from where dem for dey burn firewood … Di ashes go skata like dust for Egypt" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá (no ɪ: -es = is)
+    kea: ["sinza", "ˈsĩzɐ"],  // English Wiktionary Kabuverdianu entry sinza, via kaikki.org Kabuverdianu dump "sinza (noun): ash; ashes" https://kaikki.org/dictionary/Kabuverdianu/index.html; IPA: ALUPEC spelling with the row's own rules: vowel + n before a consonant = nasal vowel (row grandi /ˈɡɾɐ̃di/, sangi /ˈsɐ̃ɡi/), final a = ɐ, stress on the penult
+    pcd: ["chendre", "ʃãt"],  // fr.wiktionary 'chendre' (Picard), citing Jouancoux, Études pour servir à un glossaire étymologique du patois picard, 1880, vol. I "'''chendre''' {{pron|ʃãt|pcd}} {{f}} # Cendre." https://fr.wiktionary.org/wiki/chendre; IPA: Dictionary pronunciation on the fr.wiktionary entry
+    ses: ["boosu", "boːsu"],  // fr.wiktionary 'boosu' (Songhaï koyraboro senni) "=== nom === '''boosu''' # Cendre." https://fr.wiktionary.org/wiki/boosu; IPA: Regular phonemic orthography: a doubled vowel is long, as in the row's boori /boːri/
+    acf: ["sann", "sãn"],  // Kwéyòl Dictionary (Frank ed., Saint Lucia Ministry of Education 2001) "sann N ashes. Sa ou pèd an difé ou pé twouvé'y adan sann. What you lose in the fire you may find in the ashes. / English index: ashes N sann." https://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Kwéyòl orthography: 'an' = nasal /ã/ (row manman /mãmã/); a doubled 'nn' after the nasal vowel keeps the /n/, so 'ann' = /ãn/.
+    lld: ["cënder", "ˈtʃənder"],  // Vocabolar dl ladin leterar, Wikisource, entry cender "cender Ⓔ CINIS ... grd. cënder ... Ⓘ cenere Ⓓ Asche" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/Ca-cl; IPA: ë=/ə/ (dënt /dənt/), ci=/tʃ/, final -er as in cater /ˈkater/
+    nrf: ["chendre", "ʃɑ̃dr"],  // English Wiktionary (Kaikki): chendre, Norman; translation table of 'ash' marks it Jersey, Guernsey "chendre f (Jersey, Guernsey) — ash, cinder" https://en.wiktionary.org/wiki/chendre; IPA: the project's Jèrriais row (fra_jer) already reads chendre /ʃɑ̃dr/; this row is also anchored in Jersey and has the same unstressed IPA style
+    pkar: ["*ṭuṭa-", "tʼutʼa"],  // Starostin, StarLing Kartvelian etymology database (kartet; ЭСКЯ 183, EWK 335) "Proto-Kartvelian: *ṭuṭa- ... Russian meaning: зола English meaning: ash Georgian: ṭuṭ(a)- ... Megrel: ṭuṭa Svan: ṭǝṭa, ṭǝṭ, dǝṭ Laz: mṭuṭa" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=11&text_meaning=ash&method_meaning=substring; IPA: Reconstruction as printed; ṭ = tʼ (ejective), as the row writes q̇ = qʼ
+    p_tun: ["*pulńe-", "pulɲe"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 2, 347) "Proto-Tungus-Manchu: *pulńe- ... Meaning: ashes Russian meaning: зола Evenki: huleptēn Even: hultēn ... Literary Manchu: fuleŋgi Jurchen: fule-ŋi (65) ... Nanai: puńektẽ" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=ash&method_meaning=substring; IPA: Reconstruction as printed; ń = ɲ
+    ko_em: ["ᄌᆡ", "tɕɛ"],  // 우리말어휘역사사전 (NIKL), 재 2 (etymNo 8850) "재 의 옛말인 ᄌᆡ 는 15세기부터 나타난다 ... 19세기에 재 로 나타나 ... 17세기 ᄌᆡ 누른 ᄉᆈᄯᅩᆼ을 ᄆᆞᆯ뢰여 블에 ᄉᆞ라 ᄌᆡ 되거든 ≪1608 언해두창집요≫ ... 18세기 ... 입 가온ᄃᆡ ᄌᆡ 업고 ≪1758 종덕신편언해≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=8850; IPA: Row convention: ㆍ = ʌ (ᄇᆡ /pʌj), ㅈ = tɕ (겁질 /kəp̚t͈ɕil) [verifier: Word confirmed: ᄌᆡ is the old form of 재, with 17th-century citations (1608 언해두창집요 '블에 ᄉᆞ라 ᄌᆡ 되거든', 1613 동의보감, 1639). The IPA needs fixing. The row nearly always]
+    juc: ["fuleŋi", "fuləŋi"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget), Jurchen forms after Kiyose 1977 "Proto-Tungus-Manchu: *pulńe- ... Meaning: ashes ... Literary Manchu: fuleŋgi Jurchen: fule-ŋi (65)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=ash&method_meaning=substring; IPA: Row convention e = ə (bitehe /bitəxə, lefu /ləfu); syllable hyphen dropped
   }
 };

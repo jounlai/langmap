@@ -775,6 +775,9 @@ WORDS.orange = {
     arp: "local",
     emk: "local",
     ibb: "local",
+    syl: "local",
+    bci: "local",
+    wbp: "local",
   },
   family2: {
     es_do: "china",
@@ -1564,5 +1567,8 @@ WORDS.orange = {
     arp: ["niihooniceʼeeʼ", "niːhoːnitʃeʔeːʔ"],  // Cowell et al., Dictionary of the Arapaho Language (2012), entry ORANGE "ORANGE niihoonice'ee', pl. niihoonice'ei'i" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: double vowels long, c = tʃ, ' = ʔ
     emk: ["lemuruba", "lemuruba"],  // Abiven, Dictionnaire français-malinké et malinké-français (1906), Malinké of Kita, Siguiri and Kouroussa "Orange, s. f. Lemuru ba. Oranger, s. m Lemuru iri." https://archive.org/details/dictionnairefran00unse; IPA: Source spelling written as one word (cf. bm lenburuba). Plain vowels and no tones, as in the row. The source covers Siguiri and Kouroussa (Guinea, Eastern Maninka area) together with Kita.
     ibb: ["sokoro", "sokoro"],  // Kaufman 1972, English–Ibibio index, page image checked "orange n sókòrò ; sour — n ńtóm, ùdàŋàyà" https://archive.org/details/ERIC_ED067960; IPA: Kaufman writes plain o here (not ɔ). Tones dropped.
+    syl: ["কমলা", "xɔmla"],  // en.wiktionary Sylheti ꠇꠝ꠆ꠟꠣ (via kaikki.org Sylheti extract) "ꠇꠝ꠆ꠟꠣ xomla — noun: mandarin orange (the fruit); orange (the color); IPA /xɔmla/" https://en.wiktionary.org/wiki/ꠇꠝ꠆ꠟꠣ; IPA: Wiktionary IPA /xɔmla/; surface given in Bengali script as the row writes (কালা xala, পাখি paxi)
+    bci: ["blɔfuɛ lomin", "blɔfuɛ lomĩ"],  // fr.wiktionary (Baoulé) blɔfuɛ lomin, via kaikki.org frwiktionary Baoulé dump "blɔfuɛ lomin (nom) — Orange." https://fr.wiktionary.org/wiki/blɔfuɛ_lomin; IPA: Row orthography rule: final Vn is a nasal vowel (nin /nĩ/).
+    wbp: ["pangki-parnta", "paŋkipaɳʈa"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "pangki-parnta nm. orange. Fruit or colour. Category: colour, food." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Row convention: ng = ŋ, rnt = ɳʈ; hyphen dropped in IPA as in yukuri-yukuri /jukuɻijukuɻi/
   },
 };

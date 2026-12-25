@@ -697,6 +697,23 @@ WORDS.heavy = {
     txb: "plain",
     pmng: "kundu",
     ojp: "onpo",
+    th_isan: "hnak",
+    ar_iq: "thaqil",
+    afb: "thaqil",
+    ki: "plain",
+    tyz: "plain",
+    kbd: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    nch: "plain",
+    lld: "pensare",
+    an: "plain",
+    ixl: "plain",
+    toj: "plain",
+    kwk: "plain",
+    pmay: "plain",
+    ohu: "plain",
+    juc: "xorge",
   },
   family2: {
     zh_jn: "plain",
@@ -1370,5 +1387,22 @@ WORDS.heavy = {
     txb: ["𑀓𑁆𑀭𑀫𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂", "kramartstse"],  // Wiktionary Tocharian B entry kramartstse (via kaikki.org Tocharian B dump) "kramartstse adj | heavy, difficult; From krāmär ("weight") + the adjective-forming suffix -tstse."; IPA: Brahmi written the same way as the row's motartstse 𑀫𑁄𑀢𑀭𑁆𑀢𑁆𑀲𑁆𑀢𑁆𑀲𑁂 /motartstse; IPA from the transliteration as the row does
     pmng: ["*kün-", "kyn"],  // Starostin, Tower of Babel Mongolic etymology database (/data/alt/monget) "Proto-Mongolian: *kün- Meaning: 1 heavy, difficult 2 respect, authority. Written Mongolian: kündü 1,2 (L 501). Middle Mongolian: kundu (HY 52, SH). Khalkha: xünd" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=heavy&method_meaning=substring; IPA: Reconstruction notation as printed. ü is written y, as in the row's *ükü- /yky. Note: the source prints a stem, not the full adjective (WM kündü)
     ojp: ["重し", "omosi"],  // Oxford-NINJAL Corpus of Old Japanese (ONCOJ) dictionary "omo (adjective; KU-adjective) 007240b (frequency 1) オモ heavy" https://oncoj.ninjal.ac.jp/dictionary.html; IPA: ONCOJ romanisation omo. The conclusive form is stem + -si, the same pattern as the row's 長し /naɡasi and 赤し /akasi
+    th_isan: ["หนัก", "nak̚˨˦"],  // Typhoon (SCB 10X) Isan phonetic dictionary 2025 "หนัก n a k̚ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA (ห-led sonorant, dead short = ˨˦ per the row's tone box)
+    ar_iq: ["ثقيل", "θiɡiːl"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, Lesson 20 vocabulary "thigiil / thigiila (M/F) heavy" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration thigiil (th = θ, g = ɡ)
+    afb: ["ثقيل", "θaɡiːl"],  // Feghali, Gulf Arabic (2008), phonology §1.5.2 + plural patterns "θagiil / fagiil heavy (Sunni θ, Shi'i f reflex); CaCiiC pattern: 'θagiil heavy'" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transliteration θagiil (Sunni form, g = ɡ for ق)
+    ki: ["ritũ", "ɾito"],  // T. G. Benson, Kikuyu-English Dictionary (1964) "-ritũ, a (1), heavy; difficult; (of women) pregnant" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Bare adjective stem as the row cites big nene / small nini; r→ɾ, ũ→o by the row's rule
+    tyz: ["nắc", "nak̚˧˥"],  // Vietnamese Wiktionary, Tày entry nắc (kaikki viwiktionary extract) "nắc (adj) — Nặng. IPA [nak̚˧˥] / [nak̚˦]" https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20T%C3%A0y/; IPA: The source gives IPA. The first variant is used, matching the row's style (mác /maːk̚˧˥/)
+    kbd: ["уэндэгъу", "wandaʁʷ"],  // Polish Wiktionary (pl.wiktionary), Kabardian entry уэндэгъу, via the kaikki plwiktionary extract "уэндэгъу (przymiotnik) — ciężki; IPA wandaʁʷ" https://kaikki.org/plwiktionary/j%C4%99zyk%20kabardyjski/; IPA: The source gives IPA. It matches the row's style (цӏыкӏу /tsʼəkʷʼ/, мафӏэ /mafʼa/)
+    gwc: ["اُگور", "uɡoːr"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "اُگور Hy adj بھاری heavy (masc.); اِیگیر adj heavy (fem.)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=heavy; IPA: Row orthography: ُ = /u/, plain و = /oː/ (گھور /ɡoːr/); masculine citation like the row's full پُراٞل
+    dtp_kzj: ["avagat", "avaɡat"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "vagat heavy berat … avagat heavy, weighty berat; tangavagat (all those that are) heavy" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=heavy; IPA: Row rule: read as written, g→ɡ (row agazo /aɡazo/ is cited the same way, with the a- adjective prefix)
+    nch: ["etik", "ˈetik"],  // Spanish Wiktionary (via kaikki.org eswiktionary, Náhuatl de la Huasteca central) "etik (adj.) Pesado. /ˈe.tik/" https://es.wiktionary.org/wiki/etik; IPA: Stated IPA
+    lld: ["pesoch", "peˈsɔk"],  // IE-CoR Ladin HEAVY + English Wiktionary (kaikki) pesoch "IE-CoR Ladin heavy: pesoch — peˈsɔk; Wiktionary: pesoch adj (Gherdëina) 'heavy (in weight)'" https://en.wiktionary.org/wiki/pesoch; IPA: IE-CoR phonemic
+    an: ["pesau", "peˈsaw"],  // Aragonario (Gobierno de Aragón Castilian–Aragonese dictionary), entry pesado "pesado/a adj.: pesau /ada, pesato /a" https://aragonario.aragon.es/search/?q=pesado&l=es-ar; IPA: Regular Aragonese spelling with stress on the last syllable (au = aw as in augua /ˈawɡwa/; s = s)
+    ixl: ["al", "al"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 12 "K'. Tx'. N. Al. VI. Pesado. Va'l chit talal u ijatz uve' eq'omal ta'n ak nane'. La carga que lleva la señora pesa mucho." https://archive.org/details/vocabulario-ixil; IPA: Row orthography, read letter for letter
+    toj: ["ʼal", "ʔal"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "pesado,-a. 'al. - Muy pesado, jel 'al. - No pesado, mi 'aluk." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Lenkersdorf spelling; the initial apostrophe is a glottal stop
+    kwk: ["g̱wa̱nt̓a", "ɢʷəntʼa"],  // FirstVoices Kwak̓wala dictionary "g̱wa̱nt̓a :: heavy; g̱wa̱nt̓amas :: heavy, to make something" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=heavy; IPA: row orthography: g̱w=ɢʷ, a̱=ə, t̓=tʼ (cf. g̱wa̱ʼya̱m /ɢʷəʔjəm)
+    pmay: ["*ʔaal", "ʔaːl"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section HEAVY "HEAVY — pM *7ahl ~ *7aal — GLL *7aal: WASw 7al-tyik 'pesado'; YUK 7a:l 'weight'; MOP al 'pesado'; pCh *7al aj // heavy [K&N 20]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 is ʔ and a doubled vowel is long, as in the row's *ʔuukʼaaʔ /ʔuːkʼaːʔ/. The second variant (*7aal) is the one the reflexes back
+    ohu: ["nehéz", "nɛheːz"],  // Új magyar etimológiai szótár (ÚESz), entry nehéz (uesz-N.pdf) "nehéz A: 1344 Nezechis [sz.]; 1372 u./ neheʒ (JókK. 5); 1416 u./¹ nèhèz (BécsiK. 120) J: ‹mn› 1. 1344 'súlyos | schwer'" https://uesz.nytud.hu/files/uesz-N.pdf; IPA: Regular Hungarian spelling: e = ɛ, é = eː, as in the row's fekete /fɛkɛtɛ/ and vér /veːr/
+    juc: ["uje", "udʒə"],  // Kane 1989 via lexibank oskolskayatungusic (Jurchen 72_heavy); also StarLing tunget *xurge (Jurchen hu(i̯)ǯe, no. 395) "Jurchen-72_heavy-1,,Jurchen,72_heavy,uʤə,uʤə,u dʒ ə,,Kane1989;Oskolskaya2021 | StarLing: Proto-Tungus-Manchu *xurge Meaning: heavy ... Literary Manchu: uǯen Jurchen: hu(i̯)ǯe (395)" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. The surface writes dʒ as j, as the row does (uju /udʒu, jefu /dʒəfu).
   }
 };

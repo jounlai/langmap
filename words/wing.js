@@ -718,6 +718,29 @@ WORDS.wing = {
     pmng: "plain",
     p_jpn: "plain",
     xqa: "kanat",
+    ko_kp: "plain",
+    skr: "plain",
+    mwr: "paksa",
+    ay: "plain",
+    urh: "plain",
+    tll: "plain",
+    dv: "plain",
+    tet: "plain",
+    kaa: "kanat",
+    xmf: "plain",
+    hif: "paksa",
+    ibg: "plain",
+    tly: "plain",
+    gcf: "ala",
+    cbk: "ala",
+    kj: "ipapa",
+    pmt: "plain",
+    win: "plain",
+    wym: "flugilaz",
+    pmay: "plain",
+    pzh: "plain",
+    pmh: "paksa",
+    ja_chu: "yi",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1406,5 +1429,28 @@ WORDS.wing = {
     pmng: ["*ǰiɣür", "dʒiɣyr"],  // StarLing Mongolian etymology database (EDAL) "Proto-Mongolian: *ǯiɣür Meaning: wing Russian meaning: крыло Written Mongolian: ǯigür (L 1053) Middle Mongolian: ǯǝu'ur (HY 15), ǯi'ur (SH) ... Comments: KW 114." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/monget&text_meaning=wing&method_meaning=substring; IPA: Row writes EDAL ǯ as ǰ = dʒ (*ǰirüken /dʒiryken) and ü as y (*eɣükü /eɣyky)
     p_jpn: ["*tumpasa", "tumpasa"],  // StarLing Japanese etymology database (EDAL, citing JLTT 552) "Proto-Japanese: *tumpasa Meaning: wing Russian meaning: крыло Old Japanese: tubasa Middle Japanese: túbásà Tokyo: tsúbasa ... Comments: JLTT 552." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=wing&method_meaning=substring; IPA: Reconstruction letters as IPA; prenasalised cluster written mp as the row writes nt (*mentu)
     xqa: ["qanat", "qanat"],  // en.Wiktionary Module:Swadesh/data/xqa (Karakhanid, after Kashgari) "m[84] = {{term = "قَنَتْ", tr = "qanat"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/xqa; IPA: Regular transliteration; q kept as q like the row's quš /quʃ
+    ko_kp: ["날개", "nalɡɛ"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan-17_wingn-1 nalkay; SouthernPyongan-17_wingn-1 nalkay" https://github.com/lexibank/robbeetsaltaic; IPA: Same word and IPA as the ko row (날개 nalɡɛ, Wiktionary [na̠ɭɡɛ])
+    skr: ["پَر", "pəɾ"],  // en.wiktionary Module:Swadesh/data/skr item 84 "m[84] {{term = "پَر", tr = "par"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/skr; IPA: Transliteration par; final r = ɾ as in the row's کمپیوٹر kəmpjuːʈəɾ
+    mwr: ["पंख / पांख", "pəŋkʰ / pãːkʰ"],  // en.wiktionary Module:Swadesh/data/mwr item 84 "m[84] {{term = "पंख"}, {term = "पांख"}}" https://en.wiktionary.org/wiki/Module:Swadesh/data/mwr; IPA: Regular Devanagari reading; पांख read like the row's आंख ãːkʰ
+    ay: ["chhiqha", "ˈtʃʰiqa"],  // Layme Pairumani, Diccionario Bilingüe Castellano-Aymara (6th ed., 2010), s.v. ALA; Paytani Arupirwa, Diccionario Bilingüe Aymara-Castellano (2020), s.v. chhiqha "ALA. s. Ala de las aves o de algún objeto volador. Chhiqha (Layme 2010); "chhiqha. [chhéqha]. s. Ala. Extremidades que poseen las aves y que la utilizan para volar" (Paytani 2020)" https://archive.org/details/diccionario-bilingue-castellano-aymara-2010; IPA: Regular Aymara orthography as used in row (chh=tʃʰ, q=q, penultimate stress, phonemic i as in chʼiqa /ˈtʃʼiqa/); Paytani gives phonetic [chhéqha]
+    urh: ["ubekpe", "ubek͡pe"],  // Ukere, Urhobo-English Dictionary (ed. Blench 2005), archive.org urhobodictionaryweb "ubekpe n. wing" https://archive.org/details/urhobodictionaryweb; IPA: The editor's notes say the orthography is phonemic; kp = /k͡p/
+    tll: ["dihafu", "dihafu"],  // Museu, Ukunda & Chappell, Dictionnaire Otetela-Anglais (Asbury Univ. archives), archive.org "dihafu, [pl. ahafu] n. 8, wing" https://archive.org/details/20240917_20240917_0156; IPA: Regular Tetela orthography, as in the row (ashi /aʃi)
+    dv: ["ވަރަ", "vara"],  // Abdulla & O'Shea, English-Dhivehi Dictionary (2005); Wiktionary Appendix:Dhivehi Swadesh list; ru.wiktionary крыло "wings, n, vara (udhuhey thaketheege fiya); Swadesh 84 wing: ވަރަ (vara)" https://archive.org/details/maldives_dictionary; IPA: Regular Thaana reading
+    tet: ["liras", "liras"],  // Mendes, Dicionário Tétum-Português (1935), archive.org "liras, s. Asa (de ave, insecto, etc.)" https://archive.org/details/dicionario-tetum-portugues-do-conego-manuel-patricio-mendes; IPA: Regular Tetum orthography
+    kaa: ["qanat", "qaˈnat"],  // ru.wiktionary крыло (translation table kaa=qanat); Wiktionary Appendix:Karakalpak Swadesh list "|kaa=[[qanat]]; Swadesh 84 wing: qanat" https://ru.wiktionary.org/wiki/крыло; IPA: Regular Latin spelling, final stress
+    xmf: ["ფსუა", "psua"],  // Wiktionary Appendix:Mingrelian Swadesh list; Appendix:Kartvelian Swadesh lists "84 wing: ფსუა (psua)" https://en.wiktionary.org/wiki/Appendix:Mingrelian_Swadesh_list; IPA: Regular reading; the row does not mark aspiration
+    hif: ["pankha", "pəŋkʰaː"],  // Wiktionary Appendix:Fiji Hindi Swadesh list "84 wing: pankha" https://en.wiktionary.org/wiki/Appendix:Fiji_Hindi_Swadesh_list; IPA: Row rule: a = ə, final a = aː; nk = ŋk
+    ibg: ["paya'", "pajaʔ"],  // Wiktionary Appendix:Malayo-Polynesian Swadesh lists (Ibanag column) "84 wing ... Ibanag: paya'" https://en.wiktionary.org/wiki/Appendix:Malayo-Polynesian_Swadesh_lists; IPA: ' = ʔ, y = j
+    tly: ["kəş", "kəʃ"],  // Wiktionary Appendix:Talysh Swadesh list "84 wing: kəş" https://en.wiktionary.org/wiki/Appendix:Talysh_Swadesh_list; IPA: Talysh Latin: ş = ʃ (row otəş /otəʃ)
+    gcf: ["zèl", "zɛl"],  // fr.wiktionary 'aile' translations (créole guadeloupéen: zèl); Wiktionary Appendix:Antillean Creole Swadesh list (zel) "{{trad|gcf|zèl}}; Swadesh 84 wing: zel" https://fr.wiktionary.org/wiki/aile; IPA: GEREC spelling: è = ɛ
+    cbk: ["alas", "ˈalas"],  // Wiktionary Appendix:Chavacano Swadesh list "84 wing: alas" https://en.wiktionary.org/wiki/Appendix:Chavacano_Swadesh_list; IPA: Spanish-based spelling with penultimate stress, as in the row (agua /ˈaɡwa)
+    kj: ["evava", "evava"],  // H. Tönjes, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (1910) ""evava, Flügel; ovanamavava die mit Flügeln, die Geflügelten — Vögel"; also "odila otai xuaneke omavava ajo der Vogel breitet seine Flügel aus"" https://archive.org/details/wrterbuchderov00toenuoft; IPA: Phonemic spelling, surface = IPA as in the row. The spelling is the same in the modern orthography.
+    pmt: ["pererau", "pererau"],  // POLLEX-Online, Tuamotu (Stimson, Stn), CE.PERERAU "CE.PERERAU | Pererau | Wing, flipper, fin, collarbone | (Stn)" https://pollex.eva.mpg.de/language/tuamotu/; IPA: regular orthography = phonemic; surface = IPA as in the row (rehu, nui)
+    win: ["ʼaahú", "ʔaːˈhu"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary, Hocąk–English section "'aahú n. wing. physical somatic body part — ...beating their wings." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (ʼ=ʔ as in ʼaap /ʔaːp)
+    wym: ["fłygul", "ˈfwɨɡul"],  // Polish Wiktionary (Kaikki extract), język wilamowski entry fłygul "fłygul (rzeczownik) — skrzydło" https://pl.wiktionary.org/wiki/fłygul; IPA: row orthography (ł=w as błōt /bwoːt, y=ɨ, initial stress as föguł /ˈføɡuw)
+    pmay: ["*xiikʼ", "ʃiːkʼ"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section WING, p. 273 "pM *xiik' — YUK xiik' s ala; LAK xik' s ala; QAN xik' s ala, pluma; KAQ xik' s ala; PCH xiik' s ala" https://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman notation converted using the row's own rules (x→ʃ, VV→Vː, ' →ʼ), the same way as existing pmay cells such as *xikin /ʃikin
+    pzh: ["papalit", "papalit"],  // Austronesian Comparative Dictionary (Blust & Trussel), CLDF forms, Pazeh, from Ferrell 1968 "pzh pa-palit | wing | ferrell1968" https://acd.clld.org/; IPA: Pazeh spelling read letter by letter as the row does; the source's morpheme hyphen is dropped, as in the row's other cells
+    pmh: ["पक्ख", "pakːʰa"],  // English Wiktionary, Prakrit entry 𑀧𑀓𑁆𑀔 pakkha (kaikki.org Prakrit dump) "𑀧𑀓𑁆𑀔 (pakkha) noun: wing, side" https://en.wiktionary.org/wiki/𑀧𑀓𑁆𑀔; IPA: Devanagari transliteration of the Brahmi form. The geminate aspirate is written like the row's मच्छ /matʃːʰa/ and सप्प /sapːa/. Source is general Prakrit lexicon; the form is standard Maharastri.
+    ja_chu: ["翼", "tsubasa"],  // English Wiktionary 'wing' translations (Old Japanese 翼 tubasa); kotobank デジタル大辞泉 kanji entry 翼 "Old Japanese: 翼 (つばさ, tubasa), 羽 (は, pa); 大辞泉: 翼 ［訓］つばさ — 鳥のつばさ" https://en.wiktionary.org/wiki/wing; IPA: Old Japanese tubasa carried forward with Middle Japanese affrication tu → tsu, as in the row's 水 /midzu/ and 唾 /tsuba/. Continuous native word from Old to Modern Japanese.
   }
 };

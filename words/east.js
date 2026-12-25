@@ -877,6 +877,13 @@ WORDS.east = {
     dak: "rising",
     fur: "dawn",
     ptrk: "front",
+    ar_iq: "rising",
+    tn: "plain",
+    nap: "plain",
+    zdj: "plain",
+    niu: "other",
+    cjs: "plain",
+    pzh: "other",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1694,5 +1701,12 @@ WORDS.east = {
     dak: ["wiyóhiyaŋpa", "wijóhijãpa"],  // S. R. Riggs, A Dakota-English Dictionary (1890); Williamson, English-Dakota Dictionary (1902) "Riggs: wi-yo'-hi-yaŋ-pa, n. the east, the sun-rising. — Williamson: east, a. & n. Wiyohiyaŋpa."; IPA: Row orthography: y = j, aŋ = ã (taŋka /tãka/). The accent is Riggs's (yo').
     fur: ["est", "ɛst"],  // Russian Wiktionary, 'восток', translation table (фриульский) "|fur=[[est]]" https://ru.wiktionary.org/wiki/восток; IPA: Regular orthography, monosyllable /ɛst/ (the same form and IPA the neighbouring Ligurian row has for est)
     ptrk: ["*öŋ", "øŋ"],  // StarLing Turkic etymology database (turcet, EDAL) "Proto-Turkic: *öŋ / *oŋ Meaning: 1 front, East 2 exterior, color, face Russian meaning: 1 перед, восток 2 внешняя сторона, цвет, лицо Old Turkic: öŋ 1, 2 (OUygh.) Karakhanid: öŋ 1, 2 (MK) Turkish: öŋ 1" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=east; IPA: Reconstruction notation; ö = ø as in the row (*köp / køp, *öl- / øl)
+    ar_iq: ["شرق", "ʃaɾq"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown UP), lesson vocabulary + English-Arabic glossary "gharb west ... sharq east; shargiyya eastern (lesson vocab); glossary: east ~ sharq, eastern ~ sharqi" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Source transliteration sharq (q as printed); row writes phonemic IPA [verifier: Confirmed in the text: 'gharb west ... sharq east'. The ar_iq row writes a single r as ɾ (naːɾ, jiʃɾab), so ʃarq becomes ʃaɾq.]
+    tn: ["botlhabatsatsi", "botɬʰabatsatsi"],  // Matumo, Setswana-English-Setswana Dictionary (Botswana Book Centre 1993), English-Setswana part, archive.org setswana-en "east n, botlhabatsatsi; in the _, kwa botlhabatsatsi, or kwa ntlheng ya botlhabatsatsi" https://archive.org/details/setswana-en; IPA: Regular Setswana orthography as the row writes it (tlh = tɬʰ: Labotlhano labotɬʰano, Matlhatso matɬʰatso)
+    nap: ["levànte", "leˈvantə"],  // it.wiktionary (Napoletano) levànte, via kaikki.org itwiktionary Napoletano dump "levànte (noun) — oriente, est" https://it.wiktionary.org/wiki/levànte; IPA: Row orthography rule: the grave accent marks stress, and an unstressed final vowel is ə. The row writes no postnasal voicing (alifante /aliˈfantə/).
+    zdj: ["mashiriki", "maʃiriki"],  // French Wiktionary 'est' translation table (Comorian) "{{trad|zdj|mashiriki}}" https://fr.wiktionary.org/wiki/est; IPA: Comorian orthography: sh = /ʃ/; other letters plain.
+    niu: ["uta", "uta"],  // POLLEX-Online, entry PN *QUTA.1, Niue reflex (Sph = Sperlich 1997) "Niue | Uta | Inland, shore, ashore; east | ( Sph )" https://pollex.org.nz/entry/quta.1/; IPA: Regular Niuean spelling, written as pronounced (as in the row: vai /vai)
+    cjs: ["шығыш", "ʃɯɣɯʃ"],  // Russian Wiktionary (ru.wiktionary), entry шығыш (Шорский), category Восток/cjs, via kaikki.org ruwiktionary extract "шығыш — Шорские существительные; значение: «восток» (also кӱн-шығыш «восток»)" https://ru.wiktionary.org/wiki/шығыш; IPA: Regular Shor orthography as the row already writes it: ш=ʃ (таш /taʃ/), ы=ɯ (чылтыс /tʃɯltɯs/), ғ=ɣ (суғ /suɣ/)
+    pzh: ["daya", "daja"],  // Austronesian Comparative Dictionary (Blust & Trussel), CLDF forms, Pazeh, from Ferrell 1968 "pzh daya | East | ferrell1968; mia-daya | towards the east; go east" https://acd.clld.org/; IPA: Pazeh spelling as the row uses it (y = /j/, as in hapuy /hapuj)
   },
 };

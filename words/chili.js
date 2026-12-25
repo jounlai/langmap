@@ -635,6 +635,14 @@ WORDS.chili = {
     yua: "iihk",
     ch: "plain",
     ast: "plain",
+    th_isan: "pepper",
+    ar_gulf: "pepper",
+    afb: "pepper",
+    kha: "plain",
+    pdt: "pepper",
+    dtp: "plain",
+    lzz: "plain",
+    chr: "plain",
   },
   family2: {
     rw: "plain",
@@ -1214,5 +1222,13 @@ WORDS.chili = {
     yua: ["iik", "iːk"],  // es.wiktionary Maya yucateco iik "iik (noun) /ʔìːk/ :: (Capsicum annum) Chile."; IPA: es.wiktionary IPA, glottal onset and tone dropped per row (iikʼ /iːkʼ)
     ch: ["donneʼ", "ˈdonneʔ"],  // Wikivoyage Chamorro phrasebook ('donne' - chile pepper'); IKNM/KAM Revised Chamorro-English Dictionary letter D (CNMI spelling donni' 'hot pepper, Capsicum annuum'); Safford 1909 'doné ... Spanish pepper' "donni' n. type of plant: hot pepper. Capsicum annuum. Nå'yi dididi' asiga i denni'. Add salt to the hot pepper." https://natibunmarianas.org/d/; IPA: Regular orthography as in row (kånnoʼ /ˈkɑnnoʔ/: ʼ = ʔ, double consonant kept, penultimate stress) [verifier: Word confirmed, but donniʼ is the CNMI/IKNM spelling. This row uses Guam spelling with final -e (haleʼ, tåkeʼ, díkikeʼ where IKNM has hali', tåki', dikiki'). Gu]
     ast: ["guindilla", "ɡinˈdiʎa"],  // Diccionariu de la Llingua Asturiana (DALLA), s.v. guindilla "guindilla, la: sust. Pimientu [pequeñu, puntiáu, coloráu y mui picante]." https://www.diccionariu.alladixital.org/; IPA: Row orthography: ll = ʎ (llombu ˈʎombu), gu before i = ɡ, paroxytone
+    th_isan: ["บักพริก", "bak̚˨˦pʰik̚˦"],  // esan108.com พจนานุกรมภาษาอีสาน (อีสานร้อยแปด) + Typhoon Isan phonetic dictionary "บักพริก [บัก-พริก] แปลว่า พริก หมายถึงทั้งพริกสดและพริกแห้ง; Typhoon: บัก b a k̚ ˨˦; พริก pʰ i k̚ ˦" https://esan108.com/dict/view/บักพริก; IPA: Typhoon IPA for each syllable
+    ar_gulf: ["فلفل", "filfil"],  // Feghali, Gulf Arabic (2008), lexicon "filfil فلفل n. hot-tempered; hot pepper" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali lexicon transliteration filfil
+    afb: ["فلفل", "filfil"],  // Feghali, Gulf Arabic (2008), lexicon "filfil فلفل n. hot-tempered; hot pepper" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali lexicon transliteration filfil
+    kha: ["sohmyngken", "sɔʔməŋken"],  // Singh, Khasi-English Dictionary (1906) "Sohmyngken, n. chilli, red pepper." https://archive.org/details/khasienglishdict00singrich; IPA: The row's rule: soh = /sɔʔ/ (fruit soh /sɔʔ/), y = /ə/ (shyntur /ʃəntur/), ng = /ŋ/
+    pdt: ["Päpaschoot", "ˈpepaʃəʊt"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Päpaschoot ˈpe.pa.ʃəʊt peper + schôt ... eene Plaunt met Schooten dee eenen stoakjen Jeschmak haben, sea bekaunt en Meksiko ... pepper pimiento Chili; Paprika; Peperoni" https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=chili; IPA: Dictionary IPA (syllable dots removed)
+    dtp: ["hado", "hado"],  // Kadazan dictionary, SIL Webonary (webonary.org/kadazan) "hado pepper, chili lada ... Ahadaan i' mai disido iho' suup. He might add some chili to the soup." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=chili; IPA: Regular row orthography (letters = phonemes)
+    lzz: ["პიპერი", "pʼipʼeri"],  // Turkish Wiktionary Lazca p̌ip̌eri; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: p̌ip̌eri — biber; Bucaklişi: biber Bot. piperi. Eng. pepper (Turkish biber = Capsicum pepper)" https://tr.wiktionary.org/wiki/p̌ip̌eri; IPA: Laz Latin→Georgian (p̌=პ); ejectives per row
+    chr: ["ᎤᏥᎸ", "utsilə̃"],  // cherokeedictionary.net (rrd source) "ᎤᏥᎸ utsilv (utsịɂlv) — 'Cotton.; Hot pepper' (rrd)" https://www.cherokeedictionary.net/jsonsearch/en/pepper; IPA: Romanization utsilv with v = ə̃ as the row writes it (row cotton ᎤᏥᎸᎢ /utsilə̃i/)
   },
 };

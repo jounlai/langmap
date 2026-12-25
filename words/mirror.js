@@ -881,6 +881,12 @@ WORDS.mirror = {
     crk: "look",
     huv: "plain",
     ie: "speculum",
+    gwc: "plain",
+    dtp_kzj: "cermin",
+    her: "plain",
+    frr_amr: "speculum",
+    eve: "plain",
+    pqm: "plain",
   },
   family2: {
     ur: "glass",
@@ -1712,5 +1718,11 @@ WORDS.mirror = {
     crk: ["ᐚᐸᒧᐣ", "waːpamon"],  // itwêwina Plains Cree dictionary (ALTLab), entry wâpamon "wâpamon: "mirror" (CW)" https://itwewina.altlab.app/search?q=mirror; IPA: Regular SRO→syllabics mapping (wâ=ᐚ, pa=ᐸ, mo=ᒧ, final n=ᐣ); IPA read off SRO like the row's ᓂᐱᕀ /nipij
     huv: ["cheeg", "tʃeːɡ"],  // Diccionario huave de San Mateo del Mar (SIL 1981) "cheeg s el espejo; index: espejo m cheeg" https://archive.org/details/huavesanmateodiccionario; IPA: ch = tʃ; doubled vowel long as in raan /ɾaːn/
     ie: ["spegul", "ˈspeɡul"],  // Kemp & Pope, English-Interlingue Dictionary (1958), digitised text; also Dictionarium Interlingue-German (archive.org) ""MIRROR#n.#spegul#"; Dictionarium Interlingue-German: "spegul — Spiegel; spegular — spiegeln"" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue stress rule (Wikipedia/Haas grammar): the ending -ul does not take the stress, so the stress falls on spe-. Orthography g before u = ɡ
+    gwc: ["مُکبِیݭ", "mukbiːʂ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "مُکبِیݭ H(L) nfem آئینہ mirror (also شیشہ 2 nmasc mirror)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=mirror; IPA: Row orthography: ُ = /u/, ِی = /iː/ (پِشِیر /piɕiːr/), ݭ = /ʂ/ (کِݭٞن /kiʂan/)
+    dtp_kzj: ["soomin", "soomin"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "soomin glass, bottle, mirror cermin … Okiangan zou diho' soomin. 'I see that the mirror is very shiny.'" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=mirror; IPA: Row rule: read as written (double vowel kept, as in row zaaʼ /zaaʔ/)
+    her: ["otjiritarero", "otʃiritarero"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Mirror, n. See Glass; Looking-glass. — Glass, n. E-kende; looking —, otyi-ritarero (OCR 'olyi-ritarero')" https://archive.org/details/11646920bsb; IPA: Kolbe ty = modern tj = /tʃ/; the rest is read as written
+    frr_amr: ["speegel", "ˈspeːɡəl"],  // English Wiktionary (via kaikki.org), North Frisian entry speegel "speegel m (Föhr-Amrum) (plural speegler) — mirror; from Proto-West Germanic *spēgl < Latin speculum" https://en.wiktionary.org/wiki/speegel; IPA: Row's Öömrang spelling rules: ee = eː, unstressed e = ə (row fögel /ˈføːɡəl/, green /ɡreːn/)
+    eve: ["ичимке̄вун", "itʃimkeːvun"],  // English Wiktionary (via kaikki.org), Even entry ичимкэвун "ичимке̄вун (icimkēwun) noun — mirror" https://en.wiktionary.org/wiki/ичимкэвун; IPA: Wiktionary transliteration icimkēwun, written in the row's style (ч = tʃ, в = v as in ме̄вун /meːvun/)
+    pqm: ["punicahkomat", "punitʃahkomat"],  // Peskotomuhkati-Wolastoqey Language Portal, keyword 'mirror' "punicahkomat — mirror — mirror" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=4673; IPA: row orthography (c=tʃ as in wocawson /wotʃawson)
   },
 };

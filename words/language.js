@@ -1007,6 +1007,9 @@ WORDS.language = {
     pyu: "plain",
     dak: "speech",
     pnt: "tongue",
+    ses: "plain",
+    ar_ye: "lugha",
+    otk: "tongue",
   },
   routes: {
     tongue: {"color":"#dc2626","emoji":"👅","en":"the tongue (langue, язык, dil)","ja":"舌（langue, язык, dil）","ko":"혀 (langue, язык, dil)","zh":"舌头（langue、язык、dil）","yue":"脷（langue、язык、dil）","vi":"cái lưỡi (langue, язык, dil)","th":"ลิ้น (langue, язык, dil)","id":"lidah (langue, язык, dil)","hi":"जीभ (langue, язык, dil)","de":"die Zunge (langue, язык, dil)","fr":"l'organe, la langue (langue, язык, dil)","it":"l'organo, la lingua (langue, язык, dil)","es":"el órgano, la lengua (langue, язык, dil)","pt":"o órgão, a língua (langue, язык, dil)","ru":"орган язык (langue, язык, dil)","uk":"орган язик (langue, язык, dil)","ar":"اللسان (langue, язык, dil)","he":"הלשון (langue, язык, dil)","sw":"ulimi (langue, язык, dil)"},
@@ -1953,5 +1956,8 @@ WORDS.language = {
     pyu: ["ngai", "ŋai"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 卑南語 南王卑南語 "ngai | root ngai | 語言 (also ngaiyan 語言)" https://e-dictionary.ilrdf.org.tw/; IPA: Puyuma orthography as in row: ng=ŋ
     dak: ["iápi", "iápi"],  // Riggs, A Dakota-English Dictionary (1890); Williamson, An English-Dakota Dictionary (1902) "i-a'-pi, n. talk, speech, language. / language, n. Iapi." https://archive.org/details/adakotaenglishd00rigggoog; IPA: Riggs marks stress on the second syllable; plain orthographic reading as row
     pnt: ["γλώσσα", "ˈɣlosa"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 407 "γλώσσα (η) [Ουσιαστικό] Προφορά: γλώσσα — γλώσσα ... 3) η γλώσσα των ζώων ... Προέλευση: από το αρχαίο ουσιαστικό γλῶσσα γλώσσα, λόγος, ομιλία" https://linguapontica.gr/word/?id=407; IPA: Regular Greek orthography (γ = ɣ, σσ = s), accent marks stress
+    ses: ["šenni", "ʃenni"],  // French Wiktionary (Wiktionnaire), Songhaï koyraboro senni entry šenni (via kaikki.org frwiktionary dump) "šenni \ʃenni\ — nom: Langue." https://fr.wiktionary.org/wiki/%C5%A1enni; IPA: Stated pronunciation in source \ʃenni\
+    ar_ye: ["لغة", "ˈluɣa"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "luGa (-aat) language" https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription: G = /ɣ/ (غ).
+    otk: ["𐱅𐰃𐰠", "til"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *dɨl / *dil "Proto-Turkic: *dɨl / *dil Meaning: tongue; language. Old Turkic: tɨl (Orkh., OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_rusmean=%D1%8F%D0%B7%D1%8B%D0%BA; IPA: Same word and spelling as the row's own tongue cell (𐱅𐰃𐰠 /til/). The database glosses it 'tongue; language' and attests it in the Orkhon inscriptions
   },
 };

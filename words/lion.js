@@ -865,6 +865,8 @@ WORDS.lion = {
     shy: "plain",
     kaa: "plain",
     sgs: "other",
+    bal: "shir",
+    ty: "leo",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1678,5 +1680,7 @@ WORDS.lion = {
     shy: ["izem", "izəm"],  // French Wiktionary, entry 'izem' (chaoui), plural izmawen, Lingua Libre audio from Batna; synonym 'ar' "izem (au pluriel : izmawen) # Lion. Synonymes: ar" https://fr.wiktionary.org/wiki/izem; IPA: Row rule e = ə (isem /isəm)
     kaa: ["arıslan", "arɯsˈlan"],  // Russian Wiktionary 'лев', translation table (kaa=arıslan) "|kaa=[[arıslan]]" https://ru.wiktionary.org/wiki/лев; IPA: Row orthography: ı = /ɯ/ (murın /muˈrɯn, balıq /bɑˈlɯq), with final stress as in the row
     sgs: ["liūts", "lʲuːts"],  // Russian Wiktionary 'лев', translation table (sgs=liūts) "|sgs=[[liūts]]" https://ru.wiktionary.org/wiki/лев; IPA: Row orthography: ū = /uː/ (jūra /juːra, šūds /ʃuːds), i before a vowel marks palatalization /lʲ/ as in the row's own transcriptions (lėižovis /ˈlʲeːiʒɔvɪs)
+    bal: ["شیر", "ʃeːr"],  // Southern Balochi Bible (eBible bcc/bccl, romanised), 1 Peter 5:8; Revelation 5:5 "1PE 5:8 … Shaytán, chó shérá gorrán ent; REV 5:5 bechár Yahudáay kabilahay shér" https://ebible.org/find/details.php?id=bcc; IPA: The Bible's romanisation shér (é = eː); written شیر as in Persian/Urdu
+    ty: ["liona", "liona"],  // John Davies, A Tahitian and English Dictionary (Tahiti, 1851), list of introduced words (archive.org tahitianenglishd00davirich) "Liona, eng a lion." https://archive.org/details/tahitianenglishd00davirich; IPA: Phonemic Tahitian orthography as the row uses it (pape /pape/). This is the mission-era loan, also used in the Tahitian Bible. The modern Fare Vana'a form could not be checked.
   },
 };

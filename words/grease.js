@@ -644,6 +644,32 @@ WORDS.grease = {
     fkv: "rasva",
     hit: "plain",
     nci: "plain",
+    wuu: "plain",
+    bho: "carb",
+    awa: "carb",
+    hne: "carb",
+    syl: "carb",
+    pcm: "faitaz",
+    hak_tw: "plain",
+    shn: "plain",
+    ve: "makuta",
+    gsw_als: "plain",
+    nxq: "plain",
+    urh: "plain",
+    ets: "plain",
+    dtp: "plain",
+    cic: "plain",
+    auj: "plain",
+    tru: "plain",
+    lol: "plain",
+    ale: "plain",
+    win: "plain",
+    pqm: "plain",
+    mic: "plain",
+    dlg: "yag",
+    ude: "plain",
+    khq: "plain",
+    kaw: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1262,5 +1288,31 @@ WORDS.grease = {
     fkv: ["rasva", "ˈrɑsʋɑ"],  // Giellatekno/Kainun institutti Norwegian–Kven dictionary (N_nobfkv.xml) "fett -> rasva, rassuu" https://raw.githubusercontent.com/giellalt/dict-nob-fkv/main/src/N_nobfkv.xml; IPA: Regular spelling; v=ʋ as in the row's vesi /ˈʋesi/
     hit: ["𒊭𒂵𒀭", "saɡan"],  // Wiktionary Hittite entry 𒊭𒂵𒀭 (via kaikki.org Hittite dump) "𒊭𒂵𒀭 noun | oil ; resin ; fat, tallow | (ša-ga-an /šagan/) n"; IPA: Row renders Hittite š as s and g as ɡ (𒊩𒇷𒅖 salːis, 𒄯𒁖𒂵𒀸 xartaɡːas)
     nci: ["xōchiyōtl", "ʃoːˈtʃijoːtɬ"],  // Online Nahuatl Dictionary (Wired Humanities, ed. S. Wood), citing Karttunen 1992 p. 329, Molina, and the Florentine Codex "Principal English Translation: suet, grease ... IPAspelling: ʃoːtʃiyoːtɬ. Frances Karttunen: XŌCHIYŌ-TL suet, grease / grasa, grosura, o enjundia (M) ... suchiotl = fat (Florentine Codex Bk 10)" https://nahuatl.wired-humanities.org/content/xochiyotl; IPA: IPA spelling from the dictionary. Penultimate stress and y written j, as in the row's ˈjoːlːoːtɬ
+    wuu: ["猪油", "tsz̩˥ ɦiɤ˨˩"],  // zh.wiktionary 豬油, via kaikki.org zhwiktionary 漢語 extract "豬油 名詞 '豬身上的脂肪。' — 吳語 (Northern Wu, Shanghai) IPA /t͡sz̩⁵⁵ ɦiɤ²¹/" (written ˥ as the row writes level 55) https://kaikki.org/zhwiktionary/%E6%BC%A2%E8%AA%9E/meaning/%E8%B1%AC/%E8%B1%AC%E6%B2%B9/%E8%B1%AC%E6%B2%B9.html; IPA: Wiktionary Shanghai IPA with the tie bar dropped, as the row does
+    bho: ["चरबी", "tʃərbiː"],  // Arjun Tiwari, Bhojpuri–Hindi Shabdkosh "चरबी स्त्री० मेद, बसा।" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading
+    awa: ["चरबी", "tʃərbiː"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "चरबी सं० स्त्री० चर्बी;-चढ़ब, गर्व होना" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading
+    hne: ["चरबी", "tʃərbiː"],  // Chhattisgarhi Bible (eBible hne), Leviticus 3:3, 3:16 "LEV 3:3 … याने ओ चरबी जेकर ले पोटामन ढंकाय रहिथे अऊ ओ जम्मो चरबी …; LEV 3:16 जम्मो चरबी ह यहोवा के ही अय।" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading as in the row
+    syl: ["চর্বি", "sɔɾbi"],  // Sylheti Bible, Bengali script (eBible syl), Leviticus 3:3 "অগুর পেটর ভিতরর হক্কলতার উপরর চর্বি," https://ebible.org/find/details.php?id=syl; IPA: The row's Sylheti reading of Bengali script (চ = s, as in চকর sɔxɔɾ; র = ɾ)
+    pcm: ["fat", "fat"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Leviticus 3:3, 3:16 "all di fat wey dey inside di animal intestine; … All di fat na God own." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá (a = a)
+    hak_tw: ["豬油", "tsu˨˦ iu˩˩"],  // 臺灣客家語常用詞辭典 (教育部), entry 豬油 (via moedict.tw/h) "豬油 名 — 從豬的脂肪組織所取得的油脂。四⃞zu²⁴iu¹¹" https://www.moedict.tw/h/豬油; IPA: Sixian reading zu²⁴ iu¹¹ given in the dictionary; Hakka Pinyin z = /ts/; tone numbers turned into tone letters as the row does (阿姆 a˨˦ me˨˦)
+    shn: ["ၵွၼ်ႈမၼ်း", "kɔn˧˨ man˥"],  // Wiktionary (en) entry ၵွၼ်ႈမၼ်း (Shan), via Kaikki Shan dump "ၵွၼ်ႈမၼ်း noun — animal grease, tallow, lard; IPA /kɔn˧˧˨.man˥/" https://kaikki.org/dictionary/Shan/; IPA: Source IPA. The ႈ tone is written ˧˨ to match the row's notation (ၼင်ႈ naŋ˧˨, ၶႃႈ kʰaː˧˨)
+    ve: ["mapfura", "mapfura"],  // English Wiktionary (via kaikki.org), entry mapfura (Venda), in Category:Venda lemmas "mapfura noun — fat, oil, grease; from Proto-Bantu *màkútà" https://en.wiktionary.org/wiki/mapfura; IPA: Venda orthography is phonemic; every letter maps directly (pf=pf), as in the row's plain cells (mulilo, tombo)
+    gsw_als: ["Schmàlz", "ʃmɒlts"],  // Martin & Lienhart, ElsWB II 483b, entry Schmalz (Wörterbuchnetz lemid S03131) "Schmalz [ʿSmàlts allg.] n. 1. Schweinefett, in rohem, ungeschmolzenem Zustande K. Z. 2. zerlassenes Schweinefett allg." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=S03131; IPA: ElsWB general form ʿSmàlts (ʿS = ʃ, à = ɒ as the row's schwàrz /ʃvɒrts/)
+    nxq: ["maq", "mɑ˨˩"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "maq mɑ²¹ COM 1 名 n 油脂，板油 animal fat or grease syn sheemaq 2 形 adj 肥 fatty" https://cloud-api.webonary.org/v1/search/entry/naxi?text=grease; IPA: Dictionary IPA, 21→˨˩
+    urh: ["ivwri", "iβwɾi"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "ivwri 1 1 n fat" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=fat; IPA: Row rule vw=βw (uvwie /uβwie/), r=ɾ
+    ets: ["koko", "koko"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Koko /koko/ n Fat" https://cloud-api.webonary.org/v1/search/entry/etsako?text=fat; IPA: Dictionary IPA /koko/ (noun 'fat')
+    dtp: ["hunok", "hunok"],  // Kadazan dictionary, SIL Webonary (webonary.org/kadazan) "hunok fat lemak hunok do gatas cream krim hunok do vogok lard lemak babi" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=fat; IPA: Regular row orthography
+    cic: ["niha", "niha"],  // English Wiktionary, Chickasaw entries niha and akankishnihaꞌ "niha — noun: oil; akankishnihaꞌ 'tomato': from akankaꞌ 'chicken' + isht- + niha 'grease' + -ꞌ, IPA /a.kan.kiʃ.ni.haʔ/" https://en.wiktionary.org/wiki/niha; IPA: Wiktionary IPA of akankishnihaꞌ shows /ni.ha/; Chickasaw spelling is regular
+    auj: ["ddə́yənt", "ˈdːəjənt"],  // Wiktionary Appendix:Awjila Swadesh list (after van Putten 2014) "66 fat (noun) — ddə́yənt" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: Row convention: geminate = ː, accent = stress, y = j (tímənt /ˈtimənt/)
+    tru: ["ܡܫܚܐ", "məʃħo"],  // English Wiktionary, Turoyo entry ܡܫܚܐ "ܡܷܫܚܳܐ m — 1. oil 2. fat; IPA /məʃħo/ (sg.)" https://en.wiktionary.org/wiki/ܡܫܚܐ; IPA: Wiktionary IPA
+    lol: ["mpongo", "mpɔ́ŋɡɔ"],  // English Wiktionary, Mongo entry mpongo (ref. Hulstaert 1965) "mpongo — fat, grease; mpongo ya nsombo 'lard'; IPA /mpɔ́ŋɡɔ/" https://en.wiktionary.org/wiki/mpongo; IPA: Wiktionary IPA
+    ale: ["saalax̂", "saːlaχ"],  // English Wiktionary, Aleut entry saalax̂ (ref. UCLA Phonetics Lab Archive, Eastern Aleut word list 1996) "saalax̂ — lard, especially reindeer fat; IPA /ˈsaːlaχ/ (Western)" https://en.wiktionary.org/wiki/saalax̂; IPA: Wiktionary IPA; stress dropped to match row (taangax̂ /taːŋaχ/)
+    win: ["hošįį", "hoʃĩː"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "hošįį n. fat. physical Hošįįšną hanąąc ... / fat n. hošįį. We sold all the fat." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: š = ʃ, įį = ĩː
+    pqm: ["mimey", "mimej"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "mimey — noun inanimate — Definition grease, oil ... The milk really sizzled when I accidentally poured it into the hot grease." https://pmportal.org/dictionary/m/mimey; IPA: Row orthography; y = j
+    mic: ["mimei", "mimej"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "mimei — Translation: Oil; noun inanimate; Meanings: oil grease ... Pronunciation Guide: mi·mey" https://mikmaqonline.org/entries/m/mimei/mimei.html; IPA: Dictionary pronunciation guide mi·mey; final ei = ej as in the row (te'plma'sewei /deːbəlmaːsewej/)
+    dlg: ["һыа", "hɯa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Dolgan "Dolgan | fat (n.) | hïa" https://github.com/lexibank/robbeetstriangulation; IPA: Row rules h = һ (һис /his/ from Robbeets 'his'), ï = ы = ɯ
+    ude: ["имо", "imo"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Udihe "Udihe | fat (n.) | imo" https://github.com/lexibank/robbeetstriangulation; IPA: Source phonemic form, plain Cyrillic letters
+    khq: ["maani", "maːni"],  // lexibank hantganbangime (Heath 2005), Koyra Chiini "Songhai_Kiini | 84_fatorganicsubstance | má:ní" https://github.com/lexibank/hantganbangime; IPA: Source IPA; long vowel written doubled as in the row (nuune /nuːne/), tones dropped
+    kaw: ["ꦮꦸꦢꦸꦏ꧀", "wuduk"],  // en.wiktionary Old Javanese wuduk (kaikki extract) "wuduk (noun): fat, grease" https://en.wiktionary.org/wiki/wuduk; IPA: Regular romanization, written in Javanese script with a final virama as the row does. d is taken as dental ꦢ
   }
 };

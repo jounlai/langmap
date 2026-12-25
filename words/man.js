@@ -799,6 +799,27 @@ WORDS.man = {
     p_sit: "plain",
     pban: "dume",
     p_dra: "plain",
+    afb: "rajul",
+    arq: "rajul",
+    mag: "mard",
+    nxq: "plain",
+    urh: "plain",
+    ets: "plain",
+    maw: "plain",
+    gil: "plain",
+    kgp: "plain",
+    crn: "plain",
+    toj: "plain",
+    rap: "plain",
+    bbl: "plain",
+    p_viet: "plain",
+    pmay: "plain",
+    pura: "plain",
+    xng: "plain",
+    xqa: "erkek",
+    uby: "plain",
+    okz: "plain",
+    pmh: "plain",
   },
   family2: {
     ar_sd: "rajul",
@@ -1582,5 +1603,26 @@ WORDS.man = {
     p_sit: ["*pʷa", "pʷa"],  // STEDT etymon #2546 (Matisoff; cf. STC#024, HPTB pp. 165–175); cf. Wiktionary Reconstruction:Proto-Sino-Tibetan/pa 'male; man; husband' "2546 | PTB *pʷa | MAN / FATHER / HUSBAND / PERSON | cf. STC#024, HPTB pp. 165, 166, 170, 172, 173, 175 (37 records)" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=man&f=; IPA: The row's STEDT notation, letters read as IPA
     pban: ["*-dʊ́mè", "-dʊ́mè"],  // English Wiktionary Reconstruction:Proto-Bantu/-dʊ́mè and mʊ̀dʊ́mè (via kaikki.org; BLR-based) "*-dʊ́mè adjective: male. *mʊ̀dʊ́mè class 1 (plural *bàdʊ́mè class 2): husband, male. From *mʊ̀- (Class 1 noun prefix) + *-dʊ́mè (male). Cognates outside Bantu include Proto-Grassfields *lúm` (husband)." https://en.wiktionary.org/wiki/Reconstruction:Proto-Bantu/m%CA%8A%CC%80d%CA%8A%CC%81m%C3%A8; IPA: Stem with hyphen and tone marks as the row writes it (*-nyìná / -ɲìná, *-bʊ́ndá)
     p_dra: ["*āḷ-", "aːɭ"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *āḷ- Meaning: man" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=man&method_meaning=substring; IPA: Reconstruction notation; ḷ = ɭ as in row's person *āḷ /aːɭ
+    afb: ["ريال", "rajjaːl"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman), 2008; also Rosetta Gulf Arabic Swadesh "rayyaal man (Feghali); man: rajjaal (Rosetta afb)" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-uae-and-oman; IPA: source transcription rayyaal (j < jīm)
+    arq: ["راجل", "raːʒəl"],  // Rosetta Project, Algerian Spoken Arabic Swadesh list; Ben Sedira 1910 "man: rˁaʤəl (Rosetta); Homme, rajel, pl. rjal (Ben Sedira)" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: source transcription; alif long aː and ج = ʒ per row
+    mag: ["मरद", "mərəd"],  // IE-CoR (lexibank/iecor CLDF), Magahi "Magahi | man | marad | मरद (phon. mərəd̪)" https://iecor.clld.org/; IPA: IE-CoR phonetic form mərəd̪ in row style
+    nxq: ["sso", "zø˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "sso zø³³ COM zo³³ WH 1 名 n 男，男性 male (general term for human male) ant mil 2 男孩 boy 3 儿子 son" https://cloud-api.webonary.org/v1/search/entry/naxi?text=male; IPA: Dictionary IPA (COM form), 33→˧
+    urh: ["oshare", "oʃaɾe"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo) "óshare (ọhworhare) 1 n man" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=man; IPA: Row orthography: sh=ʃ, r=ɾ; tone accents dropped as in the row
+    ets: ["ozaọ", "ozaɔ"],  // Etsako (Yekhee)–English dictionary, SIL Webonary (webonary.org/etsako) "Ozaọ /ozaɔ/ n Man" https://cloud-api.webonary.org/v1/search/entry/etsako?text=man; IPA: Dictionary IPA /ozaɔ/
+    maw: ["doo", "doː"],  // Mampruli–English dictionary (William Haun), SIL Webonary (webonary.org/mampruli) "doo 3 ... counterpart pɔ'a ... n 1 a man, (male-)man Zaanoori doo pa doowa. The evening man is no man." https://cloud-api.webonary.org/v1/search/entry/mampruli?text=male; IPA: Row rule doubled vowel = long (aliplee /alipleː/)
+    gil: ["mwaane", "mʷaːne"],  // Trussel, Kiribati-English Dictionary (Bingham + Sabatier), dic_m.htm: 'mane B m'aáne ... male, man' / 'O mane 2. n. male, man' "mane ... B m'aáne ... male, man. ... O mane 2. n. male, man. a. male, virile. ex. e a mane: he is adult." http://web.archive.org/web/20250708210714/https://www.trussel.com/kir/dic/dic_m.htm; IPA: Bingham's m' (Trussel headword m) is the labialized mʷ, written mw in standard spelling. The row has amwarake /amʷaɾake/ [verifier: The meaning is confirmed, but the drafted 'mwane' drops the long vowel. Bingham writes m'aáne, and in his notation aá marks a long a (compare m'aáka, today's mw]
+    kgp: ["ũn gré", "ũn ŋɾɛ"],  // Wiesemann, Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, p. 91 "ũn gré sub. homem. Vãsỹ ũn gré ag vỹ, jẽn vén tĩ. Antigamente os homens comiam primeiro." https://archive.org/details/kaingangdicionario; IPA: Row rules: initial g = ŋ, r = ɾ, é = ɛ (krygféj), tilde = nasal. ũ comes from the PDF text layer, whose ø = ũ mapping was checked against other entries' page images
+    crn: ["taátaʼa", "ˈtaːtaʔa"],  // McMahon & McMahon 1959, Vocabulario cora (SIL), archive.org coradiccionario "hombre (s.) taáta'a (pl.) téteca; taáta'a hombre, téteca hombres" https://archive.org/details/coradiccionario; IPA: Row orthography: ʼ = ʔ, a doubled vowel is long, and a written accent gives stress (átziʼi /ˈatsiʔi/)
+    toj: ["winik", "winik"],  // Lenkersdorf, Diccionario español–tojolabal, 3rd ed. "varón, winik, kerem, xinuk. - Un varón, xinuk winkil. / varonil, tajan sok winik." https://archive.org/details/Diccionario.Espanol.Tojolabal.3ra.Edicion.Carlos.Lenkersdorf; IPA: Row orthography, read letter for letter
+    rap: ["tangata", "taŋata"],  // POLLEX-Online, Easter Island (Weber, Wbr), MP.TAGATA "MP.TAGATA | Taŋata | Person, human being; man (vs. woman); people, populace | (Wbr)" https://pollex.eva.mpg.de/language/easter-island/; IPA: source writes ŋ. The row spells ŋ as ng (rangi /raŋi/, ngau /ŋau/)
+    bbl: ["სტაკ", "stʼakʼ"],  // English Wiktionary, Bats entry სტაკ (via kaikki.org) "სტაკ (sṭaḳ) class v — man; /ˈstʼakʼ/; plural ვასერ; from Proto-Nakh *staḳ" https://en.wiktionary.org/wiki/სტაკ; IPA: Wiktionary /ˈstʼakʼ/, ejectives with ʼ as in the row (წე /tsʼe/)
+    p_viet: ["*p-laːl", "p-laːl"],  // English Wiktionary, Reconstruction:Proto-Vietic/p-laːl (citing Ferlus 2007) "Proto-Vietic: *p-laːl (Ferlus, 2007) ... Noun # male, man # young man; descendants Toum/Phong plaːl, Vietnamese trai" https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/p-la%CB%90l; IPA: reconstruction notation as printed (Ferlus), same style as row *-laːs
+    pmay: ["*winaq", "winaq"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary, pp. 86–88 (via English Wiktionary Reconstruction:Proto-Mayan/winaq) "Proto-Mayan *winaq # man # person; descendants K'iche' winaq, Yucatec wíinik, Tzotzil vinik; References: Kaufman 2003 pages 86–88"; IPA: Kaufman reconstruction notation; all segments are IPA-equivalent
+    pura: ["*urɜ", "urɜ"],  // English Wiktionary, Reconstruction:Proto-Uralic/urɜ (Further reading: Uralonet #1094) "Noun # man, male; Descendants: Hungarian úr (uncertain), Proto-Finnic *uros, Proto-Samic *orēs; R:Uralonet 1094"; IPA: UEW/Uralonet notation as printed (ɜ = reduced vowel), same style as row samples. Note: reflexes are Finno-Ugric level
+    xng: ["ᠡᠷᠡ", "ere"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *ere | Meaning: male, man | Written Mongolian: ere (L 321) | Middle Mongolian: ere (HY 29, SH), ärä (IM), irä̆ (MA)"; IPA: Secret History form ere, phonemic (row ᠡᠭᠡ /eke)
+    xqa: ["erkek", "erkek"],  // StarLing Turkic etymology database (Starostin, /data/alt/turcet) "Proto-Turkic: *ẹr-kek | Meaning: 1 man 2 husband 3 male | Karakhanid: erkek 1 (MK, KB)"; IPA: Kashgari (MK) / Kutadgu Bilig form in the row's Latin transliteration; phonemic
+    uby: ["tət", "tʰətʰ"],  // English Wiktionary Ubykh ҭыҭ (kaikki.org Ubykh dump) "ҭыҭ (tət) [tʰətʰ] noun: man"; IPA: IPA printed in the source
+    okz: ["នរ", "nɔːr"],  // Wiktionary Old Khmer នរ (nara) "នរ (nara) noun: man, male person; human being. From Sanskrit नर (nara) ... /nɔːr/" https://en.wiktionary.org/wiki/នរ; IPA: pronunciation from the source entry
+    pmh: ["णर", "ɳara"],  // Wiktionary/Kaikki Prakrit 𑀡𑀭 (ṇara) "𑀡𑀭 (ṇara, णर) noun: man, male human; inherited from Sanskrit नर" https://en.wiktionary.org/wiki/𑀡𑀭; IPA: transliteration; ṇ → ɳ as in the row (मणुस्स maɳusːa)
   }
 };

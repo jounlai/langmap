@@ -633,6 +633,11 @@ WORDS.cheese = {
     sah: "plain",
     kaa: "plain",
     krl: "ost",
+    ar_iq: "jubn",
+    shn: "plain",
+    zh_han: "milk",
+    vi_han: "milk",
+    pkar: "plain",
   },
   routes: {
     caseus: {"color":"#d97706","emoji":"🧀","en":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","ja":"ラテン語 cāseus（Käse, cheese, queso, keju, チーズ）","ko":"라틴어 cāseus (Käse, cheese, queso, keju, チーズ)","zh":"拉丁语 cāseus（Käse、cheese、queso、keju、チーズ）","yue":"拉丁文 cāseus（Käse、cheese、queso、keju、チーズ）","vi":"tiếng Latin cāseus (Käse, cheese, queso, keju, チーズ)","th":"ละติน cāseus (Käse, cheese, queso, keju, チーズ)","id":"Latin cāseus (Käse, cheese, queso, keju, チーズ)","hi":"लैटिन cāseus (Käse, cheese, queso, keju, チーズ)","de":"lateinisch cāseus (Käse, cheese, queso, keju, チーズ)","fr":"le latin cāseus (Käse, cheese, queso, keju, チーズ)","it":"il latino cāseus (Käse, cheese, queso, keju, チーズ)","es":"el latín cāseus (Käse, cheese, queso, keju, チーズ)","pt":"o latim cāseus (Käse, cheese, queso, keju, チーズ)","ru":"латинское cāseus (Käse, cheese, queso, keju, チーズ)","uk":"латинське cāseus (Käse, cheese, queso, keju, チーズ)","ar":"اللاتينية cāseus (Käse, cheese, queso, keju, チーズ)","he":"הלטינית cāseus (Käse, cheese, queso, keju, チーズ)","sw":"Kilatini cāseus (Käse, cheese, queso, keju, チーズ)"},
@@ -1208,5 +1213,10 @@ WORDS.cheese = {
     sah: ["сыыр", "sɯːr"],  // SakhaTyla.Ru Russian-Yakut dictionary 'сыр' "Русский → Якутский: сыр сущ (мн. ч. нет) сыыр" https://sakhatyla.ru/translate?q=сыр; IPA: Regular Sakha orthography (ыы = ɯː), as the row's уу uː
     kaa: ["sır", "sɯr"],  // Russian Wiktionary 'сыр' translation table (Каракалпакский: sır; qurt) "|kaa=[[sır]]; [[qurt]]" https://ru.wiktionary.org/wiki/сыр; IPA: Regular Karakalpak Latin (ı = ɯ)
     krl: ["juusto", "ˈjuːsto"],  // ru.wiktionary сыр translation table (Karelian) ""|krl=[[juusto]]"" https://ru.wiktionary.org/wiki/сыр; IPA: Regular Karelian Latin orthography: a double vowel is long, initial stress, as in the row (juuvva /ˈjuːvːa/)
+    ar_iq: ["جبن", "dʒibin"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, food vocabulary (lesson list) + glossary "... grilled meat, jibin — cheese, hummus bi-tahiina — chickpeas dip, baaba ghannuuj — eggplant dip" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: source transcription jibin; Iraqi j = dʒ as in row's جمل dʒamal
+    shn: ["တဵင်ႇၶႄး", "teŋ˩ kʰɛː˥"],  // th.wiktionary (ไทใหญ่) တဵင်ႇၶႄး, via kaikki.org thwiktionary Shan dump "တဵင်ႇၶႄး (คำนาม) /teŋ˩.kʰɛː˥/ — ชีส, เนยแข็ง" https://th.wiktionary.org/wiki/တဵင်ႇၶႄး; IPA: Source IPA, with the syllable dot written as a space as in the row (ၵႃႇၽီႇ kaː˩ pʰiː˩).
+    zh_han: ["酪", "rāk"],  // StarLing 'Chinese characters' (bigchina), S. A. Starostin 1989, character 酪 "酪 ... Eastern Han Chinese: rāk ... Russian meaning[s]: 1) кумыс; 2) варенье ... English meaning: a k. of acid soy made of rice or millet" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fchina%2fbigchina&first=1&text_character=%E9%85%AA; IPA: Starostin's Eastern Han reading. 酪 (soured milk) is the character the row's ja_kanbun and zh_wenyan_edu cheese cells use. Starostin's English gloss is odd; his Russian gloss is 'koumiss'
+    vi_han: ["酪", "laːk˨˩"],  // hvdic.thivien.net 酪 (Từ điển Thiều Chửu; Trần Văn Chánh) "Âm Hán Việt: lạc ... Từ điển phổ thông: cô đặc sữa; Từ điển trích dẫn: (Danh) Sữa nấu đông; Trần Văn Chánh: ① Sữa đông" https://hvdic.thivien.net/whv/%E9%85%AA; IPA: Sino-Vietnamese lạc, transcribed the way the row writes 駱 lạc in its camel cell (laːk˨˩)
+    pkar: ["*q̇wel-", "qʼwel"],  // Starostin, Tower of Babel, Kartvelian database (kartet); ЭСКЯ 210, EWK 405 "Proto-Kartvelian: *q̇wel- ; English meaning: cheese ; Georgian: q̇vel- ; Megrel: 'wal- ; Svan: q̇ēl- ; Laz: (q̇)wal-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=cheese; IPA: reconstruction; q̇ → qʼ as in the row (water *c̣q̇al- → tsʼqʼal)
   },
 };

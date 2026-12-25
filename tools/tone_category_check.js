@@ -234,6 +234,10 @@ const EXCEPTIONS = new Set([
   'gan|兔', 'yue_dg|兔', 'cnp_gl|百', 'wuu_jh|千', 'yue_ts|百',
   'cjy_xz|白', 'hsn_ld|白', 'cnp_gl|白',
   'nan_sg|高',
+  // Philippine Hokkien (2026-12-25): 訓讀 cells, as for nan_sg — 黑 = 烏 oo (陰平),
+  // 多 = 濟 tsuē (陽去), 高 = 懸 kuînn (陽平), 肉 = bah (陰入); Wiktionary gives no
+  // Philippine line for the characters' own literary readings.
+  'nan_ph|黑', 'nan_ph|多', 'nan_ph|高', 'nan_ph|肉',
 ]);
 
 // --- 5. For each variety, group chars by MC cell, find majority tone, flag outliers.

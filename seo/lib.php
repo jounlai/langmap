@@ -256,10 +256,9 @@ const SEO_RENAMED_CODES = [
     'bca' => 'bfs',
     // Sinitic rows aligned across the two maps (2026-10-31). The Word Map's
     // Zhongyuan Yinyun row took the Han Map's code for the same row, and the Han
-    // Map's Baxter-Sagart row took the Word Map's och. /wordmap/zh_han is still a
-    // live Han-period row, so only /hanmap/zh_han reaches this.
+    // Map's Baxter-Sagart row took the Word Map's och. (Its zh_han → och entry was
+    // dropped 2026-12-25: /hanmap/zh_han is a live row again, Starostin's Eastern Han.)
     'zh_song' => 'zh_yuan',
-    'zh_han' => 'och',
 ];
 
 /**

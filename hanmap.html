@@ -3805,11 +3805,11 @@
       // 化州粵語. ko_mid keeps the short 中世韓国語 the owner settled on
       // (035d8a6f) — the Word Map's 後期中世韓国語 rename is not this page's.
       const OV = {
-        ja:        { zh_jh: '揚州話', ko_mid: '中世韓国語' },
+        ja:        { zh_jh: '揚州話', ko_mid: '中世韓国語', hmn: '白モン語' },
         ko:        { zh_jh: '양저우 관화', ko_mid: '중세 한국어' },
-        zh:        { zh_jh: '扬州话', ko_mid: '中世韩国语' },
-        'zh-hant': { zh_jh: '揚州話', ko_mid: '中世韓國語' },
-        yue:       { zh_jh: '揚州話', ko_mid: '中世韓國語' },
+        zh:        { zh_jh: '扬州话', ko_mid: '中世韩国语', hmn: '白苗语' },
+        'zh-hant': { zh_jh: '揚州話', ko_mid: '中世韓國語', hmn: '白苗語' },
+        yue:       { zh_jh: '揚州話', ko_mid: '中世韓國語', hmn: '白苗語' },
         en:        { zh_jh: 'Yangzhou Mandarin', ko_mid: 'Middle Korean' },
         fr:        { zh_jh: 'Mandarin de Yangzhou', ko_mid: 'Moyen coréen' },
         de:        { zh_jh: 'Yangzhou-Mandarin', ko_mid: 'Mittelkoreanisch' },
@@ -3988,6 +3988,10 @@
     //  Hash param : "hf" (comma-separated active codes)
     // ============================================================
     (function () {
+        // Every row on offer when the filter was last saved, so rows added later
+        // can be told apart from rows the reader switched off (see loadState).
+        const LS_KNOWN = 'hm.langFilter.known';
+        const ROWS_ADDED_AFTER_V7 = ['nan_ph', 'hmn'];
         const LS_KEY = 'hm.langFilter.v7';   // bumped — ensure all users get the 古代/訓読 OFF defaults regardless of prior saved state
                                               //   to include mnc/sjo/za/
                                               //   bca/juc/txg/zkt/protos
@@ -4657,6 +4661,18 @@
                         // Seed switch state from the restored selection.
                         ancientOn = ANCIENT_SINO_CODES.some(c => selected.has(c));
                         kunOn     = KUN_CODES.some(c => selected.has(c));
+                        // Rows added after the save were never offered to this reader, so
+                        // the saved pick silently hid them (nan_ph / hmn, owner 2026-12-25:
+                        // 「hmongが見つからない」). Codes unknown at save time follow the
+                        // defaults: on, unless their 古代語 / 訓読 switch is off. Saves made
+                        // before LS_KNOWN existed count every row but these two as known.
+                        let known = null;
+                        try { const k = JSON.parse(localStorage.getItem(LS_KNOWN) || 'null'); if (Array.isArray(k)) known = new Set(k); } catch (_) {}
+                        if (!known) known = new Set([...offered].filter(c => !ROWS_ADDED_AFTER_V7.includes(c)));
+                        for (const c of offered) {
+                            if (known.has(c) || selected.has(c)) continue;
+                            if (KUN_SET.has(c) ? kunOn : ANCIENT_SET.has(c) ? ancientOn : true) selected.add(c);
+                        }
                         return;
                     }
                 }
@@ -4683,6 +4699,7 @@
         function saveState() {
             try {
                 localStorage.setItem(LS_KEY, JSON.stringify(Array.from(selected)));
+                localStorage.setItem(LS_KNOWN, JSON.stringify(Array.from(offeredCodes())));
             } catch (_) {}
         }
 

@@ -969,6 +969,9 @@ WORDS.thousand = {
     lld: "mille",
     gay: "ribu",
     p_kor: "plain",
+    rue: "strong",
+    ygr: "strong",
+    prg: "strong",
   },
   routes: {
     strong: {"color":"#2563eb","emoji":"🔢","en":"the Germanic and Slavic thousand","ja":"ゲルマン語とスラヴ語の「千」","ko":"게르만어와 슬라브어의 ‘천’","zh":"日耳曼语和斯拉夫语的“千”","yue":"日耳曼語同斯拉夫語嘅「千」","vi":"“nghìn” của các tiếng German và Slav","th":"คำว่า “พัน” ของภาษาเจอร์แมนิกและสลาฟ","id":"kata “ribu” rumpun Jermanik dan Slavia","hi":"जर्मैनिक और स्लाव भाषाओं का ‘हज़ार’","de":"das germanische und slawische Tausend","fr":"le « mille » germanique et slave","it":"il “mille” germanico e slavo","es":"el «mil» germánico y eslavo","pt":"o «mil» germânico e eslavo","ru":"«тысяча» германских и славянских языков","uk":"«тисяча» германських і слов’янських мов","ar":"«الألف» في الجرمانية والسلافية","he":"„אלף” הגרמאני והסלאבי","sw":"“elfu” ya lugha za Kijerumani na Kislavu"},
@@ -1890,5 +1893,8 @@ WORDS.thousand = {
     lld: ["mile", "ˈmile"],  // Vocabolar dl ladin leterar, Wikisource, entry mile "mile Ⓔ it. mille ‹ MĪLLE ... grd. mile ... Ⓘ mille Ⓓ tausend" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/M; IPA: plain spelling, penultimate stress as in the row's pere /ˈpere/
     gay: ["seribu", "səribu"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), Gayo example sentences "tun seribu sembilan ratus empat puluh lime ...; muber iuren seribu repie sebulen" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_I.pdf; IPA: same pattern as the row's seratus /səratus/ (hundred)
     p_kor: ["*cɨmɨn", "tʃɨmɨn"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 437 "Proto-Korean: *čɨ́mɨ́n Meaning: thousand Russian meaning: тысяча Middle Korean: čɨ́mɨ́n" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=thousand&method_meaning=substring; IPA: Tones dropped; č → c / tʃ as in the row (*čú- → *cu- / tʃu)
+    rue: ["тысяча", "tɨˈsʲatʃa"],  // Kercha, Русско-русинский словарь (Uzhhorod 2012), vol. 2, archive.org RussianRusyn2012 "тысяча =тысяч(а); (разг) тысячка; (нар) изирь; *(число / номер) =тысячка" https://archive.org/details/RussianRusyn2012; IPA: Rusyn Cyrillic read letter for letter with penultimate stress, the row's rule (кора /ˈkora/, кусати /kuˈsatɪ/); ы = ɨ
+    ygr: ["taoseni", "taoseni"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.220) "*taóseni nu thousand. vani taoseni 'one thousand'." https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: orthography = phonemes; row writes no stress (cf. hundred=hateleti)
+    prg: ["tūsimtons", "ˈtuːsimtons"],  // StarLing Baltic etymology database (baltet), entry Proto-Baltic *tū̂ks(t)ant-i- "Proto-Baltic: *tū̂ks(t)ant-i- ... Meaning: thousand ... Old Prussian: tūsimtons pl. acc." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cie%5Cbaltet&first=1&text_meaning=thousand&method_meaning=substring; IPA: Regular Old Prussian spelling as the row reads it (ū = uː, initial stress as in ˈwundan, ˈklokis). Note: the only attested form is accusative plural (Catechism), and the row already uses attested oblique forms
   },
 };

@@ -895,6 +895,11 @@ WORDS.window = {
     abe: "plain",
     xqa: "plain",
     juc: "plain",
+    pnt: "door",
+    tly: "plain",
+    ruq: "panjara",
+    bxd: "plain",
+    atj: "plain",
   },
   family2: {
     nl_be: "fenestra",
@@ -1745,5 +1750,10 @@ WORDS.window = {
     abe: ["tawzogan", "tawzoɡan"],  // Jos. Laurent, New Familiar Abenakis and English Dialogues (1884), dialogues "Towôdana klôgan, tawzogan. — Open the door, the window. / Kebaha kléganal ta tawzoganal. — Shut the doors and the windows." https://archive.org/details/newfamiliaraben00laurgoog; IPA: Laurent spelling as the row uses it; z kept as z as in the row's chiz /tʃiz/; g = ɡ
     xqa: ["tüŋlük", "tyŋlyk"],  // Starostin, Tower of Babel / StarLing, Turkic etymology database (turcet), citing MK (also Clauson EDT 520) "Proto-Turkic: *tüŋ- Meaning: funnel, window (Russian: дымовое отверстие, окно) ... Karakhanid: tüŋlük (MK), t/dünlük (IM)"; IPA: the Karakhanid form as printed, with ü = /y/ as in the row (kün /kyn). Note: the word means the smoke-hole window of a house
     juc: ["faha", "faxa"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 2, 31, 308), Jurchen after Kiyose 1977 "Proto-Tungus-Manchu: *paga, -ča, -kī ... Meaning: 1 box, birch vessel, scoop 2 window, window frame ... Literary Manchu: fa 2 Jurchen: fah-ha (209) 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=window&method_meaning=substring; IPA: Row convention h = x (šaha /ʃaxa, liwaha /liwaxa)
+    pnt: ["παραθύρ", "paraˈθir"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 15836 ""παραθύρ (το) [Ουσιαστικό] Γραφή στην Ποντιακή: παραθύρ' Προφορά: παραθύρ — παράθυρο"" https://linguapontica.gr/word/?id=15836; IPA: The source's pronunciation field; regular Greek reading (θ = θ, υ = i) [verifier: Page confirms 'παραθύρ (το) ... Γραφή: παραθύρ' Προφορά: παραθύρ — παράθυρο'. Surface dropped the apostrophe because the row writes these forms without it (ποδά]
+    tly: ["pencə", "pendʒə"],  // Russian Wiktionary, Talysh entry пенҹә (kaikki.org ruwiktionary Talysh extract) ""пенҹә (Талышский) noun — окно"" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Cyrillic turned into the row's Latin alphabet (ҹ = c = dʒ, ә = ə), as earlier tly cells do
+    ruq: ["pindžercă", "pinˈdʒerkə"],  // Th. Capidan, Dicționar meglenoromân (1935), p. 222 "Pindžércă f. Fereastră. Prutsăpǫ din pindžercă, 13/43. [Şi: pindžărcă f. 15/73]. — Din tc. pendžere şi suf. -că." https://ebib.inst-puscariu.ro/bibliotecadigitala/bibliotecamuzeistilor/pdf/475950-BJC-Meglenoromanii-vol-3-Capidan-sa.pdf; IPA: Capidan's dž = /dʒ/ and ă = /ə/; stress from the headword acute.
+    bxd: ["tʃhɔŋ35 khu31", "tʃʰɔŋ˧˥ kʰu˧˩"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL item 0517 "Bola (Luxi) | tʃhɔŋ³⁵khu³¹ | window | TBL 0517.32 | Huang and Dai 92" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=window&languagenames.language=Bola; IPA: IPA from the source; aspirates written as ʰ, tones as tone letters.
+    atj: ["osapwakan", "osapwakan"],  // Dictionnaire atikamekw en ligne, keyword 'fenêtre' "osapwakan | fenêtre (f.)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography (letters = IPA)
   },
 };

@@ -817,6 +817,12 @@ WORDS.hair = {
     cro: "plain",
     p_viet: "sukq",
     pmay: "plain",
+    tyz: "prom",
+    teo: "plain",
+    shu: "sar",
+    gor: "plain",
+    pnt: "plain",
+    ude: "nurikte",
   },
   family2: {
     an: "capillus",
@@ -1620,5 +1626,11 @@ WORDS.hair = {
     cro: ["ií", "ií"],  // Comparative Siouan Dictionary, Crow, set 'hair, fur, feathers' (RG; GG: 75) "hair, fur, feathers — Crow ií — 'hair' (RG; GG: 75)" https://csd.clld.org/values/cr-737-1-1; IPA: Row writes the vowel as given, accent kept (iluú /iluú/)
     p_viet: ["*-suk", "-suk"],  // English Wiktionary, Reconstruction:Proto-Vietic/-suk "From Proto-Mon-Khmer *suk ~ *suuk ~ *suək ~ *sək 'hair'. Noun: headhair, hair, feather. Descendants: Arem utʰʊk; Rục usuk⁷; Sách usuk⁷; Malieng usuk⁷; Cuối Chăm suk⁷ ... Vietnamese tóc" https://en.wiktionary.org/wiki/Reconstruction:Proto-Vietic/-suk; IPA: Reconstruction as printed, keeping the presyllable hyphen the same way the row does (fire *-laːs /-laːs).
     pmay: ["*xiʔ", "ʃiʔ"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section HAIR, p. 289 "pM *xi7, xi7-iil: WASw xi7(-iil) s 'cabello'; MCH xi7 'pelo, cabello'; TUZ xi7 'pelo'; AWA xi7 'pelo'; IXL xi7-l 'vellos'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Mayan x is written ʃ and 7 as ʔ, as the row does (*xikin /ʃikin; *xaq /ʃaq).
+    tyz: ["phjôm", "pʰʲom˧˧"],  // Lương Bèn et al., Từ điển Tày–Việt (ĐH Thái Nguyên 2011) "Choa xõa. Phjôm ~: tóc xõa. / Nhủng 1. rối. Phjôm ~: tóc rối" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Tày orthography as the row uses it: ph=pʰ, j=ʲ (row bjoóc ɓʲɔk), ô before m = o (row nồm nom), no tone mark = ˧˧
+    teo: ["etimat", "etimat"],  // Kitching, A Handbook of the Ateso Language (1915), archive.org "etimat, -ma, s., hair; English-Ateso: hair, etimat, ajulot" https://archive.org/details/handbookofatesol00kitc; IPA: Regular Ateso orthography as the row (akimat /akimat/)
+    shu: ["شعر", "ʃaʔar"],  // SIL Chadian Arabic–English Lexicon (2016) "cha'ar شعر n.coll. long hair (lexicon ch = ش)" https://archive.org/details/20241206_20241206_1441; IPA: Lexicon transcription; ' = ع written ʔ as in the row (أبن رقيع abunriɡeːʔ)
+    gor: ["huwoʼo", "huwoʔo"],  // Rosetta Project, Gorontalo Swadesh List "hair: huwoʔo" https://archive.org/download/rosettaproject_gor_swadesh-1/gor.txt; IPA: List transcription; the row writes ʔ as ʼ (walaʼo walaʔo)
+    pnt: ["μαλλίν", "maˈlin"],  // linguapontica.gr, entry μαλλίν (το), source: Λεξικό της Ποντιακής Διαλέκτου Αθανασιάδη "μαλλίν (το) [Ουσιαστικό] Προφορά: μαλλίν — μαλλί, τρίχες ... Όσον τα μαλλία μ' χρόνια να ζείς!" https://linguapontica.gr/word/?id=14616; IPA: The dictionary gives the pronunciation as «μαλλίν». The IPA follows the row's Greek reading, with the -ίν noun ending as in τυρίν /tiˈrin/ and ωτίν /oˈtin/.
+    ude: ["њӯктэ", "ɲuːktə"],  // English Wiktionary, entry 'њӯктэ' (Udihe), in Category:Udihe lemmas "Udihe њӯктэ — Noun: # hair" https://en.wiktionary.org/wiki/њӯктэ; IPA: Row orthography: њ = /ɲ/ (sky њаӈња /ɲaŋɲa/), ӯ = /uː/ (sun сӯ /suː/), э = /ə/ (mother энэ /ənə/)
   }
 };

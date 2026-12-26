@@ -737,6 +737,21 @@ WORDS.say = {
     itz: "plain",
     txg: "plain",
     h_tagalog: "plain",
+    quc: "plain",
+    pmy: "plain",
+    kru: "plain",
+    zne: "plain",
+    new: "plain",
+    tdd: "plain",
+    pnt: "plain",
+    dar: "plain",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    piu: "plain",
+    car: "plain",
+    jup: "plain",
+    orh: "plain",
+    cjs: "plain",
   },
   family2: {
     zh_tw: "jiang",
@@ -1459,5 +1474,20 @@ WORDS.say = {
     itz: ["aʼlik", "aʔlik"],  // Living Dictionaries — Itza' "A'lik [ɁaɁ.'likʰ] transitive verb — say / decir" https://livingdictionaries.app/itza/entry/rxgTfigJjJRmQuDOUuQi; IPA: dictionary phonetic transcription; row omits word-initial glottal stop (ok /ok/, ich /itʃ/)
     txg: ["𘒣", "da̱˧˥"],  // English Wiktionary 𘒣 (Tangut) "Gong Hwang-cherng: *dạ²; Li Fanwen (2008): *dạ² — to say; to talk; to report; words, language" https://en.wiktionary.org/wiki/𘒣; IPA: The tense-vowel underdot is written with a macron below as in the row (kio̱˧). Tone 2 is ˧˥ (𗋽 zjɨr˧˥).
     h_tagalog: ["ᜐᜊᜒ", "ˈsabi"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Sabi "Sabi. pp. Dicho, dezir, Vm. Si mucho, Mag." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable, as the row reads pp. (row breast Soso pp. /ˈsuso); root form like the row's eat ᜃᜁᜈ᜔ kain
+    quc: ["bʼij", "ɓix"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI, Momostenango/Totonicapán fieldwork 1978–85) "bij (v) to say" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Row's ALMG reading. Christenson writes the implosive as plain b, so it is respelled bʼ /ɓ/ as in other cells of this row (bʼinik /ɓinik/). j=/x/ as in jaʼ /xaʔ/.
+    pmy: ["bilang", "ˈbilaŋ"],  // Kluge, A grammar of Papuan Malay (2017) "/a/ [ˈbilã] bilang ‘say’" https://langsci-press.org/catalog/book/78; IPA: Source phonetic [ˈbilã] with phonemic final /ŋ/ (orthographic ng).
+    kru: ["आन्ना", "aːnːaː"],  // Burrow & Emeneau, DEDR (DSAL); Rosetta Project Kurukh Swadesh list "Kur. ānnā to say, tell, salute as, point out, designate; Rosetta: say: ānnā" https://archive.org/download/rosettaproject_kru_swadesh-1/kru.txt; IPA: Transliteration. The geminate is written -न्ना/nː as in the row's ओन्ना /onːaː/.
+    zne: ["gumba", "ɡumba"],  // Rosetta Project, Zande Swadesh List (archive.org) "say: gumba / say: gumba (two of the four entries agree)" https://archive.org/download/rosettaproject_zne_swadesh-1/zne.txt; IPA: Transcription given, the same in two entries. Plain Latin as in the row (ri, mbira).
+    new: ["धाये", "dʱaːje"],  // Rosetta Project, Newar Swadesh List (archive.org rosettaproject_new_swadesh-1); Kölver & Shresthacharya 1994, A Dictionary of Contemporary Newari (archive.org) "Rosetta: "say: dhaa:"; Kölver: verb entries in -dhaye (e.g. "khvakhva dhaye, v.t.")" https://archive.org/details/rosettaproject_new_swadesh-1; IPA: Citation -ye form as in the row's नये /nəje (Rosetta eat 'naa'); dh = dʱ, ā = aː as in the row's बःलाः /bəːlaː
+    tdd: ["ᥝᥣ", "waː˧"],  // Luo Yongxian 1999, A Dictionary of Dehong; English Wiktionary Tai Nüa ᥝᥣ (kaikki.org) "Luo: "/waa6/, 1. To say, to ask (sb. to do sth.), to talk or speak (about). ... What did you say?"; Wiktionary: "ᥝᥣ verb: to say, ask, talk, speak"" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Luo tone 6 = no mark, which the row writes ˧ (ᥖᥣ taː˧); ᥣ = aː
+    pnt: ["λέω", "ˈleo"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 16273 ""λέω [Ρήμα] Γραφή στην Ποντιακή: λέω Προφορά: λέω — λέγω; παθητική λέχκουμαι"" https://linguapontica.gr/word/?id=16273; IPA: Pronunciation field; 1sg citation as in the row's τρώγω
+    dar: ["бурес", "bures"],  // Rosetta Project, Dargwa Swadesh List ""say: bures"" https://archive.org/details/rosettaproject_dar_swadesh-1; IPA: Infinitive in -ес like the row's укес /ukes; letter-for-letter Cyrillic
+    gwc: ["مٞنوگ", "manoːɡ"],  // SIL Webonary, Gawri (Kalami) dictionary, entry مٞنوگ 1 "مٞنوگ 1 H vt کہنا، پڑھنا to say, to recite, to read aloud" https://cloud-api.webonary.org/v1/search/entry/gawri?text=say; IPA: row orthography: ٞ=a, و=oː, گ=ɡ; infinitive -وگ /oːɡ/ as in die مٞروگ /maroːɡ/
+    dtp_kzj: ["moboos", "moboos"],  // SIL Webonary, Kadazan (Coastal Kadazan) dictionary, entry boos "boos say, talk, word, language ... moboos (to) speak, say, talk, mention, pronounce bercakap" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=boos; IPA: row writes IPA = orthography for plain letters (sleep modop /modop/)
+    piu: ["watjaṉi", "wacaɳi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "watjaṉi 1 tv. say; tell; speak." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: tj=c (tjikini /cikini/), ṉ=ɳ (yuṉṯalpa /juɳʈalpa/). Same -ni citation form as the row's ngalkuni and tjikini
+    car: ["wyka", "wɨka"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'to say' (18-22): wɨka [w ɨ k a], no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments, with ɨ written as y in the surface (row convention)
+    jup: ["nɔ", "nɔ"],  // WOLD, Hup vocabulary (Epps) "'to say' (18-22): nɔ- [n ɔ], no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments. Bare stem without the hyphen, like the row's eat = wæd
+    orh: ["un", "un"],  // WOLD, Oroqen vocabulary (Li & Whaley) "'to say' (18-22): un- [u n]; comment: 'The northeastern dialect (Baiyina) has gun- for the meaning to say'" https://wold.clld.org/; IPA: WOLD segments. Bare stem, like the row's eat = dʒəb
+    cjs: ["айт", "ajt"],  // Russian Wiktionary (via Kaikki ruwiktionary extract), Shor entry айт "айт (шорский), глагол: говорить; category Глаголы речи/cjs" https://ru.wiktionary.org/wiki/айт; IPA: Regular Shor Cyrillic reading (а=a, й=j, т=t). Bare stem like the row's eat = чии, drink = иш
   }
 };

@@ -691,6 +691,22 @@ WORDS.many = {
     pmh: "bahu",
     ko_em: "plain",
     okz: "plain",
+    om: "plain",
+    hmn: "plain",
+    pmy: "plain",
+    loz: "plain",
+    kpe: "plain",
+    nch: "plain",
+    wba: "plain",
+    atj: "plain",
+    sma: "plain",
+    mus: "plain",
+    he_mis: "plain",
+    ave: "polhus",
+    xng: "plain",
+    hit: "plain",
+    p_aav: "plain",
+    emy: "plain",
   },
   family2: {
     cs: "plain",
@@ -1357,5 +1373,21 @@ WORDS.many = {
     pmh: ["बहु", "bahu"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 632 (DSAL) "बहु bahu वि बहु १ प्रचुर, प्रभूत, अनेक, अनल्प (ठा ३, १; भग; प्रासू ४१; कुमा; श्रा २७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%AC%E0%A4%B9%E0%A5%81&searchhws=yes; IPA: Regular Devanagari reading as in the row
     ko_em: ["만ᄒᆞ다", "manhʌda"],  // 우리말어휘역사사전 (NIKL), 많다 (etymNo 748) "출현 순서: 만ᄒᆞ다 > 만흐다 > 많다 ... 만ᄒᆞ다 15~19세기 용례 있음 ... 17세기 ... 몸미 ᄎᆞ고 ᄯᆞᆷ이 만ᄒᆞ니ᄂᆞᆫ ≪1608 언해두창집요≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=748; IPA: Row convention as in 노래ᄒᆞ다 /noɾɛhʌda (ᄒᆞ = hʌ, 다 = da)
     okz: ["អនេក", "ʔəˈnɛːk"],  // English Wiktionary, Old Khmer អនេក (kaikki.org Old Khmer dump) "អនេក (ʼaneka) verb: to be more than one, several, various, different, many; /ʔəˈnɛːk/; borrowed from Sanskrit अनेक or Pali aneka" https://en.wiktionary.org/wiki/%E1%9E%A2%E1%9E%93%E1%9F%81%E1%9E%80; IPA: Wiktionary IPA, same stress-mark style as the row's មាតា /maˈɗaː
+    om: ["hedduu", "hedːuː"],  // Yigazu Tucho & R. David Zorc, Oromo Newspaper Reader, Grammar Sketch and Lexicon, Dunwoody Press 1996 (archive.org) "hedduu many, a lot (of), several; much; [adv] very (much), extremely [Syn: danuu]" https://archive.org/details/oromo-newspaper-reader-grammar-sketch-and-lexicon-yigazu-tucho-r.-david-zorc-and; IPA: Oromo spelling is phonemic: doubled consonants and vowels are long, written as in the row's guddaa /ɡudːaː/.
+    hmn: ["ntau", "ⁿdau˧"],  // WOLD (Ratliff, White Hmong vocabulary), meaning 'many' "WhiteHmong | many | ntau | ⁿt au ³³ (also coob)" https://wold.clld.org/; IPA: WOLD tone 33 = mid ˧ (unmarked RPA tone); nt written ⁿd as in the row's ntab ⁿda˥
+    pmy: ["banyak", "ˈbaɲak"],  // Kluge, A grammar of Papuan Malay (2017) "Quantifiers banyak ‘many’ banyak~banyak" https://langsci-press.org/catalog/book/78; IPA: Regular orthography: ny=/ɲ/. Penultimate stress.
+    loz: ["ng'ata", "ŋata"],  // Dikishinali ya SiLozi-SiLozi (2010), archive.org item SiLozi "ng'ata adj. (bung'ata) (sika, lika, kapa batu) kuba bung'ata, kufita fa palo yetokwahala [to be numerous, more than the number needed]" https://archive.org/details/SiLozi; IPA: Lozi ng' = velar nasal /ŋ/ (the row writes it ñ: ñwi /ŋwi). The surface keeps the dictionary's spelling and the bare stem, as the row does for big (tuna).
+    kpe: ["tamaa", "tamaː"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon and Learning Procedures (1981), archive.org micro_IA41153762_0303 "tee tamaa kéa be. "There are a lot of chickens here." tamaa "a lot of, many"; lexicon: tamaa much, many, plenty" https://archive.org/details/micro_IA41153762_0303; IPA: Kpelle spelling. A double vowel is written long, as in the row (feerɛ /feːrɛ, nee /neː). Tone is unmarked in the source, as in several row cells (ya, nyila).
+    nch: ["miak", "ˈmiak"],  // Spanish Wiktionary, Náhuatl de la Huasteca central (via kaikki.org eswiktionary) "miak (adv.): Mucho. /ˈmi.ak/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: The source's IPA, with syllable dots removed to match the row's style (ˈtɬakʷa).
+    wba: ["era", "eɾa"],  // Rosetta Project, Warao Swadesh List (archive.org rosettaproject_wba_swadesh-1) "many: era / many: -sebe" https://archive.org/download/rosettaproject_wba_swadesh-1/wba.txt; IPA: row convention r = ɾ (yakera /jakeɾa/); the free word era is taken, not the bound -sebe
+    atj: ["mitcet", "mitʃet"],  // Dictionnaire atikamekw en ligne, keyword 'plusieurs' "mitcet | plusieurs" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography tc=tʃ
+    sma: ["gellie", "ˈkɛlːiɛ"],  // Giellatekno dict-sma-nob, num_smamul.xml "gellie → nob 'mange'; ex. 'Mijjieh limh gellien aejkien staaresne.' = 'Vi var mange ganger i byen.'" https://github.com/giellalt/dict-sma-nob; IPA: row mapping (g→k, e→ɛ, ll→lː, ie→iɛ)
+    mus: ["sulkē", "sólkiː"],  // Martin & Mauldin, Webonary Muscogee "sulkē [sólk-i:] adjective: many, much, a lot of, numerous" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field
+    he_mis: ["הרבה", "harˈbe"],  // Mishnah, Pirkei Avot 1:1 (Sefaria, vocalized) + en.wiktionary הַרְבֵּה (determiner 'many, a lot') "'הֱווּ מְתוּנִים בַּדִּין, וְהַעֲמִידוּ תַלְמִידִים הַרְבֵּה' (raise up many disciples)" https://www.sefaria.org/Pirkei_Avot.1.1; IPA: Read from Tiberian/Mishnaic vocalization הַרְבֵּה. Final stress, as in the row's other cells (e.g. ʕaˈnan).
+    ave: ["𐬞𐬊𐬎𐬭𐬎", "pou̯ru"],  // Avestan Dictionary (J. H. Peterson, avesta.org, after Kanga k334) "'pouru [-] 5 (nA) much, many, full, abundant (k334)'" https://www.avesta.org/avdict/avdict.htm; IPA: Regular Avestan letter values (𐬞 p, 𐬊𐬎 ou, 𐬭 r, 𐬎 u). The diphthong is written as in the row's tau̯xman and mai̯ɣa.
+    xng: ["ᠣᠯᠠᠨ", "olan"],  // en.wiktionary олон (Mongolian) etymology "'Inherited from Classical Mongolian ᠣᠯᠠᠨ (olan), from Middle Mongol ᠣᠯᠠᠨ (ʾwɽʾn /olan/), from Proto-Mongolic *olan'" https://en.wiktionary.org/wiki/олон; IPA: Wiktionary gives the Middle Mongol phonemic form /olan/.
+    hit: ["𒈨𒅅𒆠𒅖", "mekːis"],  // Kloekhorst 2008, Etymological Dictionary of the Hittite Inherited Lexicon, s.v. mekk-, mekki- / mekkai- "mekk-, mekki- / mekkai- (adj.) 'much, many, numerous': nom.sg.c. me-ek-ki-is (MH/MS)"; IPA: Spelling me-ek-ki-iš (nom.sg.c., the citation form the row uses, as in dankuis). Double k written as ː and š as s, following the row's style (tupːi, xartaɡːas).
+    p_aav: ["*laːj", "laːj"],  // Peiros, Austroasiatic etymology database (Tower of Babel, aaet) "Proto-Austro-Asiatic: *la:j Meaning: many ... Proto-Katuic: *lɨ:j ... Khmer: pla:j ... Proto-Khmu: *la:j" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=many&method_meaning=substring; IPA: Printed *la:j, with the colon written as ː as in the row's samples (*ɗaːkʔ).
+    emy: ["on", "on"],  // Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb), s.v. on "on ... adj. many » 'o-na > on "many" ... » 'o-na T'UL > on t'ul "many rabbits"" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transcription; it is phonemic and the row copies it as IPA (pat, tan, el).
   }
 };

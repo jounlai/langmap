@@ -816,6 +816,22 @@ WORDS.cloud = {
     khw: "plain",
     cop: "plain",
     h_tagalog: "plain",
+    syl: "plain",
+    ff: "plain",
+    pt_ao: "nubes",
+    fr_cm: "nubes",
+    nus: "plain",
+    sas: "plain",
+    tem: "plain",
+    ctu: "plain",
+    tsz: "plain",
+    bla: "plain",
+    tsu: "plain",
+    piu: "plain",
+    wbp: "plain",
+    jup: "plain",
+    atj: "plain",
+    uby: "plain",
   },
   family2: {
     th_n: "megha",
@@ -1616,5 +1632,21 @@ WORDS.cloud = {
     khw: ["کھوٹ", "kʰoʈ"],  // English Wiktionary, Khowar entry 'کھوٹ', which cites Bashir, Elena (2023), Khowar-English Lexicon – with Cultural and Grammatical Notes "کھوٹ (khoṭ) noun: cloud. Ref: Bashir 2023" https://en.wiktionary.org/wiki/%DA%A9%DA%BE%D9%88%D9%B9; IPA: The romanization khoṭ in Bashir's system reads regularly as /kʰoʈ/ (kh = aspirated, ṭ = retroflex)
     cop: ["ⲕⲗⲟⲟⲗⲉ", "kloːle"],  // Coptic Dictionary Online (index.json), entry C1165 ⲕⲗⲟⲟⲗⲉ (S, A; F ⲕⲗⲁⲗⲉ) 'cloud / Wolke / nuage' (CD 104a) "C1165 ⲕⲗⲟⲟⲗⲉ (S, A; F ⲕⲗⲁⲗⲉ): Wolke / cloud / nuage. C7827 ϭⲏⲡⲉ (S; B ϭⲏⲡⲓ; A ⲕⲏⲡⲉ): Wolke / cloud / nuage" https://coptic-dictionary.org/entry/C1165; IPA: Sahidic orthography, transcribed by the row's rules: ⲟⲟ is oː (ⲙⲟⲟⲩ /moːu), ϭ is kʲ (ⲛⲟϭ /nokʲ), ⲏ is eː. Both are Sahidic everyday words for 'cloud', so the cell gives A / B. [verifier: Both entries exist with 'cloud'. But the dictionary's Sahidic corpus count is 168 for ⲕⲗⲟⲟⲗⲉ (rank 598) and only 2 for ϭⲏⲡⲉ (rank 7430). ϭⲏⲡⲉ is mainly the Boha]
     h_tagalog: ["ᜀᜎᜉᜀᜉ᜔", "alaˈpaap"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Alapaap "Alapaap. pp. Neblina, ó qualquiera nube. Ungmaalapaap ang langit, ly Mag." https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable (a.la.ˈpa.ap); no glottal stop written, matching the row's style (ina, apuj)
+    syl: ["হাজ", "haz"],  // en.wiktionary Sylheti ꠢꠣꠎ (noun), via kaikki.org Sylheti extract "ꠢꠣꠎ haz — noun: cloud (category syl:Weather)" https://en.wiktionary.org/wiki/ꠢꠣꠎ; IPA: Wiktionary romanization haz; the row reads জ as z (জামাই zamai), as the row's চুল sul cell is built from romanization; Nagri ꠢꠣꠎ = হাজ letter for letter
+    ff: ["duulere", "duːleɾe"],  // Pular-English Dictionary (Peace Corps Guinea, archive.org) + en.wiktionary duulere / rulde (Fula) ""duulere n. cloud. Class: nden. Pl: duule" | Wiktionary duulere nde: cloud; plural duule ɗe" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: uu = uː, r = ɾ (row yarude jaɾude)
+    pt_ao: ["nuvem", "ˈnuvɐ̃j̃"],  // en.wiktionary nuvem (Portuguese), via kaikki.org "nuvem noun — cloud; IPA /ˈnu.vɐ̃j̃/ (Portugal)" https://en.wiktionary.org/wiki/nuvem; IPA: Wiktionary Portugal IPA (European norm, as the row's other cells)
+    fr_cm: ["nuage", "nɥaʒ"],  // en.wiktionary nuage (French), via kaikki.org "nuage noun — cloud; IPA /ny.aʒ/, /nɥaʒ/" https://en.wiktionary.org/wiki/nuage; IPA: Wiktionary IPA (nɥaʒ, as the fr/fr_sn rows)
+    nus: ["puaar", "puaːr"],  // Rosetta Project, Nuer Swadesh List "cloud: pʷa̰rr; cloud: puaar/ wuon" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Row rule: doubled vowel = long (maar /maːr)
+    sas: ["awun-awun", "awun awun"],  // Rosetta Project, Sasak Swadesh List "cloud: awun-awun" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Rosetta transcription
+    tem: ["a-bunt", "abunt"],  // Rosetta Project, Temne Swadesh List (archive.org rosettaproject_tem_swadesh-1) "cloud: ɑ˗bunt" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription; row writes prefix with a hyphen (a-bant /abant)
+    ctu: ["tokal", "tokal"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed. 2009), archive.org choldiccionarioed3; MDF source in modern spelling, github ianvcaldas/chol-dictionary "tocal s nube (1978 spelling); MDF: \lx tyokal \cg s \tl nube; Spanish index: \lxi nube \tli tyokal" https://archive.org/details/choldiccionarioed3; IPA: Regular row orthography. The dictionary says Tumbalá t is always palatalised and isn't written ('no es necesario escribir este detalle'). The row writes plain t (tat, tumut, tikin from tiquin), so it is tokal /tokal/
+    tsz: ["janikua", "xanikʷa"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007), archive.org purepechadiccionario "janikua lluvia, nube; Spanish side: nube janikua" https://archive.org/details/purepechadiccionario; IPA: Same form as the row's rain janikua /xanikʷa/ (j=x, kua=kʷa). The source glosses it as both rain and cloud
+    bla: ["soksistsikó", "soksistsikó"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db, github nicolaslangley/blackfoot-dictionary-ios) "nin | soksistsikó | cloud" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row orthography rule: no long segments, read as written, accent kept
+    tsu: ["mvʉecʉ", "mvɨetsɨ"],  // 原住民族語言線上詞典 (ILRDF e-dictionary), 鄒語 "mvʉecʉ | root mvʉecʉ | 雲" https://e-dictionary.ilrdf.org.tw/api/app/dictionary/search; IPA: row rules ʉ→ɨ, c→ts (acʉhʉ → atsɨhɨ, boecʉ → boetsɨ)
+    piu: ["yutuwari", "jutuwaɻi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yutuwari n. cloud; rain cloud." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: y=j, single r=ɻ, as in mara /maɻa/ and yankuru /jankuɻu/
+    wbp: ["mangkurdu", "maŋkuɽu"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "mangkurdu nm. cloud. (also milpirri nm. cloud.)" https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Row orthography rule: ng=ŋ, rd=ɽ
+    jup: ["jʼɨk kudú", "ɟʼɨk kudú"],  // WOLD, Hup vocabulary (Epps) "'the cloud' (1-73): j’ɨk kudú [ɟ’ ɨ k + k u d ú], gloss [smoke group]" https://wold.clld.org/; IPA: WOLD segments. Glottalisation written with ʼ as in the row's dʼapṹh and gʼæ̌g
+    atj: ["osko", "osko"],  // French Wiktionary (via Kaikki frwiktionary extract), Atikamekw entry osko "osko (atikamekw), nom commun: Nuage. [Lexique en atikamekw de la météorologie]" https://fr.wiktionary.org/wiki/osko; IPA: Atikamekw orthography as the row reads it (nipi /nipi/, ickote /iʃkote/). o, s and k have their plain values
+    uby: ["šawəda", "ʃawəda"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *šʷawǝda "Proto-West-Caucasian: *šʷawǝda ? ... Meaning: cloud Ubykh: šawǝdá" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=cloud&method_meaning=substring; IPA: NCED transcription: š = ʃ, ǝ = ə. Stress mark dropped, as in the row's other cells.
   }
 };

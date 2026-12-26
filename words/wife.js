@@ -1058,6 +1058,9 @@ WORDS.wife = {
     ixl: "own",
     tkl: "spouse",
     okz: "own",
+    bbc: "own",
+    tem: "own",
+    atj: "own",
   },
   family2: {
     zh_db: "other",
@@ -2089,5 +2092,8 @@ WORDS.wife = {
     ixl: ["ixqel", "iʂqel"],  // ALMG Vocabulario Ixil, archive.org vocabulario-ixil, p. 42 "K'. TX'. N. Ixqel. Sus. Inv. Esposa. Tixqel naj Me'k ixoj Ki't. Margarita es esposa de Miguel." https://archive.org/details/vocabulario-ixil; IPA: Row rule: x = ʂ (xamal /ʂamal/)
     tkl: ["tokalua", "tokalua"],  // POLLEX-Online, Tokelauan (Simona, Sma), PN.TOKO-RUA "PN.TOKO-RUA | Tokalua | Spouse, husband or wife | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography; surface = IPA. One word for either spouse, which the word definition allows
     okz: ["កន្តៃ", "kənˈɗɤy"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), s.v. kantai ~ kantaiy "kantai ~ kantaiy /kənˈɗɤy/. [Ang. kantai ~ kantaiy; cf. mod. កន្សៃ kansai 'n. wife / consort'; analogic pfx /kəɴ-/ + tai /ɗɤy/]. 1. n. Female person, woman, esp. commoner. 2. n. Wife. kantaiy: K.54:11 (A.D. 629)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner (stress mark as in the row's cloud /wrəˈwɔːk/)
+    bbc: ["tunggane boru", "tuŋɡane boru"],  // Rosetta Project, Toba Batak Swadesh List "wife: tuŋganε boru" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; the row writes e as plain e (metmet /metmet/), ng = ŋɡ as in pinggol /piŋɡol/
+    tem: ["ɔ-rani", "ɔrani"],  // Rosetta Project, Temne Swadesh List "wife: ɔ˗rɑni" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription; prefix handling as in the row
+    atj: ["otiskwem", "otiskwem"],  // Dictionnaire atikamekw en ligne, keyword 'femme'/'épouse' "otiskwem | sa femme (f.), son épouse (pour un homme)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography (letters = IPA); possessed form like row mother=okawi
   },
 };

@@ -643,6 +643,26 @@ WORDS.all = {
     pmh: "sarwas",
     p_tun: "plain",
     juc: "plain",
+    afb: "kull",
+    mai: "sarwas",
+    tn: "plain",
+    zu: "plain",
+    xh: "plain",
+    ny: "plain",
+    ff: "plain",
+    pam: "plain",
+    tyz: "plain",
+    pnt: "plain",
+    tzh: "plain",
+    yua: "plain",
+    tcs: "h2el",
+    ygr: "plain",
+    cay: "plain",
+    mwl: "totus",
+    mic: "plain",
+    gld: "plain",
+    ik: "plain",
+    sux: "plain",
   },
   routes: {
     h2el: {"color":"#2563eb","emoji":"🛡️","en":"Proto-Indo-European *h₂el- (all, alle, holl)","ja":"印欧祖語 *h₂el- (all, alle, holl)","ko":"인도유럽 조어 *h₂el- (all, alle, holl)","zh":"原始印欧语 *h₂el- (all, alle, holl)","yue":"原始印歐語 *h₂el- (all, alle, holl)","vi":"tiếng Ấn-Âu nguyên thủy *h₂el- (all, alle, holl)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₂el- (all, alle, holl)","id":"Proto-Indo-Eropa *h₂el- (all, alle, holl)","hi":"आदि-भारोपीय *h₂el- (all, alle, holl)","de":"urindogermanisch *h₂el- (all, alle, holl)","fr":"le proto-indo-européen *h₂el- (all, alle, holl)","it":"il protoindoeuropeo *h₂el- (all, alle, holl)","es":"el protoindoeuropeo *h₂el- (all, alle, holl)","pt":"o proto-indo-europeu *h₂el- (all, alle, holl)","ru":"праиндоевропейское *h₂el- (all, alle, holl)","uk":"праіндоєвропейське *h₂el- (all, alle, holl)","ar":"الهندو-أوروبية الأم *h₂el- (all، alle، holl)","he":"הפרוטו-הודו-אירופית *h₂el- (all, alle, holl)","sw":"Kihindi-Kiulaya asilia *h₂el- (all, alle, holl)"},
@@ -1246,5 +1266,25 @@ WORDS.all = {
     pmh: ["सव्व", "saʋːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 883 (DSAL) "सव्व savva स सर्व १ सब, सकल, समस्त। २ संपूर्ण (हे ३, ५८; ५९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=सव्व&searchhws=yes; IPA: Read by the row's rules: vv = ʋː (पुव्वा /puʋːaː/).
     p_tun: ["*gemu", "ɡemu"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing Петрова 1967, ТМС 1, 179 "Proto-Tungus-Manchu: *gemu Meaning: all Russian meaning: весь, все Spoken Manchu: gumǝ (2816) Literary Manchu: gemu Jurchen: ŋem-ur (841) Orok: gem" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=all&method_meaning=substring; IPA: Reconstruction notation; g → ɡ in the IPA, as the row does (*gasa /ɡasa/).
     juc: ["ngemur", "ŋəmur"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *gemu, Jurchen after Kiyose no. 841 "Proto-Tungus-Manchu: *gemu Meaning: all Russian meaning: весь, все Spoken Manchu: gumǝ (2816) Literary Manchu: gemu Jurchen: ŋem-ur (841) Orok: gem" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=all&method_meaning=substring; IPA: Kiyose's transcription ŋem-ur, hyphen dropped. ŋ is written ng in the surface, and e is read ə as the row does (lefu /ləfu/, bitehe /bitəxə/).
+    afb: ["كل", "kill"],  // Rosetta Project, Arabic, Gulf Spoken (afb) Swadesh List (archive.org rosettaproject_afb_swadesh-1) "all: kill" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: Phonemic transcription given in the source list
+    mai: ["सब", "səb"],  // Yadav, Maithili-Nepali-English Dictionary; Rosetta Maithili Swadesh List "सब [sab] वि सबै adj. all, every, whole; Rosetta 'all: sab'" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Romanization in the source plus regular Devanagari reading
+    tn: ["botlhe", "botɬʰe"],  // Z. I. Matumo, Setswana-English-Setswana Dictionary (1993) "all adj. -otlhe, with the N.PART. AS PREF., ___ people, batho botlhe; ___ names, maina otlhe" https://archive.org/details/setswana-en; IPA: Regular Setswana orthography (tlh = tɬʰ), plain vowels as in the row. Class-2 form, like the rw row's bose
+    zu: ["bonke", "ˈɓoːŋke"],  // Roberts, An English-Zulu Dictionary (1895) "All, adv. Kupela. — a. Onke, Onkana. ... Each — (Every one), Bonke." https://archive.org/details/anenglishzuludi00robegoog; IPA: Regular Zulu orthography: b = ɓ (as in the row's inhlabathi inɬaɓatʰi), nk = ŋk, long stressed penult as in the row. Class-2 form, like the rw row's bose
+    xh: ["bonke", "ɓoːŋke"],  // Davis, An English-Kaffir Dictionary (1903) "All, a. Every one, the whole number, Onke, or Kupela. All the people: Bonke abantu." https://archive.org/details/anenglishkaffir00davigoog; IPA: Regular Xhosa orthography: b = ɓ (row umhlabathi umɬaɓatʰi), nk = ŋk, penult length marked as in the row
+    ny: ["onse", "onse"],  // Laws, An English-Nyanja Dictionary (1894) "All, pron. Every one, the whole number, Onse. All the people, Antu onse." https://archive.org/details/anenglishnyanja00lawsgoog; IPA: Regular Chichewa orthography, plain style as in the row
+    ff: ["fof", "fof"],  // Rosetta Project, Pulaar (fuc) Swadesh List "all: fof" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: Regular Fula orthography
+    pam: ["ngan", "ŋan"],  // English Wiktionary, Kapampangan 'ngan' (kaikki.org Kapampangan extract) "ngan adj: all; ngan pron: all; everyone; everybody; everything" https://en.wiktionary.org/wiki/ngan; IPA: Regular orthography: ng = /ŋ/, a single syllable, so no stress mark; the row uses Wiktionary-style IPA
+    tyz: ["cá", "kaː˧˥"],  // English Wiktionary, Tày entry cá (via kaikki.org Tày dump) "cá (adj): all — IPA [kaː˧˥] (Thạch An–Tràng Định), [kaː˦] (Trùng Khánh)" https://en.wiktionary.org/wiki/c%C3%A1; IPA: Wiktionary IPA, first dialect variant. That is the variant this row follows (nặm /nam˧˨ʔ, fầy /fəj˧˨).
+    pnt: ["ούλ", "ul"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr meaning id 844 "όλοι — ούλ (οι) Πηγή: Λεξικό της Ποντιακής Διαλέκτου Στάθη Αθανασιάδη (Γεροστάθη); idiomatic variants όλ, γούλ (Αργυρούπολη)" https://linguapontica.gr/meaning/?id=844; IPA: Regular Greek reading (ου = u), monosyllable
+    tzh: ["spisil", "spisil"],  // Slocum, Gerdel & Cruz Aguilar, Diccionario tzeltal de Bachajón (SIL 1999), archive.org tzeltaldiccionario "todo adj spisil … todo aquel spisil mach'a; todos los dias spisil c'ahc'al" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography, spelling unchanged in modern alphabet
+    yua: ["tuláakal", "tulaːkal"],  // Aulex, Diccionario español–maya yucateco "todo : túulis, tuláakal, láah, bul … todos : tuláakal; todos los días : tuláakal k'iin" https://aulex.org/es-myn/?busca=todo; IPA: Regular Yucatec orthography (double vowel = long); tone accent dropped as in the row (kʼáakʼ /kʼaːkʼ/)
+    tcs: ["olgeda", "olɡeda"],  // Shnukal, Anna (1988) Broken: An Introduction to the Creole Language of Torres Strait, Pacific Linguistics C-107, dictionary p. (PDF p.187) "olgeda 1 indef. pron. [Eng. altogether] everybody, everyone, all of them, everything ... olgeda boi 'all boys'" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: Shnukal's orthography section (p.12) gives one-to-one values (g as in 'guy', etc.); the row's IPA is the orthography with g→ɡ
+    ygr: ["bukiʼ", "bukiʔ"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.69) "bukiʼ aj all, together, plenty. bukiʼ yale 'all people'" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: row convention ʼ→ʔ (niʼ /niʔ/)
+    cay: ["gwé:gǫh", "ɡwéːɡõh"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press (verb dictionary, entry +gwegǫh; particle dictionary §C) "+gwegǫh 'all, everything' — gwé:gǫh, agwé:gǫh, ogwé:gǫh 'everything', 'all'" https://langsci-press.org/catalog/book/398; IPA: Mapped from the source spelling with the rules the row already uses: : → ː, g → ɡ, ǫ → õ, accent kept (as in water ohneganóhs → ohneɡanóhs).
+    mwl: ["todo", "ˈtoðu"],  // Portuguese Wiktionary, Mirandese entry 'todo' (pronoun), via kaikki.org ptwiktionary extract "todo (mirandês) — pronome: todo; tudo" https://pt.wiktionary.org/wiki/todo; IPA: Regular Mirandese spelling rules the row already uses: intervocalic d → ð (piedra ˈpjeðɾɐ), final -o → u (fuogo ˈfwoɣu), stress on the next-to-last syllable.
+    mic: ["msʼt", "əmsət"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "ms't — Translation: All — Part of Speech: particle — Meanings: all, every — Ms't pisgwa'tu. 'Bring it all inside.' — Pronunciation Guide: êm·sêt" https://mikmaqonline.org/entries/m/ms't/ms't.html; IPA: The dictionary's pronunciation guide êm·sêt (ê = schwa); schwa insertion as in the row's ignmuatl /iɡənmuadəl/
+    gld: ["хэм", "xəm"],  // Russian Wiktionary (Nanai entry), via kaikki.org ruwiktionary extract "хэм (нанайский), местоимение: 'всё'" https://ru.wiktionary.org/wiki/хэм; IPA: Regular Nanai Cyrillic as the row reads it: х = /x/, э = /ə/ (энин /ənin/, эгди /əɡdʒi/)
+    ik: ["iluqatiŋ", "iluqatiŋ"],  // English Wiktionary (Inupiaq), via kaikki.org "iluqatiŋ (pronoun): 'all of them'; cf. iluqaan 'all of it or the whole thing'" https://en.wiktionary.org/wiki/iluqatiŋ; IPA: Regular Iñupiaq orthography, letters = phonemes as the row writes them (tiŋmiaq /tiŋmiaq/, qimmiq /qimːiq/). Plural 'all (of them)' chosen over iluqaan 'whole'.
+    sux: ["𒆕𒀀𒁉", "duabi"],  // English Wiktionary (via Kaikki wiktextract), Sumerian entry 𒆕𒀀𒁉 du₃-a-bi "𒆕𒀀𒁉 (du₃-a-bi) noun — all (of it/them)" https://en.wiktionary.org/wiki/%F0%92%86%95%F0%92%80%80%F0%92%81%89; IPA: Standard Sumerological transliteration du₃-a-bi, read directly as the row does (𒂼 ama /ama, 𒉈 izi /izi). Note: this is a fixed phrase with the possessive -bi, the usual Sumerian expression for 'all'
   }
 };

@@ -828,6 +828,29 @@ WORDS.road = {
     xng: "plain",
     uby: "plain",
     pmh: "marga",
+    zgh: "abrid",
+    es_cr: "camminus",
+    es_hn: "camminus",
+    es_ni: "camminus",
+    es_sv: "camminus",
+    es_bo: "camminus",
+    es_py: "camminus",
+    fr_sn: "rupta",
+    pt_mz: "strata",
+    nl_be: "wegaz",
+    pnt: "plain",
+    zdj: "plain",
+    pdc: "wegaz",
+    abs: "zalan",
+    chk: "plain",
+    bbl: "plain",
+    slr: "yol",
+    hop: "plain",
+    adx: "lam",
+    yug: "plain",
+    okz: "plain",
+    peo: "plain",
+    vi_mid: "dang",
   },
   family2: {
     zh_jn: "lu",
@@ -1648,5 +1671,28 @@ WORDS.road = {
     xng: ["ᠮᠥᠷ", "mør"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget) "Proto-Mongolian: *mör | Meaning: road, track | Written Mongolian: mör (L 548) | Middle Mongolian: mor (HY 4, SH), mor (IM), mur (MA)"; IPA: Secret History / Hua-yi yiyu form mör (Haenisch-style 'mor' = mör); script as row (Uyghur-Mongolian)
     uby: ["məğʲa", "məʁʲa"],  // English Wiktionary Ubykh мыӷьа (kaikki.org Ubykh dump) "мыӷьа (məğʲa) [məʁʲa] noun: route, road, path"; IPA: IPA printed in the source
     pmh: ["मग्ग", "maɡːa"],  // Wiktionary Prakrit 𑀫𑀕𑁆𑀕 magga (kaikki.org Prakrit dump; Maharastri declension template pra-mah-decl-noun) "𑀫𑀕𑁆𑀕 (magga, मग्ग) m. — road, way, path. Inherited from Ashokan Prakrit 𑀫𑀕 (maga)"; IPA: Regular Devanagari reading, geminate ː as in अग्गि aɡːi
+    zgh: ["ⴰⴱⵔⵉⴷ", "abrid"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 287 "287. [abrid] n. ... — chemin, route, trajet" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription [abrid]
+    es_cr: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_mx/es_gt rows (kaˈmino)
+    es_hn: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_gt rows
+    es_ni: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_gt rows
+    es_sv: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_gt rows
+    es_bo: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_pe rows
+    es_py: ["camino", "kaˈmino"],  // es.Wiktionary camino "camino — ;1: Lugar por el que se transita." https://es.wiktionary.org/wiki/camino; IPA: Pan-Hispanic standard word; IPA as in the es/es_ar rows
+    fr_sn: ["route", "ʁut"],  // fr.Wiktionary route "route {{pron|ʁut|fr}} — Voie praticable par les voitures en dehors des agglomérations." https://fr.wiktionary.org/wiki/route; IPA: fr.Wiktionary /ʁut/; same as the fr/fr_be rows
+    pt_mz: ["estrada", "iʃˈtɾadɐ"],  // pt.Wiktionary estrada "estrada — via terrestre por onde passam veículos ou pessoas; qualquer caminho que serve para circulação" https://pt.wiktionary.org/wiki/estrada; IPA: European-norm IPA as in the pt row (iʃˈtɾadɐ)
+    nl_be: ["weg", "wɛx"],  // nl.Wiktionary weg "weg — IPA (standaard) wɛx; (Vlaanderen) /β̞ɛx/; smalle strook grond voor het verkeer" https://nl.wiktionary.org/wiki/weg; IPA: nl.Wiktionary standard wɛx; the row writes w for /ʋ/ (water /ˈwaːtər)
+    pnt: ["στράτα", "ˈstrata"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 10875 (also Kirykopoulos) "στράτα (η) [Ουσιαστικό] Γραφή στην Ποντιακή: στράτα Προφορά: στράτα — δρόμος, στράτα ... Παίρω την στράταν ... (μπαίνω στο δρόμο); Προέλευση: λατινική strata" https://linguapontica.gr/word/?id=10875; IPA: Greek orthography read regularly, stress on the accented syllable as in the row (νερόν /neˈron)
+    zdj: ["ndzia", "ndzia"],  // French Wiktionary, Shingazidja entry ndzia (kaikki.org frwiktionary Shingazidja extract) "ndzia \nd͡ziʲa\ (nom) — Chemin. | Voie, moyen." https://fr.wiktionary.org/wiki/ndzia; IPA: Source IPA nd͡ziʲa, written plainly the way the row does (surface = IPA, e.g. madji /madʒi/)
+    pdc: ["Weg", "veːk"],  // M. B. Lambert, Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924); D. Miller, Pennsylvania German Dictionary (2013) "Lambert: "wek, m, way, road, direction"; Miller: "vayk (m). 1. way 2. road" and "road (m). vayk"" https://archive.org/details/dictionaryofnone00lamb; IPA: Miller spells it vayk, and his guide gives ay = long e as in 'hay'. w = v as in the row (Wasser /vasər/). Final g is devoiced to k, as both sources spell it. Surface in the row's Buffington spelling (Weg; Wiktionary Weg 'way, road, direction').
+    abs: ["jalang", "dʒalaŋ"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "jalang jalan: samua -- dalang kota su mulai biking bai semua jalan di kota mulai diperbaiki" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Row rules: j = dʒ (ujang /udʒaŋ/, anjing /andʒiŋ/), final ng = ŋ.
+    chk: ["an", "an"],  // English Wiktionary, Chuukese entry 'an' (noun) (via kaikki.org wiktextract dump) "an (noun): path, road" https://en.wiktionary.org/wiki/an; IPA: Regular row orthography (en→en, araw→araw); plain a, n
+    bbl: ["ნიყ", "niqʼ"],  // English Wiktionary 'ნიყ' (Bats), citing Kadagidze dictionary p.447 and Kakashvili 2022 p.140 "Pronunciation: IPA /ˈniqʼ/ ... Noun: road" https://en.wiktionary.org/wiki/ნიყ; IPA: source IPA, stress mark dropped to match row style (monosyllables, no stress)
+    slr: ["yol", "jol"],  // English Wiktionary 'yol' (Salar), citing Stroy's Salar dictionary (R:slr:Stroy); from Proto-Turkic *yōl "Salar ... Noun: way, road" https://en.wiktionary.org/wiki/yol; IPA: regular Salar Latin orthography as the row uses it (y→j: yel /jel/, yulduz /julduz/)
+    hop: ["pöhu", "pøhɨ"],  // English Wiktionary 'pöhu' (Hopi) "Pronunciation: IPA /pøˈhɨ/ ... Noun: road" https://en.wiktionary.org/wiki/pöhu; IPA: source IPA, stress dropped to match row style (paahu /paːhɨ/)
+    adx: ["ལམ་", "lam"],  // STEDT database: Tibetan (Xiahe), Huang & Dai 1992 TBL rn 346912; Tibetan (Amdo: Bla-brang), Sun 1991 rn 204160; Written Tibetan lam "Tibetan (Xiahe) | lam | road | Huang and Dai 92 TBL; Tibetan (Written) | lam | road" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=road&lg=Tibetan; IPA: source transcription of Xiahe/Labrang Amdo (the row's variety: fire ȵe and water tɕʰə match TBL Xiahe); surface is the Written Tibetan spelling lam
+    yug: ["хоʼт", "xɔʔt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *qoʔt, citing ССЕ 261, Werner 2, 123 "Proto-Yenisseian: *qoʔt (~χ-) ; Meaning: way, road ; Ket: qɔʔt, pl. qɨ̄nǝŋ1 ; Yug: xɔʔt, pl. xɨneŋ1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=road&method_meaning=substring; IPA: database transcription; Cyrillic by the row's rules ɔ → о, ʔ → ʼ (боʼк /bɔʔk/)
+    okz: ["ត្នល", "tʰnɔl"],  // Jenner, A Dictionary of pre-Angkorian Khmer (Pacific Linguistics 597, 2009), s.v. tnal "tnal ~ tnall ~ tnol2 ~ thnol /tʰnɔl/. [Ang. thnal ~ tnal; mod. ថ្នល់ thna'l 'n. (raised) road / street / path; causeway'] 1. n. Means of access: access road, esp. causeway ... tnal: K.910:10 (A.D. 651)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: phonemic form stated by Jenner
+    peo: ["𐎱𐎰𐎡𐎶", "paθim"],  // Darius, Naqš-i Rustam inscription DNa §6 (lines 58-60), transliteration on Livius.org after Lecoq 1997 "martiyâ hyâ Auramazdâh â framânâ hauvtaiy gastâ mâ thadaya pathim tyâm râstâm mâ avarada — 'do not leave the right path'" https://www.livius.org/sources/content/achaemenid-royal-inscriptions/dna/; IPA: attested accusative form transliterated in the inscription (pa-θi-m), like the row's attested 𐎠𐎱𐎡 /aːpi/
+    vi_mid: ["đàng", "ɗaŋ˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' "đàng: caminho: via. đường, idem. ... đàng cái: estrada real: via regia" https://archive.org/details/tu-dien-viet-bo-la; IPA: row rules: đ = ɗ, -ang = aŋ (tláng /tlaŋ˧˥/), huyền ˨˩
   }
 };

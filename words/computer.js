@@ -731,6 +731,7 @@ WORDS.computer = {
     aiw: "english",
     bru: "plain",
     crk: "plain",
+    xsr: "english",
   },
   family2: {
     ar_tn: "ordinateur",
@@ -1442,5 +1443,6 @@ WORDS.computer = {
     aiw: ["kompter", "kompter"],  // Aaraph-Amraph-Ingliz Kaps'et Keez, Qasstemissi Shirik (Aari-Amharic-English Vocabulary List, 2nd ed., Kyoto Univ., 2023;.
     bru: ["máiq saráq", "majʔ saːraʔ"],  // SIL Webonary, Bru (Eastern Bru) dictionary "máiq saráq ໄມອ໌ ຊາຣະ majʔ saːraʔ NP typewriter, computer máy chữ, máy tinh" https://www.webonary.work/bru/?s=computer; IPA: the dictionary's own phonemic transcription
     crk: ["ᒋᑳᐢᑌᐸᔨᐦᒋᑲᐣ", "tʃikaːsteːpajihtʃikan"],  // itwêwina Plains Cree dictionary (Wolvengrey, Cree: Words, 2001), search 'computer' "cikâstêpaýihcikan- television, TV ... computer, computer screen CW Cree: Words, by Wolvengrey" https://itwewina.altlab.app/search?q=computer; IPA: Regular SRO→IPA mapping (â=aː, ê=eː, c=tʃ, y=j) as in the row; same word and spelling as the cr row's computer ᒋᑳᐢᑌᐸᔨᐦᒋᑲᐣ
+    xsr: ["ཀམ་པུ་ཊར", "kampuʈar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.163 "computer ཀམ་པུ་ཊར། kāmputrar (Sherpa-English: kamputrar [n.] (<Eng.) computer)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription. The dictionary's pronunciation guide says tr = voiceless retroflex plosive [ʈ]. Macron (tone) dropped, as the row does. Tibetan read from the page image.
   },
 };

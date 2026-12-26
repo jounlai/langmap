@@ -945,6 +945,8 @@ WORDS.olderbrother = {
     zgh: "age",
     gag: "age",
     smj: "age",
+    xsr: "age",
+    atj: "age",
   },
   routes: {
     age: {"color":"#db2777","emoji":"👆","en":"a word just for an older brother","ja":"兄だけを指す語","ko":"형만 가리키는 낱말","zh":"专指哥哥的词","yue":"專指哥哥嘅詞","vi":"từ riêng cho anh","th":"คำเฉพาะสำหรับพี่ชาย","id":"kata khusus untuk kakak","hi":"बड़े भाई का अलग शब्द","de":"eigenes Wort für den älteren Bruder","fr":"un mot propre au frère aîné","it":"una parola solo per il fratello maggiore","es":"una palabra solo para el hermano mayor","pt":"uma palavra só para o irmão mais velho","ru":"отдельное слово для старшего брата","uk":"окреме слово для старшого брата","ar":"كلمة خاصة بالأخ الأكبر","he":"מילה מיוחדת לאח הגדול","sw":"neno maalum kwa kaka mkubwa"},
@@ -1831,5 +1833,7 @@ WORDS.olderbrother = {
     zgh: ["ⴷⴰⴷⴷⴰ", "dadːa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 6068 "6068. [dadda] n. — grand-père | grand frère" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription; doubled = ː
     gag: ["batü", "baˈty"],  // French Wiktionary (Gagaouze), via kaikki.org/frwiktionary extract "batü (nom) — Frère ainé. (contrast: kardaş — Frère cadet.)" https://fr.wiktionary.org/wiki/batü; IPA: Regular Gagauz Latin spelling (ü = /y/) with final stress, as in the row's ana /aˈna/ and iki /iˈki/. Russian Wiktionary gives a different Cyrillic form, бадика, with the gloss 'старший брат', so a reviewer may want to compare the two.
     smj: ["stuorviellja", "ˈstuɔrˌvielːja"],  // giellalt/dict-nob-smj N_nobsmj.xml "storebror → stuorviellja" https://github.com/giellalt/dict-nob-smj; IPA: row orthography rule (uo→uɔ as in stuorra; llj→lːj as in biellje /ˈbielːjɛ/)
+    xsr: ["ཨ་ཇུ", "adʑu"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.152 "ཨ་ཇུ། āju [n.] elder brother ཇོ་ལགས། दाइ (next to ཨ་ཇི། āji [n.] elder sister)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: The guide says j is [ʑ] or the affricate [dʑ]. I used dʑ, as the row writes ཇ 'tea' as dʑa.
+    atj: ["octesinan", "oʃtesinan"],  // Dictionnaire atikamekw en ligne, keyword 'frère aîné' "octesinan | frère aîné (m.); frère (m.) (en général)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography c=ʃ
   },
 };

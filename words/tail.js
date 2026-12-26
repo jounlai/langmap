@@ -756,6 +756,23 @@ WORDS.tail = {
     arp: "plain",
     koy: "plain",
     p_jpn: "plain",
+    zh_sc: "wei",
+    pt_ao: "rapum",
+    fr_cm: "cauda",
+    kr: "plain",
+    dag: "plain",
+    ngl: "mukida",
+    nij: "plain",
+    xsr: "plain",
+    cab: "plain",
+    ho: "plain",
+    tcs: "tagla",
+    tkl: "plain",
+    jup: "plain",
+    xct: "plain",
+    yug: "plain",
+    arc: "danab",
+    myz: "danab",
   },
   routes: {
     cauda: {"color":"#2563eb","emoji":"🐈","en":"Latin cauda (coda, queue, cola)","ja":"ラテン語 cauda (coda, queue, cola)","ko":"라틴어 cauda (coda, queue, cola)","zh":"拉丁语 cauda (coda, queue, cola)","yue":"拉丁語 cauda (coda, queue, cola)","vi":"tiếng Latinh cauda (coda, queue, cola)","th":"ภาษาละติน cauda (coda, queue, cola)","id":"bahasa Latin cauda (coda, queue, cola)","hi":"लातिन cauda (coda, queue, cola)","de":"lateinisch cauda (coda, queue, cola)","fr":"le latin cauda (coda, queue, cola)","it":"il latino cauda (coda, queue, cola)","es":"el latín cauda (coda, queue, cola)","pt":"o latim cauda (coda, queue, cola)","ru":"латинское cauda (coda, queue, cola)","uk":"латинське cauda (coda, queue, cola)","ar":"اللاتينية cauda (coda، queue، cola)","he":"הלטינית cauda (coda, queue, cola)","sw":"Kilatini cauda (coda, queue, cola)"},
@@ -1491,5 +1508,22 @@ WORDS.tail = {
     arp: ["betihii", "betihiː"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "TAIL (be)tihii, pl. (be)tihiino; its tail: hitihii; bird's tail: hinookoo3" https://verbs.colorado.edu/ArapahoLanguageProject/resources/print/Arapaho%20Dictionary.pdf; IPA: Row orthography: ii = iː; unpossessed be- form as in the row's bé3en 'breast'
     koy: ["kʼikaaʼ", "kʼikaːʔ"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (ANLC 1992; ERIC ED395488) "tail — a tail k'ikaa', k'ikaala' (pronunciation guide: bikaala' ~ bikaal 'his tail')" https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: kʼ ejective, aa = aː, final ʼ = ʔ; k'i- unpossessed form as the row's kʼitʼonʼ 'flower'
     p_jpn: ["*bo", "bo"],  // English Wiktionary 尾, Japanese etymology 1 (お, 'tail') "From Old Japanese 尾 (wo), from Proto-Japonic *bo. First attested in the Kojiki of 712 CE in the senses "tail" and "foot of a mountain"" https://en.wiktionary.org/wiki/尾; IPA: Reconstruction letters as IPA, in Wiktionary's Proto-Japonic notation, the same notation the row uses (*mentu, *poy).
+    zh_sc: ["尾巴儿", "uei˥˧ pɚ˥"],  // en.wiktionary Module:dialect synonyms/zh/尾巴 (Chengdu row) + en.wiktionary 尾巴兒 zh-pron "["Chengdu"] = { "尾巴兒" }; 尾巴兒 |m-s=wei3ber1; 尾 |m-s=wei3" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/尾巴; IPA: Sichuanese Pinyin wei3ber1: Chengdu tone 3 = 53, tone 1 = 55; erhua syllable 巴兒 merged to pɚ in the row's style (檐老鼠儿 … suɚ˥˧; 嘴巴 tsuei˥˧ pa˥)
+    pt_ao: ["rabo", "ˈʁabu"],  // en.wiktionary rabo (Portuguese), via kaikki.org "rabo noun — tail / butt; IPA /ˈʁa.bu/" https://en.wiktionary.org/wiki/rabo; IPA: Wiktionary IPA; standard Portuguese word as in the pt row (rabo ˈʁabu); the row uses the European norm with ʁ (barriga bɐˈʁiɡɐ)
+    fr_cm: ["queue", "kø"],  // en.wiktionary queue (French), via kaikki.org "queue noun — tail / queue, line; IPA /kø/" https://en.wiktionary.org/wiki/queue; IPA: Wiktionary IPA; standard French word as the fr/fr_ci rows
+    kr: ["ngawure", "ŋɡawure"],  // WOLD (Löhr & Wolff 2009, Central Kanuri; lexibank/wold cldf forms.csv), meaning 'the tail' "Kanuri | the tail | ngàwùrè | n g à/a w ù/u r è/e" https://wold.clld.org/; IPA: WOLD segments n g a w u r e; tone marks dropped as the row does (cf. back ngawo /ŋɡawo/)
+    dag: ["zuli", "zuli"],  // SIL Webonary Dagbani dictionary (Naden et al.) "zuli — the tail of an animal; a larva; sidekick, henchman ..." https://cloud-api.webonary.org/v1/search/entry/dagbani?text=tail; IPA: Row rule: Dagbani spelling = IPA (puli /puli/, dim /dim/).
+    ngl: ["mwiila", "mwiːla"],  // SIL Webonary Lomwe dictionary "mwiila n tail" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=tail; IPA: Row rule: a doubled vowel is long (liivuru /liːvuɾu/).
+    nij: ["ikoh", "ikoh"],  // A. Hardeland, Dajacksch-deutsches Wörterbuch (1859) "IKOH, der Schwanz. — Hikoh, haikoh, einen Schwanz haben." https://archive.org/details/dajackschdeutsch00hard; IPA: Regular Ngaju spelling.
+    xsr: ["རྔ་མ", "ŋama"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.196 "tail རྔ་མ། ngāma (Sherpa-English: ngama [n.] tail)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription: ng = ŋ. Tone dropped. Tibetan read from the page image.
+    cab: ["ili", "ili"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012) "tail, n. ili (i-li), n. cola, n." https://archive.org/details/garudia; IPA: Phonemic orthography, read as written.
+    ho: ["iuna", "iuna"],  // A Dictionary of Police Motu (1961) "tail: (of animal) iuna; tail (of bird): dubina, golena" https://archive.org/details/police-motu; IPA: Phonemic orthography, read as in the row.
+    tcs: ["tel", "tel"],  // Shnukal 1988, Broken (PL C-107), dictionary "tel n. [Eng. tail] tail. tel blo dog dog's tail" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    tkl: ["toke", "toke"],  // POLLEX-Online (Polynesian Lexicon Project), entry ??.TOKE.3, Tokelau "Tokelau | ??.TOKE.3 | Toke | Tail of an animal" https://pollex.org.nz/search/?query=toke&field=entry; IPA: Regular Tokelauan orthography, same as the row (vai /vai, afi /afi). No macron is given, so the vowels are short.
+    jup: ["dʼúb", "dʼúb"],  // Hup dictionary, Webonary (SIL) "dʼúb — tail; fish (species)" https://www.webonary.org/hup/; IPA: row writes surface = IPA (cf. row tree=tegdʼǔh)
+    xct: ["རྔ་མ", "rŋama"],  // Huang Bufan 1992 (Written Tibetan), in Sagart et al. 2019 Sino-Tibetan database (lexibank/sagartst), forms.csv "OldTibetan-206_thetail-1, OldTibetan, 206_thetail, rŋa.ma, Huang1992 (second form: mdʑug+ma)" https://github.com/lexibank/sagartst; IPA: Old Tibetan transcription r.ŋ.a.m.a given by the source. The row reads the spelling letter by letter (ཐལ་བ tʰalba, སྒལ་པ zɡalpa).
+    yug: ["фут", "fuːt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *puGVʒ "Proto-Yenisseian: *puGVʒ Meaning: tail Ket: hu:t, pl. hūŕǝŋ ... Yug: fu:t, pl. fūdiŋ / fu:diŋ ... Comments: ССЕ 253. Werner 1, 332" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=tail&method_meaning=substring; IPA: Database transcription fu:t. Cyrillic follows the row's rule, which does not mark length (ын /ɨːn/).
+    arc: ["דַנבָא", "danbaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma dnb N "dnb, dwnbˀ (dnoḇ, dunḇā) n.m./f. tail — 1 tail JLAtg, CPA, Sam, Syr, JBA, LJLA; TgJ Jud15:4 וֻקטַר דַנבָא בְרֵיש דַנבָא (wuqṭar danbāˀ bəreyš danbāˀ): he tied one tail to the top of the other tail" https://cal.huc.edu/oneentry.php?lemma=dnb%20N&cits=all; IPA: Vocalized Targum form danbāˀ as printed by CAL. There is no spirantization after a consonant, so b stays b; final ā is written aː, as in the row's מַיָּא majjaː.
+    myz: ["ࡃࡉࡍࡀࡁࡕࡀ", "dinabta"],  // Drower–Macuch, Mandaic Dictionary 108, as cited in StarLing Semitic etymology database (semet), entry Proto-Semitic *d_a/inab-(at-) "Proto-Semitic: *d_a/inab-(at-) Meaning: tail ... Mandaic Aramaic: dinabta, danipta, dinipta [DM 108]; also zanapta, znipta ..." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=tail&method_meaning=substring; IPA: The transliteration dinabta comes from the source. The Mandaic letters follow the row's spelling rules (i=ࡉ, a=ࡀ, as in ࡋࡉࡂࡓࡀ liɡra).
   }
 };

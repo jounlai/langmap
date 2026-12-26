@@ -814,6 +814,12 @@ WORDS.thumb = {
     zh_han: "plain",
     p_tun: "plain",
     pkar: "plain",
+    mai: "angustha",
+    rue: "plain",
+    tcs: "thuma",
+    adx: "mthebo",
+    nio: "plain",
+    chr: "plain",
   },
   routes: {
     mother: {"color":"#db2777","emoji":"👪","en":"mother · parent · elder kin","ja":"母・親・年長の身内","ko":"어머니 · 어버이 · 웃어른","zh":"母亲 · 父母 · 长辈","yue":"阿媽 · 父母 · 長輩","vi":"mẹ · cha mẹ · bậc trên","th":"แม่ · พ่อแม่ · ญาติผู้ใหญ่","id":"ibu · orang tua · kerabat tua","hi":"माँ · माता-पिता · बड़े","de":"Mutter · Eltern · ältere Verwandte","fr":"mère · parent · aîné","it":"madre · genitore · parente anziano","es":"madre · padre · pariente mayor","pt":"mãe · pai · parente mais velho","ru":"мать · родитель · старший родич","uk":"мати · батько · старший родич","ar":"أم · والد · قريب أكبر","he":"אם · הורה · קרוב מבוגר","sw":"mama · mzazi · ndugu mkubwa"},
@@ -1586,5 +1592,11 @@ WORDS.thumb = {
     zh_han: ["拇", "m(h)wā́"],  // StarLing Chinese characters database (bigchina, S. Starostin) "Character: 拇 ... Western Han Chinese: m(h)wā́ Eastern Han Chinese: m(h)wā́ ... English meaning: big toe Russian meaning[s]: большой палец" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2fchina%2fbigchina&text_character=%E6%8B%87; IPA: Starostin's Eastern Han reading copied as printed, as the row does (e.g. 地震 lheh ćǝnh)
     p_tun: ["*peru-", "peru"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 354 "Proto-Tungus-Manchu: *peru- Meaning: thumb Russian meaning: большой палец Evenki: huruɣučēn ... Literary Manchu: ferxe ... Nanai: perxe" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=thumb&method_meaning=substring; IPA: Reconstruction notation, read as written; root hyphen dropped in IPA as in the row (*xürgü → xyrɡy)
     pkar: ["*ćer-", "tser"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 228, EWK 461-462 "Proto-Kartvelian: *ćer- Russian meaning: большой палец English meaning: thumb Georgian: cer- Megrel: čanǯ-i-ḳit- Svan: čer-šd-ōl" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=thumb&method_meaning=substring; IPA: Reconstruction notation; ć → ts as in the row
+    mai: ["अउँठा", "əũʈʰaː"],  // Yadav, Maithili-Nepali-English Dictionary "अउँठा [a'umtha] ना. बुढी औँलो n. thumb, toe" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading (candrabindu = nasal vowel)
+    rue: ["палюх", "ˈpalʲux"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012 "палец =перст; палець; ... как болит указательный и большой ~ец =здуріти прийде, як болит вказуючый перст и палюх" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading; ю = ʲu; penultimate stress
+    tcs: ["tam", "tam"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.226) "tam 1 n. [Eng. thumb] thumb. See Appendix body parts." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography; row IPA = orthography
+    adx: ["མཐེ་བོང", "tʰewoŋ"],  // French Wiktionary, Amdo entry 'the woŋ' (Xiahe form; the Arik form is mthe moŋ), via kaikki.org frwiktionary extract "the woŋ — Nom commun — Pouce. Du tibétain mthe boŋ (« pouce »). Forme du parler de Xiahe." https://fr.wiktionary.org/wiki/the_wo%C5%8B; IPA: The source gives the transcription \the woŋ\. The row also takes its Xiahe forms from this source (wing ɕoχkwa, give hter, rainbow ndʑa) and writes them run together with aspiration as ʰ. I read th as tʰ (from Tibetan mth-). The Tibetan spelling comes from the etymology mthe boŋ.
+    nio: ["хыаде", "xɨɐdʲe"],  // Kosterkina, Momde & Zhdanova, Nganasan–Russian dictionary (2001), GiellaLT lang-nio ALL_niorus_incoming.xml "хыаде [-”, хыади”; -ты] большой палец (на руке)" https://github.com/giellalt/lang-nio/blob/main/src/fst/morphology/incoming/ALL_niorus_incoming.xml; IPA: Row orthography conventions: х = x (хии /xiː/), а = ɐ, де = dʲe (сиәде /sʲiədʲe/)
+    chr: ["ᎤᏔᏂ ᎦᏰᏌᏛ", "utani ɡajesadə̃"],  // Cherokee-English Dictionary online (cherokeedictionary.net, Cherokee Nation medical terms list) "cnmed | ᎤᏔᏂ ᎦᏰᏌᏛ | utani gayesatv | finger - thumb | anatomy and terms" https://www.cherokeedictionary.net/jsonsearch/en/thumb; IPA: Romanization with v = ə̃ as the row writes it (ᎤᏯᎸ /ujalə̃/), Ꮫ = dv per syllabary
   },
 };

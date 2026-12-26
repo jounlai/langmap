@@ -722,6 +722,18 @@ WORDS.lake = {
     p_kor: "plain",
     gez: "plain",
     emy: "plain",
+    dje: "plain",
+    ee: "plain",
+    din: "plain",
+    quc: "plain",
+    wal: "plain",
+    dv: "plain",
+    bdq: "plain",
+    ho: "plain",
+    shp: "plain",
+    frr_amr: "plain",
+    mus: "plain",
+    dsh: "plain",
   },
   family2: {
     en_sco: "loku",
@@ -1414,5 +1426,17 @@ WORDS.lake = {
     p_kor: ["*kʌrʌm", "kʌrʌm"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 11 "Proto-Korean: *kằrắm Meaning: lake, big river Russian meaning: озеро, большая река Middle Korean: kằrắm Comments: Nam 11." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=lake&method_meaning=substring; IPA: StarLing ă = arae-a, written ʌ, with pitch dropped, as in the row (*mằrằ- → *mʌrʌ-). The other koret record *mós is glossed 'pond, lake, swamp', so this one, glossed 'lake' first, was chosen.
     gez: ["ዐይግ", "ʕajɡ"],  // Leslau 1987, Comparative Dictionary of Geʿez, s.v. ʿyg (English index: 'lake baḥr, ʿaql, ʿayg') "ʿayg (pl. ʾaʿyəg) 'lake, pond, pool, marsh'; matyag (Gr.470) 'pond'; ... Te. ʿayg 'pond, swamp', Tna. ʿəyag" https://archive.org/details/leslau-comparative-dictionary-of-geez; IPA: ʿ = ʕ and y = j, as in the row's balʕa. Written in fidel ዐ-ይ-ግ. ʿayg is chosen because baḥr is the sea word.
     emy: ["nab", "nab"],  // Boot 2009, The Updated Preliminary Classic Maya–English, English–Classic Maya Vocabulary of Hieroglyphic Readings (Mesoweb) "nab (1) n pool, body of water » NAB > nab "pool, body of water" » NAH/na-bi > nab » na-bi > nab ... English–Classic Maya index: lake nab" https://www.mesoweb.com/resources/vocabulary/Vocabulary-2009.01.pdf; IPA: Boot's transliteration read as IPA, as the row does (pat /pat). The same word appears in the row's sea cell kʼahkʼ nab.
+    dje: ["bangu", "baŋɡu"],  // fr.wiktionary 'bangu' (Zarma) + Peace Corps Zarma manual ERIC ED402777 "fr.wiktionary: bangu (nom) 'Lac.; Mare.'; ERIC ED402777: '-pond? (bangu)'" https://fr.wiktionary.org/wiki/bangu; IPA: row writes ng as ŋɡ (gungu /ɡuŋɡu, hanga /haŋɡa)
+    ee: ["ta", "ta"],  // Westermann, Wörterbuch der Ewe-Sprache (1906), German–Ewe part p.159 (archive.org wrterbuchderewe02westgoog) "See 1. m. (9) ta; kleiner — tsi teglẽ. 2. f. (11) atsiaƒu, ƒu." https://archive.org/details/wrterbuchderewe02westgoog; IPA: regular Ewe orthography; row leaves out tones (tsi /tsi)
+    din: ["lerler", "lerler"],  // English-Dinka Dictionary (draft 2006), p.119 (archive.org englishdinkadictionary) "lake — ... lerler SWr n. lake. (adɛkdiɛt = big lake, sea; baar SEb n. lake)" https://archive.org/details/englishdinkadictionary; IPA: read from the page image; regular Dinka orthography (SWr = Rek, the row's standard)
+    quc: ["cho", "tʃo"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI, Momostenango/Totonicapán fieldwork 1978–85) "cho (n) lake; pond" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: ALMG orthography as described in Christenson's pronunciation guide: ch = /tʃ/. Matches the row's style (bʼe /ɓe, qʼan /qʼan). English Wiktionary also glosses K'iche' cho as 'lake'.
+    wal: ["abbaa", "abːaː"],  // English Wiktionary, Wolaytta entry abbaa (via kaikki.org Wolaytta dump) "abbaa (noun): lake" https://en.wiktionary.org/wiki/abbaa; IPA: Regular Wolaytta orthography the row uses: doubled consonant = geminate, doubled vowel = long (haatta /haːtːa/; the row's sea cell is abbaa /abːaː/). The form is the same as the sea cell, but the source gives 'lake' directly.
+    dv: ["ކުޅި", "kuɭi"],  // Abdulla & O'Shea, Dhivehi dictionary (2005); Wiktionary ކުޅި (pronunciation) "lake, n, kulhi, fengan'du ... kulhi (fengan'du), n, lake"; IPA: English Wiktionary's entry ކުޅި gives /ku.ɭi/. Wiktionary glosses it 'pond'; the 2005 dictionary glosses it 'lake'.
+    bdq: ["dơnŏu", "dənɔw"],  // Banker et al. 1979 Bahnar Dictionary via SEAlang MKCD (Ban1979:C:1019-1) "Ban1979:C:1019-1 | dənɔw | dơnŏu | lake, pond | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: Phonemic dənɔw given by source
+    ho: ["gohu", "ɡohu"],  // Brett, Brown, Brown & Foreman, A Dictionary of Police Motu (SIL, 1961), English–Police Motu section "lagoon: gohu / lake: gohu" https://archive.org/details/police-motu; IPA: Phonemic Hiri Motu orthography; g written ɡ as in the row (boga /boɡa/)
+    shp: ["ian", "ian"],  // Diccionario Shipibo–Castellano (ILV 1993); en.wiktionary lake translations (Shipibo-Conibo: ián) "ian s. iaman : lago : laguna : *cocha; Spanish index: lago s. m. : ian; jene" https://archive.org/download/shipibodiccionario/shipibo%20diccionario_djvu.txt; IPA: letter-for-letter reading of a word with no special letters
+    frr_amr: ["sia", "sia̯"],  // English Wiktionary, North Frisian 'sia' (read from the kaikki.org extract); the English 'lake' translations also list Föhr-Amrum "sia m (plural sian) — (Föhr-Amrum) lake; alternative forms: siie (Mooring), See (Sylt)" https://en.wiktionary.org/wiki/sia; IPA: Öömrang spells the diphthong 'ia' as /ia̯/, as the row shows with ial /ia̯l/. The source label is Föhr-Amrum, which covers Öömrang.
+    mus: ["akhvsē-rakko", "akhəsiːɬákːo"],  // Martin & Mauldin, A Dictionary of Creek/Muskogee, Webonary edition (SIL) "akhvsē-rakko [akhasi:-ɬákko] noun: lake" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field; v written ə per row convention, kk→kː as row corakko /tʃoɬákːo/
+    dsh: ["bas", "bas"],  // Daasanach dictionary, Webonary (SIL) "bás — lake; sea" https://www.webonary.org/daasanach/; IPA: row orthography (row sea=bas /bas/; row writes no tone accents)
   }
 };

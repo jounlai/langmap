@@ -652,6 +652,11 @@ WORDS.littlefinger = {
     udm: "plain",
     her: "plain",
     pqm: "plain",
+    quc: "plain",
+    mhr: "plain",
+    nog: "plain",
+    piu: "plain",
+    pkar: "plain",
   },
   routes: {
     small: {"color":"#2563eb","emoji":"🤏","en":"the small · little finger","ja":"小さい指","ko":"작은 손가락","zh":"小的手指","yue":"細嘅手指","vi":"ngón nhỏ","th":"นิ้วเล็ก","id":"jari kecil","hi":"छोटी उँगली","de":"kleiner Finger","fr":"petit doigt","it":"dito piccolo","es":"dedo pequeño","pt":"dedo pequeno","ru":"маленький палец","uk":"маленький палець","ar":"الإصبع الصغيرة","he":"האצבע הקטנה","sw":"kidole kidogo"},
@@ -1255,5 +1260,10 @@ WORDS.littlefinger = {
     udm: ["чольы", "tɕoˈʎɨ"],  // ru.wiktionary чольы (Udmurt noun); ru.wiktionary мизинец translation table "чольы — анат. мизинец; |udm=[[чольы]]" https://ru.wiktionary.org/wiki/чольы; IPA: Regular reading: ч = tɕ, ль = ʎ, ы = ɨ; Udmurt final stress
     her: ["okariona", "okariona"],  // F. W. Kolbe, An English-Herero Dictionary (1883), entry 'Finger' ""Finger, n. Omu-nue; fore —, prop. little pointer, oka-tyiurike; middle —, oka-tyopokati; little —, oka-riona; thumb, oka-tyimunene"" https://archive.org/details/11646920bsb; IPA: The hyphen marking the class prefix is dropped. The word has no ty/tj spelling to modernise. Phonemic spelling, surface = IPA as in the row.
     pqm: ["esqekapuwik", "eskʷekapuwik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "esqekapuwik — noun inanimate — Definition little finger, pinky — Plural: esqekapuwikil" https://pmportal.org/dictionary/e/esqekapuwik; IPA: Row rule q = kʷ (samaqan /samakʷan/)
+    quc: ["chʼiʼp kaqʼabʼ", "tʃʼiʔp kaqʼaɓ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "ch’i’p kaq’ab (n) little finger; ch’i’p -q’ab (n) pinky; little finger" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson writes the implosive as plain b, so his q'ab is the row's qʼabʼ /qʼaɓ/ 'hand'. chʼ=tʃʼ and ʼ=ʔ, as in the row (chʼek /tʃʼek/).
+    mhr: ["казаварня", "kazavarɲa"],  // Russian Wiktionary (via kaikki.org ruwiktionary extract), entry казаварня, Марийский (chm, Meadow-based standard), category Пальцы/chm "казаварня (noun) — анат. мизинец" https://kaikki.org/ruwiktionary/%D0%9C%D0%B0%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9/index.html; IPA: Phonemic Meadow Mari Cyrillic as in the row (имне /ˈimɲe/ for нь/ня palatal); stress left unmarked as in many row cells (mlande, ervel)
+    nog: ["шынатай", "ʃɯnaˈtaj"],  // Russian Wiktionary, Nogai entry шынатай (also given in the Nogai line of the translation table at мизинец) "= {{-nog-}} = ... ==== Значение ==== # {{анат.|nog}} [[мизинец]]" https://ru.wiktionary.org/wiki/шынатай; IPA: Regular Nogai orthography as the row already writes it: ш = ʃ, ы = ɯ, й = j, with final stress (compare бурыш /buˈrɯʃ/, мысык /mɯˈsɯq/, шешекей /ʃeʃeˈkej/). The source itself gives no IPA.
+    piu: ["ngaḻi", "ŋaɭi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "ngaḻi n. little finger; little toe." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: ng=ŋ, ḻ=ɭ, as in the row's puḻi /puɭi/
+    pkar: ["*neḳ(w)-", "nekʼw"],  // StarLing kartet, EWK 262-263 "Proto-Kartvelian: *neḳ(w)- Russian meaning: мизинец English meaning: little finger Georgian: neḳ- Megrel: naḳ-u" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=finger&method_meaning=substring; IPA: ḳ written as kʼ, following the row (*ḳb- /kʼb). [verifier: Reopened StarLing: *neḳ(w)- 'little finger', мизинец, Georgian neḳ-, Megrel naḳ-u. Confirmed. The fix is to the IPA only: this row writes optional segments out ]
   },
 };

@@ -730,6 +730,11 @@ WORDS.soap = {
     pt_cv: "sapo",
     lzz: "sapo",
     niu: "other",
+    pcm: "sapo",
+    quc: "plain",
+    pnt: "sapo",
+    quy: "sapo",
+    kj: "plain",
   },
   family2: {
     zh_cq: "plain",
@@ -1471,5 +1476,10 @@ WORDS.soap = {
     pt_cv: ["sabão", "sɐˈbɐ̃w̃"],  // Dicionário Priberam (pt-pt) sabão + en.Wiktionary sabão (via kaikki) "Priberam: "sabão nome masculino 1. Produto resultante da transformação de uma substância gorda por um alcali que serve para branquear roupa, para lavar"; Wiktionary: soap, IPA /sɐˈbɐ̃w̃/" https://dicionario.priberam.org/pt-pt/sabão; IPA: Wiktionary Portugal IPA, same as pt/pt_ao/pt_mz rows
     lzz: ["საპონი", "sapʼoni"],  // Russian Wiktionary, entry 'мыло', translation table "|lzz=[[საპონი]] (sap’oni)" https://ru.wiktionary.org/wiki/мыло; IPA: Regular Georgian-script Laz orthography as the row uses it (პ = pʼ), e.g. პიჯი /pʼidʒi/
     niu: ["moli", "moli"],  // POLLEX-Online, Niuean (Sperlich 1997, Sph), AN.MOLI.1 "AN.MOLI.1 | Moli | Citrus, orange; soap | (Sph)" https://pollex.eva.mpg.de/language/niue/; IPA: regular Niuean spelling; surface = IPA as in the row
+    pcm: ["soap", "sop"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019, eBible pcm), Job 9:30; Jer 2:22; Mal 3:2 "JOB 9:30 Even if I use soap wosh my body and make my hand klean well-well" https://ebible.org/find/details.php?id=pcm; IPA: English-spelled word read in Naijá as the row does (stone /ston/, snow /sno/, nose /nos/)
+    quc: ["chʼipaq", "tʃʼipaq"],  // Christenson, K'iche'-English Dictionary (FAMSI) "ch’ipäq (n) soap; soap plant" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson's ä written a, the row's ALMG convention (die kamik, hot kʼatan); ch'=tʃʼ
+    pnt: ["σαπών", "saˈpon"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου; Kykkidis, Ιδίωμα Χαψίκιοϊ, via linguapontica.gr meaning ids 19844, 12769 "σαπούνι — σαπών (το) Πηγή: Λεξικό της Ποντιακής Διαλέκτου - Κηρυκόπουλος Μιλτιάδης. Προέρχεται από την αρχαιοελληνική λέξη σάπων" https://linguapontica.gr/meaning/?id=19844; IPA: Regular Greek reading, written stress on ώ
+    quy: ["habon", "habon"],  // Parker et al., English-Quechua Dictionary (1964) "SOAP. jabón. S. Cuz: hawun. Aya: habon" https://archive.org/details/micro_IA41153663_0442; IPA: Phonemic transcription of the Ayacucho dialect; h as in the row's hatun /hatun/
+    kj: ["ofewa", "ofewa"],  // Peace Corps Namibia, 'Hai ti! – A Beginner's Guide to Oshikwanyama', vocabulary pp.8 and 60 "Body soap — Ofewa (yokulikosha) … Soap — Ofewa … "How much is the soap?" is Ofewa oi na ingapi?" https://fsi-languages.yojik.eu/languages/PeaceCorps/Kwanyama/haiti.pdf; IPA: Kwanyama spelling is phonemic and the row writes it letter for letter (omeva /omeva).
   },
 };

@@ -718,6 +718,16 @@ WORDS.feather = {
     ohu: "tulka",
     p_kor: "cich",
     pafa: "plain",
+    pcm: "peth",
+    bbc: "bulu",
+    nus: "plain",
+    tem: "plain",
+    tcy: "plain",
+    enq: "plain",
+    dtp_kzj: "plain",
+    gwc: "plain",
+    tru: "plain",
+    xct_litpr: "plain",
   },
   routes: {
     peth: {"color":"#2563eb","emoji":"🪶","en":"Proto-Indo-European *péth₂r̥ (feather, penna, πτερόν)","ja":"印欧祖語 *péth₂r̥ (feather, penna, πτερόν)","ko":"인도유럽 조어 *péth₂r̥ (feather, penna, πτερόν)","zh":"原始印欧语 *péth₂r̥ (feather, penna, πτερόν)","yue":"原始印歐語 *péth₂r̥ (feather, penna, πτερόν)","vi":"tiếng Ấn-Âu nguyên thủy *péth₂r̥ (feather, penna, πτερόν)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *péth₂r̥ (feather, penna, πτερόν)","id":"Proto-Indo-Eropa *péth₂r̥ (feather, penna, πτερόν)","hi":"आदि-भारोपीय *péth₂r̥ (feather, penna, πτερόν)","de":"urindogermanisch *péth₂r̥ (feather, penna, πτερόν)","fr":"le proto-indo-européen *péth₂r̥ (feather, penna, πτερόν)","it":"il protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","es":"el protoindoeuropeo *péth₂r̥ (feather, penna, πτερόν)","pt":"o proto-indo-europeu *péth₂r̥ (feather, penna, πτερόν)","ru":"праиндоевропейское *péth₂r̥ (feather, penna, πτερόν)","uk":"праіндоєвропейське *péth₂r̥ (feather, penna, πτερόν)","ar":"الهندو-أوروبية الأم *péth₂r̥ (feather، penna، πτερόν)","he":"הפרוטו-הודו-אירופית *péth₂r̥ (feather, penna, πτερόν)","sw":"Kihindi-Kiulaya asilia *péth₂r̥ (feather, penna, πτερόν)"},
@@ -1408,5 +1418,15 @@ WORDS.feather = {
     ohu: ["toll", "tolː"],  // Új magyar etimológiai szótár (ÚESz), entry toll (uesz-T.pdf) "toll A: 1316 ? Tulus [szn.]; 1395 k. toul (BesztSzj. 1221.); 1405 k. tal (SchlSzj. 1808.); 1416 u./¹ tollain (BécsiK. 324) J: 1. 'a szárnyasok testét borító képződmény | Feder 〈der Vögel〉'" https://uesz.nytud.hu/files/uesz-T.pdf; IPA: Regular spelling. Double ll is a geminate, written with ː as the row writes ènni /ɛnːi/
     p_kor: ["*cicʰ", "tʃitʃʰ"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 445, 446 "Proto-Korean: *číčh Meaning: feather Russian meaning: перо Middle Korean: čís, číčh" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=feather&method_meaning=substring; IPA: Tone dropped; č → c/tʃ and h-aspiration → ʰ as in the row (*čhắ- → *cʰʌ- / tʃʰʌ; *níph → *nipʰ)
     pafa: ["*ball-", "ball"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *ball- Meaning: feather, wing Semitic: *nu-ball- 'eagle's feather' Berber: *bulbul 'feather' ... Saho-Afar: *bal- 'feather' ... High East Cushitic: *ball(aʔ)- 'feather' Omotic: *bal- 'feather'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=feather&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
+    pcm: ["feada", "fɛda"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Daniel 4:33; Psalm 91:4 (70 uses) "DAN 4:33 until en hair kon long like eagle feada and en finger long like bird own; PSA 91:4 E go kover yu with en feada" https://ebible.org/find/details.php?id=pcm; IPA: Naijá spelling read phonemically: ea = ɛ as the row's head /hɛd/, a = a
+    bbc: ["imbulu", "imbulu"],  // Rosetta Project, Toba Batak Swadesh List "feather: imbulu" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; plain Toba orthography as in the row (bulu /bulu/)
+    nus: ["juat", "ɟuat"],  // Rosetta Project, Nuer Swadesh List "feather: juat" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Nuer orthography j = ɟ, as in the row (jith /ɟit̪/, jɔk /ɟɔk/)
+    tem: ["k-upa", "kupa"],  // Rosetta Project, Temne Swadesh List "feather: k˗úpɑ" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription; the class prefix is hyphenated in the surface and joined in the IPA, as in the row (k-or /kor/); ɑ written a as in the row
+    tcy: ["ತುಯಿ", "tuji"],  // Rosetta Project, Tulu Swadesh List "feather: tuyi" https://archive.org/details/rosettaproject_tcy_swadesh-1; IPA: Source transcription, written in Kannada script by the regular one-to-one mapping the row uses (ನಾಯಿ /naːji/)
+    enq: ["iti", "iti"],  // SIL Webonary, Enga–English dictionary (dictionaryId enga), entry iti "iti ǐti n 1 hair 2 fur 3 feather" https://cloud-api.webonary.org/v1/search/entry/enga?text=feather; IPA: Enga orthography is phonemic; the row already writes plain letters as IPA (water=ipa /ipa); the row's hair cell is the same iti /iti
+    dtp_kzj: ["vuhuʼ", "vuhuʔ"],  // SIL Webonary, Kadazan dictionary (kadazan; Coastal/Penampang spelling, vaig 'water'), entry vuhu' 1 "vuhu' 1 feather, fluff, hair (on the body) bulu" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=feather; IPA: row orthography rule: final ' / ʼ = ʔ (row: zaaʼ /zaaʔ, tuvaʼ /tuvaʔ); other letters as written
+    gwc: ["پٹ", "pɑʈ"],  // SIL Webonary, Gawri dictionary (gawri), entry پٹ 2 "پٹ 2 HL nmasc پر feather" https://cloud-api.webonary.org/v1/search/entry/gawri?text=feather; IPA: row rule: an unmarked vowel = ɑ, ٹ = ʈ (row: اُوٹ /uːʈ)
+    tru: ["ܫ̰ܢܓܐ", "tʃanɡe"],  // English Wiktionary, Turoyo 'ܫܢܓܐ' "Pronunciation: /t͡ʃanɡe/ (singular) ... {{tru-noun|ܫ̰ܰܢܓܶܐ|m|pl=ܫ̰ܰܢܓܰܬ}} # wing, feather; syn. ܓܶܦܳܐ" https://en.wiktionary.org/wiki/ܫܢܓܐ; IPA: IPA stated in the source. The surface is written without vowel points to match the row (ܡܝܐ, ܢܘܪܐ). The majlīyānā mark on ܫ̰ is kept because it marks /tʃ/.
+    xct_litpr: ["སྒྲོ", "ʈʂo"],  // en.wiktionary སྒྲོ (Tibetan) "'སྒྲོ (sgro) feather'" https://en.wiktionary.org/wiki/སྒྲོ; IPA: No Lhasa IPA printed. Uses the row's rule for prefixed/superscribed gr/kr/pr clusters → ʈʂ: སྤྲིན /ʈʂĩ, སྐྲ /ʈʂa, འབྲུག /ʈʂu.
   }
 };

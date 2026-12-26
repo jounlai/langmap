@@ -706,6 +706,7 @@ WORDS.greece = {
     ar_sa: "ionia",
     hsn_yz: "hellas",
     gsw: "graecia",
+    mdf: "graecia",
   },
   routes: {
     graecia: {"color":"#2563eb","emoji":"🏛️","en":"from Latin Graecia (Greece, Grèce, Греция)","ja":"ラテン語 Graecia から（Greece, Grèce, Греция）","ko":"라틴어 Graecia에서 (Greece, Grèce, Греция)","zh":"源自拉丁语 Graecia（Greece、Grèce、Греция）","yue":"源自拉丁文 Graecia（Greece、Grèce、Греция）","vi":"từ tiếng Latin Graecia (Greece, Grèce, Греция)","th":"จากละติน Graecia (Greece, Grèce, Греция)","id":"dari Latin Graecia (Greece, Grèce, Греция)","hi":"लैटिन Graecia से (Greece, Grèce, Греция)","de":"aus lateinisch Graecia (Greece, Grèce, Греция)","fr":"du latin Graecia (Greece, Grèce, Греция)","it":"dal latino Graecia (Greece, Grèce, Греция)","es":"del latín Graecia (Greece, Grèce, Греция)","pt":"do latim Graecia (Greece, Grèce, Греция)","ru":"от латинского Graecia (Greece, Grèce, Греция)","uk":"від латинського Graecia (Greece, Grèce, Греция)","ar":"من اللاتينية Graecia (Greece, Grèce, Греция)","he":"מהלטינית Graecia (Greece, Grèce, Греция)","sw":"kutoka Kilatini Graecia (Greece, Grèce, Греция)"},
@@ -1352,5 +1353,6 @@ WORDS.greece = {
     ar_sa: ["اليونان", "aljuːnaːn"],  // en.wiktionary Hijazi Arabic اليونان (via kaikki.org) "اليونان (al-yūnān) /al.juː.naːn/, /al.joː.naːn/ — Greece (a country in Southeastern Europe)" https://en.wiktionary.org/wiki/اليونان; IPA: Wiktionary Hijazi IPA (first variant)
     hsn_yz: ["希腊", "ʃʒ̍˧˧ la˩˩˨"],  // MCPDict 冷水灘 (《湖南永州话研究》) "冷水灘 希 ʃʒ̍33; 臘 la112"; IPA: Per-character readings
     gsw: ["Griecheland", "ˈɡriə̯xəland"],  // French Wiktionary, Grèce, translations (alémanique); Russian Wiktionary, Греция (gsw=Griecheland) "{{trad-|gsw|Griecheland}}" https://fr.wiktionary.org/wiki/Grèce; IPA: Swiss German spelling rule as in row (ie = iə̯ like Mueter /ˈmuə̯tər/, ch = x, e = ə)
+    mdf: ["Грекмастор", "ˈɡrʲekmastor"],  // GiellaLT dict-mdf-eng, src/N_Prop_mdf2eng.xml "<l pos="N" type="Prop">Грекмастор</l> … <t pos="N" type="Prop">Greece (country)</t>" https://github.com/giellalt/dict-mdf-eng; IPA: Regular Cyrillic reading (грек + мастор 'land', like Германмастор). р before е is palatalized as in the row's style. Initial stress, as in the row's ˈtʲadʲa.
   },
 };

@@ -928,6 +928,9 @@ WORDS.tear = {
     abs: "eyewater",
     mwl: "lacrima",
     pafa: "plain",
+    th_isan: "eyewater",
+    azb: "eye",
+    dje: "plain",
   },
   routes: {
     eyewater: {"color":"#0891b2","emoji":"💧","en":"eye + water (air mata, 눈물, nước mắt)","ja":"目＋水（air mata, 눈물, nước mắt）","ko":"눈 + 물 (air mata, 눈물, nước mắt)","zh":"眼＋水（air mata、눈물、nước mắt）","yue":"眼＋水（air mata、눈물、nước mắt）","vi":"mắt + nước (air mata, 눈물, nước mắt)","th":"ตา + น้ำ (air mata, 눈물, nước mắt)","id":"mata + air (air mata, 눈물, nước mắt)","hi":"आँख + पानी (air mata, 눈물, nước mắt)","de":"Auge + Wasser (air mata, 눈물, nước mắt)","fr":"œil + eau (air mata, 눈물, nước mắt)","it":"occhio + acqua (air mata, 눈물, nước mắt)","es":"ojo + agua (air mata, 눈물, nước mắt)","pt":"olho + água (air mata, 눈물, nước mắt)","ru":"глаз + вода (air mata, 눈물, nước mắt)","uk":"око + вода (air mata, 눈물, nước mắt)","ar":"عين + ماء (air mata, 눈물, nước mắt)","he":"עין + מים (air mata, 눈물, nước mắt)","sw":"jicho + maji (air mata, 눈물, nước mắt)"},
@@ -1815,5 +1818,8 @@ WORDS.tear = {
     abs: ["aer mata", "aer mata"],  // Bahasa Ambon–English Dictionary (ed. Chaumont B. Devin), Univ. Pattimura online edition, archived 2026 "aer mata n. tears." http://web.archive.org/web/2026/https://dict.unpatti.ac.id/?page=1; IPA: Regular Ambon Malay spelling; the row already has aer /aer/
     mwl: ["lhágrima", "ˈʎaɣɾimɐ"],  // pt.wiktionary lhágrima (Mirandês) via kaikki.org ptwiktionary dump "lhágrima (mwl) noun: lágrima; plural lhágrimas" https://pt.wiktionary.org/wiki/lhágrima; IPA: Row orthography: lh = ʎ (lhibro /ˈʎiβɾu/), intervocalic g = ɣ (auga /ˈawɣɐ/), final a = ɐ; written accent marks the stress
     pafa: ["*himal-", "himal"],  // Tower of Babel, Afroasiatic database (afaset) "Proto-Afro-Asiatic: *himal- ; Meaning: tear (n.) ; Semitic: *hVmVl- 'shed tears'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/afaset&first=1&text_meaning=tear%20(n; IPA: reconstruction; * and - stripped
+    th_isan: ["น้ำตา", "nam˧˩taː˨˩"],  // Typhoon Isan Phonetic Dictionary 2025 (components) + the row's own water cell น้ำ /nam˧˩ "น้ำ n aː m ˧˩ ; ตา t aː ˨˩" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: ตา from Typhoon; น้ำ written nam˧˩ as in the row's water cell (Typhoon has a long vowel, naːm˧˩). The compound is not a headword, so mark this cell as weaker
+    azb: ["گؤز یاشی", "ɡøz jɑʃɯ"],  // English Wiktionary göz yaşı (Azerbaijani) + yaş (az-variant یاش, sense 'tear') "göz yaşı: [ˈɟœz jɑʃɯ] # tear (liquid produced from the eyes); yaş: {{az-variant|јаш|یاش}} ... # tear" https://en.wiktionary.org/wiki/göz_yaşı; IPA: Wiktionary IPA, with göz written ɡøz as in the row's eye cell گؤز. The Arabic spelling is built from the row's گؤز plus Wiktionary's یاش with ی for -ı, so the reviewer should check it
+    dje: ["mundi", "mundi"],  // Peace Corps Niger, Technical Language Manual: Zarma (ERIC ED402777), health vocabulary "tears / mundi / les larmes" https://archive.org/details/ERIC_ED402777; IPA: regular Zarma orthography (row convention)
   },
 };

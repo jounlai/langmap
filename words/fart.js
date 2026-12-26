@@ -453,6 +453,11 @@ WORDS.fart = {
     p_dra: "plain",
     pmng: "plain",
     cmg: "plain",
+    quy: "plain",
+    kxc: "plain",
+    p_ryu: "plain",
+    pmay: "plain",
+    ptai: "plain",
   },
   routes: {
     perd: {"color":"#2563eb","emoji":"🌍","en":"Indo-European *perd- (fart, Furz, πορδή, पाद)","ja":"印欧祖語 *perd- (fart, Furz, πορδή, पाद)","ko":"인도유럽 조어 *perd- (fart, Furz, πορδή, पाद)","zh":"原始印欧语 *perd- (fart, Furz, πορδή, पाद)","yue":"原始印歐語 *perd- (fart, Furz, πορδή, पाद)","vi":"tiếng Ấn-Âu nguyên thủy *perd- (fart, Furz, πορδή, पाद)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *perd- (fart, Furz, πορδή, पाद)","id":"Proto-Indo-Eropa *perd- (fart, Furz, πορδή, पाद)","hi":"आदि-भारोपीय *perd- (fart, Furz, πορδή, पाद)","de":"indogermanisch *perd- (fart, Furz, πορδή, पाद)","fr":"l'indo-européen *perd- (fart, Furz, πορδή, पाद)","it":"l'indoeuropeo *perd- (fart, Furz, πορδή, पाद)","es":"el indoeuropeo *perd- (fart, Furz, πορδή, पाद)","pt":"o indo-europeu *perd- (fart, Furz, πορδή, पाद)","ru":"индоевропейское *perd- (fart, Furz, πορδή, पाद)","uk":"індоєвропейське *perd- (fart, Furz, πορδή, पाद)","ar":"الهندية الأوروبية الأم *perd- (fart، Furz، πορδή، पाद)","he":"ההודו-אירופית *perd- (fart, Furz, πορδή, पाद)","sw":"Kihindi-Kiulaya asilia *perd- (fart, Furz, πορδή, पाद)"},
@@ -854,5 +859,10 @@ WORDS.fart = {
     p_dra: ["*pīt-", "piːt"],  // English Wiktionary, Reconstruction:Proto-Dravidian/pīt- (refs DL; DED 4167) "Verb # to fart. Alternative reconstructions *pitt-. Descendants Kurukh पीतना, Gondi పీత్, Kui ପୀତା, Telugu పిత్తు; References DED 4167"; IPA: ī = iː as in row *nīr → niːr; note the root is glossed as a verb (Telugu pittu is the noun)
     pmng: ["*huŋga-su", "huŋɡasu"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget) "Proto-Mongolian: *huŋga-su | Meaning: fart | Written Mongolian: uŋɣasu(n), uŋɣusu(n) (L 876) | Middle Mongolian: xuŋši'ut (pl.) (SH) | Khalkha: uŋgas(an) | Buriat: ungaha(n)"; IPA: reconstruction notation as printed (morpheme hyphen dropped in IPA)
     cmg: ["ᠤᠩᠭᠠᠰᠤ", "uŋɣasu"],  // StarLing Mongolic etymology database (EDAL), Written Mongolian form citing Lessing p. 876; Wiktionary Mongolian унгас 'flatulence' "Meaning: fart | Written Mongolian: uŋɣasu(n), uŋɣusu(n) (L 876)"; IPA: transliteration uŋɣasu read by the row's script rule (ɣ as in ᠵᠠᠭᠤ- dʒaɣu-)
+    quy: ["supi", "supi"],  // Parker et al., English-Quechua Dictionary (1964) "FART. pedo. S. Cuz: supi. Aya: supi" https://archive.org/details/micro_IA41153663_0442; IPA: Phonemic transcription of the Ayacucho dialect
+    kxc: ["duusuta", "ɗuːsuta"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "ɗuusuta (F) ɗuusuwwaa ‘fart’" https://hdl.handle.net/1887/20681; IPA: Source gives ɗ; the row writes implosive ɗ as d in the surface (diika /ɗiːka/)
+    p_ryu: ["*pe", "pe"],  // Thorpe (1983) Ryūkyūan Language History, p. 287, as given in Wiktionary Reconstruction:Proto-Ryukyuan/pe "Proto-Ryukyuan *pe — flatus, fart; from Proto-Japonic *pya; tone class B; reflexes Okinawan hī, Miyako pī, Yaeyama pī ... Ref: Thorpe 1983 p. 287" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/pe; IPA: Reconstruction notation used as printed. The row writes IPA as the starred form without the asterisk (e.g. *pi /pi).
+    pmay: ["*kiis", "kiːs"],  // Kaufman (2003) A Preliminary Mayan Etymological Dictionary (FAMSI), entry FART (pdf text line ~12948) "FART pM *kiis ~ *tziis ~ *tiis — MCH kiis s pedo; TUZ ki:s pedo; KCH kiis pedo; PQMp kiis 'pedo, ventoso' ..." http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman writes a double vowel for a long vowel. The row renders these as ː (sun *qʼiinh /qʼiːŋ). The first variant, *kiis, is taken.
+    ptai: ["*k.tɤt", "ktɤt"],  // en.Wiktionary Reconstruction:Proto-Tai/k.tɤtᴰ, which uses Pittayaporn's notation; also en.Wiktionary ตด (Thai), etymology "Proto-Tai *k.tɤtᴰ — # fart, flatus, flatulence; descendants Thai ตด, Lao ຕົດ, Shan တူတ်, Zhuang roet. Thai ตด: 'From Proto-Tai *k.tɤtᴰ (fart)'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Tai/k.t%C9%A4t%E1%B4%B0; IPA: Starred form as printed. The row drops the tone-category letters and the presyllable dot in the IPA, as in *k.tem /ktem and *ɟaːŋ (Wiktionary *ɟaːŋꟲ).
   },
 };

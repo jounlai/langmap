@@ -643,6 +643,14 @@ WORDS.chili = {
     dtp: "plain",
     lzz: "plain",
     chr: "plain",
+    kri: "pepper",
+    umb: "plain",
+    xsr: "other",
+    ho: "pepper",
+    mdf: "plain",
+    rup: "plain",
+    tcs: "chilli",
+    gay: "plain",
   },
   family2: {
     rw: "plain",
@@ -1230,5 +1238,13 @@ WORDS.chili = {
     dtp: ["hado", "hado"],  // Kadazan dictionary, SIL Webonary (webonary.org/kadazan) "hado pepper, chili lada ... Ahadaan i' mai disido iho' suup. He might add some chili to the soup." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=chili; IPA: Regular row orthography (letters = phonemes)
     lzz: ["პიპერი", "pʼipʼeri"],  // Turkish Wiktionary Lazca p̌ip̌eri; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: p̌ip̌eri — biber; Bucaklişi: biber Bot. piperi. Eng. pepper (Turkish biber = Capsicum pepper)" https://tr.wiktionary.org/wiki/p̌ip̌eri; IPA: Laz Latin→Georgian (p̌=პ); ejectives per row
     chr: ["ᎤᏥᎸ", "utsilə̃"],  // cherokeedictionary.net (rrd source) "ᎤᏥᎸ utsilv (utsịɂlv) — 'Cotton.; Hot pepper' (rrd)" https://www.cherokeedictionary.net/jsonsearch/en/pepper; IPA: Romanization utsilv with v = ə̃ as the row writes it (row cotton ᎤᏥᎸᎢ /utsilə̃i/)
+    kri: ["pɛpɛ", "ˈpɛpɛ"],  // Peace Corps Sierra Leone, Krio Language Manual (archive.org micro_IA41155169_0257) "pehpeh - pepper; 'Pehpeh sup — Pepper soup'; 'tumohs pehpeh — too much pepper'" https://archive.org/details/micro_IA41155169_0257; IPA: the manual writes ɛ as 'eh' (rehs = rice, lehk = like); standard Krio spelling pɛpɛ = /pɛpɛ/ [verifier: The manual has 'pehpeh - pepper' and 'Pehpeh sup', and standard Krio spelling is pɛpɛ. Row IPA puts a stress mark on words of two or more syllables (wata /ˈwata]
+    umb: ["olundungu", "olunduŋɡu"],  // Sanders & Fay, Vocabulary of the Umbundu Language (archive.org vocabularyumbun00faygoog) "Pepper, olundungu." https://archive.org/details/vocabularyumbun00faygoog; IPA: row writes ng as ŋɡ (okalunga /okaluŋɡa); ndungu is the Angolan word for hot pepper (cf. gindungo)
+    xsr: ["དམར་རྩི", "martsi"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.118; English index 'chili pepper' "དམར་རྩི། mārtsi [n.] chili pepper Etym.: དམར་རྩ་ རིལ། "bloody" खुर्सानी" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Romanization per the dictionary's guide (ts = unaspirated [ts]). The macron marks high tone, which the row drops. Tibetan spelling read off the page image.
+    ho: ["pepa", "pepa"],  // A Dictionary of Police Motu (Police Motu = Hiri Motu), English–Motu section "pepper, hot: pepa, aniani gauna ia siahu bada" https://archive.org/details/police-motu; IPA: Hiri Motu spelling is phonemic, read letter for letter as in the row (ranu /ranu).
+    mdf: ["борзи куфтол", "borzʲi kuftol"],  // GiellaLT dict-mdf-eng, src/N_mdf2eng.xml line 553 'борзи куфтол = hot pepper' "<l pos="N">борзи</l> … pepper; acid … <l pos="N">борзи куфтол</l> … <t pos="N">hot pepper</t>" https://github.com/giellalt/dict-mdf-eng; IPA: Regular Moksha Cyrillic reading (з before и = zʲ). Initial stress in each word, as in the row's ˈtʲadʲa. [verifier: The word is confirmed (GiellaLT: борзи куфтол = hot pepper). The draft's stress on ˈkuftol is not stated by any source. Moksha stress moves off a first syllable]
+    rup: ["ciushcã", "ˈtʃuʃkə"],  // GiellaLT dict-rup-ron (Aromanian–Romanian), src/all_rupron.xml "<c id="1">sf</c> <c id="2">ciushcâ</c> <c id="3">ardei iute</c>" https://github.com/giellalt/dict-rup-ron; IPA: Aromanian orthography: ci = tʃ, sh = ʃ, final â/ã = ə. The source spells the final vowel â; it is respelled ã to match the row (apã /ˈapə/). Penultimate stress, as in the row's ˈapə.
+    tcs: ["sili", "sili"],  // Shnukal 1988, Broken (PL C-107) "sili1 n. [Eng. chilli] chilli. English index: chilli. the sili1"; IPA: Phonemic orthography, row IPA = spelling
+    gay: ["lede", "lədə"],  // Thantawy R. et al. 1996, Kamus Bahasa Indonesia–Bahasa Gayo I "ca.bai n lede"; IPA: Row orthography rule: plain e → ə, é → e (row ate /atə/ vs até /ate/)
   },
 };

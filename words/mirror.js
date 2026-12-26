@@ -887,6 +887,12 @@ WORDS.mirror = {
     frr_amr: "speculum",
     eve: "plain",
     pqm: "plain",
+    rn: "plain",
+    hmn: "plain",
+    pnt: "plain",
+    tly: "plain",
+    kwk: "plain",
+    oar: "look",
   },
   family2: {
     ur: "glass",
@@ -1724,5 +1730,11 @@ WORDS.mirror = {
     frr_amr: ["speegel", "ˈspeːɡəl"],  // English Wiktionary (via kaikki.org), North Frisian entry speegel "speegel m (Föhr-Amrum) (plural speegler) — mirror; from Proto-West Germanic *spēgl < Latin speculum" https://en.wiktionary.org/wiki/speegel; IPA: Row's Öömrang spelling rules: ee = eː, unstressed e = ə (row fögel /ˈføːɡəl/, green /ɡreːn/)
     eve: ["ичимке̄вун", "itʃimkeːvun"],  // English Wiktionary (via kaikki.org), Even entry ичимкэвун "ичимке̄вун (icimkēwun) noun — mirror" https://en.wiktionary.org/wiki/ичимкэвун; IPA: Wiktionary transliteration icimkēwun, written in the row's style (ч = tʃ, в = v as in ме̄вун /meːvun/)
     pqm: ["punicahkomat", "punitʃahkomat"],  // Peskotomuhkati-Wolastoqey Language Portal, keyword 'mirror' "punicahkomat — mirror — mirror" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=4673; IPA: row orthography (c=tʃ as in wocawson /wotʃawson)
+    rn: ["icirore", "itʃiːɾoɾe"],  // matana.de Kirundi–English dictionary "mirror ▶ icīrori, icīrore, irore; icīrore (ivy-) class 4 ▶ 1. mirror, 2. (in pl.) glasses, spectacles" https://www.matana.de/index1.php?deep&q=mirror; IPA: Macron = long vowel, as the row's feather iryoya /iɾjoːja/ from the same dictionary; c = tʃ (icuma /itʃuma/); r = ɾ
+    hmn: ["tsom iav", "tʂɔ˨˩ˀ ia˨˦"],  // WOLD (Ratliff, White Hmong), meaning 'the mirror'; English Wiktionary White Hmong 'tsom iav' (via kaikki.org) "WOLD: WhiteHmong | the mirror | tsom iav | tʃ o ²¹³ + i/j a ³⁴; Wiktionary: tsom iav noun 'mirror' /t͡ʂɒ˩̰.ʔiə̯˧˦/" https://kaikki.org/dictionary/White%20Hmong/; IPA: Wiktionary IPA; written in the row's style: ts→tʂ (tsib tʂi˥), -m ˨˩ˀ (tom tɔ˨˩ˀ), -v ˨˦ (miv mi˨˦)
+    pnt: ["αϊνά", "aiˈna"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4494 (also listed under Modern Greek καθρέφτης, meaning id 4537) "αϊνά (η) [Ουσιαστικό] Γραφή στην Ποντιακή: αϊνά Προφορά: αϊνά — καθρέφτης; Προέλευση: τουρκική; Ιδίωμα: Τραπεζούντας; Παράδειγμα: Όλεν τερεί σην αϊνάν. Συνώνυμα: καθήτρια" https://linguapontica.gr/word/?id=4494; IPA: Greek orthography; diaeresis ϊ = separate vowel /i/; accent marks the stress
+    tly: ["ovəynə", "ovəjnə"],  // Russian Wiktionary, Talysh entry овәјнә (kaikki.org ruwiktionary Talysh extract) "овәјнә (Талышский, существительное) — зеркало" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Cyrillic Talysh о-в-ә-ј-н-ә transliterated one-to-one into the row's Latin (ә=ə, ј=y /j/), the same way as earlier tly cells (папү → papü)
+    kwk: ["ha̱nx̱at̕si", "hənχatsʼi"],  // FirstVoices Kwak̓wala dictionary, entry 14ae5b80-eeef-480d-83e5-09c2aec5d5f1 "ha̱nx̱at̕si — mirror (cf. ha̱nx̱'id 'look at yourself in the mirror')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/14ae5b80-eeef-480d-83e5-09c2aec5d5f1; IPA: row rule: a̱→ə, x̱→χ, t̕s→tsʼ (row ʼwat̕si /ʔwatsʼi/)
+    oar: ["מחזי", "maħziː"],  // Comprehensive Aramaic Lexicon (CAL), entry mḥzy, mḥzytˀ "mḥzy, mḥzytˀ (maḥzī, maḥzīṯā) n.f. mirror; sight ... 1 mirror OfA Eg, JLAtg, PTA, CPA, Sam, Syr" https://cal.huc.edu/oneentry.php?lemma=mxzy%20N&cits=all; IPA: CAL lemma vocalisation maḥzī. CAL labels it Official Aramaic of Egypt; no Old Aramaic proper citation is printed
   },
 };

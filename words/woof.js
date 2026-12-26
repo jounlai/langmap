@@ -315,5 +315,7 @@ WORDS.woof = {
     liv: ["auh-auh", "ɑuh ɑuh"],
     csb: ["hau", "xaw"],  // pl.wiktionary entry 'hau' (język kaszubski, wykrzyknik = hau) "hau ({{język kaszubski}}) ... wykrzyknik : (1.1) hau" https://pl.wiktionary.org/wiki/hau; IPA: Kashubian h=x (as ch: chléb /xlep), u after vowel = w
     so: ["wahwah", "wahwah"],  // Zorc & Osman, Somali-English Dictionary, 2nd revised and expanded edition (1991) "wahwah (-da) n-f bark of a dog" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography (h = /h/, w = /w/), as the row writes biyo /bijo/. Note: the dictionary lists it as an onomatopoeic noun 'bark of a dog'.
+    tyv: ["хөг-хөг", "xøɣ xøɣ"],  // Tenishev (ed.), Тувинско-русский словарь (1968) "хөг-хөг звукоподражание лаю собаки гав-гав." https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: Regular Tuvan Cyrillic reading: х = x, ө = ø, final г = ɣ (row суг /suɣ/). Written as two words in the IPA, like the ru cell гав-гав /ɡaf ɡaf/.
+    mdf: ["ав-ав", "av av"],  // GiellaLT dict-mdf-rus, src/Onom_mdfrus.xml "<l pos="Onom">ав-ав</l> звукоподр. гав-гав; ав-ав увай пинесь — гав-гав лает собака" https://github.com/giellalt/dict-mdf-rus; IPA: Regular Cyrillic reading, two words in the IPA like the ru cell гав-гав /ɡaf ɡaf/.
   },
 };

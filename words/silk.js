@@ -881,6 +881,8 @@ WORDS.silk = {
     blk: "plain",
     lep: "plain",
     p_kor: "plain",
+    p_jpn: "kinu",
+    pmh: "patta",
   },
   routes: {
     seta: {"color":"#2563eb","emoji":"🏛️","en":"Latin sēta (seda, soie, seta)","ja":"ラテン語 sēta (seda, soie, seta)","ko":"라틴어 sēta (seda, soie, seta)","zh":"拉丁语 sēta (seda, soie, seta)","yue":"拉丁語 sēta (seda, soie, seta)","vi":"tiếng Latinh sēta (seda, soie, seta)","th":"ภาษาละติน sēta (seda, soie, seta)","id":"bahasa Latin sēta (seda, soie, seta)","hi":"लातिन sēta (seda, soie, seta)","de":"lateinisch sēta (seda, soie, seta)","fr":"le latin sēta (seda, soie, seta)","it":"il latino sēta (seda, soie, seta)","es":"el latín sēta (seda, soie, seta)","pt":"o latim sēta (seda, soie, seta)","ru":"латинское sēta (seda, soie, seta)","uk":"латинське sēta (seda, soie, seta)","ar":"اللاتينية sēta (seda، soie، seta)","he":"הלטינית sēta (seda, soie, seta)","sw":"Kilatini sēta (seda, soie, seta)"},
@@ -1727,5 +1729,7 @@ WORDS.silk = {
     blk: ["ထီႏထူး", "tʰi˥˥ tʰu˥˧"],  // STEDT lexicon, Pa-O, source DBS-PaO (D. B. Solnit, Pa-O lexicon); corroborated by GHL-PPB (Luce, Phases of Pre-Pagan Burma) Northern Pa-O tʻi²tʻu² "Pa-O | thí thû | silk | DBS-PaO; Pa-O (Northern) | tʻi²tʻu² | silk | GHL-PPB E.31" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&languagenames.language=Pa-O; IPA: Same DBS-PaO tone system the row already follows: DBS mé 'fire' = row မေႏ me˥˥ (acute → ႏ, ˥˥), mɤ̂ 'mother' = row မွိုး mə˥˧ (circumflex → း, ˥˧), thì 'water' = row ထီ tʰi̤˧˩; row ကတူႏ tu˥˥ / ရူး ru˥˧ give the ူ spellings. Compound written without space in script, with space in IPA (row သေင်ႏမွူး).
     lep: ["ᰊᰩᰲ", "tɔr"],  // STEDT lexicon, Lepcha, source HP-GL = Heleen Plaisier, A Grammar of Lepcha (2007), glossary "Lepcha | tór | silk | HP-GL" https://stedt.johnblowe.com/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&languagenames.language=Lepcha; IPA: Plaisier's romanisation maps onto the row's script and IPA: HP-GL ʔá◦tsóm 'hair' = row ᰣᰦᰗᰩᰮ ʔatsɔm (ó = ᰩ /ɔ/), ʔá◦nyúr 'ear' = row ᰉᰫᰲ ɲur (final r = ᰲ). So tór → ᰊ + ᰩ + ᰲ = /tɔr/.
     p_kor: ["*kip", "kip"],  // Starostin, StarLing Korean etymology database (koret; Nam 82, KED 282) "Proto-Korean: *kīp ... Meaning: silk Russian meaning: шелк Modern Korean: kīp Middle Korean: kīp" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&first=1&text_meaning=silk&method_meaning=substring; IPA: Reconstruction as printed, length mark dropped as in the row's *man(h)- (Starostin *mān(h)-)
+    p_jpn: ["*kinu", "kinu"],  // Starostin, StarLing Japanese etymology database (EDAL) "Proto-Japanese: *kìnú Meaning: silk; cloth, robe. Old Japanese: kjinu; Middle Japanese: kìnú; Tokyo: kínu. Comments: JLTT 451." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fjapet&first=1&text_meaning=silk&method_meaning=substring; IPA: Reconstruction as printed, with the pitch marks dropped as the row does for EDAL forms (*tá -> *ta)
+    pmh: ["पट्ट", "paʈːa"],  // English Wiktionary Prakrit 𑀧𑀝𑁆𑀝 (kaikki dump) "𑀧𑀝𑁆𑀝 (paṭṭa, पट्ट) noun, masculine: silk; clothing; strip of cloth, band; turban. Inherited from Sanskrit पट्ट (paṭṭa, 'woven cloth, silk')" https://en.wiktionary.org/wiki/𑀧𑀝𑁆𑀝; IPA: regular Devanagari reading; geminate as ː as in the row (सक्करा /sakːaraː/)
   }
 };

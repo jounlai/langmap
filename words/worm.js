@@ -680,6 +680,23 @@ WORDS.worm = {
     p_ryu: "plain",
     xng: "plain",
     p_hmx: "plain",
+    umb: "plain",
+    kg: "plain",
+    lua: "plain",
+    pnt: "plain",
+    bzj: "wrmis",
+    cab: "plain",
+    lbj: "plain",
+    ykg: "plain",
+    ckt: "plain",
+    tkl: "plain",
+    pmt: "plain",
+    frr_amr: "wrmis",
+    pot: "plain",
+    abe: "plain",
+    p_kor: "plain",
+    okz: "plain",
+    ota: "kurt",
   },
   family2: {
     uk: "plain",
@@ -1331,5 +1348,22 @@ WORDS.worm = {
     p_ryu: ["*mosi", "mosi"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/mosi (Etymology 2) "From Proto-Japonic *mosi ('insect, bug; worm'). Noun # insect, bug # worm; descendants Okinawan 虫 mushi, Miyako musï, Yonaguni muchi"; IPA: reconstruction notation as printed
     xng: ["ᠬᠣᠷᠣᠬᠠᠢ", "qoroqaj"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *koro-kai | Meaning: worm, insect | Written Mongolian: qoroqai (L 970) | Middle Mongolian: qoroxai (HY 12), qorɣi (IM), qoraɣaj (MA)"; IPA: Hua-yi yiyu form qoroqai; q kept as in row ᠬᠠᠷ᠎ᠠ / qara
     p_hmx: ["*N-cuŋ", "ncuŋ"],  // Ratliff 2010, Hmong-Mien Language History, via ABVD Proto-Hmong-Mien (language 739) "739-107_wormearthworm-1 | 107_wormearthworm | *N-cuŋ | earthworm" https://abvd.eva.mpg.de/austronesian/language.php?id=739; IPA: Reconstruction letters as IPA; N- prefix written n as the row's *N-təu /ntəu and *N-poˣ /npo; tone A unmarked
+    umb: ["epuka", "epuka"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Worm, epuka. (also: Angleworm, esunjulu.)" https://archive.org/details/vocabularyofumbu00sand; IPA: Row orthography: letters read as written.
+    kg: ["nsalu", "nsalu"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (1887), both sides "Worm, n., nsalu, 2 ; niania, 6 ... / Nsalu, 2, n., earthworm." https://archive.org/details/dictionarygramma00bent; IPA: Row orthography: letters read as written.
+    lua: ["munyenga", "muɲeŋɡa"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906), Luba-English side "Munyenga, 2, n., earthworm." https://archive.org/details/grammaranddicti00missgoog; IPA: Row rules ny = ɲ and ng = ŋɡ.
+    pnt: ["σκωλέκ", "skoˈlek"],  // linguapontica.gr, entry σκωλέκ (το), sources: Λεξικό Αθανασιάδη; Λεξικό της Ποντιακής Διαλέκτου – Κηρυκόπουλος "σκωλέκ (το) Γραφή στην Ποντιακή: σκωλέκ' Προφορά: σκωλέκ — σκουλίκι ... σκουλήκι (Κηρυκόπουλος). Προέλευση: από την αρχαία λέξη σκώληξ" https://linguapontica.gr/word/?id=6144; IPA: The dictionary gives the pronunciation as «σκωλέκ». The surface drops the apostrophe, as the row does elsewhere (ποδάρ, λαζούδ). The IPA follows the row's Greek reading.
+    bzj: ["wom", "wom"],  // Belize Kriol NT (ebible.org bzj), Mark 9:48 "MAR 9:48 'di wom dehn neva ded, ahn di faiya neva owt'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Phonemic orthography, short o as in lov /lov/
+    cab: ["heweraú", "heweˈɾau"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary (archive.org garudia) "'heweraú (he-we-raú), n.' aligned with 'worm, n.'; also 'maggot, n. heweraú (he-we-raú), n. gusano, n.'; 'angle worm, n. héweraú (hé-we-raú) irid. lombrís'" https://archive.org/details/garudia; IPA: Dictionary syllabification he-we-ra-ú; the acute ú is stressed; r=ɾ [verifier: Garüdia confirms 'heweraú (he-we-raú), n.' lines up with 'worm, n.', and the inline entry reads 'maggot, n. heweraú (he-we-raú), n. gusano'. The IPA is wrong, t]
+    lbj: ["བུ་ཙིག", "butsik"],  // Ladakhi Bible (ebible.org lbj), Mark 9:48 "MAR 9:48 'ཤའ༌ ཟའ༌ཁན༌ནི༌ བུ༌ཙིག༌གུན༌ མ༌ནེ༌ མི༌ཤི༌' (the flesh-eating worms never die)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based; final ག = k, as in མིག /mik/
+    ykg: ["көдьэ", "kødʲe"],  // English Wiktionary, Northern (Tundra) Yukaghir 'көдьэ' (from Proto-Yukaghir *könčʼə) "көдьэ (köd̦e) noun — 1. worm 2. insect, bug 3. ant, bee" https://en.wiktionary.org/wiki/%D0%BA%D3%A9%D0%B4%D1%8C%D1%8D; IPA: Transliteration köd̦e. The row writes palatals with ʲ (mother эньиэ /enʲeː/), so дь = dʲ, ө = ø, э = e.
+    ckt: ["кымъыкым", "kəmʔəkəm"],  // Russian Wiktionary (via kaikki.org ruwiktionary extract), Chukchi 'кымъыкым' "кымъыкым — сущ. — червь" https://ru.wiktionary.org/wiki/%D0%BA%D1%8B%D0%BC%D1%8A%D1%8B%D0%BA%D1%8B%D0%BC; IPA: The row's Cyrillic rules: ы→ə (water мимыԓ /miməɬ/) and the hard/soft sign before a vowel→ʔ (mother ытԓьа /ətɬʔa/)
+    tkl: ["anufe", "anufe"],  // POLLEX-Online (Greenhill, Clark & Biggs), Tokelau reflex of AN.QANUFE "Tokelau | AN.QANUFE | Anufe | Caterpillar, worm" https://pollex.org.nz/search/?field=entry&query=worm; IPA: Polynesian orthography is phonemic, and the row writes IPA = spelling (water vai /vai/)
+    pmt: ["toke", "toke"],  // POLLEX-Online (Greenhill, Clark & Biggs), Tuamotu reflex of CE.TOKE.1B "Tuamotu | CE.TOKE.1B | Toke | Worm" https://pollex.org.nz/search/?field=entry&query=worm; IPA: Polynesian orthography is phonemic, and the row writes IPA = spelling (fire ahi /ahi/)
+    frr_amr: ["wörem", "ˈvørəm"],  // English Wiktionary, North Frisian 'wörem' (labelled Föhr-Amrum) "wörem m (plural wörmer) — (Föhr-Amrum) worm. From Old Frisian werm, from Proto-Germanic *wurmiz." https://en.wiktionary.org/wiki/w%C3%B6rem; IPA: The row's own spelling rules: w→v and short ö→ø (wöning /ˈvønɪŋ/, köning /ˈkønɪŋ/), unstressed e→ə (fögel /ˈføːɡəl/), first-syllable stress
+    pot: ["shgenawesh", "ʃɡənawəʃ"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "worm | Noun | shgenawesh; earth worm | Noun | shgenawesh" https://www.potawatomidictionary.com/; IPA: Regular row orthography: sh = ʃ, e = ə
+    abe: ["skoks", "skoks"],  // Joseph Laurent, New familiar Abenakis and English dialogues (1884), archive.org cihm_08895 "Skoks. 1 | A worm. (in the reptile list: Skog. A serpent; a snake. … Skoks. A worm.)" https://archive.org/details/cihm_08895; IPA: Regular orthography, every letter = its IPA value, as other Laurent-sourced cells in the row
+    p_kor: ["*tiroŋ", "tiroŋ"],  // Starostin, StarLing Korean etymology database (koret, EDAL), citing Liu 260, KED 1529 "Proto-Korean: *tīroŋ Meaning: worm, earth-worm Russian meaning: червь, земляной червь Modern Korean: čīrǝŋi Middle Korean: tiroŋ'i, tirjoŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=worm&method_meaning=substring; IPA: Starostin's notation with vowel length dropped, as the row drops it elsewhere (*kōm → *kom). Same word as the modern Korean cell 지렁이.
+    okz: ["តង្កុ", "ɗəŋˈkuː"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer, s.v. taṅku "taṅku /ɗəŋˈkuː ~ ɗəŋˈkɯːw/. [Ang. taṅkū ~ taṅku ~ taṅkuv; mod. ដង្កូវ ... 'n. grub, larva, caterpillar; maggot, worm' ...]. 1. n. Maggot, grub; worm."; IPA: Jenner's phonemic transcription (first variant). The surface writes the transliteration taṅku in Khmer script.
+    ota: ["قورت", "kurt"],  // English Wiktionary, Ottoman Turkish قورت (kaikki.org dump) "قورت • (kurt) (definite accusative قوردی (kurdu), plural قورتلر (kurtlar)) noun: worm, any generally tubular invertebrate of the annelid phylum. Inherited from Proto-Turkic *kūrt"; IPA: Romanization kurt given by the entry. It is one syllable, so there is no stress mark, as in the row's su and hep. Wiktionary is the only source opened for this cell.
   }
 };

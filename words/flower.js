@@ -796,6 +796,10 @@ WORDS.flower = {
     egy_dem: "plain",
     sukh: "plain",
     txg: "plain",
+    tcs: "flos",
+    koi: "plain",
+    wym: "blomo",
+    xct_litpr: "mentog",
   },
   family2: {
     ku: "gul",
@@ -1562,5 +1566,9 @@ WORDS.flower = {
     egy_dem: ["ḥrrj", "hreːre"],  // Coptic Dictionary Online etymology block for C6808 ϩⲣⲏⲣⲉ, linking TLA Demotic lemma d4237 "C6808 ϩⲣⲏⲣⲉ 'flower'; etym: egy_lemma ḥrr.t, demo_num d4237, demo_lemma ḥrrj, english 'flower', german 'Blume; Blüte'"; IPA: Coptic reflex ϩⲣⲏⲣⲉ /hreːre (as the cop row writes it)
     sukh: ["ดอกไม้", "ʔdɔːk maːj"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "มีพนมเบี้ย มีพนมหมาก มีพนมดอกไม้ (original transcription: มพนํดอกไม๋)"; IPA: the row's regular reading rule: ด = /ʔd/ (ดี /ʔdiː), ไม้ = /maːj/ as the row already writes it; a two-syllable compound written with a space as in ลูกสาว /luːk saːw
     txg: ["𗤻", "wja˧"],  // English Wiktionary, Tangut 𗤻 (kaikki extract), with the derived term 𗤻𗑗 "𗤻 character: flower. Derived: 𗤻𗑗 *wjạ¹ sej¹"; IPA: reading *wjạ¹ from the source's derived compound; tone 1 written ˧ and vowel diacritics dropped, as the row does (𗜐 mə̱¹ → mə˧)
+    tcs: ["plawa", "plawa"],  // Shnukal 1988, Broken (PL C-107), dictionary "plawa2 n. [Eng. flower] flower. plawaplawa sat flowered shirt" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    koi: ["дзоридз", "dʑoridʑ"],  // Russian Wiktionary (via kaikki.org ruwiktionary), Коми-пермяцкий entry дзоридз "дзоридз (существительное, коми-пермяцкий): цветок" https://ru.wiktionary.org/wiki/дзоридз; IPA: regular Komi Cyrillic orthography: дз = /dʑ/ (row син /ɕin, шонді /ˈʃondi)
+    wym: ["błim", "bwim"],  // Polish Wiktionary (język wilamowski), via kaikki.org plwiktionary extract "błim (wilamowski) rzeczownik: 'kwiat; kwiat, kwitnąca roślina ozdobna; kwiat, roślina doniczkowa'; variants błīm, błyjm" https://pl.wiktionary.org/wiki/błim; IPA: Row's spelling rules: ł = /w/ (śłöfa /ˈʃwøfa/), i = /i/; monosyllable without a stress mark
+    xct_litpr: ["མེ་ཏོག", "meto"],  // English Wiktionary, Tibetan མེ་ཏོག (kaikki.org Tibetan extract) "མེ་ཏོག noun: flower, blossom; smallpox. IPA /*me.tok/, Lhasa /me˩˨.to˥˨/" https://kaikki.org/dictionary/Tibetan/; IPA: Lhasa reading with tones dropped, as the row does (ནག་པོ nako, སྐམ་པོ kampo). Final -g is silent in this reading
   }
 };

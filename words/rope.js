@@ -714,6 +714,14 @@ WORDS.rope = {
     pkar: "plain",
     p_kor: "plain",
     pafa: "plain",
+    nus: "plain",
+    pag: "plain",
+    tem: "plain",
+    myp: "plain",
+    kmh: "plain",
+    rtm: "plain",
+    ohu: "plain",
+    en_em: "raipaz",
   },
   family2: {
     sr: "plain",
@@ -1401,5 +1409,13 @@ WORDS.rope = {
     pkar: ["*bac̣-", "batsʼ"],  // Starostin, StarLing Kartvelian etymology database (kartet) "Proto-Kartvelian: *bac̣- ... Russian meaning: веревка English meaning: rope Georgian: bac̣ari; bac̣ḳi 'dünner Faden'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction as printed; c̣ = tsʼ as in the row's *c̣q̇al- /tsʼqʼal
     p_kor: ["*pa", "pa"],  // Starostin, StarLing Korean etymology database (koret; KED 701) "Proto-Korean: *pa ... Meaning: rope, string Russian meaning: веревка Modern Korean: pa" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction notation as printed
     pafa: ["*sib-", "sib"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *sib- Meaning: rope Semitic: *šibb- 'belt' 1, 'rope, thin cloth' 2 East Chadic: *sib- 'rope' 1 ... High East Cushitic: *sib- 'string, rope'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=rope&method_meaning=substring; IPA: Reconstruction notation as printed
+    nus: ["rok", "rok"],  // Rosetta Project, Nuer Swadesh List "rope: rok" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Regular Nuer orthography
+    pag: ["lubir", "luˈbir"],  // Rosetta Project, Pangasinan Swadesh List "rope: lobír" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Rosetta stress-marked form; o → u as in row danum
+    tem: ["ra-beŋa", "rabeŋa"],  // Rosetta Project, Temne Swadesh List "rope: r˗abéŋa; rope: rɑ˗beŋɑ" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription
+    myp: ["tioiai", "tioiai"],  // fr.wiktionary 'tioiai' (Pirahã), collected by Daniel L. Everett "tioiai (nom commun) : Corde. / Ligne." https://fr.wiktionary.org/wiki/tioiai; IPA: orthography rule: all letters map to the same IPA symbol (as in the row's taahoasi /taahoasi/)
+    kmh: ["mñ", "məɲ"],  // Pawley & Bulmer 2011, A Dictionary of Kalam, English–Kalam finderlist "rope – mñ ; length of rope – mñ bol ; piece of rope – mñ day" https://openresearch-repository.anu.edu.au/handle/1885/209981; IPA: the row's own reading of mñ in rain 'mñmon' /məɲmon/
+    rtm: ["lū", "luː"],  // Howard et al., English–Rotuman wordlist based on Churchward 1940 "rope lu lū" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: Churchward's macron marks a long vowel: ū = uː
+    ohu: ["kötél", "køteːl"],  // Új magyar etimológiai szótár (ÚESz), entry köt, derivative ~él "Sz: ~él 1086 ? [szn.] (PRT. 8: 270) ... 1372 u./ 'vastag zsineg, madzag | Seil, Strick' (JókK. 60)" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: Hungarian orthography as the row reads it (ö = ø, é = eː, as in kenyér /kɛɲeːr/)
+    en_em: ["rope", "roːp"],  // King James Bible 1611 (original spelling), Judges 16:11-12, Open Bible Data KJB-1611 "If they bind me fast with newe ropes that neuer were occupied ... Delilah therfore tooke new ropes, and bound him therewith" https://freely-given.org/OBD/KJB-1611/byC/JDG_C16.htm; IPA: Row-regular Early Modern English: ME long open o = oː (bone /boːn/)
   }
 };

@@ -1024,6 +1024,10 @@ WORDS.blue = {
     wic: "grue",
     lep: "distinct",
     fax: "distinct",
+    mey: "grue",
+    gwc: "distinct",
+    pmay: "grue",
+    txg: "distinct",
   },
   routes: {
     "distinct": {"color": "#2563eb", "emoji": "🔵", "en": "blue has its own word", "ja": "青に専用の語", "ko": "파랑에 고유한 낱말", "zh": "蓝有专词", "yue": "藍有專詞", "vi": "lam có từ riêng", "th": "น้ำเงินมีคำเฉพาะ", "id": "biru punya katanya sendiri", "hi": "नीले का अपना शब्द", "de": "eigenes Wort für Blau", "fr": "le bleu a son mot", "it": "il blu ha una parola propria", "es": "el azul tiene palabra propia", "pt": "o azul tem palavra própria", "ru": "у синего своё слово", "uk": "синій має власне слово", "ar": "للأزرق كلمته الخاصة", "he": "לכחול מילה משלו", "sw": "buluu lina neno lake"},
@@ -2006,5 +2010,9 @@ WORDS.blue = {
     wic: ["kawʔac", "kawʔats"],  // Parks, Douglas R. 1979. The Northern Caddoan Languages: Their Subgrouping and Time Depths. Nebraska History 60:197–213, Table 3 (100-word list; Wichita data from David S. Rood), no. 81 "kawʔac" https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1979NorthernLang.pdf; IPA: same form as the row's green kawʔac /kawʔats (one grue term)
     lep: ["ᰑᰪᰵᰑᰧᰵ", "fɯŋfiŋ"],  // French Wiktionary ᰑᰪᰵᰑᰧᰵ (lepcha), ref. Plaisier 2007; Catégorie:Couleurs en lepcha "'''ᰑᰪᰵᰑᰧᰵ''' ''fungfing'' {{pron|fɯŋ.fiŋ|lep}} # Bleu." https://fr.wiktionary.org/wiki/ᰑᰪᰵᰑᰧᰵ; IPA: Source IPA /fɯŋ.fiŋ/ with syllable dot removed to match row style (good /ʔarjum/)
     fax: ["azul", "aˈθul"],  // Valeš, Diccionariu de A Fala (2022) "azul (pl. azulis) adj., m. [LMV] azul" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: The guide says consonants shared with Castilian keep Castilian values (z=/θ/); final stress
+    mey: ["أخضر", "ˈaxðˤar"],  // Basic English-Hassaniya Dictionary, page 10 (leaf n13), page image checked "Blue : Akhdhar أخضر (and Green : Akh-dhar, page 36)" https://archive.org/details/eng-hass-dict-a-z; IPA: Same word and IPA as the row's green أخضر /ˈaxðˤar/; one term covers blue and green
+    gwc: ["نِیل", "niːl"],  // SIL Webonary, Gawri dictionary (gawri), entry نِیل "نِیل H(L) adj نیلا blue" https://cloud-api.webonary.org/v1/search/entry/gawri?text=blue; IPA: row rule: ِی = iː
+    pmay: ["*raʔx", "raʔʃ"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section GREEN, p. 225 "GREEN / pM *ra7x — YUK ya7x aj verde; EpM(Ch) <ya-xa, ya-GREEN> /yax/ green, blue; CHR yaxax azul [OKMA]; TZE yax verde; QAN yax verde" http://www.famsi.org/reports/01051/pmed.pdf; IPA: same as the row's own green cell *raʔx /raʔʃ (Kaufman 7 = ʔ, x = ʃ). The definition gives the single blue-green term where there is one; the Epigraphic Mayan gloss 'green, blue' and Ch'orti' 'azul' show the term covered blue
+    txg: ["𗍎", "pja˧"],  // English Wiktionary 𗍎 (Tangut), txg-pron, with Wenhai reference L27.251 "Pronunciation (Gong Hwang-cherng): *pja¹ (Li Fanwen 2008): *pja¹ ... adjective: deep blue; teal; turquoise. Compounds 𗍎𗄱 (*pja¹ pjij¹)" https://en.wiktionary.org/wiki/𗍎; IPA: Gong's reading pja with tone 1 written ˧, as the row writes tone 1 (𗜐 mə˧, 𗴺 mja˧). Note for the reviewer: the gloss is 'deep blue / teal'. Please check that this is the basic blue term.
   },
 };

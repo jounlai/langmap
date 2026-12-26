@@ -843,6 +843,23 @@ WORDS.meat = {
     mjg: "mikan",
     ybe: "at",
     pmh: "mems",
+    th_isan: "plain",
+    ko_bus: "kogi",
+    ko_jl: "kogi",
+    seh: "nyama",
+    new: "plain",
+    tdd: "plain",
+    kjg: "plain",
+    ses: "plain",
+    gwc: "mems",
+    kj: "plain",
+    cay: "plain",
+    kwk: "plain",
+    car: "plain",
+    jup: "plain",
+    ohu: "plain",
+    egy_dem: "plain",
+    otk: "at",
   },
   family2: {
     tl: "caro",
@@ -1666,5 +1683,22 @@ WORDS.meat = {
     mjg: ["maha", "maxa"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | meat (n.) | maxa (Minhe: mugha)" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets x = /x/, which the row's orthography writes h (Robbeets xara → row hara /xara/)
     ybe: ["jet", "jet"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), West Yugur "WestYugur | meat (n.) | yet" https://github.com/lexibank/robbeetstriangulation; IPA: Robbeets y written j in the row
     pmh: ["मंस", "maŋsa"],  // English Wiktionary, Prakrit entry 𑀫𑀁𑀲 maṃsa, Devanagari मंस (kaikki.org Prakrit dump; Maharastri declension table) "𑀫𑀁𑀲 (maṃsa) noun: flesh, meat" https://en.wiktionary.org/wiki/𑀫𑀁𑀲; IPA: Romanization maṃsa from the source. Anusvara before a sibilant is shown as a nasal vowel. Devanagari transliteration is regular. [verifier: The word is confirmed: noun 'flesh, meat', Devanagari form मंस. The IPA is wrong for this row. The row writes anusvara before a sibilant as a velar nasal, as in]
+    th_isan: ["ซิ้น", "sin˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ดร.ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ซิ้น แปลว่า เนื้อ เนื้อวัวเรียก ซิ้นงัว ... ซิ้น ภาษาอังกฤษ : meat, flesh. ; Typhoon: [ซิ้น]<ชิ้น> s i n ˧˩" https://esan108.com/dict/view/ซิ้น; IPA: Typhoon Isan dictionary IPA, the row's notation
+    ko_bus: ["괴기", "kweɡi"],  // 우리말샘 (opendict.korean.go.kr), entry 괴기「006」 "괴기 「006」 「명사」 「방언」 ‘고기’의 방언(강원, 경남, 전북, 충청)." https://opendict.korean.go.kr/search/searchResult?query=괴기; IPA: Regular hangul reading in the style the dialect rows already use (ko_jl 물괴기 = mulɡweɡi; ko_jeju 궤기 = kweɡi). 경남 covers Busan.
+    ko_jl: ["괴기", "kweɡi"],  // 우리말샘 (opendict.korean.go.kr), entry 괴기「006」 "괴기 「006」 「명사」 「방언」 ‘고기’의 방언(강원, 경남, 전북, 충청)." https://opendict.korean.go.kr/search/searchResult?query=괴기; IPA: Regular hangul reading. The row already writes fish as 물괴기 = mulɡweɡi. 전북 is in Jeolla.
+    seh: ["nyama", "ɲama"],  // Anderson, W.G. (1897) An Introductory Grammar of the Sena Language; Torrend (1900) Grammatica do Chisena "Anderson: 'Nyama ya ku-gona masiku. Meat left from yesterday'; 'nyama, 3, an edible animal'; Torrend: 'Carne cozida — Nhama i-a kup'ika'" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: Orthography: ny = /ɲ/ (Torrend spells it nh), as in the row's other ny- words
+    new: ["ला", "laː"],  // Rosetta Project, Newar Swadesh List (archive.org rosettaproject_new_swadesh-1) ""meat: la:"" https://archive.org/details/rosettaproject_new_swadesh-1; IPA: Long ā = aː as in the row (मां /mãː, बःलाः /bəːlaː)
+    tdd: ["ᥟᥤᥰ", "ʔi˥"],  // Luo Yongxian 1999, A Dictionary of Dehong (Pacific Linguistics C-145) ""/?i2/, Meat, flesh. Also lə."" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Luo tone 2 = mark ᥰ, written ˥ in the row; ᥟ = ʔ as in the row's ᥟᥤᥒᥔᥢᥱ ʔiŋ˧san˩
+    kjg: ["ʔah", "ʔah"],  // Rosetta Project, Khmu Swadesh List (archive.org rosettaproject_kjg_swadesh-1) ""meat: ah; meat: ʔah" (two sources agree)" https://archive.org/details/rosettaproject_kjg_swadesh-1; IPA: Phonemic form; the row writes Khmu in IPA-like spelling (water ʔom, eat mah, which match this list)
+    ses: ["ham", "ham"],  // Rosetta Project, Songhay Koyraboro Senni Swadesh List (archive.org rosettaproject_ses_swadesh-1) ""meat: ham"" https://archive.org/details/rosettaproject_ses_swadesh-1; IPA: Phonemic spelling as in the row (haŋ /haŋ, tondi /tondi)
+    gwc: ["ماس", "mɑːs"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "ماس H nmasc گوشت meat" https://cloud-api.webonary.org/v1/search/entry/gawri?text=meat; IPA: Row orthography: a plain medial alif is ɑː (row fire انگار /aŋɑːr/).
+    kj: ["ombelela", "ombelela"],  // H. Tönjes 1910, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (archive.org wrterbuchderov00toenuoft), examples under several entries "ombelela oja mbuta das Fleisch ist stark in Fäulnis übergegangen; ... ombelela kodibo er hing das Fleisch an ..." https://archive.org/details/wrterbuchderov00toenuoft; IPA: Phonemic spelling; surface = IPA, as in the row.
+    cay: ["oʼwáhǫh", "oʔwáhõh"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, noun dictionary (LaTeX source chapters/noun_dictionary.tex) "[ˀwaha] oˀwáhǫh ‘meat’, oˀwahi:yo: ‘good, tender meat’" https://langsci-press.org/catalog/book/398; IPA: row orthography rule: ˀ→ʔ, ǫ→õ, accent kept (as row ohyaʼ /ohjaʔ/)
+    kwk: ["a̱ldzi", "əldzi"],  // FirstVoices Kwak̓wala dictionary, entry fd57c760-9f7b-4c2f-8b48-1507600cae2b "a̱ldzi — meat (a̱ldzi sa 'ma̱lx̱tłu 'meat of the mountain goat')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/fd57c760-9f7b-4c2f-8b48-1507600cae2b; IPA: row rule: a̱→ə (row a̱ba̱mp /əbəmp/)
+    car: ["tonomy", "tonomɨ"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'the meat' (5-61): tonomɨ [t o n o m ɨ], no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments. The surface writes ɨ as y, the row's convention (wolɨi → wolyi)
+    jup: ["hũ dʼáp", "hũ dʼáp"],  // WOLD, Hup vocabulary (Epps) "'the meat' (5-61): hũ d’áp [h ũ + d’ á p], gloss [game.animal meat]" https://wold.clld.org/; IPA: WOLD segments, with ʼ as in the row's other cells
+    ohu: ["hús", "huːʃ"],  // Új magyar etimológiai szótár (ÚESz), entry hús "hús A: 1211 Cwsveth [szn.] ... 1372 u./ huſt (JókK. 17) J: 1. 1211 'az ember és az állatok testének izomzatból és vérbő szövetekből álló része | Fleisch'" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Hungarian orthography read the way the row reads it (s = ʃ as in has /hɒʃ/, ú = uː)
+    egy_dem: ["jwf", "af"],  // Coptic Dictionary Online (KELLIA/TLA), entry C266 ⲁϥ, etymology field (TLA Demotic lemma d400) "C266 ⲁϥ N 'flesh'; etym: egy_lemma jwf, demo_lemma 'ı͗wf' d400, english 'flesh; meat', german 'Fleisch; Körper'" https://coptic-dictionary.org/entry.cgi?tla=C266; IPA: Vowels from the Coptic reflex ⲁϥ (af, as the cop row); row writes ı͗ as j (jt, jr.t)
+    otk: ["𐱅", "et"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. et "et 'flesh', including both '(living) flesh' and '(butchers') meat' ... Uyğ. viii ff. Man. balık etin yemişler 'they eat the flesh of fish' M I 35, 16: Bud. et aşlığlar 'meat eaters'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish; IPA: Clauson's transcription; runic spelling follows the row, which leaves word-initial a/e unwritten (horse 𐱃 at, house 𐰋 æb), front t² 𐱅
   }
 };

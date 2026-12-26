@@ -745,6 +745,18 @@ WORDS.sit = {
     win: "plain",
     cro: "plain",
     p_kor: "plain",
+    loz: "plain",
+    wa: "plain",
+    ngu: "plain",
+    bzj: "sed",
+    ygr: "plain",
+    kwk: "plain",
+    ohu: "plain",
+    ave: "plain",
+    sukh: "nang",
+    p_aav: "nguj",
+    hit: "plain",
+    sog: "sed",
   },
   family2: {
     acw: "qaad",
@@ -1461,5 +1473,17 @@ WORDS.sit = {
     win: ["mįįną́k", "mĩːˈnãk"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "mįįną́k v.act. (2c) (mįą́nąk, mįįšą́nąk) sit. ... I sat on the chair. 'Waamįnąk 'eeja mįąnąkšąną.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: įį = ĩː, ą = ã; accent as ˈ
     cro: ["awáachi", "awáːtʃi"],  // Comparative Siouan Dictionary, Crow, set 'sitting, be; sitting positional' (GG: 107) "sitting, be; sitting positional — Crow awá•chi — 'sit' (GG: 107)" https://csd.clld.org/values/cr-321-1-3; IPA: CSD length dot written as a doubled vowel in the row (áa = áː), ch = tʃ (áache /áːtʃe/)
     p_kor: ["*anc-", "antʃ"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 346, KED 1088 "Proto-Korean: *ànč- Meaning: to sit Russian meaning: сидеть Modern Korean: anč- Middle Korean: ànč-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=sit&method_meaning=substring; IPA: Tone dropped; č written c in surface and tʃ in IPA as in the row (*kòč → *koc / kotʃ)
+    loz: ["kuina", "kuina"],  // B.M. Mwendende, Dikishinali ya SiLozi-SiLozi (CASAS, 2010), archive.org/details/SiLozi "ina (inzi) v.t. beya malaho fafasi. [= put the buttocks on the ground]" https://archive.org/download/SiLozi/SiLozi_djvu.txt; IPA: Regular Zambian Lozi orthography, same as the row (kuca /kutʃa/, kunwa /kunwa/); ku- infinitive as in the row's eat/drink
+    wa: ["s'achîde", "saʃiːt"],  // French Wiktionary, Walloon entry s’achîde (Basse-Sambre; ref. Verhulst p.38) "s’achîde (verb) — S’asseoir, se mettre en position assise." https://kaikki.org/frwiktionary/Wallon/index.html; IPA: Walloon spelling rules the row already follows: î = /iː/ (magnî /maˈɲiː/), final -de devoiced to /t/ (coide /kwat/), ch = /ʃ/ [verifier: The fr.wiktionary entry exists: s’achîde, pronominal verb, 'S’asseoir', but it is labelled Basse-Sambre, a regional form. The entry gives no pronunciation. The ]
+    ngu: ["notlalia", "notɬalia"],  // Guerrero Nahuatl NT (ebible.org nguNT), Luke 14:28; Matthew 20:23 "LUK 14:28 'achtopa notlalia para quixtlalohua itomin' (first sits down and counts the cost); MAT 20:23 'para nemotlalisquej noyecmacopa' (to sit at my right hand)" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: tl=tɬ. Reflexive 3sg present, in the same present form the row uses for tlakua
+    bzj: ["sidong", "sidoŋ"],  // Belize Kriol NT (ebible.org bzj), Matthew 20:23 "MAT 20:23 'da noh mai plays fi seh hoo wahn sidong pahn mai rait han said ahn lef han said'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Row rule: ong=oŋ (grong /ɡroŋ/)
+    ygr: ["bei", "bei"],  // Renck 1977, Yagaria Dictionary (PL C-37) "bei- v to sit, to live, to dwell, to be (animates only)." https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: phonemic orthography; stem without hyphen as in row
+    kwk: ["k̕waxʼi", "kʷʼaxʔi"],  // FirstVoices Kwak̓wala dictionary, entry 98ee638f-ee6b-4032-ba86-32b4887bb550 "k̕wax'i — sit down, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/98ee638f-ee6b-4032-ba86-32b4887bb550; IPA: row rule: k̕w→kʷʼ (row a̱wiʼnak̕wa̱s /…nakʷʼəs/), '→ʔ; parallels row stand dłax̱wʼi
+    ohu: ["ülni", "ylni"],  // Új magyar etimológiai szótár (ÚESz), entry ül¹ "ül¹ A: 1138/ vleu [sz.] [szn.] ... 1372 u./ le ewle (JókK. 84) ... J: 1. 1138/ ? '(ember, állat) függőlegesen tartott törzsének alsó részére nehezedve nyugszik ... | sitzen'" https://uesz.nytud.hu/files/uesz-Ue.pdf; IPA: Infinitive in -ni like the row's ènni/ìnni; ü = y as in the row's fül /fyl/
+    ave: ["𐬁𐬵", "aːh"],  // IE-CoR (Heggarty et al. 2023), lexibank/iecor CLDF forms.csv, Avestan: Younger, meaning 'sit' (form 128-143-1) "ave sit | āste | phonemic aːste | native 𐬁𐬯𐬙𐬈 | Stem āh-/åŋh- middle" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: The stem āh- named in the source, in the row's stem style (eat 𐬓𐬀𐬭 xʷar, die 𐬨𐬀𐬭 mar)
+    sukh: ["นั่ง", "naŋ"],  // Ram Khamhaeng inscription (Sukhothai Inscription No. 1), ประชุมจารึกสยาม ภาคที่ 1 หลักที่ 1, Thai Wikisource "มีพนมดอกไม้ มีหมอนนั่งหมอนนอน ... ฝูงปู่ครูเถรมหาเถรขึ้นนั่งเหนือขะดารหิน" https://th.wikisource.org/wiki/ประชุมจารึกสยาม_ภาคที่_1/หลักที่_1; IPA: Row's regular reading rule, no tones (นอน /nɔːn/); short a
+    p_aav: ["*ŋgu(ː)j", "ŋɡu(ː)j"],  // Sidwell & Rau 2015, 'Austroasiatic Comparative-Historical Reconstruction: An Overview' (Handbook of Austroasiatic Languages), via lexibank ABVD Proto-Austroasiatic (language 1561), form 1561-51_tosit-1 "1561-51_tosit-1 | Proto-Austroasiatic | 51_tosit | *ŋgu(ː)j (second form *-kuːʔ)" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA with the optional length kept in parentheses as the row does (*wa(ː)ʔ wa(ː)ʔ); cf. Peiros aaet Bahnaric *guj, Khmer ʔǝŋguj
+    hit: ["𒂊𒌍𒍣", "estsi"],  // IE-CoR (Heggarty et al. 2023), Hittite, meaning 'sit', form 80-143-1, citing HW² E 97-133 "eš- / aš- | native e-eš-zi | Cf. HW² E 97-133 s.v. eš- Med.m eš-/aš- Akt. 'sitzen, sich setzen' for attestations and discussion." https://iecor.clld.org/values/80-143-1; IPA: Cuneiform spelled from the native-script field e-eš-zi; read as the row reads še-eš-zi 'sleeps' 𒊺𒌍𒍣 /sestsi/ (3sg present as the row cites verbs)
+    sog: ["nyδ-", "niːð"],  // IE-CoR (Heggarty et al. 2023), Sogdian, meaning 'sit', form 271-143-1 "nīδt | phonemic niːðt | native nyδt | BS, CS nyd-" https://iecor.clld.org/values/271-143-1; IPA: Stem with hyphen as the row (ptγwš- pətɣoːʃ from IE-CoR pətɣoːʃt); IE-CoR phonemic minus the -t ending
   }
 };

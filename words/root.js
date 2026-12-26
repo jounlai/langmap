@@ -758,6 +758,14 @@ WORDS.root = {
     es_sgl: "wrehds",
     ptai: "raak",
     qwc: "saphi",
+    bzj: "wrehds",
+    cab: "plain",
+    lbj: "rtsa",
+    tcs: "wrehds",
+    ygr: "plain",
+    kmh: "plain",
+    egy: "plain",
+    okz: "mula",
   },
   routes: {
     wrehds: {"color":"#2563eb","emoji":"🌱","en":"Proto-Indo-European *wréh₂ds (root, Wurzel, raíz)","ja":"印欧祖語 *wréh₂ds (root, Wurzel, raíz)","ko":"인도유럽 조어 *wréh₂ds (root, Wurzel, raíz)","zh":"原始印欧语 *wréh₂ds (root, Wurzel, raíz)","yue":"原始印歐語 *wréh₂ds (root, Wurzel, raíz)","vi":"tiếng Ấn-Âu nguyên thủy *wréh₂ds (root, Wurzel, raíz)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *wréh₂ds (root, Wurzel, raíz)","id":"Proto-Indo-Eropa *wréh₂ds (root, Wurzel, raíz)","hi":"आदि-हिंद-यूरोपीय *wréh₂ds (root, Wurzel, raíz)","de":"urindogermanisch *wréh₂ds (root, Wurzel, raíz)","fr":"le proto-indo-européen *wréh₂ds (root, Wurzel, raíz)","it":"il protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","es":"el protoindoeuropeo *wréh₂ds (root, Wurzel, raíz)","pt":"o proto-indo-europeu *wréh₂ds (root, Wurzel, raíz)","ru":"праиндоевропейское *wréh₂ds (root, Wurzel, raíz)","uk":"праіндоєвропейське *wréh₂ds (root, Wurzel, raíz)","ar":"الهندية الأوروبية الأم *wréh₂ds (root، Wurzel، raíz)","he":"הפרוטו-הודו-אירופית *wréh₂ds (root, Wurzel, raíz)","sw":"Kihindi-Kiulaya asilia *wréh₂ds (root, Wurzel, raíz)"},
@@ -1486,5 +1494,13 @@ WORDS.root = {
     es_sgl: ["raíz", "raˈidz"],  // Cervantes, Don Quijote (Project Gutenberg #2000) "ni a piruétanos, ni a raíces de los montes. / — Sepamos qué es esto de raíz —dijo a este tiempo el oidor." https://www.gutenberg.org/cache/epub/2000/pg2000.txt; IPA: Golden Age z is written dz, following the row's own convention (maíz /maˈidz; nariz /naˈɾidz; arroz /aˈrodz).
     ptai: ["*raːk", "raːk"],  // Pittayaporn (2009) The Phonology of Proto-Tai, p. 331, as cited in Wiktionary Thai ราก "ราก 'root' — from Proto-Tai *C̬.raːkᴰ ('root') (Pittayaporn 2009: 331)"; IPA: Pittayaporn's reconstruction, written without the C̬. presyllable and tone class, as the row does elsewhere (*nam, *wɤj)
     qwc: ["sapi", "sapi"],  // González Holguín 1608, Vocabulario (archive.org vocabulariodelal01gonz, Spanish–Quechua part, OCR) "'Rayz verde. Çapi, o pichi.'" https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Holguín ç = /s/, normalized to the row's spelling; regular orthography
+    bzj: ["root", "ruːt"],  // Belize Kriol NT (ebible.org bzj), Matthew 3:10 "MAT 3:10 'Unu da jos laik chree, ahn Gaad don ga di aks da di root'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Row rule: oo=uː (moon /muːn/)
+    cab: ["ilagúlei", "ilaˈɡulei"],  // Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "'raiz, n. ilagúlei (í-la-gú-lei), n. root, n.'" https://archive.org/details/garudia; IPA: Dictionary syllabification; acute = stress, as in caméyu /kaˈmeju/
+    lbj: ["རྩ", "rtsa"],  // Ladakhi Bible (ebible.org lbj), Matthew 3:10 "MAT 3:10 'སྟ༌རི༌ ནི༌ ལྕང༌མ༌གུན༌ནི༌ རྩའི༌ཀ༌ གྱབ༌ཆོག༌ཆོག༌ དུག༌' (the axe is laid at the root of the trees)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based, keeping the pre-consonant r, as in རྟ /rta/
+    tcs: ["rut", "rut"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.205) "rut n. [Eng. root] root." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular Broken orthography; row IPA = orthography
+    ygr: ["havu", "havu"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.159; also intro p.xii) "hávu n 2 root. (intro: 'havu/ root' vs 'ha'vu/ bow' distinguished by stress only)" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: orthography = phonemes; row writes no stress
+    kmh: ["kdl", "kədəl"],  // Pawley & Bulmer 2011, A Dictionary of Kalam, English–Kalam finderlist "root – kdl; (K) glk, kdi" https://openresearch-repository.anu.edu.au/handle/1885/209981; IPA: the row's epenthesis rule for consonant-only words (ear tmd /təməd/, thumb mamd /maməd/)
+    egy: ["𓍯𓄿𓃀𓆰", "wab"],  // English Wiktionary, Egyptian wꜣb (kaikki.org Egyptian extract) "wꜣb, noun m., head wA-A-b-Hn: 1. root (of a plant); 2. the place where a body part is attached, such as the root of a tooth; modern Egyptological /wɑb/" https://kaikki.org/dictionary/Egyptian/; IPA: Modern Egyptological pronunciation /wɑb/ from the source, with ꜣ written as a, as the row does (wꜣḏ wadʒ, šꜣd ʃad). Signs: wA=V4 𓍯, A=G1 𓄿, b=D58 𓃀, Hn=M2 𓆰.
+    okz: ["មូល", "muːl"],  // Jenner, A Dictionary of Pre-Angkorian Khmer, s.v. mūla "mūla /muːl/. [Ang. mūla ~ mūl ~ mula; mod. មូល mūl /muːl/; Skt mūla]. 1. n. Root; stock, butt. 2. n. Base, bottom, foot, sole ..." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Jenner's phonemic transcription /muːl/.
   }
 };

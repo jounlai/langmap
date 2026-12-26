@@ -679,6 +679,22 @@ WORDS.fog = {
     p_tun: "plain",
     ja_chu: "kiri",
     ota: "plain",
+    hne: "kuha",
+    bgc: "plain",
+    arq: "dabab",
+    th_isan: "mok",
+    mas: "plain",
+    bbc: "plain",
+    guz: "plain",
+    rue: "plain",
+    tll: "plain",
+    kpe: "plain",
+    ygr: "plain",
+    hop: "plain",
+    cop: "plain",
+    ohu: "plain",
+    xng: "plain",
+    myz: "plain",
   },
   family2: {
     zh_km: "plain",
@@ -1326,5 +1342,21 @@ WORDS.fog = {
     p_tun: ["*sig-", "siɡ"],  // Starostin, Tower of Babel, Tungus-Manchu etymological database (tunget) "Proto-Tungus-Manchu: *sig- ; Meaning: 1 deep fog, mist 2 to cover (of fog, mist) 3 autumn ; Literary Manchu: siGan 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=fog; IPA: reconstruction; row strips * and - (fruit *tube- → tube)
     ja_chu: ["霧", "kiɾi"],  // 精選版 日本国語大辞典 'きり【霧】' (kotobank) "きり【霧】… 古くは四季を通じて用いたが、平安時代以降は春立つものを霞、秋立つものを霧という…［初出の実例］万葉集…古事記…人情本（1839）" https://kotobank.jp/word/霧; IPA: kana reading きり; ɾ as in the row (氷 koɸoɾi) and ja_heian 霧 kiɾi
     ota: ["دومان", "duˈman"],  // Kaikki/Wiktionary Ottoman Turkish دومان (duman) "دومان noun: smoke, roke; fog, haze; fume, vapour — [duˈmɑn]" https://kaikki.org/dictionary/Ottoman%20Turkish/; IPA: pronunciation from the source; written in the row's style (row smoke دومان duˈman)
+    hne: ["कुहरा", "kuɦraː"],  // Chhattisgarhi Bible (eBible hne), Genesis 2:6; Leviticus 16:13 "पर कुहरा धरती ले उठत रिहिस, जेकर ले जम्मो भुइयां पानी ले पलत रिहिस।" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading with schwa deletion (hi कुहरा kʊɦɾaː); ह = ɦ as in the row
+    bgc: ["धुंध", "dʱund"],  // Haryanvi Bible (eBible bgc), James 4:14 "थारा जीवन सै ए के? थम तो धुंध की तरियां ..." https://ebible.org/find/details.php?id=bgc; IPA: Regular Devanagari reading (pa ਧੁੰਦ dʊnd, ur dʱʊnd); u as in the row's budʱʋaːɾ
+    arq: ["ضبابة", "dˤbaːba"],  // Algerian Arabic New Testament (eBible arq), Acts 13:11 "تَم تَم، طاحَت عليه الضْبابة والضَلمة وبْدا يْحَوَّس" https://ebible.org/find/details.php?id=arq; IPA: Vowelled spelling in the source (الضْبابة, sukun on ض); dˤ as in the row's xdˤər
+    th_isan: ["หมอก", "mɔːk̚˨"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "หมอก แปลว่า ไอน้ำที่ลอยอยู่ในอากาศ เรียก หมอก ... ภาษาอังกฤษ : mist, fog; Typhoon: หมอก m ɔː k̚ ˨" https://esan108.com/dict/view/หมอก; IPA: Typhoon Isan dictionary IPA
+    mas: ["ɛnkɨnʉkʉ", "ɛŋkɪnʊkʊ"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary, Univ. of Oregon "ɛn-kɨnʉkʉ́ ... n. Fog, mist. Mɨ́ndɨm atodúaa ɛnɛlákúáá tenétií ɛnkɨ́nʉkʉ́. You cannot see far if there is fog." https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Phonemic dictionary spelling; ɨ→ɪ, ʉ→ʊ, nk→ŋk following the row (alɨlɨta /alɪlɪta/, enkitok /eŋkitok/)
+    bbc: ["ombun", "obːun"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "fog: ɔbbun (same list: cloud: ɔbbun)" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; same word and IPA as the row's existing cloud cell ombun /obːun/ (one word for cloud and fog in Toba Batak)
+    guz: ["ritaturi", "ɾitatuɾi"],  // Rosetta Project, Gusii Swadesh List (archive.org rosettaproject_guz_swadesh-1) "fog: ritaturi" https://archive.org/details/rosettaproject_guz_swadesh-1; IPA: Regular Gusii orthography; r→ɾ as in the row (rito /ɾito/)
+    rue: ["мряка", "ˈmrʲaka"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012 "туман =мряка, мрак(а), мрачок; (и)мгла; молга, темёй (обл)" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading; я after consonant = ʲa as in row зозуля zoˈzulʲa; penultimate stress
+    tll: ["luungi", "luuŋɡi"],  // Bush (1925) Otetela and English Dictionary, archive.org 20240917_20240917_0151 "luungi, n. 6, fog, mildew" https://archive.org/details/20240917_20240917_0151; IPA: Letter for letter; ng = ŋɡ as row nyango ɲaŋɡo; doubled vowel read as long [verifier: I found 'luungi, n. 6, fog, mildew' in the text. The row keeps doubled vowels as written rather than marking them long (loodu loodu), so I wrote luuŋɡi instead ]
+    kpe: ["luu", "luː"],  // Kpelle: A Reference Handbook of Phonetics, Grammar, Lexicon and Learning Procedures (Peace Corps, 1981; ERIC ED217690), lexicon "Kpelle–English: 'luu — forest, bush, jungle; mist, fog, dew'; English–Kpelle: 'mist, fog, dew — luu'" https://archive.org/details/ERIC_ED217690; IPA: Toneless row; doubled vowel = long, as row nee neː, mii miː
+    ygr: ["hiyana", "hijana"],  // Renck, G.L. (1977) Yagaria Dictionary, with English Index, Pacific Linguistics C-37 (PDF p.166) "hiyana n 1 fog, clouds. cf. hita2 (hita2 is marked K = Kami-Kuluka dialect; hiyana is the standard Move form)" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: practical orthography as the row uses it: y→j (yege /jeɡe/)
+    hop: ["pamösi", "pamøsi"],  // English Wiktionary 'pamösi' (Hopi) "pamösi # fog, mist" https://en.wiktionary.org/wiki/pam%C3%B6si; IPA: Row's Hopi rule: ö = ø (qötö /qøtø/), other letters as written
+    cop: ["ϩⲗⲟⲥⲧⲛ", "hlostən"],  // Coptic Dictionary Online, entry C6573 ϩⲗⲟⲥⲧⲛ "ϩⲗⲟⲥⲧⲛ, ϩⲗⲟⲥⲧⲉⲛ (S), ϩⲗⲁⲥⲧⲛ (L) N 'mist'" https://coptic-dictionary.org/entry.cgi?tla=C6573; IPA: Sahidic letter values: ϩ = h, ⲟ = o. The final cluster -ⲧⲛ takes the same epenthetic ə as the row's ⲥⲱⲧⲙ soːtəm. The word is rare (no frequency count), so it is the only noun found, not a common one
+    ohu: ["köd", "kød"],  // Új magyar etimológiai szótár (ÚESz), entry köd "köd A: 1405 k. ked (SchlSzj. 106.); 1416 u./ ko̗dnèc (BécsiK. 279) ... J: 2. 1405 k. ? 'a földfelszín közelében lebegő páratömeg | Nebel' (SchlSzj. 107.), 1416 u./ 'ua.' (BécsiK. 279)" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: Hungarian ö = ø. Standard spelling with phonemic IPA, as in the row's nagy nɒɟ
+    xng: ["ᠪᠤᠳᠠᠨ", "budan"],  // StarLing Mongolic etymological database (monget, EDAL), Proto-Mongolian *budaŋ "Proto-Mongolian: *budaŋ Meaning: fog ... Written Mongolian: budaŋ (L 129), budun Middle Mongolian: budan (SH, MA), buduŋgu 'dunkel' (HY)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=fog; IPA: The Middle Mongol form budan, attested in the Secret History and the Muqaddimat. The script is spelled from that form, letter by letter (b-u-d-a-n). Written Mongolian has budaŋ
+    myz: ["ࡀࡓࡐࡉࡋࡀ", "arpila"],  // Comprehensive Aramaic Lexicon (CAL), entry ˁrpl, ˁrplˀ 'cloud, fog' (Mandaic citations) "AM 208:7 atuata ḏhila sumaqa ˁu arpila sumaqtia : signs of red dust or a red fog" https://cal.huc.edu/oneentry.php?lemma=(rpl%20N&cits=all; IPA: Mandaic transcription arpila as printed in the CAL citation; written in Mandaic script letter for letter (a=ࡀ, i=ࡉ)
   }
 };

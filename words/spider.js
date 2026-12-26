@@ -938,6 +938,9 @@ WORDS.spider = {
     pkar: "plain",
     pmh: "markata",
     p_tun: "plain",
+    ff: "plain",
+    bfa: "plain",
+    p_aav: "plain",
   },
   family2: {
     ml: "plain",
@@ -1833,5 +1836,8 @@ WORDS.spider = {
     pkar: ["*bab-", "bab"],  // StarLing Kartvelian etymology database (kartet), citing Fähnrich EWK 41, 59 "Proto-Kartvelian: *bab- Russian meaning: паук English meaning: spider Georgian: bab-a-č̣ua, borbal-a, obob-a Megrel: bo(r)bolia Svan: mǝɣ-bab-il, opopa ... Notes and references: EWK 41, 59." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&text_meaning=spider&method_meaning=substring; IPA: Reconstruction notation, hyphen dropped as the row does (*perper- /perper/).
     pmh: ["मक्कड", "makːaɖa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 665 (DSAL) "मक्कड makkaḍa पुं मर्कट १ वानर, बनरा, बन्दर (गा १७१; ...) २ मकड़ा, जाल बनानेवाला क्रीड़ा (आचा; कस; गा ६३; दे ६, ११९)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=मक्कड&searchhws=yes; IPA: Sense 2 'spider' is cited from the Gāhāsattasaī (गा), which is Mahārāṣṭrī. Read by the row's rules: kk = kː, ḍ = ɖ.
     p_tun: ["*teŋer- / *toŋor-", "teŋer / toŋor"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 198, 237 "Proto-Tungus-Manchu: *teŋer- / *toŋor- Meaning: 1 a k. of butterfly 2 spider Russian meaning: 1 назв. бабочки 2 паук Negidal: toŋorawkị̄ 1 Orok: tēneŋǯi, tegenenǯi 2 Oroch: teŋeje 2 Udighe: teŋe 2" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=spider&method_meaning=substring; IPA: Reconstruction notation with the hyphens dropped, as the row does (*kik- /kik/). The source gives two variant reconstructions, so both are kept. The 'spider' sense rests on Orok, Oroch and Udighe.
+    ff: ["caycayɗo", "tʃajtʃajɗo"],  // French Wiktionary (Wiktionnaire) via Kaikki frwiktionary Peul extract, entry caycayɗo "caycayɗo (nom commun, peul; pl. caycayɗooji / caycayɗi) :: Araignée." https://kaikki.org/frwiktionary/Peul/; IPA: Phonemic Fula Latin spelling as the row uses: c=tʃ (Ciina tʃiːna), y=j, ɗ=ɗ
+    bfa: ["lugogori", "luɡoɡori"],  // J. Owen, Bari Grammar and Vocabulary (1908) "spider, lugogóri, m.pl. lugogórijin (grammar list: lugogori, spider)" https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen: 'g is pronounced soft throughout ... as before a, o, u in Roman' = [ɡ]. Other letters are pure vowels.
+    p_aav: ["*bieŋ / *beːŋ", "bieŋ / beːŋ"],  // Peiros, Austroasiatic etymology database (StarLing aaet) "Proto-Austro-Asiatic: *bieŋ / *be:ŋ ; Meaning: spider ; Proto-Katuic: *biaŋ ; Khmer: bi:ŋ-ba:ŋ ; Proto-Pearic: *ma:ŋ.C / *ba:ŋ.N" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=spider&method_meaning=substring; IPA: reconstruction as printed, the source's two variants as A / B, ':' written ː as in the row (*caːʔ)
   },
 };

@@ -717,6 +717,12 @@ WORDS.dry = {
     de_lut: "drugiz",
     yug: "plain",
     pmh: "suskas",
+    quc: "plain",
+    ngl: "plain",
+    ngu: "plain",
+    bzj: "drugiz",
+    egy_dem: "plain",
+    okz: "plain",
   },
   family2: {
     acw: "nashif",
@@ -1403,5 +1409,11 @@ WORDS.dry = {
     de_lut: ["trocken", "ˈtrɔkən"],  // Luther Bible 1545 (luther1545 via getbible API), Hebräer 11:29; 2. Mose 14:29 "Durch den Glauben gingen sie durch das Rote Meer als durch trocken Land (Heb 11:29); Aber die Kinder Israel gingen trocken mitten durchs Meer (Ex 14:29)" https://api.getbible.net/v2/luther1545/58/11.json; IPA: Regular German orthography, in the IPA style the row already uses (Mutter /ˈmʊtər; trincken /ˈtrɪŋkən).
     yug: ["тохоиӈ", "tɔxɔiŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *qV[G]i- "Proto-Yenisseian: *qV[G]i- Meaning: dry Ket: tōjiŋ 1 , South. tɔʁaiŋ 5 Yug: tɔxɔ́iŋ / tɔxáiŋ; xo- in xobaŋ 1 ... Comments: ССЕ 265. The Ket-Yug form contains a prefixed element tɔ-. Werner 2, 283" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=dry&method_meaning=substring; IPA: Database transcription tɔxɔ́iŋ (first variant), with the accent dropped as the row does. Cyrillic: ɔ → о, x → х, ŋ → ӈ (кисоӈ /kisɔŋ/). It is the same word as the ket row's төиӈ.
     pmh: ["सुक्ख", "sukːʰa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 913 (DSAL) "सुक्ख sukkha देखो सुक्क = शुष्क (हे २, ५; गा २६३, मा ३१; उप ३२० टी)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=सुक्ख&searchhws=yes; IPA: Means 'dry' (= Skt. śuṣka), cited from the Gāhāsattasaī. Geminate aspirate kkh = kːʰ, as the row writes पक्खि /pakːʰi/.
+    quc: ["chaqiʼj", "tʃaqiʔx"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "chaqi'j (adj) dry; skinny ... chaqi'jik (v) to dry" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular ALMG orthography as in the row: ch=tʃ, ʼ=ʔ, j=x (row kotzʼiʼj /kotsʼiʔx/).
+    ngl: ["wuuma", "wuːma"],  // SIL Webonary Lomwe dictionary "wuuma adj dry" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=dry; IPA: Row rule: a doubled vowel is long (row ecuurwa /etʃuːɾwa/, oriirya /oɾiːɾja/).
+    ngu: ["huaqui", "ˈwaki"],  // Guerrero Nahuatl NT (ebible.org nguNT), Matthew 12:10, Mark 3:1 "MAT 12:10 'se tlacatl yejhuan quipiaya se ima huaqui' (a man with a withered/dry hand); MAR 11:20 'on higuera yohuac hasta ipan inelhuayo' (dried up from the roots)" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: hu=w, qu=k
+    bzj: ["jrai", "dʒrai"],  // Belize Kriol NT (ebible.org bzj), Hebrews 11:29; Matthew 12:43 "HEB 11:29 'sayhn laik if dehn mi deh pahn jrai grong' (as if on dry ground); MAT 12:43 'plays weh emti ahn jrai'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Row rules: jr=dʒr (jrink /dʒriŋk/), ai=ai (flai /flai/)
+    egy_dem: ["šw", "ʃuoːu"],  // Coptic Dictionary Online, entry C6149 ϣⲟⲟⲩⲉ, etymology field (TLA Demotic lemma d5884) "ϣⲟⲟⲩⲉ V 'be dry, wither'; stative ϣⲟⲩⲱⲟⲩ†; etym: egy_lemma šwi̯, demo_lemma 'šw' d5884, english 'to dry; to be dry'" https://coptic-dictionary.org/entry.cgi?tla=C6149; IPA: Sound of the Coptic stative ϣⲟⲩⲱⲟⲩ, written ʃuoːu exactly as in the cop row's dry cell
+    okz: ["ប្រង", "praŋ"],  // Jenner, A Dictionary of Pre-Angkorian Khmer, s.v. praṅ "praṅ ~ *prāṅ /praŋ/. [Ang. prāṅ; mod. ប្រាំង prāṃṅ /praŋ/ 'adj. to be arid, (hot and) dry ...']. 1. v.st. To be dry, arid, rainless. 2. n. Dry season. K.79:24 (A.D. 643); K.904A:27 (A.D. 713)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Jenner's phonemic transcription /praŋ/. The stative-verb form matches the row's good cell (គាប ɡap).
   }
 };

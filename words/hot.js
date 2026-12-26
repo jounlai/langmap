@@ -634,6 +634,18 @@ WORDS.hot = {
     niu: "plain",
     xto: "plain",
     qwc: "plain",
+    afb: "plain",
+    mey: "plain",
+    din: "plain",
+    tyz: "plain",
+    ach: "plain",
+    shu: "plain",
+    new: "plain",
+    tdd: "plain",
+    duu: "plain",
+    dak: "plain",
+    kmh: "plain",
+    ja_edo: "plain",
   },
   family2: {
     pa: "taptas",
@@ -1238,5 +1250,17 @@ WORDS.hot = {
     niu: ["vela", "vela"],  // POLLEX-Online (Greenhill & Clark), Niue reflex of OC *wela citing Sperlich 1997 Niue dictionary "OC.WELA.B — Niue: Vela — Hot; heat (Sperlich 1997)" https://pollex.eva.mpg.de/language/niue/; IPA: Regular Niuean orthography, surface = IPA as in the row (vai /vai/, afi /afi/)
     xto: ["𑀑𑀫𑀮𑁆", "oməl"],  // Wiktionary Tocharian A omäl (kaikki.org Tocharian A dump) "omäl adj — hot. From Proto-Tocharian *emälye- (whence also Tocharian B emalle)"; IPA: Row's regular transliteration rule (ä = ə, as in wär → wər); Brahmi spelled the way the row writes wär 𑀯𑀭𑁆
     qwc: ["qʼuñi", "qʼuɲi"],  // González Holguín 1608, Vocabulario de la lengua general de todo el Peru (archive.org vocabulariodelal01gonz, Spanish–Quechua part, OCR) "'Calentarse al sol. ... Coñi ...'; 'Caliente lugar. Ccoñi...'; 'Caliente estar algo. Ccoñ[i]ni'" https://archive.org/download/vocabulariodelal01gonz/vocabulariodelal01gonz_djvu.txt; IPA: Holguín's cc = ejective q', normalized to the row's modern spelling (as in waytʼay)
+    afb: ["ساخن", "saːxin"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman) lexicon "saaxneh f.adj. hot (var. saaxin (m.))" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription saaxin (masculine, like the row's other adjectives); aa=aː
+    mey: ["حامي", "ħaːmi"],  // Basic English-Hassaniya Dictionary, page 39 (leaf n42), page image checked "Hot : Ḥaami حامي" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Haami with underlined H = ḥ, aa long
+    din: ["tuc", "tutʃ"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "hot — tuoc v. become hot ... adj. hot temperature ... tuc SWr v. hot, warm ... Piny atuc apei yakol. It is very hot today" https://archive.org/details/englishdinkadictionary; IPA: Orthography c = /tʃ/ as in the row (mac /matʃ, cam /tʃam)
+    tyz: ["đướt", "ɗɨət̚˧˥"],  // Lương Bèn et al., Từ điển Tày–Việt (2011) "Đướt nóng, ấm. Nặm ~: nước nóng." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Orthography: đ=ɗ, ươ=ɨə, final t=t̚ (row lượt lɨət̚), sắc = ˧˥
+    ach: ["lyet", "ljeːt"],  // Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009) "lyet [lyéet] adjective hot; English-Acholi: hot adjective 1 lyeet 2 (of pepper) kééc" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Bracketed pronunciation shows a long vowel (row weng weːŋ); y=j
+    shu: ["حامي", "haːmi"],  // SIL Chadian Arabic–English Lexicon (10th ed. 2016), archive.org "haami حامي adj. hot; f haamiye; pl: haamiyiin" https://archive.org/details/20241206_20241206_1441; IPA: Lexicon transcription (aa long); ح written h as in the row (حفر hafar)
+    new: ["क्वाः", "kwaː"],  // Kölver & Shresthacharya 1994, A Dictionary of Contemporary Newari; Rosetta Project Newar Swadesh List "Kölver: "kvah3, 1. adj. hot, warm 2. n. hot curry"; Rosetta: "warm: kwa:-"" https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya; IPA: Adjective stem as the row writes good (बःलाः /bəːlaː); ā + visarga = aː
+    tdd: ["ᥞᥩᥢᥳ", "hɔn˥˧"],  // Luo Yongxian 1999, A Dictionary of Dehong (Pacific Linguistics C-145) ""/hɔn5/, 1. To be burning hot. ... la3 mai4 la3 hɔn5. The sun is scorching hot."" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Tone 5 = ᥳ = ˥˧ in the row; ᥩ = ɔ as in the row's ᥛᥩᥐᥱ mɔk˩
+    duu: ["gɑŋ", "ɡɑŋ"],  // STEDT database, Trung [Dulong], from Sun Hongkai et al. 1991 Zangmianyu yuyin he cihui (ZMYYC item 883) "Trung [Dulong] | gɑŋ⁵⁵ | hot | ZMYYC 883.46 | Sun H 91 (cf. sɑ̆i⁵⁵ 'hot (spicy)', listed separately)" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=hot&languagenames.language=Trung; IPA: Phonemic IPA from the source. The tone digit is dropped because the row writes Drung without tones (tɯmi, ɑmɑi). The row's water 'wɑŋ' comes from a different source than Sun's ŋɑŋ⁵⁵, so the reviewer may want to check that the sources fit together.
+    dak: ["kháta", "kʰáta"],  // fr.wiktionary 'khátA' (Dakota) "khátA (verbe) : Être chaud; ne s'emploie que pour les choses et les parties du corps. — \ˈkʰa.ta\" https://fr.wiktionary.org/wiki/khátA; IPA: dictionary IPA \ˈkʰa.ta\; stative verb used like the row's good wašté
+    kmh: ["puboŋ", "puboŋ"],  // Pawley & Bulmer 2011, A Dictionary of Kalam, English–Kalam finderlist "hot — hot – puboŋ ; be hot – pubob g-, pubob tk-, puboŋ g-" https://openresearch-repository.anu.edu.au/handle/1885/209981; IPA: CV spelling with no epenthesis; letters map straight to IPA as in the row (pub /pub/)
+    ja_edo: ["熱い", "atsɯi"],  // 精選版 日本国語大辞典 (kotobank) あつ・い【熱・暑】 〘形容詞口語形活用〙 [一]① (熱) 物体や液体…の温度が…自分の体温よりも著しく高く感じられる; Edo-period colloquial use: 浄瑠璃・生玉心中（1715か） in sense [二]③ "〘形容詞口語形活用〙[文語形]あつ・し ... ① (熱) 物体や液体…の温度が…著しく高く感じられる ... [初出の実例]「身があつければどのよな事しやうも知れぬ」(出典：浄瑠璃・生玉心中（1715か）上)" https://kotobank.jp/word/%E7%86%B1%E3%81%84-425417; IPA: colloquial -i adjective with an Edo-period (1715) quotation; written the same way as the row's 寒い samɯi and 水 midzɯ (つ = tsɯ) [verifier: The word, the colloquial -i form and the meaning are confirmed. Surface and IPA are correct and follow the row (寒い samɯi). But the drafter's quote mixes two sen]
   }
 };

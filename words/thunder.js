@@ -998,6 +998,10 @@ WORDS.thunder = {
     th_isan: "sky",
     ers: "plain",
     kwk: "plain",
+    dtp_kzj: "plain",
+    gwc: "plain",
+    piu: "plain",
+    tiw: "plain",
   },
   routes: {
     god: {"color":"#7c3aed","emoji":"⚡","en":"a thunder god","ja":"雷の神","ko":"천둥의 신","zh":"雷神","yue":"雷神","vi":"thần sấm","th":"เทพแห่งสายฟ้า","id":"dewa petir","hi":"वज्र-देवता","de":"ein Donnergott","fr":"un dieu du tonnerre","it":"un dio del tuono","es":"un dios del trueno","pt":"um deus do trovão","ru":"бог грома","uk":"бог грому","ar":"إله الرعد","he":"אל הרעם","sw":"mungu wa radi"},
@@ -1963,5 +1967,9 @@ WORDS.thunder = {
     th_isan: ["ฟ้าฮ้อง", "faː˧˩ hɔːŋ˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน + Typhoon 'ฟ้า f aː ˧˩', '[ฮ้อง]<ร้อง> h ɔː ŋ ˧˩' "ฟ้าฮ้อง [ฟ้าฮ้อง] แปลว่า เสียงที่เกิดขึ้นเนื่องจากอากาศขยายตัวเคลื่อนที่อย่างรวดเร็วเพราะความร้อนที่เกิดจากฟ้าแลบ เรียก ฟ้าฮ้อง" https://esan108.com/dict/view/ฟ้าฮ้อง; IPA: Typhoon IPA per syllable
     ers: ["mɛdzɿ", "mɛ˧˧dzɿ˥˥"],  // Sun 1991 via lexibank suntb, Ersu, 雷 thunder "Ersu | thunder (雷) | mɛ³³dzɿ⁵⁵" https://github.com/lexibank/suntb; IPA: Source transcription, row tone-letter style (mɛ = sky/fire element as in mɛli)
     kwk: ["kwa̱nxwa", "kʷənxʷa"],  // FirstVoices Kwak̓wala dictionary, entry kwa̱nxwa (source: Esther Alfred) "kwa̱nxwa — thunder (cf. kwa̱n'wala 'thunder, sound of'; kwa̱nkwa̱nxwa̱lige' 'Thunderbird')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/c78e1d6f-71d7-4ce0-b6e9-4dbf2a108115; IPA: Row rules: kw = kʷ, xw = xʷ (nugwaʼnuʼxw /...nuʔxʷ/), a̱ = ə.
+    dtp_kzj: ["tinggoud", "tiŋɡoud"],  // SIL Kadazan dictionary (Webonary 'kadazan'), entry tinggoud "tinggoud thunder guruh, guntur; moninggoud (to) thunder berguruh" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=thunder; IPA: Regular orthography: ng = ŋ (row mangakan /maˈŋakan/), so ngg = ŋɡ.
+    gwc: ["گٞڑازار", "ɡaɽɑːzɑːr"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "گٞڑازار n چنگھاڑ thunder (verb گُڑوگ H vi گرجنا to thunder)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=thunder; IPA: Row orthography: ٞ = a (بٞچئی /batɕɑj/), ڑ = ɽ, plain alif = ɑː (انگار /aŋɑːr/).
+    piu: ["tutu", "tutu"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "tutu n. thunder. In the middle of the day it thundered a lot, indicating that it would rain. (also tuutuu n. thunder)" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Spelling and IPA are the same here
+    tiw: ["pumwanyinga", "pumʷaɲiŋa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "pumwanyinga feminine noun. thunder." https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: Row orthography rule: Cw=Cʷ (pwaja /pʷadʒa/, malapwara /malapʷaɾa/), ny=ɲ, ng=ŋ
   },
 };

@@ -1474,5 +1474,17 @@
     "proto": "ptrk",
     "ruling": "circular",
     "note": "Karakhanid, i.e. the language of Kashgari's Diwan Lughat al-Turk, is with Old Turkic the primary witness for Proto-Turkic. Row-level ruling on the structural relationship; cells not individually re-verified."
+  },
+  "ojp|silk": {
+    "form": "kinu",
+    "proto": "p_jpn",
+    "ruling": "circular",
+    "note": "Old Japanese is the primary evidence FOR Proto-Japonic; Omodaka and Vovin build the reconstruction on these Man'yogana-attested forms. The proto row agrees with ojp because it was derived from it. (gap pass 7, 2026-12-26)"
+  },
+  "sukh|sit": {
+    "form": "naŋ",
+    "proto": "ptai",
+    "ruling": "inherited",
+    "note": "Sukhothai Thai; nok, taa, plaa, haa, sii, rooy, saam are ordinary Thai words that have not changed since the inscriptions, and Proto-Tai is reconstructed from the modern languages rather than from Sukhothai. Row-level ruling. (gap pass 7, 2026-12-26)"
   }
 }

@@ -649,6 +649,11 @@ WORDS.tomato = {
     crk: "other",
     gay: "other",
     mwl: "nahuatl",
+    mam: "other",
+    quy: "nahuatl",
+    tcs: "nahuatl",
+    ygr: "nahuatl",
+    evn: "apple",
   },
   family2: {
     de_at: "nahuatl",
@@ -1287,5 +1292,10 @@ WORDS.tomato = {
     crk: ["ᑭᐦᒋ ᐅᑭᓂᕀ", "kihtʃi okinij"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (2001) "kihci-okiniy ... tomato CW Cree: Words" https://itwewina.altlab.app/search?q=tomato; IPA: SRO to syllabics with final y written ᕀ as in the row (ᓂᐱᕀ /nipij/); c=/tʃ/ as in ᑭᐦᒋᑲᒥᕀ /kihtʃikamij/
     gay: ["terong padul", "tərɔŋ padul"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), entry tomat "to.mat n terong padul; tomat" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: e=/ə/; o in a closed syllable=/ɔ/ as in the row's tanoh /tanɔh/ and ipon /ipɔn/; ng=/ŋ/
     mwl: ["tomate / tomato", "tuˈmatɨ / tuˈmatu"],  // pt.wiktionary (Mirandês sections) via kaikki.org ptwiktionary dump "tomate (mwl) noun: tomate (Solanum lycopersicum); tomato (mwl) noun: tomate, fruto do tomateiro (Solanum lycopersicum)" https://pt.wiktionary.org/wiki/tomate; IPA: Row orthography rules: pretonic o = u, final e = ɨ, final o = u (choclate /tʃuˈklatɨ/, fuogo /ˈfwoɣu/)
+    mam: ["xkoʼya", "ʂkoʔja"],  // ALMG, Diccionario bilingüe Mam–Español "XKO'YA || s. Tomate. Njaw twi' …; index: Tomate. XKO'YA" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: ALMG orthography: x = ʂ as in the row's banix /baniʂ/, ' = ʔ, y = j
+    quy: ["tomate", "tomate"],  // Parker et al., English-Quechua Dictionary (1964) "TOMATO. tomate. S. Cuz: tumati. Aya: tomate. Coch: tomate" https://archive.org/details/micro_IA41153663_0442; IPA: Phonemic transcription of the Ayacucho dialect
+    tcs: ["tomato", "tomato"],  // Shnukal 1988, Broken (PL C-107) "tomato n. [Eng tomato] tomato. See Appendix plants."; IPA: Phonemic orthography, row IPA = spelling (row tumoro /tumoro/)
+    ygr: ["tomatona", "tomatona"],  // Renck 1977, Yagaria Dictionary (PL C-37) "*tomatona n 1 tomato. (English index: tomato — *tomatona)"; IPA: Phonemic orthography, row IPA = spelling (* = loan marker in source)
+    evn: ["помидор", "pomidor"],  // ru.wiktionary 'помидор' (Эвенкийский) "помидор — ботан. помидор (аналогично русскому слову), томат (растение, Solanum lycopersicum). От русск. помидор" https://ru.wiktionary.org/wiki/помидор; IPA: regular reading of the Cyrillic Evenki spelling, as in the row (того /toɡo/)
   },
 };

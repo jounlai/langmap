@@ -892,6 +892,8 @@ WORDS.grandmother = {
     pdt: "one",
     xsr: "unknown",
     tsz: "unknown",
+    teo: "unknown",
+    kxc: "unknown",
   },
   routes: {
     split: {"color":"#db2777","emoji":"↔️","en":"father's mother ≠ mother's mother","ja":"父方と母方で別の語","ko":"친할머니와 외할머니가 다른 낱말","zh":"父系与母系不同的词","yue":"父系同母系唔同嘅詞","vi":"bà nội và bà ngoại khác từ","th":"ย่ากับยายเป็นคนละคำ","id":"kata berbeda untuk pihak ayah dan ibu","hi":"दादी और नानी अलग शब्द","de":"väterlich ≠ mütterlich","fr":"côté paternel ≠ côté maternel","it":"paterna ≠ materna","es":"paterna ≠ materna","pt":"paterna ≠ materna","ru":"по отцу ≠ по матери","uk":"по батькові ≠ по матері","ar":"أم الأب ≠ أم الأم","he":"אם האב ≠ אם האם","sw":"mama wa baba ≠ mama wa mama"},
@@ -1728,5 +1730,7 @@ WORDS.grandmother = {
     pdt: ["Groossmame", "ˈɡɾəʊsmamə"],  // Plautdietsch dictionary, SIL Webonary (webonary.org/plautdietsch) "Groossmame ˈɡɾəʊs.ma.mə ... n f Groossmutta; eenem sien Voda siene Mutta ooda eenem siene Mutta äare Mutta grandmother abuela" https://cloud-api.webonary.org/v1/search/entry/plautdietsch?text=grandmother; IPA: Dictionary IPA (syllable dots removed)
     xsr: ["རྨ་རྨ་རྒ་རྒ", "mama ɡaɡa"],  // Tournadre et al. 2009 Sherpa dictionary, PDF p.126 + index p.181 "grandmother མ་མ་ག་ག། māma gaga, ... hama gaga" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization [verifier: Rendered index line 'grandmother རྨ་རྨ་རྒ་རྒ། māma gaga'. The dictionary writes ra-superscript stacks (encoded O = རྨ as in རྨ་བྱ peacock, G = རྒ as in grape), ]
     tsz: ["naandi kʼeri", "nɑndi kʰeɾi"],  // Lathrop, Vocabulario del idioma purépecha (SIL 2007) "naandi k’eri [nandi k'eri] abuela; abuela nanita, naandi k’eri" https://archive.org/details/purepechadiccionario; IPA: dictionary's bracketed original transcription [nandi k'eri]; kʼ = aspirated as in row kʼéri /kʰeɾi/ [verifier: PDF: "naandi k’eri [nändi k'eri]  abuela". The AFI table gives aa (original ä) as a back ɑ with a tone mark, not plain a. Tone dropped, as in the row.]
+    teo: ["tata", "tata"],  // Kitching, A Handbook of the Ateso Language (1915) "tata, s., grandparent; English-Ateso: grandmother, tata" https://archive.org/details/handbookofatesol00kitc; IPA: Regular orthography
+    kxc: ["okkooyyita", "okːoːjːita"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT), kinship terms "maammata ‘paternal aunt’, okkooyyita ‘grandmother’ and apuyyaata ‘maternal ...’" https://hdl.handle.net/1887/20681; IPA: Practical orthography; yy = jː as the row does (aayyaa /aːjːaː/)
   },
 };

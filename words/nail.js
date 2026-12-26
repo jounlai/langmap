@@ -715,6 +715,21 @@ WORDS.nail = {
     pkar: "plain",
     p_sit: "plain",
     pafa: "tupr",
+    ilo: "kuskus",
+    mrw: "plain",
+    kbd: "plain",
+    pag: "kuskus",
+    zne: "plain",
+    nij: "plain",
+    zap: "plain",
+    gwc: "plain",
+    wrh: "plain",
+    ast: "unguis",
+    ie: "plain",
+    bm: "plain",
+    p_toc: "plain",
+    myz: "tupr",
+    okz: "plain",
   },
   routes: {
     noghs: {"color":"#2563eb","emoji":"🦴","en":"Proto-Indo-European *h₃nṓgʰs (νύχι, եղունգ, nagas)","ja":"印欧祖語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","ko":"인도유럽 조어 *h₃nṓgʰs (νύχι, եղունգ, nagas)","zh":"原始印欧语 *h₃nṓgʰs (νύχι, եղունգ, nagas)","yue":"原始印歐語 *h₃nṓgʰs (νύχι, եղունգ, nagas)","vi":"tiếng Ấn-Âu nguyên thủy *h₃nṓgʰs (νύχι, եղունգ, nagas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *h₃nṓgʰs (νύχι, եղունգ, nagas)","id":"Proto-Indo-Eropa *h₃nṓgʰs (νύχι, եղունգ, nagas)","hi":"आदि-हिंद-यूरोपीय *h₃nṓgʰs (νύχι, եղունգ, nagas)","de":"urindogermanisch *h₃nṓgʰs (νύχι, եղունգ, nagas)","fr":"le proto-indo-européen *h₃nṓgʰs (νύχι, եղունգ, nagas)","it":"il protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","es":"el protoindoeuropeo *h₃nṓgʰs (νύχι, եղունգ, nagas)","pt":"o proto-indo-europeu *h₃nṓgʰs (νύχι, եղունգ, nagas)","ru":"праиндоевропейское *h₃nṓgʰs (νύχι, եղունգ, nagas)","uk":"праіндоєвропейське *h₃nṓgʰs (νύχι, եղունգ, nagas)","ar":"الهندية الأوروبية الأم *h₃nṓgʰs (νύχι، եղունգ، nagas)","he":"הפרוטו-הודו-אירופית *h₃nṓgʰs (νύχι, եղունգ, nagas)","sw":"Kihindi-Kiulaya asilia *h₃nṓgʰs (νύχι, եղունգ, nagas)"},
@@ -1399,5 +1414,20 @@ WORDS.nail = {
     pkar: ["*prcx-", "prtsx"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 191, EWK 63-64 "Proto-Kartvelian: *prcx- Russian meaning: ноготь; чесать English meaning: finger nail; to scratch Georgian: prcx-, prčx-, prcxen- Megrel: bircx- ... Svan: cxa" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=nail&method_meaning=substring; IPA: Reconstruction notation; c → ts as in the row (*cic(o)- → tsitso)
     p_sit: ["*m-(t)syen", "m-(t)sjen"],  // STEDT etymon #512 (Matisoff; STC#074 revised) "512 | 245 records | Nail | PTB *m-(t)syen | NAIL / CLAW | STC#074; revised version of #511" https://stedtdb.johnblowe.com/search/ajax?tbl=etyma&s=nail&f=; IPA: PTB notation; y → j as in the row (*ti(y) → ti(j))
     pafa: ["*č̣ipar-", "tʃʼipar"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *č̣ipar- Meaning: finger nail Semitic: *t_̣ip(V)r- 'finger nail' ... South Cushitic: *č̣araf- 'finger nail'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=nail&method_meaning=substring; IPA: Reconstruction notation; dotted (glottalic) consonant → ejective as in the row (*c̣ir → tsʼir, *ḳas- → kʼas)
+    ilo: ["kuko", "kuˈko"],  // ACD (Blust & Trussel), Ilokano form from Rubino 2000 / Carro 1956 "kukó — nail (of finger or toe); claw; hoof" https://www.trussel2.com/ACD/; IPA: Acute accent in the source marks final stress; written with ˈ as in the row (daˈnum)
+    mrw: ["kanoko", "kanoko"],  // McKaughan & Macaraya, Maranao Dictionary (SIL Webonary maranao) "kanoko | root form | panganoko | n | fingernail; toenail; hoof; claw" https://cloud-api.webonary.org/v1/search/entry/maranao?text=fingernail; IPA: Regular Maranao orthography as in row (apoy /apoj, opis /opis)
+    kbd: ["Ӏэбжьанэ", "ʔabʑaːna"],  // Russian Wiktionary, Kabardian entry (kaikki.org ruwiktionary dump) "Ӏэбжьанэ noun — анат. ноготь" https://kaikki.org/ruwiktionary/Кабардино-черкесский/index.html; IPA: Row orthography rule: Ӏ = ʔ, э = a, жь = ʑ (яжьэ /jaːʑa), а = aː
+    pag: ["kuku", "kuˈku"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1): 'fingernail: kukó, kuku' "fingernail: kukó, kuku" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Rosetta stress-marked form [verifier: The word is confirmed ('fingernail: kukó, kuku'). The row writes Rosetta o as u (danóm → danum, and this batch lobír → lubir). So kukó should become kuku /kuˈku]
+    zne: ["sisiaga", "sisiaɡa"],  // Rosetta Project, Zande Swadesh List "fingernail: sisiaga" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta transcription
+    nij: ["silo", "silo"],  // A. Hardeland, Dajacksch-deutsches Wörterbuch (1859) "SILO, die Nägel an den Fingern und Zehen der Menschen, Katzen, Hunde etc. und Vögel" https://archive.org/details/dajackschdeutsch00hard; IPA: Regular Ngaju spelling, read like the row (danum /danum).
+    zap: ["bixuga", "biʒuɡa"],  // V. Pickett et al., Vocabulario zapoteco del Istmo (SIL/ILV 2007) "uña, la bixuga [b.b.a] ; bixuga [b.b.a] uña" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: The row reads x as ʒ (rixuubaʼ → ɾiʒuːbaʔ).
+    gwc: ["نٞگ", "naɡ"],  // SIL Webonary, Gawri dictionary (gawri), entry نٞگ "نٞگ n ناخن nail (also: نٞگ تلوگ v ناخن تراشنا to cut nail)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=nail; IPA: row rule: ٞ = a (row: زٞر /zar)
+    wrh: ["yuuluu", "ˈjuːluː"],  // English Wiktionary 'yuuluu' (Wiradjuri), quoting Hale 1846, Günther 1892, Mathews 1904 "yuuluu # fingernail — Günther 1892: 'Yulla—nails on fingers and toes.'; Mathews 1904: 'Finger nail .... yulu'" https://en.wiktionary.org/wiki/yuuluu; IPA: Row orthography: y = j, uu = uː, initial stress
+    ast: ["uña", "ˈuɲa"],  // Academia de la Llingua Asturiana, Diccionariu de la Llingua Asturiana (DALLA), entry 'uña, la' (cod=48836); also en.wiktionary uña (Asturian) 'nail, fingernail, toenail' "uña, la: sust. Pieza [de material duro y córneo, de les que salen nes puntes de los deos]." https://diccionariu.alladixital.org/index.php?cod=48836; IPA: Regular Asturian spelling as the row uses it: ñ = ɲ, stress on the second-to-last syllable (agua /ˈaɣwa/)
+    ie: ["ungul", "ˈuŋɡul"],  // Kemp & Pope, English-Interlingue Dictionary (1958), ne-alinome digital edition "NAIL#n.#clove; (of finger, toe) ungul#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue stress rule: the ending -ul is never stressed, so the stress falls on the syllable before it. ng before g = ŋɡ as in the row's sangue /ˈsaŋɡue/
+    bm: ["sɔni", "sɔni"],  // French Wiktionary, Bambara entries sɔni / sɔnin (kaikki.org frwiktionary extract) "sɔni — nom — ongle. \sɔ̀.ni\ (variant sɔnin — ongle.)" https://fr.wiktionary.org/wiki/s%C9%94ni; IPA: Source pronunciation \sɔ̀.ni\ with tones dropped as in the row
+    p_toc: ["*mekwā", "mekwaː"],  // English Wiktionary, Tocharian B mekwa, ref. Adams, A Dictionary of Tocharian B, p. 502 (via kaikki.org) "mekwa — nails, fingernails. From Proto-Tocharian *mekwā (compare Tocharian A maku), possibly ultimately from Proto-Indo-European *h₃nṓgʰs." https://en.wiktionary.org/wiki/mekwa; IPA: Reconstruction letters read as IPA; ā = aː as in the row (*mācer /maːtser).
+    myz: ["ࡈࡅࡐࡓࡀ", "tˤupra"],  // Drower–Macuch, Mandaic Dictionary 178, as cited in StarLing Semitic etymology database (semet), entry Proto-Semitic *t_̣ip(V)r- "Proto-Semitic: *t_̣ip(V)r- Meaning: nail ... Judaic Aramaic: ṭuprā, ṭǝpar 'nail, claw' [Ja 525] ... Mandaic Aramaic: ṭupra 'claw, nail' [DM 178]" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=nail&method_meaning=substring; IPA: The transliteration ṭupra comes from the source. The row writes ࡈ as tˤ and ࡅ as u (ࡈࡅࡓࡀ tˤura).
+    okz: ["ក្រចោក", "krəˈcɔːk"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics, ANU open access), s.v. kracok "kracok /krəˈcɔːk/. †[Mod. ក្រចក kracak 'n. (finger or toe) nail, claw, talon'; pfx /krə-/ + *cok /cɔːk/]. n. Claw (of mammal), talon (of bird); nail (of finger, toe); hoof (of ungulate). K.904B:4 (A.D. 713), hapax." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Jenner's phonemic transcription, the IPA style the row already uses (វ្រវោក wrəˈwɔːk).
   }
 };

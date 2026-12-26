@@ -741,6 +741,17 @@ WORDS.wing = {
     pzh: "plain",
     pmh: "paksa",
     ja_chu: "yi",
+    ig: "plain",
+    ibb: "plain",
+    sg: "plain",
+    ngl: "plain",
+    srr: "plain",
+    gwc: "plain",
+    cay: "plain",
+    orh: "plain",
+    ohu: "plain",
+    ja_edo: "yi",
+    otk: "kanat",
   },
   routes: {
     vaengr: {"color":"#2563eb","emoji":"🪽","en":"Old Norse vængr (wing, vinge, vængur)","ja":"古ノルド語 vængr (wing, vinge, vængur)","ko":"고대 노르드어 vængr (wing, vinge, vængur)","zh":"古诺尔斯语 vængr (wing, vinge, vængur)","yue":"古諾斯語 vængr (wing, vinge, vængur)","vi":"tiếng Bắc Âu cổ vængr (wing, vinge, vængur)","th":"ภาษานอร์สเก่า vængr (wing, vinge, vængur)","id":"Norse Kuno vængr (wing, vinge, vængur)","hi":"पुरानी नॉर्स vængr (wing, vinge, vængur)","de":"altnordisch vængr (wing, vinge, vængur)","fr":"le vieux norrois vængr (wing, vinge, vængur)","it":"l'antico nordico vængr (wing, vinge, vængur)","es":"el nórdico antiguo vængr (wing, vinge, vængur)","pt":"o nórdico antigo vængr (wing, vinge, vængur)","ru":"древнескандинавское vængr (wing, vinge, vængur)","uk":"давньоскандинавське vængr (wing, vinge, vængur)","ar":"النوردية القديمة vængr (wing، vinge، vængur)","he":"הנורדית העתיקה vængr (wing, vinge, vængur)","sw":"Kinorse cha kale vængr (wing, vinge, vængur)"},
@@ -1452,5 +1463,16 @@ WORDS.wing = {
     pzh: ["papalit", "papalit"],  // Austronesian Comparative Dictionary (Blust & Trussel), CLDF forms, Pazeh, from Ferrell 1968 "pzh pa-palit | wing | ferrell1968" https://acd.clld.org/; IPA: Pazeh spelling read letter by letter as the row does; the source's morpheme hyphen is dropped, as in the row's other cells
     pmh: ["पक्ख", "pakːʰa"],  // English Wiktionary, Prakrit entry 𑀧𑀓𑁆𑀔 pakkha (kaikki.org Prakrit dump) "𑀧𑀓𑁆𑀔 (pakkha) noun: wing, side" https://en.wiktionary.org/wiki/𑀧𑀓𑁆𑀔; IPA: Devanagari transliteration of the Brahmi form. The geminate aspirate is written like the row's मच्छ /matʃːʰa/ and सप्प /sapːa/. Source is general Prakrit lexicon; the form is standard Maharastri.
     ja_chu: ["翼", "tsubasa"],  // English Wiktionary 'wing' translations (Old Japanese 翼 tubasa); kotobank デジタル大辞泉 kanji entry 翼 "Old Japanese: 翼 (つばさ, tubasa), 羽 (は, pa); 大辞泉: 翼 ［訓］つばさ — 鳥のつばさ" https://en.wiktionary.org/wiki/wing; IPA: Old Japanese tubasa carried forward with Middle Japanese affrication tu → tsu, as in the row's 水 /midzu/ and 唾 /tsuba/. Continuous native word from Old to Modern Japanese.
+    ig: ["nku", "ǹkù"],  // Kay Williamson, Igbo Dictionary (Onitsha), 2nd ed., ed. Roger Blench 2013 (archive.org igbodictionary, PDF) "ǹkù — wing" https://archive.org/details/igbodictionary; IPA: The dictionary marks tones in the Green & Igwe system (low = grave, step = macron, high = unmarked), so both syllables are low. This matches the row's tone style (kpakpando /kpákpáǹdò/). [verifier: Decoded the PDF text: 'ǹkù 1. n. A. wing of bird; fin of fish; projecting part of body'. The tones (low-low) are right. But the row writes surfaces without tone]
+    ibb: ["mba", "mba"],  // Kaufman, E. M. (1972) Ibibio Dictionary (ERIC ED067960) "mba ... n wing. Inuen awóbé mba. The bird moults. lit bird moults wing" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic transcription; tones dropped as in the row
+    sg: ["kpangbi", "kpaŋɡbi"],  // Taber, Charles R. (1965) A Dictionary of Sango "kpangbi N : the wing of a bird (kôndo abôngbi amérengé tî lo na kpangbi tî lo : the hen gathers her chicks under her wings) / English–Sango: 'wing N : (of bird) : kpangbi N'" https://archive.org/details/DictionaryOfSango; IPA: Phonemic Sango spelling: ng before gb = prenasal ŋ, written in the row's style (ndeke /ndeke/, gbegô /ɡbɛɡɔ/); tones not marked, as in the row
+    ngl: ["naaphelo", "naːpʰelo"],  // SIL Webonary Lomwe–English dictionary (lomwe) "naaphelo | n | wing | synonym | nikuphelo" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=wing; IPA: Row rule: ph = pʰ (ephome /epʰome), aa = aː
+    srr: ["paɓ", "paɓ"],  // Rosetta Project, Serer-Sine Swadesh List "wing: paɓ" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta phonemic transcription; ɓ written as in row (ɓem)
+    gwc: ["پاٞکھیل", "paːkʰeːl"],  // SIL Webonary, Gawri (Kalami) dictionary, entry پاٞکھیل 2 "پاٞکھیل 2 HL nfem پر wing" https://cloud-api.webonary.org/v1/search/entry/gawri?text=wing; IPA: row orthography: اٞ=aː, کھ=kʰ, medial ی=eː (bread گیل ɡeːl)
+    cay: ["owa:yaʼ", "owaːjaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, Appendix A Noun dictionary "waya — owa:yaˀ 'fin of a fish, wings'" https://langsci-press.org/catalog/book/398; IPA: Mapped with the row's rules: : → ː, y → j, ˀ → ʔ.
+    orh: ["aʃakɪɪ", "aʃakɪː"],  // English Wiktionary, entry 'aʃakɪ꞉' (Oroqen), citing Li & Whaley, WOLD Oroqen vocabulary (2009) "Oroqen aʃakɪ꞉ (alt. ašakïï) — Noun: # wing. Ref: Li & Whaley, WOLD Oroqen vocabulary" https://en.wiktionary.org/wiki/aʃakɪ꞉; IPA: The WOLD form is already phonemic (the row uses the same IPA-like spelling); ꞉ written as ː like the row's other long vowels (kɔːkan, deːn) [verifier: Entry re-read: Noun 'wing' (alt. ašakïï), WOLD reference. The word is confirmed. Oroqen surfaces in the row never use a length mark; long vowels are written dou]
+    ohu: ["szárny", "saːrɲ"],  // Új magyar etimológiai szótár (ÚESz), entry szárny "szárny A: 1372 u./ ʒarnyokott (JókK. 140); 1416 u./¹ zaꝛnay (BécsiK. 4) ... J: 1. 1372 u./ 'madarak, rovarok repülésre alkalmas szerve ... | Flügel'" https://uesz.nytud.hu/files/uesz-SZ.pdf; IPA: Hungarian orthography as the row reads it (sz = s, á = aː, ny = ɲ, as in száz /saːz/, anya /ɒɲɒ/)
+    ja_edo: ["翼", "tsɯbasa"],  // 精選版 日本国語大辞典 (via kotobank), entry つばさ【翼】 "つばさ【翼】〘名詞〙① 鳥類の身体の部分の名称。爬虫類の前肢が変形して飛翔器官となったもの…[初出の実例]「天飛ぶや雁の翅(つばさ)の覆羽の…」(万葉集)" https://kotobank.jp/word/%E7%BF%BC; IPA: Reading つばさ; the row writes つ as tsɯ (土 tsɯtɕi)
+    otk: ["𐰴𐰣𐱃", "qanat"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. kanat "kanat (?kana:d) properly 'a bird's wing', but also used in extended senses ... Türkü viii ff. IrkB 35 (ur-): Man. ... kanatıŋın küyürgey 'burn your wings' M III 23, 3" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish; IPA: Clauson's kanat, back-vowel k = q as in the row (𐰴𐰽 qas); runes q-n¹-t¹ with the medial a unwritten
   }
 };

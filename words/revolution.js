@@ -371,6 +371,7 @@ WORDS.revolution = {
     arq: "rise",
     shy: "plain",
     acf: "roll",
+    vot: "roll",
   },
   family2: {
     fkv: "overturn",
@@ -695,6 +696,7 @@ WORDS.revolution = {
         arq: "own",
         shy: "plain",
         acf: "loan",
+        vot: "loan",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1010,6 +1012,7 @@ WORDS.revolution = {
         arq: "plain",
         shy: "plain",
         acf: "revolutio",
+        vot: "revolutio",
       },
       family2: {
         lez: "inqilab",
@@ -1329,5 +1332,6 @@ WORDS.revolution = {
     arq: ["ثورة", "θawra"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (archive.org scan) "Révolution, ثورة thaoura, — قيامة qiama"; IPA: Ben Sedira's transcription thaoura
     shy: ["tagrawla", "taɡrawla"],  // French Wiktionary, Chaoui entry tagrawla (Lingua Libre audio, Batna; via kaikki.org frwiktionary Chaoui dump) "tagrawla (chaoui), Nom commun, pluriel tigrawliwin: Révolution." https://fr.wiktionary.org/wiki/tagrawla; IPA: regular Berber Latin orthography as the row's other fr.wiktionary Chaoui cells (tamafayt tamafajt, tilelli tiləlːi)
     acf: ["wévolisyon", "wevolisjɔ̃"],  // Kwéyòl Dictionary (ed. D. Frank, 2001) "wévolisyon (var: wévolousyon) N ... Some people are waiting for a revolution. [< Fr. révolution]; English index: revolution N wévolisyon."; IPA: Phonemic orthography: é=e, o=o, y=j, final on=ɔ̃
+    vot: ["revoĺuutsia", "ˈrevoʎuːtsia"],  // Vadja keele sõnaraamat (EKI), entry revoĺuutsia "revoĺuutsia M revoĺuuttsija P revolutsia Kõ-Len. I-Len., g revoĺuutsiaa M revolutsioon | vn революция; Kõ perää ühtä vootta tuli revolutsia 'aasta pärast tuli revolutsioon'" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=revolutsioon&F=M&C06=et; IPA: The dictionary's regular transcription read by its letters: ĺ = palatalised l, uu = long u, word-initial stress. Back-harmony a is written ɑ, as in Wiktionary's Votic IPA. [verifier: The entry is confirmed: 'revoĺuutsia M ... revolutsioon | vn революция'. The IPA did not match the row in two places. The row writes ĺ as ʎ (paĺĺo /ˈpaʎːo/, sam]
   }
 };

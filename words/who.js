@@ -816,6 +816,20 @@ WORDS.who = {
     ave: "kwis",
     egy_dem: "plain",
     sukh: "plain",
+    azb: "kem",
+    umb: "plain",
+    lua: "plain",
+    ve: "plain",
+    seh: "plain",
+    rad: "plain",
+    gwc: "plain",
+    chk: "plain",
+    nrf: "kwis",
+    cay: "plain",
+    eve: "plain",
+    yur: "plain",
+    tiw: "plain",
+    ohu: "ke",
   },
   routes: {
     kwis: {"color":"#2563eb","emoji":"❓","en":"Proto-Indo-European *kʷís / *kʷos (who, quién, кто)","ja":"印欧祖語 *kʷís / *kʷos (who, quién, кто)","ko":"인도유럽 조어 *kʷís / *kʷos (who, quién, кто)","zh":"原始印欧语 *kʷís / *kʷos (who, quién, кто)","yue":"原始印歐語 *kʷís / *kʷos (who, quién, кто)","vi":"tiếng Ấn-Âu nguyên thủy *kʷís / *kʷos (who, quién, кто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *kʷís / *kʷos (who, quién, кто)","id":"Proto-Indo-Eropa *kʷís / *kʷos (who, quién, кто)","hi":"आदि-हिंद-यूरोपीय *kʷís / *kʷos (who, quién, кто)","de":"urindogermanisch *kʷís / *kʷos (who, quién, кто)","fr":"le proto-indo-européen *kʷís / *kʷos (who, quién, кто)","it":"il protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","es":"el protoindoeuropeo *kʷís / *kʷos (who, quién, кто)","pt":"o proto-indo-europeu *kʷís / *kʷos (who, quién, кто)","ru":"праиндоевропейское *kʷís / *kʷos (who, quién, кто)","uk":"праіндоєвропейське *kʷís / *kʷos (who, quién, кто)","ar":"الهندية الأوروبية الأم *kʷís / *kʷos (who، quién، кто)","he":"הפרוטו-הודו-אירופית *kʷís / *kʷos (who, quién, кто)","sw":"Kihindi-Kiulaya asilia *kʷís / *kʷos (who, quién, кто)"},
@@ -1598,5 +1612,19 @@ WORDS.who = {
     ave: ["𐬐𐬀", "ka"],  // Martínez García & de Vaan 2014, Introduction to Avestan (Brill), p. 76, as cited in English Wiktionary 𐬐𐬀 "Pronoun 𐬐𐬀 (ka) m, f 𐬐𐬁 (kā), n 𐬐𐬀𐬝 (kat̰) (interrogative) who. From Proto-Iranian *káh"; IPA: stem form in Avestan script, as the row gives its other words (𐬁𐬙𐬀𐬭 /aːtar); regular reading of the script
     egy_dem: ["nm", "nim"],  // Coptic Dictionary Online etymology block for C2473 ⲛⲓⲙ, linking TLA Demotic lemma d3164 "C2473 ⲛⲓⲙ 'Who?'; etym: egy_lemma jn-m, demo_num d3164, demo_lemma nm(e), english 'who? (interrog. pron.)', german 'wer?'"; IPA: Coptic reflex ⲛⲓⲙ /nim (row convention, cop row who=ⲛⲓⲙ /nim)
     sukh: ["ใคร", "ɡraɯ"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription, 1292), Thai Wikisource "ใครจักใคร่ค้าช้างค้า ใครจักใค่รค้าม้าค้า (original transcription: ใครจกกใคร่ค๋าช๋างค๋า)"; IPA: the row's regular Sukhothai reading rule: low-class ค = voiced /ɡ/ (คน /ɡon), ใ = /aɯ/ (ใจ /tɕaɯ), no tones
+    azb: ["کیم", "kim"],  // English Wiktionary kim (Azerbaijani), az-variant Arabic-script spelling "{{az-variant|ким|کیم}} # who; IPA [cim]" https://en.wiktionary.org/wiki/kim; IPA: Wiktionary gives Baku [cim]; written with plain k because the row does not mark front-vowel palatalisation (گؤز ɡøz, بؤیۆک bøˈjyk)
+    umb: ["elie", "elie"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), Umbundu-English side "*Elie, interrog., who." https://archive.org/details/vocabularyofumbu00sand; IPA: Row orthography: letters read as written.
+    lua: ["nganyi", "ŋɡaɲi"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906) "Nganyi? interrog. pro., who? / §174. Nganyi? who? whom? The pl. is banganyi." https://archive.org/details/grammaranddicti00missgoog; IPA: Row rules ng = ŋɡ (mukalenge /mukaleŋɡe/) and ny = ɲ (nyunyu /ɲuɲu/).
+    ve: ["nnyi", "ɲːi"],  // Netshisaulu, Mbedzi, Lee et al. (2021) Tshivenda: Morphosyntactic Microvariation (ICULD-0020), ICU Working Papers in Linguistics 13 "ndi nnyi o ḓa-ho — Who came? / nnyi o renga nguluvhe — Who bought the pig? (as an echo question)" https://icu.repo.nii.ac.jp/record/5030/files/ICULD-0020Tshivenda.pdf; IPA: Orthography: ny = ɲ. A nasal before a nasal of the same place is written as a long nasal, following the row's own mme /mːe/ and nṋe /n̪ːe/
+    seh: ["mbani", "mbani"],  // Torrend, J. (1900) Grammatica do Chisena; Anderson, W.G. (1897) An Introductory Grammar of the Sena Language, vocabulary "Torrend: 'Sujeito nchitawira Mbani? Ninji?' (the subject is answered by Mbani? Ninji?); Anderson vocabulary: 'mbani, who? what?'" https://archive.org/details/an-introductory-grammar-of-the-sena-language; IPA: Regular orthography: mb = prenasalised /mb/
+    rad: ["hlei", "hlɛːj"],  // Tharp & Ƀuôn-yă 1980, A Rhade-English Dictionary (PL C-58), p.43 (page image checked) "hlei (PC: halei 'qestion word'). Interrogative. Who?, whose?" https://openresearch-repository.anu.edu.au/bitstream/1885/144435/1/PL-C58.pdf; IPA: Row rule: final ei = ej (klei /klej/, êkei /ekej/). [verifier: Printed p.43 confirms 'hlei (PC: halei) Interrogative. Who?, whose?'. The IPA needs fixing. The row writes plain final -ei as ɛːj: klei /klɛːj/, drei /drɛːj/, h]
+    gwc: ["کوم", "koːm"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "کوم H(L) pron itg کون who (oblique کاٞس, agentive کٞن)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=who; IPA: Row orthography: plain و = oː (مٞروگ /maroːɡ/). This is the nominative interrogative.
+    chk: ["io", "io"],  // English Wiktionary, Chuukese entry 'io' (via kaikki.org wiktextract dump) "io (pronoun): who" https://en.wiktionary.org/wiki/io; IPA: Regular Chuukese orthography as the row already uses it (fonu→fonu, Intia→intia); plain vowels i, o
+    nrf: ["tchi", "tʃi"],  // English Wiktionary, Norman entry 'tchi' (via kaikki.org wiktextract dump) "tchi (pronoun): who; which; that. From Old French ki, qui" https://en.wiktionary.org/wiki/tchi; IPA: Row rule tch→tʃ, already in use (tchian→tʃɑ̃, hitchet→hitʃɛ); i→i. The entry is general Norman with no Jersey tag. It covers both the question word and the relative, and serves here as the question word
+    cay: ["sǫ:", "sõː"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, particle dictionary "Sǫ:, Sǫ: nˀaht ‘who’ … Sǫ́: ne:ˀ? ‘Who’s there?’" https://langsci-press.org/catalog/book/398; IPA: row rule: ǫ→õ, colon = length
+    eve: ["ӈи", "ŋiː"],  // English Wiktionary (kaikki.org Even extract), Even entry ӈӣ "ӈӣ (ŋī) pronoun — who; From Proto-Tungusic *ŋui, compare Evenki ӈӣ" https://en.wiktionary.org/wiki/%D3%88%D0%B8; IPA: romanization ŋī; macron dropped in surface as in row хи /hiː/ 'you'
+    yur: ["teeʼnow", "tiʔnɔw"],  // Yurok Language Project dictionary (UC Berkeley), English search 'who' "tee'now — who?" https://linguistics.berkeley.edu/~yurok/lexicon.php?style=query&type=yurok; IPA: row rule: ee→i (row peleen /pelin/), '→ʔ, o→ɔ (row skoyon /skɔjɔn/)
+    tiw: ["kuwani / kuwanga", "kuwani / kuwaŋa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "kuwani interrogative pronoun. who or which male? / kuwanga interrogative pronoun. who or which female? (kuwapi: who or which people?)" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: Row orthography rule: ng=ŋ. Masculine and feminine singular forms are given as A / B
+    ohu: ["ki", "ki"],  // Új magyar etimológiai szótár (ÚESz), entry ki¹ "ki¹ A: 12. sz. vége/ Kic (HB.) ... J: 1. 12. sz. vége/ 'kicsoda, amely személy | wer?' (HB.)" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: Hungarian orthography, as the row reads it
   }
 };

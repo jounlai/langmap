@@ -714,6 +714,26 @@ WORDS.heavy = {
     pmay: "plain",
     ohu: "plain",
     juc: "xorge",
+    mag: "bhara",
+    bho: "bhara",
+    azb: "agir",
+    mg: "plain",
+    mey: "thaqil",
+    din: "plain",
+    ngl: "plain",
+    nus: "plain",
+    guz: "plain",
+    tem: "plain",
+    tzh: "plain",
+    yua: "plain",
+    tzo: "plain",
+    mam: "plain",
+    guc: "plain",
+    xsr: "plain",
+    abs: "bereqat",
+    rsk: "tezk",
+    atj: "plain",
+    mus: "plain",
   },
   family2: {
     zh_jn: "plain",
@@ -1404,5 +1424,25 @@ WORDS.heavy = {
     pmay: ["*ʔaal", "ʔaːl"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section HEAVY "HEAVY — pM *7ahl ~ *7aal — GLL *7aal: WASw 7al-tyik 'pesado'; YUK 7a:l 'weight'; MOP al 'pesado'; pCh *7al aj // heavy [K&N 20]" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's 7 is ʔ and a doubled vowel is long, as in the row's *ʔuukʼaaʔ /ʔuːkʼaːʔ/. The second variant (*7aal) is the one the reflexes back
     ohu: ["nehéz", "nɛheːz"],  // Új magyar etimológiai szótár (ÚESz), entry nehéz (uesz-N.pdf) "nehéz A: 1344 Nezechis [sz.]; 1372 u./ neheʒ (JókK. 5); 1416 u./¹ nèhèz (BécsiK. 120) J: ‹mn› 1. 1344 'súlyos | schwer'" https://uesz.nytud.hu/files/uesz-N.pdf; IPA: Regular Hungarian spelling: e = ɛ, é = eː, as in the row's fekete /fɛkɛtɛ/ and vér /veːr/
     juc: ["uje", "udʒə"],  // Kane 1989 via lexibank oskolskayatungusic (Jurchen 72_heavy); also StarLing tunget *xurge (Jurchen hu(i̯)ǯe, no. 395) "Jurchen-72_heavy-1,,Jurchen,72_heavy,uʤə,uʤə,u dʒ ə,,Kane1989;Oskolskaya2021 | StarLing: Proto-Tungus-Manchu *xurge Meaning: heavy ... Literary Manchu: uǯen Jurchen: hu(i̯)ǯe (395)" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. The surface writes dʒ as j, as the row does (uju /udʒu, jefu /dʒəfu).
+    mag: ["भारी", "bʱaːriː"],  // IE-CoR (Indo-European Cognate Relationships), Magahi HEAVY "Magahi | heavy | bhārī | bʰɑri | भारी" https://iecor.clld.org/; IPA: IE-CoR phonetic form, with vowel length written as in the row (माय maːj, पानी paːni)
+    bho: ["भारी", "bʱaːɾiː"],  // IE-CoR, Bhojpuri HEAVY "Bhojpuri | heavy | bhārī | bʱɑɾi | भारी" https://iecor.clld.org/; IPA: IE-CoR phonemic form, with vowel length and ɾ as in the row's IE-CoR cell भरल bʱəɾəl
+    azb: ["آغیر", "ɑˈɣɯr"],  // English Wiktionary ağır (Azerbaijani), az-variant آغؽر "{{az-variant|ағыр|آغؽر}} # heavy; IPA [ɑˈɣɯɾ]" https://en.wiktionary.org/wiki/ağır; IPA: Wiktionary IPA. ı is spelled ی as in the row (قارین, قیز); Wiktionary prints the ؽ variant [verifier: Confirmed: az-variant آغؽر, sense 'heavy'. Spelling ی for ı follows the row (قارین). IPA changed ɾ→r because the row writes r (آرخا ɑrˈxɑ, قارین ɡɑˈrɯn, یاراسا ]
+    mg: ["mavesatra", "maˈvesaʈʂa"],  // fr.wiktionary mavesatra (malgache) "mavesatra \mavesat͡ʂạ\ # Pesant." https://fr.wiktionary.org/wiki/mavesatra; IPA: fr.wiktionary pronunciation, written like the row's fr.wiktionary cell rehetra /reʔetʂa [verifier: Confirmed: 'mavesatra \mavesat͡ʂạ\ # Pesant.' Most row cells mark stress and write -tra as ʈʂa (kankafotra kanˈkafuʈʂa, efatra ˈefaʈʂa). Antepenultimate stress ]
+    mey: ["ثقيل", "θqiːl"],  // Basic English-Hassaniya Dictionary, page 38 (leaf n41), page image checked "Heavy : Thqiil ثقيل" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Thqiil (th = θ, ii long)
+    din: ["thiek", "t̪iek"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "thiek SWr SCa v. be heavy, difficult." https://archive.org/details/englishdinkadictionary; IPA: Orthography th = /t̪/ as in the row (piath /piat̪, thith /t̪it̪)
+    ngl: ["ohokola", "ohokola"],  // SIL Webonary Lomwe–English dictionary (lomwe) "ohokola | adj | heavy | synonym | olimela" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=heavy; IPA: Row rule: letters = phonemes
+    nus: ["thiekthiek", "t̪iekt̪iek"],  // Rosetta Project, Nuer Swadesh List "heavy: thiekthiek" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Nuer orthography th = dental t̪
+    guz: ["ekerito", "ekeɾito"],  // Rosetta Project, Gusii Swadesh List (archive.org rosettaproject_guz_swadesh-1) "heavy: ekerito" https://archive.org/details/rosettaproject_guz_swadesh-1; IPA: Row rule: r = ɾ (omorero /omoɾeɾo)
+    tem: ["lel", "lel"],  // Rosetta Project, Temne Swadesh List "heavy: lel" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription
+    tzh: ["al", "al"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "pesado adj al; es pesado wen al; se hizo pesado alub" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography
+    yua: ["aal", "aːl"],  // Aulex, Diccionario español–maya yucateco "pesado : aal" https://aulex.org/es-myn/?busca=pesado; IPA: Regular orthography, aa = aː
+    tzo: ["al", "ʔal"],  // Laughlin, The Great Tzotzil Dictionary of San Lorenzo Zinacantán (1975), archive.org micro_IA41153030_0583 (OCR text) "English index 'heavy … become heavy: %alub, iv. … make heavy: %alubtas, tv.'; Tzotzil–English part 'rol, aj. heavy.' (OCR renders Laughlin's glottal-stop sign as % / r)" https://archive.org/details/micro_IA41153030_0583; IPA: Laughlin's initial glottal stop + al; the row writes the initial glottal in IPA (uchʼ /ʔutʃʼ/)
+    mam: ["al", "al"],  // ALMG, Diccionario bilingüe Mam–Español "AL || adj. … Pesado. Objeto de mucho peso. Al tiqatz chej … Es pesada la carga del caballo" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Regular orthography
+    guc: ["jawataa", "hawataː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki (2005) "jawataa v.e. ser pesado, -da. / pesado, -da adj. jawataa." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Orthography j = h (row julirü /hulirɨ/), aa = aː
+    xsr: ["ལྕི་འདི", "tɕindi"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.175 "heavy ལྕི་འདི། chīndi (guide: "ch ... It is not aspirated. Ex.: chindi 'heavy'")" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Pronunciation guide: ch = unaspirated, as in English 'itching', so tɕ (the row writes chh as tɕʰ). Tone dropped. Tibetan read from the page image.
+    abs: ["barat", "barat"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "barat berat: barang-barang ni talalu -- sampe beta seng bisa bawa barang-barang ini terlalu berat sehingga saya tidak sanggup membawanya" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Regular spelling, read as written (row: surface = IPA).
+    rsk: ["чежки", "ˈtʃɛʃki"],  // English Wiktionary, Pannonian Rusyn entry чежки (via kaikki.org extract) "чежки (čežki) adj. heavy (high in mass); IPA [ˈt͡ʃɛʃki]" https://en.wiktionary.org/wiki/чежки; IPA: The entry's own IPA. Tie bar dropped to match the row style (ˈɔɦɛɲ).
+    atj: ["kosikon", "kosikon"],  // Dictionnaire atikamekw en ligne, keyword 'pesant' "kosikon | être pesant, lourd (inanimé)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography (letters = IPA)
+    mus: ["honnē", "hónːiː"],  // Martin & Mauldin, Webonary Muscogee "honnē [hónn-i:] adjective: heavy, serious, burdensome, severe" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field
   }
 };

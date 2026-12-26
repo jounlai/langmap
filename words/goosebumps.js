@@ -307,6 +307,7 @@ WORDS.goosebumps = {
     ar_sy: "plain",
     acf: "other",
     ami: "plain",
+    pdc: "bird",
   },
   family2: {
     ko_jeju: "bird",
@@ -564,5 +565,6 @@ WORDS.goosebumps = {
     ar_sy: ["قشعريرة", "ʔaʃaʕriːre"],  // de.wiktionary 'Gänsehaut', Syrisch-Arabisch line, citing Bauer, Wörterbuch der arabischen Umgangssprache, entry 'Gänsehaut', p. 121 "Syrisch-Arabisch: قشعريرة (qašaʿrīra; mundartnah: qašaʿrīre, städtisch zumeist nur: ʾašaʿrīre)" https://de.wiktionary.org/wiki/G%C3%A4nsehaut; IPA: Bauer's urban dialect transcription ʾašaʿrīre; r as in the row's نار /naːr
     acf: ["fwison", "fwisõ"],  // Kwéyòl Dictionary (SIL/Ministry of Education, Saint Lucia 2001), English–Kwéyòl section "goosebumps N fwison. (Kwéyòl–English: fwison N 1) chill ... 2) chill (as a result of fear) [< Fr. frisson])" http://web.archive.org/web/20120825222338/http://www.dbfrank.net/saintluciancreole/dictionary/KweyolDictionary.pdf; IPA: Dictionary's own sound table (on=[õ] nasal, w=[w]); row writes nasals as manman /mãmã/. Note: the headword sense is 'chill/shiver'; the English index gives it as the word for goosebumps
     ami: ["kalotoman", "kalotoman"],  // 阿美語萌典 Amis Moedict (index) "kalotoman：疙瘩，雞皮疙瘩。 / cikalotomen：身上起雞皮疙瘩。 Cikalotomen kako a pakatengil to sowal iso. 我聽了你的話身上起雞皮疙瘩。" https://amis.moedict.tw/s/index.json; IPA: Regular Amis spelling (no c, d or e in the word)
+    pdc: ["Genshaut", "ˈɡɛnshaʊt"],  // Lambert 1924, Dictionary of the Non-English Words of the Pennsylvania-German Dialect, under gens "gens || … -haut[*"], f, gooseflesh (from cold or fear)" https://archive.org/details/dictionaryofnone00lamb; IPA: compound gens+haut with first-syllable stress ([*"]); short e before two consonants = ɛ, au = aʊ, final d/t = t, as in the row (Haus /haʊs, Fett /fɛt)
   },
 };

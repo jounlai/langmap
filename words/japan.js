@@ -585,6 +585,9 @@ WORDS.japan = {
     lzz: "europe",
     ny: "europe",
     en_sg: "europe",
+    ar_tn: "europe",
+    ar_eg: "europe",
+    tdd: "other",
   },
   routes: {
     nihon: {"color":"#dc2626","emoji":"☀️","en":"reads 日本 itself","ja":"漢字 日本 を自分で読む","ko":"한자 日本을 직접 읽음","zh":"自己读汉字\"日本\"","yue":"自己讀漢字「日本」","vi":"tự đọc chữ 日本","th":"อ่านอักษร 日本 เอง","id":"membaca aksara 日本 sendiri","hi":"日本 को ख़ुद पढ़ना","de":"liest 日本 selbst","fr":"lit 日本 lui-même","it":"legge 日本 da sé","es":"lee 日本 por sí mismo","pt":"lê 日本 por si","ru":"своё чтение 日本","uk":"власне читання 日本","ar":"يقرأ 日本 بنفسه","he":"קורא את 日本 בעצמו","sw":"husoma 日本 yenyewe"},
@@ -1112,5 +1115,8 @@ WORDS.japan = {
     lzz: ["ჟაპონია", "ʒapʼonia"],  // Polish Wiktionary, 'Japonia', translations section "* lazyjski: (1.1) [[ჟაპონია]] / Jap’onia"; IPA: Regular reading of Mkhedruli: ჟ = ʒ and პ = pʼ (ejective; the transliteration gives Jap’onia).
     ny: ["Japani", "dʒapani"],  // Paas, Chichewa-English Dictionary (online edition), entry Japani "Japani: Japan; ndi dziko lopezeka ku Asiya = it is a country in Asia" https://translate.chichewadictionary.org/; IPA: Regular Chichewa orthography, j = dʒ (row: njinga ndʒiŋɡa)
     en_sg: ["Japan", "dʒəˈpɛn"],  // en.Wiktionary 'Japan' (English), via kaikki.org "Japan IPA: /d͡ʒəˈpæn/ [RP, GA] … /d͡ʒəˈpɛn/ [New-Zealand] — A country in East Asia. Capital and largest city: Tokyo." https://kaikki.org/dictionary/English/meaning/J/Ja/Japan.html; IPA: Wiktionary /dʒəˈpæn/ with the row's systematic æ→ɛ (cat kɛt, man mɛn, black blɛk)
+    ar_tn: ["اليابان", "ljaːbaːn"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977), ERIC ED183017 "JAPAN ... (lya:ba:n) [OCR: (llya:ba:n)]; JAPANESE n.m. (ya:ba:ni)" https://archive.org/details/ERIC_ED183017; IPA: Dictionary transcription, a: = aː; matches the row's Greece /ljuːnaːn/ and Germany /almaːnjaː/ from the same dictionary
+    ar_eg: ["اليابان", "iljaːˈbaːn"],  // Lisaan Masry Egyptian Arabic Dictionary (society: countries) "Japan n ... ilyaebaen / iil-yaebaen ا ِليا َبا َن" https://eu.lisaanmasry.org/online/search.php?language=EN&key=Japan&action=s; IPA: Lisaan Masry pronunciation, ae = aː; stress written as the row's Greece /iljuːˈnaːn/ from the same dictionary
+    tdd: ["ᥓᥣᥲᥙᥣᥢᥱ", "tsaː˧˩paːn˩"],  // Luo Yongxian 1999, A Dictionary of Dehong (Pacific Linguistics C-145), example under kai4 ""hau2 paa4 wan2 ?ɔk3 taŋ tsaa4 paan3 kai4 kan6. The eastern part of our country is near Japan."" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Tone 4 = ᥲ = ˧˩, tone 3 = ᥱ = ˩ (row ᥐᥣᥙᥱ kaːp˩); ᥓ = ts, ᥣ = aː
   },
 };

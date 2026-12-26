@@ -773,6 +773,14 @@ WORDS.maize = {
     enq: "plain",
     djr: "plain",
     niu: "plain",
+    bci: "plain",
+    gag: "place",
+    mrj: "kukuruz",
+    tcs: "grain",
+    ygr: "plain",
+    gay: "grain",
+    ruq: "grain",
+    bxd: "plain",
   },
   family2: {
     zh_tj: "other",
@@ -1531,5 +1539,13 @@ WORDS.maize = {
     enq: ["kanopa", "kanopa"],  // Lang, Enga Dictionary (PL C-20, 1973) "*kanópa K (M) n corn/maize; kanapa (T). / English index: corn/maize *kanapa, *kanopa" https://openresearch-repository.anu.edu.au/bitstream/1885/146581/1/PL-C20.pdf; IPA: Phonemic Enga orthography. The row does not write tone, so the accent is left out. The asterisk marks a loan item.
     djr: ["birrali", "birali"],  // Yolŋu Matha Dictionary (CDU), entry ID 808 (Zorc_1) "birrali Meaning: corn, maize, wheat (any small seeds or grains) ... Etymology: Mkr biraälle maize" https://yolngudictionary.cdu.edu.au/word_details.php?id=808; IPA: row orthography: rr→r
     niu: ["hana", "hana"],  // POLLEX-Online, Niuean reflex of PN *sana.2 "Niue | PN.SANA.2 | Hana | Maize" https://pollex.org.nz/search/?query=maize&field=entry; IPA: transparent Niuean orthography, row style (lahi /lahi/)
+    bci: ["able", "able"],  // French Wiktionary, Baoulé entry 'able' (read through kaikki frwiktionary). Second source: Day & Saraka, An Introduction to Spoken Baoule (CAL 1968, ERIC ED048591) "fr.wikt: 'able (nom) — Maïs.'; ERIC ED048591: 'Kofi wa dua able. — Koffi will sow maize.'" https://fr.wiktionary.org/wiki/able; IPA: Baoulé Latin spelling is phonemic: a, b, l, e each stand for one sound. The row writes no tones (nzue /nzue).
+    gag: ["mısır", "mɯˈsɯr"],  // French Wiktionary (via kaikki.org frwiktionary, Gagaouze), entry mısır "mısır — Nom commun — \mɯsɯr\ — Maïs. (catégories: Aliments en gagaouze, Plantes en gagaouze)" https://kaikki.org/frwiktionary/Gagaouze/index.html; IPA: Segments from fr.wiktionary IPA \mɯsɯr\; the final-syllable stress mark follows the row's regular convention (kaˈbuk, keˈmik, karˈnɯ)
+    mrj: ["кукуруза", "kukuruza"],  // Giellatekno dict-mrj-rus (Hill Mari–Russian, N_mrjrus.xml) and dict-fin-mrj "кукуруза (бот.) — кукуруза; кукурузный / fin maissi → mrj кукуруза" https://github.com/giellalt/dict-mrj-rus; IPA: Regular Cyrillic letter reading as in row (рис /ris/, ошма /oʃmɑ/)
+    tcs: ["kon", "kon"],  // Shnukal 1988, Broken (PL C-107) "kon n. [Eng. corn] corn. See Appendix plants."; IPA: Phonemic orthography, row IPA = spelling
+    ygr: ["gilena", "ɡilena"],  // Renck 1977, Yagaria Dictionary (PL C-37) "gilena1 n 1 corn, maize. There is a wild variety of corn, for which this name was originally used."; IPA: Phonemic orthography, row style (g→ɡ)
+    gay: ["jagong", "dʒaɡɔŋ"],  // Thantawy R. et al. 1996, Kamus Bahasa Indonesia–Bahasa Gayo I (Pusat Bahasa, Serial kamus bahasa Nusantara) "biji ... -- jagung, uah ni jagong; jajar ... -- jagung: benyer batangni jagong"; IPA: Row orthography rule: j→dʒ, ng→ŋ, o in closed syllable → ɔ (row tanoh /tanɔh/, kolak /kɔlak/, gajah /ɡadʒah/)
+    ruq: ["gărnișor", "ɡərniˈʃor"],  // Th. Capidan, Dicționar meglenoromân (1935), p. 145 (s.v. Grǫn) and p. 98 (s.v. Tsănitscă) "gărnişór (formaţiune analoagă cu bg. pčenička « porumb » din pčenica « grâu ») m. = porumb, păpuşoiu. / Tsănitscă f. (Nânta) Porumb, păpuşoiu. (In celelalte comune) gărnişor." https://ebib.inst-puscariu.ro/bibliotecadigitala/bibliotecamuzeistilor/pdf/475950-BJC-Meglenoromanii-vol-3-Capidan-sa.pdf; IPA: Stress from the acute (gărnișór) in the source; ă = /ə/ and ș = /ʃ/, as in the row's other cells. This is the word used in all villages except Nânta.
+    bxd: ["khauŋ35", "kʰauŋ˧˥"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL item 0416 "Bola (Luxi) | khauŋ³⁵ | maize / corn | TBL 0416.32 | Huang and Dai 92" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=maize&languagenames.language=Bola; IPA: IPA from the source; kh written as kʰ.
   },
 };

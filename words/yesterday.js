@@ -1076,6 +1076,10 @@ WORDS.yesterday = {
     urh: "unknown",
     p_kor: "distinct",
     tar: "distinct",
+    afb: "distinct",
+    gsw_als: "distinct",
+    xsr: "distinct",
+    bla: "unknown",
   },
   routes: {
     same: {"color":"#db2777","emoji":"🔁","en":"one word for yesterday and tomorrow","ja":"昨日と明日が同じ語","ko":"어제와 내일이 한 낱말","zh":"昨天和明天同一个词","yue":"尋日同聽日同一個詞","vi":"một từ cho hôm qua và ngày mai","th":"คำเดียวทั้งเมื่อวานและพรุ่งนี้","id":"satu kata untuk kemarin dan besok","hi":"बीते और आने वाले कल का एक शब्द","de":"ein Wort für gestern und morgen","fr":"un mot pour hier et demain","it":"una parola per ieri e domani","es":"una palabra para ayer y mañana","pt":"uma palavra para ontem e amanhã","ru":"одно слово для вчера и завтра","uk":"одне слово для учора й завтра","ar":"كلمة واحدة لأمس وغد","he":"מילה אחת לאתמול ולמחר","sw":"neno moja kwa jana na kesho"},
@@ -2097,5 +2101,9 @@ WORDS.yesterday = {
     urh: ["odẹrọwarena", "odɛɾɔwaɾena"],  // Ukere, Urhobo–English Dictionary (ed. Blench 2005), page image p.26 "oderowarena adv. yesterday (oderokporina)" https://archive.org/details/urhobodictionaryweb; IPA: read from the phonemic orthography; r = /ɾ/. Next to it: ode 2 adv. tomorrow [verifier: The page image shows 'ódẹrọ́warena (ódẹrókporina) adv. yesterday' with under-dotted ẹ and ọ. The OCR text had dropped them. Tones are dropped as in the row, and]
     p_kor: ["*əčəi", "ətʃəi"],  // StarLing Korean etymology database (EDAL, citing Nam 365, KED 1135) "Proto-Korean: *ǝ̀čǝ́i Meaning: yesterday Russian meaning: вчера Modern Korean: ǝǯe Middle Korean: ǝ̀čǝ́i" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=yesterday&method_meaning=substring; IPA: Tones dropped as in the row; ǝ = ə, č = tʃ
     tar: ["rapako", "ɾapako"],  // Brambila/SIL Diccionario tarahumara (Samachique), archive.org tarahumaradiccionario "rapaco adv ayer (Spanish side: ayer adv rapaco)" https://archive.org/details/tarahumaradiccionario; IPA: Respelled c→k to match the row, which already does this (nacarópari → nakarópari). IPA has no stress mark, as in the row (rité /ɾite/). Headword read from the page image
+    afb: ["البارحة", "ilbaːrħa"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman) lexicon "?il-baarḥah البارحة adv. yesterday (OCR: 'Ibaarhah ... adv. yesterday')" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali transcription il-baarḥah; aa=aː, ḥ=ħ
+    gsw_als: ["gestert", "ɡɛʃtərt"],  // Martin & Lienhart, ElsWB, entry gestern, gestert, gesterte, gest (Wörterbuchnetz lemid G01044) "gester n, gestert, gesterte, gest [kèʃtər Liebsd. Hi. Mü. M.; kèʃtərt Mü. Lutterb. Banzenh. Ruf. Osenb. Su. Hlkr. Ingersh. Co. Dü. Barr Hf. Büst; ... kèʃt Str. K. Z. Han.] Adv. 1. gestern." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=G01044; IPA: Dictionary transcription kèʃtərt (è = open ɛ; lenis k written ɡ as in the row's güet /ɡyət/)
+    xsr: ["མདང", "daŋ"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.202 "yesterday མདང་། dang (Sherpa-English: dang [adv.] yesterday; guide: "d ... Ex.: dang 'yesterday'")" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Guide: d = voiced dental [d]. Low-tone underline dropped. Tibetan read from the page image.
+    bla: ["matónni", "matónːi"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "vii | matónni | be yesterday" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row rule: doubled consonant → long
   },
 };

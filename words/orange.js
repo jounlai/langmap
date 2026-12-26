@@ -778,6 +778,8 @@ WORDS.orange = {
     syl: "local",
     bci: "local",
     wbp: "local",
+    tsg: "local",
+    tcs: "naranj",
   },
   family2: {
     es_do: "china",
@@ -1570,5 +1572,7 @@ WORDS.orange = {
     syl: ["কমলা", "xɔmla"],  // en.wiktionary Sylheti ꠇꠝ꠆ꠟꠣ (via kaikki.org Sylheti extract) "ꠇꠝ꠆ꠟꠣ xomla — noun: mandarin orange (the fruit); orange (the color); IPA /xɔmla/" https://en.wiktionary.org/wiki/ꠇꠝ꠆ꠟꠣ; IPA: Wiktionary IPA /xɔmla/; surface given in Bengali script as the row writes (কালা xala, পাখি paxi)
     bci: ["blɔfuɛ lomin", "blɔfuɛ lomĩ"],  // fr.wiktionary (Baoulé) blɔfuɛ lomin, via kaikki.org frwiktionary Baoulé dump "blɔfuɛ lomin (nom) — Orange." https://fr.wiktionary.org/wiki/blɔfuɛ_lomin; IPA: Row orthography rule: final Vn is a nasal vowel (nin /nĩ/).
     wbp: ["pangki-parnta", "paŋkipaɳʈa"],  // Warlpiri Dictionary (AuSIL Lexique Pro edition) "pangki-parnta nm. orange. Fruit or colour. Category: colour, food." https://ausil.org.au/Dictionary/Warlpiri/lexicon/index.htm; IPA: Row convention: ng = ŋ, rnt = ɳʈ; hyphen dropped in IPA as in yukuri-yukuri /jukuɻijukuɻi/
+    tsg: ["suwaꞌ", "suwaʔ"],  // SIL Webonary Tausug dictionary (tausug), entry hamiyu; also mamis "Kiyahamutan ku in hamiyu sin suwaꞌ. I smelled the scent of oranges. / suwaꞌ mamis comp. Sweet orange." https://cloud-api.webonary.org/v1/search/entry/tausug?text=orange; IPA: Row rule: ꞌ = ʔ (inaꞌ /inaʔ, dakulaꞌ /dakulaʔ)
+    tcs: ["orinz", "orinz"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.190) and Appendix plants "orinz n. [Eng. orange] orange. See Appendix plants. ... Em bi gapalan mi po orinz. 'He talked me into giving him an orange.'" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: Shnukal p.12: z as in English 'zoo'; row IPA = orthography
   },
 };

@@ -725,6 +725,26 @@ WORDS.fly = {
     txb: "plain",
     blc: "plain",
     pmh: "uddiyate",
+    ar_sy: "tara",
+    ar_lb: "tara",
+    umb: "plain",
+    kg: "plain",
+    lua: "plain",
+    ki: "plain",
+    hyw: "plain",
+    pag: "plain",
+    bbc: "plain",
+    tem: "plain",
+    nus: "par",
+    tcy: "plain",
+    kpv: "plain",
+    tcs: "fleugana",
+    gay: "plain",
+    kim: "plain",
+    atj: "plain",
+    mus: "plain",
+    txg: "plain",
+    xng: "plain",
   },
   routes: {
     fleugana: {"color":"#2563eb","emoji":"🪶","en":"Proto-Germanic *fleuganą (fly, fliegen, flyga)","ja":"ゲルマン祖語 *fleuganą (fly, fliegen, flyga)","ko":"게르만 조어 *fleuganą (fly, fliegen, flyga)","zh":"原始日耳曼语 *fleuganą (fly, fliegen, flyga)","yue":"原始日耳曼語 *fleuganą (fly, fliegen, flyga)","vi":"tiếng German nguyên thủy *fleuganą (fly, fliegen, flyga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *fleuganą (fly, fliegen, flyga)","id":"Proto-Jermanik *fleuganą (fly, fliegen, flyga)","hi":"आदि-जर्मनिक *fleuganą (fly, fliegen, flyga)","de":"urgermanisch *fleuganą (fly, fliegen, flyga)","fr":"le proto-germanique *fleuganą (fly, fliegen, flyga)","it":"il protogermanico *fleuganą (fly, fliegen, flyga)","es":"el protogermánico *fleuganą (fly, fliegen, flyga)","pt":"o protogermânico *fleuganą (fly, fliegen, flyga)","ru":"прагерманское *fleuganą (fly, fliegen, flyga)","uk":"прагерманське *fleuganą (fly, fliegen, flyga)","ar":"الجرمانية الأم *fleuganą (fly، fliegen، flyga)","he":"הפרוטו-גרמאנית *fleuganą (fly, fliegen, flyga)","sw":"Kijerumani asilia *fleuganą (fly, fliegen, flyga)"},
@@ -1418,5 +1438,25 @@ WORDS.fly = {
     txb: ["𑀧𑁆𑀮𑀼", "plu"],  // Wiktionary/Kaikki Tocharian B plu- (Adams, Dictionary of Tocharian B) "plu- verb | to fly, soar" https://kaikki.org/dictionary/Tocharian%20B/; IPA: Tocharian B transliteration; verb stem like the row (eat 𑀰𑀼𑀯 ɕuwa, drink 𑀬𑁄𑀓𑁆 jok)
     blc: ["sqʼʷ", "sqʷʼ"],  // Wiktionary/Kaikki Nuxalk sqw’ "sqw’ verb: to fly; Inherited from Proto-Salish *saq’ʷ" https://en.wiktionary.org/wiki/sqw’; IPA: IPA as given for snow in the row (pqʼʷ → pqʷʼ); Nuxalk practical orthography is regular [verifier: Confirmed: Kaikki Nuxalk has sqw’, verb, 'to jump; to fly', IPA /sqʷʼ/, from Proto-Salish *saq’ʷ. The surface is changed to the row's spelling with ʼ and ʷ, mat]
     pmh: ["उड्डे", "uɖːe"],  // Wiktionary/Kaikki Prakrit 𑀉𑀟𑁆𑀟𑁂𑀇 (uḍḍei) "𑀉𑀟𑁆𑀟𑁂𑀇 (uḍḍei, उड्डेइ) verb: to fly; from Sanskrit उड्डयते" https://en.wiktionary.org/wiki/𑀉𑀟𑁆𑀟𑁂𑀇; IPA: verb stem without the 3sg ending, as the row does (पिब from pibaï); geminate written ː as in the row
+    ar_sy: ["يطير", "jtˤiːr"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901), vocabulary; Lennane et al., Syrian Colloquial Arabic: A Functional Course, list of hollow verbs "Crow: "fly, n. dibbeni p. dibben; v. n. (3rd per.) bitir, tar." / Lennane: "fly (—) طار"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow gives the 3rd-person form bitir (b + yṭīr), so ط = tˤ and long ī. Drops b- like the row's يموت jmuːt.
+    ar_lb: ["يطير", "jtˤiːr"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), Cornell copy "fly, n. dibbeni p. dibben; v. n. (3rd per.) bitir, tar." https://archive.org/details/cu31924026888903; IPA: 3rd-person bitir = b + yṭīr; ط = tˤ. Drops b- as in the row's يموت jmuːt.
+    umb: ["okupanana / okutelela", "okupanana / okutelela"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), both sides "Fly, v. a., panana, telela. / Telela, v. a., float, fly." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: oku- infinitive. Letters read as written.
+    kg: ["kutimuka", "kutimuka"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (1887), both sides "Fly, v., timuka, vumuka. / Timuka, v., to fly." https://archive.org/details/dictionarygramma00bent; IPA: Row rule: ku- infinitive. Letters read as written.
+    lua: ["kubuka", "kubuka"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906), both sides "Fly, v. (rise in flight), buka, tuhuka. / Buka, vi., to fly, take flight or rise in flight (as bird)." https://archive.org/details/grammaranddicti00missgoog; IPA: Row rule: ku- infinitive, as in kudia. Letters read as written.
+    ki: ["gũũmbũka", "ɣoːmboka"],  // T. G. Benson, Kikuyu-English Dictionary (1964), entry under UMBA "ũmbũka, neut. (of birds, aeroplanes, persons, &c.) fly up, take wing, take off, set off, rise up and go" https://archive.org/details/kikuyu-english-dictionary-tg-benson; IPA: Stem ũmbũka with the infinitive prefix gũ-, as in the row's gũũka /ɣoːka/ (stem -ũka). ũ = o, ũũ = oː.
+    hyw: ["թռչիլ", "tʰəɾˈtʃʰil"],  // IE-CoR (Heggarty, Anderson & Scarborough), Armenian: Western, meaning fly_V "Armenian: Western | fly_V | native script թռչիլ | tʿṙčʿil | phonetic tʰərˈtʃʰil" https://iecor.clld.org/values/7-56-1; IPA: IE-CoR phonetic form; r written ɾ to match the row's ռ (մեռնիլ /mɛɾˈnil/)
+    pag: ["tekiab", "təkiˈab"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "fly (v.): tekiáb" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from the source's acute accent; e→ə as in the row (nengneng /nəŋˈnəŋ/, beklew /ˈbəkləw/); modern spelling y for unstressed i [verifier: Rosetta pag.txt confirmed: 'fly (v.): tekiáb'. The 'tekyab' respelling and the glide IPA təˈkjab are not in the source. The row keeps source spelling with i as ]
+    bbc: ["habang", "habaŋ"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "fly (v.): habaŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription; ng = ŋ, matching the row (mangan /maŋan/)
+    tem: ["fal", "fal"],  // Rosetta Project, Themne Swadesh List (archive.org rosettaproject_tem_swadesh-1) "fly (v.): fɑl ; fly (v.): fɑlir" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription (ɑ written a as in the row)
+    nus: ["par", "par"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "fly (v.): par/mi par ke nhial" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Regular orthography
+    tcy: ["ಪಾರುನಿ", "paːɾuni"],  // Rosetta Project, Tulu Swadesh List (archive.org rosettaproject_tcy_swadesh-1) "fly (v.): pāruni" https://archive.org/details/rosettaproject_tcy_swadesh-1; IPA: Source transliteration, one-to-one into Kannada script; infinitive -uni like the row (ಜೆಪ್ಪುನಿ /dʒeppuni/)
+    kpv: ["лэбны", "ˈlebnɨ"],  // Wiktionary (via Kaikki), Komi-Zyrian лэбны "лэбны verb: to fly. /ˈlebnɯ/. From Proto-Permic *lɛbni" https://en.wiktionary.org/wiki/лэбны; IPA: Wiktionary IPA /ˈlebnɯ/, rendered in the row's ɨ style (say шуны /ˈʃunɨ/)
+    tcs: ["plai", "plai"],  // Shnukal 1988, Broken (PL C-107), dictionary "plai2 v.i. [Eng. fly] to fly. Pizin de plai. A bird is flying." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    gay: ["temerbang", "təmərbaŋ"],  // Eades 2005, A Grammar of Gayo (Pacific Linguistics), §7.4 "Bukit t[em]erbang ... Cik mu-terbang ... Meaning 'fly'; be-terbang-an 'all have flown away' (t[em]erbang 'fly')" https://openresearch-repository.anu.edu.au/items/645c770c-b9d9-448b-9edb-6e1c88079160; IPA: Gayo orthography e = /ə/, ng = /ŋ/; Bukit-dialect form
+    kim: ["уъһяр", "uʔhʲar"],  // French Wiktionary, Tofa entry уъһяр (also listed in fr 'voler' translations) "уъһяр (tofalar), verbe — Voler (en l'air). [contrast оорулаар 'voler, dérober']" https://fr.wiktionary.org/wiki/%D1%83%D1%8A%D2%BB%D1%8F%D1%80; IPA: row rule: ъ after vowel→ʔ (row иъжер /iʔʒer/), һ+soft vowel→hʲ (row һем /hʲem/); -р form like row eat чиир, sleep удуур
+    atj: ["pimirew", "pimiɾew"],  // Dictionnaire atikamekw en ligne, keyword 'voler' "pimirew | voler, s'envoler" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography r=ɾ
+    mus: ["tvmketv", "təmkitə́"],  // Martin & Mauldin, Webonary Muscogee "tvmketv [tamk-itá] verb: to fly (of one)" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation; v=ə per row (-etv infinitive like row eat=hompetv)
+    txg: ["𗂮", "kjɨr˧"],  // English Wiktionary, entry 𗂮 (Tangut), Pronunciation section (Gong Hwang-cherng; Li Fanwen 2008) "(Gong Hwang-cherng): *kjɨr¹ (Li Fanwen 2008): *kjɨr¹ ... to fly; to take flight" https://en.wiktionary.org/wiki/𗂮; IPA: Gong's reading kjɨr¹. Tone 1 is written ˧, as in the row (𗜐 mə˧).
+    xng: ["ᠨᠢᠰ", "nis"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget), entry Proto-Mongolian *hunis- / *nis- "Meaning: fly. Russian meaning: лететь. Written Mongolian: nis- (L 585). Middle Mongolian: nisi-qu (HY 16), nis- (SH), nisu- (IM), nis- (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=fly&method_meaning=substring; IPA: The Secret History stem is nis-. The row shows verbs as bare stems (ᠢᠳᠡ ide, ᠢᠷᠡ ire).
   }
 };

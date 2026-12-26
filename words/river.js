@@ -722,6 +722,25 @@ WORDS.river = {
     koy: "plain",
     xto: "plain",
     h_tagalog: "plain",
+    umb: "plain",
+    vec: "flumen",
+    kg: "plain",
+    bfa: "plain",
+    zap: "plain",
+    tll: "plain",
+    xsr: "plain",
+    abs: "plain",
+    chk: "plain",
+    kwk: "plain",
+    abq: "plain",
+    niv: "plain",
+    ani: "plain",
+    chr: "plain",
+    alq: "sipowi",
+    hts: "plain",
+    tao: "plain",
+    pzh: "plain",
+    ofs: "ahwo",
   },
   family2: {
     ta: "nadi",
@@ -1417,5 +1436,24 @@ WORDS.river = {
     koy: ["hana", "hana"],  // Eliza Jones, Junior Dictionary for Central Koyukon Athabaskan (1992) "river hana — The river is wide. Han hudibits." https://files.eric.ed.gov/fulltext/ED395488.pdf; IPA: Row orthography: plain letters equal IPA
     xto: ["𑀆𑀧𑁆", "aːp"],  // English Wiktionary, Tocharian A āp (via kaikki.org Tocharian A dump) "āp (noun): water; river. From Proto-Tocharian *āp, from Proto-Indo-European *h₂ep-." https://en.wiktionary.org/wiki/āp#Tocharian_A; IPA: Tocharian transliteration as IPA, ā = aː as in the row's mother 𑀫𑀸𑀘𑀭𑁆 /maːtsar; Brahmi spelling in the row's script
     h_tagalog: ["ᜁᜎᜓᜄ᜔", "ˈiloɡ"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (1754), s.v. Ilog and Spanish index Rio "Ilog. pp. Rio. Caylogan, Canal de Rio ... ; Spanish–Tagalog part: 'Rio. Ilog. pp. Bangbang. pc.'" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pp. = stress on the penultimate syllable (row Soso pp. /ˈsuso); g = ɡ as in the row's water /tubiɡ
+    umb: ["oluwi", "oluwi"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "River, oluwi, plu., olondwi." https://archive.org/details/vocabularyofumbu00sand; IPA: Row orthography: letters read as written.
+    vec: ["fiume", "ˈfjume"],  // Giuseppe Boerio, Dizionario del dialetto veneziano (1867 ed.) "FIUME, s. m. Fiume — Il Fiume che corre e si perde in un altro, dicesi Influente" https://archive.org/details/dizionariodeldi00boergoog; IPA: Regular Venetian spelling: unstressed i before a vowel = j, stress on the penultimate syllable, as in the row's ocio /ˈɔtʃo/.
+    kg: ["nkoko", "nkoko"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (1887), both sides "River, n., nkoko, 4. (great), nzadi, 2. / Nkoko, 4, n., river, stream, brook." https://archive.org/details/dictionarygramma00bent; IPA: Row orthography: letters read as written, as in mpaka /mpaka/.
+    bfa: ["kare", "kare"],  // J. Owen, Bari Grammar and Vocabulary (1908) "river (stream, the Nile), kare, m.pl. karya. ... river-water, piom-ti-kare" https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen says vowels and k, r are pure, as in Italian. Spelling is phonemic.
+    zap: ["guiiguʼ", "ɡiːɡuʔ"],  // V. Pickett et al., Vocabulario zapoteco del Istmo, 5th (electronic) ed., SIL/ILV 2007 "río, el guiigu' ; guiigu' río" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: Pickett's alphabet: 'quebradas' double vowels (ii) are long, as the row writes them (jñaa /xɲaː). 'Cortadas' vowels with an apostrophe end in a glottal stop, as in the row (rixuubaʼ /ɾiʒuːbaʔ). gu before i = [ɡ], as in Spanish.
+    tll: ["ndjale", "ndʒale"],  // Belgian Congo Language Committee (C. C. Bush), Otetela and English Dictionary, Wembo-Nyama: Episcopal Congo Mission 1925 "ndjale, n. 7, river, large stream" https://archive.org/details/20240917_20240917_0151; IPA: The row reads dj as dʒ (dja /dʒa).
+    xsr: ["གཙང་པུ", "tsaŋpu"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.190 "river གཙང་པུ། tsāngpu (Sherpa-English: tsangpu [n.] river)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription: ts = unaspirated ts, ng = ŋ. Tone dropped. Tibetan read from the page image.
+    abs: ["kali", "kali"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "hener mengalir: su tiga bulang aer kali seng -- sudah tiga bulan air sungai tidak mengalir; anyu hanyut: waktu mau langgar kali dia -- dia hanyut saat meliwati sungai" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Regular spelling, read as written. Note: kali is not a headword; the source's example sentences translate it as sungai 'river'.
+    chk: ["chénúpwuupwu", "tʃenɨpʷuːpʷu"],  // English Wiktionary, Chuukese entry 'chénúpwuupwu' (via kaikki.org wiktextract dump) "chénúpwuupwu (noun): river, stream" https://en.wiktionary.org/wiki/chénúpwuupwu; IPA: Row orthography rules already in use: ch→tʃ, é→e, ú→ɨ (chénún→tʃenɨn), pw→pʷ (ipwúkú→ipʷɨkɨ), uu→uː (chuuk→tʃuːk)
+    kwk: ["wa", "wa"],  // FirstVoices Kwak̓wala dictionary, entry 95056496-aa0f-493b-8b4f-f654aad8fbf3 "wa — river" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/95056496-aa0f-493b-8b4f-f654aad8fbf3; IPA: row orthography rule (surface = IPA)
+    abq: ["дзыгӏв", "dzəʕʷ"],  // Russian Wiktionary, Abaza entry дзыгӀв + река translation table "дзыгӀв (абазинский) — Значение: река; река: |abq=[[дзыгӀв]]" https://ru.wiktionary.org/wiki/%D0%B4%D0%B7%D1%8B%D0%B3%D3%80%D0%B2; IPA: row rule: дз→dz, ы→ə, гӏв→ʕʷ (row гӏвба /ʕʷba/); also inside row island дзыгӏвбжя
+    niv: ["и", "i"],  // English Wiktionary, entry 'и' (Nivkh); also the Nivkh line of the 'river' translation table "Nivkh и — Pronunciation: IPA /i/ — Noun: river. (river translations: 'Nivkh: эри, и')" https://en.wiktionary.org/wiki/и; IPA: IPA /i/ given in the Wiktionary entry
+    ani: ["гьадор", "hador"],  // English Wiktionary, entry 'гьадор' (Andi); also the Andi line of the 'river' translation table "==Andi== Etymology: Akin to Avar гӏор. Noun: # river" https://en.wiktionary.org/wiki/гьадор; IPA: Regular Andi Cyrillic as the row already reads it: гь = /h/ (игьур → ihur), other letters one-to-one
+    chr: ["ᎤᏪᏴᎢ", "uwejə̃ʔi"],  // Cherokee English Dictionary (cherokeedictionary.net; Feeling 1975 data), English search 'river' "uweyvi u¹we³yv⁴ɂi n creek, river, stream — ᎤᏪᏴᎢ — 'Aginulvhnv digisohisdi uweyvi sdayi ganohugisgv iyusdi.' I couldn't cross the river because it was too swift." https://www.cherokeedictionary.net/newSearch/dictionary/newSearchForm?englishSearch=river; IPA: The dictionary's phonetic form u¹we³yv⁴ɂi, written in the row's broad style (v = /ə̃/, ɂ = /ʔ/, tones dropped, as in island ᎤᎿᏚᎸᎢ /uhnadulə̃ʔi/)
+    alq: ["sìbì", "siːbiː"],  // English Wiktionary, entry 'sìbì' (Algonquin), citing McGregor 1994, Algonquin Lexicon, p. 269 "==Algonquin== Noun: # river — References: McGregor 1994, page 269" https://en.wiktionary.org/wiki/sìbì; IPA: Row orthography: a vowel with a grave accent is long (nibì /nɪbiː/, wìsini /wiːsɪni/)
+    hts: ["ati", "ʔati"],  // English Wiktionary, entry 'ati', Hadza section "==Hadza== Pronunciation: IPA /ʔati/ — Noun: # rain, river. See also atibii (water), atiko (spring)" https://en.wiktionary.org/wiki/ati; IPA: IPA /ʔati/ given in the Wiktionary entry. The word is the same as the row's rain (ati /ʔati/), a colexification the source states directly
+    tao: ["ayo", "ajo"],  // English Wiktionary, entry 'ayo', Yami section "==Yami== Noun: # river; stream; brook" https://en.wiktionary.org/wiki/ayo; IPA: Regular Yami spelling as the row reads it: y = /j/ (apoy /apoj/, kayo /kajo/)
+    pzh: ["raxung", "ɾaxuŋ"],  // Li, Paul Jen-kuei & Shigeru Tsuchida (2001), Pazih Dictionary (巴宰語詞典), p. 244, as cited in the English Wiktionary entry raxung "Pazeh. Noun: raxung — river. References: Paul Jen-kuei Li; Shigeru Tsuchida (2001), Pazih Dictionary, page 244" https://en.wiktionary.org/wiki/raxung; IPA: Regular Pazih orthography as the row uses it: r is ɾ (rakihan /ɾakihan/), x is x (mudaxan), ng is ŋ (urung /uruŋ/).
+    ofs: ["ā", "aː"],  // Köbler, Altfriesisches Wörterbuch (koeblergerhard.de wikiling, f=afries), entry ā (1) "ā (1) 20 und häufiger, ē (1), afries., F.: nhd. Wasser, Fluss; water (N.), river (N.)" https://www.koeblergerhard.de/wikiling/?f=afries&term=Fluss; IPA: Old Frisian long ā is /aː/. A one-syllable cell takes no stress mark, as in the row's fiūr /fjuːr/.
   }
 };

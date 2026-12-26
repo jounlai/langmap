@@ -719,6 +719,24 @@ WORDS.horn = {
     kaw: "plain",
     ja_edo: "krew",
     vi_mid: "kring",
+    pcm: "kerh",
+    hne: "kerh",
+    syl: "kerh",
+    mai: "kerh",
+    ko_kp: "spul",
+    kr: "plain",
+    ach: "plain",
+    teo: "plain",
+    shu: "qarn",
+    sas: "plain",
+    pag: "plain",
+    cab: "plain",
+    kxc: "plain",
+    cay: "plain",
+    djr: "plain",
+    piu: "plain",
+    xto: "plain",
+    kho: "plain",
   },
   family2: {
     pt: "kerh",
@@ -1418,5 +1436,23 @@ WORDS.horn = {
     kaw: ["ꦱꦸꦔꦸ", "suŋu"],  // en.wiktionary Old Javanese sungu (kaikki extract) "sungu (noun): horn" https://en.wiktionary.org/wiki/sungu; IPA: Old Javanese romanization read regularly (ng = ŋ), in Javanese script like the row's ꦲꦸꦤ꧀ꦠꦸ /huntu/ and ꦧꦭꦸꦁ /baluŋ/
     ja_edo: ["角", "tsɯno"],  // 精選版 日本国語大辞典 「角(つの)」 via kotobank "つの【角】〘名詞〙① 特に反芻類などの動物の頭上にある堅い角質または骨質の突出物。... 「草摺を臥木のつのに引掛けて」(義経記（室町中か）五)" https://kotobank.jp/word/%E8%A7%92; IPA: Modern-style kana reading つの, in the row's IPA style (水 /midzɯ/). The word is continuous from Old Japanese through Edo
     vi_mid: ["sừng", "ʂɨŋ˨˩"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), archive.org 'tu-dien-viet-bo-la' (OCR) "sừng: corno: cornu. sừng tê: corno de bada: cornu unicornis." https://archive.org/details/tu-dien-viet-bo-la; IPA: Row conventions: s = ʂ (row sắt /ʂat˧˥), huyền tone = ˨˩ (row vàng /vaːŋ˨˩), ư = ɨ (row sứa /ʂɨə˧˥)
+    pcm: ["horn", "hɔn"],  // The Holy Bible Nigerian Pidgin English (Wycliffe 2019, eBible pcm), Daniel 8:5; Deuteronomy 33:17 (55 uses) "one man goat kon dey kom from west side ... E get one horn between en two eyes." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá, short o = ɔ (horse hɔs)
+    hne: ["सींग", "siːŋɡ"],  // Chhattisgarhi Bible (Biblica, eBible hne), Genesis 22:13; Exodus 21:29 (86 uses) "ओकर पाछू म एक मेढ़ा रहय, जेकर सींग झाड़ी म फंसे रहय; कोनो बईला ला सींग मारे के आदत हवय" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading; same word and IPA as the hi row's सींग siːŋɡ
+    syl: ["হিং", "hiŋ"],  // Sylheti Bible, Bengali script (eBible syl), Genesis 22:13; Revelation 13:1 (35 uses) "তান খরে একটা দুম্বা আর তার হিং জংগলর মাজে আটকি রইছে" https://ebible.org/find/details.php?id=syl; IPA: The row's Sylheti reading of Bengali script (শ → h, as in হাড্ডি haɖːi); bn শিং ʃiŋ
+    mai: ["सीँग", "siːŋɡ"],  // Maithili New Testament (Wycliffe 2010, eBible mai), Revelation 5:6; Revelation 13:1 (10 uses) "हम एकटा जानबर केँ समुद्र मे सँ बहराइत देखलहुँ जकरा दसटा सीँग आ सातटा सिर छलैक।" https://ebible.org/find/details.php?id=mai; IPA: Regular Devanagari reading (hi सींग siːŋɡ); spelling as in the source
+    ko_kp: ["뿔", "p͈ul"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan-38_hornn-1 ppwul; SouthernPyongan-38_hornn-1 ppwul" https://github.com/lexibank/robbeetsaltaic; IPA: Yale ppwul = 뿔; same IPA as the ko row's 뿔 p͈ul
+    kr: ["kangadi", "kaŋɡadi"],  // WOLD (Löhr & Wolff 2009, Central Kanuri), meaning 'the horn' "Kanuri | the horn | kàngádì | k à/a ŋ á/a d ì/i" https://wold.clld.org/; IPA: WOLD segments k a ŋ a d i; ng written ŋɡ as in the row's ngaso /ŋɡaso/; tones dropped per row
+    ach: ["tung", "tuŋ"],  // Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009) "tung [tùng] noun (animal) horn; English-Acholi: horn noun 1 (of animal) tung 2 (musical) buruji" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Short vowel per bracket; ng=ŋ as in the row (weng weːŋ)
+    teo: ["amumwarat", "amumwarat"],  // Kitching, A Handbook of the Ateso Language (1915) "amumwarat, -ra, s., horn; English-Ateso: horn, amumwarat" https://archive.org/details/handbookofatesol00kitc; IPA: Regular orthography
+    shu: ["قرن", "ɡarin"],  // SIL Chadian Arabic–English Lexicon (2016) "garin قرن n.m. a horn; pl: guruun" https://archive.org/details/20241206_20241206_1441; IPA: Lexicon transcription; ق=ɡ as in the row (قهوة ɡahwa)
+    sas: ["songot", "soŋot"],  // Rosetta Project, Sasak Swadesh List "horn: soŋot" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: List transcription; ŋ written ng as in the row (langan /laŋan/)
+    pag: ["saklor", "sakˈlor"],  // Rosetta Project, Pangasinan Swadesh List "horn: saklur; saklór" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: Accent marks stress, as with the row's other cells from this list
+    cab: ["ganchu", "ɡantʃu"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary (Spanish–Garifuna–English page, and Garifuna–English page) "cuerno, n. — ganchu (gan-chu), n. — horn, n." https://archive.org/details/garudia; IPA: Regular orthography (ch = tʃ, g = ɡ) as the row reads it
+    kxc: ["kaasa", "kaːsa"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "kaasa (M) kaassaa ‘horn, gun’" https://hdl.handle.net/1887/20681; IPA: Double vowel = long
+    cay: ["onáʼga:ʼ", "onáʔɡaːʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, noun dictionary "[naˀga] onáˀga:ˀ ‘horns, antlers’" https://langsci-press.org/catalog/book/398; IPA: row rule: ˀ→ʔ, g→ɡ, colon = length
+    djr: ["dhandurruŋ", "d̪anduruŋ"],  // Yolŋu Matha Dictionary (Charles Darwin University), entry ID 1814 (Zorc_1) "dhandurruŋ Meaning: horn (of buffalo, cattle) Ext handlebar(s); Etymology: Mkr, Bug tanru? horn" https://yolngudictionary.cdu.edu.au/word_details.php?id=1814; IPA: row orthography rule: dh→d̪, rr→r (row dhukarr /d̪ukar/)
+    piu: ["wiḻparra", "wiɭpaɾa"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "wiḻparra n. horns. When a bullock gets angry, it stabs people with its horns." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: ḻ=ɭ, rr=ɾ, as in tarrka /taɾka/ and patjupirri /pacupiɾi/
+    xto: ["𑀓𑁆𑀭𑁄𑀭𑁆", "kror"],  // IE-CoR (Heggarty et al. 2023), Tocharian A, meaning 'horn', form 81-78-1 "kror | phonemic kror | Cf. Toch. B krorīya*. Generally taken from the family of *k̂rh₂sn- 'horn'" https://iecor.clld.org/values/81-78-1; IPA: IE-CoR phonemic form; Brahmi spelled from the transliteration with conjunct kr and final virama as in the row (𑀓𑁆𑀮𑁄𑀢𑁆𑀲𑁆 klots)
+    kho: ["𑀱𑀽", "ʂuː"],  // IE-CoR (Heggarty et al. 2023), Khotanese, meaning 'horn', form 174-78-1 "ṣū | phonemic ʂuː | Pl. ṣve" https://iecor.clld.org/values/174-78-1; IPA: IE-CoR phonemic form; Brahmi ṣ + ū sign from the transliteration
   }
 };

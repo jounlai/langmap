@@ -942,6 +942,10 @@ WORDS.sugar = {
     nmn: "sharkara",
     tpn: "assukkar",
     la_late: "sharkara",
+    ibb: "sharkara",
+    pnt: "sharkara",
+    tcs: "sharkara",
+    bla: "other",
   },
   family2: {
     te: "other",
@@ -1874,5 +1878,9 @@ WORDS.sugar = {
     nmn: ["sūkulī", "sukuli"],  // Traill, Anthony (1994) A !Xóõ Dictionary. Köln: Rüdiger Köppe (QKF 9), Part Two English–!Xóõ (scan: archive.org/details/.
     tpn: ["asukiri", "asukiˈɾi"],  // en.wiktionary asukiri (Old Tupi), via kaikki.org Old Tupi extract "asukiri [a.su.kiˈɾi] — noun: sugar. Borrowed from Portuguese açucre" https://en.wiktionary.org/wiki/asukiri; IPA: Wiktionary phonetic transcription, written in the row's phonemic style with stress (tatá taˈta)
     la_late: ["saccharon", "ˈsakkaron"],  // Wiktionary Latin saccharon (Pliny, Naturalis Historia 12.32; Lewis & Short; Gaffiot) "saccharum noun [ˈsak.ka.rum] — sugar" https://kaikki.org/dictionary/Latin/meaning/s/sa/saccharum.html; IPA: Entry IPA [ˈsak.ka.rum], with final -um written -om as the row does (dorsum ˈdɔrsom) [verifier: Wiktionary labels saccharum 'New Latin', so it does not fit a Late Latin row. The ancient form is saccharon: 'a syrupy liquid that exudes from bamboo, a kind of]
+    ibb: ["suka", "suka"],  // Kaufman, E. M. (1972) Ibibio Dictionary (ERIC ED067960) "suka n [Eng 'sugar'?, Sp. 'azúcar' (?), Port 'açúcar' (?)] sugar / English index: 'sugar n suka'" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic transcription; tones dropped as in the row
+    pnt: ["σ̌εκέρ", "ʃeˈcer"],  // linguapontica.gr, entry σεκέρ (το), Λεξικό της Ποντιακής Διαλέκτου Αθανασιάδη; https://linguapontica.gr/word/?id=4815 "σεκέρ (το) Γραφή στην Ποντιακή: σ̌εκέρ' Προφορά: σεκέρ — ζάχαρη ... Προέλευση: τουρκική, από την τουρκική λέξη şeker" https://linguapontica.gr/word/?id=4815; IPA: The dictionary spells the word σ̌εκέρ'. The row writes σ̌ as /ʃ/ (ονύσ̌ιν /oˈniʃin/), so σ̌ is read /ʃ/ here too, with stress on the final syllable. [verifier: linguapontica id=4815 reopened: σ̌εκέρ' glossed 'ζάχαρη', which confirms the word. The row consistently writes κ before ε/ι as /c/ (κεφάλιν /ceˈfalin/, κέρατον ]
+    tcs: ["suga", "suɡa"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.223) "suga (var. suka) [Eng. sugar] sugar." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography, g→ɡ
+    bla: ["náápiiniiwan", "náːpiːniːwan"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | náápiiniiwan | sugar" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row rule: doubled vowel → long, accent kept
   },
 };

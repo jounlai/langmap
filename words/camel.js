@@ -832,6 +832,8 @@ WORDS.camel = {
     mtq: "luotuo",
     ltg: "gamal",
     zh_han: "luotuo",
+    th_isan: "ushtra",
+    din: "plain",
   },
   routes: {
     gamal: {"color":"#d97706","emoji":"🐫","en":"from Semitic gamal (جمل, camel, ngamia)","ja":"セム語 gamal から（جمل, camel, ngamia）","ko":"셈어 gamal에서 (جمل, camel, ngamia)","zh":"源自闪米特语 gamal（جمل, camel, ngamia）","yue":"源自閃米特語 gamal（جمل, camel, ngamia）","vi":"từ tiếng Semit gamal (جمل, camel, ngamia)","th":"จากภาษาเซมิติก gamal (جمل, camel, ngamia)","id":"dari bahasa Semit gamal (جمل, camel, ngamia)","hi":"सामी gamal से (جمل, camel, ngamia)","de":"aus semitisch gamal (جمل, camel, ngamia)","fr":"du sémitique gamal (جمل, camel, ngamia)","it":"dal semitico gamal (جمل, camel, ngamia)","es":"del semítico gamal (جمل, camel, ngamia)","pt":"do semítico gamal (جمل, camel, ngamia)","ru":"из семитского gamal (جمل, camel, ngamia)","uk":"із семітського gamal (جمل, camel, ngamia)","ar":"من السامية gamal (جمل, camel, ngamia)","he":"מ-gamal השמית (جمل, camel, ngamia)","sw":"kutoka Kisemiti gamal (جمل, camel, ngamia)"},
@@ -1608,5 +1610,7 @@ WORDS.camel = {
     mtq: ["lac đà", "laːk ɗaː"],  // Vietnamese Wiktionary, Mường entry 'lac đà' (via kaikki.org viwiktionary dump) "lac đà (danh từ) — lạc đà." https://kaikki.org/viwiktionary/Ti%E1%BA%BFng%20M%C6%B0%E1%BB%9Dng/index.html; IPA: The row's spelling rules without tones: a = aː, đ = ɗ (đác /ɗaːk/)
     ltg: ["kameļs", "ˈkamʲælʲs"],  // Russian Wiktionary entry kameļs (Latgalian) "kameļs: # зоол. верблюд" https://ru.wiktionary.org/wiki/kameļs; IPA: row's Latgalian orthography rule (e=/æ/, ļ=/lʲ/, cf. dzeļvērte /ˈdzʲælʲvʲæːrtʲæ/)
     zh_han: ["駝", "lhǟ"],  // StarLing 'Chinese characters' (bigchina), S. A. Starostin 1989, character 駝 "駝 ... Western Han Chinese: lhāj Eastern Han Chinese: lhǟ ... English meaning: camel [Han]. Comments: Usually in the compound 駱駝 'camel'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fchina%2fbigchina&first=1&text_character=%E9%A7%9D; IPA: Starostin's Eastern Han reading, the source the row uses (水 /ćwǝ́j/). 駱 has no reading in the database, so only 駝 is given
+    th_isan: ["อูฐ", "ʔuːt˨"],  // esan108.com พจนานุกรมภาษาอีสาน "อูฐ [อูด] แปลว่า สัตว์สี่เท้าอยู่ในทะเลทราย" https://esan108.com/dict/view/อูฐ; IPA: Pronunciation [อูด] from the source; a mid-class consonant in a long dead syllable takes ˨ in this row (ดูก duːk˨; Typhoon กระดูก d uː k̚ ˨)
+    din: ["thɔrɔl", "t̪ɔrɔl"],  // English-Dinka Dictionary (draft 2006), p.38 (archive.org englishdinkadictionary) "camel — thɔrɔl SWr n. camel." https://archive.org/details/englishdinkadictionary; IPA: read from the page image; row writes th as t̪ (thok /t̪ɔk)
   },
 };

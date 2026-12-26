@@ -777,6 +777,18 @@ WORDS.see = {
     sukh: "tran",
     okz: "plain",
     pmh: "drksati",
+    afb: "shaf",
+    ff: "plain",
+    kri: "sekw",
+    luo: "plain",
+    kbd: "plain",
+    mas: "plain",
+    bbc: "plain",
+    nus: "plain",
+    zne: "plain",
+    gwc: "plain",
+    tcs: "plain",
+    ygr: "plain",
   },
   routes: {
     weyd: {"color":"#2563eb","emoji":"👁️","en":"Proto-Indo-European *weyd- (vidēre, видеть, voir)","ja":"印欧祖語 *weyd- (vidēre, видеть, voir)","ko":"인도유럽 조어 *weyd- (vidēre, видеть, voir)","zh":"原始印欧语 *weyd- (vidēre, видеть, voir)","yue":"原始印歐語 *weyd- (vidēre, видеть, voir)","vi":"tiếng Ấn-Âu nguyên thủy *weyd- (vidēre, видеть, voir)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *weyd- (vidēre, видеть, voir)","id":"Proto-Indo-Eropa *weyd- (vidēre, видеть, voir)","hi":"आदि-भारोपीय *weyd- (vidēre, видеть, voir)","de":"urindogermanisch *weyd- (vidēre, видеть, voir)","fr":"le proto-indo-européen *weyd- (vidēre, видеть, voir)","it":"il protoindoeuropeo *weyd- (vidēre, видеть, voir)","es":"el protoindoeuropeo *weyd- (vidēre, видеть, voir)","pt":"o proto-indo-europeu *weyd- (vidēre, видеть, voir)","ru":"праиндоевропейское *weyd- (vidēre, видеть, voir)","uk":"праіндоєвропейське *weyd- (vidēre, видеть, voir)","ar":"الهندو-أوروبية الأم *weyd- (vidēre، видеть، voir)","he":"הפרוטו-הודו-אירופית *weyd- (vidēre, видеть, voir)","sw":"Kihindi-Kiulaya asilia *weyd- (vidēre, видеть, voir)"},
@@ -1533,5 +1545,17 @@ WORDS.see = {
     sukh: ["เห็น", "hen"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "เห็นข้าวท่านบ่ใคร่พิน เห็นสินท่านบ่ใคร่เดือด"; IPA: the row's regular reading rule (ห /h, short e), no tones (cf. หิน /hin)
     okz: ["យល៑", "jɔl"],  // Wiktionary Old Khmer យល៑ (yal), etymology citing Shorto 2006 #1696 "យល៑ /jɔl/ — to see, perceive; to recognize, know. From Proto-Mon-Khmer *jɔl ('to see') (Shorto 2006, #1696)"; IPA: IPA /jɔl/ printed in the entry
     pmh: ["देक्ख", "dekːʰa"],  // Wiktionary Prakrit 𑀤𑁂𑀓𑁆𑀔𑀇 dĕkkhaï (kaikki.org Prakrit dump) "𑀤𑁂𑀓𑁆𑀔𑀇 (dĕkkhaï, देक्खइ) — to see"; IPA: Verb stem; short e before a geminate; aspirated geminate written kːʰ as in the row's हत्थ hatːʰa
+    afb: ["شاف", "ʃaːf"],  // Feghali, Gulf Arabic (2008), text notes ('šaaf humrathaa raayhah: He saw that her lipstick had faded'); Rosetta afb Swadesh List ('see: -ʃuuf') "see: -ʃuuf" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: Stem ʃuuf from the source. The perfect 3ms of this regular hollow verb is ʃaːf, matching the row's perfect verb forms [verifier: Feghali states the perfect form directly: 'šaaf ... He saw' (OCR 'faaf'/'Jaaf', l.19131/19284). Rosetta gives only the stem. Source changed to Feghali so the pe]
+    ff: ["yiyde", "jijde"],  // Rosetta Project, Pulaar (fuc) Swadesh List "see: yiyde" https://archive.org/details/rosettaproject_fuc_swadesh-1; IPA: Regular Fula orthography (y = j). Infinitive in -de like the row's ñaamde / rokkude (rokkude matches the same list)
+    kri: ["si", "si"],  // Peace Corps Sierra Leone, Krio Language Manual, revised ed. (archive.org micro_IA41155169_0257) "Wi go si bambai — See you later; Wi go si jisnoh — See you again soon" https://archive.org/details/micro_IA41155169_0257; IPA: Krio orthography si = /si/ (row: sea=si /si)
+    luo: ["neno", "neno"],  // English - Dholuo Dictionary (archive.org eng-dho) "see, sees, seeing, saw, seen (vt & i) neno, oneno" https://archive.org/details/eng-dho; IPA: regular Dholuo orthography (row: kill=nego /neɡo)
+    kbd: ["лъагъун", "ɬaːʁʷən"],  // Rosetta Project, Kabardian Swadesh List (archive.org rosettaproject_kbd_swadesh-1) "see: λāʁwǝ-n (same list: fly v.: λata-n = row лъэтэн)" https://archive.org/details/rosettaproject_kbd_swadesh-1; IPA: Rosetta transcription λāʁwǝ-n turned into the row's IPA style (λ→ɬ, ā→aː as in уафэ /waːfa/); Cyrillic spelling follows the standard лъ/гъу orthography
+    mas: ["adɔl", "adɔl"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary, Univ. of Oregon (2005/2008) "a-dɔ́l v.prog. 1 • To see, behold. Kóre peê ɛ́dɔ̂l iyioó lósowuaní ... When the buffalo saw us" https://pages.uoregon.edu/maasai/Maa%20Lexicon/lexicon/main.htm; IPA: Maa orthography in the dictionary is phonemic; written without the hyphen and tones like the row's other verbs (anya, aniŋ, alɨlɨta)
+    bbc: ["bereng", "bereŋ"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "see: bereng" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Regular Toba Batak orthography (ng = ŋ)
+    nus: ["nen", "nen"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "see: nen/ guec ; see: nɛːni" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Orthographic form from the source; regular Nuer orthography
+    zne: ["bi", "bi"],  // Rosetta Project, Zande Swadesh List (archive.org rosettaproject_zne_swadesh-1) "see: bi ; see: bi ; see: ŋera" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Source transcription (two entries agree)
+    gwc: ["بیݭوگ", "beːʂoːɡ"],  // SIL Webonary, Gawri dictionary (gawri), entry بیݭوگ "بیݭوگ vi دیکھنا to watch, to see" https://cloud-api.webonary.org/v1/search/entry/gawri?text=see; IPA: row rule: ی = eː (row: گیل /ɡeːl), ݭ = ʂ (row: کِݭٞن /kiʂan), -وگ = oːɡ
+    tcs: ["luk", "luk"],  // Shnukal 1988, Broken (PL C-107), dictionary "luk2 v.i. & v.t. [Eng. look] v.i. to look, see. ... Ai kan luk prom ya. I can't see from here." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    ygr: ["ago", "aɡo"],  // Renck 1977, Yagaria Dictionary (PL C-37) "ago- v to see, to look." https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: phonemic orthography; stem without hyphen as in row's havi, heti
   }
 };

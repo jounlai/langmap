@@ -600,6 +600,11 @@ WORDS.bark = {
     yug: "plain",
     pkar: "plain",
     pmh: "plain",
+    quc: "plain",
+    sco: "barkuz",
+    tcs: "plain",
+    arp: "plain",
+    pot: "plain",
   },
   routes: {
     barkuz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *barkuz (bark, børkur, Boark)","ja":"ゲルマン祖語 *barkuz (bark, børkur, Boark)","ko":"게르만 조어 *barkuz (bark, børkur, Boark)","zh":"原始日耳曼语 *barkuz (bark, børkur, Boark)","yue":"原始日耳曼語 *barkuz (bark, børkur, Boark)","vi":"tiếng German nguyên thủy *barkuz (bark, børkur, Boark)","th":"ภาษาเจอร์แมนิกดั้งเดิม *barkuz (bark, børkur, Boark)","id":"Proto-Jermanik *barkuz (bark, børkur, Boark)","hi":"आदि-जर्मनिक *barkuz (bark, børkur, Boark)","de":"urgermanisch *barkuz (bark, børkur, Boark)","fr":"le proto-germanique *barkuz (bark, børkur, Boark)","it":"il protogermanico *barkuz (bark, børkur, Boark)","es":"el protogermánico *barkuz (bark, børkur, Boark)","pt":"o protogermânico *barkuz (bark, børkur, Boark)","ru":"прагерманское *barkuz (bark, børkur, Boark)","uk":"прагерманське *barkuz (bark, børkur, Boark)","ar":"الجرمانية الأم *barkuz (bark، børkur، Boark)","he":"הפרוטו-גרמאנית *barkuz (bark, børkur, Boark)","sw":"Kijerumani asilia *barkuz (bark, børkur, Boark)"},
@@ -1159,5 +1164,10 @@ WORDS.bark = {
     yug: ["ын", "ɨːn"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔɨGɨn "Proto-Yenisseian: *ʔɨGɨn (~x-,-ʔ-,-χ-) Meaning: bark Ket: ɨ:n, (Castr. ɨ̄gen) Yug: ɨ:n Comments: ССЕ 196. Werner 2, 433 <*ɨgen>." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=bark&method_meaning=substring; IPA: Database transcription ɨ:n, with length as ː. Cyrillic: ɨ → ы, and the row does not mark length (ха /xaː/). Note: the spelling looks the same as the row's ын /ɨn/ 'two' and differs only in length. The ket row has ыын.
     pkar: ["*ṭep-", "tʼep"],  // StarLing Kartvelian etymology database (kartet) "Proto-Kartvelian: *ṭep- Russian meaning: ремень, кора English meaning: strap; bark Georgian: ṭep- "leather strap", ṭep-a "bark, hide, sole" Svan: ṭep- Svan meaning (Eng.): birch bark; ṭup 'skin, hide'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/kart/kartet&text_meaning=bark&method_meaning=substring; IPA: Reconstruction notation: ṭ = ejective tʼ, as the row writes ḳ → kʼ (*ḳb- /kʼb/). Hyphen dropped. The database also gives *kurć- 'bark, husk', but its daughter forms are only verbs meaning 'to peel'.
     pmh: ["छल्ली", "tʃʰalːiː"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 336 (DSAL) "छल्ली challī स्त्री दे त्वचा, वल्कल, छाल (दे ३, २४; जी १३; गा ११५; ठा ४, १, णाया १, १३)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=छल्ली&searchhws=yes; IPA: A deśī word meaning bark (वल्कल, छाल), cited from the Gāhāsattasaī. ch = tʃʰ as the row writes छार /tʃʰaːra/; ll = lː; ī = iː.
+    quc: ["jumeʼt", "xumeʔt"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "jume’t<al> (n) bark (ri jume’t; u jume’tal); jumetal che’ (n) tree bark" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in the row: j=/x/, ʼ=/ʔ/ (row meʼs /meʔs/).
+    sco: ["bark", "bɑrk"],  // Dictionaries of the Scots Language: SND 'Bark n.1' (pronunciation, modern use) + DOST 'Bark n.1' (sense) "SND: BARK, n.1 [bɑrk, Scots; but Mid Scots + bǫrk] 'The skin' (figurative, e.g. 'Twa inch o' bark peeled aff his shin'); DOST Bark n.1: 'The bark of trees. Also fig.'" https://dsl.ac.uk/entry/snd/bark_n1; IPA: The SND headword pronunciation is [bɑrk], which matches the row's ɑ/r style (watter /ˈwɑtər/).
+    tcs: ["skin", "skin"],  // Shnukal 1988, Broken (PL C-107) "skin n. [Eng. skin] skin, peel, bark, husk, rind, hide, pelt. English index: bark. the skin"; IPA: Phonemic orthography, row IPA = spelling
+    arp: ["hinooox", "hinooːx"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (Northern Arapaho Tribe, 2012) "BARK (of a tree): hinooox, pl. hinoooxu; it has red bark: bee'exooti'" https://homewitharapaho.wordpress.com/wp-content/uploads/2015/03/arapaho-dictionary1.pdf; IPA: Row orthography; triple vowel written as in the row's back cell wokooo /wokooː/; unaccented as the 2012 print dictionary (row has other such cells)
+    pot: ["negék", "nəɡek"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "bark of a tree | Noun | negék (also: bark it has on it (tree) | VAI | negékwe)" https://www.potawatomidictionary.com/; IPA: Regular row orthography: e = ə, é = e (mkedéwa /mkədewa/)
   }
 };

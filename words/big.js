@@ -834,9 +834,38 @@ WORDS.big = {
     itz: "plain",
     psem: "plain",
     uby: "plain",
+    pcm: "big",
+    afb: "kabir",
+    ar_sd: "kabir",
+    mey: "kabir",
+    din: "plain",
+    bew: "plain",
+    es_cr: "grandis",
+    es_hn: "grandis",
+    es_ni: "grandis",
+    es_sv: "grandis",
+    es_bo: "grandis",
+    es_py: "grandis",
+    fr_sn: "grandis",
+    pt_mz: "grandis",
+    nl_be: "grautaz",
+    pmy: "plain",
+    kru: "plain",
+    li: "grautaz",
+    pnt: "plain",
+    tzh: "plain",
+    yua: "plain",
+    mam: "plain",
+    guc: "plain",
+    bdq: "plain",
+    lbj: "plain",
+    ckt: "plain",
+    ko_gor: "huku",
+    xqa: "baduk",
   },
   family2: {
     fkv: "suuri",
+    xqa: "ulug",
   },
   routes: {
     grautaz: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *grautaz (groß, groot, grut)","ja":"ゲルマン祖語 *grautaz (groß, groot, grut)","ko":"게르만 조어 *grautaz (groß, groot, grut)","zh":"原始日耳曼语 *grautaz (groß, groot, grut)","yue":"原始日耳曼語 *grautaz (groß, groot, grut)","vi":"tiếng German nguyên thủy *grautaz (groß, groot, grut)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grautaz (groß, groot, grut)","id":"Proto-Jermanik *grautaz (groß, groot, grut)","hi":"आदि-जर्मेनिक *grautaz (groß, groot, grut)","de":"urgermanisch *grautaz (groß, groot, grut)","fr":"le proto-germanique *grautaz (groß, groot, grut)","it":"il protogermanico *grautaz (groß, groot, grut)","es":"el protogermánico *grautaz (groß, groot, grut)","pt":"o protogermânico *grautaz (groß, groot, grut)","ru":"прагерманское *grautaz (groß, groot, grut)","uk":"прагерманське *grautaz (groß, groot, grut)","ar":"الجرمانية الأم *grautaz (groß، groot، grut)","he":"הפרוטו-גרמאנית *grautaz (groß, groot, grut)","sw":"Kijerumani asilia *grautaz (groß, groot, grut)"},
@@ -1645,5 +1674,33 @@ WORDS.big = {
     itz: ["nojoch", "nohotʃ"],  // Living Dictionaries — Itza' "Nojoch [no.'xot͡ʃ] adjective — big / grande" https://livingdictionaries.app/itza/entry/TRdT9dHofFzfZU8l6pPN; IPA: dictionary phonetic transcription; j written h as in row (jaʼ /haʔ/)
     psem: ["*rabb-", "rabb"],  // StarLing Semitic etymology database (Militarev, semham/semet), no. 3011 "Proto-Semitic: *rabb- Meaning: big. Akkadian: rabû; Ugaritic: rb, rabbu; Phoenician: rb 'big, many'; Hebrew: rab 'many'; Syrian Aramaic: rabb-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fsemham%2fsemet&first=1&text_meaning=big; IPA: Reconstruction notation without asterisk and hyphen, as the row writes *ṭāb- /tˤaːb/ and *ʔakal- /ʔakal/
     uby: ["bəq̣ʷʼ", "bəqˤʼʷ"],  // en.wiktionary Ubykh быҟ'ә (kaikki extract) "быҟ'ә (bəq̣ʷʼ) adj: big, thick, fat — IPA [bəqˤʼʷ]" https://en.wiktionary.org/wiki/%D0%B1%D1%8B%D2%9F%27%D3%99; IPA: Phonetic transcription printed in the source. Surface in Latin transliteration as the row writes (dźʷa /dʑʷa/)
+    pcm: ["big", "biɡ"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Gen 1:16; Num 35:17 "GEN 1:16 God make two big lite: di one wey big pass go shine for day time; NUM 35:17 If na big stone e take kill di pesin" https://ebible.org/find/details.php?id=pcm; IPA: Letter for letter as the row's big finger /biɡ fiŋɡa/
+    afb: ["كبير", "kbiːr"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, Oman with Lexicon and Grammar (archive.org), lexicon "kbiir E. adj. (pl. k(u)baar) old; big; huge; large" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription, ii = iː, as the row's other Feghali cells (ssiin /sˤsˤiːn/)
+    ar_sd: ["كبير", "kabiːr"],  // Dickins, Sudanese Arabic dictionary (xlsx) "great\big\large | kabiyr | kubaar | [a]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization, iy = iː
+    mey: ["كبير", "kbiːr"],  // Basic English-Hassaniya Dictionary, page 9 (leaf n12), page image checked "Big : Kbiir كبير" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Kbiir (doubled vowel = long)
+    din: ["dït", "dit"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft), archive.org englishdinkadictionary, original PDF text: "big — adït it is big. akucdït very big. dït adj. 1) big; (very) big (following apei). 2) elder." "big — adit it is big. akucdit very big. dit adj. 1) big; (very) big (following apei). 2) elder." https://archive.org/details/englishdinkadictionary; IPA: Plain orthography, which the row uses (piath → piat̪, ɣer); the OCR shows d'it, read as dït with the vowel diacritic dropped as the row does (ɣer) [verifier: The word is confirmed, but the original PDF text (not the OCR) spells it dït. The din row keeps the diaeresis in surfaces (yïc /jitʃ, cök /tʃok, ɣöt /ɣot, thiäŋ]
+    bew: ["gedé", "ɡəde"],  // en.Wiktionary gedé (Betawi), via kaikki.org Betawi "gedé (Betawi) adj. — big; IPA /ɡəde/" https://en.wiktionary.org/wiki/ged%C3%A9; IPA: Wiktionary pronunciation /ɡəde/
+    es_cr: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_mx/es_gt rows (ˈɡɾande)
+    es_hn: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_gt rows
+    es_ni: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_gt rows
+    es_sv: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_gt rows
+    es_bo: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_pe rows
+    es_py: ["grande", "ˈɡɾande"],  // es.Wiktionary grande "grande — ;1: Superior en tamaño a un determinado patrón tomado como medida." https://es.wiktionary.org/wiki/grande; IPA: Pan-Hispanic standard word with no regional label; IPA as in the es/es_ar rows
+    fr_sn: ["grand", "ɡʁɑ̃"],  // fr.Wiktionary grand "grand {{pron|ɡʁɑ̃|fr}} — De dimensions (hauteur/taille, longueur, profondeur, etc.) importantes, qui dépassent celles de ses semblables" https://fr.wiktionary.org/wiki/grand; IPA: fr.Wiktionary /ɡʁɑ̃/; same as the fr/fr_be rows; the row writes ʁ (mère /mɛʁ)
+    pt_mz: ["grande", "ˈɡɾɐ̃dɨ"],  // pt.Wiktionary grande "grande — que tem dimensões mais que ordinárias" https://pt.wiktionary.org/wiki/grande; IPA: European-norm IPA as in the pt row (ˈɡɾɐ̃dɨ), the norm this row follows (fogo /ˈfoɡu, água /ˈaɡwɐ)
+    nl_be: ["groot", "ɣroːt"],  // nl.Wiktionary groot "groot — IPA /ɣroːt/; meer dan normaal in formaat" https://nl.wiktionary.org/wiki/groot; IPA: nl.Wiktionary /ɣroːt/; same as the nl row; the row writes r (water /ˈwaːtər)
+    pmy: ["besar", "bɛˈsar"],  // Kluge, A grammar of Papuan Malay (2017) "[ˈej ˈdʒɐŋ bɛ.ˌsɐr~bɛ.ˈsɐr] ey yang besar~besar; 'stative verbs, such as besar ‘be big’'" https://langsci-press.org/catalog/book/78; IPA: Source phonetic [bɛ.ˈsɐr], written phonemically with /a/.
+    kru: ["कोहा", "koːhaː"],  // Burrow & Emeneau, DEDR (DSAL) "Kur. kōhā great, big, haughty, important, eminent in rank" https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=196; IPA: Transliteration ō=/oː/, ā=/aː/, in the row style (मोख़ना moːxnaː).
+    li: ["grut", "ɣruːt"],  // English Wiktionary Limburgish entry via kaikki.org "grut adj /ˈɣʁuːt/, /ˈɣʁuə̯t/, /ˈɣʁut/ — big, large; great, grand; tall; adult" https://en.wiktionary.org/wiki/grut; IPA: First listed IPA. The rhotic is written r to match the row (vuur /vyːr/, water /ʋatər/), and the stress mark is dropped for a monosyllable as in the row.
+    pnt: ["τρανόν", "traˈnon"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr meaning id 6597 "μεγάλος — τρανός (ο) … Παραδείγματα: 1) Τρανόν κακόν ερούξεν σο χωρίον. (μεγάλος)" https://linguapontica.gr/meaning/?id=6597; IPA: Regular Greek reading; neuter -όν form (attested in the example) to match the row's adjective citation (μαύρον, πράσινον, μακρύν)
+    tzh: ["mukʼ", "mukʼ"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "grande adj 1. muc'; muc' grande, es grande" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL c' = modern kʼ (ejective), as in the row's chikʼel (old chiq'uel)
+    yua: ["nojoch", "nohotʃ"],  // Aulex, Diccionario español–maya yucateco "grande : noh, nohoch, nuuk, nukuch, nuxib" https://aulex.org/es-myn/?busca=grande; IPA: Older spelling nohoch = modern nojoch; j/h = h, ch = tʃ as in the row's paach /paːtʃ/
+    mam: ["matij", "matiχ"],  // ALMG, Diccionario bilingüe Mam–Español "MATIJ Grande || adj. … ; alphabet table: /m/ matij [mati:X] grande" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Dictionary phonetic [mati:X]; j = x as in the row's noj /nox/ [verifier: The word is confirmed ('MATIJ Grande || adj.', table '/m/ matij [mati:X] grande'). The row writes j as χ in nearly every cell (tzaʼj /tsaʔχ/, muuj /muːχ/, jos /]
+    guc: ["miyoʼu", "mijoʔu"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki (2005) "miyo'u, miile'u, miilo'u adj. 1. grande. 2. largo, -ga. 3. mayor / grande adj. miyo'u." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Same form and IPA as the row's compound wüi miyoʼu /wɨi mijoʔu/
+    bdq: ["tih", "tih"],  // Banker, Banker & Siu Mo 1979, Bahnar Dictionary (SIL), via SEAlang Mon-Khmer Languages Database (Ban1979:C:288-1); also Rosetta Project Bahnar Swadesh list "Ban1979:C:288-1 | tih | tih | big, large | Bahnar [Pleiku]; Rosetta bdq Swadesh: "big: tih"" http://sealang.net/monkhmer/dictionary/; IPA: Phonemic form given by SEAlang/Banker (tih) and the Rosetta Swadesh list
+    lbj: ["ཆེན་མོ", "tɕʰenmo"],  // S. Koshal, Ladakhi Grammar (1979), noun-phrase examples "khaŋ-pe ... chen-mo — N. Gen. house ... Qul.Adj. Dir. 'big' (There is a big Stupa by the house)" https://archive.org/details/dli.pahar.3543; IPA: Koshal's transcription chen-mo; Tibetan spelling ཆེན་མོ read with the row's rule ཆ = tɕʰ (ཆུ /tɕʰu/)
+    ckt: ["нымэйыӈӄин", "nəmejəŋqin"],  // Russian Wiktionary, Chukchi entry нымэйыӈӄин (ru kaikki extract) "нымэйыӈӄин (чукотский), прилагательное — большой" https://ru.wiktionary.org/wiki/%D0%BD%D1%8B%D0%BC%D1%8D%D0%B9%D1%8B%D3%88%D3%84%D0%B8%D0%BD; IPA: row rule: ны-…-ӄин adjective like row good нымэԓӄин /nəmeɬqin/; ӄ→q, й→j
+    ko_gor: ["黑根", "*hɨkɨn"],  // 雞林類事 1103 (zh.wikisource: 大曰黑根) + en.wiktionary 크다 etymology (*huku-n) "大曰黑根 — Wiktionary: 'First attested as Late Old Korean 黑根 (*huku-n) in the Jīlín lèishì (鷄林類事), 1103, reflecting the realis gerundive form with Old Korean 隱 (*-n)'" https://en.wiktionary.org/wiki/크다; IPA: The reconstruction *huku-n is printed in Wiktionary. It has the same adnominal -n shape as the row's good = 朝勳 *tjohɨn. [verifier: Confirmed: wikisource has 大曰黑根 and Wiktionary gives *huku-n. Wiktionary's transcription is Yale, where u stands for ㅡ: its MK 크다 khútá has IPA kʰɨ́. The row wri]
+    xqa: ["bädük / uluğ", "bædyk / uluɣ"],  // en.wiktionary Reconstruction:Proto-Turkic/bedük and /ulug (Karluk descendants) "*bädük 'big' → 'Karluk: Karakhanid: بَدُكْ (bädük)'; *ulug 'big, great' → 'Karluk: Karakhanid: اُلُغْ (uluġ)'" https://en.wiktionary.org/wiki/Reconstruction:Proto-Turkic/bedük; IPA: Romanized with the row's own letter values: ä→æ (täŋiz /tæŋiz), ü→y, ğ→ɣ (tağ /taɣ).
   }
 };

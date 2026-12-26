@@ -920,6 +920,7 @@ WORDS.wheel = {
     p_kor: "pahoy",
     ptrk: "plain",
     p_tun: "plain",
+    mns: "plain",
   },
   family2: {
     el: "plain",
@@ -1906,5 +1907,6 @@ WORDS.wheel = {
     p_kor: ["*pahoi", "pahoi"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pàhói Meaning: wheel Modern Korean: pakhwi Middle Korean: pàhói" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=wheel&method_meaning=substring; IPA: Tone accents dropped as in the row
     ptrk: ["*tilgen", "tilɡen"],  // Starostin, Dybo & Mudrak, EDAL Turkic etymology database (StarLing /data/alt/turcet), meaning search 'wheel' "Proto-Turkic: *Tilgen Meaning: wheel Russian meaning: колесо Old Turkic: tilgen, tilken (OUygh.) Comments: EDT 499." https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=wheel&method_meaning=substring; IPA: Reconstruction notation. EDAL writes the first consonant as archiphoneme *T- (t/d unspecified); it is given here as t, the only attested reflex (Old Uyghur tilgen). The coordinator may prefer to keep *Tilgen as printed. The form rests on Old Uyghur alone (Clauson EDT 499).
     p_tun: ["*tox-", "tox"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 2, 192 "Proto-Tungus-Manchu: *tox- Meaning: 1 wheel, hoop 2 to go round, turn round 3 curved, bent Russian meaning: 1 колесо, обод ... Literary Manchu: toχoro 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ctunget&first=1&text_meaning=wheel&method_meaning=substring; IPA: Reconstruction notation read as written; root hyphen dropped
+    mns: ["теляки", "ˈtelʲaki"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian), src/N_mnshun.xml "<l pos="N">теляки</l> — rus колесо, hun kerék" https://github.com/giellalt/dict-mns-mul/blob/main/src/N_mnshun.xml; IPA: Row's Mansi rules: я after a consonant = palatalised consonant + a (сяхыл /sʲaχɪl/), initial stress
   }
 };

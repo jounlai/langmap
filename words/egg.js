@@ -1185,6 +1185,8 @@ WORDS.egg = {
     adi: "plain",
     alq: "wawali",
     fai: "plain",
+    otk: "yumurtka",
+    p_kor: "al",
   },
   family2: {
     ne: "plain",
@@ -2384,5 +2386,7 @@ WORDS.egg = {
     adi: ["rokpi", "rokpi"],  // Pertin, Osik (2009) Adi Dictionary (Gomusune), partial A–M (rogerblench.info; archived https://web.archive.org/web/20150.
     alq: ["wàw", "waːw"],  // McGregor, Ernest. Algonquin Pocket Dictionary (Kitigan Zibi Anishinabeg, 2021 ed. of the Algonquin Lexicon), https://kit.
     fai: ["win", "win"],  // Rosetta Project, Faiwol Swadesh List (archive.org rosettaproject_fai_swadesh-1) "egg: win" https://archive.org/details/rosettaproject_fai_swadesh-1; IPA: The list is in IPA-style transcription, consistent with the row (same list: water wok, fire as). The row has no tones.
+    otk: ["𐰖𐰆𐰢𐰆𐰺𐱃𐰍𐰀", "jumurtɣa"],  // StarLing Turkic etymology database (/data/alt/turcet), entry Proto-Turkic *jumurtka "Proto-Turkic: *jumurtka Meaning: egg ... Old Turkic: jumurtɣa, jumurɣa (OUygh.) Karakhanid: jumurtɣa (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=egg&method_meaning=substring; IPA: The Old Uyghur form jumurtɣa, written in back-vowel runes (y¹ u m u r¹ t¹ ɣ a). The row writes y as j (Karakhanid yumurtğa /jumurtɣa/).
+    p_kor: ["*arh", "arh"],  // Starostin, StarLing Korean etymology database (koret, EDAL), Nam 346, KED 1088 "Proto-Korean: *árh ; Meaning: egg ; Modern Korean: al ; Middle Korean: ár (árh-) ; Comments: Nam 346, KED 1088." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=egg&method_meaning=substring; IPA: reconstruction with tone mark dropped, as the row does (*hʌrk, *pɨrh)
   },
 };

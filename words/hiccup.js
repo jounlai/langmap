@@ -575,6 +575,11 @@ WORDS.hiccup = {
     p_dra: "plain",
     p_jpn: "plain",
     xct: "plain",
+    gwc: "plain",
+    tcs: "imitative",
+    gay: "plain",
+    kdt: "plain",
+    dsb: "imitative",
   },
   routes: {
     imitative: {"color":"#ea580c","emoji":"🔊","en":"imitating the sound","ja":"音のまね","ko":"소리 흉내","zh":"模仿声音","yue":"模仿聲音","vi":"mô phỏng âm thanh","th":"เลียนเสียง","id":"tiruan bunyi","hi":"ध्वनि की नक़ल","de":"lautmalend","fr":"imitant le bruit","it":"onomatopeico","es":"imita el sonido","pt":"imita o som","ru":"звукоподражание","uk":"звуконаслідування","ar":"محاكاة الصوت","he":"חיקוי הקול","sw":"kuiga sauti"},
@@ -1100,5 +1105,10 @@ WORDS.hiccup = {
     p_dra: ["*vek-", "vek"],  // Starostin, Tower of Babel Dravidian etymology (dravet) "Proto-Dravidian: *vek- Meaning: to hiccough; Proto-South Dravidian *vik-; Proto-Telugu *vekk-; Proto-Kolami-Gadba *vek-; Proto-Gondi-Kui *vek-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=hiccough&method_meaning=substring; IPA: reconstruction notation as printed (a verb root; the row uses roots, e.g. *kol- kill)
     p_jpn: ["*sakuri", "sakuri"],  // Starostin, Tower of Babel Japanese etymology (japet; JLTT 517) "Proto-Japanese: *sàkùrì Meaning: hiccough (икота); Middle Japanese: sàkùrì; Tokyo: shakkuri. Comments: JLTT 517." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/japet&text_meaning=hiccough&method_meaning=substring; IPA: reconstruction notation as printed; the grave marks are Starostin's pitch-accent marks [verifier: The word is confirmed: '*sàkùrì Meaning: hiccough; Middle Japanese: sàkùrì; Tokyo: shakkuri'. But the p_jpn row never marks pitch accent (*mentu, *kərəs-, *su⁽ⁿ]
     xct: ["སྐྱིག་བུ", "skjikbu"],  // Jäschke 1881, A Tibetan-English Dictionary, s.v. skyig-pa "skyig-pa to hickup; skyig-bu the hickup Med." https://archive.org/details/tibetanenglishdi00jaesuoft; IPA: Transliteration-based reading as in the row: ky → kj (ཁྱི kʰji), final g → k (རྒྱ་ནག rɡjanak, ཁུ་བྱུག kʰu bjuk). Marked Med. (medical literature) in Jäschke.
+    gwc: ["ہِیک", "hiːk"],  // SIL Webonary, Gawri–Urdu–English dictionary (gawri), entry ہِیک "ہِیک n ہچکی hiccup" https://cloud-api.webonary.org/v1/search/entry/gawri?text=hiccup; IPA: row's Gawri script rule: ِی = iː (row: پِشِیر /piɕiːr, ڄھِیر /ʈʂʰiːr)
+    tcs: ["ikap", "ikap"],  // Shnukal 1988, Broken: An Introduction to the Creole Language of Torres Strait (Pacific Linguistics C-107), dictionary "ikap1 n. [Eng. hiccup] hiccup." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: Broken orthography is phonemic (pronunciation guide in the book); row writes wata /wata, dringk /driŋk
+    gay: ["seldi", "səldi"],  // Eades 2005, A Grammar of Gayo (Pacific Linguistics), phonology chapter "seldi /səldi/ [sərdi:] 'hiccup'" https://openresearch-repository.anu.edu.au/items/645c770c-b9d9-448b-9edb-6e1c88079160; IPA: phonemic transcription given in the grammar
+    kdt: ["nthʌ̤ʔ", "ntʰʌʔ"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:1682 "nthʌ̤Ɂ — to hiccup | Kui Pra1978:C:1682" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic; th→tʰ and breathy mark dropped in IPA, as the row does (nthrɛ̤ːl → ntʰrɛːl); Ɂ written ʔ
+    dsb: ["hykawa", "ˈhɨkawa"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "Schluckauf — hykawa f 1. Er hat Schluckauf. Jomu hykawa terga." https://www.dolnoserbski.de/dnw/woerterbuch/schluckauf; IPA: regular orthography as the row uses: initial stress, y=ɨ (carny → ˈtsarnɨ), intervocalic w=w (wóda → ˈwɨda)
   },
 };

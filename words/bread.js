@@ -932,6 +932,16 @@ WORDS.bread = {
     otk: "etmek",
     zh_han: "bing",
     hit: "plain",
+    gan: "mianbao",
+    mrw: "panis",
+    pnt: "other",
+    xsr: "plain",
+    cay: "plain",
+    kwk: "plain",
+    rmf: "other",
+    uby: "plain",
+    p_tun: "plain",
+    pkar: "plain",
   },
   family2: {
     maw: "braud",
@@ -1814,5 +1824,15 @@ WORDS.bread = {
     otk: ["𐰇𐱅𐰢𐰚", "øtmek"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *et-mek "Proto-Turkic: *et-mek Meaning: bread. Old Turkic: ötmek (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_rusmean=%D1%85%D0%BB%D0%B5%D0%B1; IPA: Old Uyghur form written in runic letters using front-vowel consonants (ö 𐰇, t 𐱅, m 𐰢, k 𐰚). As in runic spelling, the unrounded e is not written. The runic spelling is a transliteration and needs checking
     zh_han: ["餅", "pjéŋ"],  // StarLing 'Chinese characters' (bigchina), S. A. Starostin 1989, character 餅 "餅 ... Western Han Chinese: péŋ Eastern Han Chinese: pjéŋ ... English meaning: cake, pie [Han]; Russian: блин; печенье; лепешка" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2fchina%2fbigchina&first=1&text_character=%E9%A4%85; IPA: Starostin's Eastern Han reading. The same character fills the row's och and zh_wenyan_edu bread cells (flour flatbread)
     hit: ["𒃻𒀸", "tsuːwas"],  // English Wiktionary, Hittite entry 𒃻𒀸 (kaikki.org Hittite dump), citing Kloekhorst 2008 "𒃻𒀸 noun, tr. NINDA-aš, ts. zūwaš — bread; 'nu NINDA-an ezzatteni watar-ma ekutteni' = '[now] bread you shall eat, and water you shall drink'" https://en.wiktionary.org/wiki/𒃻𒀸; IPA: Transcription zūwaš given by the source. Hittite z = /ts/, as in the row's eat 𒂊𒄑𒍝𒊍𒍣 /eːtsːatsːi/. Logogram plus Hittite reading, the same pattern as horse 𒀲𒆳𒊏𒍑 /ekːus/.
+    gan: ["面包", "miɛn˩˩ pau˦˨"],  // English Wiktionary, entry 麵包: Gan (Nanchang) pronunciation "Gan (Nanchang) Wiktionary: mien5 bau1 Sinological IPA (key): /miɛn¹¹ pau⁴²/" https://en.wiktionary.org/wiki/麵包; IPA: Nanchang pronunciation as given in the source. Tones are converted to tone letters in the row's style (姆 m̩˦˨ for 42). Simplified characters match the row.
+    mrw: ["pan", "pan"],  // McKaughan & Macaraya, Maranao Dictionary (SIL Webonary 'maranao') "pan n bread; pan di amirikano 'American bread'; pan di sal 'french bread'" https://cloud-api.webonary.org/v1/search/entry/maranao?text=bread; IPA: Row rule: letters = phonemes, no stress marked (bisiklita /bisiklita/).
+    pnt: ["ψωμίν", "psoˈmin"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 7809; also Kirykopoulos ""ψωμίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: ψωμίν Προφορά: ψωμίν — ψωμί"" https://linguapontica.gr/word/?id=7809; IPA: The source's pronunciation field; regular Greek reading, neuter -ίν as in the row's τυρίν /tiˈrin
+    xsr: ["སྐུར", "kur"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), Sherpa-English p.40 "ཀུར། kûr [n.] pancake, bread བག་ལེབ། रोटी (guide: "k ... Ex.: kalak 'crow', kur 'bread'")" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Guide: k = unaspirated [k]; the suffix ར is pronounced /r/. Tone dropped. Tibetan read from the page image. [verifier: 'kûr [n.] pancake, bread' is confirmed, and the guide's example for k is kur 'bread'. But the headword is not ཀུར. Its TMW code is \o, a sa-headed stack (the sa]
+    cay: ["onáʼda:ʼ", "onáʔdaːʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, noun dictionary "[naˀda:] onáˀda:ˀ ‘bread’" https://langsci-press.org/catalog/book/398; IPA: row rule: ˀ→ʔ, colon = length
+    kwk: ["kwa̱nikw", "kʷənikʷ"],  // FirstVoices Kwak̓wala dictionary, entry 3380b9e3-6c75-4765-929a-15a8a7447462 "kwa̱nikw — bread (kwa̱nsa 'make bread, to')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/3380b9e3-6c75-4765-929a-15a8a7447462; IPA: row rule: kw→kʷ, a̱→ə
+    rmf: ["maaro", "ˈmaːro"],  // Opetushallitus (Finnish National Agency for Education), Finnish Romani course 'Džaha – lähdetään', chapters 7 and 9 "Kuuntelutehtävän oikea vastaus on c) maitoa ja leipää (thund ta maaro). / ch.9: Baaka maaro! Leivo leipä." https://www.oph.fi/fi/oppimateriaali/romanikieli/dzaha-lahdetaan/kirjan-luvut/7-luku; IPA: Regular row orthography: aa = long aː, initial stress (as paani /ˈpaːni/); thund 'milk' in the same phrase is already the row's milk cell
+    uby: ["sʷəbˤa", "sʷəbˤa"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *ʎʷǝ "Proto-West-Caucasian: *ʎʷǝ ... Meaning: 1 millet 2 bread ... Ubykh: sʷǝ́-bIa 2" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=bread&method_meaning=substring; IPA: NCED notation: I after a consonant marks pharyngealisation, so bI = bˤ, written as in the row's silk=bˤafəm. Accent dropped.
+    p_tun: ["*epe", "epe"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 436 "Proto-Tungus-Manchu: *epe ; Meaning: baked bread, cake ; Evenki: ewedi ; Spoken Manchu: efǝn 'Manchu bread' ; Literary Manchu: efen ; Comments: ТМС 2, 436." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=bread&method_meaning=substring; IPA: reconstruction notation as printed
+    pkar: ["*qwaz-", "qwaz"],  // StarLing Kartvelian etymology database (kartet), citing EWK 564-565 (Fähnrich & Sardshweladse) "Proto-Kartvelian: *qwaz- ; Russian meaning: хлеб, хлебец ; English meaning: bread ; Georgian: Old Georg. qwez-a ; Megrel: xoz-o ; Notes and references: EWK 564-565." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=bread&method_meaning=substring; IPA: reconstruction notation as printed
   },
 };

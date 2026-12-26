@@ -578,6 +578,17 @@ WORDS.spit = {
     ohu: "plain",
     ja_edo: "plain",
     pmh: "thukk",
+    ee: "plain",
+    luo: "plain",
+    tem: "plain",
+    sas: "plain",
+    dv: "plain",
+    ngu: "plain",
+    cab: "plain",
+    kdt: "plain",
+    osa: "plain",
+    sma: "plain",
+    pban: "plain",
   },
   family2: {
     pdc: "spiwan",
@@ -1119,5 +1130,16 @@ WORDS.spit = {
     ohu: ["pökni", "pøkni"],  // ÚESz, köp ‹ige› (uesz-K): 1416 u. pöken (MünchK. 33vb); 1470 pekethtik; 1528 pwgdestetik; köp only from 1660; sense 1 'szájából nyálat lök ki | spucken' "köp ‹ige› A: 1416 u./² po̗ken (MünchK. 33vb); 1470 pekethtik [sz.] ... J: 1. 1416 u./² 'szájából nyálat lök ki | spucken'" https://uesz.nytud.hu/files/uesz-K.pdf; IPA: Infinitive of the ÚESz headword, as the row's harapni. ö = ø. The earliest attestation is pök- (1416), so pökni would be an acceptable older form [verifier: The word is confirmed, but every attestation from the Old Hungarian period (to 1526) has initial p-. The k- form köp first appears in 1660. The row uses period ]
     ja_edo: ["唾を吐く", "tsɯbaki o hakɯ"],  // 精選版 日本国語大辞典 「唾(つばき)」 via kotobank, citing 日葡辞書 (1603–04): 「Tçubaqi (ツバキ)… Tçubaqiuo (ツバキヲ) スル、または、ハク」 "「Tçubaqi (ツバキ)。… 〈訳〉唾液。Tçubaqiuo (ツバキヲ) スル、または、ハク」(日葡辞書) ; は・く【吐く】１ 口の中のものを外に出す。「つばを―・く」" https://kotobank.jp/word/%E5%94%BE; IPA: Kana はく in the row's style (食う /kɯː/, 飲む /nomɯ/). Edo usage is shown by the 1603 Nippo Jisho [verifier: 吐く alone also means 'vomit', and the word definition excludes vomit. The ja and ja_heian cells both use the phrase 唾を吐く (ja_heian tuɸaki wo ɸaku). The Edo-perio]
     pmh: ["थुक्क", "tʰukːa"],  // Wiktionary Prakrit 𑀣𑀼𑀓𑁆𑀓𑀇 thukkaï (kaikki.org Prakrit dump) "𑀣𑀼𑀓𑁆𑀓𑀇 (thukkaï, थुक्कइ; Shauraseni 𑀣𑀼𑀓𑁆𑀓𑀤𑀺) — to spit"; IPA: Verb stem as the row cites verbs; geminates written ː as in the row's अग्गि aɡːi
+    ee: ["ɖe ta", "ɖe ta"],  // Gbesela Yeye English-Ewe Dictionary (1930), p.279 (archive.org gbeselayeyeengli0000dwes); Westermann 1906 p.165 "spit v. ɖe tá, nyɔ́ tá; to ~ at a person ɖe ta ɖe ame ŋu (Westermann: spucken v. intr. nyǫ̃ ta, ɖe ta)" https://archive.org/details/gbeselayeyeengli0000dwes; IPA: Ewe orthography; tones dropped as in row (sing=dzi ha /dzi ha)
+    luo: ["ngʼulo", "ŋulo"],  // English - Dholuo Dictionary (archive.org eng-dho) "spit (n) yien mochuowe ring'o kitholo e wi mach. (v) ng'ulo olawo." https://archive.org/details/eng-dho; IPA: Dholuo ng' = ŋ (row convention); olawo = saliva, the object
+    tem: ["sɔr", "sɔr"],  // Rosetta Project, Temne Swadesh List "spit: ɛ˗nil; spit: sɔr; spit: sɔr" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription (the verb; ɛ-nil is the noun spittle)
+    sas: ["tijuq", "tidʒuʔ"],  // Rosetta Project, Sasak Swadesh List "spit: tiǰuʔ" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Source transcription; the row writes ʔ as q and dʒ as j (aiq /aiʔ/, kaliq /kaliʔ/)
+    dv: ["ކުޅުޖެހުން", "kuɭudʒehun"],  // F. Abdulla & M. O'Shea, English–Dhivehi Dictionary (2005) "spit, v, kulhujehun" https://archive.org/details/maldives_dictionary; IPA: The dictionary gives verbs as gerunds, like the row (keun, buin). lh = ޅ = ɭ, as the row writes it (ɾaŋɡaɭu). j = dʒ.
+    ngu: ["chijcha", "tʃihtʃa"],  // Guerrero Nahuatl NT (ebible.org nguNT), John 9:6 and Mark 15:19 "JOH 9:6 'Ijcuac ijcon yoquijtoj, ochijchac ipan tlajli' (he spat on the ground); MAR 15:19 'oquichijchaquej' (they spat on him)" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Stem from preterite o-chijcha-c. Row orthography: ch=tʃ, j=h (tlajli /tɬahli/)
+    cab: ["ásuera", "ˈasueɾa"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary (archive.org garudia, djvu text) "'ásuera (á-sue-ra), intr.v.' aligned with 'spit, intr.v.' and 'escupir, v.'; the NT uses it too: MAR 7:33 'ába lásuerun' (he spat)" https://archive.org/details/garudia; IPA: Dictionary syllabification plus accent mark; row style marks the acute stress (búriri /ˈbuɾiɾi/), r=ɾ
+    kdt: ["kcɔh", "kcɔh"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 (Prasert Srivises, Kuay–Thai–English dictionary) C:36 and Sid2005~1168-1 "(k)cɔh — to spit (out) | Kui Pra1978:C:36; kcɔh~cɔh — to spit | Kui" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription; optional (k) included, as the row did for (Ɂa)siːp → asiːp
+    osa: ["ðaakʼį́", "ðaːkʔĩ́"],  // Osage dictionary (Webonary, slug 'osage') "𐓍𐒰𐒼'𐒻͘ 𐓍𐒰̄𐒼'𐒻́͘ 1 spit intransitive verb 2 expectorate 3 spit on 4 spit out" https://cloud-api.webonary.org/v1/search/entry/osage?text=spit; IPA: pronunciation field: DHA A(macron = long) KA ʼ I(acute, nasal); row rules ʼ→ʔ, į→ĩ, same ðaa- verb shape as row ðaacʼé
+    sma: ["tjalkedh", "ˈtʃalkɛdh"],  // Giellatekno dictionaries dict-nob-sma (V_nobsma.xml) and dict-sma-nob (v_smamul.xml), github.com/giellalt "nob-sma: <l pos="V">spytte</l> → <t p3p="tjalka" pos="V">tjalkedh</t>; sma-nob: tjalkedh (class IV, Hom2) → spytte / spotta" https://github.com/giellalt/dict-nob-sma; IPA: Spelled the way the row spells its verbs: tj→tʃ, e→ɛ, final -dh kept as written (jovkedh /ˈjuβkɛdh, tjahkasjidh /ˈtʃahkaʃidh), stress on the first syllable
+    pban: ["*-túa", "-túa"],  // Bantu Lexical Reconstructions 3 (RMCA / Africa Museum online), MAIN 3096 "MAIN 3096 *tú H (V) English: spit; fix the price; cost, be worth — Zones: A C D E F G J M S (cf. MAIN 6231 *tʊ́àì? 'spittle' N 6)" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR root *-tú- (the u carries an acute accent, glyph uA = ú; high tone), cited with final -a as the row cites its verbs (*-dɪ́a, *-kúa, *-mànya from BLR *màny)
   }
 };

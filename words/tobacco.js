@@ -747,6 +747,13 @@ WORDS.tobacco = {
     dtp_kzj: "plain",
     her: "plain",
     lld: "tabaco",
+    bci: "plain",
+    bfa: "tabaco",
+    dv: "plain",
+    nij: "plain",
+    tll: "plain",
+    cay: "plain",
+    atj: "plain",
   },
   routes: {
     tabaco: {"color":"#b45309","emoji":"🌿","en":"Spanish and Portuguese tabaco","ja":"スペイン語・ポルトガル語の tabaco","ko":"스페인어·포르투갈어 tabaco","zh":"西班牙语和葡萄牙语的 tabaco","yue":"西班牙語同葡萄牙語嘅 tabaco","vi":"tabaco của tiếng Tây Ban Nha và Bồ Đào Nha","th":"tabaco ของสเปนและโปรตุเกส","id":"tabaco dari Spanyol dan Portugis","hi":"स्पेनिश और पुर्तगाली tabaco","de":"spanisch und portugiesisch tabaco","fr":"le tabaco espagnol et portugais","it":"il tabaco spagnolo e portoghese","es":"el tabaco español y portugués","pt":"o tabaco espanhol e português","ru":"испанское и португальское tabaco","uk":"іспанське й португальське tabaco","ar":"tabaco الإسبانية والبرتغالية","he":"tabaco הספרדית והפורטוגזית","sw":"tabaco ya Kihispania na Kireno"},
@@ -1469,5 +1476,12 @@ WORDS.tobacco = {
     dtp_kzj: ["sigup", "siɡup"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "sigup tobacco tembakau, rokok" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=tobacco; IPA: Row rule: read as written, g→ɡ
     her: ["omakaya", "omakaja"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Tobacco, n. Oma-kaya; a piece or leaf of —, e-kaya" https://archive.org/details/11646920bsb; IPA: Row rule y = j (okuya /okuja/); other letters as written
     lld: ["tabach", "taˈbak"],  // Videsott, Vocabolar dl ladin leterar (2020), Wikisource, entry 'tabach' "tabach … gad. tabach mar. tabach Badia tabach grd. tabach fas. tabach … s.m. … prodotto ottenuto dalle foglie della pianta di tabacco … Ⓘ tabacco Ⓓ Tabak" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/T; IPA: Regular orthography: final ch = /k/ as in the row's cuch /kuk/; final-syllable stress as in tachin /taˈkin/.
+    bci: ["asra", "asra"],  // French Wiktionary, Baoulé 'asra' (via the kaikki.org frwiktionary extract) "asra — Nom commun (baoulé): « Tabac. »" https://fr.wiktionary.org/wiki/asra; IPA: Baoulé spelling is regular and phonemic. The row writes plain letters as IPA with no tone marks (nzue = nzue). No nasal or special letters here.
+    bfa: ["taba", "taba"],  // J. Owen, Bari Grammar and Vocabulary (1908) "tobacco, tába, f.pl. tábajin." https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen's á is a broad a. The row does not mark this, so the IPA is plain /taba/.
+    dv: ["ދުންފަތް", "dunfat"],  // F. Abdulla & M. O'Shea, English–Dhivehi Dictionary (2005), archive.org maldives_dictionary "tobacco, n, dhunfaiy" https://archive.org/details/maldives_dictionary; IPA: The dictionary writes ފަތް as 'faiy' (kanfaiy = ear = ކަންފަތް). The row transliterates ފަތް as fat (leaf, ear = kanfat) and ދުން as dun (fog ދުންފިނި = dunfini).
+    nij: ["tambako", "tambako"],  // A. Hardeland, Dajacksch-deutsches Wörterbuch (1859) "TAMBAKO, Taback. — Hatambako, Taback haben." https://archive.org/details/dajackschdeutsch00hard; IPA: Regular Ngaju spelling.
+    tll: ["foka", "foka"],  // Otetela and English Dictionary (Episcopal Congo Mission, 1925) "foka, n. 7, tobacco ; no (foka), smoke (tobacco)" https://archive.org/details/20240917_20240917_0151; IPA: Regular orthography, letter for letter.
+    cay: ["oyę́ʼgwaʼ", "ojɛ̃́ʔɡwaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, Appendix A Noun dictionary "yęˀgwa — oyę́ˀgwaˀ 'tobacco, cigarettes'" https://langsci-press.org/catalog/book/398; IPA: Mapped with the row's rules: y → j, ę → ɛ̃, ˀ → ʔ, g → ɡ (as in the row's star ojihsǫ́:da:ʼ and moon ęhníʼda:ʼ).
+    atj: ["tcictemaw", "tʃiʃtemaw"],  // Dictionnaire atikamekw en ligne, keyword 'tabac' "tcictemaw | tabac (m.) nicotiana tabacum" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography tc=tʃ, c=ʃ
   },
 };

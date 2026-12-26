@@ -814,6 +814,9 @@ WORDS.coffee = {
     com: "other",
     mey: "qahwa",
     tab: "qahwa",
+    th_isan: "qahwa",
+    pmy: "qahwa",
+    xsr: "qahwa",
   },
   routes: {
     qahwa: { color: "#78350f", emoji: "☕", en: "Arabic qahwa, and no split at all", ja: "アラビア語 qahwa・分岐なし", ko: "아랍어 qahwa, 갈라짐 없이", zh: "阿拉伯语 qahwa，全无分歧", yue: "阿拉伯文 qahwa，完全冇分歧", vi: "tiếng Ả Rập qahwa, không hề chia đôi", th: "ภาษาอาหรับ qahwa ไม่แยกสายเลย", id: "bahasa Arab qahwa, tanpa percabangan", hi: "अरबी qahwa, कोई विभाजन नहीं", de: "arabisch qahwa, ganz ohne Spaltung", fr: "arabe qahwa, sans aucune scission", it: "arabo qahwa, senza alcuna scissione", es: "árabe qahwa, sin escisión alguna", pt: "árabe qahwa, sem cisão alguma", ru: "араб. qahwa, без всякого раздвоения", uk: "араб. qahwa, без жодного роздвоєння", ar: "العربية قهوة، دون أي انقسام", he: "ערבית qahwa, ללא שום פיצול", sw: "Kiarabu qahwa, bila mgawanyiko wowote" },
@@ -1549,5 +1552,8 @@ WORDS.coffee = {
     com: ["huuba", "huːba"],  // Comanche Dictionary (Webonary) "huuba / wesi huuba / wesi tupaa / tuʔpa coffee (black water) ... huubebi drink coffee" https://www.webonary.work/comanche/?s=coffee&search=Search; IPA: regular orthography; a double vowel is long (row paa /paː/)
     mey: ["قهوة", "qahwa"],  // Basic English-Hassaniya Dictionary, page 15, page image checked "Coffee : Kaava (f) / qahwa (f) كافة – قهوة" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration qahwa. The source's first word Kaava (French café) is left out because its Arabic letter (ڤ/ف) is unclear in the handwriting.
     tab: ["кофе", "kofe"],  // Russian Wiktionary, кофе, translation table (Табасаранский) "|tab=[[кофе]]" https://ru.wiktionary.org/wiki/кофе; IPA: Tabasaran Cyrillic letter values, as in row (шид /ʃid)
+    th_isan: ["กาแฟ", "kaː˨˩fɛː˧˥˨"],  // Typhoon (SCB 10X) Isan Phonetic Dictionary 2025 "กาแฟ k aː ˨˩ . f ɛː ˧˥˨" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA, syllables joined as in the row's วันอาทิตย์ cell
+    pmy: ["kopi", "ˈkɔpi"],  // Kluge, A grammar of Papuan Malay (2017) "the bilabial stop in kopi [ˈkɔ.pi] ‘coffee’ can be lenited ... giving [ˈkɔ.fi]" https://langsci-press.org/catalog/book/78; IPA: Source phonetic [ˈkɔ.pi], written phonemically /o/. [verifier: The word is confirmed: the word list has 'kopi ˈkɔ.pi n coffee'. Kluge's phonemic vowel is /ɔ/ (/ˈɔm/ 'uncle'), and the row's Kluge-based cells use the open vow]
+    xsr: ["ཀོ་ཕི", "kopi"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.47; English index 'coffee kofi' "ཀོ་ཕི། kōpi, kōfi [n.] (<Eng.) coffee कफी" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: The first romanized variant, kōpi, read by the dictionary's guide (k unaspirated). Tone is dropped, as in the row.
   },
 };

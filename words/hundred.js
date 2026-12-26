@@ -1165,6 +1165,8 @@ WORDS.hundred = {
     wba: "plain",
     rbb: "plain",
     lep: "plain",
+    p_aav: "klam",
+    yug: "plain",
   },
   routes: {
     kmtom: {"color":"#2563eb","emoji":"🐺","en":"Proto-Indo-European *ḱm̥tóm (hundred, cent, сто)","ja":"インド・ヨーロッパ祖語 *ḱm̥tóm (hundred, cent, сто)","ko":"인도유럽 조어 *ḱm̥tóm (hundred, cent, сто)","zh":"原始印欧语 *ḱm̥tóm (hundred, cent, сто)","yue":"原始印歐語 *ḱm̥tóm (hundred, cent, сто)","vi":"tiếng Ấn-Âu nguyên thủy *ḱm̥tóm (hundred, cent, сто)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ḱm̥tóm (hundred, cent, сто)","id":"Proto-Indo-Eropa *ḱm̥tóm (hundred, cent, сто)","hi":"आदि-हिन्द-यूरोपीय *ḱm̥tóm (hundred, cent, сто)","de":"urindogermanisch *ḱm̥tóm (hundred, cent, сто)","fr":"le proto-indo-européen *ḱm̥tóm (hundred, cent, сто)","it":"il protoindoeuropeo *ḱm̥tóm (hundred, cent, сто)","es":"el protoindoeuropeo *ḱm̥tóm (hundred, cent, сто)","pt":"o proto-indo-europeu *ḱm̥tóm (hundred, cent, сто)","ru":"праиндоевропейское *ḱm̥tóm (hundred, cent, сто)","uk":"праіндоєвропейське *ḱm̥tóm (hundred, cent, сто)","ar":"الهندية الأوروبية الأم *ḱm̥tóm (hundred، cent، сто)","he":"הפרוטו-הודו-אירופית *ḱm̥tóm (hundred, cent, сто)","sw":"Kihindi-Kiulaya asilia *ḱm̥tóm (hundred, cent, сто)"},
@@ -2373,5 +2375,7 @@ WORDS.hundred = {
     wba: ["warao mohobasi", "waɾao mohobasi"],  // Andrés Romero-Figueroa, A Reference Grammar of Warao (Lincom 1997), via Omniglot Warao numbers "100 | warao mohobasi [five Warao]" https://omniglot.com/language/numbers/warao.htm; IPA: Warao spelling is phonemic; r = ɾ as in the row (hebuɾa, kaɾata). This is a vigesimal expression ('five persons' = 5 × 20) that the grammar gives as the numeral 100
     rbb: ["u piah", "u piah"],  // Intercontinental Dictionary Series (IDS, ids.clld.org) via Lexibank ids, language 808 Rumai (Rumai Palaung, ruma1248), author Ilya Peiros, phonetic representation; concept 'hundred' (HUNDRED) "808 | hundred HUNDRED | u.55 piah.51" https://ids.clld.org/; IPA: IDS phonetic form u.55 piah.51 ('one hundred': u 'one' + piah 'hundred'). The tone numbers are dropped because the row writes no tones (rain klaːj, water ʔɛm).
     lep: ["ᰃᰤᰩ", "ɡjɔ"],  // fr.wiktionary (kaikki fr dump), Lepcha ᰃᰤᰩ "ᰃᰤᰩ \ɡjɔ\ (lepcha, adjectif numéral) — Cent." https://fr.wiktionary.org/wiki/ᰃᰤᰩ; IPA: pronunciation stated in the entry (fr.wikt also lists ᰠᰨ so 'cent', a homonym of 'rain'; not used)
+    p_aav: ["*lam", "lam"],  // Peiros, Austroasiatic etymology database (StarLing aaet), citing Shorto S-63 "Proto-Austro-Asiatic: *lam ; Meaning: hundred ; Proto-Katuic: *lam ; Proto-Bahnaric: WB *lam ; Proto-Monic: OM klam ; References: S-63" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=hundred&method_meaning=substring; IPA: reconstruction notation as printed
+    yug: ["киʼ", "kiʔ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *kiʔ, citing ССЕ 238, Werner 1, 434 "Proto-Yenisseian: *kiʔ (~g-) ; Meaning: hundred ; Ket: kiʔ (attr.) ; Yug: kiʔ (attr.), pred. kisɛ5,6" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=hundred&method_meaning=substring; IPA: database transcription (attributive form); ʔ → ʼ per row
   },
 };

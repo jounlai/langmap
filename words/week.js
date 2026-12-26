@@ -859,6 +859,9 @@ WORDS.week = {
     arp: "plain",
     ar_iq: "seven",
     crn: "plain",
+    xsr: "seven",
+    ruq: "seven",
+    cjs: "sunday",
   },
   family2: {
     ar_lev: "friday",
@@ -1671,5 +1674,8 @@ WORDS.week = {
     arp: ["hoxóbetíit", "hoxóbetíːt"],  // Arapaho Lexical Dictionary (CU Boulder), English search 'week' "noun hoxobetiit (ni.participle) "rations; Saturday; week" underlying form: hoxóbetíit ... senses: (1) "ration, rations" (2) ... (3) "Saturday" (4) "week, a"" https://verbs.colorado.edu/arapaho/public/view_search; IPA: Row style uses underlying accented form; íi = íː
     ar_iq: ["أسبوع", "ʔusbuːʕ"],  // Alkalesi, Modern Iraqi Arabic: A Textbook, English-Arabic glossary "week ~ usbuu9; 'ba9ad usbuu9, inshaalla — one week, God willing'" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Transliteration usbuu9 (uu = uː, 9 = ʕ), initial glottal stop written as in other Arabic rows
     crn: ["itɨeri", "itɨeɽi"],  // McMahon & McMahon 1959, Vocabulario cora (SIL), archive.org coradiccionario "itʌeri semana (Spanish side: semana itʌeri)" https://archive.org/details/coradiccionario; IPA: ʌ → ɨ as above. r = ɽ, as in the row (xúureʼe /ˈʃuːɽeʔe/)
+    xsr: ["ཧབ་ཏ", "hapta"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.150; English index 'week saata, hapta' "ཧབ་ཏ། hāpta [n.] (<Nep.) week हप्ता, साता" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Romanization per the dictionary's guide. Tone is dropped, as in the row.
+    ruq: ["săptămǫnă", "səptəˈmɔnə"],  // Th. Capidan, Dicționar meglenoromân (1935), p. 257 "Săptămǫnă f. Săptămână. E săptămǫnă vineă căsă (fiecare săptămână venia acasă) ... — Din lat. septimana, -am, (arom. stămână)." https://ebib.inst-puscariu.ro/bibliotecadigitala/bibliotecamuzeistilor/pdf/475950-BJC-Meglenoromanii-vol-3-Capidan-sa.pdf; IPA: ǫ = /ɔ/ and ă = /ə/, as in the row's existing mǫnă /ˈmɔnə/ and sǫnzi /ˈsɔnzi/. ǫ only develops from a stressed vowel, so the stress falls on it.
+    cjs: ["недле", "nedle"],  // Russian Wiktionary (via Kaikki ruwiktionary extract), Shor entry недле "недле (шорский), существительное: неделя" https://ru.wiktionary.org/wiki/недле; IPA: Regular Shor Cyrillic reading (н=n, е=e, д=d, л=l), with stress unmarked like the row's эне /ene/
   },
 };

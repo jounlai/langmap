@@ -633,6 +633,20 @@ WORDS.ice = {
     kw: "plain",
     xct: "plain",
     pmh: "plain",
+    kri: "isa",
+    ti: "plain",
+    xsr: "plain",
+    cab: "plain",
+    ctu: "plain",
+    abs: "isa",
+    tsz: "plain",
+    tcs: "isa",
+    pon: "isa",
+    kwk: "plain",
+    moh: "plain",
+    abq: "plain",
+    niv: "plain",
+    chr: "plain",
   },
   family2: {
     dta: "molsun",
@@ -1236,5 +1250,19 @@ WORDS.ice = {
     kw: ["yey", "jɛɪ"],  // English Wiktionary (Kaikki Cornish extract), entry yey "yey (noun) — ice" https://en.wiktionary.org/wiki/yey; IPA: row orthography rule: ey = /ɛɪ/, y- = /j/ (cf. row yeyn /jɛɪn, keyn /kɛɪn)
     xct: ["འཁྱགས་པ", "kʰjakspa"],  // Kaikki/Wiktionary Tibetan འཁྱགས་པ ('khyags pa) "འཁྱགས་པ ('khyags pa) noun: ice" https://kaikki.org/dictionary/Tibetan/; IPA: the row's reading of the written form (འབྲུག → bruk with 'a-prefix dropped; dgu tshigs → dɡutsʰiks with -gs → -ks)
     pmh: ["हिम", "hima"],  // Wiktionary/Kaikki Prakrit 𑀳𑀺𑀫 (hima) "𑀳𑀺𑀫 (hima, हिम) noun: dew; ice, snow; cold, coldness" https://en.wiktionary.org/wiki/𑀳𑀺𑀫; IPA: transliteration, same as the row's snow हिम hima (one word for ice and snow)
+    kri: ["ays", "ajs"],  // GATITOS en_kri.tsv + Peace Corps Krio Language Manual "GATITOS 'ice ays'; Manual glossary 'ais b. - ice cube' (manual's older spelling ai = standard ay)" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling; ay = /aj/ as the row's ay 'eye' aj
+    ti: ["በረድ", "bɐrɐd"],  // GATITOS en_ti.tsv + en.Wiktionary ice translation table (Tigrinya) "GATITOS 'ice በረድ'; Wiktionary ice (water in frozen form): Tigrinya በረድ (bäräd)" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ti.tsv; IPA: Wiktionary transliteration bäräd; ä = ɐ as row (ኣደ ʔaddɐ)
+    xsr: ["ཇའ་རམ", "tɕʰaram"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.177 "ice ཇའ་རམ། chhaaram (guide: "chh ... chhaaram 'ice'")" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: chh = tɕʰ, as in the row's cheese ཕྱུར་ཕྱི tɕʰurwi. Low-tone underline and vowel length dropped, as the row does. Tibetan read from the page image.
+    cab: ["diliti", "diliti"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012) "diliti (di-li-ti), n. | ice, n. | hielo, n. (next to: diliti adj. cold; dilitiagei n. iceberg)" https://archive.org/details/garudia; IPA: Phonemic orthography with no accent, so read as written, as in the row.
+    ctu: ["tunijaʼ", "tunihaʔ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.) "tunija' s granizo, hielo; ulmAl vi derretirse: Jini tunija' mi' yulmAl ti ora. El hielo se derrite luego. (Esp.–Ch'ol: hielo m tunija', na'al tsAñal)" https://archive.org/details/choldiccionarioed3; IPA: Row rules j = h, ʼ = ʔ (jaʼ /haʔ). Note: the word covers both ice and hail; the source's example sentence uses it for melting ice.
+    abs: ["eis", "eis"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "eis es: ana tu cari kepeng deng cara bajual -- liling anak itu mencari uang dengan jalan menjual es lilin" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Regular spelling, read as written (row: aer /aer/).
+    tsz: ["iauakua", "jawakʷa"],  // M. Lathrop, Vocabulario del idioma purépecha (ILV, 2007) "iauakua hielo; (Esp.–Purépecha) hielo iauakua" https://archive.org/details/purepechadiccionario; IPA: Row rules: i before a vowel = j, u between vowels = w, kua = kʷa (kutsïkua /kuˈtsɨkʷa/).
+    tcs: ["ais", "ais"],  // Shnukal 1988, Broken (PL C-107), dictionary "ais n. [Eng. ice] ice." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography; row style kaikai /kaikai
+    pon: ["ais", "ais"],  // English Wiktionary, Pohnpeian ais (etymology 2) "ais: ice (frozen water); crystal meth. Borrowed from English ice." https://en.wiktionary.org/wiki/ais; IPA: Pohnpeian orthography is regular; a = /a/, i = /i/ (row ahi /aːi)
+    kwk: ["t̕łux̱w", "tɬʼuχʷ"],  // FirstVoices Kwak̓wala dictionary (api.firstvoices.com), entry b459066b-eb46-4f70-8e85-9e7abacc703b "t̕łux̱w — ice" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/b459066b-eb46-4f70-8e85-9e7abacc703b; IPA: row U'mista rule: t̕ł→tɬʼ, x̱w→χʷ (row t̕łoḵ̕wi /tɬʼoqʼʷi/)
+    moh: ["ó:wise", "óːwise"],  // English Wiktionary (kaikki.org Mohawk extract), entry ó꞉wise "ó꞉wise — 1. glass 2. ice" https://en.wiktionary.org/wiki/%C3%B3%EA%9E%89wise; IPA: row orthography rule (꞉ → length)
+    abq: ["цхӏашвы", "tsħaʃʷə"],  // Russian Wiktionary, Abaza entry цхӏашвы + лёд translation table "цхӏашвы (абазинский) — Значение: лёд; лёд: |abq=[[цхӏашвы]]" https://ru.wiktionary.org/wiki/%D1%86%D1%85%D3%8F%D0%B0%D1%88%D0%B2%D1%8B; IPA: row rule: ц→ts, хӏ→ħ (row пхӏа /pħa/), шв→ʃʷ, ы→ə
+    niv: ["лур̌", "lur̥"],  // ja.wiktionary 'лур̌' (ニヴフ語), with en.wiktionary 'лур̌' as a second source "ja: лур̌ 名詞 氷。 /lurʰ/ /luř/; en: лур̌ ice floe /lur̥/" https://ja.wiktionary.org/wiki/лур̌; IPA: en.wiktionary IPA /lur̥/, the same notation as the row's тʼур̌ /tʰur̥/
+    chr: ["ᎤᏁᏍᏓᎳ", "unesdala"],  // en/fr/ru Wiktionary 'ᎤᏁᏍᏓᎳ' (Cherokee) "fr: ᎤᏁᏍᏓᎳ (nom commun) : La glace.; ru: ᎤᏁᏍᏓᎳ лёд" https://fr.wiktionary.org/wiki/ᎤᏁᏍᏓᎳ; IPA: syllabary reading u-ne-s-da-la, with no Ꭵ (v) syllable to nasalise; the row writes plain syllables the same way (ᎡᏥ /edʒi/, ᎤᏃᎴ /unole/)
   }
 };

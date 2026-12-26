@@ -884,6 +884,15 @@ WORDS.east = {
     niu: "other",
     cjs: "plain",
     pzh: "other",
+    st: "plain",
+    vls: "dawn",
+    bfa: "plain",
+    urh: "plain",
+    dtp_kzj: "rising",
+    kfa: "plain",
+    kim: "plain",
+    kpy: "plain",
+    atj: "dawn",
   },
   routes: {
     dawn: {"color":"#f59e0b","emoji":"🌄","en":"a word for dawn or morning (east, Osten, est)","ja":"夜明け・朝の語（east, Osten, est）","ko":"새벽·아침의 말 (east, Osten, est)","zh":"表示黎明或早晨的词（east、Osten、est）","yue":"解黎明或者朝早嘅詞（east、Osten、est）","vi":"từ chỉ bình minh, buổi sáng (east, Osten, est)","th":"คำสำหรับรุ่งอรุณหรือเช้า (east, Osten, est)","id":"kata untuk fajar atau pagi (east, Osten, est)","hi":"भोर या सुबह का शब्द (east, Osten, est)","de":"ein Wort für Morgenröte oder Morgen (east, Osten, est)","fr":"un mot pour l'aube ou le matin (east, Osten, est)","it":"una parola per l'alba o il mattino (east, Osten, est)","es":"una palabra para el alba o la mañana (east, Osten, est)","pt":"uma palavra para a aurora ou a manhã (east, Osten, est)","ru":"слово для зари или утра (east, Osten, est)","uk":"слово для світанку чи ранку (east, Osten, est)","ar":"كلمة للفجر أو الصباح (east, Osten, est)","he":"מילה לשחר או לבוקר (east, Osten, est)","sw":"neno la alfajiri au asubuhi (east, Osten, est)"},
@@ -1708,5 +1717,14 @@ WORDS.east = {
     niu: ["uta", "uta"],  // POLLEX-Online, entry PN *QUTA.1, Niue reflex (Sph = Sperlich 1997) "Niue | Uta | Inland, shore, ashore; east | ( Sph )" https://pollex.org.nz/entry/quta.1/; IPA: Regular Niuean spelling, written as pronounced (as in the row: vai /vai)
     cjs: ["шығыш", "ʃɯɣɯʃ"],  // Russian Wiktionary (ru.wiktionary), entry шығыш (Шорский), category Восток/cjs, via kaikki.org ruwiktionary extract "шығыш — Шорские существительные; значение: «восток» (also кӱн-шығыш «восток»)" https://ru.wiktionary.org/wiki/шығыш; IPA: Regular Shor orthography as the row already writes it: ш=ʃ (таш /taʃ/), ы=ɯ (чылтыс /tʃɯltɯs/), ғ=ɣ (суғ /suɣ/)
     pzh: ["daya", "daja"],  // Austronesian Comparative Dictionary (Blust & Trussel), CLDF forms, Pazeh, from Ferrell 1968 "pzh daya | East | ferrell1968; mia-daya | towards the east; go east" https://acd.clld.org/; IPA: Pazeh spelling as the row uses it (y = /j/, as in hapuy /hapuj)
+    st: ["botjhabela", "botʃʰabela"],  // E. Casalis (ed.), English-Sotho Vocabulary, Morija 1905 (archive.org englishsothovoca00casauoft) "East, n. bochabela, bochabatsatsi, bohlabela." https://archive.org/details/englishsothovoca00casauoft; IPA: The source has the Lesotho spelling bochabela. The row uses South African spelling (kgwedi, naledi), where Lesotho ch is written tjh, so I wrote botjhabela. The IPA follows the regular orthography: ch/tjh = tʃʰ.
+    vls: ["oost", "oˑəst"],  // French Wiktionary, oost (vls) "oost (nom) \ˈoˑəst\ — Est, levant." https://fr.wiktionary.org/wiki/oost; IPA: IPA as given in the French Wiktionary entry. [verifier: The word is confirmed: the French Wiktionary entry has '{{pron|ˈoˑəst|vls}} ... Est, levant'. The row leaves monosyllables without a stress mark (oor /oːr/, the]
+    bfa: ["yure", "jure"],  // J. Owen, Bari Grammar and Vocabulary (1908) "yure (yúre), the East; east (eastern country, early in the morning), yure, n." https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen: 'y as consonant is like the English y in yes'.
+    urh: ["isi", "isi"],  // A. O. Ukere, Urhobo–English Dictionary (c.1986; web version ed. R. Blench 2005), archive.org urhobodictionaryweb "isi | n. | East, also used in addressing a group of people" https://archive.org/details/urhobodictionaryweb; IPA: Blench's introduction says the orthography is phonemic. Plain i (no subdot) = /i/.
+    dtp_kzj: ["kohisaon", "kohisaon"],  // SIL Kadazan dictionary (Webonary 'kadazan'), entry hisau 2 "kohisaon east (lit. where the sun rises) timur; Hobuton nopo do tadau nga' mantad kohisaon. The sun rises in the east." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=east; IPA: Regular orthography, letters as written.
+    kfa: ["ಕೇಕ್", "keːkɨ"],  // Kaipudi Pustaka (Kodava–Kannada–English), Karnataka Kodava Sahitya Academy, p.114 'Directions' (page image checked), archive.org dli.language.0404 "ಕೇಕ್ | ಪೂರ್ವ | East" https://archive.org/details/dli.language.0404; IPA: Kannada-script reading. A final virama is written ɨ, as the row does (ಕಣ್ಣ್ /kaɳɳɨ/).
+    kim: ["буруӈғаары", "buruŋɣaːrɯ"],  // Russian Wiktionary 'буруӈғаары' (тофаларский) "буруӈғаары — Значение: восток (category Восток, compass-rose illustration E)" https://ru.wiktionary.org/wiki/%D0%B1%D1%83%D1%80%D1%83%D3%88%D2%93%D0%B0%D0%B0%D1%80%D1%8B; IPA: Row's Tofa rules: ӈ = ŋ, ғ = ɣ, double vowel = long, ы = ɯ (ӄыс /qɯs/)
+    kpy: ["тэйкэнэнэны", "tejkenenenə"],  // Russian Wiktionary 'тэйкэнэнэны' (корякский) "тэйкэнэнэны — Значение: восток; антоним тэйкыялӄэвыны" https://ru.wiktionary.org/wiki/%D1%82%D1%8D%D0%B9%D0%BA%D1%8D%D0%BD%D1%8D%D0%BD%D1%8D%D0%BD%D1%8B; IPA: Row's Koryak rules: э = e, й = j, ы = ə (кайӈын /kajŋən/). The entry names no bibliography source
+    atj: ["wapanok", "wapanok"],  // French Wiktionary (kaikki.org frwiktionary Atikamekw dump), entry wapanok "wapanok (nom commun): 'L'est.'" https://kaikki.org/frwiktionary/Atikamekw/index.html; IPA: Atikamekw spelling is regular and the row reads it letter for letter (mitciso /mitʃiso, iriniw /iɾiniw); wapanok has no special letters
   },
 };

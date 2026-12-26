@@ -827,6 +827,9 @@ WORDS.monday = {
     aau: "moon",
     arq: "count",
     gay: "count",
+    pmy: "count",
+    abs: "other",
+    mus: "other",
   },
   routes: {
     moon: {"color":"#7c3aed","emoji":"🌙","en":"the moon's day","ja":"月の日","ko":"달의 날","zh":"月亮之日","yue":"月亮嘅日","vi":"ngày mặt trăng","th":"วันของดวงจันทร์","id":"hari bulan","hi":"चंद्रमा का दिन","de":"Tag des Mondes","fr":"jour de la lune","it":"giorno della luna","es":"día de la luna","pt":"dia da lua","ru":"день луны","uk":"день місяця","ar":"يوم القمر","he":"יום הירח","sw":"siku ya mwezi"},
@@ -1596,5 +1599,8 @@ WORDS.monday = {
     aau: ["mande", "mande"],  // Abau dictionary (Lock / SIL PNG), Webonary "mande — Monday" https://www.webonary.org/abau/; IPA: Abau orthography phonemic as in row
     arq: ["الاثنين", "lətniːn"],  // Ben Sedira, Dictionnaire français-arabe de la langue parlée en Algérie (1910) "Lundi, nehar ellenin ou letnin." https://archive.org/details/dictionnaire-francais-arabe-dialecte-d-al; IPA: Ben Sedira transcription letnin; e = ə, yāʾ long iː per row
     gay: ["Senen", "sənən"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), entry Senin "Se.nin n Senen" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_II.pdf; IPA: unaccented e=/ə/ in the dictionary's spelling and the row's (uren /uˈrən/)
+    pmy: ["sening", "sɛˈnɪn"],  // Kluge 2017, A grammar of Papuan Malay (Language Science Press), Table 5.8 + lexicon appendix "Table 5.8: sening 'Monday' ... lexicon: sening sɛ.ˈnɪn n Monday" https://langsci-press.org/catalog/book/78; IPA: Source IPA (lexicon appendix), copied as given
+    abs: ["har mandag", "har mandaɡ"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998), entry har "har hari: ... -- mandag hari Senin: satiap -- mandag diadakang upacara angka bandera setiap hari Senin diadakan upacara penaikan bendera" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Regular spelling; row rule g = ɡ. The day name is a sub-entry under har 'day'. It comes from Dutch maandag.
+    mus: ["Mvnte", "mə́nti"],  // Martin & Mauldin, Webonary Muscogee "Mvnte [mánti] noun: Monday" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation; v=ə per row
   },
 };

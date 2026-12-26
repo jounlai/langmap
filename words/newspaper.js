@@ -473,6 +473,11 @@ WORDS.newspaper = {
     pqm: "plain",
     rtm: "plain",
     tlh: "newssheet",
+    dje: "plain",
+    lus: "plain",
+    wbp: "plain",
+    car: "plain",
+    sjd: "coin",
   },
   family2: {
     so: "other",
@@ -910,6 +915,11 @@ WORDS.newspaper = {
         pqm: "plain",
         rtm: "plain",
         tlh: "own",
+        dje: "plain",
+        lus: "plain",
+        wbp: "plain",
+        car: "plain",
+        sjd: "loan",
       },
       family2: {
         gu: "loan",
@@ -1334,6 +1344,11 @@ WORDS.newspaper = {
         pqm: "plain",
         rtm: "plain",
         tlh: "plain",
+        dje: "plain",
+        lus: "plain",
+        wbp: "plain",
+        car: "plain",
+        sjd: "gazeta",
       },
       family2: {
         ar: "plain",
@@ -1772,5 +1787,10 @@ WORDS.newspaper = {
     pqm: ["nuspehpol", "nuspehpol"],  // Peskotomuhkati-Wolastoqey Language Portal, keyword 'newspaper' "nuspehpol — newspaper — newspaper" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=3944; IPA: row orthography
     rtm: ["nusu", "nusu"],  // Howard, English–Rotuman Wordlist (Churchward-based) "newspaper — nusu" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: row orthography
     tlh: ["De' chu' ghItlh", "ɖɛʔ tʃuʔ ɣɪtɬ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data, mem-03-D.xml), source TNK "De' chu' ghItlh | n:deriv | newspaper | [1] {TNK:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon orthography as used in row (D=ɖ, '=ʔ, ch=tʃ, gh=ɣ, I=ɪ, tlh=tɬ; cf. De'wI' /ɖɛʔwɪʔ, chu' /tʃuʔ)
+    dje: ["labari tira", "labari tira"],  // Djerma Basic Course (FSI/Peace Corps), archive.org micro_IA41153361_0401 "labari 'news'; labari tira 'newspaper'; 'Ay ga hin ga labari tira wone dey no'gu kulu?' (Can I buy this newspaper anywhere?)" https://archive.org/details/micro_IA41153361_0401; IPA: regular Zarma orthography; row has book=tira /tira
+    lus: ["chanchinbu", "tʃantʃinbu"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "daily … (n) nitin chhuak chanchinbu; correspondent … newspaper _, chanchinbu palai; headline, chanchinbu-a thu hmasaber-a ziah" https://archive.org/details/dli.language.0175; IPA: Mizo orthography ch = tʃ as in the row's chukchu /tʃuktʃu/ (same dictionary)
+    wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "pipa nm. paper, book, newspaper.; church." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Spelling and IPA are the same here
+    car: ["kaleta", "kaleta"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'the newspaper' (23-6): kaleta [k a l e t a], clearly borrowed; comment 'High extension of meanings'; reference Boyer 1654" https://wold.clld.org/; IPA: WOLD segments, spelled as WOLD gives it (same approach as the row's WOLD-sourced wolyi). Note: a loan meaning paper/letter, extended to newspaper
+    sjd: ["газет", "ɡazʲet"],  // WOLD, Kildin Saami vocabulary (Rießler) "'the newspaper' (23-6): gaz’ét, original script газет, segments [g a zʲ é e t], clearly borrowed" https://wold.clld.org/; IPA: WOLD segments; native Cyrillic spelling given in WOLD
   }
 };

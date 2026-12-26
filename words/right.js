@@ -990,6 +990,11 @@ WORDS.right = {
     otk: "ong",
     awa: "dexter",
     xsr: "gya",
+    kr: "plain",
+    her: "plain",
+    kxc: "plain",
+    p_tun: "plain",
+    okz: "sdam",
   },
   routes: {
     straight: {"color":"#2563eb","emoji":"📏","en":"'straight, true, correct'","ja":"「まっすぐ、正しい」","ko":"‘곧은, 옳은’","zh":"“直、正确”","yue":"「直、啱」","vi":"“thẳng, đúng”","th":"“ตรง ถูกต้อง”","id":"“lurus, benar”","hi":"‘सीधा, सही’","de":"„gerade, richtig“","fr":"« droit, juste »","it":"“dritto, giusto”","es":"«recto, correcto»","pt":"«reto, certo»","ru":"«прямой, верный»","uk":"«прямий, правильний»","ar":"«مستقيم، صحيح»","he":"״ישר, נכון״","sw":"“nyoofu, sahihi”"},
@@ -1930,5 +1935,10 @@ WORDS.right = {
     otk: ["𐰆𐰭", "oŋ"],  // Clauson, Gerard (1972), An Etymological Dictionary of Pre-Thirteenth-Century Turkish, s.v. 1 oŋ (archive.org full text) "1 oŋ like 1 sa:ğ q.v. and, in English, 'right', the opposite both of 'left' and of 'wrong'. Both meanings seem equally old." https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish-; IPA: Regular runic spelling o/u + ŋ; IPA from the transliteration as in the row (ot /ot/)
     awa: ["दाहिन", "daːhin"],  // Awadhi Kosh (archive.org in.ernet.dli.2015.478860) "दाहिन [the OCR reads दाद्विन] वि० दायाँ; दाहिना बायाँ … (बैल का) दहिने ओर" https://archive.org/details/in.ernet.dli.2015.478860; IPA: Regular Devanagari reading (the headword is garbled in the OCR but is clear from the gloss)
     xsr: ["གཡའ་བ", "jaːwa"],  // Tournadre et al. 2009 Sherpa dictionary "right གཡའ་བ། yāawa" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: romanization; aa = long vowel as in row ཁ་བ /kʰaː/
+    kr: ["kəmburam", "kəmburam"],  // WOLD (Löhr & Wolff 2009, Central Kanuri), meaning 'right(1)' (side) "Kanuri | right(1) | kə̀mbùrám | k ə̀/ɨ m b ù/u r á/a m" https://wold.clld.org/; IPA: WOLD segments k ə m b u r a m; tones dropped per row
+    her: ["okunene", "okunene"],  // F. W. Kolbe, An English-Herero Dictionary (1883), s.v. Right and Arm "Right, a. ... —, in distinction from the left, kokunene; ... the right hand, sokunene; pokunene" https://archive.org/details/11646920bsb; IPA: Phonemic Bantu orthography, surface = IPA as the row does (omeva /omeva/); locative form 'on the right' [verifier: kokunene is the locative 'on the right'. Kolbe gives the side itself separately: 'Right ... —, the side opposite the left, (oku-oko) oku-nene'. He also has 'rig]
+    kxc: ["mikta", "mikta"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT), vowel/consonant word lists "mikta ‘right hand’" https://hdl.handle.net/1887/20681; IPA: Practical orthography, surface = IPA. Glossed 'right hand' (the hand names the side)
+    p_tun: ["*āŋ(gi)-", "aːŋ(ɡi)"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget, EDAL), citing ТМС 1, 40-41 "Proto-Tungus-Manchu: *āŋ(gi)- Meaning: right Russian meaning: правый Evenki: anŋū, āńŋū ... Nanai: āŋgịa Oroch: āńǯä" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=right&method_meaning=substring; IPA: Reconstruction notation as printed; ā written as aː, following the row (*mū /muː).
+    okz: ["ស្តម", "sɗam"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer, s.v. stam "stam /sɗam/. [Ang. staṃ; mod. ស្ដាំ stāṃ /sɗam/ 'adj. to be right (of direction, as opposed to left) ...']. 2. v.st. To be situated on the right side or hand (dexter). 3. adv. On the right (side, hand). 4. n. Right (side"; IPA: Jenner's phonemic transcription. The surface writes the transliteration stam in Khmer script. Note: a hapax (K.133/II:2).
   },
 };

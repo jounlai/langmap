@@ -707,6 +707,21 @@ WORDS.stand = {
     sukh: "plain",
     pkar: "plain",
     it_dan: "steh",
+    pcm: "steh",
+    hne: "plain",
+    syl: "plain",
+    pmy: "plain",
+    kru: "plain",
+    bbc: "plain",
+    wa: "plain",
+    gcf: "plain",
+    ctu: "plain",
+    kj: "plain",
+    tcs: "steh",
+    ohu: "plain",
+    en_em: "steh",
+    ave: "steh",
+    kho: "steh",
   },
   routes: {
     steh: {"color":"#2563eb","emoji":"🧍","en":"Proto-Indo-European *steh₂- (stand, stāre, стоять)","ja":"印欧祖語 *steh₂- (stand, stāre, стоять)","ko":"인도유럽 조어 *steh₂- (stand, stāre, стоять)","zh":"原始印欧语 *steh₂- (stand, stāre, стоять)","yue":"原始印歐語 *steh₂- (stand, stāre, стоять)","vi":"tiếng Ấn-Âu nguyên thủy *steh₂- (stand, stāre, стоять)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *steh₂- (stand, stāre, стоять)","id":"Proto-Indo-Eropa *steh₂- (stand, stāre, стоять)","hi":"आदि-हिंद-यूरोपीय *steh₂- (stand, stāre, стоять)","de":"urindogermanisch *steh₂- (stand, stāre, стоять)","fr":"l'indo-européen commun *steh₂- (stand, stāre, стоять)","it":"il protoindoeuropeo *steh₂- (stand, stāre, стоять)","es":"el protoindoeuropeo *steh₂- (stand, stāre, стоять)","pt":"o proto-indo-europeu *steh₂- (stand, stāre, стоять)","ru":"праиндоевропейское *steh₂- (stand, stāre, стоять)","uk":"праіндоєвропейське *steh₂- (stand, stāre, стоять)","ar":"الهندو-أوروبية الأم *steh₂- (stand، stāre، стоять)","he":"הפרוטו-הודו-אירופית *steh₂- (stand, stāre, стоять)","sw":"Kihindi-Kiulaya asilia *steh₂- (stand, stāre, стоять)"},
@@ -1371,5 +1386,20 @@ WORDS.stand = {
     sukh: ["ยืน", "jɯːn"],  // ประชุมจารึกสยาม ภาคที่ 1, หลักที่ 1 (Ram Khamhaeng inscription), Thai Wikisource "มีพระอัฏฐารศอันหนึ่งลุกยืน ; ยังมีพระอัฏฐารศลุกขึ้นยืน"; IPA: the row's regular reading rule (ย /j, long ɯː as in มือ /mɯː), no tones
     pkar: ["*deg-", "deɡ"],  // Starostin, Tower of Babel, Kartvelian database (kartet); ЭСКЯ 70-71, EWK 104-105 "Proto-Kartvelian: *deg-/dg- ; English meaning: to stand, put ; Georgian: deg-, dg-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=to%20stand; IPA: reconstruction; g → ɡ per row (*gul- → ɡul)
     it_dan: ["stare", "ˈstare"],  // Dante, Divina Commedia, Purgatorio V 14 (it.wikisource) "sta come torre ferma, che non crolla" https://it.wikisource.org/wiki/Divina_Commedia/Purgatorio/Canto_V; IPA: regular Tuscan orthography as used in the row (stella → ˈstella)
+    pcm: ["stand", "stand"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Matthew 6:5; Revelation 3:20 (562 uses) "pipol wey dey pritend, wey like to dey stand pray inside sinagog" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá, a = a (hand hand)
+    hne: ["ठाढ़ होना", "ʈʰaːɽʱ ɦoːnaː"],  // Chhattisgarhi Bible (eBible hne), Matthew 6:5 (ठाढ़ 397 uses) "गली के चऊकमन म ठाढ़ होके पराथना करई, ओमन ला बने लगथे" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading. Built like mai ठाढ़ होएब ʈʰaːɽʱ ɦoeb and hi खड़ा होना, with the row's -ना citation.
+    syl: ["উবাইন", "ubain"],  // Sylheti Bible, Bengali script (eBible syl), Matthew 6:5; Genesis 13:14 (উবা- 243 uses) "মছিদো-মন্দিরো আর পথর মুখো উবাইয়া দোয়া করে; তুমি যে জাগাত উবাইছো" https://ebible.org/find/details.php?id=syl; IPA: The stem উবা- is attested. The citation form follows the row's -ইন verbs (ঘুমাইন ɡumain, খাইন xain).
+    pmy: ["berdiri", "bɛrˈdiri"],  // Kluge, A grammar of Papuan Malay (2017), Table 3.17 "/ba–diri/ berdiri ‘stand’ 1 54 (ba- realization 1 token, ber- 54 tokens); 'The monovalent verb berdiri ‘stand’'" https://langsci-press.org/catalog/book/78; IPA: Kluge spells by what speakers say, and the ber- form is the usual one (54 of 55 tokens). Papuan Malay has no schwa, so e=/ɛ/ as in Kluge's [bɛ.ˈsɐr] besar. Penultimate stress follows the row's style (ˈmakan).
+    kru: ["इज्ना", "idʒnaː"],  // Burrow & Emeneau, DEDR (DSAL), stand entry "Kur. ilnā (ilcas/ illas) to get up, rise to one's feet; ijnā (ijjas) to be stationary in an upright position, rise to one's feet, stand on end, stop, halt" https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=325; IPA: Transliteration j=/dʒ/. ijnā (to be standing) is chosen over ilnā (to get up).
+    bbc: ["jongjong", "dʒoŋdʒoŋ"],  // Rosetta Project, Batak Toba Swadesh List (archive.org) "stand: ǰɔŋǰɔŋ" https://archive.org/download/rosettaproject_bbc_swadesh-1/bbc.txt; IPA: Source transcription ǰ=/dʒ/. Toba orthography j, ng as in the row (denggan /deŋɡan/). The source's ɔ is written o, following the row's o (bontar /bontar/).
+    wa: ["stamper", "stɑ̃ːˈpe"],  // Wikisionaire walon (wa.wiktionary.org), entry 'stamper' "prononçaedje: stɑ̃ː.ˈpe ... (vsc) dimorer dressî sins bodjî" https://wa.wiktionary.org/wiki/stamper; IPA: Source IPA
+    gcf: ["doubout", "dubut"],  // French Wiktionary 'doubout' (créole guadeloupéen) "'''doubout''' {{pron|du.but|gcf}} — Debout." https://fr.wiktionary.org/wiki/doubout; IPA: Source pronunciation. In the creole it works as a stative predicate ('i doubout' = he is standing).
+    ctu: ["waʼtyäl", "waʔtʲɨl"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, rev. Stairs), MDF file chol_to_sp.txt; also the printed 3rd ed. on archive.org (wa'tAl) "\lx wa'tyäl \cg vi \tl pararse \oi Jiñi aläl maxtyo añik mi imejlel tyi wa'tyäl. \to La criatura todavía no puede pararse." https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: Row orthography: ' = ʔ (written ʼ, as in the row's jaʼ), ty = tʲ, ä = ɨ. It is an intransitive -äl form, like the row's buchtyäl 'sit' /ɓutʃtʲɨl/.
+    kj: ["okufikama", "okufikama"],  // Peace Corps Namibia, 'Hai ti! – A Beginner's Guide to Oshikwanyama', classroom vocabulary and Grammar Corner 'Infinitives' "Sit down — Kala omutumba … Stand up — Fikama; (infinitives) To sleep — Okukofa; To eat — Okulya" https://fsi-languages.yojik.eu/languages/PeaceCorps/Kwanyama/haiti.pdf; IPA: Verb stem fikama with the infinitive prefix oku-, as the guide shows (Okulya) and as the row writes verbs (okulya /okuʎa/). Phonemic spelling read letter for letter. Kwanyama has one verb for 'stand' and 'stand up', which the word's definition allows.
+    tcs: ["stan", "stan"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.220) "stan 2 v.i. [Eng. stand] to stand, bear, tolerate" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular Broken orthography (Shnukal p.12); row IPA = orthography
+    ohu: ["állni", "aːlni"],  // Új magyar etimológiai szótár (ÚESz), entry áll¹ "áll¹ A: 13. sz. eleje/ allata [sz.] (KTSz.) ... 1372 u./ aluala (JókK. 14) J: 1. 13. sz. eleje/ 'egy helyben álldogál ... | stehen'" https://uesz.nytud.hu/files/uesz-A.pdf; IPA: Infinitive in -ni, the form the row uses for eat/drink (ènni, ìnni); ll before a consonant is pronounced short
+    en_em: ["stand", "stand"],  // King James Bible 1611 (original spelling), Exodus 14:13, Open Bible Data KJB-1611 "And Moses saide vnto the people, Feare ye not, stand still, and see the saluation of the LORD" https://freely-given.org/OBD/KJB-1611/byC/EXO_C14.htm; IPA: Row-regular short a (hand /hand/, back /bak/)
+    ave: ["𐬵𐬌𐬱𐬙𐬀", "hiʃta"],  // IE-CoR (Heggarty et al. 2023), lexibank/iecor CLDF forms.csv, Avestan: Younger, meaning 'stand' (form 128-158-1) "ave stand | hištaiti | phonemic hiʃtati | native 𐬵𐬌𐬀𐬌𐬙𐬌" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic /hiʃtati/ with the 3sg ending -ti removed to give the present stem, as the row gives stems (give 𐬛𐬀𐬜𐬁 daðaː); script transliterated letter by letter (h-i-š-t-a)
+    kho: ["𑀱𑁆𑀝𑀢𑁂", "ʂʈəðe"],  // IE-CoR (Heggarty et al. 2023), Khotanese, meaning 'stand', form 174-158-1 "ṣṭäte | phonemic ʂʈəðe | Stem ṣṭ-, past stāta-" https://iecor.clld.org/values/174-158-1; IPA: IE-CoR phonemic form; Brahmi conjunct ṣṭ with inherent vowel for ä, as the row writes pyūṣḍe 𑀧𑁆𑀬𑀽𑀱𑁆𑀟𑁂 pjuːʐɖe
   }
 };

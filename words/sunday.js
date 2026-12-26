@@ -843,6 +843,9 @@ WORDS.sunday = {
     frp: "plain",
     kjh: "plain",
     iu: "plain",
+    mai: "sun",
+    ho: "plain",
+    wbp: "plain",
   },
   routes: {
     sun: {"color":"#eab308","emoji":"☀️","en":"the sun's day","ja":"太陽の日","ko":"해의 날","zh":"太阳之日","yue":"太陽嘅日","vi":"ngày mặt trời","th":"วันของดวงอาทิตย์","id":"hari matahari","hi":"सूर्य का दिन","de":"Tag der Sonne","fr":"jour du soleil","it":"giorno del sole","es":"día del sol","pt":"dia do sol","ru":"день солнца","uk":"день сонця","ar":"يوم الشمس","he":"יום השמש","sw":"siku ya jua"},
@@ -1626,5 +1629,8 @@ WORDS.sunday = {
     frp: ["demendze", "dəˈmɛndzə"],  // French Wiktionary (via kaikki.org frwiktionary, Francoprovençal), entry demendze; also listed under demê̱zhe variants "demendze \də.ˈmɛn.d͡zə\ — Dimanche. (valdôtain d'Arnad, Charvensod, Courmayeur, Introd, Valgrisenche)" https://fr.wiktionary.org/wiki/demendze; IPA: Stated IPA (tie bar dropped). Valdôtain form. Savoyard demê̱zhe \də.mɛð\ is another option.
     kjh: ["позырах", "pozɯˈrax"],  // Russian Wiktionary (via Kaikki ruwiktionary extract), Khakas entry 'позырах', category Дни недели/kjh "позырах — Хакасский, существительное: воскресенье (category: Дни недели/kjh)" https://ru.wiktionary.org/wiki/позырах; IPA: Regular Khakas Cyrillic as the row uses it: п=/p/ (пала /paˈla/), ы=/ɯ/, х=/x/, final-syllable stress (тобырах /tobɯˈrax/).
     iu: ["ᓈᑦᓰᖑᔭᖅ", "naːtsiːŋujaq"],  // Tusaalanga (Pirurvik Centre), Inuktitut lesson 12 'Are you working today?' vocabulary "Sunday: naatsiingujaq (ᓈᑦᓰᖑᔭᖅ); Monday: naggajjau (ᓇᒡᒐᔾᔭᐅ) …" https://www.tusaalanga.ca/lesson/12; IPA: The source gives a standard Roman spelling. Mapped as the row does: doubled vowels = long (ᐊᓈᓇ /anaːna/), ng=/ŋ/, q=/q/, ts as in ᐊᓈᓇᑦᓯᐊᖅ /anaːnatsiaq/.
+    mai: ["रवि दिन / एतवार", "rəʋi din / eːtʋaːr"],  // Yadav, Maithili-Nepali-English Dictionary (English index) "Sunday रवि दिन [ravi din], एतवार [etavar]" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Romanization in the source plus regular Devanagari reading; एतवार read as in the bho row (eːtʋaːr)
+    ho: ["dina helaga", "dina helaɡa"],  // A Dictionary of Police Motu (1961), archive.org police-motu "Sunday: dina helaga, Sandei, guriguri dina; Motu–English: dina helaga: Sabbath, Sunday" https://archive.org/details/police-motu; IPA: Row convention: surface = IPA with g→ɡ (boga /boɡa/)
+    wbp: ["palya", "paʎa"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "palya nm. spinifex gum, wax, bee's wax.; adze.; dirty, unwashed, rotten.; Sunday." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Row orthography rule: ly=ʎ, as in yalyu /jaʎu/
   },
 };

@@ -556,6 +556,8 @@ WORDS.pineapple = {
     jup: "other",
     co: "nanas",
     tll: "nanas",
+    zgh: "nanas",
+    tcs: "pine",
   },
   family2: {
     tpi: "nanas",
@@ -1095,5 +1097,7 @@ WORDS.pineapple = {
     jup: ["sãrã̌", "sãrã̌"],  // SIL Webonary Hup dictionary ""sãrã̀ n pineapple — Sãrã̀ dëh ã̀y bɨ́ʼɨ́h. The woman is making pineapple juice. ... borrowed from Tucano"" https://cloud-api.webonary.org/v1/search/entry/hup?text=pineapple; IPA: Webonary practical grave (rising) tone rendered with the WOLD/row caron, as in the pairs tùg/tǔg, yawàç/yawǎç, tö̀k/tǒk; segments read as written
     co: ["ananassu", "anaˈnassu"],  // German Wiktionary 'Ananas', translation table "*{{co}}: {{Ü|co|ananassu}}" https://de.wiktionary.org/wiki/Ananas; IPA: Regular Corsican reading with stress on the second-to-last syllable and a long ss written as a double consonant, as in the row's ossu /ˈɔssu/ and grassa /ˈɡrassa/. Stress follows Italian ananasso.
     tll: ["manashi", "manaʃi"],  // Dictionnaire Otetela-Anglais (Museu, Ukunda, Chappell) "manashi, ananashi, n. 8, pineapple (Fr.)" https://archive.org/details/20240917_20240917_0156; IPA: sh = ʃ, as in the row's ashi /aʃi
+    zgh: ["ⴰⵏⴰⵏⴰⵙ", "ananas"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 3154 "3154. [ananas] n. — ananas" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription [ananas]
+    tcs: ["painapol", "painapol"],  // Shnukal (1988) Broken, PL C-107, Appendix plants (PDF p.268); English finderlist 'pineapple, the painapol' "painapol pineapple" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography (ai diphthong); row IPA = orthography (paia /paia/)
   },
 };

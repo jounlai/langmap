@@ -758,6 +758,21 @@ WORDS.long = {
     p_toc: "plain",
     xng: "urtu",
     pmh: "dlhgh",
+    ar_iq: "tawil",
+    afb: "tawil",
+    mai: "lamba",
+    pmy: "plain",
+    gor: "plain",
+    gwc: "plain",
+    kj: "plain",
+    cnh: "plain",
+    tcs: "dlongh",
+    ygr: "plain",
+    udi: "plain",
+    dak: "plain",
+    lkt: "plain",
+    kaw: "plain",
+    egy: "plain",
   },
   routes: {
     dlongh: {"color":"#2563eb","emoji":"📏","en":"Proto-Indo-European *dlongʰos (long, lang, lungo)","ja":"印欧祖語 *dlongʰos (long, lang, lungo)","ko":"인도유럽 조어 *dlongʰos (long, lang, lungo)","zh":"原始印欧语 *dlongʰos (long, lang, lungo)","yue":"原始印歐語 *dlongʰos (long, lang, lungo)","vi":"tiếng Ấn-Âu nguyên thủy *dlongʰos (long, lang, lungo)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dlongʰos (long, lang, lungo)","id":"Proto-Indo-Eropa *dlongʰos (long, lang, lungo)","hi":"आदि-हिंद-यूरोपीय *dlongʰos (long, lang, lungo)","de":"urindogermanisch *dlongʰos (long, lang, lungo)","fr":"le proto-indo-européen *dlongʰos (long, lang, lungo)","it":"il protoindoeuropeo *dlongʰos (long, lang, lungo)","es":"el protoindoeuropeo *dlongʰos (long, lang, lungo)","pt":"o proto-indo-europeu *dlongʰos (long, lang, lungo)","ru":"праиндоевропейское *dlongʰos (long, lang, lungo)","uk":"праіндоєвропейське *dlongʰos (long, lang, lungo)","ar":"الهندية الأوروبية الأم *dlongʰos (long، lang، lungo)","he":"הפרוטו-הודו-אירופית *dlongʰos (long, lang, lungo)","sw":"Kihindi-Kiulaya asilia *dlongʰos (long, lang, lungo)"},
@@ -1490,5 +1505,20 @@ WORDS.long = {
     p_toc: ["*pärk(ä)re", "pərkre"],  // English Wiktionary, Tocharian B pärkare (ref. Adams, Dictionary of Tocharian B) "From Proto-Tocharian *pärk(ä)re, from Proto-Indo-European *bʰr̥ǵʰ-ro-. Compare Tocharian A pärkär ... # long # wide"; IPA: ä = ə per row convention (*yä́sar → jə́sar); optional (ä) omitted as in existing *t(ŭ)kācēr → tkaːtseːr
     xng: ["ᠤᠷᠲᠤ", "urtu"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *urtu | Meaning: 1 long 2 formerly | Written Mongolian: urtu 1 (L 884) | Middle Mongolian: urdu (HY 52), urtu (SH), ortu (IM), urtu (MA) 1"; IPA: Secret History form urtu, phonemic
     pmh: ["दीह", "diːha"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 465 (DSAL) "दीह dīha वि दीर्घ १ आयत, लम्बा (ठा ४, २; प्राप्र; कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%A6%E0%A5%80%E0%A4%B9&searchhws=yes; IPA: Regular Devanagari reading as in the row
+    ar_iq: ["طويل", "tˤiwiːl"],  // Alkalesi, Modern Iraqi Arabic: A Textbook (Georgetown UP), comparatives table "tiwiil tall, long ... atwal taller, tallest, longer, longest" https://archive.org/details/modern-iraqi-arabic-a-textbook-by-yasin-m-alkalesi; IPA: Textbook transliteration tiwiil, with the emphatic ط written tˤ as in the row (طير tˤeːr)
+    afb: ["طويل", "tˤawiːl"],  // Rosetta Project, Gulf Arabic (afb) Swadesh list "long: tˁawiil" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: Source phonemic transcription, aa/ii = aː/iː. The source names Gulf Arabic (ISO afb), not specifically Qatari
+    mai: ["लम्बा", "ləmbaː"],  // Rosetta Project, Maithili Swadesh list + IE-CoR Maithili LONG "Rosetta: long: lambaa; IE-CoR: Maithili long | laṁbā | lə̃ba | लम्बा" https://archive.org/details/rosettaproject_mai_swadesh-1; IPA: Regular Devanagari reading (inherent a = ə, ā = aː), as the row's बड़का bəɽkaː. IE-CoR's phonetic form is lə̃ba
+    pmy: ["panjang", "ˈpandʒaŋ"],  // Kluge, A grammar of Papuan Malay (2017) "a bare stative verb, such as besar ‘be big’ in (17) or panjang ‘be long’" https://langsci-press.org/catalog/book/78; IPA: Regular orthography: j=/dʒ/, ng=/ŋ/. Penultimate stress.
+    gor: ["hayaʼo", "haˈjaʔo"],  // Rosetta Project, Gorontalo Swadesh List (archive.org) "long: hayaʔo (paired with the non-Gorontalo ⁿbeⁿbeav)" https://archive.org/download/rosettaproject_gor_swadesh-1/gor.txt; IPA: Transcription given. ʔ is written ʼ as in the row's moputiʼo. Penultimate stress.
+    gwc: ["لِگ", "liɡ"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "لِگ H adj لمبا long, tall" https://cloud-api.webonary.org/v1/search/entry/gawri?text=long; IPA: Row orthography: ِ = i (پِر /pir/), گ = ɡ.
+    kj: ["le", "le"],  // H. Tönjes 1910, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (archive.org wrterbuchderov00toenuoft) "le, Adj., lang, hoch, tief; omiti dile hohe Bäume, ondjila ile langer Weg. omufima mule tiefer Brunnen." https://archive.org/details/wrterbuchderov00toenuoft; IPA: Bare adjective stem, as the row writes nene and talala (talala is also from Tönjes); surface = IPA.
+    cnh: ["sau", "sau"],  // STEDT lexicon, VanBik 2009 Proto-Kuki-Chin (KVB-PKC 661), Lai (Hakha) "sàaw-I, sǎaw-II | long | Lai (Hakha) | KVB-PKC 661" https://stedtdb.johnblowe.com/search/ajax?tbl=lexicon&lexicon.gloss=long&languagenames.language=Lai; IPA: STEDT stem I without tone or length, as the row does for kang (kǎaŋ-I). VanBik -aaw is spelled au (row cauk /tsauk/, kalauk). The spelling sau is my own conversion; the source gives only the phonetic form.
+    tcs: ["long", "loŋ"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.171) "long 1 adj. & adv. [Eng. long] adj. long, tall, horizontal. Ant. sot" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: ng = /ŋ/ per Shnukal p.12; row style (tang /taŋ/)
+    ygr: ["yatalaʼ", "jatalaʔ"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.237) "yatalaʼ aj long, high, tall. yatalaʼ ae 'the high mountain'. cf. atalaʼ (atalaʼ marked K dialect)" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: y→j, ʼ→ʔ per row
+    udi: ["бохо", "boχo"],  // English Wiktionary 'бохо' (Udi) "бохо — Adjective: # long" https://en.wiktionary.org/wiki/%D0%B1%D0%BE%D1%85%D0%BE; IPA: Row's Udi rule: х = χ (арух /aruχ/), other letters as written
+    dak: ["háŋska", "hã́ska"],  // French Wiktionary (via kaikki.org frwiktionary Dakota dump), entry háŋskA; corroborated by Riggs, A Dakota-English Dictionary (1890, archive.org adakotaenglishd00rigggoog) and Williamson, English-Dakota School Dictionary "fr.wikt Dakota háŋskA: 'Être long; se dit des choses inanimées, du temps, de l'espace.' \ˈhã.ska\ ; Riggs: 'haŋ'-ska, adj. long; tall'; Williamson: 'Long, adj. Hanska'" https://kaikki.org/frwiktionary/Dakota/index.html; IPA: fr.wiktionary IPA \ˈhã.ska\ rendered in the row's style (accent mark on the vowel, aŋ→ã), like dowáŋ /dowã́
+    lkt: ["háŋska", "hã́ska"],  // French Wiktionary (kaikki.org frwiktionary Lakota dump), entry háŋskA "háŋskA (verbe): 'Être long; se dit des choses, du temps, de l'espace.' \ˈhã.ska\" https://kaikki.org/frwiktionary/Lakota/index.html; IPA: fr.wiktionary IPA \ˈhã.ska\ rendered in the row's style (tȟáŋka /tˣã́ka)
+    kaw: ["ꦥꦤ꧀ꦗꦁ", "pandʒaŋ"],  // English Wiktionary, entry panjaṅ (Old Javanese), via the kaikki.org dump; the 'long' translation table gives Old Javanese 'dawa, panjaṅ' "panjaṅ adj: long. Akin to Malay panjang." https://en.wiktionary.org/wiki/panjaṅ; IPA: Regular transliteration: j is dʒ (row ꦕꦶꦤ tʃina for c) and ṅ is ŋ written with cecak (row ꦄꦒꦼꦁ aɡəŋ).
+    egy: ["𓄫𓅱", "auːi"],  // English Wiktionary (via Kaikki wiktextract), Egyptian entry ꜣwj (hieroglyphs Aw-w, 3ae inf. verb) "ꜣwj — to be(come) wide, to be(come) long; to be(come) long (in time or duration). Pronunciation: modern Egyptological /ɑuːi/" https://en.wiktionary.org/wiki/%EA%9C%A3wj; IPA: Wiktionary's 'modern Egyptological' pronunciation. Written with ɑ→a to match the row, which shows ꜥꜣ as aːʔa where the same source gives /ɑːʔɑ/
   }
 };

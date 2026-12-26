@@ -796,6 +796,9 @@ WORDS.saturday = {
     bgc: "saturn",
     mic: "plain",
     lkt: "wash",
+    th_isan: "saturn",
+    crk: "count",
+    mus: "plain",
   },
   routes: {
     saturn: {"color":"#7c3aed","emoji":"🪐","en":"Saturn's day","ja":"土星の日","ko":"토성의 날","zh":"土星之日","yue":"土星嘅日","vi":"ngày sao Thổ","th":"วันของดาวเสาร์","id":"hari Saturnus","hi":"शनि का दिन","de":"Saturns Tag","fr":"le jour de Saturne","it":"il giorno di Saturno","es":"el día de Saturno","pt":"o dia de Saturno","ru":"день Сатурна","uk":"день Сатурна","ar":"يوم زحل","he":"יום שבתאי","sw":"siku ya Zohali"},
@@ -1534,5 +1537,8 @@ WORDS.saturday = {
     bgc: ["शनिवार", "ʃəniʋaːɾ"],  // Unicode CLDR, Haryanvi (bgc) Gregorian calendar day names "days.format.wide: sun ऐतवार, mon सोमवार ... fri शुक्रवार, sat शनिवार" https://github.com/unicode-org/cldr-json/blob/main/cldr-json/cldr-dates-full/bgc/ca-gregorian.json; IPA: Regular Devanagari reading matching the row's existing CLDR day cells (शुक्रवार ʃukɾəʋaːɾ, बुधवार budʱʋaːɾ)
     mic: ["gespʼteg", "ɡespədek"],  // Mi'gmaq Online Talking Dictionary (mikmaqonline.org), entry gesp'teg "gesp'teg ... Translation: Saturday ... Pronunciation Guide: ges·pê·dek" https://www.mikmaqonline.org/entries/g/gesp'teg/gesp'teg.html; IPA: Dictionary pronunciation guide ges·pê·dek (ê = schwa). Row convention: medial ʼ between consonants = ə (ugsʼtuaqan /uksəduaxan), final g = k.
     lkt: ["Owáŋkayužažapi", "owã́kajuʒaʒapi"],  // English Wiktionary translation table for 'Saturday'; cognate with the Dakota row's Owaŋkayužažapi "* Lakota: {{t|lkt|Owáŋkayužažapi}}, {{t|lkt|Aŋpétu Šákpe}}" https://en.wiktionary.org/wiki/Saturday; IPA: Regular Lakota orthography per row convention (aŋ → ã, ž → ʒ, y → j; cf. Aŋpétu Wakȟáŋ /ãpétu wakˣã́).
+    th_isan: ["วันเสาร์", "wan˧˥˨saw˨˦"],  // Typhoon Isan Phonetic Dictionary 2025 + the row's own วันจันทร์/วันศุกร์ pattern "วัน w a n ˧˥˨ ; เสาร์ s a w ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon IPA for each syllable, built like the row's sunday/friday cells (วันอาทิตย์, วันศุกร์)
+    crk: ["ᓂᑯᑤᓯᑯ ᑮᓯᑳᐤ", "nikotwaːsiko kiːsikaːw"],  // itwêwina Plains Cree dictionary (ALTLab), citing CW = Wolvengrey, Cree: Words (2001) "nikotwâsiko-kîsikâw ᓂᑯᑤᓯᑯ ᑮᓯᑳᐤ VII-1v — Alternatives nikotwâsik-kîsikâw, nikotwâso-kîsikâw: it is Saturday [literally "(it is) the sixth day"]" https://itwewina.altlab.app/search?q=saturday; IPA: Regular SRO orthography (â = aː, î = iː), matching the row's existing counted weekdays nisto kiːsikaːw (Wednesday) and nijaːnano kiːsikaːw (Friday), which come from the same dictionary. The same source also lists mâtinawê-kîsikâw 'ration day' (CW) and mâtinawêwi-kîsikâw (MD) as Saturday. The counted form is used here to match the row's other weekdays.
+    mus: ["Nettvcako-Ecuse", "nitːətʃáːko itʃósi"],  // Martin & Mauldin, Webonary Muscogee "Nettvcako-Ecuse [(nit)ta-cá:ko (i)cósi] noun: Saturday" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field (full form), c=tʃ
   },
 };

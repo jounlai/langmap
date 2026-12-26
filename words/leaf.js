@@ -819,6 +819,25 @@ WORDS.leaf = {
     egy_dem: "plain",
     pafa: "plain",
     pmh: "parnam",
+    pcm: "laubaz",
+    hne: "parnam",
+    th_isan: "bau",
+    kri: "laubaz",
+    dyu: "plain",
+    bbc: "bulung",
+    nus: "plain",
+    shu: "waraq",
+    new: "plain",
+    mqy: "plain",
+    gwc: "plain",
+    lzz: "plain",
+    tcs: "laubaz",
+    ygr: "plain",
+    slr: "yapurgak",
+    atj: "plain",
+    mus: "plain",
+    uby: "plain",
+    otk: "yapurgak",
   },
   routes: {
     laubaz: {"color":"#2563eb","emoji":"🍂","en":"Proto-Germanic *laubą (leaf, löv, lēaf)","ja":"ゲルマン祖語 *laubą (leaf, löv, lēaf)","ko":"게르만 조어 *laubą (leaf, löv, lēaf)","zh":"原始日耳曼语 *laubą (leaf, löv, lēaf)","yue":"原始日耳曼語 *laubą (leaf, löv, lēaf)","vi":"tiếng German nguyên thủy *laubą (leaf, löv, lēaf)","th":"ภาษาเจอร์แมนิกดั้งเดิม *laubą (leaf, löv, lēaf)","id":"Proto-Jermanik *laubą (leaf, löv, lēaf)","hi":"आदि-जर्मेनिक *laubą (leaf, löv, lēaf)","de":"urgermanisch *laubą (leaf, löv, lēaf)","fr":"le proto-germanique *laubą (leaf, löv, lēaf)","it":"il protogermanico *laubą (leaf, löv, lēaf)","es":"el protogermánico *laubą (leaf, löv, lēaf)","pt":"o protogermânico *laubą (leaf, löv, lēaf)","ru":"прагерманское *laubą (leaf, löv, lēaf)","uk":"прагерманське *laubą (leaf, löv, lēaf)","ar":"الجرمانية الأم *laubą (leaf، löv، lēaf)","he":"הפרוטו-גרמאנית *laubą (leaf, löv, lēaf)","sw":"Kijerumani asilia *laubą (leaf, löv, lēaf)"},
@@ -1610,5 +1629,24 @@ WORDS.leaf = {
     egy_dem: ["gbꜣ.t", "kʲoːbe"],  // Coptic Dictionary Online etymology block for C7560 ϭⲱⲱⲃⲉ, linking TLA Demotic lemma d6767 "C7560 ϭⲱⲱⲃⲉ 'leaf (of a plant)'; etym: egy_lemma gꜣb.t, demo_num d6767, demo_lemma gbꜣ.t, english 'leaf; (lotus) petal', german 'Blatt (einer Pflanze)'"; IPA: Coptic reflex ϭⲱⲱⲃⲉ /kʲoːbe (as the cop row writes it)
     pafa: ["*ʕal-", "ʕal"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *ʕal- Meaning: leaf Semitic: *ʕāl- 'leaf, foliage' ... Western Chadic: *Hʷal- ... Low East Cushitic: SOM ʕáléen ... South Cushitic: IRQ loʕo" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=leaf&method_meaning=substring; IPA: Reconstruction notation as printed
     pmh: ["पण्ण", "paɳːa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 532 (DSAL) "पण्ण paṇṇa न पर्ण पत्र पुत्ता, पत्तो (कुमा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%AA%E0%A4%A3%E0%A5%8D%E0%A4%A3&searchhws=yes; IPA: Regular Devanagari reading as in the row (ण = ɳ, gemination ː, e.g. थण /tʰaɳa)
+    pcm: ["leaf", "lif"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Matthew 24:32 "Anytime en branches dey bring leaf kom out, pipol go know sey dry sizin don near." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English iː becomes i (seed sid, sea si)
+    hne: ["पान", "paːn"],  // Chhattisgarhi Bible (eBible hne), Matthew 24:32 "जब एकर छोटे डारामन कोअंर बन जाथें अऊ ओमा पान निकले लगथें" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading (mai/bho पान paːn)
+    th_isan: ["ใบ", "baj˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ใบ แปลว่า ใบไม้ ส่วนของพืชที่อยู่ติดกับกิ่ง หรือก้าน ... ภาษาอังกฤษ : leaf; Typhoon: ใบ b a j ˨˩" https://esan108.com/dict/view/ใบ; IPA: Typhoon Isan dictionary IPA
+    kri: ["lif", "lif"],  // Peace Corps Krio Language Manual (archive.org micro_IA41155169_0257) + GATITOS en_kri.tsv "Manual: 'kasada lif Cassava leaves; pehtehteh lif potato leaves'; GATITOS 'leaf lif'" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_kri.tsv; IPA: Krio phonemic spelling
+    dyu: ["furaburu", "furaburu"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "furaburu [ú-a-ú-ú] :: feuille, limbe | leaf — 'La feuille de l'arbre'; GATITOS 'leaf flaburu' (contracted variant)" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=feuille; IPA: Dyula orthography, tones omitted as row (buru buru)
+    bbc: ["bulung", "buluŋ"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "leaf: buluŋ" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
+    nus: ["jith", "ɟit̪"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "leaf: jith jiath ; leaf: ǯɪtθ˗ (jiath = tree in the same list)" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Source phonetic ǯɪtθ; j→ɟ and th→t̪ as in the row (jal /ɟal/, math /mat̪/)
+    shu: ["ورقة", "waraɡa"],  // Rosetta Project, Shuwa (Chadian) Arabic Swadesh List (archive.org rosettaproject_shu_swadesh-1) "leaf: waraˈga" https://archive.org/details/rosettaproject_shu_swadesh-1; IPA: Source transcription; Arabic script is the standard spelling of the same word; qaf→ɡ as in the row (رقبة /raɡaba/)
+    new: ["हः", "həː"],  // Rosetta Project, Newar Swadesh List; Kölver & Shresthacharya 1994 "Rosetta: "leaf: ha(l)"; Kölver: "cihah, n. (-hala-,-hah) small leaf"; "khvakhah, n. (-khala-,-hah) radish leaf"" https://archive.org/details/rosettaproject_new_swadesh-1; IPA: Same pattern as the row's water लः /ləː (Rosetta 'la(kh)'): a + visarga = əː
+    mqy: ["saung", "sauŋ"],  // Rosetta Project, Manggarai Swadesh List (archive.org rosettaproject_mqy_swadesh-1) ""leaf: sauŋ"" https://archive.org/details/rosettaproject_mqy_swadesh-1; IPA: Rosetta phonemic form; ng spelling as in the row's inung /inuŋ
+    gwc: ["پݪ", "pɑɬ"],  // SIL Webonary, Gawri dictionary (gawri), entry پݪ "پݪ nmasc پتہ leaf" https://cloud-api.webonary.org/v1/search/entry/gawri?text=leaf; IPA: row rule: ݪ = ɬ (row: ݪا /ɬɑː, پِݪی /piɬi), an unmarked vowel = ɑ
+    lzz: ["ბუტკა", "butʼkʼa"],  // English Wiktionary, Laz ბუტკა (via kaikki.org; a second source, not the only lead) "ბუტკა • (but͏̌ǩa) (Latin spelling buťǩa) … leaf, leaves of all plants; inherited from Proto-Georgian-Zan *buṭḳa-" https://en.wiktionary.org/wiki/ბუტკა; IPA: Laz Georgian script is phonemic: ტ = tʼ, კ = kʼ (row: წკარი /tsʼkʼari)
+    tcs: ["lip", "lip"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.170) "lip n. [Eng. leaf] leaf." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography; row IPA = orthography
+    ygr: ["haeya", "haeja"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.146) "haeya1 n 2 leaf, sheet (of paper), page, note (money), banknote. (index: 'leaf haeya1'; 'leaf, tree- yava haeya1')" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: y→j per row (haeyapa /haejapa/ in row's mouth cell)
+    slr: ["yafraq", "jɑhrɑχ"],  // English Wiktionary, Salar entry yafraq (via kaikki.org extract) "yafraq: leaf. IPA /jɑfrɑχ/ (Ili, Xinjiang); /jɑhrɑχ/ (Xunhua, Qinghai; Ashinu, Hualong). Inherited from Proto-Turkic *yapurgak." https://en.wiktionary.org/wiki/yafraq; IPA: The entry's own IPA for Xunhua, the core Salar area, which matches the row's Xunhua-style phonetics (ot /oʰt/). /jɑfrɑχ/ (Ili) is an alternative if the reviewer prefers a spelling-faithful IPA.
+    atj: ["nipic", "nipiʃ"],  // Dictionnaire atikamekw en ligne, keyword "feuille d'arbre" "nipic | feuille d'arbre (f.), feuille de plante (f.)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography c=ʃ
+    mus: ["’to-esse", "toísːi"],  // Martin & Mauldin, Webonary Muscogee "’to-esse [(i)to-íssi, (i)towí:ssi] noun: leaf" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field (without optional initial i, matching the elided spelling)
+    uby: ["pʼćʼapa", "pʼtɕʼapa"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *ṗƛ̣a "Proto-West-Caucasian: *ṗƛ̣a ... Meaning: 1 leaf 2 foliage ... Ubykh: ṗć̣a-pá 1" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=leaf&method_meaning=substring; IPA: NCED notation: a dot under a letter marks an ejective, so ṗ = pʼ and ć̣ = tɕʼ. The row writes ćʼ for tɕʼ (know=ćʼa /tɕʼa).
+    otk: ["𐰖𐰯𐰺𐰍𐰴", "japɯrɣaq"],  // Starostin, Turkic etymology database (turcet), record PT *japur-gak (cites Clauson EDT 879-80) "Proto-Turkic: *japur-gak ... Meaning: leaf ... Old Turkic: japɨrɣaq (OUygh.) Karakhanid: japurɣaq ( MK )" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cturcet&first=1&text_meaning=leaf&method_meaning=substring; IPA: Old Uyghur transcription japɨrɣaq (ɨ = ɯ), spelled in back-vowel Orkhon runes (y¹ p r¹ ɣ¹ q). The row also spells Old Uyghur words in runes (bark=𐰴𐰽 /qas).
   }
 };

@@ -1136,6 +1136,8 @@ WORDS.snake = {
     p_kor: "pojam",
     shy: "plain",
     srr: "plain",
+    kxc: "plain",
+    fax: "colubra",
   },
   family2: {
     zh_xa: "other",
@@ -2234,5 +2236,7 @@ WORDS.snake = {
     p_kor: ["*payam", "pajam"],  // StarLing Korean etymology database (koret, EDAL) "Proto-Korean: *pắjàm Meaning: snake Modern Korean: pǟm Middle Korean: pắjàm" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=snake&method_meaning=substring; IPA: Accents dropped; glide written y in surface, j in IPA as the row (*sjǝ̄m → *syəm /sjəm)
     shy: ["azrem", "azrəm"],  // Rosetta Project, Shawiya (Chaouia) Swadesh List "snake: azrem" https://archive.org/details/rosettaproject_shy_swadesh-1; IPA: Rosetta transcription; row writes e as /ə/ (yemma /jəmːa)
     srr: ["ɓod", "ɓod"],  // Rosetta Project, Serer Swadesh List "snake: ɓod" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta transcription; row uses ɓ in spelling (ɓem, ɓox)
+    kxc: ["maakaa", "maːkaː"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT), noun lists "maakaa (M) maakaɗɗaa ‘snake’" https://hdl.handle.net/1887/20681; IPA: Konso practical orthography as the row reads it (double vowel = long)
+    fax: ["culebra", "kuˈlebɾa"],  // Valeš, Diccionariu de A Fala (2022) "culebra f. [LMV] culebra. (also serpienti f. [LMV] serpiente.)"; IPA: Row orthography rule (row pedra /ˈpedɾa/, cabalu /kaˈbalu/: b→b, br→bɾ)
   },
 };

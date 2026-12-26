@@ -580,6 +580,7 @@ WORDS.cuckoo = {
     wym: "call",
     p_dra: "plain",
     nxq: "plain",
+    pdc: "call",
   },
   routes: {
     call: {"color":"#2563eb","emoji":"🔊","en":"named after its call (Kuckuck, koekoek, κούκος)","ja":"鳴き声から (Kuckuck, koekoek, κούκος)","ko":"울음소리에서 온 이름 (Kuckuck, koekoek, κούκος)","zh":"以叫声得名 (Kuckuck, koekoek, κούκος)","yue":"以叫聲得名 (Kuckuck, koekoek, κούκος)","vi":"đặt tên theo tiếng kêu (Kuckuck, koekoek, κούκος)","th":"ตั้งชื่อตามเสียงร้อง (Kuckuck, koekoek, κούκος)","id":"dinamai menurut suaranya (Kuckuck, koekoek, κούκος)","hi":"बोली की नकल पर बना नाम (Kuckuck, koekoek, κούκος)","de":"nach seinem Ruf benannt (Kuckuck, koekoek, κούκος)","fr":"nommé d'après son cri (Kuckuck, koekoek, κούκος)","it":"dal suo verso (Kuckuck, koekoek, κούκος)","es":"nombre tomado de su canto (Kuckuck, koekoek, κούκος)","pt":"nome tirado do seu canto (Kuckuck, koekoek, κούκος)","ru":"назван по крику (Kuckuck, koekoek, κούκος)","uk":"назва за криком (Kuckuck, koekoek, κούκος)","ar":"مسمى بصوته (Kuckuck، koekoek، κούκος)","he":"על שם קריאתו (Kuckuck, koekoek, κούκος)","sw":"jina linalotokana na mlio wake (Kuckuck, koekoek, κούκος)"},
@@ -1160,5 +1161,6 @@ WORDS.cuckoo = {
     wym: ["kukuk", "ˈkukuk"],  // pl.wiktionary entry kukuk (język wilamowski) "kukuk ({{język wilamowski}}) … rzeczownik, rodzaj męski (1.1) Cuculus canorus, kukułka" https://pl.wiktionary.org/wiki/kukuk; IPA: row orthography rule
     p_dra: ["*kuɣ-il-", "kuɣil"],  // StarLing Dravidian etymology database (dravet) "Proto-Dravidian: *kuɣ-il- Meaning: Indian cuckoo" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/drav/dravet&first=1&text_meaning=cuckoo&method_meaning=substring; IPA: Reconstruction notation, hyphens dropped as in row style
     nxq: ["gelbu", "kɤ˥pu˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "gelbu kɤ⁵⁵pu³³ COM 名 n mei 2 布谷鸟 cuckoo" https://cloud-api.webonary.org/v1/search/entry/naxi?text=cuckoo; IPA: Dictionary IPA, tones converted
+    pdc: ["Guckuck", "ˈɡʊkʊk"],  // Lambert 1924, Dictionary of the Non-English Words of the Pennsylvania-German Dialect "guckuck[*~], gucku[*"], m, cuckoo; dass dich der — hett, deuce take you! G Kuckuck." https://archive.org/details/dictionaryofnone00lamb; IPA: Lambert marks first-syllable stress; short u before ck = ʊ, as in the row (Hund /hʊnt, drucke /ˈdrʊkə); the row writes nouns with a capital letter
   },
 };

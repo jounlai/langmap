@@ -375,6 +375,7 @@ WORDS.adamsapple = {
     dsb: "plain",
     win: "plain",
     pqm: "plain",
+    piu: "plain",
   },
   routes: {
     adam: {"color":"#dc2626","emoji":"🍏","en":"Adam's apple","ja":"アダムのりんご","ko":"아담의 사과","zh":"亚当的苹果","yue":"亞當嘅蘋果","vi":"táo của Adam","th":"แอปเปิลของอาดัม","id":"apel Adam","hi":"आदम का सेब","de":"Adams Apfel","fr":"pomme d'Adam","it":"pomo d'Adamo","es":"fruto de Adán","pt":"maçã de Adão","ru":"яблоко Адама","uk":"яблуко Адама","ar":"تفاحة آدم","he":"תפוח אדם","sw":"tufaha la Adamu"},
@@ -697,5 +698,6 @@ WORDS.adamsapple = {
     dsb: ["jabłuško", "ˈjabwuʃkɔ"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "Adamsapfel — jabłuško n 30" https://www.dolnoserbski.de/dnw/woerterbuch/adamsapfel; IPA: Row's orthography rules: ł = /w/, o = /ɔ/ (głowa /ˈɡwɔwa/), š = /ʃ/ (ptašk /ptaʃk/), stress on the first syllable
     win: ["tooxí hóšʼok", "toːˈxi hoʃʼok"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary "Adam's apple n. tooxí hóš'ok. physical somatic body part — When they hit me on the Adam's apple, I couldn't talk." https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: row orthography (cf. camel ...huuxašʼok /huːxaʃʼok)
     pqm: ["ʼtahcikonemol", "tahtʃikonemol"],  // Peskotomuhkati-Wolastoqey Language Portal, keyword 'Adam's apple' "'t-ahcikonemol — apple, Adam's apple — h/ Adam's apple" https://pmportal.org/dictionary/search/advanced?keyword%5B%5D=5796; IPA: row orthography; possessed body-part form with ʼ prefix as row's ʼcalokoss /tʃalokoss, ʼtun /tun
+    piu: ["wiṯanpa", "wiʈanpa"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "wiṯanpa n. adam's apple; throat; desire." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: underlined ṯ = retroflex ʈ, as in the row's yuṉṯalpa /juɳʈalpa/
   },
 };

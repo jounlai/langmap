@@ -667,6 +667,25 @@ WORDS.dig = {
     cjs: "plain",
     p_viet: "daw",
     xng: "malta",
+    zh_jh: "wa",
+    hak_cn: "wa",
+    th_isan: "plain",
+    dje: "plain",
+    kri: "diggen",
+    bem: "plain",
+    tzh: "plain",
+    yua: "plain",
+    guc: "plain",
+    xsr: "plain",
+    piu: "plain",
+    orh: "plain",
+    zh_wenyan_edu: "plain",
+    p_jpn: "poru",
+    p_aav: "plain",
+    p_kor: "pada",
+    p_tun: "plain",
+    pmh: "kanhati",
+    sux: "plain",
   },
   routes: {
     grabana: {"color":"#2563eb","emoji":"⛏️","en":"Proto-Germanic *grabaną (graben, grave, gräva)","ja":"ゲルマン祖語 *grabaną (graben, grave, gräva)","ko":"게르만 조어 *grabaną (graben, grave, gräva)","zh":"原始日耳曼语 *grabaną (graben, grave, gräva)","yue":"原始日耳曼語 *grabaną (graben, grave, gräva)","vi":"tiếng German nguyên thủy *grabaną (graben, grave, gräva)","th":"ภาษาเจอร์แมนิกดั้งเดิม *grabaną (graben, grave, gräva)","id":"Proto-Jermanik *grabaną (graben, grave, gräva)","hi":"आदि-जर्मनिक *grabaną (graben, grave, gräva)","de":"urgermanisch *grabaną (graben, grave, gräva)","fr":"le proto-germanique *grabaną (graben, grave, gräva)","it":"il protogermanico *grabaną (graben, grave, gräva)","es":"el protogermánico *grabaną (graben, grave, gräva)","pt":"o protogermânico *grabaną (graben, grave, gräva)","ru":"прагерманское *grabaną (graben, grave, gräva)","uk":"прагерманське *grabaną (graben, grave, gräva)","ar":"الجرمانية الأم *grabaną (graben، grave، gräva)","he":"הפרוטו-גרמאנית *grabaną (graben, grave, gräva)","sw":"Kijerumani asilia *grabaną (graben, grave, gräva)"},
@@ -1302,5 +1321,24 @@ WORDS.dig = {
     cjs: ["қаз", "qaz"],  // Russian Wiktionary (Kaikki ruwiktionary Шорский extract), entry қазарға "қазарға (verb) — копать, рыть" https://ru.wiktionary.org/wiki/қазарға; IPA: row cites verb stems (чии, иш, тур); stem қаз- from infinitive қаз-арға; Shor Cyrillic regular (қ=q, as қар /qar)
     p_viet: ["*daːw", "daːw"],  // English Wiktionary, Vietnamese đào (etymology 2) "From {{inh|vi|mkh-vie-pro|*daːw}}. # to dig up, to unearth" https://en.wiktionary.org/wiki/%C4%91%C3%A0o; IPA: reconstruction notation as printed
     xng: ["ᠮᠠᠯᠲᠠ", "malta"],  // StarLing Mongolic etymology database (EDAL) "Proto-Mongolian: *malta- | Meaning: to dig | Written Mongolian: malta- (L 524) | Middle Mongolian: malta- (SH)"; IPA: Secret History form malta-, verb stem without hyphen as in row ᠵᠠᠭᠤ / dʒau
+    zh_jh: ["挖", "ua˧˩"],  // lexibank liusinitic (Liu et al. 2007), Nanjing 144_dig "Nanjing-144_dig-1,,Nanjing,144_dig,uɑ³¹,uɑ³¹,w ɑ ³¹,,Liu2007,,,,,i n t,dig/挖,280,挖" https://github.com/lexibank/liusinitic; IPA: Liu's 31 = row's 陰平 ˧˩ (花 xua˧˩); Liu's ɑ written a as the row writes the same final (花 xua); MCPDict 南京總合 lists 挖 under the uɒʔ final in tone ⑤, a reading-style variant, so the cell follows Liu's colloquial form
+    hak_cn: ["挖", "vat˩"],  // lexibank liusinitic (Liu et al. 2007), Meixian 144_dig "Meixian-144_dig-1,,Meixian,144_dig,vat¹,vat¹,v a t ¹,,Liu2007,,,,,i n c t,dig/挖,280,挖" https://github.com/lexibank/liusinitic; IPA: Liu's 陰入 1 = row's ˩ (血 hiat˩, 骨 kut˩)
+    th_isan: ["ขุด", "kʰut̚˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (พิณทอง) + Typhoon Isan phonetic dictionary "ขุด แปลว่า เจาะ, สับ เช่นเจาะดินเรียก ขุดดิน ... ขุด ภาษาอังกฤษ : to dig. ; Typhoon: ขุด kʰ u t̚ ˨˦" https://esan108.com/dict/view/ขุด; IPA: Typhoon Isan dictionary IPA (t̚ as the row's แอท ʔɛːt̚˦)
+    dje: ["fansi", "fansi"],  // Peace Corps Niger, Technical Language Manual for AFSI/NRM Volunteers: Zarma (ERIC ED402777) "to dig / fansi; 'Fansi gusu fo ne.' (Dig a hole here.)" https://archive.org/details/ERIC_ED402777; IPA: regular Zarma orthography as used in row (surface=ipa for plain letters); fr.wiktionary fansi 'Creuser' agrees
+    kri: ["dig", "diɡ"],  // Peace Corps Krio Language Manual (micro_IA41155169_0257) "Dig . To dig/to plough; 'Yu go go dig di swamp?'" https://archive.org/details/micro_IA41155169_0257; IPA: regular Krio orthography (row: dog=dɔg /dɔɡ)
+    bem: ["ukwimba", "ukwimba"],  // Peace Corps/Zambia PST 1995 Special Lessons: Bemba (ERIC ED402738) "Ukwimba: To dig; 'Imbeni no lukasu' (dig with a hoe)" https://archive.org/details/ERIC_ED402738; IPA: regular Bemba orthography (row: sing=ukwimba /ukwimba, the same written form as a homonym)
+    tzh: ["jotel", "hotel"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "hotel vt cavar, ahuecar; la shot hacer hoyo, lo cavo; cavar vt 1. hotel" https://archive.org/details/tzeltaldiccionario; IPA: Old SIL h = modern j = /h/ (row: ijkʼal /ihkʼal/); -el infinitive as in the row
+    yua: ["páan", "paːn"],  // Aulex, Diccionario español–maya yucateco "excavar : páan" https://aulex.org/es-myn/?busca=cavar; IPA: Regular orthography, long vowel; tone accent dropped as in the row; bare verb root like the row's jaant, ukʼul
+    guc: ["oponoo", "oponoː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki–Español (SIL/Fundación para el Desarrollo de los Pueblos Marginados, 2005), archive.org "oponoo, aponoo v.t. cavar. / cavar v.tr. oponoo." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Wayuunaiki orthography, double vowel = long (row ekaa /ekaː/); -aa/-oo infinitive like the row's verbs
+    xsr: ["རྐོག", "koʔ"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.50 "རྐོག། kō' [v.vol.reg.] to carve; to dig खोप्नु, खन्नु" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: The guide says the sign ' is a glottal stop, used for verbs whose final /k/ is weakened. The verb root is given bare, like the row's ཟ za and ཐུང tʰuŋ.
+    piu: ["tjawaṉi", "cawaɳi"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "tjawaṉi 1 tv. dig. A woman using her iron digging stick ... will dig the goanna out" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: tj=c, ṉ=ɳ
+    orh: ["uləə", "uləː"],  // WOLD, Oroqen vocabulary (Li & Whaley) "'to dig' (8-22): ulə:- [u l əː], no evidence for borrowing" https://wold.clld.org/; IPA: WOLD segments, with the long vowel written double as the row does (jɛɛʃa, ʃəəkʃə) [verifier: WOLD confirms Oroqen 8-22 ulə:-, segments u l əː. The surface with doubled əə matches the row. For the IPA, I used WOLD's long-vowel segment, as in the closest ]
+    zh_wenyan_edu: ["掘", "kʷɐt˨"],  // English Wiktionary 掘 (Chinese), zh-pron Cantonese "|c=gwat6 ... # to dig; to excavate (Old Chinese reading given, oc=1+2)" https://en.wiktionary.org/wiki/掘; IPA: Jyutping gwat6 turned into IPA; checked tone 6 written ˨ as the row writes it (食 sɪk˨, 目 mʊk˨)
+    p_jpn: ["*pər-", "pər"],  // Starostin, Tower of Babel / StarLing Japanese etymology database (japet), after Martin 1987 JLTT 693 "Proto-Japanese: *pǝ̀r- Meaning: to dig, carve, engrave ... Old Japanese: p(w)or- Middle Japanese: fòr- Tokyo: hór-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fjapet&text_meaning=dig&method_meaning=substring; IPA: reconstruction notation with Starostin's pitch accents removed, as the row already does for StarLing forms (hiccup *sakuri from *sàkùrì; many *əpə- from *ǝ̀pǝ̀-); verb shown as a bare stem like *kup-, *tənp-
+    p_aav: ["*kaːj", "kaːj"],  // Peiros, Austroasiatic etymology database (StarLing aaet), citing Shorto S-68 "Proto-Austro-Asiatic: *ka:j ; Meaning: dig ; Proto-Katuic: *ka:j ; Khmer: ka:j ; Proto-Monic: *ha:j ; References: S-68" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=dig&method_meaning=substring; IPA: reconstruction as printed, ':' written ː as in the row
+    p_kor: ["*pʰʌ-", "pʰʌ"],  // Starostin, StarLing Korean etymology database (koret, EDAL), Nam 461, KED 1729 "Proto-Korean: *phằ- ; Meaning: to dig ; Modern Korean: pha- ; Middle Korean: phằ- ; Comments: Nam 461, KED 1729." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=to%20dig&method_meaning=substring; IPA: reconstruction respelled by the row's koret rules (ă→ʌ, ph→pʰ as in *cʰʌ-, tone marks dropped)
+    p_tun: ["*xulē-", "xuleː"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget), citing ТМС 2, 265 "Proto-Tungus-Manchu: *xulē- ; Meaning: to dig ; Evenki: ulē- ; Literary Manchu: uldefun 'wooden shovel' ; Comments: ТМС 2, 265." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=to%20dig&method_meaning=substring; IPA: reconstruction notation; ē = eː, x as in the row's *xǖkte /xyːkte/
+    pmh: ["खण", "kʰaɳa"],  // English Wiktionary Maharastri Prakrit 𑀔𑀡𑀇 (kaikki dump) "𑀔𑀡𑀇 (khaṇaï, खणइ) verb, transitive: to dig. Inherited from Sanskrit खनति (khanati). Cognate with Sauraseni Prakrit 𑀔𑀡𑀤𑀺" https://en.wiktionary.org/wiki/𑀔𑀡𑀇; IPA: regular Devanagari reading; stem form as the row cites verbs (पिब /piba/)
+    sux: ["𒂄", "dun"],  // English Wiktionary Sumerian 𒂄 (kaikki dump; ePSD-based readings) "𒂄 verb: to dig — reading dun" https://en.wiktionary.org/wiki/𒂄; IPA: standard Sumerological reading, as the row (𒅥 /ɡu/)
   }
 };

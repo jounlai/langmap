@@ -771,6 +771,27 @@ WORDS.ash = {
     p_tun: "plain",
     ko_em: "coy",
     juc: "plain",
+    th_isan: "daw",
+    afb: "ramad",
+    azb: "kul",
+    kr: "plain",
+    tyz: "plain",
+    ach: "plain",
+    shu: "ramad",
+    sas: "plain",
+    pag: "plain",
+    wal: "plain",
+    pnt: "plain",
+    yua: "plain",
+    xsr: "plain",
+    pdc: "asko",
+    gun: "plain",
+    shp: "plain",
+    yur: "plain",
+    adx: "plain",
+    pqm: "plain",
+    ave: "plain",
+    ja_chu: "hui",
   },
   routes: {
     asko: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *askǭ (ash, Asche, aska)","ja":"ゲルマン祖語 *askǭ (ash, Asche, aska)","ko":"게르만 조어 *askǭ (ash, Asche, aska)","zh":"原始日耳曼语 *askǭ (ash, Asche, aska)","yue":"原始日耳曼語 *askǭ (ash, Asche, aska)","vi":"tiếng German nguyên thủy *askǭ (ash, Asche, aska)","th":"ภาษาเจอร์แมนิกดั้งเดิม *askǭ (ash, Asche, aska)","id":"Proto-Jermanik *askǭ (ash, Asche, aska)","hi":"आदि-जर्मनिक *askǭ (ash, Asche, aska)","de":"urgermanisch *askǭ (ash, Asche, aska)","fr":"le proto-germanique *askǭ (ash, Asche, aska)","it":"il protogermanico *askǭ (ash, Asche, aska)","es":"el protogermánico *askǭ (ash, Asche, aska)","pt":"o protogermânico *askǭ (ash, Asche, aska)","ru":"прагерманское *askǭ (ash, Asche, aska)","uk":"прагерманське *askǭ (ash, Asche, aska)","ar":"الجرمانية الأم *askǭ (ash، Asche، aska)","he":"הפרוטו-גרמאנית *askǭ (ash, Asche, aska)","sw":"Kijerumani asilia *askǭ (ash, Asche, aska)"},
@@ -1517,5 +1538,26 @@ WORDS.ash = {
     p_tun: ["*pulńe-", "pulɲe"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 2, 347) "Proto-Tungus-Manchu: *pulńe- ... Meaning: ashes Russian meaning: зола Evenki: huleptēn Even: hultēn ... Literary Manchu: fuleŋgi Jurchen: fule-ŋi (65) ... Nanai: puńektẽ" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=ash&method_meaning=substring; IPA: Reconstruction as printed; ń = ɲ
     ko_em: ["ᄌᆡ", "tɕɛ"],  // 우리말어휘역사사전 (NIKL), 재 2 (etymNo 8850) "재 의 옛말인 ᄌᆡ 는 15세기부터 나타난다 ... 19세기에 재 로 나타나 ... 17세기 ᄌᆡ 누른 ᄉᆈᄯᅩᆼ을 ᄆᆞᆯ뢰여 블에 ᄉᆞ라 ᄌᆡ 되거든 ≪1608 언해두창집요≫ ... 18세기 ... 입 가온ᄃᆡ ᄌᆡ 업고 ≪1758 종덕신편언해≫" https://kdict.korean.go.kr/history/main/searchResultDetail?etymNo=8850; IPA: Row convention: ㆍ = ʌ (ᄇᆡ /pʌj), ㅈ = tɕ (겁질 /kəp̚t͈ɕil) [verifier: Word confirmed: ᄌᆡ is the old form of 재, with 17th-century citations (1608 언해두창집요 '블에 ᄉᆞ라 ᄌᆡ 되거든', 1613 동의보감, 1639). The IPA needs fixing. The row nearly always]
     juc: ["fuleŋi", "fuləŋi"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget), Jurchen forms after Kiyose 1977 "Proto-Tungus-Manchu: *pulńe- ... Meaning: ashes ... Literary Manchu: fuleŋgi Jurchen: fule-ŋi (65)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=ash&method_meaning=substring; IPA: Row convention e = ə (bitehe /bitəxə, lefu /ləfu); syllable hyphen dropped
+    th_isan: ["ขี้เถ้า", "kʰiː˨tʰaw˦"],  // Typhoon Isan Phonetic Dictionary 2025 (homograph entry tagged with context ขี้เถ้า) "เถ้า tʰ a w ˦ ขี้เถ้า ; ขี้ kʰ iː ˨" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon IPA; the dictionary lists this reading of เถ้า specifically for the context ขี้เถ้า (ash), unlike เถ้า ˨ in เถ้าแก่
+    afb: ["رماد", "rumaːd"],  // Rosetta Project, Gulf Arabic (afb) Swadesh list "ashes: rumaad" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: Source phonemic transcription rumaad, aa = aː. The source names Gulf Arabic (ISO afb)
+    azb: ["کۆل", "kyl"],  // English Wiktionary kül (Azerbaijani), az-variant Arabic-script spelling "{{az-variant|күл|کۆل}} * IPA [kyl] # ash (the solid remains of a fire)" https://en.wiktionary.org/wiki/kül; IPA: Wiktionary IPA
+    kr: ["bugə", "buɡə"],  // WOLD (Löhr & Wolff 2009, Central Kanuri), meaning 'the ash' "Kanuri | the ash | búgə́ | b ú/u g ə́/ɨ" https://wold.clld.org/; IPA: WOLD segments b u g ə; tones dropped and ə kept as the row does (sələm, maltə)
+    tyz: ["tâu", "təw˧˧"],  // Lương Bèn et al., Từ điển Tày–Việt (2011) "Tâu tro. ~ fầy: tro bếp. ... Tâu lình tro nóng." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Orthography: âu=əw (row thâu tʰəw˧˧), no tone mark = ˧˧
+    ach: ["buru", "buru"],  // Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009), archive.org "buru [bùrú] noun ash" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Bracketed pronunciation shows short vowels; tones left out as in the row
+    shu: ["رماد", "rumaːd"],  // SIL Chadian Arabic–English Lexicon (2016) "rumaad رماد n.coll. ash" https://archive.org/details/20241206_20241206_1441; IPA: Lexicon transcription (aa long)
+    sas: ["awuk", "awuk"],  // Rosetta Project, Sasak Swadesh List "ashes: awuk" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: List transcription
+    pag: ["dapol", "ˈdapol"],  // Rosetta Project, Pangasinan Swadesh List "ashes: dápol" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: Accent in the list marks stress (row uses the same list: all amín → ʔaˈmin)
+    wal: ["bidinta", "bidinta"],  // Rosetta Project, Wolaytta Swadesh List "ashes: bidinta" https://archive.org/download/rosettaproject_wal_swadesh-1/wal.txt; IPA: List transcription (plain, as the row's tama /tama/)
+    pnt: ["σαχτάρ", "saxˈtar"],  // Athanasiadis; Kirykopoulos; Sidiropoulos, Γλωσσικά Πόντου, via linguapontica.gr meaning ids 6743, 19895, 22279 "στάχτη, τέφρα — σαχτάρ (το) Πηγή: Λεξικό της Ποντιακής Διαλέκτου - Κηρυκόπουλος Μιλτιάδης. Προέλευση: στακτάρι (στάζω) σακτάρι ή σαχτάρι" https://linguapontica.gr/meaning/?id=19895; IPA: Regular Greek reading (χ = x before a), written stress on ά; -άρ ending like the row's λιθάρ /liˈθar/
+    yua: ["taʼan", "taʔan"],  // Aulex, Diccionario español–maya yucateco "ceniza : ta'an" https://aulex.org/es-myn/?busca=ceniza; IPA: Regular orthography, ' = ʔ (row kʼiʼikʼ /kʼiʔikʼ/)
+    xsr: ["དལ་རྩམ", "tʰaltsam"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), p.92 (S-E) / p.158 (E-S) "p.92: "དལ་རྫམ། thaltsam [n.] ash"; p.158: "ash དལ་རྫམ། thaltsam"" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription. The entry sits in the ད 'tha' (low-tone) section, and the row writes ད as tʰ (bear དོམ tʰom). Tone and underline dropped, as the row does. I read the Tibetan from the page image; the stacked letter in the second syllable is རྫ. [verifier: thaltsam 'ash' is confirmed on both pages. The PDF's Tibetan is set in TibetanMachineWeb, and the second syllable uses glyph code P. The same code is used for ར]
+    pdc: ["Esch", "ɛʃ"],  // M. B. Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924); D. Miller, Pennsylvania German Dictionary (2013) "Lambert: "esch, f, ashes. G Asche."; Miller: "esh (f). ashes"" https://archive.org/details/dictionaryofnone00lamb; IPA: Row spelling rules: short e = ɛ, sch = ʃ (Fisch /fɪʃ/). Miller's guide also gives e as in 'get'.
+    gun: ["tata rugue", "taˈta ɾuˈɡʷe"],  // Dooley, Léxico Guarani, Dialeto Mbyá (SIL 2016) "ugue nome (flexão xe- + r). 1. Cinza fofa: tata rugue cinza fofa."; IPA: tata as in the row (/taˈta/); r = ɾ; gu before e = ɡʷ (row kãgue /kãŋɡʷe/); stress final by default
+    shp: ["chiimapo", "tʃiːmapo"],  // Loriot, Lauriault & Day, Diccionario Shipibo–Castellano (ILV 1993), archive.org shipibodiccionario "chiimapo s. chiimapon [del ship. chii fuego + mapo cabeza, o mapo greda] : ceniza; Spanish index: ceniza s. f. : chiimapo" https://archive.org/download/shipibodiccionario/shipibo%20diccionario_djvu.txt; IPA: row convention ch = tʃ, ii = iː (chii /tʃiː/)
+    yur: ["pontet", "pɔntet"],  // Yurok Language Project online dictionary (UC Berkeley), lexicon record #2644 "pontet • n • ashes ... pontet son grey [literally, "like ashes"]" https://linguistics.berkeley.edu/~yurok/lexicon.php?style=query&writing=default&lx-id=2644; IPA: regular Yurok orthography as used by the row (o→ɔ, e→e; cf. mohkoh /mɔhkɔh/, leptenok /leptenɔk/)
+    adx: ["ཐལ་", "tʰa"],  // STEDT database: Tibetan (Amdo: Bla-brang), Sun 1991 ZMYY rn 204058 'ashes'; Tibetan (Xiahe), TBL rn 348215; Written Tibetan thal-ba 'dust, ashes' "Tibetan (Amdo:Bla-brang) | tha | ashes | Sun H 91 ZMYY; Tibetan (Xiahe) | tha | plant ash" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=ashes&lg=Tibetan; IPA: source transcription 'tha', with aspiration written ʰ as in the row (ཆུ /tɕʰə/); surface is the WT stem thal
+    pqm: ["sqotewamq", "skʷotewamkʷ"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "sqotewamq — noun inanimate — Definition: (residue from burning) ashes; Plural: sqotewamqiyil" https://pmportal.org/dictionary/s/sqotewamq; IPA: Regular orthography mapped the way the row already does it (q→kʷ as in sqot /skʷot/ and samaqan /samakʷan/; e written /e/ as in mehcine /mehtʃine/)
+    ave: ["𐬁𐬙𐬭𐬌𐬌𐬀", "aːtrii̯a"],  // IE-CoR (Heggarty et al. 2023), lexibank/iecor CLDF forms.csv, Avestan: Younger, meaning 'ash', lexeme 128-4-1 "128-4-1 | ātriia | phonemic aːtrii̯a | native 𐬁𐬙𐬭𐬌𐬌𐬀 | Gen. ātriiehe, stem ātriia- < *ātər-(i)ya-, derived from ātər- 'fire'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic form, as the row uses for hot (ɡarma) and see; native script taken from IE-CoR
+    ja_chu: ["灰", "ɸaɸi"],  // 精選版 日本国語大辞典 (kotobank), はい【灰】 "はい はひ 【灰】 〘名詞〙 ① 物の燃え尽きた後に残る粉状の物質。もえがら。… ②「あやしき身をばちりはひなどに人の思へる心なり」(奥義抄 1135‐44頃)" https://kotobank.jp/word/%E7%81%B0; IPA: Row's kana-based IPA for historical spelling (洗ふ→aɾaɸu, 氷→koɸoɾi, 食ふ→kuɸu), so はひ→ɸaɸi, the same as ja_heian 灰 ɸaɸi. Caveat: the dated quotation (1135–44) is late Heian. If the reviewer wants the Kamakura–Muromachi /ɸai/ from Nippo Jisho, that needs a separate source.
   }
 };

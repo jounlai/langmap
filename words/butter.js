@@ -698,6 +698,9 @@ WORDS.butter = {
     gwc: "plain",
     dtp_kzj: "manteca",
     arc: "himat",
+    mai: "smear",
+    abs: "manteca",
+    tcs: "butyrum",
   },
   family2: {
     sr: "smear",
@@ -1340,5 +1343,8 @@ WORDS.butter = {
     gwc: ["شاٞشاٞن", "ɕaːɕaːn"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "شاٞشاٞن nmasc مکھن butter" https://cloud-api.webonary.org/v1/search/entry/gawri?text=butter; IPA: Row orthography: ش = /ɕ/ (شمہ /ɕɑmɑ/), اٞ = /aː/
     dtp_kzj: ["montigaʼ", "montiɡaʔ"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "montiga' Portugese, Malay butter mentega" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=butter; IPA: Row rules: ' = ʔ (row zaaʼ /zaaʔ/), g→ɡ
     arc: ["חֶאוְתָא", "ħeʔwθaː"],  // Comprehensive Aramaic Lexicon (CAL), lemma ḥˀwh N "ḥˀwh, ḥˀwtˀ (ḥeˀwā, ḥeˀwṯā) n.f. butter — butter, thick cream; Syr, LJLA; TgProv 30:33 'butter comes from the pressings of milk'" https://cal.huc.edu/oneentry.php?lemma=x%29wh%20N&cits=all; IPA: CAL's vocalization ḥeˀwṯā (emphatic state, as the row cites nouns: מַיָּא, אִמָּא), with spirantized ṯ = θ
+    mai: ["मक्खन", "məkːʰən"],  // Yadav, Maithili-Nepali-English Dictionary; Kalyani Kosh "मक्खन [makkhan] ना. मक्खन n. butter; Kalyani Kosh 'makkhan nm ... butter, cream'" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading; geminate written ː as in the sister rows
+    abs: ["mantega", "manteɡa"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "mantega mentega: -- pung harga su nail mentega telah naik harganya" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Row rule g = ɡ (gigi /ɡiɡi/).
+    tcs: ["bata", "bata"],  // Shnukal 1988, Broken (PL C-107), dictionary "bata n. [Eng. butter] butter." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
   },
 };

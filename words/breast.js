@@ -703,6 +703,35 @@ WORDS.breast = {
     hop: "plain",
     pqm: "plain",
     okz: "plain",
+    mai: "plain",
+    es_cr: "sinus",
+    es_py: "sinus",
+    pt_mz: "sinus",
+    fr_sn: "sinus",
+    nl_be: "brusts",
+    kri: "plain",
+    dyu: "plain",
+    mos: "plain",
+    nus: "plain",
+    zne: "plain",
+    srr: "plain",
+    rue: "pirsi",
+    bdq: "plain",
+    cab: "plain",
+    kxc: "plain",
+    tcs: "susu",
+    ygr: "plain",
+    kdt: "plain",
+    bla: "plain",
+    osa: "plain",
+    nio: "plain",
+    pot: "plain",
+    atj: "plain",
+    otk: "plain",
+    xqa: "plain",
+    p_kor: "plain",
+    pkar: "plain",
+    p_aav: "plain",
   },
   routes: {
     breusta: {"color":"#2563eb","emoji":"🤱","en":"Proto-Germanic *breustą (breast, bryst, brjóst)","ja":"ゲルマン祖語 *breustą (breast, bryst, brjóst)","ko":"게르만 조어 *breustą (breast, bryst, brjóst)","zh":"原始日耳曼语 *breustą (breast, bryst, brjóst)","yue":"原始日耳曼語 *breustą (breast, bryst, brjóst)","vi":"tiếng German nguyên thủy *breustą (breast, bryst, brjóst)","th":"ภาษาเจอร์แมนิกดั้งเดิม *breustą (breast, bryst, brjóst)","id":"Proto-Jermanik *breustą (breast, bryst, brjóst)","hi":"आदि-जर्मेनिक *breustą (breast, bryst, brjóst)","de":"urgermanisch *breustą (breast, bryst, brjóst)","fr":"le proto-germanique *breustą (breast, bryst, brjóst)","it":"il protogermanico *breustą (breast, bryst, brjóst)","es":"el protogermánico *breustą (breast, bryst, brjóst)","pt":"o protogermânico *breustą (breast, bryst, brjóst)","ru":"прагерманское *breustą (breast, bryst, brjóst)","uk":"прагерманське *breustą (breast, bryst, brjóst)","ar":"الجرمانية الأم *breustą (breast، bryst، brjóst)","he":"הפרוטו-גרמאנית *breustą (breast, bryst, brjóst)","sw":"Kijerumani asilia *breustą (breast, bryst, brjóst)"},
@@ -1380,5 +1409,34 @@ WORDS.breast = {
     hop: ["piihu", "piːhɨ"],  // English Wiktionary, Hopi entry 'piihu' "piihu # breast (mammary gland)" https://en.wiktionary.org/wiki/piihu; IPA: regular orthography the row uses: ii=/iː/, u=/ɨ/ (sihu /sihɨ/)
     pqm: ["nusakonol", "nusakonol"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "nusakonol — noun animate — Definition her breast — Plural: nusakon her breasts ... Matolen utomeyakunol nusakonol. Madeline's breast is bothering her." https://pmportal.org/dictionary/n/nusakonol; IPA: Row orthography = IPA (3rd-person possessed headword, like the row's wihton 'h/ nose')
     okz: ["តោះ", "ɗɔh"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics, 2009), s.v. toḥ "toḥ /ɗɔh/. [Ang. toḥ; mod. ដោះ ṭoḥ /ɗɑh/ 'n. breast(s), udder']. 1. n. Breast (mamma). 2. n. Udder (of female animal). K.90S:2 ... dik toḥ (K.90S:2), 'milk'." https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
+    mai: ["चुच्ची", "tʃutːʃiː"],  // Yadav, Maithili-Nepali-English Dictionary "चुच्ची ना. महिलाको वक्षस्थल n. breast" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading; geminate as in the mag row's बच्चा bətːʃaː
+    es_cr: ["seno", "ˈseno"],  // en.Wiktionary seno (Spanish) via kaikki.org "seno noun … breast; sinus; IPA /ˈseno/" https://en.wiktionary.org/wiki/seno; IPA: Wiktionary IPA; same cell as es_mx/es_ve/es_gt
+    es_py: ["seno", "ˈseno"],  // en.Wiktionary seno (Spanish) via kaikki.org "seno noun … breast; sinus; IPA /ˈseno/" https://en.wiktionary.org/wiki/seno; IPA: Wiktionary IPA; same cell as es_ar/es_mx
+    pt_mz: ["seio", "ˈsɐju"],  // en.Wiktionary seio (Portuguese) via kaikki.org "seio noun … breast, bosom; IPA /ˈsɐj.u/" https://en.wiktionary.org/wiki/seio; IPA: Wiktionary European-type IPA /ˈsɐj.u/, same as pt parent cell ˈsɐju
+    fr_sn: ["sein", "sɛ̃"],  // en.Wiktionary sein (French) via kaikki.org "sein noun … breast (the chest); breast; IPA /sɛ̃/" https://en.wiktionary.org/wiki/sein; IPA: Wiktionary IPA; same as fr/fr_af/fr_ci
+    nl_be: ["borst", "bɔrst"],  // en.Wiktionary borst (Dutch) via kaikki.org "borst noun … chest, thorax; breast; IPA /bɔrst/" https://en.wiktionary.org/wiki/borst; IPA: Wiktionary IPA; same as nl parent
+    kri: ["bɔbi", "bɔbi"],  // Peace Corps Krio Language Manual (archive.org micro_IA41155169_0257) "'bohbi - breasts'; 'to nurse, to suckle (gi bohbi)' (manual's oh = standard ɔ)" https://archive.org/details/micro_IA41155169_0257; IPA: Manual's oh spelling = /ɔ/; written in standard Krio orthography as the row; no stress mark as row's bɔta
+    dyu: ["siin", "siːn"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "siin [í] :: sein, mamelle | breast, teat, udder — 'Allaiter. To breast-feed.'; GATITOS 'breast siin'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=mamelle; IPA: Doubled vowel = long as the row's duuru dúːru, naani naːni, guun ɡuːn
+    mos: ["bĩisri", "bĩːsri"],  // SIL Webonary Mooré dictionary + GATITOS en_mos.tsv "bĩisri 1 :: sein, mamelle | breast, teat, udder; GATITOS 'breast bĩisri'" https://cloud-api.webonary.org/v1/search/entry/moore?text=sein; IPA: Row rule: doubled vowel long, as the row's bĩis-kaam bĩːskaːm
+    nus: ["thin", "t̪in"],  // Rosetta Project, Nuer Swadesh List "breast: kaw; breast: thin" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Nuer orthography th = dental t̪, as in the row (math /mat̪/, jith /ɟit̪/)
+    zne: ["momuse", "momuse"],  // Rosetta Project, Zande Swadesh List "breast: mamuse; breast: momuse; breast: momuse" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Source transcription (the form the list gives twice)
+    srr: ["ɗen", "ɗɛn"],  // Rosetta Project, Serer-Sine Swadesh List "breast: ɗɛn" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Source transcription; the row writes ɛ as e in the surface (wer /wɛr/, fop /fɔp/)
+    rue: ["пёрсо", "ˈpjorso"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012, 'груд|ь =груди; *женская ~ь =пёрсо' "груд|ь =груди; *женская ~ь =пёрсо; грудь (редк); ціцка (разг)" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading; ё = ʲo; penultimate stress [verifier: The word is confirmed, and the file's label (乳房, 🤱) means the female breast, which is exactly this sense. I changed пё to pj to match the row's пять pjatʲ.]
+    bdq: ["toh", "tɔh"],  // Banker et al. 1979 Bahnar Dictionary via SEAlang MKCD (Ban1979:C:341-1) "Ban1979:C:341-1 | tɔh | toh | breast | Bahnar [Pleiku]" http://sealang.net/monkhmer/dictionary/; IPA: Phonemic tɔh in source; matches the row's milk cell đak toh /ɗaːk tɔh/
+    cab: ["uri", "uɾi"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary (Garifuna–English–Spanish page with breast, breast / pecho, tetas) "uri (u-ri), n. — breast, n. — pecho, n.; uri (u-ri), n. — breast, n. — tetas, n." https://archive.org/details/garudia; IPA: Regular orthography, r = ɾ as the row writes it (beru /beɾu/)
+    kxc: ["ama", "ama"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "ama (M) amaɗɗaa ‘breast’" https://hdl.handle.net/1887/20681; IPA: Practical orthography, surface = IPA
+    tcs: ["susu", "susu"],  // Shnukal 1988, Broken (PL C-107) "susu1 n. [PPE. from Samoan susu 'breast'] breast; baby's bottle. ... English index: breast, the susu1"; IPA: Phonemic orthography; same as row milk susu /susu/
+    ygr: ["duna", "duna"],  // Renck 1977, Yagaria Dictionary (PL C-37) "duna n 1 breast, milk, nipple (male and female). English index: breast — duna"; IPA: Phonemic orthography; same as row milk duna /duna/
+    kdt: ["tɔh", "tɔh"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:2441 and Sid2005~1176-1 "tɔh — breast | Kui Pra1978:C:2441" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription
+    bla: ["mónnikis", "mónːikis"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | mónnikis | {breast} udder, teat, Latin: Mamma" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row rule: doubled consonant → long (pakóyittsi → pakójitːsi)
+    osa: ["paazé", "paːzé"],  // Osage dictionary (Webonary, slug 'osage') "𐓄𐒰𐓒𐒷 𐓄𐒰̄𐓒𐒷́ noun 1 breast 2 udder 3 mamma or female breast" https://cloud-api.webonary.org/v1/search/entry/osage?text=breast; IPA: pronunciation field: PA A(macron = long) ZA E(acute)
+    nio: ["ними", "nimi"],  // Kosterkina, Momde & Zhdanova, Nganasan–Russian dictionary (2001), as digitised in GiellaLT lang-nio ALL_niorus_incoming.xml "ними 1) женская грудь; 2) молоко" https://github.com/giellalt/lang-nio/blob/main/src/fst/morphology/incoming/ALL_niorus_incoming.xml; IPA: Same word and IPA as the row's existing ними /nimi/ cell (NorthEuraLex transcription)
+    pot: ["nonagen", "nonaɡən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation); en.wiktionary -nonagën as second source "breast | Noun | nonagen; breast feed someone she does | VTA | nona (Wiktionary: -nonagën 'nipple, teat; breast, udder' /-no.na.kʌn/)" https://www.potawatomidictionary.com/; IPA: Regular row orthography: e = ə, g = ɡ
+    atj: ["tcitcic", "tʃitʃiʃʷ"],  // French Wiktionary, Atikamekw entry tcitcic (kaikki.org frwiktionary Atikamekw extract) "tcitcic \tcitcicʷ\ — nom — mamelle, sein." https://fr.wiktionary.org/wiki/tcitcic; IPA: Source pron with row orthography tc = tʃ, c = ʃ and final ʷ as the row marks it (mitcitcin /mitʃitʃinʷ/)
+    otk: ["𐰢𐰃𐰏", "emiɡ"],  // StarLing Turkic etymology database (Starostin, /data/alt/turcet), entry Proto-Turkic *em-ig "Proto-Turkic: *em-ig, *em-ček Meaning: 1 breast (fem.) 2 to suck 3 nipple ... Old Turkic: emig 1 (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=breast&method_meaning=substring; IPA: The Old Uyghur form emig, written in runes by the row's own rule (vowel-initial e left unwritten as in 𐰼 er, then m + i + g²), as the row did for øtmek. The row writes g as ɡ (bitiɡ).
+    xqa: ["emig", "emiɡ"],  // StarLing Turkic etymology database (/data/alt/turcet), entry *em-ig, citing Mahmud al-Kashgari (MK) "Meaning: 1 breast (fem.) 2 to suck 3 nipple ... Karakhanid: ẹm- 2 (MK), ẹmig 1 (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=breast&method_meaning=substring; IPA: Kashgari's ẹmig. The closed ẹ is written e, as in the row's erkek (from *ẹr-kek), and g is written ɡ (bitig /bitiɡ).
+    p_kor: ["*cyəc", "tʃjətʃ"],  // Starostin, StarLing koret (EDAL), Nam 426, KED 1460 "Proto-Korean: *čjǝ́č Meaning: breast (f.) Russian meaning: грудь (женская) Modern Korean: čǝt [čǝč] Middle Korean: čjǝ́s" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=breast&method_meaning=substring; IPA: Starostin's notation with the accent dropped; č written c (IPA tʃ) and ǝ written ə, as in the row's existing *cʌy /tʃʌj/ from *čắi. [verifier: Reopened StarLing: *čjǝ́č 'breast (f.)', modern čǝt, Middle Korean čjǝ́s. Confirmed. The fix is to the surface spelling only: the row writes the glide as y, not]
+    pkar: ["*ʒuʒu-", "dzudzu"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 235 and Fähnrich EWK 481 "Proto-Kartvelian: *ʒuʒu- Russian meaning: женская грудь English meaning: breast (of woman) Georgian: ʒuʒu Megrel: ʒuʒu" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=breast&method_meaning=substring; IPA: ʒ written as dz, following the row (*ʒec₁xl- /dzetsxl).
+    p_aav: ["*tolh", "tolh"],  // Peiros, Austroasiatic etymology database (Tower of Babel, aaet), refs Kh 758; VHL 263; Shorto S-165 "Proto-Austro-Asiatic: *tolh Meaning: breast ... Proto-Katuic: *toh Proto-Bahnaric: *toh Khmer: ṭaoh < OK toh ... Proto-Monic: *tɔh Proto-Palaungic: *tɨlh Proto-Aslian: *tuh" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=breast&method_meaning=substring; IPA: Reconstruction notation as printed. The row already uses Peiros aaet forms (bear *kaw / *gaw).
   }
 };

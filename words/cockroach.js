@@ -552,6 +552,11 @@ WORDS.cockroach = {
     rue: "plain",
     toj: "plain",
     tkl: "plain",
+    ach: "plain",
+    teo: "plain",
+    bdq: "plain",
+    ho: "plain",
+    cab: "plain",
   },
   family2: {
     dtp_kzj: "sipes",
@@ -1061,5 +1066,10 @@ WORDS.cockroach = {
     rue: ["шваб", "ʃvab"],  // И. Керча, Русско-русинский словарь (2012), archive.org RussianRusyn2012 (vol. 2), entry таракан ""таракан (зоол Blattoidea) =шваб; кухнёвый хробак"; "таракан|ий =швабськый"" https://archive.org/details/RussianRusyn2012; IPA: Monosyllable, regular Cyrillic reading (ш = ʃ, в = v); no final devoicing written, as row's хлїб /xlʲib, бріх
     toj: ["lach", "latʃ"],  // Lenkersdorf, Diccionario español–tojolabal (2010) "cucaracha. lach. - Cucaracha grande. tewal." https://www.rebelion.org/docs/123767.pdf; IPA: ch=/tʃ/ as in the row's chan /tʃan/
     tkl: ["mogamoga", "moŋamoŋa"],  // POLLEX-Online, Tokelauan (Simona, Sma), PN.MOGAMOGA "PN.MOGAMOGA | Mogamoga | Cockroach | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography, g = /ŋ/ (the same convention as the existing Niuean mogamoga /moŋamoŋa/ cell)
+    ach: ["nyenye", "ɲeɲe"],  // Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009) "nyenye [nyényé] noun cockroach" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: ny=ɲ; short vowels per bracket; tones left out
+    teo: ["ejekelo", "eɟekelo"],  // Kitching, A Handbook of the Ateso Language (1915) "ejekelo, s., cockroach; English-Ateso: cockroach, ejekelo" https://archive.org/details/handbookofatesol00kitc; IPA: Orthography; j=ɟ as in the row (ejok eɟok, akeju akeɟu)
+    bdq: ["lu-la", "luːlaː"],  // Banker et al. 1979 Bahnar Dictionary via SEAlang MKCD (Ban1979:C:459-1) "Ban1979:C:459-1 | luu-laa | lu-la | cockroach | Bahnar [Pleiku] (also Golar)" http://sealang.net/monkhmer/dictionary/; IPA: Phonemic luu-laa in source; long vowels as ː, hyphen kept in surface only (as row's drŏ-nglo /drɔʔŋlɔː/)
+    ho: ["paro", "paro"],  // A Dictionary of Police Motu (SIL, 1961), English–Police Motu and Police Motu–English sections "cockroach: pitopito (Cent.), paro" https://archive.org/details/police-motu; IPA: Phonemic orthography, surface = IPA as the row does; pitopito is marked as the Central dialect form, so paro is the general form [verifier: Word confirmed. English side: 'cockroach: pitopito (Cent.), paro'. The Motu–English side also has it: the OCR reads 'para: cockroach (Cent.)', but the entry sor]
+    cab: ["fudi", "fudi"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary (Spanish–Garifuna–English page) "cucaracha, n. — fudi (fu-di), n. — cockroach, n.; cucaracha, n. — fudi (fu-di), n. — roach, n." https://archive.org/details/garudia; IPA: Regular orthography, surface = IPA
   },
 };

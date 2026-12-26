@@ -688,6 +688,16 @@ WORDS.cold = {
     pban: "plain",
     p_tun: "plain",
     pmh: "plain",
+    pcm: "kaldaz",
+    hne: "thandha",
+    bgc: "thandha",
+    syl: "thandha",
+    arq: "barid",
+    kri: "kaldaz",
+    dyu: "plain",
+    ctu: "plain",
+    yuy: "kojiten",
+    uby: "plain",
   },
   family2: {
     mr: "plain",
@@ -1339,5 +1349,15 @@ WORDS.cold = {
     pban: ["*-póda", "-póda"],  // Bantu Lexical Reconstructions 3 (BLR3) main 2589, and Wiktionary Reconstruction:Proto-Bantu/-póda "BLR3: MAIN | 2589 | *-pód- | H | V | be cold, cool down; be quiet | zones A B D E F G H J K L M N P R S. Wiktionary: *-póda verb 'to be cold; to cool down; to be quiet'" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR/Wiktionary notation; the verb form with final -a, as the row writes verbs (*-dɪ́a eat, *-kúa die). Proto-Bantu has no separate adjective for this
     p_tun: ["*gil-", "ɡil"],  // Starostin, StarLing Tungus-Manchu etymology database (tunget; ТМС 1, 151) "Proto-Tungus-Manchu: *gil- ... Meaning: cold Russian meaning: холодный Evenki: gildi ... Udighe: gilihi" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&first=1&text_meaning=cold&method_meaning=substring; IPA: Reconstruction notation as printed
     pmh: ["सीअल", "siːala"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 907 (DSAL) "सीअल sīala पुं शीतल ... ३ वि. ठंढा (हे ३, १०; कुमा; गउड; रयण ५७)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%B8%E0%A5%80%E0%A4%85%E0%A4%B2&searchhws=yes; IPA: Regular Devanagari reading as in the row (ī = iː)
+    pcm: ["kold", "kold"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Matthew 10:42; Revelation 3:15 "anybody wey give kold wota to di pesin wey small pass ...; Yu nor dey hot or kold." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: Naijá spelling read phonemically, o = o (stone ston, rainbow renbo)
+    hne: ["ठंडा", "ʈʰəɳɖaː"],  // Chhattisgarhi Bible (eBible hne), Matthew 10:42; Revelation 3:15 "एक गिलास ठंडा पानी पीये बर देथे; तुमन न तो ठंडा हवव अऊ न तात।" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading (hi ठंडा ʈʰəɳɖaː)
+    bgc: ["ठंडा", "ʈʰəɳɖaː"],  // Haryanvi Bible (eBible bgc), Matthew 10:42 "सिर्फ एक कटोरा ठंडा पाणी पियावैगा" https://ebible.org/find/details.php?id=bgc; IPA: Regular Devanagari reading (hi/pa ʈʰəɳɖaː)
+    syl: ["ঠান্ডা", "ʈanɖa"],  // Sylheti Bible, Bengali script (eBible syl), Revelation 3:15; Genesis 8:22 "তুমরা অইলায় না ঠান্ডা, না গরম।" https://ebible.org/find/details.php?id=syl; IPA: The row's Sylheti reading: aspirates are lost (ভালা bala, ধলা dɔla), so ঠ = ʈ
+    arq: ["بارد", "baːrəd"],  // Algerian Arabic New Testament (eBible arq), Matthew 10:42; Revelation 3:15 "واللي يَعطي كاس ما بارَد لواحَد من هاد الصْغار؛ ما راك لا بارَد لا سْخون" https://ebible.org/find/details.php?id=arq; IPA: Vowelled spelling in the source (بارَد), short vowel ə as in the row (ʃrəb, ħmər)
+    kri: ["kol", "kol"],  // Peace Corps Krio Language Manual + GATITOS en_kri.tsv "Manual vocabulary: '6. kol - cold'; 'A lehk kol bia - I like cold beer'; GATITOS 'cold kol'" https://archive.org/details/micro_IA41155169_0257; IPA: Krio phonemic spelling
+    dyu: ["sumanin", "sumanin"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "sumanin :: froid | cold; eau fraîche | cold water; GATITOS 'cold nɛnɛ, sumanin, mura'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=froid; IPA: Dyula orthography as row (sanin sanin)
+    ctu: ["tsäñä", "tsɨɲɨ"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), MDF source (github ianvcaldas/chol-dictionary chol_to_sp.txt), and the archive.org scan "\lx tsäñä \cg adj \tl frío \oi Yom mi awotsañ tsäñä ja' tyi sa'. \to Debes ponerle agua fría al pozol." https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: Row rules: ä=ɨ, ñ=ɲ (kʼiñ /kʼiɲ/, yäjyäx /jɨhjɨʃ/), ts=ts
+    yuy: ["kyyten", "kyːten"],  // Nugteren 2011, Mongolic phonology and the Qinghai-Gansu languages (LOT 289), lexicon entry *köiten 'cold' "*köiten 'cold'. ... EYu küten B72, kü:ten J101b." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: Junast (J) transcription kü:ten. The row follows J and writes ü as y and long vowels doubled (left = dʒyyn /dʒyːn, from J ǰü:n).
+    uby: ["čəqʼa", "tʃʰəqʼa"],  // English Wiktionary, Ubykh entry чыҟа, citing Vogt (1963) Dictionnaire de la langue oubykh, p. 106 "чыҟа — Pronunciation: IPA [tʃʰəqʼa]; Adjective: cold; References: R:uby:Vogt page=106" https://en.wiktionary.org/wiki/чыҟа; IPA: IPA stated on the entry. Romanization čəqʼa follows the row's Latin transcription (cf. horse čʰə /tʃʰə).
   }
 };

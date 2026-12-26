@@ -414,6 +414,9 @@ WORDS.culture = {
     kok: "refine",
     rm: "till",
     bm: "plain",
+    loz: "plain",
+    tyv: "till",
+    rmf: "plain",
   },
   routes: {
     till: {"color":"#dc2626","emoji":"🌾","en":"tilling the field, sowing (culture, մշակույթ, çand)","ja":"畑を耕すこと・種まき（culture、մշակույթ、çand）","ko":"밭 갈기, 씨 뿌리기 (culture, մշակույթ, çand)","zh":"耕田、播种（culture、մշակույթ、çand）","yue":"耕田、撒種（culture、մշակույթ、çand）","vi":"cày ruộng, gieo hạt (culture, մշակույթ, çand)","th":"การไถพรวนดิน หว่านเมล็ด (culture, մշակույթ, çand)","id":"menggarap ladang, menabur benih (culture, մշակույթ, çand)","hi":"खेत जोतना, बीज बोना (culture, մշակույթ, çand)","de":"das Feld bestellen, säen (culture, մշակույթ, çand)","fr":"labourer la terre, semer (culture, մշակույթ, çand)","it":"lavorare la terra, seminare (culture, մշակույթ, çand)","es":"labrar la tierra, sembrar (culture, մշակույթ, çand)","pt":"lavrar a terra, semear (culture, մշակույթ, çand)","ru":"возделывание земли, посев (culture, մշակույթ, çand)","uk":"обробіток землі, сівба (culture, մշակույթ, çand)","ar":"حراثة الأرض والبذر (culture، մշակույթ، çand)","he":"עיבוד האדמה, זריעה (culture, մշակույթ, çand)","sw":"kulima shamba, kupanda mbegu (culture, մշակույթ, çand)"},
@@ -778,6 +781,9 @@ WORDS.culture = {
         kok: "loan",
         rm: "loan",
         bm: "own",
+        loz: "plain",
+        tyv: "loan",
+        rmf: "plain",
       },
       family2: {
         tl: "own",
@@ -1139,6 +1145,9 @@ WORDS.culture = {
         kok: "samskr",
         rm: "kultur",
         bm: "plain",
+        loz: "plain",
+        tyv: "kultur",
+        rmf: "plain",
       },
       family2: {
         tl: "plain",
@@ -1502,5 +1511,8 @@ WORDS.culture = {
     kok: ["संस्कृताय", "sə̃skɾitaːj"],  // English Wiktionary (via kaikki.org Konkani dump), entry संस्कृताय "संस्कृताय noun [sə̃skɾitɑːj] — culture; संस्कृत + -आय; compare संस्कृती" https://en.wiktionary.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BE%E0%A4%AF; IPA: Wiktionary IPA, with ɑː written aː as the row writes long a (आवय /aːʋəj)
     rm: ["cultura", "kulˈtura"],  // Pledari Grond, Rumantsch Grischun, search 'Kultur' "Kultur → cultura; Amt für Kultur Graubünden → Uffizi da cultura dal Grischun" https://www.pledarigrond.ch/rumantschgrischun/; IPA: RG orthography, c before u = /k/, penultimate stress
     bm: ["dɔnko", "dɔnko"],  // English Wiktionary, Bambara entry 'dɔnko' (kaikki.org extract); derived from dɔn 'to know' [dɔ̃˦] "dɔnko noun — culture, knowledge" https://en.wiktionary.org/wiki/d%C9%94nko; IPA: Bambara spelling is phonemic and the row leaves tone unmarked (ji /dʒi, tasuma /tasuma)
+    loz: ["sizo", "sizo"],  // Dikishinali ya SiLozi-SiLozi (2010), archive.org item SiLozi "sizo n. (li-) muinelo woo batu ba mushobo ulimung'wi bapilile ka wona kuzwa kwa simuluho mi mane basapila ona cwalo ... kulatelela kapa kubuluka miila yeama bupilo bwabona [the way of life a people has lived by since its" https://archive.org/details/SiLozi; IPA: Regular orthography, one letter per phoneme
+    tyv: ["культура", "kulʲˈtura"],  // Tenishev (ed.), Тувинско-русский словарь (1968), entry килдис "килдис отдел; саң-хөө килдизи финансовый отдел; культура килдизи отдел культуры." https://archive.org/details/tenishev_er_red_tuvinskorusskii_slovar; IPA: Russian loan read regularly from the Cyrillic, with the Russian stress kept, as in the row's loans (экономика ekonoˈmika, помидор pomiˈdor).
+    rmf: ["kulttures", "ˈkultːures"],  // Giellatekno/GiellaLT Kalo Finnish Romani lexicon (lang-rmf, nouns.lexc) "kulttures:kulttur ES "kulttuuri" ;" https://github.com/giellalt/lang-rmf/blob/main/src/fst/morphology/stems/nouns.lexc; IPA: Regular row orthography: initial stress, double consonant = geminate (as glimmos /ɡlimːos/), double vowel = long
   }
 };

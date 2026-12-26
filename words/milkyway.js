@@ -494,6 +494,9 @@ WORDS.milkyway = {
     ab: "other",
     st: "other",
     dsb: "birds",
+    lus: "other",
+    ctu: "other",
+    yur: "other",
   },
   routes: {
     milk: {"color":"#2563eb","emoji":"🥛","en":"milk","ja":"乳","ko":"젖","zh":"乳汁","yue":"奶","vi":"sữa","th":"น้ำนม","id":"susu","hi":"दूध","de":"Milch","fr":"lait","it":"latte","es":"leche","pt":"leite","ru":"молоко","uk":"молоко","ar":"حليب","he":"חלב","sw":"maziwa"},
@@ -931,5 +934,8 @@ WORDS.milkyway = {
     ab: ["Асар Рымҩа", "asar rəmɥa"],  // Abkhaz Wikipedia article 'Асар Рымҩа' "'''Асар Рымҩа''' — Адгьыли Амратә системеи ахьыҟоу агалактика ауп." IPA: row rule ы=ə, ҩ=ɥ (абаҩ /abaɥ)
     st: ["Molala", "molala"],  // Freelang English-Sesotho online dictionary; RASC World Asterisms Project vol. 4, World Milky Way Names List v2025.2 (C. Ennis) "Freelang: Milky Way Molala | RASC: '... Spends the Night Molala Sesotho'" https://www.freelang.net/online/sesotho.php; IPA: Regular Sesotho orthography, as the row
     dsb: ["ptaškowa droga", "ˈptaʃkɔwa ˈdrɔɡa"],  // Starosta/Hannusch/Bartels, Deutsch-Niedersorbisches Wörterbuch (DNW) "Milchstraße — ptaškowa droga f 3" https://www.dolnoserbski.de/dnw/woerterbuch/milchstrasse; IPA: Row's cells: droga /ˈdrɔɡa/ (road), ptašk /ptaʃk/ (bird); -owa per głowa /ˈɡwɔwa/
+    lus: ["thlasik kawng", "tlʰasik kɔŋ"],  // J. H. Lorrain & F. W. Savidge, A Grammar and Dictionary of the Lushai Language, 1898 (archive.org grammardictionar00lorr): 'Thla-shik kong, (s.) the milky-way.' "Thla-shik kong, (s.) the milky-way. ... Milky-way, (s.) thla-shik kong. [and: Thla-shik, (s.) the cold weather]"; IPA: The 1898 spelling is converted to modern Mizo spelling: old sh = modern s, old o = modern aw. This gives thlasik 'cold season' + kawng 'road' (Wiktionary: kawng 'road, path'). The IPA follows the row: thl → /tʰl/ (thlâwk /tʰlɔːk/), aw → /ɔ/ (thing kawr /tʰiŋ kɔr/). FLAG: the modern spelling is inferred from the old one. [verifier: Lorrain & Savidge 1898 (archive.org grammardictionar00lorr djvu text) has 'Thla-shik kong, (s.) the milky-way' and 'Milky-way, (s.) thla-shik kong', with Thla-s]
+    ctu: ["Paʼas lum", "paʔas lum"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV, 3rd ed.), MDF source and archive.org scan "\lx Pa'as lum \tl Vía Láctea; Spanish side: \lxi Vía Láctea \cgi f \tli Pa'as lum; scan: 'Pa'as Lum Via Lactea'" https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/sp_to_chol.txt; IPA: Row rule: ' = ʔ (chuʼ /tʃuʔ/); other letters have their face value
+    yur: ["soʼoo ʼwe-laay", "ʂɔʔɔː ʔwelaːj"],  // Yurok Language Project (UC Berkeley), online Yurok dictionary (lexicon.php) "so'oo ghost, skeleton, spirit ... so'oo 'we-laay Milky Way" https://linguistics.berkeley.edu/~yurok/lexicon.php; IPA: The row's rules: s→ʂ (snake leyes /lejeʂ/), oo→ɔː (tree tepoo /tepɔː/), aa→aː, ʼ→ʔ, and the hyphen dropped (daughter ʼne-meʼy /ʔnemeʔj/)
   },
 };

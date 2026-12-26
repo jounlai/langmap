@@ -361,6 +361,12 @@ WORDS.economy = {
     nbl: "plain",
     gcf: "household",
     rcf: "household",
+    th_isan: "best",
+    dyu: "plain",
+    ti: "plain",
+    fkv: "household",
+    chr: "plain",
+    pot: "plain",
   },
   family2: {
     sr: "household",
@@ -675,6 +681,12 @@ WORDS.economy = {
         nbl: "plain",
         gcf: "loan",
         rcf: "loan",
+        th_isan: "learned",
+        dyu: "plain",
+        ti: "plain",
+        fkv: "loan",
+        chr: "plain",
+        pot: "plain",
       },
       family2: {
         cs: "own",
@@ -985,6 +997,12 @@ WORDS.economy = {
         nbl: "plain",
         gcf: "econ",
         rcf: "econ",
+        th_isan: "plain",
+        dyu: "plain",
+        ti: "plain",
+        fkv: "econ",
+        chr: "plain",
+        pot: "plain",
       },
       family2: {
         cs: "gospod",
@@ -1296,5 +1314,11 @@ WORDS.economy = {
     nbl: ["umnotho", "umnotʰo"],  // South African Government, isiNdebele speech page (gov.za/nr/speeches/minister-gugile-nkwint-economic-sectors-employment-and-infrastructure-development-cluster); also the Multilingual Parliamentary Political Terminology List (ngokomnotho, ighinga lezomnotho) "black economic empowerment ... IsiNdebele ukuthuthukiswa kwabanzima ngokomnotho" https://archive.org/details/multilingual-parliamentary-political-terminology-list-south-africa; IPA: Noun umnotho, inside ngoko-mnotho 'economically'. Row conventions: th=tʰ (ithambo /itʰambo/). [verifier: The parliamentary list only has the word inside compounds (ngokomnotho). The isiNdebele gov.za page has the bare noun: 'Umnotho wephasi solo usaqalene namawuruw]
     gcf: ["lékonomi", "lekonomi"],  // French Wiktionary, translation table of économie (Guadeloupean Creole) "{{trad|gcf|lékonomi}} {{trad|gcf|ékonomi}}" https://fr.wiktionary.org/wiki/économie; IPA: Phonemic GEREC orthography as in the row (difé /dife/): é=/e/, other letters one to one
     rcf: ["lékonomi", "lekonomi"],  // French Wiktionary, translation table of économie (Réunion Creole) "{{trad|rcf|lékonomi}}" https://fr.wiktionary.org/wiki/économie; IPA: Phonemic Réunion Creole spelling as in the row (dofé /dofe/): é=/e/, other letters one to one
+    th_isan: ["เศรษฐกิจ", "seːt̚˨tʰaʔ˨˦kit̚˨˦"],  // Typhoon (SCB 10X) Isan phonetic dictionary 2025 (Isan headword list) "เศรษฐกิจ s eː t̚ ˨ . tʰ a ʔ ˨˦ . k i t̚ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA, syllables joined like the row's culture วัฒนธรรม
+    dyu: ["sɔrɔ", "sɔrɔ"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "sɔrɔ 1 :: économie, gain | economy, gain; GATITOS 'economy sɔrɔ'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=%C3%A9conomie; IPA: Dyula orthography as row
+    ti: ["ቁጠባ", "kʼutʼɐba"],  // GATITOS en_ti.tsv "economy ቁጠባ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ti.tsv; IPA: Regular fidel reading (ቁ kʼu, ጠ tʼɐ, ባ ba); ejectives with ʼ as row's ጽቡቕ tsʼɨbuxʼ; gemination not shown in script
+    fkv: ["ökonomia", "ˈøkonomiɑ"],  // Kven–Norwegian dictionary (Giellatekno / Kainun institutti), giellalt dict-fkv-nob N_fkvnob.xml "<l pos="N">ökonomia</l> → <t pos="N">økonomi</t> (also <l>ökonomii</l> → økonomi; <l>rahahuusholi</l> → økonomi)" https://github.com/giellalt/dict-fkv-nob/blob/main/src/N_fkvnob.xml; IPA: Regular Finnic orthography as row uses it: initial stress, a → ɑ (kaula /ˈkɑulɑ/), ö = ø
+    chr: ["ᎠᎵᏏᏅᏙᏗ", "alisinə̃dodi"],  // Cherokee-English Dictionary online (cherokeedictionary.net, noq word list) "noq | ᎠᎵᏏᏅᏙᏗ | alisinvdodi | economy" https://www.cherokeedictionary.net/jsonsearch/en/economy; IPA: Romanization with v = ə̃ as the row writes it; tone and length not given in the source (like the row's bat cell)
+    pot: ["azhtongéwen", "aʃtoŋɡewən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation), English-to-Potawatomi list via site API "economy | Noun | azhtongéwen" https://www.potawatomidictionary.com/; IPA: Regular row orthography: zh = ʒ, é = e, e = ə, ng before g-sound = ŋɡ (ngiye /ŋɡijə/) [verifier: The site has 'economy | Noun | azhtongéwen'. I changed the IPA from aʒ- to aʃ- because the row writes zh as ʃ (zhonya /ʃonja/), and zh is voiceless before t any]
   }
 };

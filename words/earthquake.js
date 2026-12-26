@@ -756,6 +756,10 @@ WORDS.earthquake = {
     pnt: "shake",
     szl: "earth",
     crk: "plain",
+    zh_jh: "earth",
+    zh_db: "earth",
+    nyo: "plain",
+    chr: "plain",
   },
   family2: {
     ar_lb: "zalzala",
@@ -1460,5 +1464,9 @@ WORDS.earthquake = {
     pnt: ["σεισμός", "siˈzmos"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 17435 "σεισμός (ο) [Ουσιαστικό] Προφορά: σεισμός — ο κλονισμός του εδάφους της γης; Προέλευση: Από το αρχαιοελληνικό σεισμός" https://linguapontica.gr/word/?id=17435; IPA: Regular Greek orthography (ει = i, σ before μ voiced z), accent marks stress
     szl: ["trzyńśyńy źymje", "tʂɪɲˈɕɪɲɪ ˈʑɪmjɛ"],  // Russian Wiktionary 'землетрясение' translation table (Силезский) "|szl=[[trzyńśyńy źymje]]" https://ru.wiktionary.org/wiki/землетрясение; IPA: Regular Silesian orthography (trz = tʂ, ń = ɲ, ś = ɕ, y = ɪ as row's ôgyń ˈwɔɡɪɲ), penultimate stress
     crk: ["ᓇᓇᒪᐢᑭᐸᔨᐤ", "nanamaskipajiw"],  // itwêwina Plains Cree dictionary, citing the Alberta Elders' Cree Dictionary (LeClaire & Cardinal 2002) "nanamaskipayiw — an expression used to indicate an earthquake or tremor and means "the ground trembles." (Plains). alt. nanamahcipayiw (Northern) AECD" https://itwewina.altlab.app/search?q=earthquake; IPA: SRO is phonemic (y=j). Syllabics na-na-ma-s-ki-pa-yi-w spelled with the row's final ᐢ and ᐤ (ᐃᐢᑯᑌᐤ). Note: the source calls it an expression ('the ground trembles'), not a noun
+    zh_jh: ["地震", "ti˦˦ tʂə̃˦˦"],  // en.wiktionary 地震 zh-pron (Nanjing) + Module:dialect synonyms/zh/地震 (Nanjing) "Nanjing Pinyin: dīzhēn; Nanjing Pinyin (numbered): di4 zhen4; Sinological IPA: /ti⁴⁴ ʈ͡ʂə̃⁴⁴/; dial-syn ["Nanjing"] = { "地震", "地動", "鰲魚翻身", ... }" https://en.wiktionary.org/wiki/地震; IPA: Wiktionary Nanjing Sinological IPA; 44 = row's 去聲 ˦˦ (大 ta˦˦); ʈ͡ʂ written tʂ as row (蟑螂 tʂã); MCPDict 南京總合 agrees (地 t i ④44, 震 tʂ əŋ ④44)
+    zh_db: ["地震", "ti˥˧ tʂən˥˧"],  // en.wiktionary Module:dialect synonyms/zh/地震 (Harbin) + MCPDict 哈尔滨.tsv "["Harbin"] = { "地震" }; MCPDict 哈尔滨: t[5]地弟第递...; tʂ[5]阵振震赈... (final ən)" https://en.wiktionary.org/wiki/Module:dialect_synonyms/zh/地震; IPA: MCPDict Harbin: both syllables tone [5] = 去聲 53, written ˥˧ as the row (大 ta˥˧, 经济 tɕi˥˧); final ən from the table
+    nyo: ["omusisa", "omusisa"],  // H. E. Maddox, An Elementary Lunyoro Grammar (1902), English–Lunyoro vocabulary "Earthquake, s., omusisa." https://archive.org/details/anelementarylun00maddgoog; IPA: Regular Runyoro orthography, read the way the row reads it (amaizi /amaizi).
+    chr: ["ᎦᏙ ᎠᎵᏖᎸᎮᏍᎬ", "ɡado alitelə̃hesɡə̃"],  // Cherokee English Dictionary (cherokeedictionary.net), Consortium Word List entry; also the Cherokee line of the English Wiktionary 'earthquake' translation table "Source: Consortium Word List — English: earthquake — Cherokee Syllabary/Phonetic: ᎦᏙ ᎠᎵᏖᎸᎮᏍᎬ gado alitelvhesgv" https://www.cherokeedictionary.net/newSearch/dictionary/newSearchForm?englishSearch=earthquake; IPA: Romanization gado alitelvhesgv read with the row's broad rules (v = /ə̃/, g = /ɡ/, as in rain ᎠᎦᏍᎬ /aɡasɡə̃/)
   },
 };

@@ -626,6 +626,8 @@ WORDS.china = {
     st: "cina",
     xh: "cina",
     afb: "cina",
+    dyu: "cina",
+    nhw: "cina",
   },
   family2: {
     bo: "zhongguo",
@@ -1198,5 +1200,7 @@ WORDS.china = {
     st: ["Tjhaena", "tʃʰaena"],  // Freelang English-Sesotho online dictionary; de.wiktionary China, translation table "Freelang: China Tjhaena | de.wiktionary China: {{Ü|st|Tjhaena}}" https://www.freelang.net/online/sesotho.php; IPA: Row rule tjh = tʃʰ (tjhelete tʃʰelete, ntjha ntʃʰa)
     xh: ["iShayina", "iʃajina"],  // Xhosa Wikipedia article IShayina "{{DISPLAYTITLE:iShayina}} ... '''IShayina''' 中华人民共和国 Zhōnghuá Rénmín Gònghéguó" https://xh.wikipedia.org/wiki/IShayina; IPA: Regular Xhosa orthography sh = ʃ, y = j, as the row (iJapan idʒapan); the zu row's same word iShayina iʃaˈjina
     afb: ["الصين", "sˤsˤiːn"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon "ssiin الصين 1. China" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription ssiin: the article assimilates to ص. Emphasis is marked with ˤ as in the row's tˤeːr. The book covers Qatar, and this row has cited it 10 times before.
+    dyu: ["Siniwajamana", "siniwadʒamana"],  // SIL Webonary Dioula (Burkina Faso) dictionary "Siniwajamana :: Chine | China (4.6.7.1 Pays / Country)" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=Chine; IPA: Dyula orthography, j = dʒ; capitalised as row's Gɛrɛsi
+    nhw: ["China", "ˈtʃina"],  // Spanish Wiktionary, Náhuatl de la Huasteca occidental entry China "China (name) /ˈt͡ʃi.na/ — China." https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20occidental/index.html; IPA: Source IPA /ˈt͡ʃi.na/, row style (tʃ)
   },
 };

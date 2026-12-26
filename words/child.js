@@ -780,6 +780,23 @@ WORDS.child = {
     nrf_gg: "infans",
     slr: "bala",
     niv: "plain",
+    bho: "plain",
+    mai: "plain",
+    so: "plain",
+    om: "plain",
+    dyu: "plain",
+    ngl: "mwana",
+    nus: "plain",
+    pag: "plain",
+    zne: "plain",
+    pnt: "pehw",
+    wls: "plain",
+    bbl: "plain",
+    wbp: "plain",
+    otk: "plain",
+    xqa: "plain",
+    uby: "plain",
+    oar: "plain",
   },
   family2: {
     zu: "plain",
@@ -1542,5 +1559,22 @@ WORDS.child = {
     nrf_gg: ["effànt", "ɛˈfɑ̃"],  // English Wiktionary Norman entry effànt, tagged Guernsey (kaikki.org Norman dump) "effànt noun (Guernsey, masculine): child" https://en.wiktionary.org/wiki/effànt; IPA: Row orthography: àn = ɑ̃ (grànd /ɡrɑ̃/), final t silent, e before a double consonant = ɛ
     slr: ["bala", "pɑlɑ"],  // English Wiktionary Salar entry bala (kaikki.org Salar dump) "bala noun [pɑlɑ]: child" https://en.wiktionary.org/wiki/bala; IPA: Wiktionary phonetic transcription [pɑlɑ]
     niv: ["оғла", "oɣla"],  // English Wiktionary, Nivkh entry оғла (via Kaikki extract); also listed under ru.wiktionary ребёнок translations (niv: оғла; эӻлӈ) "оғла (oγla) noun: child; son [Amur, North Sakhalin] — pronunciation /oɣla/" https://en.wiktionary.org/wiki/оғла; IPA: IPA given in the source's pronunciation line /oɣla/
+    bho: ["लइका", "ləikaː"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh "लइका पु० छोटा बच्चा, लड़का, बाल-बच्चा। उदा० 'लइका के पढ़ाबे नाहीं त' देस घुमावे'" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading (inherent a = ə)
+    mai: ["नेना", "neːnaː"],  // Yadav, Maithili-Nepali-English Dictionary "नेना [nena] ना: बालक n. child" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading (ए = eː, as in the row's देखब deːkʰəb)
+    so: ["ilmo", "ilmo"],  // Zorc & Osman, Somali-English Dictionary (revised) "ilmo (/ha Pl: ilmayaal) n7-m-col child; children, offspring; baby" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography
+    om: ["mucaa", "mutʃʼaː"],  // Comprehensive Oromo-English Dictionary (COED), grammar section "(mucaa- mucaan) Mucaan eessa deeme? Where did the child go? ... inni mucaa dha (He is a child)" https://archive.org/details/oromoo-coed; IPA: Regular Qubee orthography: c = tʃʼ (as in the row's cabbii tʃʼabːiː), aa = aː
+    dyu: ["denmisɛn", "denmisɛn"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "denmisɛn :: jeune enfant, petit enfant, gamin | young child, small child, kid; GATITOS 'child denmisɛn'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=enfant; IPA: Dyula orthography as row (denmuso denmuso, ɲuman ɲuman)
+    ngl: ["mwaana", "mwaːna"],  // SIL Webonary Lomwe–English dictionary (lomwe) "mwaana | n | child" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=child; IPA: Row rule: doubled vowel = long (ecuurwa /etʃuːɾwa)
+    nus: ["gat", "ɡat"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "child: gat" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Regular Nuer orthography as in row
+    pag: ["ugaw", "ʔuˈɡaw"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "child: anák; child: ogáw" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Rosetta stress-marked form; row writes Rosetta o as u (danóm → danum /daˈnum) and initial ʔ (ina /ʔiˈna)
+    zne: ["gude", "ɡude"],  // Rosetta Project, Zande Swadesh List "child: fogogude; child: gude; child: wiri" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta transcription
+    pnt: ["παιδίν", "peˈðin"],  // Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 15404 "παιδίν (το) [Ουσιαστικό] Γραφή στην Ποντιακή: παιδίν Προφορά: παιδίν — βρέφος, παιδί το νεαρό άτομο" https://linguapontica.gr/word/?id=15404; IPA: Greek orthography (αι=e, δ=ð), accented syllable stressed; final -ν kept as in the row (τυρίν /tiˈrin/)
+    wls: ["tamasiʻi", "tamasiʔi"],  // Karl H. Rensch 1984, Tikisionalio Fakauvea-Fakafalani = Dictionnaire wallisien-français (Pacific Linguistics C-86) "tamasiʻi — s. Enfant (sing); tamasiʻi tagata garçon; tamasiʻi fafine fille; tamaliki (plur.) enfants" https://openresearch-repository.anu.edu.au/items/c10fbcb9-3b6b-4323-89d0-0dcb492203a6; IPA: Row orthography rule: ʻ→ʔ (row ʻua /ʔua/, fetuʻu /fetuʔu/)
+    bbl: ["ბადერ", "bader"],  // English Wiktionary 'ბადერ' (Bats), inherited from Proto-Nakh *bader; cognates Chechen бе̄р, Ingush бер "Noun: baby, child (kaikki extract IPA /ˈbader/)" https://en.wiktionary.org/wiki/ბადერ; IPA: source IPA via bbl-IPA template, stress mark dropped to match row style
+    wbp: ["kurdu", "kuɽu"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "kurdu nm. child, offspring." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Row orthography rule: rd=ɽ, as in kartirdi /kaʈiɽi/ and rdaka /ɽaka/
+    otk: ["𐰆𐰍𐰞", "oɣul"],  // English Wiktionary, entry 𐰆𐰍𐰞 (Old Turkic), via the kaikki.org wiktextract dump "𐰆𐰍𐰞 (wg¹l¹ /oɣul/) noun: child, offspring; plural 𐰆𐰍𐰞𐰣 oɣlan" https://en.wiktionary.org/wiki/𐰆𐰍𐰞; IPA: The source gives /oɣul/. The row writes ġ as ɣ (qamaɣ).
+    xqa: ["kenč", "kentʃ"],  // StarLing Turkic etymology database (/data/alt/turcet), entry Proto-Turkic *gEnč "Proto-Turkic: *gEnč Meaning: young, child. Russian meaning: молодой, ребенок. Old Turkic: kenč (OUygh.) Karakhanid: kenč (MK, KB)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=child&method_meaning=substring; IPA: The source form kenč. The row writes č as tʃ (ič- /itʃ, čätük /tʃætyk).
+    uby: ["ćʼəśə", "tɕʼəɕə"],  // English Wiktionary, entry ҵьыҫы (Ubykh), via the kaikki.org dump "ҵьыҫы noun: child, little one. [tɕʼəɕə], romanization ćʼəśə" https://en.wiktionary.org/wiki/ҵьыҫы; IPA: Wiktionary transcription [tɕʼəɕə]. The surface is the romanization, in the row's style (dźʷa).
+    oar: ["ינק", "jaːneq"],  // Comprehensive Aramaic Lexicon (CAL), entry ynq, ynqˀ "ynq, ynqˀ (yāneq, yānqā) n.m. child ... OfA ... TAD A2.7 R.3 wkˁn ˁlyky mtkl ˀnh hwy ḥzyt ˁl ynqyˀ 'now I am relying on you: look after the children'" https://cal.huc.edu/oneentry.php?lemma=ynq%20N&cits=all; IPA: CAL lemma vocalisation yāneq. Attested in Official Aramaic (Hermopolis papyri), not in Old Aramaic proper
   }
 };

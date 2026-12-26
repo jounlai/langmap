@@ -808,6 +808,8 @@ WORDS.friday = {
     th_isan: "venus",
     mic: "plain",
     pqm: "plain",
+    pcm: "goddess",
+    rue: "count",
   },
   routes: {
     goddess: {"color":"#db2777","emoji":"👸","en":"the day of Frigg (Friday, Freitag, fredag)","ja":"女神フリッグの日（Friday, Freitag, fredag）","ko":"여신 프리그의 날 (Friday, Freitag, fredag)","zh":"女神弗丽嘉之日（Friday、Freitag、fredag）","yue":"女神弗麗嘉嘅日（Friday、Freitag、fredag）","vi":"ngày của nữ thần Frigg (Friday, Freitag, fredag)","th":"วันของเทพีฟริกก์ (Friday, Freitag, fredag)","id":"hari Dewi Frigg (Friday, Freitag, fredag)","hi":"देवी फ़्रिग का दिन (Friday, Freitag, fredag)","de":"Tag der Frigg (Friday, Freitag, fredag)","fr":"jour de Frigg (Friday, Freitag, fredag)","it":"giorno di Frigg (Friday, Freitag, fredag)","es":"día de Frigg (Friday, Freitag, fredag)","pt":"dia de Frigg (Friday, Freitag, fredag)","ru":"день Фригг (Friday, Freitag, fredag)","uk":"день Фріґґ (Friday, Freitag, fredag)","ar":"يوم فريغ (Friday, Freitag, fredag)","he":"יומה של פריג (Friday, Freitag, fredag)","sw":"siku ya Frigg (Friday, Freitag, fredag)"},
@@ -1555,5 +1557,7 @@ WORDS.friday = {
     th_isan: ["วันศุกร์", "wan˧˥˨suk̚˨˦"],  // Typhoon Isan phonetic dictionary + the row's own wednesday cell "Typhoon: วัน w a n ˧˥˨; ศุกร์ s u k̚ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon IPA
     mic: ["weltamultimg", "weltamultimk"],  // Mi'gmaq Online Talking Dictionary (mikmaqonline.org), entry weltamultimg "weltamultimg ... Translation: Friday ... Pronunciation Guide: wel·ta·mul·timk" https://www.mikmaqonline.org/entries/w/weltamultimg/weltamultimg.html; IPA: Dictionary pronunciation guide wel·ta·mul·timk; row writes final g as k (nutg /nutk).
     pqm: ["skehewahtoq", "skehewahtokʷ"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "skehewahtoq Friday (it is) Friday" https://pmportal.org/dictionary/search/advanced?definition=Friday; IPA: Regular P-M orthography following row convention q → kʷ (supeq /supekʷ).
+    pcm: ["Friday", "fraɪde"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Luke 23:54 "Dat day na Friday wen dem dey ready for Sabat Day serimony." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: -day = de as in the row's Sunday sɔnde, Tuesday tuzde; aɪ as in eye aɪ
+    rue: ["пятниця", "pjatˈnɪtsʲa"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012, 'пятница =пятниця, пяток' "пятница =пятниця, пяток; *страстная ~а =Велика ..." https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading, penultimate stress (row convention) [verifier: The word is confirmed in Kercha. I changed пя to pj to match the row's sample пять pjatʲ.]
   },
 };

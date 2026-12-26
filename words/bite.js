@@ -698,6 +698,15 @@ WORDS.bite = {
     orv: "kansti",
     p_kor: "plain",
     pmh: "denk",
+    mak: "plain",
+    pnt: "denk",
+    tzh: "plain",
+    kdt: "plain",
+    osa: "plain",
+    myp: "plain",
+    bm: "plain",
+    niv: "plain",
+    rtm: "plain",
   },
   routes: {
     bitan: {"color":"#2563eb","emoji":"🌲","en":"Proto-Germanic *bītaną (bite, beißen, bíta)","ja":"ゲルマン祖語 *bītaną (bite, beißen, bíta)","ko":"게르만 조어 *bītaną (bite, beißen, bíta)","zh":"原始日耳曼语 *bītaną (bite, beißen, bíta)","yue":"原始日耳曼語 *bītaną (bite, beißen, bíta)","vi":"tiếng German nguyên thủy *bītaną (bite, beißen, bíta)","th":"ภาษาเจอร์แมนิกดั้งเดิม *bītaną (bite, beißen, bíta)","id":"Proto-Jermanik *bītaną (bite, beißen, bíta)","hi":"आदि-जर्मेनिक *bītaną (bite, beißen, bíta)","de":"urgermanisch *bītaną (bite, beißen, bíta)","fr":"le proto-germanique *bītaną (bite, beißen, bíta)","it":"il protogermanico *bītaną (bite, beißen, bíta)","es":"el protogermánico *bītaną (bite, beißen, bíta)","pt":"o protogermânico *bītaną (bite, beißen, bíta)","ru":"прагерманское *bītaną (bite, beißen, bíta)","uk":"прагерманське *bītaną (bite, beißen, bíta)","ar":"الجرمانية الأم *bītaną (bite، beißen، bíta)","he":"הפרוטו-גרמאנית *bītaną (bite, beißen, bíta)","sw":"Kijerumani asilia *bītaną (bite, beißen, bíta)"},
@@ -1353,5 +1362,14 @@ WORDS.bite = {
     orv: ["кусати", "kuˈsati"],  // English Wiktionary, Old East Slavic кѫсати (alt. form кусати) "Old East Slavic. Alternative forms кусати (kusati). From Proto-Slavic *kǫsati. IPA: /kõˈsɑti/ → /kuˈsatʲi/ (ca. 11th CE) ... /kuˈsatʲi/ (ca. 13th CE). Verb: to bite"; IPA: IPA printed by the source for the East Slavic form after the loss of nasal vowels, which matches the кусати spelling [verifier: Confirmed: кѫсати 'to bite', alternative form кусати, IPA /kuˈsatʲi/ (ca. 11th–13th c.). The orv row never marks palatalisation in the infinitive -ти (копати ko]
     p_kor: ["*mɨr-", "mɨr"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 229, KED 677 "Proto-Korean: *mɨ̀r- ; Meaning: to bite ; Modern Korean: mul- ; Middle Korean: mɨ̀r-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=bite; IPA: Starostin notation; tone accent and hyphen dropped [verifier: Confirmed: koret has *mɨ̀r- 'to bite' (Modern Korean mul-). The tone mark is removed from the surface following row convention. The verb hyphen stays in the sur]
     pmh: ["डस", "ɖasa"],  // Wiktionary/Kaikki Prakrit 𑀟𑀲𑀇 (ḍasaï) "𑀟𑀲𑀇 (ḍasaï, डसइ) verb: to bite, sting; from Sanskrit दशति" https://en.wiktionary.org/wiki/𑀟𑀲𑀇; IPA: verb stem without -ï, like the row (पिब piba)
+    mak: ["anngokkoʼ", "aˈŋːokːoʔ"],  // English Wiktionary, Makasar entries anngokkoʼ and kokkoʼ (via kaikki.org Makasar dump) "anngokkoʼ (verb): semi-transitive of kokko' (“to bite”) [aˈŋːokːoʔ]; kokkoʼ (verb): to bite /ˈkokːoʔ/" https://en.wiktionary.org/wiki/anngokko%CA%BC; IPA: Wiktionary pronunciation [aˈŋːokːoʔ]. The aN- actor-voice form matches how this row gives its other verbs (eat = angnganre, kill = ambuno).
+    pnt: ["δάκω", "ˈðako"],  // Kykkidis, Ιδίωμα Χαψίκιοϊ και Περιχώρων, via linguapontica.gr meaning id 8529 (Athanasiadis gives δάκινω for the Οινόη idiom, id 194) "δαγκώνω — δάκω Πηγή: Ιδίωμα Χαψίκιοϊ και Περιχώρων - Στυλιανός Κων. Κυκκίδης" https://linguapontica.gr/meaning/?id=8529; IPA: Regular Greek reading (δ = ð), written stress on ά; 1sg present citation as in the row
+    tzh: ["tiʼel", "tiʔel"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "morder vt ti'el Me mordio una cuiebra. La sti'on chan. / ti'el vt … 2. morder La sti'on ts'i'. Me mordio un perro." https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography, ' = ʔ; -el infinitive like the row's weʼel, uchʼel
+    kdt: ["kap", "kap"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 Sid2005~300-1, Huf1971 C:900-111-7, Sho2006 C:1231-1 "kap — bite | Kui; kap — bite (dog) | Kui Huf1971; kap — to bite | Kui Sho2006" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription, three sources agree
+    osa: ["ðaaxtáke", "ðaːxtáke"],  // Osage dictionary (Webonary, slug 'osage') "𐓍𐒰𐓐𐓈𐒰𐒼𐒷 𐓍𐒰̄𐓐𐓈𐒰́𐒼𐒷 transitive verb 1 bite 2 bite, as a dog or snake does" https://cloud-api.webonary.org/v1/search/entry/osage?text=bite; IPA: pronunciation field: DHA A(macron) KHA(=x) TA A(acute) KA E
+    myp: ["xaabi", "ʔaabi"],  // fr.wiktionary 'xaabi' (Pirahã), word from Daniel L. Everett "xaabi (verbe) : Mastiquer. / Mordre." https://fr.wiktionary.org/wiki/xaabi; IPA: orthography rule used by the row: x = ʔ (row xohoái /ʔohoái/)
+    bm: ["cin", "tʃĩ"],  // fr.wiktionary 'cin' (Bambara) "cin (verbe) : Mordre. / Piquer. — \tʃí~\" https://fr.wiktionary.org/wiki/cin; IPA: dictionary IPA \tʃí~\ (nasal vowel), tone dropped as in the row (dun /dũ/)
+    niv: ["вавуд", "vavud"],  // ja.wiktionary 'вавуд' (ニヴフ語) "вавуд 動詞 咀嚼する、噛む、噛みつく。 /vavud/ /vavu-ʧ/" https://ja.wiktionary.org/wiki/вавуд; IPA: dictionary IPA /vavud/; -д citation form as in the row's eat иньд /iɲd/
+    rtm: ["ʻạfi", "ʔɔfi"],  // Howard et al., English–Rotuman wordlist based on Churchward 1940 (rotuma.net) "bite, to 'afi ‘ạfi ; bite, to vavi 2 vạvi 2" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: orthography rule used by the row: ạ = ɔ, ʻ = ʔ (ʻạtmotu /ʔɔtmotu/)
   }
 };

@@ -760,6 +760,20 @@ WORDS.small = {
     auj: "plain",
     tru: "saghir",
     p_kor: "cyak",
+    pcm: "smal",
+    hne: "chotta",
+    bgc: "chotta",
+    dje: "plain",
+    bci: "plain",
+    kg: "plain",
+    tem: "plain",
+    tcy: "plain",
+    rad: "plain",
+    enq: "plain",
+    dtp_kzj: "plain",
+    gwc: "plain",
+    her: "plain",
+    p_jpn: "tipisasi",
   },
   family2: {
     en_sco: "plain",
@@ -1498,5 +1512,19 @@ WORDS.small = {
     auj: ["məššə́k", "məˈʃːək"],  // Wiktionary Appendix:Awjila Swadesh list (after van Putten 2014) "32 small — məššə́k (stative verb); cf. 185 good — bàhi (stative verb)" https://en.wiktionary.org/wiki/Appendix:Awjila_Swadesh_list; IPA: Row convention (aqəṭṭùš /aqəˈtˤːuʃ/); stative verb like the row's good bàhi
     tru: ["ܙܥܘܪܐ", "zʕuro"],  // English Wiktionary, Turoyo entry ܙܥܘܪܐ "ܙܥܘܪܳܐ — small, little; IPA /zʕuro/ (sg.), /zʕurto/ (f.), /zʕure/ (pl.)" https://en.wiktionary.org/wiki/ܙܥܘܪܐ; IPA: Wiktionary IPA
     p_kor: ["*cyak-", "tʃjak"],  // Starostin, Dybo & Mudrak EDAL, StarLing Korean etymology database (koret), citing Nam 419, 425 and KED 1386 "Proto-Korean: *čjāk-, *čjǝ̄k- Meaning: small Russian meaning: маленький Modern Korean: čak- Middle Korean: čjāk-, čjǝ̄k- Comments: Nam 419, 425, KED 1386." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=small&method_meaning=substring; IPA: Written the way the row writes koret forms: pitch and length marks dropped, č written c (row *cu- /tʃu), j written y in the surface and j in the IPA (row *spyə /spjə), and the stem hyphen dropped from the IPA. The first variant is used.
+    pcm: ["small", "smɔl"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Matthew 13:32; Genesis 1:16 (497 uses) "Na di seed small pass but wen e grow, na di plant big pass oda plants" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English ɔː becomes ɔ in Naijá (horse hɔs)
+    hne: ["छोटे", "tʃʰoːʈe"],  // Chhattisgarhi Bible (eBible hne), Matthew 13:32; Genesis 1:16 (272 uses, the only form; no छोटा) "सरसों के बीजा ह तो जम्मो बीजामन ले छोटे होथे" https://ebible.org/find/details.php?id=hne; IPA: Regular Devanagari reading. The adjective ends in -e like the row's बने bəne.
+    bgc: ["छोट्टा", "tʃʰoʈʈaː"],  // Haryanvi Bible (eBible bgc), Matthew 13:32; Matthew 2:6 (18 uses) "वो सारे बीज्जां तै छोट्टा तो होवै सै पर जिब बध जावै सै" https://ebible.org/find/details.php?id=bgc; IPA: Regular Devanagari reading; the geminate ट्ट is written as in the source
+    dje: ["kayna", "kajna"],  // Djerma Basic Course (Peace Corps / ERIC ED143238), archive.org ERIC_ED143238 "kayna- small (def./indef. sg.) ... 'Ay koy habu kayna do' = 'I went to the small market'; 'certain adjectives, like kayna "small"'" https://archive.org/details/ERIC_ED143238; IPA: The course's phonemic Zarma spelling, where y = /j/. It matches the row's tone-less style (hari /hari).
+    bci: ["bakan", "bakã"],  // French Wiktionary, Baoulé entry 'bakan' (read through kaikki frwiktionary) "bakan (adjectif) — Petit." https://fr.wiktionary.org/wiki/bakan; IPA: Spelling rule the row already uses: word-final vowel + n is a nasal vowel (sin /sĩ, nin /nĩ, nɔn /nɔ̃).
+    kg: ["fioti", "fioti"],  // Kikongo. Livre du formateur (Peace Corps Zaire, ERIC ED294442), archive.org ERIC_ED294442 "'Yo ke payi-payi ya nene penza / Yo ke payi-payi ya fioti penza' (a very big papaya / a very small papaya); 'Butiki ke magazini ya fioti' (a boutique is a small shop)" https://archive.org/details/ERIC_ED294442; IPA: Phonemic Kikongo/Kituba spelling. Every letter reads as its IPA value, as in the row's mbote /mbote and nene /nene.
+    tem: ["lɔl", "lɔl"],  // Rosetta Project, Temne Swadesh List "small: lɔl; small: lɔːl" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription
+    tcy: ["ಕಿರಿ", "kiɾi"],  // Rosetta Project, Tulu Swadesh List "small: kiri" https://archive.org/details/rosettaproject_tcy_swadesh-1; IPA: Source transcription; r = ɾ as in the row (ಬೆರಿ /beɾi/)
+    rad: ["điêt", "ɗiet"],  // Tharp & Ƀuôn-yă 1980, A Rhade-English Dictionary (PL C-58), p.28 (page image checked) "điêt Cf. mđiêt. Adjective. Intensive: điêt dhiêt. Plural: dơdiêt. Little, small." https://openresearch-repository.anu.edu.au/bitstream/1885/144435/1/PL-C58.pdf; IPA: Row rules: đ = ɗ (kđiêng /kɗieŋ/); iê = ie (tiê /tie/).
+    enq: ["yakane", "jakane"],  // SIL Enga Dictionary (Webonary 'enga') "yakane [yakǎne] — small; young (offspring of an animal)" https://cloud-api.webonary.org/v1/search/entry/enga?text=small; IPA: Row rule: y = j (yaka /jaka/). Tone accent dropped, as elsewhere in the row.
+    dtp_kzj: ["niniʼ", "niniʔ"],  // SIL Kadazan dictionary (Webonary 'kadazan'), entry nini' "nini' small kecil. Nookuo tu' mimang nini' iho' kulam do sada' nu? Why is your fish pond getting smaller?" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=small; IPA: Regular orthography; apostrophe = glottal stop ʔ (row mother tina; dictionary ina' 'mother'). [verifier: Webonary confirms the headword nini' 'small, kecil'. The surface needs fixing: the row writes the glottal stop with the modifier letter ʼ (tuvaʼ, kudaʼ, ponuʼ),]
+    gwc: ["لوک", "loːk"],  // Gawri–Urdu–English dictionary, SIL Webonary (gawri) "لوک L adj چھوٹا small (also لُکوٹ LHy adj چھوٹا small)" https://cloud-api.webonary.org/v1/search/entry/gawri?text=small; IPA: Row orthography: plain و = oː (بُروݭ /buroːʂ/, مٞروگ /maroːɡ/).
+    her: ["titi", "titi"],  // Viehe 1897, Grammatik des Otjiherero nebst Wörterbuch §43 (archive.org grammatikdesotji00viehuoft); Kolbe 1883, An English-Herero Dictionary 'Small, a. -titi; okatiti' (archive.org 11646920bsb) "Für »wenig« braucht man den Adjektivstamm titi ... wogegen ovandu ovatiti gewöhnlich »kleine Menschen«" https://archive.org/details/grammatikdesotji00viehuoft; IPA: Herero spelling is phonemic; the row writes adjective stems bare with surface = IPA (nene, zorondu, tarazu).
+    p_jpn: ["*tipisa-", "tipisa"],  // Starostin, Tower of Babel / StarLing Japanese etymology database (japet), after Martin 1987 JLTT 842 "Proto-Japanese: *tìpì-sà- Meaning: small Russian meaning: маленький Old Japanese: tip(j)isa- Middle Japanese: tìfìsa- Tokyo: chīsá-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=%2fdata%2falt%2fjapet&text_meaning=small&method_meaning=substring; IPA: reconstruction notation with pitch accents removed, as the row does for other StarLing forms (*əpə- big/many, *sakuri)
   }
 };

@@ -776,6 +776,8 @@ WORDS.tuesday = {
     urh: "plain",
     dtp_kzj: "plain",
     djr: "god",
+    quc: "count",
+    kxc: "plain",
   },
   routes: {
     god: {"color":"#db2777","emoji":"⚔️","en":"a Germanic god's day (Tuesday, Dienstag, tisdag)","ja":"ゲルマンの神の日（Tuesday, Dienstag, tisdag）","ko":"게르만 신의 날 (Tuesday, Dienstag, tisdag)","zh":"日耳曼神之日（Tuesday、Dienstag、tisdag）","yue":"日耳曼神嘅日（Tuesday、Dienstag、tisdag）","vi":"ngày của một vị thần German (Tuesday, Dienstag, tisdag)","th":"วันของเทพเจอร์แมนิก (Tuesday, Dienstag, tisdag)","id":"hari dewa Jermanik (Tuesday, Dienstag, tisdag)","hi":"जर्मैनिक देवता का दिन (Tuesday, Dienstag, tisdag)","de":"Tag eines germanischen Gottes (Tuesday, Dienstag, tisdag)","fr":"jour d'un dieu germanique (Tuesday, Dienstag, tisdag)","it":"giorno di un dio germanico (Tuesday, Dienstag, tisdag)","es":"día de un dios germánico (Tuesday, Dienstag, tisdag)","pt":"dia de um deus germânico (Tuesday, Dienstag, tisdag)","ru":"день германского бога (Tuesday, Dienstag, tisdag)","uk":"день германського бога (Tuesday, Dienstag, tisdag)","ar":"يوم إله جرماني (Tuesday, Dienstag, tisdag)","he":"יומו של אל גרמאני (Tuesday, Dienstag, tisdag)","sw":"siku ya mungu wa Kijerumani (Tuesday, Dienstag, tisdag)"},
@@ -1491,5 +1493,7 @@ WORDS.tuesday = {
     urh: ["ẹdiruorive", "ɛdiɾuoɾive"],  // Urhobo–English dictionary, SIL Webonary (webonary.org/urhobo); Ukere ed. Blench 2005 (archive.org urhobodictionaryweb) 'ediruorive n. Tuesday' "ẹdiruorívé 1 n Tuesday" https://cloud-api.webonary.org/v1/search/entry/urhobo?text=ediruorive; IPA: Row rules: ẹ=ɛ, r=ɾ; tone accents dropped
     dtp_kzj: ["mirod", "mirod"],  // Malay Wiktionary, Bahasa Kadazan entry mirod "mirod (Kata nama) — selasa" https://ms.wiktionary.org/wiki/mirod; IPA: transparent orthography as row
     djr: ["djotjthi", "ɟoct̪i"],  // Yolŋu Matha Dictionary (CDU), entry ID 3004 (Zorc_1) "djotjthi Meaning: Tuesday ... Part of speech: n, TIME Etymology: Eng Tuesday" https://yolngudictionary.cdu.edu.au/word_details.php?id=3004; IPA: row orthography: dj→ɟ (djandi /ɟandi/), tj→c (butjikit /bucikit/), th→t̪
+    quc: ["oxqʼij", "oʃqʼix"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "oxq’ij (n) third day (Tuesday)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Orthography rules the row uses: x = /ʃ/, qʼ = /qʼ/, j = /x/ (row has qʼij /qʼix/ in Monday = Ukabʼ qʼij /ukaɓ qʼix/). Day names counted by number fit the row's Monday 'second day'.
+    kxc: ["lankayya", "lankajːa"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT), days of the week "Below I give the days of the week as they are called in my area. ompakku ‘Monday’ lankayya ‘Tuesday’ oypattaali ‘Wednesday’ paʛawli ‘Thursday’" https://hdl.handle.net/1887/20681; IPA: Practical orthography (yy = jː). Note: day names differ by market town; this is the author's area
   },
 };

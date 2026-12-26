@@ -776,6 +776,22 @@ WORDS.die = {
     ave: "mer",
     sukh: "ptaj",
     xto: "plain",
+    pcm: "dawjan",
+    hne: "mer",
+    bgc: "mer",
+    mai: "mer",
+    arq: "mawut",
+    rue: "mer",
+    ngu: "miki",
+    bzj: "dawjan",
+    acf: "plain",
+    lbj: "sij",
+    hns: "mer",
+    tcs: "dawjan",
+    ygr: "plain",
+    kdt: "plain",
+    wym: "sterban",
+    pmay: "plain",
   },
   family2: {
     nl: "plain",
@@ -1527,5 +1543,21 @@ WORDS.die = {
     ave: ["𐬨𐬀𐬭", "mar"],  // Tower of Babel PIE database (piet, Pokorny-based), Avestan reflexes of *mer- (after Bartholomae) "Proto-IE: *mer- Meaning: to die ... Avestan: miryeite `stirbt', mǝrǝta- `gestorben, tot', amǝša- `unsterblich'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/ie/piet&text_meaning=to%20die&method_meaning=substring; IPA: the row gives verbs as roots (eat 𐬓𐬀𐬭 xʷar, drink 𐬞𐬁 paː); root mar- written letter for letter in Avestan script
     sukh: ["ตาย", "taːj"],  // Ram Khamhaeng inscription (Sukhothai Inscription No. 1), text in ประชุมจารึกสยาม ภาคที่ 1 หลักที่ 1 (Thai Wikisource) ""...กูเอามาเวรแก่พ่อกู พ่อกูตาย ยังพี่กู..." and "ลูกเจ้าลูกขุนผู้ใดแล้ ล้มตายหายกว่า"" https://th.wikisource.org/wiki/ประชุมจารึกสยาม/ภาคที่_1/หลักที่_1; IPA: regular Thai orthography, no tone marks, as in the row (กิน /kin, นอน /nɔːn)
     xto: ["𑀦𑀼𑀢𑁆", "nut"],  // English Wiktionary, Tocharian A entry nut- (kaikki.org Tocharian A dump) "nut- verb: to die, perish, cease. From Proto-Tocharian *näut- (whence Tocharian B naut-)" https://en.wiktionary.org/wiki/nut-; IPA: Bare root, as the row gives other verbs (drink 𑀬𑁄𑀓𑁆 /jok/, see 𑀮𑀓𑁆 /lək/). Spelling is regular.
+    pcm: ["die", "daɪ"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Genesis 2:17; Genesis 3:3 (1,469 uses) "bikos wen ever yu chop from am, na dat day, yu go die." https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English aɪ kept (eye aɪ, spider spaɪda)
+    hne: ["मरना", "mərnaː"],  // Chhattisgarhi Bible (eBible hne), Genesis 5:5 (मर 431 uses) "ये किसम ले आदम के कुल उमर 930 बछर होईस, अऊ तब ओह मर गीस।" https://ebible.org/find/details.php?id=hne; IPA: The stem मर- is attested. The citation form follows the row's -ना pattern (जरना dʒərnaː).
+    bgc: ["मरणा", "məɾɳaː"],  // Haryanvi Bible (eBible bgc), Matthew 2:15, 2:19 "हेरोदेस राजा कै मरण तक ओड़ैए रह्या" https://ebible.org/find/details.php?id=bgc; IPA: The oblique infinitive मरण is attested. The citation form follows the row's -णा pattern; ɾ as in the row.
+    mai: ["मरब", "mərəb"],  // Maithili New Testament (eBible mai), Matthew 8:32; Matthew 2:20 "सुगरक पूरा झुण्‍ड ... झील मे खसल और डुबि कऽ मरि गेल।" https://ebible.org/find/details.php?id=mai; IPA: The stem मर- is attested. The citation form follows the row's -ब verbs (मारब maːrəb).
+    arq: ["مات", "maːt"],  // Algerian Arabic New Testament (eBible arq), Matthew 2:15, 2:19 (25 uses) "كي مات هيرودَس، ضْهَر مْلاك الرَب فالمْنام ليوسَف" https://ebible.org/find/details.php?id=arq; IPA: The row's citation form is the 3ms perfect (كلى kla, شرب ʃrəb); hollow verb, long aː
+    rue: ["умерати", "umeˈratɪ"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012, 'умира|ть =умерати, мёрти'; en.wiktionary умерати (Carpathian Rusyn) 'to die' "Wiktionary: 'умерати (impf) — to die (to stop living)'; Kercha, under умирать: '...треба вже умерати'" https://en.wiktionary.org/wiki/умерати; IPA: Letter-for-letter reading with penultimate stress (row convention); е = ɛ as in великый vɛˈlɪkɨj [verifier: Both the Kercha headword and the Wiktionary entry confirm the word. I changed е from ɛ to e because the row mostly writes е as e (пес pes, огень ˈohenʲ, яйце ˈj]
+    ngu: ["miqui", "miki"],  // In yencuic iyectlajtoltzin Dios (Guerrero Nahuatl NT, ebible.org nguNT), Matthew 22:24 and 11:17 "MAT 22:24 'tla miqui se tlacatl yejhuan xoquipix iconehuan' (if a man dies having no children); MAT 11:17 'ijcuac se miqui' (when someone dies)" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: qu=k before i; 2 syllables, so no stress mark, as in koni
+    bzj: ["ded", "ded"],  // Di Nyoo Testiment eena Bileez Kriol (ebible.org bzj), Mark 9:48; Matthew 2:20 "MAR 9:48 'di wom dehn neva ded, ahn di faiya neva owt'; MAT 2:20 'dehn weh mi-di chrai fi kil yu pikni don ded'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Phonemic BKP orthography, as in bred /bred/
+    acf: ["mò", "mɔ"],  // Saint Lucian Creole NT (ebible.org acfNT), John 11:16; Mark 9:48 "JOH 11:16 'Annou alé èk Mèt-la, pou nou sa mò ansanm épiʼy' (that we may die with him); MAR 9:48 'koté sé vè-a pa ka janmen mò'" https://ebible.org/Scriptures/acfNT_vpl.zip; IPA: Kwéyòl phonemic orthography: ò=ɔ
+    lbj: ["ཤི", "ʃi"],  // Ladakhi Bible (ebible.org lbj), John 11:16; Mark 4:6 "JOH 11:16 'ང༌དང༌གུན༌ ཤི༌གོས༌ནའང༌' (even if we must die); MAR 4:6 'སྐམས༌ཏེ༌ ཤི༌' (it dried up and died)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based: ཤ = ʃ (Ladakhi sh)
+    hns: ["mare", "məre"],  // Sarnami NT (ebible.org hnsNT), John 11:16 "JOH 11:16 'Tab hamlog okar sanghe mare k'hoi' (then we will go to die with him)" https://ebible.org/Scriptures/hnsNT_vpl.zip; IPA: Row's verb form in -e (khaae /kʰaːe/); short a = ə (ghar /ɡʱər/)
+    tcs: ["ded", "ded"],  // Shnukal 1988, Broken (PL C-107), grammar and English index "So ded means both 'to die' and 'to be dead' ... ip ai ded if I die; Bambai yu go ded. Eventually you'll die. (index: die. to ded1, luz, paswei)" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    ygr: ["fili", "fili"],  // Renck 1977, Yagaria Dictionary with English Index (Pacific Linguistics C-37) "fili- v to die, to be short of, to search for, to do in vain. no fulu e I am dying. (index: die fili-)" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: Renck's practical orthography is phonemic; row cites verb stems without hyphen (know=havi from havi-, stand=heti)
+    kdt: ["lɛ̤h", "lɛh"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:1088 "lɛ̤h — to die | Kui Pra1978:C:1088" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription; breathy-voice diacritic kept in surface and left out of IPA, as the row does (ji̤l → jil)
+    wym: ["śtarwa", "ˈʃtarva"],  // Polish Wiktionary (język wilamowski), via kaikki.org plwiktionary extract "śtarwa (wilamowski) czasownik: 'umierać'; variant śtaorwa" https://pl.wiktionary.org/wiki/śtarwa; IPA: Row's spelling rules: ś = /ʃ/ (śtejn /ʃtɛjn/, śłöfa /ˈʃwøfa/), w = /v/ (woser /ˈvɔsɐ/); infinitive in -a like aosa and zyca
+    pmay: ["*kam", "kam"],  // Kaufman (2003) A Preliminary Mayan Etymological Dictionary (FAMSI), p. 1347, entry DIE "DIE pM *kam — WASw txem- vi morirse; YUK cim; pCh *ch@m 'to die'; QAN/POP/KCH kam 'morirse'; MAM kim ..." http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's pM notation. It matches the row's existing kill = *kam.esa /kamesa.
   }
 };

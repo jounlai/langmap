@@ -997,6 +997,9 @@ WORDS.yellow = {
     ksh: "ghel",
     her: "plain",
     juc: "plain",
+    th_isan: "hlueng",
+    cay: "plain",
+    oko: "nor",
   },
   family2: {
     sd: "pita",
@@ -1951,5 +1954,8 @@ WORDS.yellow = {
     ksh: ["jääl", "jɛːl"],  // de.wiktionary 'gelb' translation table (Kölsch line) "*Kölsch: jääl" https://de.wiktionary.org/wiki/gelb; IPA: Pronunciation follows the spelling rule the row already uses: ää = /ɛː/ (Ääd /ɛːt/, Pääd /pɛːt/) and Kölsch j = /j/ (jruß /jʁuːs/, Jold /jolt/).
     her: ["rumbu", "rumbu"],  // F. W. Kolbe, An English-Herero Dictionary (1883), entry 'Yellow' ""Yellow, a. -rumbu: yellow things, ovina ovirumbu; a yellow dress, ombanda ondumbu"" https://archive.org/details/11646920bsb; IPA: Spelling is phonemic and the row writes surface = IPA (rovazu, zorondu). The bare adjective stem is given, as in the row.
     juc: ["sogian", "soɡian"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *sō-, Jurchen after Kiyose no. 618 "Proto-Tungus-Manchu: *sō- Meaning: yellow Russian meaning: желтый Spoken Manchu: sujan, suajan (2423) Literary Manchu: suwajan, soχon Jurchen: so-gian (618) ..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=yellow&method_meaning=substring; IPA: Kiyose's transcription so-gian with the syllable hyphen dropped, as the row does (bu-če-xie → buce). g → ɡ.
+    th_isan: ["เหลือง", "lɯaŋ˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) "เหลือง แปลว่า สีอย่างสีขมิ้น เรียก สีเหลือง ... เหลือง ภาษาอังกฤษ : yellow, saffron color." https://esan108.com/dict/view/เหลือง; IPA: Not in the Typhoon list, so read by the row's orthography rule: an ห-led live syllable takes rising ˨˦ (หลัง laŋ˨˦, หัว hua˨˦, หิน hin˨˦); diphthong written as in เดือน dɯan
+    cay: ["ojí:tgwa:ʼ", "odʒíːtɡwaːʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, verb dictionary "[jitgwa:] ojí:tgwa:ˀ ‘yellow, bile’" https://langsci-press.org/catalog/book/398; IPA: row rule: j→dʒ (row ojǫ́ʼdaʼ /odʒṍʔdaʔ/), g→ɡ, ˀ→ʔ
+    oko: ["黃等", "*notʌl"],  // en.wiktionary 노랗다 etymology: 'From Old Korean 黃等 (*NWOtol)' "'Originally the 하- (ha-) form of 노르- (noreu-). From Old Korean 黃等 (*NWOtol).'" https://en.wiktionary.org/wiki/노랗다; IPA: Wiktionary's *NWOtol, with Yale wo = o; the row also writes 那木 as *namok for MK namwo. Final l → ɾ as in 勿 *muɾ. Weaker cell: a logogram plus phonogram, and Wiktionary is the only source. [verifier: Wiktionary confirms the word. Its transcription is Yale-type: NWO = o (ㅗ), but the o in tol stands for ᆞ, the same convention as *HANOr = hanʌr. So 等 is *tʌl, w]
   },
 };

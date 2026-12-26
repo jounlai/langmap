@@ -1215,6 +1215,7 @@ WORDS.bird = {
     har: "awp",
     men: "plain",
     p_kor: "sae",
+    yug: "plain",
   },
   family2: {
     zh_sc: "que",
@@ -2467,5 +2468,6 @@ WORDS.bird = {
     har: ["ūf", "uːf"],  // Rosetta Project, Harari Swadesh List (archive.org item rosettaproject_har_swadesh-1, file har.txt) "bird: ʔuːf" https://archive.org/download/rosettaproject_har_swadesh-1/har.txt; IPA: The source gives IPA ʔuːf. The row leaves out the onset glottal stop both in surface and IPA (the same list gives fire ʔiː\sat, but the row has isāt /isaːt), so surface ūf and IPA uːf. Cognate with Ge'ez ʿof 'bird'.
     men: ["ŋoni", "ŋoni"],  // Peace Corps, Mende Language Manual, revised ed. (1987), pronunciation notes (archive.org micro_IA41155169_0258) "[ŋ] … can occur in initial and final positions in Mende. For examples: ŋoni bird, ŋama blood"; IPA: manual's phonetic example; same ŋ spelling as the row's blood ŋama /ŋama
     p_kor: ["*sai", "sai"],  // Starostin, Dybo & Mudrak 2003 EDAL, StarLing Korean etymology database (koret), citing Nam 295, KED 919 "Proto-Korean: *sāi Meaning: bird. Modern Korean: sǟ; Middle Korean: sāi" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=bird&method_meaning=substring; IPA: StarLing's macron marks the Middle Korean rising tone; tone marks dropped as the row's ear *kui (StarLing *kúi)
+    yug: ["дылтым", "dɨltɨm"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *duma "Proto-Yenisseian: *duma Meaning: bird, small bird Ket: dūm, pl. dumn Yug: dɨl-tɨm, pl. dɨl-tɨmɨn (dɨl "child") ... ССЕ 225. Werner 1, 211" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=bird&method_meaning=substring; IPA: Database transcription dɨl-tɨm. Cyrillic ɨ→ы as in the row (дыл /dɨl/).
   },
 };

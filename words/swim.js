@@ -642,6 +642,24 @@ WORDS.swim = {
     zh_han: "you",
     arc: "plain",
     xct: "plain",
+    pcm: "swimman",
+    bgc: "tarati",
+    mai: "plain",
+    arq: "plain",
+    th_isan: "plain",
+    ko_kp: "plain",
+    kri: "swimman",
+    dyu: "plain",
+    mos: "plain",
+    ti: "plain",
+    ak: "plain",
+    rue: "plavati",
+    ium: "plain",
+    rad: "plain",
+    enq: "plain",
+    dtp_kzj: "plain",
+    hop: "plain",
+    fkv: "uje",
   },
   family2: {
     wuu_jh: "you",
@@ -1249,5 +1267,23 @@ WORDS.swim = {
     zh_han: ["游", "źǝw"],  // Starostin, Tower of Babel, Chinese characters database (bigchina), entry 游 "Character: 游 ... Eastern Han Chinese: źǝw ... English meaning: to float, swim; to wander about, ramble. Russian: 1) плавать, плыть ... Shijing occurrences: 9.1, 26.1, 35.4, 39.4" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Fchina%2Fbigchina&first=1&text_character=%E6%B8%B8&method_character=substring; IPA: Eastern Han reading copied as printed, in the row's existing Starostin notation (食 źǝk, 飲 ʔǝ́m). The other candidate 泳 (EHan w(h)reŋh, 'to wade, swim') was left out because 游 is the general verb.
     arc: ["סְחָא", "səħaː"],  // Wiktionary Aramaic סחא (kaikki.org Aramaic dump); CAL lemma sḥy V (G pəˁal 'to wash oneself, bathe', Common Aramaic) with derived swimming nouns sḥw 'swimming', saḥḥāy 'swimming' "סחא verb — 1. to swim 2. to wash, to bathe" https://cal.huc.edu/oneentry.php?lemma=sxy%20V&cits=all; IPA: Regular Pe'al perfect 3ms of a final-weak verb, the same pattern as the row's חֲזָא ħazaː and אֲתָא ʔaθaː
     xct: ["རྐྱལ", "rkjal"],  // THL / KMaps Tibetan terms: Nathan Hill Verbinator (citing Jäschke, Hackett 2003), Rangjung Yeshe, Ives Waldo, bod rgya tshig mdzod chen mo "རྐྱལ rkyal — present rkyal, past brkyal, imperative rkyol; 'To swim, to amuse oneself by swimming (Jä)'; 'swim, skill in crossing rivers'" https://terms.kmaps.virginia.edu/features/8068; IPA: Row's spelling-based reading of Classical Tibetan (e.g. སྒལ་པ zɡalpa, བཟའ bza); verb cited as bare stem like མཐོང mtʰoŋ
+    pcm: ["swim", "swim"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Acts 27:43 "E kommand di pipol wey fit swim, make dem first jump komot from di ship swim go land" https://ebible.org/find/details.php?id=pcm; IPA: Row rule: English-spelled word read in Naijá (tree tri, skin skin)
+    bgc: ["तैरणा", "tɛːɾɳaː"],  // Haryanvi Bible (eBible bgc), Acts 27:42-43 "न्यू कह्या, के जो तैर सकै सै, पैहल्या छलाँग मारकै किनारे पै लिकड़ जावै।" https://ebible.org/find/details.php?id=bgc; IPA: The stem तैर- is attested. The citation form follows the row's -णा pattern (खाणा kʰaːɳaː); ै = ɛː as in hi तैरना tɛːrnaː; ɾ as in the row.
+    mai: ["हेलब", "ɦeːləb"],  // Maithili New Testament (eBible mai), Acts 27:43 "जकरा सभ केँ हेलऽ अबैत होइक से सभ पहिने पानि मे कुदय और हेलि कऽ कछेर पर चल जाय" https://ebible.org/find/details.php?id=mai; IPA: The stem हेल- is attested. The citation form follows the row's -ब verbs (हँसब ɦə̃səb, सुतब sutəb).
+    arq: ["عام", "ʕaːm"],  // Algerian Arabic New Testament (eBible arq), Acts 27:43 "وآمَر اللي يَعَّرفو يْعومو يْنَڤزو للما هومَ الأولين" https://ebible.org/find/details.php?id=arq; IPA: The imperfect يعومو is attested. The citation form is the row's 3ms perfect (hollow verb عام, like مات); this form is derived.
+    th_isan: ["ลอยน้ำ", "lɔːj˧˥˨nam˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (อีสานร้อยแปด) + Typhoon (SCB 10X) Isan phonetic dictionary 2025 "ลอยน้ำ [ลอย - น้ำ] แปลว่า ว่ายน้ำ; Typhoon: ลอย l ɔː j ˧˥˨" https://esan108.com/dict/view/ลอยน้ำ; IPA: ลอย from the Typhoon IPA; น้ำ as in the row's water nam˧˩ [verifier: The esan108 entry is confirmed: ลอยน้ำ แปลว่า ว่ายน้ำ (swim). Typhoon gives ลอย l ɔː j ˧˥˨. The row writes compounds as one block with no space (ต้นไม้ ton˧˩maj]
+    ko_kp: ["헤엄치다", "heʌmtɕʰida"],  // Robbeets et al. 2021 (lexibank robbeetsaltaic), Northern + Southern Pyongan "NorthernPyongan-241_swimv-1 heyemchi-; SouthernPyongan-241_swimv-1 heyemchi-" https://github.com/lexibank/robbeetsaltaic; IPA: Yale heyemchi- = 헤엄치-; dictionary -다 form with IPA as in the ko row's 헤엄치다 heʌmtɕʰida
+    kri: ["swim", "swim"],  // Peace Corps Krio Language Manual (archive.org micro_IA41155169_0257) "verb drill 'Dehn go swim - Dehn dohn swim'; vocabulary list 'Swim'; story 'dehn go swim na wan wata' (GATITOS has variant spelling 'swin')" https://archive.org/details/micro_IA41155169_0257; IPA: Krio phonemic spelling
+    dyu: ["nɔn", "nɔn"],  // SIL Webonary Dioula (Burkina Faso) dictionary "nɔn 1 :: nager | swim — 'Il nage comme un poisson. He swims like a fish.'; nɔnni 'natation, swimming'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=nager; IPA: Dyula orthography, tone omitted, final n written as row (dun dun)
+    mos: ["rugi", "ruɡi"],  // SIL Webonary Mooré dictionary "rugi [ú] :: nager | swim — 'Les enfants nagent. The children are swimming.'" https://cloud-api.webonary.org/v1/search/entry/moore?text=nager; IPA: Mooré orthography, tone omitted as row (wa wa)
+    ti: ["ምሕማስ", "mɨħmas"],  // GATITOS en_ti.tsv "swim ምሕማስ" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_ti.tsv; IPA: Regular fidel reading; verbal-noun pattern exactly as row's ምስታይ mɨstaj, ምብላዕ mɨblaʕ
+    ak: ["boro", "boro"],  // en.Wiktionary boro (Akan) via kaikki.org + GATITOS en_ak.tsv "Wiktionary boro verb: 'to swim; to inebriate' (also dware 'to swim'); GATITOS 'swim boro nsuo'" https://en.wiktionary.org/wiki/boro; IPA: Akan orthography (o ≠ ɔ written distinctly), tones omitted as row (didi, nsuo)
+    rue: ["плавати", "plaˈvatɪ"],  // Kercha, I. (2012) Russko-rusinskyj slovnyk [Russian–Rusyn dictionary], vol. 2 (archive.org RussianRusyn2012, RRD2) "плавать =плавати; служити на шіфі" https://archive.org/details/RussianRusyn2012; IPA: Rusyn Cyrillic read letter for letter, with penultimate stress as the row's convention (кора ˈkora, кусати kuˈsatɪ). Also en.wiktionary rue плывати 'to swim'.
+    ium: ["zieuh", "tsjeu˧˩"],  // French Wiktionary 'zieuh' (iu mien) "'''zieuh''' {{pron|tsjeu²|ium}} — Nager." https://fr.wiktionary.org/wiki/zieuh; IPA: Source gives tsjeu; the row writes IUMS -h as ˧˩ (normh nɔm˧˩, zaah tsaː˧˩) and z- as ts
+    rad: ["luê êa", "lue ʔjaː"],  // Tharp & Y-Bhăm Ƀuôn-yă 1980, A Rhade-English Dictionary (Pacific Linguistics C-58), p.82 (page image checked) "luê / luê êa (PC: luai 'to swim'). Intransitive verb. To swim." https://openresearch-repository.anu.edu.au/bitstream/1885/144435/1/PL-C58.pdf; IPA: Spelling rule the row already uses: êa = ʔjaː (row water); uê = ue (row hruê /hrue/, êa hnuê /ʔjaː hnue/).
+    enq: ["supimi lenge", "supimi leŋɡe"],  // SIL Enga Dictionary (Webonary 'enga'); Lang 1973 Enga Dictionary (PL C-20) English index 'swim ... *supimi/suwim lenge' "supimi* lenge [supimi lenge] v — swim" https://cloud-api.webonary.org/v1/search/entry/enga?text=swim; IPA: Row rule: ng = ŋɡ (buu lenge /buː leŋɡe/). The * marks a Tok Pisin loan; the row already has loans (bulu, breta).
+    dtp_kzj: ["humozog", "humozoɡ"],  // SIL Kadazan dictionary (Webonary 'kadazan'), entry hozog "hozog (to) swim berenang ... humozog (to) swim berenang. Au' zosido koiho do humozog. She doesn't know how to swim." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=swim; IPA: Row orthography: z kept as z, g = ɡ (agazo /aɡazo/, tumuhud). The verb is in the um-infix form, as the row's tumuhud 'fly'.
+    hop: ["momori", "momori"],  // English Wiktionary 'momori' (Hopi), citing Hopi Dictionary p. 244 and Concise Hopi–English Dictionary p. 40 "momori (plural momorya), intransitive verb: # swim" https://en.wiktionary.org/wiki/momori; IPA: Row's Hopi orthography (o, m, r, i as written; compare tsiro /tsiro/); verb given in the bare singular like navota 'hear'
+    fkv: ["uiđa", "ˈuiðɑ"],  // Giellatekno dictionaries dict-nob-fkv (V_nobfkv.xml) and dict-fkv-nob (V_fkvnob.xml), github.com/giellalt "nob-fkv: <l pos="V">svømme</l> → <t pos="V" stem="ui;uin">uiđa</t>; fkv-nob: uiđa → svømme" https://github.com/giellalt/dict-fkv-nob; IPA: Spelled the way the row spells its verbs: đ→ð, a→ɑ (juođa /ˈjuoðɑ, kuola /ˈkuolɑ), stress on the first syllable
   }
 };

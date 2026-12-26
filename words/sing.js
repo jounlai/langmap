@@ -676,6 +676,17 @@ WORDS.sing = {
     txg: "plain",
     pafa: "plain",
     txb: "plain",
+    ff: "plain",
+    nan_zz: "chang",
+    nan_te: "chang",
+    dje: "plain",
+    bfa: "plain",
+    zap: "plain",
+    ho: "plain",
+    mhy: "plain",
+    tcs: "singwanan",
+    ygr: "plain",
+    jya: "plain",
   },
   routes: {
     singwanan: {"color":"#2563eb","emoji":"🎤","en":"Proto-Germanic *singwaną (sing, singen, sjunga)","ja":"ゲルマン祖語 *singwaną (sing, singen, sjunga)","ko":"게르만 조어 *singwaną (sing, singen, sjunga)","zh":"原始日耳曼语 *singwaną (sing, singen, sjunga)","yue":"原始日耳曼語 *singwaną (sing, singen, sjunga)","vi":"tiếng German nguyên thủy *singwaną (sing, singen, sjunga)","th":"ภาษาเจอร์แมนิกดั้งเดิม *singwaną (sing, singen, sjunga)","id":"Proto-Jermanik *singwaną (sing, singen, sjunga)","hi":"आदि-जर्मनिक *singwaną (sing, singen, sjunga)","de":"urgermanisch *singwaną (sing, singen, sjunga)","fr":"le proto-germanique *singwaną (sing, singen, sjunga)","it":"il protogermanico *singwaną (sing, singen, sjunga)","es":"el protogermánico *singwaną (sing, singen, sjunga)","pt":"o protogermânico *singwaną (sing, singen, sjunga)","ru":"прагерманское *singwaną (sing, singen, sjunga)","uk":"прагерманське *singwaną (sing, singen, sjunga)","ar":"الجرمانية الأم *singwaną (sing، singen، sjunga)","he":"הפרוטו-גרמאנית *singwaną (sing, singen, sjunga)","sw":"Kijerumani asilia *singwaną (sing, singen, sjunga)"},
@@ -1313,5 +1324,16 @@ WORDS.sing = {
     txg: ["𗀱", "pʰio˧˥"],  // English Wiktionary 𗀱 (Tangut) "Gong Hwang-cherng: *phio²; Li Fanwen (2008): *phio² — to sing; to chant" https://en.wiktionary.org/wiki/𗀱; IPA: ph is written pʰ as in the row (pʰə˧˥). Tone 2 is ˧˥.
     pafa: ["*sVyVr-", "sVjVr"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *sVyVr- Meaning: sing Semitic: *šVyVr- Western Chadic: *syar- 'song' 1, 'sing' 2 East Chadic: *sVyVr- 'sing' Omotic: *sur-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=sing&method_meaning=substring; IPA: Reconstruction as printed (V = unspecified vowel), y = j
     txb: ["𑀧𑀺", "pi"],  // English Wiktionary, Tocharian B pi- (kaikki.org Tocharian B dump) "pi- (Tocharian B) verb: to sing" https://en.wiktionary.org/wiki/pi-#Tocharian_B; IPA: Transparent transliteration; verb root given bare as in the row's burn sälp- 𑀲𑀮𑁆𑀧𑁆 /səlp
+    ff: ["yimde", "jimde"],  // Peace Corps, [Pulaar Language Manual], 1987 (ERIC ED290339; archive.org micro_IA41153058_0719), glossary "yimde to sing" https://archive.org/details/micro_IA41153058_0719; IPA: Pulaar spelling is phonemic and y = j, as in the row's yiite /jiːte/. The -de infinitive matches the row's ñaamde and yarude.
+    nan_zz: ["唱歌", "tsʰiɔ̃˨˩ kua˦˦"],  // English Wiktionary, entry 唱歌: Hokkien (Zhangzhou) pronunciation "(Hokkien: Zhangzhou) … Sinological IPA (Zhangzhou): /t͡sʰiɔ̃²¹⁻⁵³ kua⁴⁴/" https://en.wiktionary.org/wiki/唱歌; IPA: Zhangzhou reading as given in the source. Citation tones without sandhi and ts for t͡s follow the row's style (水 tsui˥˧, 老 lau˨˨).
+    nan_te: ["唱歌", "tsʰio˨˩˧ kua˧˧"],  // English Wiktionary, entry 唱歌: Teochew pronunciation "(Teochew, Peng'im): ciang3 go1 / cio3 gua1 … Sinological IPA (key): /t͡sʰiaŋ²¹³⁻⁵⁵ ko³³/, /t͡sʰio²¹³⁻⁵⁵ kua³³/" https://en.wiktionary.org/wiki/唱歌; IPA: I used the colloquial reading cio3 gua1 as the everyday form. Citation tones are written in the row's style (阿 a˧˧, 水 tsui˥˨).
+    dje: ["doonu", "doːnu"],  // fr.wiktionary 'doonu' (Zarma), kaikki fr extract "doonu (verbe) 'Chanter.' pron. \dòo.nù\" https://fr.wiktionary.org/wiki/doonu; IPA: fr.wiktionary pronunciation \dòo.nù\; tones dropped per row style, oo = ː as in row (boosu /boːsu)
+    bfa: ["yolo", "jolo"],  // J. Owen, Bari Grammar and Vocabulary (1908) "sing, yolo, pres. yoyolo, perf. ayulo, i. yolom, pass. yolo." https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen: consonant y = English y. Pure vowels.
+    zap: ["ruundaʼ", "ɾuːndaʔ"],  // V. Pickett et al., Vocabulario zapoteco del Istmo (SIL/ILV 2007) "cantar / canta ruunda'; (el gallo) ribidxiaa" https://archive.org/details/vocabulario-zapoteco-del-istmo; IPA: The habitual 3rd-person form is the entry form, as in the row (ruuyaʼ, rasi). uu = long u, final ' = glottal stop, simple r = ɾ.
+    ho: ["ane abia", "ane abia"],  // A Dictionary of Police Motu (1961), archive.org police-motu "sing, to: ane abia; Motu–English: ane: song, hymn / ane abia: to sing" https://archive.org/details/police-motu; IPA: Row convention: surface = IPA, letters at face value
+    mhy: ["numet", "numet"],  // Gudai, A Grammar of Maanyan (1985), archive.org 313-maanyan "numet 'to sing' (tumet 'k.o. song'); 'Other examples are numet "to sing", nanrik "to dance"'" https://archive.org/details/313-maanyan; IPA: Phonemic orthography, letters at face value. The row uses active N- forms for verbs (ŋikit, ŋadi)
+    tcs: ["sing", "siŋ"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.212) "sing 2 v.i. [Eng. sing] to sing." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: Shnukal p.12: 'ng as n in English sing'; row writes king /kiŋ/
+    ygr: ["yoke hu", "joke hu"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.240) "yóke n 2 song. ... yóke hu- v to sing." https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: y→j per row; verb cited as bare stem like row's say=hu, sleep=ouʼ hao
+    jya: ["kʰɐ bʒə ka-pa", "kʰɐbʒəkapa"],  // STEDT database, rGyalrong (Maerkang), Huang & Dai 1992 TBL, rn 405289 "rGyalrong (Maerkang) | khɐ bʒə kɑ pɑ | sing | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=sing&lg=Maerkang; IPA: source transcription, written the way the row writes it. The row comes from the same TBL source (eat: TBL kɑ zɑ = row ka-za; hair: TBL tɑ ko rȵᴇ = row ta ko rȵᴇ). So ɑ→a, kh→kʰ, the ka- infinitive is hyphenated, and the IPA is run together
   }
 };

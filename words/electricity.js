@@ -480,6 +480,10 @@ WORDS.electricity = {
     vro: "amber",
     frr_amr: "flow",
     wym: "plain",
+    mrw: "flow",
+    crk: "plain",
+    sms: "plain",
+    smj: "amber",
   },
   family2: {
     fr_ci: "flow",
@@ -932,6 +936,10 @@ WORDS.electricity = {
         vro: "loan",
         frr_amr: "loan",
         wym: "plain",
+        mrw: "loan",
+        crk: "plain",
+        sms: "plain",
+        smj: "loan",
       },
       family2: {
         de: "shift",
@@ -1378,6 +1386,10 @@ WORDS.electricity = {
         vro: "elektr",
         frr_amr: "korent",
         wym: "plain",
+        mrw: "korent",
+        crk: "plain",
+        sms: "plain",
+        smj: "elektr",
       },
       family2: {
         am: "korent",
@@ -1828,5 +1840,9 @@ WORDS.electricity = {
     vro: ["elektri", "elektri"],  // Synaq.org Võro–Estonian dictionary (Jüvä Sullõv et al.) "elekter é(e)lektri - -t 1 ... elektrijaam elektrijaam" https://www.synaq.org/index.php?vaade=raamat&syna=elekter&suund=ev; IPA: Regular Võro spelling; the row's IPA has no stress mark (vesi /vesi/)
     frr_amr: ["struum", "struːm"],  // English Wiktionary (via kaikki.org), North Frisian entry struum (Föhr-Amrum); en 'electricity' translation table "struum m (Föhr-Amrum): 1. river 2. current, stream 3. electric current, electricity; IPA [struːm]" https://en.wiktionary.org/wiki/struum; IPA: Wiktionary IPA
     wym: ["prond", "pront"],  // Polish Wiktionary (Kaikki extract), język wilamowski entry prond "prond — prąd, ruch ładunków elektrycznych; prąd, energia elektryczna" https://pl.wiktionary.org/wiki/prond; IPA: row orthography (o=o as mon, final devoicing as mönd /mønt)
+    mrw: ["korinti", "korinti"],  // McKaughan & Macaraya, Maranao Dictionary (SIL Webonary maranao) "korinti | n | electric current" https://cloud-api.webonary.org/v1/search/entry/maranao?text=electric; IPA: Regular Maranao orthography as in row
+    crk: ["ᐚᓯᑲᐣ", "waːsikan"],  // itwêwina Plains Cree Dictionary (ALTLab), entry wâsikan, citing Wolvengrey (ed.), Cree: Words, University of Regina Press 2001 "wâsikan- electricity, electrical power CW Cree: Words, by Wolvengrey, Arok, editor" https://itwewina.altlab.app/search?q=w%C3%A2sikan; IPA: Regular SRO-to-IPA mapping (â = aː), the same one the row already uses (e.g. ᐱᒥᐦᐋᑲᐣ /pimihaːkan/). Syllabics transliterated from SRO wâsikan: wâ ᐚ, si ᓯ, ka ᑲ, final n ᐣ.
+    sms: ["liâdgg", "ˈliɐdɡːɐ"],  // Giellatekno dict-fin-sms (Finnish–Skolt Sámi), src/N_finsms.xml "<l pos="N">sähkö</l> → <t Contlex="N_MIYRKK" pos="N">liâdgg</t>" https://github.com/giellalt/dict-fin-sms/blob/main/src/N_finsms.xml; IPA: Row's Skolt rules: iâ = iɐ (piânnai /ˈpiɐnːɒi/), final geminate gg without ʹ = ɡːɐ (mäŋgg /ˈmaŋɡːɐ/)
+    smj: ["elektrisitiehtta", "ˈɛlɛktrisitiɛhːta"],  // Giellatekno dict-nob-smj (Norwegian–Lule Sámi), src/N_nobsmj.xml; same in dict-sme-smj "<l pos="N" src="fad">elektrisitet</l> → <t pos="N">elektrisitiehtta</t>; sme elektrisitehta → smj elektrisitiehtta" https://github.com/giellalt/dict-nob-smj/blob/main/src/N_nobsmj.xml; IPA: Row's Lule Sámi rules: ie = iɛ, htt = hːt as in vihtta /ˈvihːta/, initial stress
   }
 };

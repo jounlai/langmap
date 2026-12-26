@@ -820,6 +820,12 @@ WORDS.man = {
     uby: "plain",
     okz: "plain",
     pmh: "plain",
+    pt_ao: "homo",
+    fr_cm: "homo",
+    tsz: "plain",
+    apw: "plain",
+    slr: "plain",
+    pot: "plain",
   },
   family2: {
     ar_sd: "rajul",
@@ -1624,5 +1630,11 @@ WORDS.man = {
     uby: ["tət", "tʰətʰ"],  // English Wiktionary Ubykh ҭыҭ (kaikki.org Ubykh dump) "ҭыҭ (tət) [tʰətʰ] noun: man"; IPA: IPA printed in the source
     okz: ["នរ", "nɔːr"],  // Wiktionary Old Khmer នរ (nara) "នរ (nara) noun: man, male person; human being. From Sanskrit नर (nara) ... /nɔːr/" https://en.wiktionary.org/wiki/នរ; IPA: pronunciation from the source entry
     pmh: ["णर", "ɳara"],  // Wiktionary/Kaikki Prakrit 𑀡𑀭 (ṇara) "𑀡𑀭 (ṇara, णर) noun: man, male human; inherited from Sanskrit नर" https://en.wiktionary.org/wiki/𑀡𑀭; IPA: transliteration; ṇ → ɳ as in the row (मणुस्स maɳusːa)
+    pt_ao: ["homem", "ˈɔmɐ̃j̃"],  // en.wiktionary homem (Portuguese), via kaikki.org; pt row homem ˈɔmɐ̃j̃ "homem noun — male (human of masculine gender) / man (adult male human)" https://en.wiktionary.org/wiki/homem; IPA: European-norm IPA as in the pt row (homem ˈɔmɐ̃j̃); standard word
+    fr_cm: ["homme", "ɔm"],  // en.wiktionary homme (French), via kaikki.org "homme noun — man (adult male human); IPA /ɔm/" https://en.wiktionary.org/wiki/homme; IPA: Wiktionary IPA; standard French word as the fr/fr_ci rows
+    tsz: ["achaati", "atʃɑti"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007), archive.org purepechadiccionario "achaati [achati] hombre; Spanish side: hombre achaati [achati]" https://archive.org/details/purepechadiccionario; IPA: The dictionary's orthography table (aa = [ɑ]) and the row rule aa=ɑ (naandi /nɑndi/), ch=tʃ
+    apw: ["ndeeń", "ndeːń"],  // English Wiktionary 'ndeeń' (Western Apache), via kaikki.org wiktextract "ndeeń — man" https://en.wiktionary.org/wiki/ndee%C5%84; IPA: Regular Western Apache spelling as the row already uses it: doubled vowel = long (shimaa /ʃimaː/), acute = high tone kept (tú /tú/), nd = prenasalised stop
+    slr: ["er", "er"],  // English Wiktionary, Salar 'er' (noun, from Proto-Turkic *ēr) "er noun — man. From Proto-Turkic *ēr. Cognate to Azerbaijani ər, Turkish er, Turkmen är." https://en.wiktionary.org/wiki/er#Salar; IPA: The row's Latin orthography read by letter; no stops, so no preaspiration
+    pot: ["nene", "nənə"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation); en.wiktionary nene as second source "man | Noun An. | nene (Wiktionary: nene 'person, especially man')" https://www.potawatomidictionary.com/; IPA: Regular row orthography: unaccented e = ə (ngiye /ŋɡijə/, mskwe /mskwə/)
   }
 };

@@ -867,6 +867,13 @@ WORDS.lion = {
     sgs: "other",
     bal: "shir",
     ty: "leo",
+    th_isan: "simha",
+    ach: "plain",
+    pnt: "plain",
+    crk: "other",
+    ruq: "arslan",
+    bxd: "plain",
+    abe: "plain",
   },
   routes: {
     leo: {"color":"#2563eb","emoji":"🏛️","en":"from Latin leo, Greek leon (Löwe, лев, león)","ja":"ラテン語 leo、ギリシャ語 leon から (Löwe, лев, león)","ko":"라틴어 leo, 그리스어 leon에서 (Löwe, лев, león)","zh":"来自拉丁语 leo、希腊语 leon (Löwe, лев, león)","yue":"嚟自拉丁語 leo、希臘語 leon (Löwe, лев, león)","vi":"từ tiếng Latinh leo, tiếng Hy Lạp leon (Löwe, лев, león)","th":"จากภาษาละติน leo ภาษากรีก leon (Löwe, лев, león)","id":"dari leo Latin, leon Yunani (Löwe, лев, león)","hi":"लैटिन leo, यूनानी leon से (Löwe, лев, león)","de":"aus Lateinisch leo, Griechisch leon (Löwe, лев, león)","fr":"du latin leo, du grec leon (Löwe, лев, león)","it":"dal latino leo, dal greco leon (Löwe, лев, león)","es":"del latín leo, del griego leon (Löwe, лев, león)","pt":"do latim leo, do grego leon (Löwe, лев, león)","ru":"от латинского leo, греческого leon (Löwe, лев, león)","uk":"від латинського leo, грецького leon (Löwe, лев, león)","ar":"من اللاتينية leo واليونانية leon (Löwe, лев, león)","he":"מהלטינית leo, מהיוונית leon (Löwe, лев, león)","sw":"kutoka Kilatini leo, Kigiriki leon (Löwe, лев, león)"},
@@ -1682,5 +1689,12 @@ WORDS.lion = {
     sgs: ["liūts", "lʲuːts"],  // Russian Wiktionary 'лев', translation table (sgs=liūts) "|sgs=[[liūts]]" https://ru.wiktionary.org/wiki/лев; IPA: Row orthography: ū = /uː/ (jūra /juːra, šūds /ʃuːds), i before a vowel marks palatalization /lʲ/ as in the row's own transcriptions (lėižovis /ˈlʲeːiʒɔvɪs)
     bal: ["شیر", "ʃeːr"],  // Southern Balochi Bible (eBible bcc/bccl, romanised), 1 Peter 5:8; Revelation 5:5 "1PE 5:8 … Shaytán, chó shérá gorrán ent; REV 5:5 bechár Yahudáay kabilahay shér" https://ebible.org/find/details.php?id=bcc; IPA: The Bible's romanisation shér (é = eː); written شیر as in Persian/Urdu
     ty: ["liona", "liona"],  // John Davies, A Tahitian and English Dictionary (Tahiti, 1851), list of introduced words (archive.org tahitianenglishd00davirich) "Liona, eng a lion." https://archive.org/details/tahitianenglishd00davirich; IPA: Phonemic Tahitian orthography as the row uses it (pape /pape/). This is the mission-era loan, also used in the Tahitian Bible. The modern Fare Vana'a form could not be checked.
+    th_isan: ["สิงโต", "siŋ˨˦toː˨˩"],  // esan108.com พจนานุกรมภาษาอีสาน (คำพูน บุญทวี) + Typhoon Isan Phonetic Dictionary "สิงโต [สิง-โต] แปลว่า สัตว์ตัวใหญ่อยู่ในป่าเลี้ยงลูกด้วยน้ำนม; Typhoon: สิง s i ŋ ˨˦; โต t oː ˨˩" https://esan108.com/dict/view/สิงโต; IPA: Typhoon IPA for each syllable
+    ach: ["labwor", "labwoːr"],  // Blackings, Acholi-English / English-Acholi Dictionary (LINCOM 2009) "labwor [labwóór] noun lion; ngu ... lion ALSO labwoor; atunya noun lion ALSO labwor" https://archive.org/details/660918768-acholi-english-english-acholi-dictionary-pdfdrive; IPA: Long vowel from the bracketed pronunciation and the cross-reference spelling labwoor; tone left out as in the row
+    pnt: ["ασλάντς", "aˈslants"],  // Athanasiadis (Gerostathis), Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr word id 13892 (also Kirykopoulos ασ̌λάν', id 13893) "ασλάντς (ο) [Ουσιαστικό, Επίθετο] Γραφή στην Ποντιακή: 1. ασλάντς , 2. ασλαν'ς Προφορά: ασλάντς — λιοντάρι … Προέλευση: τουρκική, από την τουρκική λέξη aslan" https://linguapontica.gr/word/?id=13892; IPA: Source pronunciation field 'Προφορά: ασλάντς'; regular Greek reading, stress on ά
+    crk: ["ᒥᐢᑕᐦᑫᓯᐤ", "mistahkeːsiw"],  // itwêwina Plains Cree dictionary (ALTLab), entry mistahkêsiw, citing Wolvengrey, Cree: Words (2001) and the Alberta Elders' Cree Dictionary (2002) "mistahkêsiw NA — lion, mountain lion [literally: "big fox"] (CW); A lion. (AECD)" https://itwewina.altlab.app/word/mistahk%C3%AAsiw/; IPA: SRO is phonemic: ê = eː and final w = w, as the row writes ᐃᐢᑯᑌᐤ /iskoteːw/. Syllabics are the standard ones for the SRO spelling (the site's Cans view shows ᒥᐢᑕᐦᑫᓰᐢ for the related mistahkêsîs)
+    ruq: ["răslan", "rəsˈlan"],  // Th. Capidan, Dicționar meglenoromân (1935), p. 247 "Răslán m. Leu. Lă răslăn al' deadi uasili (leului îi dădu oasele) ... — Din tc. arslan, (arom. aslan)." https://ebib.inst-puscariu.ro/bibliotecadigitala/bibliotecamuzeistilor/pdf/475950-BJC-Meglenoromanii-vol-3-Capidan-sa.pdf; IPA: Stress from the acute on Capidan's headword; ă = /ə/, as in the row's mamă /ˈmamə/.
+    bxd: ["khaŋ31 khji31", "kʰaŋ˧˩ kʰji˧˩"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL item 0305 "Bola (Luxi) | khaŋ³¹khji³¹ | lion | TBL 0305.32 | Huang and Dai 92" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=lion&languagenames.language=Bola; IPA: IPA from the source; aspirates written as ʰ.
+    abe: ["pitôlo", "pitɔ̃lo"],  // English Wiktionary, entry 'pitôlo' (Abenaki), citing Jos. Laurent 1884, New familiar Abenakis and English dialogues, p. 35 "Laurent 1884: 'Pitôlo. 1 | A lion.' (Wiktionary glosses it 'mountain lion', literally '[has a] long tail')" https://en.wiktionary.org/wiki/pitôlo; IPA: Row orthography: ô = nasal /ɔ̃/ (nguedômkuaki → ŋɡʷedɔ̃mkʷakki), other letters one-to-one
   },
 };

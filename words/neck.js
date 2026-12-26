@@ -812,6 +812,20 @@ WORDS.neck = {
     omx: "koo",
     prg: "plain",
     txb: "plain",
+    hak_cn: "keng",
+    ibb: "plain",
+    sg: "plain",
+    mas: "plain",
+    loz: "plain",
+    nhe: "plain",
+    tsz: "plain",
+    ho: "plain",
+    gun: "plain",
+    kgp: "plain",
+    kdt: "plain",
+    bla: "plain",
+    osa: "plain",
+    aau: "plain",
   },
   family2: {
     zh_nj: "keng",
@@ -1606,5 +1620,19 @@ WORDS.neck = {
     omx: ["ကံ", "koʔ"],  // StarLing Monic etymology database (monet), citing Shorto (S-52) and N110; surface from Shorto's Dictionary of Modern Spoken Mon (SEAlang Mon dictionary) "Proto-Monic: *kɔ:ʔ Meaning: neck ... Modern Mon: kaʔ Old Mon: koʔ Middle Mon: kaʔ Nyakur: kɔ:ʔ.L References: N110; S-52 | SEAlang Mon: "ကံ kɔˀ noun Neck, throat."" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/aas/monet&text_meaning=neck&method_meaning=substring; IPA: Old Mon phonemic form koʔ as the database prints it. The surface is the modern Mon spelling ကံ, as the row does (it copies the mnw cell's spelling; the mnw cell is ကံ).
     prg: ["winsus", "ˈwinsus"],  // StarLing Baltic etymology database (baltet); IE-CoR (lexibank iecor), Old Prussian 'neck' "Proto-Baltic: *winǯ-u- c. Meaning: neck ... Old Prussian: winsus 'Hals' V. 102 | IE-CoR: Old Prussian, neck: winsus" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/ie/baltet&text_meaning=neck&method_meaning=substring; IPA: Regular reading of the Elbing Vocabulary spelling, with initial stress, as the row does (wundan /ˈwundan/, rikisnan /ˈrikisnan/).
     txb: ["𑀓𑁆𑀭𑀸𑀜𑀺", "kraːɲi"],  // IE-CoR (lexibank iecor forms.csv), Tocharian B 'neck'; English Wiktionary Tocharian B krāñi / krāñiye (via kaikki dump) "IE-CoR: Tocharian B | neck | krāñi | phonemic ˈkraɲi | "Almost an exact match for Gr. κρᾱνίον '(top of the) head'; ultimately connected to ... PIE *k̂r̥h₂sn-." | Wiktionary: krāñi "alternative form of krāñiye ('nape of t" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Transliteration krāñi: ā = aː, ñ = ɲ, as the row writes māñcer /maːtɕer/ and kātso /kaːtso/. In the Brahmi surface the virama joins k to r.
+    hak_cn: ["颈根", "kiaŋ˧˩ kin˦"],  // English Wiktionary, entry 頸根: Hakka (Meixian) pronunciation, with the dialectal-synonyms table for 'neck' "(Meixian) Guangdong: giang3 gin1 Sinological IPA: /kiaŋ³¹ kin⁴⁴/ … dialect table: Meixian 頸根, 頸" https://en.wiktionary.org/wiki/頸根; IPA: Meixian pronunciation as given in the source. Tones are converted to tone letters as the row writes them (水 sui˧˩ for 31, 毛 mau˦ for 44). Simplified characters match the row.
+    ibb: ["itọñ", "itɔŋ"],  // Kaufman, E. M. (1972) Ibibio Dictionary, Final Report (ERIC ED067960), Ibibio–English and English–Ibibio parts "itɔ́ŋ n neck, throat; desire, greed / English index: 'neck n itɔŋ' (OCR: 'itén mn neck, throat'; 'neck n itdy')" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic orthography (ɔ, ŋ) mapped to the row's spelling (ọ = ɔ, ñ = ŋ, as in afiọñ /afiɔŋ/); tones dropped like the other cells in the row
+    sg: ["gô", "ɡɔ"],  // Taber, Charles R. (1965) A Dictionary of Sango, Hartford Seminary Foundation (US Office of Education contract) "gô N : 1. neck, throat {lo faa kamba na gô tî mbo : he cut the cord from the neck of the dog} / English–Sango: 'neck N : gô N - also means throat, voice, tune'" https://archive.org/details/DictionaryOfSango; IPA: Sango spelling is phonemic; vowel taken as ɔ to match the row's own analysis of the same word in adamsapple gbegô /ɡbɛɡɔ/; tones dropped as in the row
+    mas: ["emurt", "emurt"],  // Payne & Ole-Kotikash, Maa (Maasai) Dictionary, Univ. of Oregon (English index and lexicon cross-reference) "English index: neck — ɛn-cɔpɛ́t · e-múrt; lexicon: 'See: a-cɔ́p [North] ‘To slaughter’; e-múrt ‘Neck’.' (ɛn-cɔpɛ́t is only the soft flesh on the lower neck)" https://pages.uoregon.edu/maasai/Maa%20Lexicon/index-english/main.htm; IPA: Phonemic dictionary spelling, tone and hyphen dropped as in the row
+    loz: ["mulala", "mulala"],  // B.M. Mwendende, Dikishinali ya SiLozi-SiLozi (CASAS, 2010) "mulala (mi-) n. kalulo ya mubili yemwahalaa maheta ni toho, ili yona yekonisa mutu kapa sika kutalima kafa ni kafa." https://archive.org/download/SiLozi/SiLozi_djvu.txt; IPA: Regular Lozi orthography as the row uses (muhala /muhala/)
+    nhe: ["kexkuayo", "keʃˈkʷajo"],  // Spanish Wiktionary, Náhuatl de la Huasteca oriental entry kexkuayo "kexkuayo (noun) /keʃˈkʷa.jo/ — Cuello." https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20oriental/index.html; IPA: Source IPA /keʃˈkʷa.jo/
+    tsz: ["anhanchakua", "aŋantʃakʷa"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007), archive.org purepechadiccionario "anhanchakua [a,anchakua] pescuezo, cuello; Spanish side: cuello anhanchakua" https://archive.org/details/purepechadiccionario; IPA: The dictionary's orthography table (nh = [ŋ]) and the row rules nh=ŋ, ch=tʃ, kua=kʷa (amanhejchakua /amaŋextʃakʷa/)
+    ho: ["aiona", "aiona"],  // A Dictionary of Police Motu (1961), archive.org police-motu "Motu–English: aiona: neck / aionai atoa gauna: necklace; English–Motu: neck: aiona (OCR 'meck: aiona')" https://archive.org/details/police-motu; IPA: Row convention: surface = IPA, letters at face value
+    gun: ["ajuʼy", "aʒuˈʔɨ"],  // Dooley, Léxico Guarani, Dialeto Mbyá (SIL 2016) "aju'y1 nome (flexão xe- + Ø). Pescoço. (♦Derivação: 'y.)" https://www.ige.unicamp.br/projetoriosilveira/wp-content/uploads/sites/49/2026/09/LexicoGuarani_Guarani_Portugues_08_2016.pdf; IPA: j = ʒ as in the row (tajy /taˈʒɨ/), y = ɨ, ' = ʔ; stress final by default
+    kgp: ["nunh", "nuɲ"],  // Wiesemann et al., Dicionário Kaingang–Português (SIL), PDF p. 67; index 'pescoço sub.dep. nunh' "nunh sub.dep. pescoço. Inh nunh tóg kaga mũ. (Meu) pescoço está doendo." https://archive.org/download/kaingangdicionario/kaingang%20dicionario.pdf; IPA: phonemic reading of the spelling (nh = ɲ), as the row does with tánh /təɲ/
+    kdt: ["tkɑːŋ", "tkɑːŋ"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:166 "(t)kɑːŋ — neck of people, animals, bottles, etc. | Kui Pra1978:C:166" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription; optional (t) included per row precedent
+    bla: ["mohkokín", "moxkokín"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | mohkokín | neck" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row rule h before k → x (aohkíí → aoxkíː, ohkin → oxkin)
+    osa: ["htáhu", "htáhu"],  // Osage dictionary (Webonary, slug 'osage') "𐓈𐒰𐒹𐓎 𐓉𐒰́𐒹𐓎 𐓉𐒰𐒹𐓎́ 1 neck" https://cloud-api.webonary.org/v1/search/entry/osage?text=neck; IPA: pronunciation field: EHTA(=ht) A(acute) HA U, as the row reads EHKA as hk
+    aau: ["sonkwan", "sonkwan"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "sonkwan n neck — Ney sokukwe sonkwan papo poknwo sawan ... The child dropped her head (neck) down, because she was very sick." https://cloud-api.webonary.org/v1/search/entry/abau?text=sonkwan; IPA: row orthography read as written (no y or r to convert)
   }
 };

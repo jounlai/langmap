@@ -749,10 +749,30 @@ WORDS.know = {
     uby: "plain",
     pkar: "plain",
     pafa: "plain",
+    th_isan: "ruuw",
+    ar_sy: "arafa",
+    nus: "plain",
+    tem: "plain",
+    zne: "plain",
+    new: "plain",
+    tdd: "plain",
+    pnt: "plain",
+    mqy: "plain",
+    kjg: "plain",
+    ses: "plain",
+    gwc: "plain",
+    nv: "plain",
+    atj: "plain",
+    sma: "plain",
+    jup: "plain",
+    egy_dem: "plain",
+    p_aav: "plain",
+    sog: "plain",
   },
   family2: {
     zh_nj: "plain",
     zh_jh: "plain",
+    sma: "teeta",
   },
   routes: {
     gneh: {"color":"#2563eb","emoji":"🧠","en":"Proto-Indo-European *ǵneh₃- (know, знать, जानना)","ja":"印欧祖語 *ǵneh₃- (know, знать, जानना)","ko":"인도유럽 조어 *ǵneh₃- (know, знать, जानना)","zh":"原始印欧语 *ǵneh₃- (know, знать, जानना)","yue":"原始印歐語 *ǵneh₃- (know, знать, जानना)","vi":"tiếng Ấn-Âu nguyên thủy *ǵneh₃- (know, знать, जानना)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *ǵneh₃- (know, знать, जानना)","id":"Proto-Indo-Eropa *ǵneh₃- (know, знать, जानना)","hi":"आदि-हिंद-यूरोपीय *ǵneh₃- (know, знать, जानना)","de":"urindogermanisch *ǵneh₃- (know, знать, जानना)","fr":"le proto-indo-européen *ǵneh₃- (know, знать, जानना)","it":"il protoindoeuropeo *ǵneh₃- (know, знать, जानना)","es":"el protoindoeuropeo *ǵneh₃- (know, знать, जानना)","pt":"o proto-indo-europeu *ǵneh₃- (know, знать, जानना)","ru":"праиндоевропейское *ǵneh₃- (know, знать, जानना)","uk":"праіндоєвропейське *ǵneh₃- (know, знать, जानना)","ar":"الهندية الأوروبية الأم *ǵneh₃- (know، знать، जानना)","he":"הפרוטו-הודו-אירופית *ǵneh₃- (know, знать, जानना)","sw":"Kihindi-Kiulaya asilia *ǵneh₃- (know, знать, जानना)"},
@@ -1479,5 +1499,24 @@ WORDS.know = {
     uby: ["ćʼa", "tɕʼa"],  // English Wiktionary, Ubykh ҵьа (kaikki.org Ubykh extract) "ҵьа (ćʼa) verb: to know, to understand; to pick [tɕʼa]" https://en.wiktionary.org/wiki/ҵьа; IPA: Wiktionary IPA, Latin romanization as the surface.
     pkar: ["*ćan-", "tsan"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 141, 229 and Fähnrich EWK 249-250, 458-459 "Proto-Kartvelian: *ćan- / *ćn- Russian meaning: знать, узнавать English meaning: to know, recognize Georgian: can-, cn-, c- ... Megrel: čin- Laz: čin-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=know&method_meaning=substring; IPA: Reconstruction notation; ć → ts as in the row (*ć̣w- → tsʼw), root hyphen dropped
     pafa: ["*siwan-", "siwan"],  // StarLing Afroasiatic etymology database (afaset, Militarev & Stolbova) "Proto-Afro-Asiatic: *siwan- Meaning: know ... Berber: *sin- 'know' Egyptian: swn (l) 'know' Western Chadic: *syani- 'know' Central Chadic: *sin-H- 1 'know' East Chadic: *(ʔV-)sVn- 'know'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Csemham%5Cafaset&first=1&text_meaning=know&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
+    th_isan: ["ฮู้", "huː˧˩"],  // th.wiktionary ฮู้ (ภาษาอีสาน) + Typhoon (SCB 10X) Isan phonetic dictionary "== ภาษาอีสาน == ... IPA /huː˨˧˩/ (ขอนแก่น) ... คำกริยา # รู้ ; Typhoon: [ฮู้]<รู้> h uː ˧˩" https://th.wiktionary.org/wiki/ฮู้; IPA: Typhoon Isan dictionary IPA, the notation the row uses (น้ำ nam˧˩, the same tone class)
+    ar_sy: ["يعرف", "jaʕrif"],  // F. E. Crow, Arabic Manual (Syrian dialect, 1901); Lennane et al., Syrian Colloquial Arabic: A Functional Course "Crow: "know, v. a. b'arif, 'arift, 'arif p.p. m'aruf" / Lennane: "maa ba ref I don't know. ما بعرف"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's ' = ʕ, and his vowels b'arif give -aʕrif. Written as the 3sg imperfect without b-, the row's convention.
+    nus: ["ŋac", "ŋac"],  // Rosetta Project, Nuer Swadesh List "know: mɔːlʲ; know: ngac" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Nuer orthography ng = ŋ, c = c, as in the row (cam /cam/) [verifier: List line 130 reads 'know: ngac', so the word is confirmed. But the Nuer row writes ŋ as the letter ŋ in its surfaces (ŋol, ŋuak, ŋu), never as 'ng'. I changed ]
+    tem: ["tara", "tara"],  // Rosetta Project, Temne Swadesh List "know: tara" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription
+    zne: ["ina", "ina"],  // Rosetta Project, Zande Swadesh List "know: ina; know: inida" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Source transcription
+    new: ["सिये", "sije"],  // Rosetta Project, Newar Swadesh List (archive.org rosettaproject_new_swadesh-1); Kölver & Shresthacharya 1994 "Rosetta: "know: syy" (list writes i as y); Kölver: "~ masiye, to know ..." (negated masiye)" https://archive.org/details/rosettaproject_new_swadesh-1; IPA: Row verb citation form -ye (नये /nəje); regular Devanagari reading
+    tdd: ["ᥞᥧᥳ", "hu˥˧"],  // Luo Yongxian 1999, A Dictionary of Dehong, Southwest China (Pacific Linguistics C-145), ANU Open Research ""/hu5/, 1. To know, to understand. ... hu5 pen6 phaj1. Don't know who it is."" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Luo tone 5 = New Tai Le mark ᥳ, which the row writes ˥˧ (ᥘᥛᥳ lam˥˧); ᥞ = h, ᥧ = u
+    pnt: ["εξέρω", "eˈkʃero"],  // Athanasiadis / Kirykopoulos, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 4616 ""εξέρω [Ρήμα] Γραφή στην Ποντιακή: εξέρω Προφορά: εξέρω — ξέρω"; pontosnews: "εξέρω, ρ.: ξέρω, γνωρίζω"" https://linguapontica.gr/word/?id=4616; IPA: Pronunciation field; 1sg citation as the row's τρώγω /ˈtroɣo [verifier: Page confirms 'εξέρω [Ρήμα] ... ξέρω, γνωρίζω καλά κάτι'. IPA changed: the row writes Pontic ξ before a front vowel as kʃ (ξερόν /kʃeˈron).]
+    mqy: ["pecing", "pətʃiŋ"],  // Rosetta Project, Manggarai Swadesh List ""know: pəčiŋ"" https://archive.org/details/rosettaproject_mqy_swadesh-1; IPA: Rosetta form; schwa spelled plain e as in the row's wekur /vəkur; č = c = tʃ
+    kjg: ["nəːŋ", "nəːŋ"],  // Rosetta Project, Khmu Swadesh List ""know: nǝ:ŋ; know: nǝ:ŋ" (both sources)" https://archive.org/details/rosettaproject_kjg_swadesh-1; IPA: Phonemic form; : = ː as in the row's sʔɔːŋ
+    ses: ["bay", "baj"],  // Rosetta Project, Songhay Koyraboro Senni Swadesh List ""know: bay~bɛy"" https://archive.org/details/rosettaproject_ses_swadesh-1; IPA: Phonemic spelling, y = j
+    gwc: ["جانوگ", "dʑɑːnoːɡ"],  // SIL Webonary, Gawri (Kalami) dictionary, entry جانوگ 2 "جانوگ 2 v جاننا to know" https://cloud-api.webonary.org/v1/search/entry/gawri?text=know; IPA: row orthography: ج=dʑ (maize جُوار dʑuɑːr), ا=ɑː (eat کھاگ kʰɑːɡ), -وگ=oːɡ
+    nv: ["bééhasin", "péːhɑ̀sɪ̀n"],  // Wiktionary (via Kaikki), Navajo bééhasin / yééhósin "bééhasin: first-person singular imperfective of yééhósin (to know (a person), know it, know something)" https://en.wiktionary.org/wiki/bééhasin; IPA: Wiktionary IPA /péːhɑ̀sɪ̀n/
+    atj: ["kiskeritam", "kiskeɾitam"],  // Dictionnaire atikamekw en ligne, keyword 'savoir'/'connaître' "kiskeritam | connaître, savoir quelque chose" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography r=ɾ; 3sg VTI like row hear=petam
+    sma: ["daejredh / dietedh", "ˈtæːjrɛdh / ˈtiɛtɛdh"],  // Giellatekno dict-sma-nob (Southern Sámi–Norwegian dictionary source XML, v_smamul.xml) "daejredh → nob 'vite', swe 'valla'; dietedh → nob 'vite', swe 'veta'" https://github.com/giellalt/dict-sma-nob; IPA: row orthography mapping (initial d→t, ae→æː, ie→iɛ, e→ɛ, -dh kept as row writes jovkedh /ˈjuβkɛdh/)
+    jup: ["hipã́h", "hipã́h"],  // Hup dictionary, Webonary (SIL) "hipã́h — to know; to remember; to be able to do something" https://www.webonary.org/hup/; IPA: row writes surface = IPA with tone accents (e.g. děh /děh)
+    egy_dem: ["swn", "sooun"],  // Coptic Dictionary Online, entry C3871 ⲥⲟⲟⲩⲛ, etymology field (TLA Demotic lemma d5121) "ⲥⲟⲟⲩⲛ (S), ⲥⲱⲟⲩⲛ (B) V 'know; know, recognize, distinguish'; etym: egy_lemma swn, demo_lemma 'swn(e)' d5121, english 'to recognize'" https://coptic-dictionary.org/entry.cgi?tla=C3871; IPA: Sound of the Coptic reflex ⲥⲟⲟⲩⲛ: ⲟⲟ written oo as in the row's walk ⲙⲟⲟϣⲉ mooʃe, and ⲟⲩ = u. The cop row's ⲉⲓⲙⲉ was not used: its Demotic etymon ꜥm means 'swallow'
+    p_aav: ["*naŋ", "naŋ"],  // Sidwell & Rau 2015 via lexibank ABVD Proto-Austroasiatic (language 1561), form 1561-20_toknowbeknowledgeable-1 "1561-20_toknowbeknowledgeable-1 | Proto-Austroasiatic | 20_toknowbeknowledgeable | *naŋ" https://raw.githubusercontent.com/lexibank/abvd/master/cldf/forms.csv; IPA: Reconstruction letters as IPA, as the row's other ABVD 1561 cells (*truh truh)
+    sog: ["γrβ-", "ɣərβ"],  // IE-CoR (Heggarty et al. 2023), Sogdian, meaning 'know', form 271-88-1 "γǝrβti | phonemic ɣərβti | native γrβty | MS; CS γrb-" https://iecor.clld.org/values/271-88-1; IPA: Stem with hyphen as the row's verbs; IE-CoR phonemic minus the -ti ending
   }
 };

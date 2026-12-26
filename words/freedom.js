@@ -483,6 +483,9 @@ WORDS.freedom = {
     crk: "plain",
     cr: "plain",
     tlh: "plain",
+    quc: "plain",
+    dag: "plain",
+    atj: "plain",
   },
   family2: {
     hi: "noble",
@@ -918,6 +921,9 @@ WORDS.freedom = {
         crk: "plain",
         cr: "plain",
         tlh: "plain",
+        quc: "plain",
+        dag: "plain",
+        atj: "plain",
       },
       routes: {
         own: {"color":"#16a34a","emoji":"🔨","en":"built from the language's own words","ja":"その言語自身の言葉で組み立てた","ko":"그 언어 자신의 말로 만듦","zh":"用本语言自己的词构成","yue":"用自己語言嘅詞砌成","vi":"tạo từ các từ của chính ngôn ngữ đó","th":"สร้างจากคำในภาษานั้นเอง","id":"dibentuk dari kata bahasa itu sendiri","hi":"भाषा के अपने शब्दों से बना","de":"aus eigenen Wörtern der Sprache gebildet","fr":"formé avec les mots de la langue elle-même","it":"formato con parole della lingua stessa","es":"formado con palabras de la propia lengua","pt":"formado com palavras da própria língua","ru":"образовано из слов самого языка","uk":"утворено зі слів самої мови","ar":"مركبة من كلمات اللغة نفسها","he":"בנויה ממילים של השפה עצמה","sw":"limeundwa kwa maneno ya lugha yenyewe"},
@@ -1345,6 +1351,9 @@ WORDS.freedom = {
         crk: "plain",
         cr: "plain",
         tlh: "plain",
+        quc: "plain",
+        dag: "plain",
+        atj: "plain",
       },
       routes: {
         liber: {"color":"#dc2626","emoji":"🏛️","en":"Latin līber ‘free’ (libertad, liberté, libertà)","ja":"ラテン語 līber「自由な」（libertad、liberté、libertà）","ko":"라틴어 līber '자유로운' (libertad, liberté, libertà)","zh":"拉丁语 līber“自由的”（libertad、liberté、libertà）","yue":"拉丁文 līber「自由嘅」（libertad、liberté、libertà）","vi":"tiếng Latin līber 'tự do' (libertad, liberté, libertà)","th":"ละติน līber 'เป็นอิสระ' (libertad, liberté, libertà)","id":"Latin līber 'bebas' (libertad, liberté, libertà)","hi":"लैटिन līber 'स्वतंत्र' (libertad, liberté, libertà)","de":"lateinisch līber „frei“ (libertad, liberté, libertà)","fr":"latin līber « libre » (libertad, liberté, libertà)","it":"latino līber «libero» (libertad, liberté, libertà)","es":"latín līber «libre» (libertad, liberté, libertà)","pt":"latim līber «livre» (libertad, liberté, libertà)","ru":"латинское līber «свободный» (libertad, liberté, libertà)","uk":"латинське līber «вільний» (libertad, liberté, libertà)","ar":"اللاتينية līber «حرّ» (libertad، liberté، libertà)","he":"הלטינית līber „חופשי” (libertad, liberté, libertà)","sw":"Kilatini līber 'huru' (libertad, liberté, libertà)"},
@@ -1780,5 +1789,8 @@ WORDS.freedom = {
     crk: ["ᑎᐯᔨᒥᓱᐏᐣ", "tipeːjimisowin"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (CW, 2001); Maskwacîs Dictionary (1998) "tipêýimisowin- liberty, freedom, independence — CW Cree: Words ... Independence. — MD; WordNet (n) freedom#1 (n) liberty#2; syllabics ᑎᐯᔨᒥᓱᐏᐣ" https://itwewina.altlab.app/_search_results/freedom/; IPA: SRO is phonemic, with ê = /eː/ and y = /j/ as in the row's ᐃᐢᑯᑌᐤ /iskoteːw and ᓂᐱᕀ /nipij; tipêyimisowin -> /tipeːjimisowin/
     cr: ["ᑎᐯᔨᒥᓱᐏᐣ", "tipeːjimisowin"],  // itwêwina Plains Cree dictionary, citing Wolvengrey, Cree: Words (CW, 2001) "tipêýimisowin- liberty, freedom, independence — CW Cree: Words" https://itwewina.altlab.app/_search_results/freedom/; IPA: The cr row's samples are the same as crk's (Plains Cree in syllabics); SRO tipêyimisowin -> /tipeːjimisowin/
     tlh: ["tlhab", "tɬɑb"],  // The Klingon Dictionary (Okrand), via the boQwI' database (De7vID/klingon-assistant-data, mem-17-tlh.xml) "tlhab | n | freedom, independence | [1] {TKD:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Regular Klingon orthography, used the same way as the row samples (Q→qχ, S→ʂ): tlh=/t͡ɬ/, a=/ɑ/, b=/b/
+    quc: ["tzoqopitalik", "tsoqopitalik"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "tzoqopitalik (n) liberty; tzoqopixil (n) liberty" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Regular orthography as in the row: tz=/ts/ (row tzij /tsix/), q=/q/.
+    dag: ["maŋsulinsi", "maŋsulinsi"],  // SIL Webonary Dagbani dictionary (Naden et al.) "maŋsulinsi — independence; freedom (as opposed to slavery)" https://cloud-api.webonary.org/v1/search/entry/dagbani?text=freedom; IPA: Row rule: letters = phonemes, ŋ as written (row zɔŋ /zɔŋ/).
+    atj: ["tiperimitisowin", "tipeɾimitisowin"],  // Dictionnaire atikamekw en ligne, keyword 'liberté' "tiperimitisowin | autonomie (f.), liberté (f.)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography rule r=ɾ
   }
 };

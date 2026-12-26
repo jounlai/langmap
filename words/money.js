@@ -1009,6 +1009,9 @@ WORDS.money = {
     juc: "plain",
     tly: "coin",
     tpn: "silver",
+    kwk: "plain",
+    rmf: "plain",
+    arp: "plain",
   },
   family2: {
     zh_jh: "other",
@@ -1969,5 +1972,8 @@ WORDS.money = {
     juc: ["jieha", "dʒiexa"],  // StarLing tunget *ǯiaka '1 coin, money', Jurchen ǯie-xa (575) "Proto-Tungus-Manchu: *ǯiaka Meaning: 1 coin, money 2 valuables ... Jurchen: ǯie-xa (575) 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=money; IPA: row writes ǯ as j and IPA dʒ, e as ə (jefu /dʒəfu) [verifier: Word confirmed. Row writes x as h in the surface. Row keeps 'ie' as ie in IPA (betie /bətie), so IPA dʒiexa, not dʒiəxa.]
     tly: ["pül", "pyl"],  // Russian Wiktionary Talysh entry пүл (kaikki.org ruwiktionary Talysh extract); en.wiktionary money translations: Talysh pül (Anbaran), pul (Asalem) "пүл (Талышский) noun — деньги" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: ү = ü /y/ in the Talysh alphabet; phonemic spelling
     tpn: ["itaîuba", "itaˈjuβa"],  // Wiktionary Old Tupi itaîuba (kaikki.org Old Tupi dump) "itaîuba [i.taˈju.β̞a] — gold; (broadly) coin; (broadly) money: 'Aimõdar ahẽ xeitajubari[…]'. From itá ('stone') + îub ('yellow') + -a"; IPA: IPA printed in the entry
+    kwk: ["dala", "dala"],  // FirstVoices Kwak̓wala dictionary, entry 6943aee0-9ec9-4e5c-9a2f-efddf18e863a "dala — money or to carry something (dalanukw 'money, has or to have')" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/6943aee0-9ec9-4e5c-9a2f-efddf18e863a; IPA: row orthography rule (surface = IPA)
+    rmf: ["louvo", "ˈlou̯vo"],  // Opetushallitus, Finnish Romani course 'Džaha – lähdetään', chapter 8 "dosta louvo (tarpeeksi rahaa)" https://www.oph.fi/fi/oppimateriaali/romanikieli/dzaha-lahdetaan/kirjan-luvut/8-luku; IPA: Regular row orthography; diphthong written with non-syllabic mark as in the row's vauro /vau̯ro/
+    arp: ["beiʼci3eiʼi", "beiʔtʃiθeiʔi"],  // Cowell et al., Dictionary of the Arapaho Language, 4th ed. (2012) "MONEY bei'ci3ei'i; my money: nebe'ci3eiwo; I have money: hiibei'ci3eibinoo" https://homewitharapaho.wordpress.com/wp-content/uploads/2015/03/arapaho-dictionary1.pdf; IPA: Row orthography: c = tʃ, 3 = θ, ' = ʔ (as GOLD beʼbeiʼci3eʼ /beʔbeiʔtʃiθeʔ/)
   },
 };

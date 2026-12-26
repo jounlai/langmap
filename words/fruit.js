@@ -697,6 +697,29 @@ WORDS.fruit = {
     p_viet: "plej",
     p_aav: "plej",
     pmh: "phala",
+    afb: "fakiha",
+    ar_sd: "fakiha",
+    mai: "phala",
+    so: "plain",
+    sg: "plain",
+    quc: "plain",
+    pmy: "buaq",
+    zne: "plain",
+    wal: "plain",
+    shy: "plain",
+    rue: "plain",
+    kpe: "plain",
+    kj: "plain",
+    cic: "plain",
+    adx: "shingtog",
+    wbp: "plain",
+    sjd: "plain",
+    p_jpn: "mi",
+    p_ryu: "plain",
+    egy_dem: "plain",
+    xlu: "plain",
+    sukh: "maak",
+    okz: "plej",
   },
   family2: {
     tl: "fructus",
@@ -1364,5 +1387,28 @@ WORDS.fruit = {
     p_viet: ["*p-leːʔ", "p-leːʔ"],  // StarLing Viet-Muong etymology database (vimet), note citing Ferlus 1997; also English Wiktionary trái, Etymology 2 "vimet: Proto-Viet-Muong *lVjʔ, p- Meaning: fruit ... Notes: F-97: *p-le:ʔ. Wiktionary: Northern blái 'fruit' (1651), from {{inh|vi|mkh-vie-pro|*p-leːʔ}}, from Proto-Austroasiatic *pleʔ 'fruit'" https://en.wiktionary.org/wiki/tr%C3%A1i; IPA: Ferlus reconstruction notation, keeping the hyphen as in the row's other cells (e.g. *p-lɔː /p-lɔː)
     p_aav: ["*pleʔ", "pleʔ"],  // English Wiktionary Reconstruction:Proto-Austroasiatic/pleʔ, citing Sidwell (2024) '500 Proto Austroasiatic Etyma' #AA043; Shorto 2006 #1524 *pləjʔ "Proto-Austro-Asiatic: *laj ; Meaning: fruit ; Proto-Katuic: *laj / *lɛj ; Proto-Bahnaric: *lǝj ; Proto-Vietic: *la:jʔ ; Proto-Palaungic: *laiʔ ; Proto-Khmu: *leʔ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=fruit; IPA: reconstruction as printed (Peiros's notation, not Sidwell's like the rest of the row) [verifier: Peiros's aaet *laj 'fruit' does exist, but the row is built on Sidwell 2024. Sidwell has a PAA 'fruit' etymon: Wiktionary gives 'Proto-Austroasiatic: *pleʔ (Sid]
     pmh: ["फल", "pʰala"],  // Wiktionary/Kaikki Prakrit 𑀨𑀮 (phala) (Maharastri-based standard Prakrit) "𑀨𑀮 (phala, फल) noun: fruit; inherited from Ashokan Prakrit 𑀨𑀮" https://en.wiktionary.org/wiki/𑀨𑀮; IPA: regular Prakrit transliteration as in the row
+    afb: ["فاكهة", "faːkha"],  // Feghali, Gulf Arabic (2008), lexicon "faakhah فاكهة coll.n. fruits" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Source transcription faakhah (aa = aː)
+    ar_sd: ["فاكهة", "faːkha"],  // English-Arabic Vocabulary ... Anglo-Egyptian Sudan (1905) "Fruit. — Samar. Fakha." https://archive.org/details/englisharabicvoc00ameriala; IPA: Source transliteration 'Fakha'. Standard spelling فاكهة, with the long first vowel as in the Gulf/Hijazi rows (faːkha)
+    mai: ["फल", "pʰəl"],  // Yogendra P. Yadav, Maithili-Nepali-English Dictionary (Nepal Academy); Rosetta Project Maithili Swadesh List "फल [phal] ना. निष्कर्ष n. fruit, effect, result; Rosetta 'fruit: phal'" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Romanization in the source plus regular Devanagari reading
+    so: ["miro", "miro"],  // Zorc & Osman, Somali-English Dictionary (revised) "miro (/ha) n0-m-col fruit; grain; crop" https://archive.org/details/somali-english-dictionary-revised; IPA: Regular Somali orthography
+    sg: ["lê tî kêkê", "lɛ ti kɛkɛ"],  // Taber, Charles R. (1965) A Dictionary of Sango "lê tî kêkê : any fleshy fruit grown on a tree, as the mango, etc. / English–Sango: 'fruit N : (of plants) : lê N, lê tî kêkê N'" https://archive.org/details/DictionaryOfSango; IPA: Each part already appears in the row with IPA: lê /lɛ/ (eye), tî /ti/ (in feather 'kôa tî ndeke'), kêkê /kɛkɛ/ (tree)
+    quc: ["uwach cheʼ", "uwatʃ tʃeʔ"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "-wäch che’ (v) the fruit of a tree" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson's ä is written a, following the row's convention (his kämik is the row's kamik). The u- is the 3rd-person possessive used for the citation form. ch=/tʃ/ and ʼ=/ʔ/.
+    pmy: ["bua", "ˈbua"],  // Kluge, A grammar of Papuan Malay (2017) "bua ‘fruit’ berbua ‘have fruit’" https://langsci-press.org/catalog/book/78; IPA: Regular orthography, penultimate stress as in the row (ˈapi).
+    zne: ["zuzue", "zuzue"],  // Rosetta Project, Zande Swadesh List (archive.org) "fruit: zuzue (listed three times; also ndika, rindiŋua)" https://archive.org/download/rosettaproject_zne_swadesh-1/zne.txt; IPA: Transcription given; the most frequent form in the list.
+    wal: ["ayfiya", "ajfija"],  // English Wiktionary Wolaytta entry via kaikki.org "ayfiya — noun: eye, parts of human or animal body.; fruit, fruit of plants or works.; result" https://kaikki.org/dictionary/Wolaytta/index.html; IPA: The same word and IPA as the row's eye cell ayfiya /ajfija/. The source lists fruit as a direct sense.
+    shy: ["agamu", "aɡamu"],  // French Wiktionary (Chaoui) via kaikki.org frwiktionary "agamu (nom) — Fruit." https://fr.wiktionary.org/wiki/agamu; IPA: Regular Berber Latin orthography, letter for letter, as in the row (aman /aman/, yemma /jəmːa/).
+    rue: ["плод", "plod"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012 "плод =плод, овоч; ... фрукт =ӧвоч; плод" https://archive.org/details/RussianRusyn2012; IPA: Monosyllable read letter for letter
+    kpe: ["poa", "poa"],  // Kpelle: A Reference Handbook (1981; ERIC ED217690), lexicon "poa — fruit, flower" https://archive.org/details/ERIC_ED217690; IPA: Toneless row; read letter for letter
+    kj: ["oshiimati", "oʃiːmati"],  // H. Tönjes 1910, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (archive.org wrterbuchderov00toenuoft) "osiimati, das, was am Baume (omuti) wächst (ima), Frucht; omuti ou ou noiimati iua dieser Baum hat gute Früchte" https://archive.org/details/wrterbuchderov00toenuoft; IPA: Tönjes s = modern sh = ʃ, as the row writes oshipeta /oʃipeta/; ii = iː, as the row writes omaadi /omaːdi/.
+    cic: ["nannawaaʼ", "nannawaːʔ"],  // English Wiktionary 'nannawaaꞌ' (Chickasaw), from nanna 'something' + waa 'to have (ripe) fruit on' + -ꞌ "IPA /nan.naˈwaːʔ/ ... Noun: fruit, vegetables (harvested produce)" https://en.wiktionary.org/wiki/nannawaaꞌ; IPA: source IPA, with syllable dots and stress dropped to match row style (okaʼ /okaʔ/); the glottal-stop letter is written ʼ as in the row
+    adx: ["ཤིང་ཏོག་", "sitok"],  // STEDT database, Tibetan (Amdo: Bla-brang), Sun 1991 ZMYY rn 190849; Written Tibetan shing.thog 'fruit' (Sun J 85) "Tibetan (Amdo:Bla-brang) | si tok | fruit | Sun H 91 ZMYY; Tibetan (Written) | shing.thog | fruit" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=fruit&lg=Tibetan; IPA: source transcription of Labrang Amdo; surface is the standard WT spelling shing tog
+    wbp: ["miyi", "miji"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "miyi nm. fruit, vegetable, grain, food." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Row orthography rule: y=j, as in miyalu /mijalu/. Note: the general word for plant food, glossed 'fruit' first
+    sjd: ["шаннт", "ʃanːt"],  // WOLD, Kildin Saami vocabulary (Rießler) "'the fruit' (5-71): šannt, original script шаннт, segments [ʃ a nː t], gloss šennt\NMLZ [be_born\NMLZ]" https://wold.clld.org/; IPA: WOLD segments; native Cyrillic spelling given in WOLD
+    p_jpn: ["*mui", "mui"],  // English Wiktionary Reconstruction:Proto-Japonic/mui (kaikki extract); Starostin, StarLing Japanese etymology (EDAL) *mú-i "Wiktionary: *mui > Old Japanese 実 mi₂ 'seed, fruit'; StarLing: 'Proto-Japanese: *mú-i Meaning: 1 body 2 self 3 fruit; Old Japanese: mi 1, 2, 3'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fjapet&first=1&text_meaning=fruit&method_meaning=substring; IPA: Reconstruction as printed (accent marks dropped as in the row's *ta 'who' from EDAL)
+    p_ryu: ["*mi", "mi"],  // English Wiktionary Reconstruction:Proto-Ryukyuan/mi (kaikki extract) "Proto-Ryukyuan noun *mi 'seed, fruit'; descendants Okinawan 実 mī 'seed, fruit', Kunigami 実 mī 'seed, fruit', Yoron 実 mī" https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/mi; IPA: Reconstruction notation as printed, as the row's other PR forms (*tane /tane/)
+    egy_dem: ["wtḥ", "utah"],  // Coptic Dictionary Online (KELLIA/TLA), entry C5229 ⲟⲩⲧⲁϩ, etymology field (TLA Demotic lemma d1583) "C5229 ⲟⲩⲧⲁϩ N 'fruit'; etym: egy_lemma wḏḥ, demo_lemma 'wtḥ' d1583, english 'fruit', german 'Frucht'" https://coptic-dictionary.org/entry.cgi?tla=C5229; IPA: Coptic reflex ⲟⲩⲧⲁϩ (S/B), as the cop row reads it /utah/
+    xlu: ["alattar-", "ˈalatːar"],  // eDiAna (LMU Munich), lemma 3555 alattar- "Luwian (Glossenkeilwörter) alattar- 'fruit' ... nom./acc. sg. a-la-at-tar-ša KUB 42.91 obv. ii 9 ... Starke 1990a:511 translates alattar=ša with 'Obst' ... The semantic assignment is thus contextually supported." https://www.ediana-remake.gwi.uni-muenchen.de/dictionary/3555; IPA: Row convention for transliterated Luwian: double consonant as length, initial stress (dakkui- /ˈdakːui/)
+    sukh: ["หมาก", "m̊aːk"],  // Ram Khamhaeng inscription (Sukhothai Inscription No. 1), ประชุมจารึกสยาม ภาคที่ 1 หลักที่ 1, Thai Wikisource "กูได้ตัวเนื้อตัวปลา กูเอามาแก่พ่อกู กูได้หมากส้มหมากหวาน ... ('I got sour fruit and sweet fruit')" https://th.wikisource.org/wiki/ประชุมจารึกสยาม_ภาคที่_1/หลักที่_1; IPA: Row's rule for ห-led sonorants as voiceless (หมี /m̊iː/, หมา /m̊aː/), long aː, final k
+    okz: ["ប្លេ", "pʰlɛː"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer, s.v. ple1 "ple1 /pʰlɛː/. [Ang. phle1 ~ phley ~ ple ~ pley; mod. ផ្លែ phlē /pʰlaːɛ/ 'n. fruit ...']. 1. n. Fruit, esp. tree-fruit."; IPA: Jenner's phonemic transcription. The surface writes the transliteration ple in Khmer script.
   }
 };

@@ -795,6 +795,17 @@ WORDS.sand = {
     p_kor: "plain",
     yug: "plain",
     juc: "plain",
+    kr: "plain",
+    pag: "plain",
+    nus: "plain",
+    shu: "raml",
+    pnt: "kum",
+    lus: "plain",
+    tsz: "plain",
+    ygr: "plain",
+    fkv: "plain",
+    mic: "plain",
+    okz: "skac",
   },
   routes: {
     samdaz: {"color":"#2563eb","emoji":"🏖️","en":"Proto-Germanic *samdaz (sand, Sand, zand)","ja":"ゲルマン祖語 *samdaz (sand, Sand, zand)","ko":"게르만 조어 *samdaz (sand, Sand, zand)","zh":"原始日耳曼语 *samdaz (sand, Sand, zand)","yue":"原始日耳曼語 *samdaz (sand, Sand, zand)","vi":"tiếng German nguyên thủy *samdaz (sand, Sand, zand)","th":"ภาษาเจอร์แมนิกดั้งเดิม *samdaz (sand, Sand, zand)","id":"Proto-Jermanik *samdaz (sand, Sand, zand)","hi":"आदि-जर्मेनिक *samdaz (sand, Sand, zand)","de":"urgermanisch *samdaz (sand, Sand, zand)","fr":"le proto-germanique *samdaz (sand, Sand, zand)","it":"il protogermanico *samdaz (sand, Sand, zand)","es":"el protogermánico *samdaz (sand, Sand, zand)","pt":"o protogermânico *samdaz (sand, Sand, zand)","ru":"прагерманское *samdaz (sand, Sand, zand)","uk":"прагерманське *samdaz (sand, Sand, zand)","ar":"الجرمانية الأم *samdaz (sand، Sand، zand)","he":"הפרוטו-גרמאנית *samdaz (sand, Sand, zand)","sw":"Kijerumani asilia *samdaz (sand, Sand, zand)"},
@@ -1563,5 +1574,16 @@ WORDS.sand = {
     p_kor: ["*mor'ai", "morai"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 218 and KED 629 "Proto-Korean: *mòr'ái Meaning: sand Russian meaning: песок Modern Korean: morä Middle Korean: mòr'ái Comments: Nam 218, KED 629." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=sand&method_meaning=substring; IPA: Pitch marks are dropped, as in the row. StarLing's apostrophe (a syllable break, from the Middle Korean ㅇ) stays in the surface and is dropped from the IPA.
     yug: ["хэʼс", "xɛʔs"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *qeʔs, citing ССЕ 257 and Werner 2, 84 "Proto-Yenisseian: *qeʔs (~χ-) Meaning: sand, sandy shore Ket: qɛʔś, pl. qɛŕeŋ 5 ... Yug: xɛʔs, (Werner 2, 84) pl. χɛ́d́iŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=sand&method_meaning=substring; IPA: Database transcription. Cyrillic by the row's rules x → х, ɛ → э, ʔ → ʼ (хэʼ /xɛʔ/ big).
     juc: ["sirhe / joro", "sirxə / dʒoro"],  // StarLing Tungus-Manchu etymology database (tunget), *siru- 'sand', Jurchen sir-xe (Kiyose no. 67); Kane 1989 via lexibank oskolskayatungusic (Jurchen 60_sandn) for joro "Proto-Tungus-Manchu: *siru- Meaning: sand ... Negidal: sijun Jurchen: sir-xe (67) Ulcha: siru(n) Nanai: siro(n) ... Comments: ТМС 2, 96. | Jurchen-60_sandn-1,,Jurchen,60_sandn,ʤoro,ʤoro,dʒ o r o,,Kane1989;Oskolskaya2021" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/tunget&first=1&text_meaning=sand&method_meaning=substring; IPA: Under the row's conventions, StarLing x becomes h in the surface and x in the IPA, e becomes ə (bitehe /bitəxə), and ʤ becomes j / dʒ. The two editions of the same glossary give two different sand words, so both are listed.
+    kr: ["katti", "katːi"],  // Peace Corps Niger, Manuel de Kanuri (ERIC ED401747 / micro_IA41153410_0686) "Cidi/katti Sand; 'Ala Katizu Kamboyro' (May God make the sand over him)" https://archive.org/details/micro_IA41153410_0686; IPA: row writes a double consonant as long (kannu /kanːu)
+    pag: ["buer", "buˈər"],  // Rosetta Project, Pangasinan Swadesh List (archive.org rosettaproject_pag_swadesh-1) "sand: buér" https://archive.org/details/rosettaproject_pag_swadesh-1; IPA: Stress from the source's accent; e→ə as in the row's other words
+    nus: ["liet", "liet"],  // Rosetta Project, Nuer Swadesh List (archive.org rosettaproject_nus_swadesh-1) "sand: liet ; sand: lʲɛtʰ" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Orthographic form, IPA styled like the row's ciek /ciek/
+    shu: ["رمل", "ramal"],  // Rosetta Project, Shuwa (Chadian) Arabic Swadesh List (archive.org rosettaproject_shu_swadesh-1) "sand: ramal" https://archive.org/details/rosettaproject_shu_swadesh-1; IPA: Source transcription
+    pnt: ["κούμ", "kum"],  // Athanasiadis; Kirykopoulos; Kykkidis (Χαψίκιοϊ) via linguapontica.gr meaning ids 1021, 13333, 9747 "άμμος — κούμ (το) Πηγή: Λεξικό της Ποντιακής Διαλέκτου - Κηρυκόπουλος Μιλτιάδης Προέλευση: τουρκική, από την τουρκική λέξη kum; idiomatic variant γούμ (το)" https://linguapontica.gr/meaning/?id=13333; IPA: Regular Greek reading of κούμ (ου = u), monosyllable
+    lus: ["tiau", "tiau"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "sand (scend;n) tiau (vut); eg. a mix _ and cement; tiauin a khuh" https://archive.org/details/dli.language.0175; IPA: Mizo orthography read as in the row (tui /tui/, mei /mei/); tone unmarked as in the row
+    tsz: ["kutsari", "kutsaɾi"],  // Lathrop, Vocabulario del idioma purépecha (ILV 2007), archive.org purepechadiccionario "kutsari arena; Spanish side: arena kutsari" https://archive.org/details/purepechadiccionario; IPA: Row rule r=ɾ (kʼeri /kʰeɾi/); other letters have their face value
+    ygr: ["gahaepa", "ɡahaepa"],  // Renck 1977, Yagaria Dictionary (PL C-37) "gahaepa n 2 sand, gravel. cf. hagaepa ; English index: sand — gahaepa, hagaepa"; IPA: Phonemic orthography, row style (g→ɡ)
+    fkv: ["hieta / santa", "ˈhietɑ / ˈsɑntɑ"],  // Giellatekno dict-nob-fkv (Norwegian–Kven dictionary), N_nobfkv.xml; the reverse dictionary dict-fkv-nob agrees "<l pos="N">sand</l> → <t pos="N" stem="hieđa;hietta">hieta</t> <t pos="N">santa</t>" https://github.com/giellalt/dict-nob-fkv; IPA: Regular Kven (Finnic) spelling as the row reads it: stress on the first syllable, a = /ɑ/, ie = /ie/ (cf. vesi /ˈʋesi/, juođa /ˈjuoðɑ/)
+    mic: ["atuomg", "aduomk"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary, entry 'atuomg' "atuomg — Translation: Sand — Part of Speech: noun inanimate — Meanings: sand, beach sand — Example: 'Tami we'jitness megwe'g atuomg?' Where would one find red sand? — Pronunciation Guide: a·du·omk" https://www.mikmaqonline.org/entries/a/atuomg/atuomg.html; IPA: The dictionary's pronunciation guide a·du·omk, which matches the row's style (t voiced between vowels, final g devoiced, e.g. tepgunset → depkunzet, alug → aluk)
+    okz: ["ក្សច", "kʰsac"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer, s.v. ksac "ksac /kʰsac/. [Ang. khsac ~ khsāc ~ ksec; mod. ខ្សាច់ khsā'c /kʰsac/ 'n. sand' ...]. 2. n. Sand. K.505:21 (A.D. 639)"; IPA: Jenner's phonemic transcription. The surface writes the transliteration ksac in Khmer script.
   }
 };

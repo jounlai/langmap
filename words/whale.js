@@ -604,6 +604,7 @@ WORDS.whale = {
     aa: "plain",
     her: "plain",
     mns: "ketos",
+    zgh: "plain",
   },
   routes: {
     fish: {"color":"#2563eb","emoji":"🐟","en":"called a fish","ja":"「魚」と呼ぶ","ko":"\"물고기\"라 부름","zh":"称作\"鱼\"","yue":"叫做「魚」","vi":"gọi là cá","th":"เรียกว่าปลา","id":"disebut ikan","hi":"मछली कहा जाता है","de":"als Fisch bezeichnet","fr":"appelée poisson","it":"chiamata pesce","es":"llamada pez","pt":"chamada peixe","ru":"называют рыбой","uk":"називають рибою","ar":"تُسمّى سمكة","he":"נקרא דג","sw":"huitwa samaki"},
@@ -1165,5 +1166,6 @@ WORDS.whale = {
     aa: ["nabaru", "naˈbaru"],  // en.wiktionary nabaru (Afar) via kaikki.org Afar dump; French Wiktionary nabaru (afar) "en: nabaru noun /naˈbaru/ [nʌˈbʌɾʊ] — sperm whale; fr: nabaru (afar) — La baleine." https://en.wiktionary.org/wiki/nabaru; IPA: phonemic IPA stated in en.wiktionary
     her: ["ongandu", "oŋɡandu"],  // Kolbe, An English-Herero Dictionary (1883) "Whale, n. O-ngandu (the milking or spouting animal, r. kanda = to milk)" https://archive.org/details/11646920bsb; IPA: orthography; row writes ng as ŋɡ (ongu /oŋɡu, ongara /oŋɡara)
     mns: ["кит", "kit"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian dictionary, src/N_mnshun.xml) "<l pos="N">кит</l> … rus: кит; hun: bálna"; IPA: Row's regular Mansi Cyrillic reading (вит /wit)
+    zgh: ["ⵜⵉⵣⵎⴳⵜ", "tizməɡt"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 13065 "13065. [tizmgt] var. [tizmkt] n. — baleine" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM transcription tizmgt; schwa in the consonant cluster as the row writes it (ififl → ififəl, asləm)
   },
 };

@@ -627,6 +627,22 @@ WORDS.full = {
     kwk: "plain",
     mrq: "penuq",
     pmh: "plhnos",
+    arq: "plain",
+    as: "plain",
+    mey: "mla",
+    quc: "plain",
+    pmy: "penuq",
+    gor: "plain",
+    dv: "plain",
+    nij: "plain",
+    sms: "plain",
+    atj: "plain",
+    sma: "plain",
+    mus: "plain",
+    yug: "plain",
+    p_hmx: "plain",
+    okz: "plain",
+    omx: "plain",
   },
   routes: {
     plhnos: {"color":"#2563eb","emoji":"🫙","en":"Proto-Indo-European *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ja":"印欧祖語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ko":"인도유럽 조어 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","zh":"原始印欧语 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","yue":"原始印歐語 *pl̥h₁nós (*pleh₁-) (full, plein, полный)","vi":"tiếng Ấn-Âu nguyên thủy *pl̥h₁nós (*pleh₁-) (full, plein, полный)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *pl̥h₁nós (*pleh₁-) (full, plein, полный)","id":"Proto-Indo-Eropa *pl̥h₁nós (*pleh₁-) (full, plein, полный)","hi":"आदि-भारोपीय *pl̥h₁nós (*pleh₁-) (full, plein, полный)","de":"urindogermanisch *pl̥h₁nós (*pleh₁-) (full, plein, полный)","fr":"le proto-indo-européen *pl̥h₁nós (*pleh₁-) (full, plein, полный)","it":"il protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","es":"el protoindoeuropeo *pl̥h₁nós (*pleh₁-) (full, plein, полный)","pt":"o proto-indo-europeu *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ru":"праиндоевропейское *pl̥h₁nós (*pleh₁-) (full, plein, полный)","uk":"праіндоєвропейське *pl̥h₁nós (*pleh₁-) (full, plein, полный)","ar":"الهندية الأوروبية الأم *pl̥h₁nós (*pleh₁-) (full، plein، полный)","he":"הפרוטו-הודו-אירופית *pl̥h₁nós (*pleh₁-) (full, plein, полный)","sw":"Kihindi-Ulaya asilia *pl̥h₁nós (*pleh₁-) (full, plein, полный)"},
@@ -1211,5 +1227,21 @@ WORDS.full = {
     kwk: ["ḵut̓a", "qutʼa"],  // FirstVoices Kwak̓wala dictionary "ḵut̓a :: full, (something) e.g. - bowl, pail, car etc.; ḵut̓a'mida ła̱ḵ̕wa :: the basket is full" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=full; IPA: row orthography: ḵ=q, t̓=tʼ
     mrq: ["henu", "henu"],  // POLLEX-Online, PPN *fonu.1 'full', Marquesas reflex from Lesson/Lch (MQN form) "Marquesas | Fenu (MQS), henu (MQN) | Entèrement plein Phonologically Irregular | (Lch)" https://pollex.eva.mpg.de/entry/fonu.1/; IPA: North Marquesan form (ISO mrq = North Marquesan; row mōuka/ʻenana are northern); phonemic orthography
     pmh: ["पुण्ण", "puɳːa"],  // Wiktionary Prakrit 𑀧𑀼𑀡𑁆𑀡 puṇṇa (kaikki.org Prakrit dump) "𑀧𑀼𑀡𑁆𑀡 (puṇṇa, पुण्ण) adj — full. Inherited from Sanskrit pūrṇá"; IPA: Regular Devanagari reading, geminate ː
+    arq: ["معمر", "mʕəmmər"],  // Rosetta Project, Arabic, Algerian Spoken Swadesh List (archive.org rosettaproject_arq_swadesh-1) "full: mʕəmmərˁ" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: Source IPA; the row writes r without the ˁ (rɡəd, ħmər) and leaves out the shadda (عم ʕamm)
+    as: ["ভৰা", "bʱɔɹa"],  // Wiktionary Appendix:Eastern Indo-Aryan Swadesh lists (Assamese column); Wiktionary ভৰা entry (via Kaikki) "182 full — Assamese ভৰা (bhora), পুৰা (pura) | ভৰা /bʱɔ.ɹɑ/ 'to fill'" https://en.wiktionary.org/wiki/Appendix:Eastern_Indo-Aryan_Swadesh_lists; IPA: Wiktionary IPA /bʱɔ.ɹɑ/; the row writes final ɑ as a (মৰা mɔɹa, কামোৰা kamʊɹa)
+    mey: ["ملان", "mlaːn"],  // Basic English-Hassaniya Dictionary, page 34 (leaf n37), page image checked "Full : Mlaan ملان (also Packed : Mlaan, page 58)" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Mlaan (aa long)
+    quc: ["nojinaq", "noxinaq"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "nojinaq (adj) filled; full ; nojik (adj) full" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Read letter by letter in the row's orthography: j=/x/, q=/q/.
+    pmy: ["penu", "pɛˈnu"],  // Kluge, A grammar of Papuan Malay (Language Science Press 2017) "/pɛ.ˈnu/ penu ‘be full’" https://langsci-press.org/catalog/book/78; IPA: Source phonemic transcription; syllable dot removed.
+    gor: ["mopolu", "moˈpolu"],  // Rosetta Project, Gorontalo Swadesh List (archive.org) "full: mo-polu" https://archive.org/download/rosettaproject_gor_swadesh-1/gor.txt; IPA: Transcription given. Penultimate stress and the mo- adjective prefix follow the row (mopiyohu /mopiˈjohu/). The list interleaves a second language. The Gorontalo items can be picked out by matching the row (mo-piyohu good, mo-putiʔo white, moŋilu drink).
+    dv: ["ފުރިފައި", "fuɾifai"],  // F. Abdulla & M. O'Shea, English–Dhivehi Dictionary (2005) "full, adj, furifai" https://archive.org/details/maldives_dictionary; IPA: Romanization mapped back to Thaana. The row writes r as ɾ (iɾu, taɾi).
+    nij: ["kontep", "kontep"],  // A. Hardeland, Dajacksch-deutsches Wörterbuch (1859) "KONTEP, voll. Blanai djari kontep danum, der Topf ist voll Wasser." https://archive.org/details/dajackschdeutsch00hard; IPA: Regular Ngaju spelling, letter for letter.
+    sms: ["tiiudâs", "ˈtiːudɐs"],  // Giellatekno dict-fin-sms (Finnish–Skolt Sámi), src/A_finsms.xml "<l pos="A">täysi</l> → <t pos="A">tiiudâs</t>" https://github.com/giellalt/dict-fin-sms/blob/main/src/A_finsms.xml; IPA: Row's Skolt rules: double vowel = long (eeunaž /ˈeːunɒʒ/), â = ɐ, -âs = ɐs as in oođâs /ˈoːðɐs/, kõõlmâs /ˈkəːlmɐs/
+    atj: ["mockinew", "moʃkinew"],  // Dictionnaire atikamekw en ligne, keyword 'plein' "mockinew | être rempli, plein (inanimé)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography c=ʃ
+    sma: ["dïeve", "ˈtɨɛβɛ"],  // Giellatekno dict-sma-nob, a_smamul.xml "dïeve → nob 'full'; ex. 'Bæhtoe lea dïeves.' = 'Bøtta er full.'" https://github.com/giellalt/dict-sma-nob; IPA: row mapping (d→t, ïe→ɨɛ as jïenge /ˈjɨɛŋɛ/, medial v→β, final e→ɛ)
+    mus: ["fvckē", "fə́tʃkiː"],  // Martin & Mauldin, Webonary Muscogee "fvckē [fáck-i:] adjective: full (of one container)" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation; v=ə, c=tʃ per row
+    yug: ["ут", "uːt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *ʔute, citing ССЕ 201, Werner 2, 381-382 "Proto-Yenisseian: *ʔute (~x-) ; Meaning: full ; Ket: ūt 'full' ; Yug: ūt, pl. utiŋ5 "full" ; Kottish: ūti" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=full&method_meaning=substring; IPA: database transcription ū = uː; Cyrillic by the row's rule (long vowel unmarked, as ын /ɨːn/)
+    p_hmx: ["*pu̯ɛŋˣ", "pu̯ɛŋ"],  // Ratliff 2010, Hmong-Mien Language History, §2.2 onsets, PHM *p- set 3 "PHM *p- ... 3. full *pu̯ɛŋX (reflexes pɛ3, pe3, pu3, poŋ3a ... bɔŋ5); note 3: Compare Malayo-Polynesian *penuq 'full (as a container)' (ACD)"; IPA: reconstruction notation; tone X written ˣ as in the row's *hnəumˣ
+    okz: ["គ្រប", "ɡrɔp"],  // Jenner, A Dictionary of pre-Angkorian Khmer (2009), s.v. garap ~ grap "garap ~ grap /grɔp/. [Mod. គ្រប់ gra'p 'all of, every; enough, complete'] 1. v.st. To be full, complete, entire. garap: K.138:5 (A.D. 620) ... grap: K.1004:9 (A.D. 691)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: phonemic form stated by Jenner
+    omx: ["ပေၚ်", "piɲ"],  // StarLing Monic etymology database (monet), Old Mon after Shorto; surface copied from the mnw cell (row uses modern spelling) "Meaning: full ; Modern Mon: peŋ ; Old Mon: piń" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/monet&first=1&text_meaning=full&method_meaning=substring; IPA: Old Mon form as the database prints it (ń = ɲ), as in the row's koʔ 'neck' cell
   }
 };

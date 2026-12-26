@@ -740,6 +740,25 @@ WORDS.knee = {
     toj: "plain",
     p_hmx: "plain",
     yug: "plain",
+    ko_bus: "plain",
+    ko_jl: "plain",
+    ko_hg: "plain",
+    nap: "genu",
+    qu: "plain",
+    sat: "plain",
+    tyz: "plain",
+    sas: "plain",
+    gor: "plain",
+    bfa: "plain",
+    cab: "plain",
+    kxc: "plain",
+    wrh: "plain",
+    tru: "birk",
+    myp: "plain",
+    atj: "plain",
+    sjd: "polwe",
+    uby: "plain",
+    xng: "ebudug",
   },
   family2: {
     zh_db: "plain",
@@ -1448,5 +1467,24 @@ WORDS.knee = {
     toj: ["xijkʼan", "ʃihkʼan"],  // Lenkersdorf, Diccionario español–tojolabal (3rd ed. 2010) "rodilla. xijk'an." https://www.rebelion.org/docs/123767.pdf; IPA: row orthography: x=/ʃ/ (ixaw /iʃaw/), j=/h/, kʼ ejective as in kʼakʼ
     p_hmx: ["*ɟu̯əiᴴ", "ɟu̯əi"],  // Ratliff 2010, Hmong-Mien Language History (Pacific Linguistics 613), ch. 2 §4.3, PHM *ɟ- correspondence set no. 2 "4.3 *ɟ- PHM *ɟ- ... 2. knee *ɟu̯əiH ʨu6 ʨɔ6 cau6 ʨo6 ʑuC - ʨi6 ʨwai6 - ȶwai6 -" https://openresearch-repository.anu.edu.au/items/9b3869b5-2fce-4363-85a6-4ee98ae7c70c/full; IPA: Ratliff's tone H is written as a superscript ᴴ in the surface and dropped from the IPA, as the row does (*ɟi̯aŋᴴ /ɟi̯aŋ). The set is at the PHM level, with reflexes in both branches.
     yug: ["батпыл", "batpɨl"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *baʔt- "Proto-Yenisseian: *baʔt- Meaning: knee Ket: batpuĺ 5 (Imb.), pl. batpuĺǝŋ 5,6; baʔt (Werner 1, 108) 'joint, knee' ... Yug: batpɨl 5, pl. batpɨlɨŋ 6; baʔt (Werner 1, 108) 'joint, knee'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=knee&method_meaning=substring; IPA: IPA from the database transcription with the tone digit dropped, as the row does (xɔf-at 5 → хофат). Cyrillic by the row's rule ɨ → ы (дыл /dɨl/).
+    ko_bus: ["무릅", "muɾɯp̚"],  // 우리말샘 (opendict.korean.go.kr), entry 무릅「001」 "무릅 「001」 「명사」 「방언」 ‘무릎’의 방언(경기, 경남, 전남, 제주)." https://opendict.korean.go.kr/search/searchResult?query=무릅; IPA: Regular hangul reading. Final ㅂ is unreleased p̚, as in the row's 흙 = hɯk̚ and the standard ko knee 무릎 = muɾɯp̚.
+    ko_jl: ["무릅", "muɾɯp̚"],  // 우리말샘 (opendict.korean.go.kr), entry 무릅「001」 "무릅 「001」 「명사」 「방언」 ‘무릎’의 방언(경기, 경남, 전남, 제주)." https://opendict.korean.go.kr/search/searchResult?query=무릅; IPA: Regular hangul reading, the same as standard ko 무릎 = muɾɯp̚. 전남 is in Jeolla.
+    ko_hg: ["무럽", "muɾʌp̚"],  // 우리말샘 (opendict.korean.go.kr), entry 무럽「001」 "무럽 「001」 「명사」 「방언」 ‘무릎’의 방언(제주, 함경)." https://opendict.korean.go.kr/search/searchResult?query=무럽; IPA: Regular hangul reading. ㅓ is written ʌ as in the row's 섬 = sʌːm, and final ㅂ is p̚.
+    nap: ["denucchio", "dəˈnukkjə"],  // English Wiktionary, Neapolitan 'denucchio' (references: AIS map 162 'il ginocchio'; R:nap:SN Neapolitan vocabulary) "denucchio (pl. denucchi / denocchie) — knee; from Late Latin genuculum; Naples [rəˈnucc]" https://en.wiktionary.org/wiki/denucchio; IPA: Follows the row's spelling-to-IPA rule for -ucchio: perucchio = pəˈrukkjə, uocchio = ˈwokkjə. Stress is on u, as the source shows. Wiktionary also notes the Naples reading [rəˈnucc] (d becomes r).
+    qu: ["muqu", "ˈmuqu"],  // Quechua Chanka Talking Dictionary (Swarthmore / Living Tongues, 2013), entry #11 "muqu — sustantivo — knee (parts of the human body). Speaker: Judith Condori Gavilán, Dialect: nor oriental de Tayacaja-Huancavelica" https://talkingdictionary.swarthmore.edu/quechua_chanka/?entry=11; IPA: Regular Southern Quechua unified spelling, which the row uses (urqu = ˈuɾqu, waqra = ˈwaqɾa): q = q, with stress on the second-to-last syllable.
+    sat: ["ᱜᱩᱱᱴᱷᱤ", "ɡunʈʰi"],  // Campbell, A Santali-English Dictionary (archive.org cu31924096339464) + English Wiktionary ᱜᱩᱱᱴᱷᱤ "Campbell: "Gunthi. The knee." / "Jahga gunthi. The knee."; Wiktionary: ᱜᱩᱱᱴᱷᱤ (gunṭhi) noun 'knee' [ɡunʈʰi]" https://archive.org/details/cu31924096339464; IPA: IPA [ɡunʈʰi] as given in the Wiktionary pronunciation. The Ol Chiki spelling is from the same entry.
+    tyz: ["kháu", "kʰaw˧˥"],  // Lương Bèn et al., Từ điển Tày–Việt (2011) "Kháu đầu gối. Quy ~: quỳ gối. (also: Hua kháu đầu gối)" https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Orthography: kh=kʰ, au=aw (row tàu taw˧˨), sắc = ˧˥ (row pác paːk̚˧˥)
+    sas: ["keketut", "kəkətut"],  // Rosetta Project, Sasak Swadesh List "knee: kəkətut" https://archive.org/download/rosettaproject_sas_swadesh-1/sas.txt; IPA: List transcription; the row writes ə as plain e (bolet /bolət/)
+    gor: ["huʼu", "huʔu"],  // Rosetta Project, Gorontalo Swadesh List "knee: huʔu" https://archive.org/download/rosettaproject_gor_swadesh-1/gor.txt; IPA: List transcription; ʔ written ʼ as in the row
+    bfa: ["kuŋu", "kuŋu"],  // J. Owen, Bari Grammar and Vocabulary (1908), English–Bari vocabulary (archive.org barigrammarvocab00owenrich) "knee, kungu, m.pl. kungudt." https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen lists 'ng' as a single nasal (Nasals: ng, 'ng, ny) and writes a heard ŋg as 'gg' (yanggo read yang-go), so kungu = kuŋu. Written in the row's modern ŋ spelling.
+    cab: ["agachúrúgú", "aɡatʃuɾuɡu"],  // Reyes & Martínez 2012, Garüdia: Garifuna Trilingual Dictionary "agachúrúgú (a-ga-chú-rú-gú), n. Knee, n. rodilla, n.; also lidáú agachúrúgú, n. knee pad" https://archive.org/details/garudia; IPA: Regular Garifuna orthography as the row reads it (ágúra /aɡuɾa/, ch = tʃ, r = ɾ, g = ɡ)
+    kxc: ["kilpa", "kilpa"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "kilpa (M) kilpallaa ‘knee’" https://hdl.handle.net/1887/20681; IPA: Practical orthography, surface = IPA
+    wrh: ["buunggayn", "ˈbuːŋɡajn"],  // English Wiktionary 'buunggayn' (Wiradjuri), quoting Günther 1892 Grammar and Vocabulary of the Wirradhuri, Hale 1846 and Mathews 1904 "buunggayn # knee — Günther 1892: 'Bungany—the knee.'; Hale 1846: 'buŋgɑŋ knee'; Mathews 1904: 'Knee .... bûngang'" https://en.wiktionary.org/wiki/buunggayn; IPA: Row's regular Wiradjuri orthography: uu = uː, ng = ŋ, ngg = ŋɡ, y = j, initial stress (as in buujaan /ˈbuːɟaːn/)
+    tru: ["ܒܪܟܐ", "barko"],  // English Wiktionary 'ܒܪܟܐ' (Turoyo), vocalised ܒܰܪܟܳܐ "ܒܰܪܟܳܐ f, pl. ܒܰܪ̈ܟܳܬ̣ܶܐ — # (anatomy) knee; from Proto-Semitic *birk-" https://en.wiktionary.org/wiki/%DC%92%DC%AA%DC%9F%DC%90; IPA: Vowel points: ܰ = a, ܳ = o, plain ܟ after a consonant = k (as in kalbo ܟܠܒܐ)
+    myp: ["xaósi", "ʔaósi"],  // fr.wiktionary 'xaósi' (Pirahã), word from Daniel L. Everett "xaósi (nom commun) : Genou." https://fr.wiktionary.org/wiki/xaósi; IPA: orthography rule used by the row: x = ʔ
+    atj: ["okitikw", "okitikʷ"],  // fr.wiktionary 'okitikw' (Atikamekw) "okitikw (nom commun) : Genou. — \okitikwʷ\" https://fr.wiktionary.org/wiki/okitikw; IPA: dictionary IPA; row writes final kw as kʷ (atikw /atikʷ/)
+    sjd: ["пуввл", "puvːl"],  // en.wiktionary 'пуввл' (Kildin Sami) "пуввл • (puvvl) knee. From Proto-Sami *puolvë ... Cognates include Northern Sami buolva, Finnish polvi" https://en.wiktionary.org/wiki/пуввл; IPA: orthography rule used by the row: a doubled consonant is long (то̄лл /toːlː/, кунн /kunː/)
+    uby: ["łamaːša", "ɬamaːʃa"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), Tower of Babel, record PWC *mV "Meaning: 1 hand 2 knee 3 kneeling ... Ubykh: ʎa-mā-ša 2 ... Ub. ʎa-mā-ša (where the first part is the PWC root for 'foot, leg')" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=knee&method_meaning=substring; IPA: NCED notation: ʎ = voiceless lateral fricative ɬ, which matches the row's foot=ła:pʼa /ɬaːpʼa; ā = aː; š = ʃ. Accent mark dropped, as elsewhere in the row.
+    xng: ["ᠡᠪᠦᠳᠦᠭ", "ebydyk"],  // Starostin, Mongolian etymology database (monget), record PM *eb- (SH ebuduk; WMong ebüdüg, L 290) "Meaning: 1 to bend, fold 2 knee ... Written Mongolian: ebüdüg 2 ( L 290) ... Middle Mongolian: ebuduk 2 ( SH ), äbdäk 2 ( IM ), ubuduk 2 ( MA )" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Cmonget&first=1&text_meaning=knee&method_meaning=substring; IPA: Secret History form ebüdüg/ebuduk, transliterated in the row's style (ü→y, as in river=myren). The final ɡ follows the Written Mongolian spelling ebüdüg shown in the script; Starostin prints the Secret History form with a final k (ebuduk), so a reviewer should check the final consonant. [verifier: monget confirmed: 'Meaning: 1 to bend, fold 2 knee ... Written Mongolian: ebüdüg 2 ... Middle Mongolian: ebuduk 2 (SH), äbdäk 2 (IM)'. Starostin gives the Middl]
   }
 };

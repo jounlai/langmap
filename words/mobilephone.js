@@ -538,6 +538,7 @@ WORDS.mobilephone = {
     hsn: "hand",
     cjy: "hand",
     mnp: "hand",
+    crk: "other",
   },
   family2: {
     de_ch: "other",
@@ -1023,5 +1024,6 @@ WORDS.mobilephone = {
     hsn: ["手机", "ʂəu˦˩ tɕi˧˧"],  // MCPDict 長沙 機 + the row's own 手 cell "機 tɕi1; row hand: 手 ʂəu˦˩" https://github.com/osfans/MCPDict; IPA: 手 copied from the row's 手 cell; 機 from MCPDict Changsha, tone 1=˧˧. 手机 is the Mainland word (the dial-syn 手機 entry for Changsha is marked '手機?')
     cjy: ["手机", "səu˥˧ tɕi˩"],  // MCPDict 太原 + the row's own 手 cell "機 tɕi1; row hand: 手 səu˥˧" https://github.com/osfans/MCPDict; IPA: Row tone 1=˩; 手 copied from the row's cell. 手机 is the Mainland word
     mnp: ["手机", "siu˨˩ ki˥˦"],  // MCPDict 建甌 "手 siu3; 機 ki1" https://github.com/osfans/MCPDict; IPA: MCPDict Jian'ou; row tone 3=˨˩, 1=˥˦; 手 matches the row's 手 siu˨˩
+    crk: ["ᐊᔭᒫᑲᓂᐢ", "ajamaːkanis"],  // itwêwina Plains Cree dictionary, entry ayamâkanis (Wolvengrey, Cree: Words 2001) "ᐊᔭᒫᑲᓂᐢ ayamâkanis NI-1 — cellphone, mobile phone (CW); WordNet: cellular_telephone" https://itwewina.altlab.app/word/ayam%C3%A2kanis/; IPA: syllabics shown by the site's syllabics view; SRO y→j and â→aː, as in the row (ᓂᐱᕀ /nipij/)
   },
 };

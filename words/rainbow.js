@@ -978,6 +978,7 @@ WORDS.rainbow = {
     paus: "plain",
     cop: "plain",
     sux: "plain",
+    rue: "bow",
   },
   routes: {
     bow: {"color":"#2563eb","emoji":"🏹","en":"a bow or arc","ja":"弓・弧","ko":"활 · 호","zh":"弓 · 弧","yue":"弓 · 弧","vi":"cây cung · vòng cung","th":"คันธนู · ส่วนโค้ง","id":"busur","hi":"धनुष · चाप","de":"Bogen","fr":"un arc","it":"un arco","es":"un arco","pt":"um arco","ru":"лук · дуга","uk":"лук · дуга","ar":"قوس","he":"קשת · קשת מעוגלת","sw":"upinde · tao"},
@@ -1908,5 +1909,6 @@ WORDS.rainbow = {
     paus: ["*-waRwaR", "-waRwaR"],  // Blust & Trussel, Austronesian Comparative Dictionary (acd.clld.org), cognateset 33400 "PAN *-waRwaR rainbow — Kavalan qri-waRwaR rainbow; Bunun qani-valval rainbow. Note: Also Thao qari-wazwaz 'rainbow'... it is assumed that they contain the *qali/kali- prefix... no prefix can be reconstructed (Blust 2001)" https://acd.clld.org/cognatesets/33400; IPA: Row copies reconstruction letters (R kept, *Raya /Raja); leading hyphen kept as printed, as the p_viet row's *-laːs
     cop: ["ⲫⲏⲧⲧⲉ", "pʰeːtte"],  // Coptic Dictionary Online (entry C12074) "C12074 ⲫⲏⲧⲧⲉ N (Bohairic): rainbow" https://coptic-dictionary.org/entry.cgi?tla=C12074; IPA: row rules: ⲫ = pʰ (ⲉⲗⲉⲫⲁⲥ /elepʰas), ⲏ = eː (ⲣⲏ /reː); the row already mixes Bohairic forms (ⲕⲣⲱⲙ)
     sux: ["𒌁𒀭𒈾", "tirana"],  // ePSD2 (electronic Pennsylvania Sumerian Dictionary, 2nd ed.), lemma tirana [RAINBOW] N "tirana [RAINBOW] N (12x) Lagash II, Old Babylonian wr. d tir-an-na; tir-an-na; tirₓ(NUN&NUN)-an; ... "rainbow"" https://oracc.museum.upenn.edu/epsd2/sux?q=rainbow; IPA: ePSD2 citation form tirana, spelled tir-an-na with the signs TIR 𒌁, AN 𒀭, NA 𒈾. IPA follows the citation form, as the row does (𒉈 /izi).
+    rue: ["дуга", "ˈduha"],  // Kercha, Русско-русинский словарь (2012), vol. 2 "радуга =дуга (дождёва); радуга; веселиця (обл); *наши предки наблюдали за тучами, ветром, ~ой … =наші прёдкы позоровали хмары, вітор, дугу" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter, г = h as in the row's огень /ˈohenʲ/, penultimate stress
   },
 };

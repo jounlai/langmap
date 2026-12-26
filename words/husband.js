@@ -1042,6 +1042,18 @@ WORDS.husband = {
     dtp_kzj: "spouse",
     p_dra: "own",
     p_kor: "own",
+    st: "man",
+    ibb: "own",
+    ngl: "unknown",
+    bbc: "own",
+    srr: "unknown",
+    tem: "unknown",
+    zne: "man",
+    pnt: "unknown",
+    tly: "fsautar",
+    gsw_als: "man",
+    xsr: "unknown",
+    ygr: "own",
   },
   family2: {
     zh_tw: "other",
@@ -2057,5 +2069,17 @@ WORDS.husband = {
     dtp_kzj: ["savo", "savo"],  // SIL Webonary Kadazan (Coastal) dictionary (slug 'kadazan') "savo spouse, husband or wife pasangan, suami atau isteri … Guminavo zou di savo ku. 'I love my husband.'" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=husband; IPA: Row rule: read as written
     p_dra: ["*kaṇṭanṯu", "kaɳʈanʈu"],  // English Wiktionary, Reconstruction:Proto-Dravidian/kaṇṭanṯu, citing Krishnamurti, The Dravidian Languages p. 525 and DED 1173 "*kaṇṭ- + *-anṯu. Noun: husband, warrior. Descendants: Malayalam കണ്ടൻ, Tamil கண்டன். References: R:dra:DL page=525; R:dra:DED 1173" https://en.wiktionary.org/wiki/Reconstruction:Proto-Dravidian/ka%E1%B9%87%E1%B9%ADan%E1%B9%AFu; IPA: Reconstruction as printed. ṇṭ is written ɳʈ, and the row writes ṯ as ʈ (*mūnṯu /muːnʈu; *niṯ- /niʈ). Note that only South Dravidian (Tamil, Malayalam) reflexes are listed.
     p_kor: ["*syaoŋ", "sjaoŋ"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 297 "Proto-Korean: *sjā'òŋ ; Meaning: husband ; Middle Korean: sjā'òŋ" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=husband; IPA: Starostin notation; length/tone marks and syllable-boundary apostrophe dropped [verifier: Confirmed: koret has *sjā'òŋ 'husband' (MK sjā'òŋ). Following the row's koret normalization, length and tone marks and the apostrophe are removed and j becomes ]
+    st: ["monna", "monːa"],  // E. Casalis (ed.), English-Sotho Vocabulary, Morija 1905, p. 104 (checked on the page scan) "Husband, n monna, mohatsa oa mosali; v ho baballa hantle." https://archive.org/details/englishsothovoca00casauoft; IPA: Regular orthography. Double consonants are written with ː, as the row does for mollo /molːo/ and mme /mːɛ/.
+    ibb: ["ebe", "ebe"],  // Kaufman, E. M. (1972) Ibibio Dictionary (ERIC ED067960) "ébé n husband ; ... ébé ... groom lit husband of (English index: 'husband n ébé')" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic transcription; tones dropped as in the row (eka /eka/, ete /ete/)
+    ngl: ["iya", "ija"],  // SIL Webonary Lomwe–English dictionary (lomwe) "iya | n | husband" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=husband; IPA: Row rule: y = j
+    bbc: ["tunggane doli", "tuŋɡanɛ doli"],  // Rosetta Project, Toba Batak Swadesh List (archive.org rosettaproject_bbc_swadesh-1) "husband: tuŋganε doli" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Rosetta phonemic transcription
+    srr: ["kor", "kor"],  // Rosetta Project, Serer-Sine Swadesh List (archive.org rosettaproject_srr_swadesh-1) "husband: kor" https://archive.org/details/rosettaproject_srr_swadesh-1; IPA: Rosetta phonemic transcription
+    tem: ["u-wos", "uwos"],  // Rosetta Project, Temne Swadesh List "husband: u˗wos" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription; prefix hyphen as in row
+    zne: ["kumba", "kumba"],  // Rosetta Project, Zande Swadesh List "husband: kumba" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta transcription
+    pnt: ["άγρος", "ˈaɣros"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 3464 (listed under Modern Greek άντρας, meaning id 3505) "άγρος (ο) Προφορά: άγρος — άντρας; Προέλευση: από το αρχαίο άωρος; Παράδειγμα: Ο άγρο μ' παλληκάρτς ας έν' και τ' οσπίτι μ' τσατσί' τρυπίν ας έν'." https://linguapontica.gr/word/?id=3464; IPA: Greek orthography (γ=ɣ), accented syllable stressed. The example 'ο άγρο μ'' means 'my husband'
+    tly: ["şü", "ʃy"],  // Russian Wiktionary, Talysh entry шү (kaikki.org ruwiktionary Talysh extract) "шү (Талышский, существительное) — муж" https://kaikki.org/ruwiktionary/Талышский/index.html; IPA: Cyrillic ш=ş /ʃ/, ү=ü /y/, transliterated into the row's Latin like the earlier cells (шәвкү → şəvkü /ʃəvky/)
+    gsw_als: ["Mànn", "mɔn"],  // Martin & Lienhart, Wörterbuch der elsässischen Mundarten (ElsWB), entry Mann (Wörterbuchnetz lemid M00677) "Mann [Màn allg.; ... Pl. Manər fast allg.; Mænər Str. ...] m. Mann, Ehemann, der Mann des Hauses, Hausvater." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=M00677; IPA: Same word and same spelling/IPA as the row's existing 'man' cell (Mànn /mɔn/); ElsWB gives the sense Ehemann
+    xsr: ["ཁྱོ་བ", "kʰjowa"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.176 "husband ཁྱོ་བ། khyōwa (guide: "khy ... khyowa 'husband'")" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Guide: khy = aspirated 'cu' as in acute, so kʰj. Macron (tone) dropped. Tibetan read from the page image.
+    ygr: ["nouʼa", "nouʔa"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.200) "nouʼa n 3 husband. noudimaʼ 'my husband'. cf. eteʼa (eteʼa marked K dialect), naluʼa" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: ʼ→ʔ per row (avoʼa /avoʔa/)
   },
 };

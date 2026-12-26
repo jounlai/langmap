@@ -537,6 +537,7 @@ WORDS.korea = {
     wo: "goryeo",
     mtq: "other",
     ar_tn: "goryeo",
+    mdf: "goryeo",
   },
   family2: {
     tlh: "hanguk",
@@ -1016,5 +1017,6 @@ WORDS.korea = {
     wo: ["Kore", "kɔrɛ"],  // Unicode CLDR, Wolof (wo) territory names + wo.wikipedia article 'Kore gu Bëj-saalum' "KP: Kore Noor; wo.wikipedia title Kore gu Bëj-saalum (South Korea)" https://wo.wikipedia.org/wiki/Kore_gu_Bëj-saalum; IPA: Regular Wolof spelling: o = ɔ, e = ɛ (the row's dex dɛx, Sapoŋ sapɔŋ)
     mtq: ["Hanh Kwuốc", "haɲ kwuək"],  // Vietnamese Wiktionary (via kaikki.org viwiktionary Tiếng Mường dump), entry Hanh Kwuốc "Hanh Kwuốc — name — Hàn Quốc." https://kaikki.org/viwiktionary/Tiếng Mường/; IPA: Row orthography rules: -nh = /ɲ/ (bunh /buɲ/), uô = /uə/, k/w as written; no tone. Same name as the Vietnamese cell Hàn Quốc
     ar_tn: ["كوريا", "kuːrja"],  // Ben Abdelkader et al., Peace Corps English-Tunisian Arabic Dictionary (1977) "KOREA (ku:rya)" https://archive.org/details/RichardS.HarrellThomasFoxMohammedAbuTalibADictionaryOfMoroccanArabic; IPA: source transcription ku:rya
+    mdf: ["Корея", "koˈrʲeja"],  // GiellaLT dict-mdf-eng, src/N_Prop_mdf2eng.xml "<l pos="N" type="Prop">Корея</l> … <t pos="N" type="Prop">Korea (country)</t>" https://github.com/giellalt/dict-mdf-eng; IPA: Regular Cyrillic reading, with palatalization before е marked as the row does (ведь /vʲedʲ/). Stress as in the Russian and Erzya name.
   },
 };

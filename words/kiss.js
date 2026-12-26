@@ -699,6 +699,13 @@ WORDS.kiss = {
     yur: "plain",
     uby: "plain",
     xct: "plain",
+    bfa: "plain",
+    tet: "smell",
+    nv: "plain",
+    mns: "plain",
+    chr: "plain",
+    lkt: "plain",
+    dak: "plain",
   },
 
   family2: {
@@ -1333,6 +1340,13 @@ WORDS.kiss = {
         yur: "plain",
         uby: "plain",
         xct: "plain",
+        bfa: "plain",
+        tet: "plain",
+        nv: "plain",
+        mns: "plain",
+        chr: "plain",
+        lkt: "plain",
+        dak: "plain",
       },
       routes: {
         kus: {"color":"#dc2626","emoji":"💋","en":"Germanic kiss (kiss, Kuss, kyss, キス)","ja":"ゲルマン語の kiss（kiss, Kuss, kyss, キス）","ko":"게르만어 kiss (kiss, Kuss, kyss, キス)","zh":"日耳曼语 kiss（kiss、Kuss、kyss、キス）","yue":"日耳曼語 kiss（kiss、Kuss、kyss、キス）","vi":"tiếng German kiss (kiss, Kuss, kyss, キス)","th":"เจอร์แมนิก kiss (kiss, Kuss, kyss, キス)","id":"Jermanik kiss (kiss, Kuss, kyss, キス)","hi":"जर्मैनिक kiss (kiss, Kuss, kyss, キス)","de":"germanisch Kuss (kiss, Kuss, kyss, キス)","fr":"le germanique kiss (kiss, Kuss, kyss, キス)","it":"il germanico kiss (kiss, Kuss, kyss, キス)","es":"el germánico kiss (kiss, Kuss, kyss, キス)","pt":"o germânico kiss (kiss, Kuss, kyss, キス)","ru":"германское kiss (kiss, Kuss, kyss, キス)","uk":"германське kiss (kiss, Kuss, kyss, キス)","ar":"الجرمانية kiss (kiss, Kuss, kyss, キス)","he":"הגרמאנית kiss (kiss, Kuss, kyss, キス)","sw":"Kijerumani kiss (kiss, Kuss, kyss, キス)"},
@@ -1971,5 +1985,12 @@ WORDS.kiss = {
     yur: ["negechkwekʼ", "neɣetʃkʷekʼ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'kiss' "negech kiss, neck, smooch, kiss; negechkwek' I kiss" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: row conventions: g→ɣ (hoogech /hɔːɣetʃ/), ch→tʃ, kw→kʷ (rookw /ɹɔːkʷ/), 1sg -ekʼ verb form like nepekʼ
     uby: ["gʷədź", "ɡʷədʑ"],  // English Wiktionary, Ubykh гәыӡь (kaikki.org Ubykh extract) "гәыӡь (gʷədź) verb: to kiss [ɡʷədʑ]. Cognate with Abkhaz агәыӡра" https://en.wiktionary.org/wiki/гәыӡь; IPA: Wiktionary IPA. The surface is the Latin romanization, as in the row (bzə, dwa).
     xct: ["འོ", "o"],  // Jäschke 1881, A Tibetan-English Dictionary, s.v. 'o (II. sbst.) "'o ... II. sbst. 1. ... kiss, 'o byed-pa to kiss Lt., kha-la on the mouth Pth.; ... 'o bton-ba Cs." https://archive.org/details/tibetanenglishdi00jaesuoft; IPA: The noun 'kiss' (the verb is 'o byed-pa), marked literary (Lt.). The a-chung base carries the vowel o; read /o/ under the row's transliteration practice.
+    bfa: ["biun", "biun"],  // J. Owen, Bari Grammar and Vocabulary (1908) "biun, to kiss = biu ... kiss, biun, pres. bibiun, perf. abiun" https://archive.org/details/barigrammarvocab00owenrich; IPA: Owen: vowels that come together are pronounced separately. Spelling is phonemic.
+    tet: ["rei", "rei"],  // Manuel Patrício Mendes, Dicionário Tétum-Português (1935), archive.org; also Dicionário Teto-Português (1907): 'Reí, s. beijo, cheiro, osculo' "rêi, v. Beijar; réi liman, beijar a mão." https://archive.org/details/dicionario-tetum-portugues-do-conego-manuel-patricio-mendes; IPA: Plain Tetum spelling, read like the row (ahi /ahi, inan /inan).
+    nv: ["yiistsʼǫs", "jìːstsʼõ̀s"],  // English Wiktionary (via kaikki.org Navajo), yiyiitsʼǫs paradigm "yiyiitsʼǫs 'he/she is kissing him/her/it once, is giving him/her/it a kiss'; yiistsʼǫs 'first-person singular imperfective of yiyiitsʼǫs'; root -TSʼǪ́Ǫ́Z 'to suck, to kiss'" https://kaikki.org/dictionary/Navajo/index.html; IPA: Row 1sg verb convention and orthography rules: y=j, low ii=ìː, ǫ=õ̀ (kǫʼ /kʰõ̀ʔ/), tsʼ ejective
+    mns: ["аниглап", "ˈaniɣlap"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian), src/N_mnshun.xml "<l pos="N">аниглап</l> — rus поцелуй, hun csók" https://github.com/giellalt/dict-mns-mul/blob/main/src/N_mnshun.xml; IPA: Row's Northern Mansi rule: г after a vowel = ɣ (ла̄гыл /ˈlaːɣɪl/, яныг /ˈjanɪɣ/), initial stress
+    chr: ["ᎠᏔᏪᏙᎥᏍᎦ", "atʰaːwetoːʔə̃ːska"],  // Cherokee-English Dictionary (Feeling 1975, CED) via cherokeedictionary.net "syllabary ᎠᏔᏪᏙᎥᏍᎦ, entrytone a1ta.2we23do.3?v.2sga, translit atawedovsga, 'he's kissing her' (source: ced)" https://www.cherokeedictionary.net/jsonsearch/en/kiss; IPA: CED tone and length transcription: '.' = long vowel, ? = glottal stop, v = nasal schwa; t = aspirated /tʰ/, d = /t/, g = /k/, as in the row's drink ᎠᏗᏔᏍᎦ /aːtiːtʰaska/. Tone numbers dropped, as the row does. 3sg present like the row's eat and drink.
+    lkt: ["íputȟaka", "íputˣaka"],  // French Wiktionary (Lakota entry), via kaikki.org frwiktionary extract "íputȟaka (lkt) verbe — \ˈi.pu.tˣa.ka\ — Embrasser quelqu'un." https://fr.wiktionary.org/wiki/íputȟaka; IPA: Wiktionary IPA \ˈi.pu.tˣa.ka\, rewritten in the row's style (acute accent for stress, ȟ after a stop = ˣ as in pȟéta /pˣéta/)
+    dak: ["íputhaka", "íputʰaka"],  // French Wiktionary (Dakota entry), via kaikki.org frwiktionary extract "íputhaka (dak) verbe — \ˈi.pu.tʰa.ka\ — Embrasser quelqu'un." https://fr.wiktionary.org/wiki/íputhaka; IPA: Wiktionary IPA \ˈi.pu.tʰa.ka\, in the row's style (acute accent for stress; th = tʰ as in phéta /pʰéta/)
   },
 };

@@ -680,6 +680,26 @@ WORDS.seed = {
     chr: "plain",
     mjg: "hure",
     pmay: "plain",
+    ar_eg: "plain",
+    arq: "zara",
+    afb: "plain",
+    bik: "plain",
+    bbc: "plain",
+    rue: "plain",
+    tll: "plain",
+    dtp_kzj: "plain",
+    kj: "plain",
+    cho: "plain",
+    gun: "plain",
+    kgp: "plain",
+    shp: "plain",
+    kdt: "plain",
+    aau: "plain",
+    khw: "bija",
+    egy_dem: "plain",
+    otk: "urug",
+    myz: "zara",
+    okz: "bija",
   },
   family2: {
     tl: "plain",
@@ -1328,5 +1348,25 @@ WORDS.seed = {
     chr: ["ᎤᎩᏔ", "ukta"],  // Cherokee-English Dictionary (Feeling, CED) via cherokeedictionary.net "ᎤᎩᏔ ugita — pronunciation u2kta — '1. grain, 2. seed' (ced); 'Gvgisdi unikta dalsinhdisgoi. She saves watermelon seeds.'" https://www.cherokeedictionary.net/jsonsearch/en/seed; IPA: CED phonetic form u2kta (tone digit dropped as the row writes no tone)
     mjg: ["furai", "furai"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Huzhu Mongghul "Huzhu | seed (n.) | furai (Minhe: huru)" https://github.com/lexibank/robbeetstriangulation; IPA: Row orthography = IPA for these letters (fuudi /fuːdi/)
     pmay: ["*bʼaqʼ", "ɓaqʼ"],  // Kaufman (with Justeson) 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section SEED, p. 1052 "pM *b'aq' [1] — pCh *b'@k' s // seed [K&N 39]; CHL b'@k' s pepita; QAN b'aq' s pepita; MAM b'aq' s pepita" https://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman notation converted using the row's own rules (b'→ɓ, q'→qʼ), as in existing pmay cells such as *bʼaaq /ɓaːq
+    ar_eg: ["بذرة", "bizɾa"],  // Hinds & Badawi, A Dictionary of Egyptian Arabic (archive.org full text, ADictionaryOfEgyptianArabic) "bizr /coll n/ seed(s), pip(s), stone(s) ... bizra /n pl -aat/ 1 /unit/ a seed, a pip, a stone" https://archive.org/details/ADictionaryOfEgyptianArabic; IPA: Hinds–Badawi phonemic transcription bizra; the row writes r as ɾ (ʃaɡaɾa, ɡedɾ)
+    arq: ["زريعة", "zərriʕa"],  // Rosetta Project, Arabic, Algerian Spoken Swadesh List (archive.org rosettaproject_arq_swadesh-1) "seed: zərriʕa" https://archive.org/details/rosettaproject_arq_swadesh-1; IPA: Source IPA given directly
+    afb: ["حبة", "ħabba"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman) lexicon; Rosetta Project Gulf Spoken Arabic Swadesh list (afb) "habbah (pl. -aat, hbuub) grain; kernel; seed; pill; tablet | Rosetta afb: seed: ħabba" https://archive.org/details/rosettaproject_afb_swadesh-1; IPA: Rosetta IPA ħabba matches Feghali's transcription
+    bik: ["pisog", "piˈsoɡ"],  // English Wiktionary, Central Bikol 'pisog' (kaikki.org Central Bikol extract) "pisog noun: seed — /piˈsoɡ/ [piˈsoɡ]" https://en.wiktionary.org/wiki/pisog; IPA: Dictionary IPA as given; row marks stress the same way (gabos /ɡaˈbos/)
+    bbc: ["bibit", "bibit"],  // Rosetta Project, Toba Batak Swadesh List "seed: bibit" https://archive.org/details/rosettaproject_bbc_swadesh-1; IPA: Source transcription
+    rue: ["насїня", "naˈsʲinʲa"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012 "семя (р ~ена) =сїмня, семёно; *-ена для посева =насїня; ӧсїво" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading; ї = ʲi as in row хлїб xlʲib; penultimate stress
+    tll: ["uhu", "uhu"],  // Bush, C. C. & Language Committee (1925) Otetela and English Dictionary, Wembo-Nyama: Episcopal Congo Mission (archive.org 20240917_20240917_0151) "uhu, n.2, seed" https://archive.org/details/20240917_20240917_0151; IPA: Only the vowels u and i, which the orthography does not leave ambiguous; read letter for letter like the row (ashi aʃi)
+    dtp_kzj: ["hinsou", "hinsou"],  // SIL Kadazan dictionary (Webonary 'kadazan'), entry hinsou "hinsou seed biji; hinsou do mato eyeball ... Humoput nogi' i hinsou di tinanom ku. The seeds that I planted are just beginning to germinate." https://cloud-api.webonary.org/v1/search/entry/kadazan?text=hinsou; IPA: Regular orthography, letters as written.
+    kj: ["ombuto", "ombuto"],  // H. Tönjes 1910, Wörterbuch der Ovambo-Sprache: Osikuanjama–Deutsch (archive.org wrterbuchderov00toenuoft) "ombuto, Same; ino kuna natango? hi nombuto hast du noch nicht gesät? Ich habe keinen Samen." https://archive.org/details/wrterbuchderov00toenuoft; IPA: Kwanyama spelling is phonemic; the row writes surface = IPA. The word has no letters that differ between the 1910 and modern spelling.
+    cho: ["nihi", "nihi"],  // Byington, A Dictionary of the Choctaw Language (1915), archive.org choctawlanguag00byinrich; also en.wiktionary nihi (Choctaw) "nihi, n., seed, Matt. 17: 20; a kernel; a grain; ... niHi, seeds, Matt. 13: 4." https://archive.org/download/choctawlanguag00byinrich/choctawlanguag00byinrich_djvu.txt; IPA: plain spelling with no special letters, read letter for letter as the row does (oka /oka/, luak /luak/)
+    gun: ["aʼyĩ", "aˈʔɨ̃j"],  // Dooley, Léxico Guarani, Dialeto Mbyá (SIL 2016), entries a'yĩ and a'yĩ mbeka "a'yĩ nome (flexão xe- + r). 1. Semente. 2. Testículo. (♦Veja também ta'yĩ, xiva'yĩ.)" https://www.ige.unicamp.br/projetoriosilveira/wp-content/uploads/sites/49/2026/09/LexicoGuarani_Guarani_Portugues_08_2016.pdf; IPA: ' = ʔ, y = ɨ, ĩ = nasal i; stress final by default (no diphthong note in the entry) [verifier: I checked Dooley (line 2417): 'a'yĩ ... 1. Semente. 2. Testículo.' The word is confirmed. The IPA was wrong: Dooley's note under a'yĩ mbeka, which is built on t]
+    kgp: ["fy", "ɸɨ"],  // Wiesemann et al., Dicionário Kaingang–Português (SIL), PDF p. 19; index 'semente sub.dep.1. fy' "fy sub.dep.1. semente. Pého fy kré vẽ. É uma plantação de semente de abóbora." https://archive.org/download/kaingangdicionario/kaingang%20dicionario.pdf; IPA: row convention f = ɸ, y = ɨ (kufy /kuɸɨ/)
+    shp: ["bero", "bɨɻo"],  // Diccionario Shipibo–Castellano (ILV 1993) "bero s. beron 1 : ojo ... 2 : semilla; Spanish index: semilla s. f. : bero" https://archive.org/download/shipibodiccionario/shipibo%20diccionario_djvu.txt; IPA: row convention e = ɨ (jene /hɨnɨ/), r = ɻ (kirika /kiɻika/)
+    kdt: ["klɔɔŋ", "klɔːŋ"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 C:4990-658-7 "klɔɔŋ — seed | Kui Huf1971:C:4990-658-7" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic; doubled vowel written as ː, as the row does (naŋkrɔɔj → naŋkrɔːj)
+    aau: ["i", "i"],  // SIL PNG Abau dictionary (Webonary, slug 'abau') "i 2 n seeds — Hakwe arayp-i nowk. I am collecting the "ton" seeds. (also am-i 'breadfruit seeds', melon-i 'melon seeds')" https://cloud-api.webonary.org/v1/search/entry/abau?text=seeds; IPA: row orthography read as written
+    khw: ["بی", "bi"],  // English Wiktionary, entry 'بی', Khowar section, citing Bashir's Khowar dictionary "==Khowar== From Sanskrit बीज. Cognate with Kalasha bi. Noun (tr=bi): # seed. Ref: R:khw:Bashir" https://en.wiktionary.org/wiki/بی; IPA: Wiktionary transliteration bi, a single regular syllable
+    egy_dem: ["pr.t", "ebra"],  // Coptic Dictionary Online (KELLIA/TLA), entry C633 ⲉⲃⲣⲁ, etymology field (TLA Demotic lemma d1989) "C633 ⲉⲃⲣⲁ N 'seed (of cereals and other plants)'; etym: egy_lemma pr.t, demo_lemma 'pr(.t)' d1989, english 'fruit; seed; posterity (metaph.)'" https://coptic-dictionary.org/entry.cgi?tla=C633; IPA: Vowels from the Sahidic reflex ⲉⲃⲣⲁ, the row's method (Coptic reflex gives the pronunciation)
+    otk: ["𐰆𐰺𐰍", "uruɣ"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. uruğ "Civ. kendir urugı 'hemp seed' TT VII 14, 49; nara urugı 'pomegranate pips' H I 3 ... bu yérke nece uruğ batsar 'whatever quantity of seed is planted in this ground'" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish; IPA: Clauson's uruğ, ğ = ɣ, written in runes like the row's 𐰴𐰆𐰺𐰍 quruɣ
+    myz: ["ࡆࡉࡓࡀ", "zira"],  // Drower–Macuch, Mandaic Dictionary 167, as cited in StarLing Semitic etymology database (semet), entry Proto-Semitic *ʒVry/ʔ/ʕ- "Meaning: seed, sowing, sown field ... Mandaic Aramaic: ZRA 'to sow, scatter' (DM, 170), zira 'seed, semen' (Ibid., 167)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/semham/semet&first=1&text_meaning=seed&method_meaning=substring; IPA: The transliteration zira comes from the source. The script follows the row's rule (ࡎࡉࡓࡀ sira, ࡐࡉࡓࡀ pira).
+    okz: ["វីជ", "wiːc"],  // Jenner, A Dictionary of Pre-Angkorian Khmer, s.v. vīja "vīja /wiːc/. †[Mod. ពូជ būj /puːc/ 'n. ... seed (esp. rice seed); sowing'; Skt bīja ~ vīja 'seed; semen; grain']. 1. n. Seed; grain, germ; origin. 2. n. Seeding, sowing; crop. K.18:3, 4 (A.D. 726)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Jenner's phonemic transcription /wiːc/.
   }
 };

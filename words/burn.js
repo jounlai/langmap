@@ -663,6 +663,25 @@ WORDS.burn = {
     pmay: "plain",
     ohu: "plain",
     pmh: "jvalati",
+    rw: "plain",
+    wo: "plain",
+    ar_eg: "harq",
+    ar_sd: "harq",
+    ar_sy: "harq",
+    ar_lb: "harq",
+    umb: "plain",
+    kg: "plain",
+    lua: "plain",
+    loz: "plain",
+    xsr: "plain",
+    cab: "plain",
+    ho: "plain",
+    tsz: "plain",
+    dlg: "plain",
+    cro: "plain",
+    otk: "plain",
+    ave: "plain",
+    sukh: "plain",
   },
   family2: {
     lld: "ardeo",
@@ -1296,5 +1315,24 @@ WORDS.burn = {
     pmay: ["*kʼat", "kʼat"],  // Kaufman 2003, Preliminary Mayan Etymological Dictionary (FAMSI), BURN section, pp. 520-521: 'pM *k'at' (K'iche' k'at vt quemar; Kaqchikel k'a"t vt quemar; Q'eqchi' k'at vi quemarse, arder; Tzotzil/Tzeltal/Tojolabal k'at-in vt quemar) "pM *til — pCh *til vi // to burn [K&N 519]; TZE tihl vi arder; TOJ til.il vi arder bien, crepitar; TEK tiil-u- vi arder; KCH til v alumbrar" http://www.famsi.org/reports/01051/pmed.pdf; IPA: Kaufman's notation needs no change here: t, i, l are plain IPA [verifier: *til is real but thin: pCh *til 'to burn' plus Tzeltal, Tojolabal and Tektitek (the last marked 'diffused'), and K'iche' til means 'alumbrar'. In the same BURN ]
     ohu: ["égni", "eːɡni"],  // Új magyar etimológiai szótár (ÚESz), entry ég¹ (uesz-E.pdf) "ég¹ A: 1211 ? Egueteu [sz.]; 1372 u./ egnekuala (JókK. 3–4) J: 1. 1222 '〈tűz ... tárgy〉 lángol, parázslik, világít; tűzben megsemmisül | (ver)brennen'" https://uesz.nytud.hu/files/uesz-E.pdf; IPA: Infinitive, as the row cites verbs (harapni /hɒrɒpni/, ènni). é = eː. The 1372 citation egnek shows the stem
     pmh: ["जल", "dʒala"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 349 (DSAL) "जल jala अक ज्वल् १ जलना, दग्ध होना। २ चमकना। जलइ (महा)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%9C%E0%A4%B2&searchhws=yes; IPA: Regular Devanagari reading; verb given as the bare stem like the row's die मर /mara
+    rw: ["gushya", "ɡuʃa"],  // Iriza Kinyarwanda-English Dictionary (2006, archive.org) "gushya v. burn; be on fire; blaze; / burn gushya; ubushye" https://archive.org/details/IrizaKinyarwandaEngishAndEnglishKinyarwandaDictionary; IPA: Regular orthography: the digraph-plus-y shy = ʃ, like the row's cy = tʃ (agacurama /aɡatʃuɾama/); cognate with rn gusha /ɡuʃa/
+    wo: ["lakk", "lakː"],  // fr.wiktionary lakk (wolof), with audio Wo-lakk.ogg "=== verbe (wo) === lakk # Brûler." https://fr.wiktionary.org/wiki/lakk; IPA: Regular Wolof orthography; a double consonant is long, as the row's lekk /lɛkː/
+    ar_eg: ["يتحرق", "jitħiɾiʔ"],  // Lisaan Masry Egyptian Arabic Dictionary (environment: fire) "burn vi (by itself) — EG itHaraq إتحـَر َق, imp. yitHiriq يـِتحـِر ِق (pronounced yit-hi-ri')" https://eu.lisaanmasry.org/online/search.php?language=EN&key=burn&action=s; IPA: Dictionary pronunciation (q = ʔ); r = ɾ and imperfect 3sg as the row (jiʃɾab). The transitive Haraq is tagged MS in the source, so the EG intransitive is given
+    ar_sd: ["يحرق", "jaħrig"],  // Dickins, Sudanese Arabic dictionary (Masaryk Univ., xlsx) "burn | Harag | yaHrig | [vt]; burn/be burnt | Hirig | yaHrag | [vi]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization H = ħ, g = ɡ (from q); imperfect 3sg as the row's eat ياكل /jaːkul/
+    ar_sy: ["يحرق", "jiħruʔ"],  // F. E. Crow, Arabic Manual: a colloquial handbook in the Syrian dialect (1901), English-Arabic vocabulary "burn, v. a. bihru", hara"t, huru" p.p. mahru"" https://archive.org/details/arabicmanualcoll00crowuoft; IPA: Crow's transcription (" = glottal stop for qaf, h = ħ). Written as the 3sg imperfect without b-, the way the row's dig cell turns bihfur into jiħfur.
+    ar_lb: ["يحرق", "jiħɾuʔ"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), Cornell copy cu31924026888903 "burn, v. a. bihru", hara"t, huru" p.p. mahru"" https://archive.org/details/cu31924026888903; IPA: Crow's transcription. Same reading as the row's earlier Crow-based cells (bghassil → jɣassil). [verifier: The entry checks out ('burn, v. a. bihru", hara"t, huru"'). The ar_lb row's Crow-based cells write tap ɾ (dig jiħfuɾ, drink jiʃɾab, fire naːɾ), so r is changed ]
+    umb: ["okutimiha / okulununa", "okutimiha / okulununa"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Burn, v. a., timiha, lununa (int.)." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: oku- infinitive, as in okulya. Letters read as written. timiha is transitive (set on fire); lununa is intransitive (be burning).
+    kg: ["kuyoka / kuvia", "kujoka / kuvja"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (San Salvador, 1887), both sides "Burn, v.t., yoka, vika. v.i., via. / Yoka, v.t., to burn, consume by fire" https://archive.org/details/dictionarygramma00bent; IPA: Row rule: ku- infinitive. y = j, and i before a vowel = j, as in the row's kudia /kudja/.
+    lua: ["kupia", "kupia"],  // W. M. Morrison, Grammar and Dictionary of the Buluba-Lulua Language (1906), both sides "Burn, vt., osha, hisha; vi., hia. / Hia (OCR 'Hla'), vi., to be burnt, be consumed / Fire, n., kahia, 8" https://archive.org/details/grammaranddicti00missgoog; IPA: Morrison writes h where the row writes p: his kahia 'fire' is the row's kapia. So hia = pia. ku- infinitive; letters read as in the row's kapia /kapia/.
+    loz: ["kucisa", "kutʃisa"],  // Dikishinali ya SiLozi-SiLozi (2010), archive.org item SiLozi "-cisa' (cisize) v.t. kutumbeka sika mulilo; kubabula. [to put something in the fire; to burn/scorch]" https://archive.org/details/SiLozi; IPA: Lozi c = /tʃ/, as in the row (kuca /kutʃa). Infinitive in ku-.
+    xsr: ["འབར", "bar"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), Sherpa-English p.112 "འབར། bar [v.inv.reg.] to burn, to ..." https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription. Low-tone underline dropped. The verb is cited as a bare stem, like the row's die ཤི ɕi. Tibetan read from the page image.
+    cab: ["águda", "aɡuda"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012) "burn, tr.v. águda (á-gu-da), tr.v. quemar, v." https://archive.org/details/garudia; IPA: Row rules: g = ɡ, accent unmarked, as in ágúra /aɡuɾa/.
+    ho: ["araia", "araia"],  // A Dictionary of Police Motu (1961) "burn: (1) to roast: gabua (2) to set fire to (grass): doua (Cent.) (3) to set fire to (house); to pain: araia / araia; to burn" https://archive.org/details/police-motu; IPA: Phonemic orthography, read as in the row.
+    tsz: ["kurhini", "kuɽini"],  // M. Lathrop, Vocabulario del idioma purépecha (ILV, 2007) "kurhini [kulini] quemarse; kurhirani [kulirani] quemar" https://archive.org/details/purepechadiccionario; IPA: Row rules: rh = ɽ, -ni infinitive (uarhini /waɽini/). I chose the intransitive 'be burning' verb; the transitive is kurhirani.
+    dlg: ["гүдээрий", "ɡydeːrij"],  // English Wiktionary, entry 'гүдээрий' (Dolgan) "Dolgan гүдээрий (tr=güdeeriy) — Verb: # to burn (to be in flames). See also убай (to burn out, to burn down)" https://en.wiktionary.org/wiki/гүдээрий; IPA: Wiktionary transliteration güdeeriy read with the row's rules (ү = /y/ as in күөл /kyøl/, doubled vowel = long, й = /j/ as in утуй /utuj/); the row gives verbs as bare stems (ис, өл, аһаа)
+    cro: ["óosshee", "óːʃːeː"],  // English Wiktionary, entry 'óosshee' (Crow), citing Reed 1974, p. 72 "Pronunciation: IPA /ôːʃʃeː/ [ôːʃʃæ̀] — Verb: # (active, transitive) cook # (active, transitive) burn # (active, transitive) dye" https://en.wiktionary.org/wiki/óosshee; IPA: IPA /ôːʃʃeː/ from Wiktionary, with the geminate written ʃː as the row does (isshíia /iʃːíːa/). Sense 2 is plainly 'burn'; sense 1 is 'cook' [verifier: Entry re-read: IPA /ôːʃʃeː/; verb senses 'cook', 'burn' (active, transitive), 'dye'. The word is confirmed. The row writes an accented first long vowel with an ]
+    otk: ["𐰚𐰇𐰘-", "kyj"],  // Clauson, An Etymological Dictionary of Pre-Thirteenth-Century Turkish (1972), s.v. küñ-/küy- "küñ- 'to catch fire, to burn (Intrans.)', both lit. and metaph. ... Uyğ. viii ff. künke küyüp 'burnt by (the heat of) the sun' Suv. 603, 10-11 ... Civ. küy- ditto" https://archive.org/details/sir-gerard-clauson-an-etymological-dictionary-of-pre-thirteenth-century-turkish; IPA: Uyghur form küy-, ü = y as in the row (𐰚𐰇𐰠 kyl); verb stem with hyphen like 𐰚𐰠- kel; front y² 𐰘
+    ave: ["𐬯𐬀𐬊𐬗", "sau̯tʃ"],  // IE-CoR (Heggarty et al. 2023), lexibank/iecor CLDF forms.csv, Avestan: Younger, meaning 'burn' (form 128-20-1) "ave burn | saoca | phonemic sau̯t͜ʃa | native 𐬯𐬀𐬊𐬗𐬀 | Participle saociṇt-, burn (intr.)" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: IE-CoR phonemic sau̯t͜ʃa without the thematic vowel, like the row's see 𐬬𐬀𐬉𐬥 vai̯n
+    sukh: ["เผา", "pʰaw"],  // Ram Khamhaeng inscription (Sukhothai Inscription No. 1), ประชุมจารึกสยาม ภาคที่ 1 หลักที่ 1, Thai Wikisource "เมืองสุโขทัยนี้มีสี่ปากประตูหลวง เทียนญอมคนเสียดกันเข้าดูท่านเผาเทียนเล่นไฟ" https://th.wikisource.org/wiki/ประชุมจารึกสยาม_ภาคที่_1/หลักที่_1; IPA: Row's regular reading: high-class ผ = pʰ (ขุน /kʰun/), เ-า = aw, no tones
   }
 };

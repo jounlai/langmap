@@ -861,6 +861,10 @@ WORDS.island = {
     yur: "plain",
     djr: "plain",
     otk: "otrug",
+    kfa: "plain",
+    kdt: "tkoo",
+    bla: "plain",
+    atj: "menehsi",
   },
   family2: {
     ceb: "insula",
@@ -1682,5 +1686,9 @@ WORDS.island = {
     yur: ["pekwtehl", "pekʷteɬ"],  // Yurok Language Project dictionary (UC Berkeley), English search 'island' "pekwtehl island" https://linguistics.berkeley.edu/~yurok/web/search.php; IPA: Regular Yurok orthography as in the row: kw=kʷ, hl=ɬ
     djr: ["runuʼ", "ɻunuʔ"],  // Yolŋu Matha Dictionary (CDU), entry id 7112 "runu' Meaning: island Derived forms of runu' are: runu'puy (N) Islanders" https://yolngudictionary.cdu.edu.au/word_details.php?id=7112; IPA: row orthography rules: single r=ɻ, '=ʔ (cf. ŋarkula /ŋaɻkula, ganyuʼ /ɡaɲuʔ)
     otk: ["𐰆𐱃𐰺𐰆𐰍", "otruɣ"],  // StarLing Turkic etymology database (EDAL, alt/turcet), entry Proto-Turkic *otrug "Proto-Turkic: *otrug Meaning: island. Old Turkic: otruɣ (OUygh.)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2fdata%2falt%2fturcet&first=1&text_meaning=island; IPA: Old Uyghur form written in runic letters using back-vowel consonants (o 𐰆, t 𐱃, r 𐰺, u 𐰆, ɣ 𐰍). This matches the row's xqa twin otruğ /otruɣ/. The runic spelling is a transliteration and needs checking
+    kfa: ["ನಡುತುಂಡ್", "naɖutuɳɖɨ"],  // Kaipudi Pustaka (Kodava–Kannada–English), p.62 (page image checked), archive.org dli.language.0404 "ನಡುತುಂಡ್ | ದ್ವೀಪ | Island (also ನಡುತುಂಡ್ ಗುಂಪ್ | Archipelago)" https://archive.org/details/dli.language.0404; IPA: Kannada-script reading; ಂಡ = ɳɖ as the row's ಮಂಡೆ /maɳɖe/; final virama = ɨ.
+    kdt: ["kɔʔ", "kɔʔ"],  // SEAlang Mon-Khmer Languages Database, Kui, Huf1971 C:3218-431-7 "kɔʔ — island | Kui Huf1971:C:3218-431-7" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription
+    bla: ["miní", "miní"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nin | miní | island" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row orthography rule, read as written
+    atj: ["minictikw", "miniʃtikʷ"],  // Dictionnaire atikamekw en ligne, keyword 'île' "minictikw | île (f.)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography c=ʃ, final kw=kʷ (cf. row tree=mictikw /miʃtikʷ)
   },
 };

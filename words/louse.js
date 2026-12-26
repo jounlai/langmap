@@ -864,6 +864,17 @@ WORDS.louse = {
     p_jpn: "plain",
     sux: "plain",
     p_aav: "cii",
+    th_isan: "plain",
+    quc: "plain",
+    tem: "plain",
+    tzh: "plain",
+    mam: "plain",
+    kxc: "plain",
+    tcs: "lus",
+    bla: "plain",
+    wbp: "plain",
+    uby: "plain",
+    sog: "spis",
   },
   routes: {
     lus: {"color":"#2563eb","emoji":"🌲","en":"Germanic *lūs (louse, Laus, lus)","ja":"ゲルマン祖語 *lūs (louse, Laus, lus)","ko":"게르만 조어 *lūs (louse, Laus, lus)","zh":"原始日耳曼语 *lūs (louse, Laus, lus)","yue":"原始日耳曼語 *lūs (louse, Laus, lus)","vi":"tiếng German nguyên thủy *lūs (louse, Laus, lus)","th":"ภาษาเจอร์แมนิกดั้งเดิม *lūs (louse, Laus, lus)","id":"Proto-Jermanik *lūs (louse, Laus, lus)","hi":"आदि-जर्मनिक *lūs (louse, Laus, lus)","de":"urgermanisch *lūs (louse, Laus, lus)","fr":"le proto-germanique *lūs (louse, Laus, lus)","it":"il protogermanico *lūs (louse, Laus, lus)","es":"el protogermánico *lūs (louse, Laus, lus)","pt":"o protogermânico *lūs (louse, Laus, lus)","ru":"прагерманское *lūs (louse, Laus, lus)","uk":"прагерманське *lūs (louse, Laus, lus)","ar":"الجرمانية الأم *lūs (louse, Laus, lus)","he":"הפרוטו-גרמאנית *lūs (louse, Laus, lus)","sw":"Kijerumani asilia *lūs (louse, Laus, lus)"},
@@ -1690,5 +1701,16 @@ WORDS.louse = {
     p_jpn: ["*sirami", "sirami"],  // English Wiktionary, Reconstruction:Proto-Japonic/sirami (headword *siram(O)i) "*siram(O)i: louse, especially the head louse. Descendants: Old Japanese 蝨 sirami; Proto-Ryukyuan *sirami. A compound of *siro ('white') + *-mi"; IPA: reconstruction notation; the page title (canonical form) is sirami, and the head writes the uncertain vowel as (O)
     sux: ["𒄴", "ex"],  // Wiktionary Sumerian 𒄴 eḫ (kaikki.org Sumerian dump); ePSD2 lemma uḫ 'louse' is the same word "𒄴 (eḫ) noun — 1. insect, bug 2. moth, louse, flea"; IPA: Standard Sumerological transliteration eḫ, with ḫ = /x/
     p_aav: ["*ciʔ", "ciʔ"],  // Wiktionary Reconstruction:Proto-Austroasiatic/ciʔ, citing Shorto 2006 (Mon-Khmer Comparative Dictionary) and Sidwell 2024 (500 Proto Austroasiatic Etyma) "*ciʔ — head louse (refs: Shorto 2006; Sidwell 2024)"; IPA: Reconstruction notation as printed, the same style as the row's *ɗaːkʔ
+    th_isan: ["เหา", "haw˨˦"],  // esan108.com พจนานุกรมภาษาอีสาน (พิณทอง) "เหา แปลว่า ชื่อสัตว์เล็กมากชนิดหนึ่ง เกาะอยู่บนหัวคนและกินเลือดคน เรียก เหาคน ... เหา ภาษาอังกฤษ : louse, lice." https://esan108.com/dict/view/เหา; IPA: Orthography rule the row and Typhoon follow: a high-class consonant in a live syllable with no tone mark takes ˨˦ (row หมี miː˨˦, หลัง laŋ˨˦; Typhoon เหมา m a w ˨˦, หมา m aː ˨˦)
+    quc: ["ukʼ", "ukʼ"],  // Rosetta Project, Kʼicheʼ Swadesh List "louse: uc\" https://archive.org/details/rosettaproject_quc_swadesh-1; IPA: The source writes c\ for the glottalised velar kʼ; ALMG spelling ukʼ, read as in the row (kikʼ /kikʼ/)
+    tem: ["k-ar", "kar"],  // Rosetta Project, Temne Swadesh List "louse: k˗ɑr; louse: kɑr k˗ɑ˗t̪ən" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Source transcription; prefix handling as in the row (k-or /kor/)
+    tzh: ["uchʼ", "utʃʼ"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "piojo m uch' (insecto); uch' s piojo (insecto)" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography; chʼ = tʃʼ as in the row's chʼichʼ /tʃʼitʃʼ/
+    mam: ["squkʼ", "squkʼ"],  // Academia de Lenguas Mayas de Guatemala, Comunidad Lingüística Mam, Diccionario bilingüe Mam–Español, archive.org "SQUK' || s. Piojo. … ; alphabet table: /s/ squk' [squk@] piojo; index: Piojo. SQUK'" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: Dictionary's own phonetic transcription [squk@] (@ = glottalized k)
+    kxc: ["ikkirteeta", "ikːirteːta"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "ikkirteeta (F) ikkiraa, ~ɗɗaa ‘louse’" https://hdl.handle.net/1887/20681; IPA: Singulative form; double consonant = geminate, double vowel = long, as the row does (takka /takːa/)
+    tcs: ["laus", "laus"],  // Shnukal 1988, Broken (PL C-107) "laus n. [Eng. louse] louse. See also kemtan, sup."; IPA: Phonemic orthography, row IPA = spelling (row aus /aus/)
+    bla: ["skínaʼs", "skínaʔs"],  // Frantz & Russell Blackfoot Dictionary data (blkft-dictionary.db) "nan | skína’s | louse" https://github.com/nicolaslangley/blackfoot-dictionary-ios; IPA: row rule ʼ → ʔ (piʼkssíí → piʔksːíː)
+    wbp: ["lutu / yaka", "lutu / jaka"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "lutu nm. louse, tick, weevil, flea, insect sp. / yaka nm. louse, tick." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Row orthography rule: y=j
+    uby: ["tʼakʼʲ", "tʼakʼʲ"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *ṭa "Proto-West-Caucasian: *ṭa ... Meaning: 1 louse 2 nit Ubykh: ṭaḳ́ 1, ṭać̣ 2" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=louse&method_meaning=substring; IPA: NCED notation: ṭ = tʼ; ḳ́ = palatalised ejective kʼʲ, written as in the row's star=tɕʼʷankʼʲ.
+    sog: ["špšʾ", "ʃpəʃa"],  // IE-CoR (Heggarty et al. 2023), Sogdian, meaning 'louse', form 271-98-1 "špǝša | phonemic ʃpəʃa | native špšʾ | reconstructed from S špšh (hapax?)" https://iecor.clld.org/values/271-98-1; IPA: IE-CoR phonemic form and native-script transliteration, row writes nouns in transliteration (ʾʾp aːp). Note: Sogdian-script hapax špšh
   },
 };

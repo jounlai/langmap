@@ -763,6 +763,21 @@ WORDS.laugh = {
     ko_jeju: "plain",
     xto: "plain",
     pmh: "hasati",
+    kg: "plain",
+    nus: "plain",
+    pnt: "plain",
+    tzh: "plain",
+    mam: "plain",
+    guc: "plain",
+    rue: "smey",
+    pdc: "hlahjan",
+    gwc: "plain",
+    tcs: "hlahjan",
+    ygr: "plain",
+    cay: "plain",
+    kwk: "plain",
+    djr: "plain",
+    kho: "xand",
   },
   routes: {
     hlahjan: {"color":"#2563eb","emoji":"⚔️","en":"Proto-Germanic *hlahjaną (laugh, lachen, hlæja)","ja":"ゲルマン祖語 *hlahjaną (laugh, lachen, hlæja)","ko":"게르만 조어 *hlahjaną (laugh, lachen, hlæja)","zh":"原始日耳曼语 *hlahjaną (laugh, lachen, hlæja)","yue":"原始日耳曼語 *hlahjaną (laugh, lachen, hlæja)","vi":"tiếng German nguyên thủy *hlahjaną (laugh, lachen, hlæja)","th":"ภาษาเจอร์แมนิกดั้งเดิม *hlahjaną (laugh, lachen, hlæja)","id":"Proto-Jermanik *hlahjaną (laugh, lachen, hlæja)","hi":"आदि-जर्मनिक *hlahjaną (laugh, lachen, hlæja)","de":"urgermanisch *hlahjaną (laugh, lachen, hlæja)","fr":"le proto-germanique *hlahjaną (laugh, lachen, hlæja)","it":"il protogermanico *hlahjaną (laugh, lachen, hlæja)","es":"el protogermánico *hlahjaną (laugh, lachen, hlæja)","pt":"o protogermânico *hlahjaną (laugh, lachen, hlæja)","ru":"прагерманское *hlahjaną (laugh, lachen, hlæja)","uk":"прагерманське *hlahjaną (laugh, lachen, hlæja)","ar":"الجرمانية الأم *hlahjaną (laugh، lachen، hlæja)","he":"הפרוטו-גרמאנית *hlahjaną (laugh, lachen, hlæja)","sw":"Kijerumani asilia *hlahjaną (laugh, lachen, hlæja)"},
@@ -1489,5 +1504,20 @@ WORDS.laugh = {
     ko_jeju: ["웃다", "ut̚t͈a"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Jeju doculect "Jeju | laugh (v.) | wus-" https://github.com/lexibank/robbeetstriangulation; IPA: Yale wus- = 웃-; dictionary -다 form, IPA style as the row's 먹다 /mʌk̚t͈a/
     xto: ["𑀓𑀭𑀬𑁆", "karaj"],  // Wiktionary Tocharian A karay- (kaikki.org Tocharian A dump) "karay- verb — to laugh. Compare Tocharian B kery-"; IPA: Regular transliteration of the root karay-; verbs cited as bare roots like the row's kum 𑀓𑀼𑀫𑁆 and lək 𑀮𑀓𑁆
     pmh: ["हस", "hasa"],  // Wiktionary Prakrit 𑀳𑀲𑀇 hasaï (kaikki.org Prakrit dump) "𑀳𑀲𑀇 (hasaï, हसइ; Shauraseni 𑀳𑀲𑀤𑀺) — to laugh. Inherited from Sanskrit हसति"; IPA: Maharastri -aï 3sg form (as distinct from Shauraseni -di); stem cited the way the row cites verbs (खा kʰaː, पिब piba); regular Devanagari reading
+    kg: ["kuseva", "kuseva"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (1887), Kongo-English side "Seva, v., to laugh, smile, grin, giggle" https://archive.org/details/dictionarygramma00bent; IPA: Row rule: ku- infinitive. Letters read as written.
+    nus: ["tok", "tok"],  // Rosetta Project, Nuer Swadesh List "laugh: tok" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Source transcription, plain Nuer spelling
+    pnt: ["γελώ", "ʝeˈlo"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr word id 2494 "γελώ [Ρήμα] Γραφή στην Ποντιακή: γελώ Προφορά: γελώ — γελώ, περιγελώ, κοροϊδεύω … Παράδειγμα: Τερώ τον ουρανόν γελώ, την μαύρην γην και κλαίω." https://linguapontica.gr/word/?id=2494; IPA: Source pronunciation field; γε = ʝe as in the row's Γερμανία /ʝermaˈnia/; 1sg present citation like the row's πίνω, τρώγω
+    tzh: ["tseʼejinel", "tseʔehinel"],  // Slocum et al., Diccionario tzeltal de Bachajón (SIL 1999) "reir vi tse'ejinel; tse'ejinel vi reír, sonreir; reirse de tse'layel" https://archive.org/details/tzeltaldiccionario; IPA: Regular orthography: ts, ' = ʔ, j = h; -el infinitive as in the row
+    mam: ["tzeʼl", "tseʔl"],  // ALMG, Diccionario bilingüe Mam–Español "TZE'L || v.i. Reirse. … TZE'L || v.t. Reír.; index: Reir. TZE'L" https://archive.org/details/diccionario-bilingu-e-del-idioma-maya-mam; IPA: ALMG orthography: tz = ts, ' = ʔ
+    guc: ["asirajaa", "asirahaː"],  // Captain & Captain, Diccionario básico ilustrado Wayuunaiki (2005) "asirajaa v.i. reirse. / reirse v.ref. asirajaa. V. risa. / risa n.f. asira." https://archive.org/details/diccionariobasicoilustradowayuunaiki; IPA: Orthography j = h, aa = aː; r as in the row's aroowa /aroːwa/
+    rue: ["смаяти ся", "smaˈjatɪ sʲa"],  // Kercha, Русско-русинский словарь (2012), vol. 2 "смеяться =смаяти ся; *(над кем) =сміховати ся из кого" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter with penultimate stress (row rule); и = ɪ as in пити /ˈpɪtɪ/; infinitive like кусати
+    pdc: ["lache", "ˈlaxə"],  // Lambert, A Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924), archive.org dictionaryofnone00lamb "lache[*~], pp gelacht, to laugh. G lachen." https://archive.org/details/dictionaryofnone00lamb; IPA: Lambert marks stress on the first syllable ([*~]); his rule (6) makes a vowel before two consonants short, so a=a and ch=x, with final unstressed e=ə; this matches the row (Drach /drax, esse /ˈɛsə)
+    gwc: ["ہٞسوگ", "hasoːɡ"],  // SIL Webonary, Gawri dictionary (gawri), entry ہٞسوگ "ہٞسوگ LH vi ہنسنا to laugh" https://cloud-api.webonary.org/v1/search/entry/gawri?text=laugh; IPA: row rule: ٞ = a, و = oː, the infinitive in -وگ = oːɡ (row: مٞروگ /maroːɡ, کھٞنوگ /kʰanoːɡ); the row does not write tones
+    tcs: ["lap", "lap"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.169) "lap 2 v.i. & v.t. [Eng. laugh] v.i. to laugh, smile." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography; row IPA = orthography
+    ygr: ["gigi hu", "ɡiɡi hu"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.134) "gigi hu- v to laugh. (gigi n 2 laughter)" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: g→ɡ per row; verb as bare stem like row's say=hu
+    cay: ["gyǫgyáʼtaʼ", "ɡjõɡjáʔtaʔ"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, verb dictionary "yǫgyaˀd ‘laugh’ — habitual gyǫgyáˀtaˀ ‘I am really laughing’" https://langsci-press.org/catalog/book/398; IPA: row rule (y→j, ǫ→õ, ˀ→ʔ); 1sg habitual like row eat í:ge:s 'I eat'
+    kwk: ["daʼłʼid", "daʔɬʔid"],  // FirstVoices Kwak̓wala dictionary, entry 634a8e84-f2e7-4875-bcc7-6160f2ac7d20 "da'ł'id — laugh, to" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/634a8e84-f2e7-4875-bcc7-6160f2ac7d20; IPA: row rule: '→ʔ, ł→ɬ (same -'id form as row burn xix̱ʼid /xiχʔid/)
+    djr: ["gitkitthun", "ɡitkitt̪un"],  // Yolŋu Matha Dictionary (CDU), entry ID 3825 gitkit "gitkit Meaning: laugh(ter) Derived forms of gitkit are: gitkitthun (V-1-in) laugh … Language notes: most" https://yolngudictionary.cdu.edu.au/word_details.php?id=3825; IPA: row rule: th→t̪ (row dhupthun /d̪upt̪un/); -thun verb form like row fly buthun
+    kho: ["𑀔𑀻𑀢𑁆𑀢", "kʰiːtə"],  // IE-CoR (Heggarty et al. 2023), Khotanese, meaning 'laugh', form 174-90-1 "khīttä | phonemic kʰiːtə | Older *khīnttä, stem khan- < *khand-" https://iecor.clld.org/values/174-90-1; IPA: IE-CoR phonemic form; final ä written with inherent vowel as the row (heḍä 𑀳𑁂𑀟 heːɽə)
   }
 };

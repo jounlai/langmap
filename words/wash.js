@@ -653,6 +653,20 @@ WORDS.wash = {
     stq: "waskan",
     pmay: "plain",
     xto: "plain",
+    bgc: "dhauvati",
+    th_isan: "plain",
+    nan_zz: "xi",
+    ckb: "plain",
+    lg: "plain",
+    umb: "plain",
+    nus: "plain",
+    pnt: "plain",
+    gsw_als: "waskan",
+    tcs: "waskan",
+    kdt: "plain",
+    zh_wenyan_edu: "xi",
+    uby: "plain",
+    syc: "plain",
   },
   family2: {
     rw: "joga",
@@ -1277,5 +1291,19 @@ WORDS.wash = {
     stq: ["waaske", "ˈvaːskə"],  // English Wiktionary entry waaske (Saterland Frisian), via kaikki.org dump "waaske verb :: to wash" https://en.wiktionary.org/wiki/waaske; IPA: Regular Saterland Frisian orthography per row convention (w → v as in Woater /ˈvɔːtər; aa = aː; final -e = ə as in iete /ˈitə).
     pmay: ["*chʼaj", "tʃʼax"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section WASH, p. 541 "WASH — pM *ch'aj: POP tx'ah v 'lavar'; MCH ch'aj vt 'lavar'; MAMt tz'e ttx'ajo7n 'lo lavó'; AWA tx'aj v 'lavar'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: ch' is written tʃʼ. Kaufman's j is the velar fricative /x/, distinct from his h. Some existing pmay cells render j as j (e.g. *juun /juːn), so the reviewer should settle the j convention.
     xto: ["𑀬𑀭𑁆", "jər"],  // English Wiktionary, Tocharian A entry yär- (kaikki.org Tocharian A dump) "yär- verb: to wash. From Proto-Indo-European *h₂er-; cognate with Hittite arra- 'wash'" https://en.wiktionary.org/wiki/yär-; IPA: The row gives verbs as bare roots (eat 𑀰𑀯𑁆 /ɕəw/, drink 𑀬𑁄𑀓𑁆 /jok/). ä is written /ə/, as in water 𑀯𑀭𑁆 /wər/. Brahmi spelling follows the same pattern.
+    bgc: ["धोणा", "dʱoːɳaː"],  // Haryanvi Bible (eBible bgc), Matthew 15:2 "क्यूँ बिना हाथ धोए रोट्टी खावै सै?" https://ebible.org/find/details.php?id=bgc; IPA: The stem धो- is attested. The citation form follows the row's -णा pattern (सोणा soːɳaː).
+    th_isan: ["ล้าง", "laːŋ˧˩"],  // esan108.com พจนานุกรมภาษาอีสาน (ปรีชา พิณทอง) + Typhoon Isan phonetic dictionary "ล้าง แปลว่า ชำระให้สะอาดด้วยน้ำ เรียก ล้าง เช่น ล้างมือ ล้างตีน; Typhoon: ล้าง l aː ŋ ˧˩" https://esan108.com/dict/view/ล้าง; IPA: Typhoon Isan dictionary IPA
+    nan_zz: ["洗", "se˥˧"],  // en.wiktionary 洗 (via kaikki.org Chinese extract), Min Nan Zhangzhou pronunciation "洗 character | to wash; to rinse; to clean ... Min-Nan Hokkien Xiamen/Quanzhou/Zhangzhou Sinological-IPA /se⁵³/" https://en.wiktionary.org/wiki/洗; IPA: Wiktionary Sinological IPA se⁵³; the row writes Zhangzhou 上声 53 as ˥˧ (水 tsui˥˧)
+    ckb: ["شۆردن", "ʃoːɾdɪn"],  // Kurdish Wiktionary (ku.wiktionary, Wîkîferheng), entry şordin, Central Kurdish (ckb) section "== {{ziman|ckb}} == === Lêker === # [[şûştin]], [[şuştin]] (şûştin: 'Bi avê paqij kirin' = to clean with water)" https://ku.wiktionary.org/wiki/şordin; IPA: Sorani Arabic script writes every vowel: ۆ = oː, ر = ɾ, and the infinitive ending -dɪn as in the row's خواردن xwaːɾdɪn.
+    lg: ["okwoza", "okwoza"],  // English-Luganda Dictionary, version 2.0 (Caezaria Public Library), archive.org "wash kw'oza" https://archive.org/details/English-lugandaDictionary; IPA: Regular Luganda spelling. Infinitive oku- + -oza contracts to okwoza, matching the row's okwebaka.
+    umb: ["okusukula", "okusukula"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), both sides "Wash, v. a., sukula. / Wash (face), v. a., pusa. / Sukula, v. a., wash." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule: oku- infinitive, as in okulya.
+    nus: ["lak", "lak"],  // Rosetta Project, Nuer Swadesh List (archive.org) "wash: lak" https://archive.org/download/rosettaproject_nus_swadesh-1/nus.txt; IPA: Transcription given, a bare root like the row's cam /cam/.
+    pnt: ["πλύνω", "ˈplino"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 6937 "πλύνω [Ρήμα] Γραφή στην Ποντιακή: πλύνω Προφορά: πλύνω — πλύνω. Παράδειγμα: Σιφτά̤ν πλύσο με κ' επεκεί ερώτα." https://linguapontica.gr/word/?id=6937; IPA: Greek orthography (υ=i), 1sg citation form like the row's verbs (καίγω /ˈceɣo/)
+    gsw_als: ["wäsche", "væʃə"],  // Martin & Lienhart, ElsWB, entry wäschen (Wörterbuchnetz lemid W01287) "wäsche n [waʃə fast allg.; wæʃə Str. W.; wáʃə Geisp. K.] 1. tr. u. refl. waschen. D Soi het ih ne g e wäsche n ..." https://woerterbuchnetz.de/?sigle=ElsWB&lemid=W01287; IPA: Strasbourg transcription wæʃə (ElsWB sch glyph = ʃ), the same Str. basis as the row's sëhn /sæn/; initial w written v as in the row (Wàsser /vɒsər/)
+    tcs: ["wase", "wase"],  // Shnukal 1988, Broken (PL C-107), dictionary "wase2 v.t. [Eng. wash] to wash, brush. wase plet to do the washing up" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    kdt: ["ri̤aw", "riaw"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:2142 and Sid2005~175-1 "ri̤aw — to wash (dishes, hands, clothes), rinse (out) | Kui Pra1978:C:2142" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription; breathy-voice diacritic dropped in IPA per row convention
+    zh_wenyan_edu: ["洗", "sɐi˧˥"],  // English Wiktionary 洗 (Chinese), zh-pron Cantonese "|c=sai2 ... # to wash; to rinse (From Proto-Sino-Tibetan *sjərl 'to wash; to bathe', cf. Schuessler 2007)" https://en.wiktionary.org/wiki/洗; IPA: Jyutping sai2 turned into IPA; tone 2 written ˧˥ as the row writes it (水 sɵy˧˥, 火 fɔː˧˥)
+    uby: ["ẑʷəčʼa", "ʒʷətʃʼa"],  // English Wiktionary жәыҷа (Ubykh), via kaikki.org Ubykh dump "жәыҷа (ẑʷəčʼa) verb [ʒʷətʃʼa]: to wash | to put together, to assemble" https://en.wiktionary.org/wiki/жәыҷа; IPA: Wiktionary IPA [ʒʷətʃʼa]; the surface is Wiktionary's romanization, since the row writes Ubykh in Latin (fačʼə, nadžəła)
+    syc: ["ܣܚܐ", "sħaː"],  // English Wiktionary ܣܚܐ (Classical Syriac), via kaikki.org Classical Syriac dump "ܣܚܐ (seḥa) verb [sħaː]: to wash | to swim" https://en.wiktionary.org/wiki/ܣܚܐ; IPA: Wiktionary IPA [sħaː], the same style as the row's see ܚܙܐ ħzaː
   }
 };

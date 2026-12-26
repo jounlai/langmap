@@ -592,6 +592,8 @@ WORDS.dragonfly = {
     kmb: "plain",
     crh: "plain",
     ab: "plain",
+    st: "plain",
+    bxd: "plain",
   },
   routes: {
     dragon: {"color":"#dc2626","emoji":"🐉","en":"a dragon","ja":"竜","ko":"용","zh":"龙","yue":"龍","vi":"rồng","th":"มังกร","id":"naga","hi":"ड्रैगन","de":"ein Drache","fr":"un dragon","it":"un drago","es":"un dragón","pt":"um dragão","ru":"дракон","uk":"дракон","ar":"تنّين","he":"דרקון","sw":"joka"},
@@ -1139,5 +1141,7 @@ WORDS.dragonfly = {
     kmb: ["kalumbuámbua", "kalumbwambwa"],  // Maia, Dicionário Complementar Português-Kimbundu-Kikongo (1961) "Libelinha, s. f.: Kimb. e Kik.: Kalumbuámbua." https://archive.org/details/portugues-kimbundu-kikongo; IPA: The row's rule: ua is written /wa/ and the accent is dropped in IPA, as in ditókua /ditokwa/
     crh: ["qız böcegi", "qɯz bødʒeˈɡi"],  // French Wiktionary (via kaikki frwiktionary), Tatar de Crimée entry 'qız böcegi' ""qız böcegi (nom, crh) — Libellule."" https://fr.wiktionary.org/wiki/qız_böcegi; IPA: Regular Crimean Tatar Latin orthography as the row reads it: q = q, ı = ɯ (qarın /qaˈrɯn), ö = ø, c = dʒ; final stress as in row (ateş /aˈteʃ)
     ab: ["аӡахыбаа", "adzaχəbaː"],  // Russian Wiktionary via Kaikki (Абхазский) "аӡахыбаа noun — стрекоза" https://kaikki.org/ruwiktionary/; IPA: Abkhaz orthography as in row: ӡ=dz, х=χ, ы=ə, аа=aː (cf. аԥсаа /apʰsaː/, аҵыхәа)
+    st: ["mofehlo", "mofeɬo"],  // Casalis, English-Sotho Vocabulary (1905) "Fly, Dragon-fly; — Mofehlo." https://archive.org/details/englishsothovoca00casauoft; IPA: Regular Sesotho orthography: hl = ɬ (as in the row's lehlaku leɬaku)
+    bxd: ["təŋ31 ʃu31", "təŋ˧˩ ʃu˧˩"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL, rn 363903 "Bola (Luxi) | təŋ³¹ʃu³¹ | dragonfly | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=dragonfly&lg=Bola; IPA: source transcription with tone numbers
   },
 };

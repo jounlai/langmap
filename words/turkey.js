@@ -506,6 +506,12 @@ WORDS.turkey = {
     lzz: "local",
     crk: "local",
     jbo: "unknown",
+    ngl: "unknown",
+    pnt: "unknown",
+    dv: "elsewhere",
+    lus: "local",
+    kwk: "unknown",
+    wym: "india",
   },
   routes: {
     india: {"color":"#ea580c","emoji":"🐘","en":"named for India · the Indies","ja":"インドの名で","ko":"인도의 이름으로","zh":"以印度为名","yue":"以印度為名","vi":"theo tên Ấn Độ","th":"ตั้งตามอินเดีย","id":"dinamai India","hi":"भारत के नाम पर","de":"nach Indien benannt","fr":"nommé d'après l'Inde","it":"dal nome dell'India","es":"por la India","pt":"pelo nome da Índia","ru":"по Индии","uk":"за Індією","ar":"باسم الهند","he":"על שם הודו","sw":"kwa jina la India"},
@@ -958,5 +964,11 @@ WORDS.turkey = {
     lzz: ["კუშკუში", "kʼuʃkʼuʃi"],  // Turkish Wiktionary Lazca ǩuşǩuşi; Bucaklişi, Türkçe-Lazca-İngilizce Sözlük (2015) "tr.wikt: ǩuşǩuşi — hindi; Bucaklişi: hindi Zoo. Kuşkuşi. Eng. turkey (animal)" https://tr.wiktionary.org/wiki/ǩuşǩuşi; IPA: Laz Latin→Georgian (ǩ=კ, ş=შ)
     crk: ["ᒥᓯᐦᐁᐤ", "misiheːw"],  // itwêwina Plains Cree dictionary (ALTLab), citing Wolvengrey, Cree: Words (2001) "misihêw ... turkey CW Cree: Words, by Wolvengrey" https://itwewina.altlab.app/search?q=turkey; IPA: syllabics ᒥᓯᐦᐁᐤ as itwêwina shows them; ê=/eː/ as in the row's ᐃᐢᑯᑌᐤ /iskoteːw/ (the cr row already has ᒥᓯᐦᐁᐤ /misiheːw/)
     jbo: ["xruki", "ˈxruki"],  // jbovlaste, gismu xruki "valsi xruki type gismu rafsi xuk ... x1 is a turkey [food/bird] of species/breed x2" https://jbovlaste.lojban.org/dict/xruki; IPA: Lojban phonemic orthography (x=/x/), penultimate stress
+    ngl: ["epiiru", "epiːɾu"],  // SIL Webonary Lomwe–English dictionary (lomwe) "epiiru | n | turkey | synonym | nipupucekhu" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=turkey; IPA: Row rule: ii = iː, r = ɾ
+    pnt: ["κούρκα", "ˈkurka"],  // linguapontica.gr, entry κούρκα (η), source: Ιδίωμα Χαψίκιοϊ και Περιχώρων – Στυλιανός Κων. Κυκκίδης "κούρκα (η) [Ουσιαστικό] Γραφή στην Ποντιακή: κούρκα Προφορά: κούρκα — γαλοπούλα" https://linguapontica.gr/word/?id=9530; IPA: The dictionary gives the pronunciation as «κούρκα». The IPA follows the regular Greek reading, like the row's κούκος /ˈkukos/.
+    dv: ["ސީނު ކުކުޅު", "siːnu kukuɭu"],  // Abdulla & O'Shea, Dhivehi dictionary (2005); Wiktionary ސީނު, ކުކުޅު "turkey, n, seenu kukulhu ... seenu kukulhu, /?, turkey"; IPA: English Wiktionary gives the IPA of each part: ސީނު /s̺iː.n̪u/ ('Chinese') and ކުކުޅު /ku.ku.ɭu/ ('chicken'). They are written here in the row's plain style (cf. ސީނުކަރަ /siːnukaɾa/).
+    lus: ["saiar", "saiar"],  // Lorrain & Savidge, A Grammar and Dictionary of the Lushai Language, 1898 (archive.org 11866847bsb and grammardictionar00lorr) "Turkey, (s.) sai-ar. ... Sai-ar, (s.) a turkey."; IPA: sai 'elephant' + ar 'fowl'. Written joined, like the row's artui /artui/ (ar + tui). The IPA uses the row's plain transcription (sai /sai/). FLAG: the source is the 1898 dictionary, and the modern spelling is inferred.
+    kwk: ["t̕sax̱wt̕sax̱wa̱ʼełba", "tsʼaχʷtsʼaχʷəʔeɬba"],  // FirstVoices Kwak̓wala dictionary, entry 6cba314d-fff9-4bc1-9aa8-6443cd89ae9a "t̕sax̱wt̕sax̱wa̱'ełba — elephant or Turkey" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/6cba314d-fff9-4bc1-9aa8-6443cd89ae9a; IPA: row rule: t̕s→tsʼ, x̱w→χʷ, a̱→ə, '→ʔ, ł→ɬ. Note: one word glossed for both elephant and turkey (probably 'trunk/snood-nose')
+    wym: ["indyk", "ˈindɪk"],  // pl.wiktionary entry 'indyk' (język wilamowski), citing Mojmir 1930, Wörterbuch der deutschen Mundart von Wilamowice, A–R p. 212 "indyk (język wilamowski) … rzeczownik, rodzaj męski (1.1) ornit. Meleagris gallopavo, indyk <ref>Mojmir1930 część=A-R strony=212</ref>; zobacz też: Indeks:Wilamowski - Ptaki" https://pl.wiktionary.org/wiki/indyk; IPA: Spelling rule the row already follows: y = ɪ (ryk /rɪk/). Stress on the first syllable, following the row's practice for two-syllable words (woser /ˈvɔsɐ/, maoga /ˈmaɔɡa/).
   },
 };

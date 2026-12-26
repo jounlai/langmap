@@ -833,6 +833,23 @@ WORDS.year = {
     pmh: "varsa",
     p_kor: "hoy",
     juc: "aniga",
+    ff: "plain",
+    umb: "plain",
+    efi: "plain",
+    shu: "sanat",
+    pcd: "annus",
+    ewo: "plain",
+    ngu: "plain",
+    bzj: "jera",
+    cab: "plain",
+    lbj: "lo",
+    cay: "plain",
+    djr: "plain",
+    abq: "plain",
+    mic: "plain",
+    chr: "plain",
+    ohu: "ika",
+    oar: "sanat",
   },
   family2: {
     arq: "sanat",
@@ -1647,5 +1664,22 @@ WORDS.year = {
     pmh: ["वरिस", "ʋarisa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 748 (DSAL) "वरिस varisa पुंन वर्ष १ वृष्टि, वर्षा (कुमा; कप्पू; भवि) २ संवत्सर, साल (कुमा; सुपा ४५२; नव ९; दं २७; कप्पू; कम्म १, १८)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=वरिस&searchhws=yes; IPA: Sense 2 is 'year' (संवत्सर, साल). Read by the row's rules: v = ʋ (णवणीअ /ɳaʋaɳiːa/).
     p_kor: ["*hʌy", "hʌj"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 482, KED 1808 "Proto-Korean: *hắi Meaning: sun; year Russian meaning: солнце; год Modern Korean: hä Middle Korean: hắi Comments: Nam 482, KED 1808." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=year&method_meaning=substring; IPA: The row's koret conversion: ắi → ʌy, IPA ʌj, as in *čắi → *cʌy /tʃʌj/ 'ashes'. The same database has *sǝ̄r / *sằr 'year, age' (modern 살 'years of age'). I chose the 'year' word.
     juc: ["ania", "ania"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *ańŋa, Jurchen after Kiyose no. 79 "Proto-Tungus-Manchu: *ańŋa Meaning: year Russian meaning: год ... Literary Manchu: ańa Jurchen: ania (79) ..." https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=year&method_meaning=substring; IPA: Kiyose's Jurchen transcription as the database cites it. Latin surface, as the row uses.
+    ff: ["hitaande", "hitaːnde"],  // Pular-English Dictionary (Peace Corps Guinea, archive.org) ""hitaande n. year." … "He is a year older than me."" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography: aa = aː (row ñaamde ɲaːmde)
+    umb: ["unyamo / ulima", "uɲamo / ulima"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885) "Year, unyamo, ulima." https://archive.org/details/vocabularyofumbu00sand; IPA: Row rule ny = ɲ (as in nyokulu /ɲokulu/). Other letters read as written.
+    efi: ["isua", "isua"],  // Rev. F. X. Una, Efik Language (Uyo), archive.org efiklanguage00unafrich "Ekedi isua iba ini oro — He was two years old then; Eben onwum ikafan ke isua? (how many times does a hen lay in a year)" https://archive.org/details/efiklanguage00unafrich; IPA: Efik spelling is phonemic (Una's orthography notes); tones not written, as in the row
+    shu: ["سنة", "sana"],  // SIL Chadian Arabic–English Lexicon (2016) "sana سنة n.f. year; pl: siniin; dl: santeen" https://archive.org/details/20241206_20241206_1441; IPA: Lexicon transcription
+    pcd: ["an", "ɑ̃"],  // French Wiktionary, année / an, translation table (Picard) "* {{T|pcd}} : {{trad|pcd|an}}, {{trad|pcd|énée}}" https://fr.wiktionary.org/wiki/année; IPA: Row rule: Picard an = /ɑ̃/ (the row has sang /sɑ̃, blanc /blɑ̃, langue /lɑ̃ɡ)
+    ewo: ["mbu", "mbu"],  // Redden, J. E. (1979) A Descriptive Grammar of Ewondo, ERIC ED185833, archive.org micro_IA41153359_0596 "maman(d) mé mbu the end of the year ... A mB3tad{ md mbu ... At the beginning of the year" https://archive.org/details/micro_IA41153359_0596; IPA: Phonemic Ewondo spelling, prenasalized mb. No tone mark, like several row cells (nyia /ɲia, ndoan /ndoan).
+    ngu: ["xipan", "ˈʃipan"],  // Guerrero Nahuatl NT (ebible.org nguNT), Luke 2:41, 3:1, 13:7 "LUK 2:41 'Cada xipan itajhuan Jesús yayaj ne Jerusalén' (every year his parents went to Jerusalem); LUK 13:7 'ye quipia yeyi xipan' (three years now)" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: x=ʃ (mixtli /ˈmiʃtɬi/); penultimate stress
+    bzj: ["yaa", "jaː"],  // Belize Kriol NT (ebible.org bzj), Luke 2:41 "LUK 2:41 'Now evri yaa Jeezas ma ahn pa yoostu goh da Jeroosalem'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Row rule: aa=aː (waata /waːta/), y=j (hyaa /hjaː/)
+    cab: ["irumu", "iɾumu"],  // Garüdia: Garifuna Trilingual Dictionary (2012), archive.org garudia "'irumu (i-ru-mu), n.' aligned with 'year, n.' and 'año, n.'; 'irumuáu adj. annual'; NT LUK 2:41 'Ságüja irúmu' (every year)" https://archive.org/details/garudia; IPA: Dictionary form with no accent mark; r=ɾ, as in the row's beru /beɾu/
+    lbj: ["ལོ", "lo"],  // Ladakhi Bible (ebible.org lbj), Luke 2:41 "LUK 2:41 'ཡེ༌ཤུའི༌ ཕ༌མ༌ ལོ༌ཞུང༌ ... ཡེ༌རུ༌ཤ༌ལེམ༌མ༌ སྐྱོད༌དད༌པིན༌' (Jesus' parents went to Jerusalem every year)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based, regular
+    cay: ["ohsré:dahs", "ohsréːdahs"],  // Dyck et al. 2024, Grammar and dictionary of Cayuga, thematic appendix (time) "ohsré:dahs ‘year’ (o-hsr-é:d-a-hs 3s.p-winter-…-habitual)" https://langsci-press.org/catalog/book/398; IPA: row orthography rule (colon = length, accent kept)
+    djr: ["dhuŋgarra", "d̪uŋɡara"],  // Yolŋu Matha Dictionary (CDU), entry ID 2237 "dhuŋgarra Meaning: year … dhiyaŋu-wala dhuŋgarrayu (TIME) this year" https://yolngudictionary.cdu.edu.au/word_details.php?id=2237; IPA: row rule: dh→d̪, g→ɡ, rr→r
+    abq: ["сквшы", "skʷʃə"],  // Russian Wiktionary, Abaza entry сквшы + год translation table "сквшы (абазинский) — Значение: год; год: |abq=[[сквшы]]; [[джьыл]]" https://ru.wiktionary.org/wiki/%D1%81%D0%BA%D0%B2%D1%88%D1%8B; IPA: row rule: кв→kʷ (row ква /kʷa/), ш→ʃ, ы→ə
+    mic: ["newtipunqeg", "newtibunxek"],  // Mi'gmaq/Mi'kmaq Online Talking Dictionary "newtipunqeg — noun inanimate — Meanings: one year, year — 'Newtipunqeg gi's esgmatm...' = I've waited for it for a year — Pronunciation Guide: new·ti·bun·hgek" https://mikmaqonline.org/entries/n/newtipunqeg/newtipunqeg.html; IPA: Pronunciation guide new·ti·bun·hgek plus the row's Listuguj conventions (intervocalic p→b as in nepat /nebat/, q→x as in gaqamit /ɡaxamit/, final g→k as in nepg /nepk/). Note: literally 'one year', but the dictionary gives 'year' as a meaning.
+    chr: ["ᏑᏕᏘᏴᏓ", "sutetʰiːjə̃ta"],  // Cherokee-English Dictionary (Feeling 1975, CED) via cherokeedictionary.net "ᏑᏕᏘᏴᏓ | su2de2ti.2yv4da | sudetiyvda | period of one year (ced); also rrd: ᏑᏕᏘᏴᏓ sudẹtiyvda 'Year'" https://www.cherokeedictionary.net/jsonsearch/en/year; IPA: CED tone and length transcription su2de2ti.2yv4da (ti. = long i, v = nasal schwa, d = /t/, t = /tʰ/); tone numbers dropped as in the row
+    ohu: ["év", "eːv"],  // Új magyar etimológiai szótár (ÚESz), entry év "év A: 1372 u./ euÿ [sz.] (JókK. 158); 1405 k. ew (SchlSzj. 119.) ... J: 1. 1372 u./ 'esztendő | Jahr' (JókK. 158) ... Örökség a finnugor korból." https://uesz.nytud.hu/files/uesz-E.pdf; IPA: Hungarian é = eː. The row cites dated Old Hungarian words in their standard spelling with phonemic IPA (nagy nɒɟ, hal hɒl)
+    oar: ["שנה", "ʃnaː"],  // Comprehensive Aramaic Lexicon (CAL, cal.huc.edu), entry šnh, štˀ "šnh, štˀ (šnā, šattā) n.f. year ... Fakh.8 wlmˀrk ywmwh wlkbr šnwh 'for lengthening his days and increasing his years'; Sf.1.a27 wšbˁ šnn yˀkl ˀrbh 'may the locust eat for 7 years'" https://cal.huc.edu/oneentry.php?lemma=%24nh%20N&cits=all; IPA: CAL lemma vocalisation šnā; the citations are Old Aramaic (Tell Fekheriye, Sefire)
   }
 };

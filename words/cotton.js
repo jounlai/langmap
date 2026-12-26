@@ -698,6 +698,13 @@ WORDS.cotton = {
     fj: "plain",
     sm: "plain",
     p_dra: "parutti",
+    ln: "plain",
+    gwc: "plain",
+    cab: "plain",
+    jbo: "plain",
+    bxd: "plain",
+    p_toc: "plain",
+    okz: "karpasa",
   },
   routes: {
     qutn: {"color":"#059669","emoji":"🐪","en":"from Arabic qutn (coton, cotton, algodón)","ja":"アラビア語 qutn から (coton, cotton, algodón)","ko":"아랍어 qutn에서 (coton, cotton, algodón)","zh":"来自阿拉伯语 qutn (coton, cotton, algodón)","yue":"嚟自阿拉伯語 qutn (coton, cotton, algodón)","vi":"từ tiếng Ả Rập qutn (coton, cotton, algodón)","th":"จากภาษาอาหรับ qutn (coton, cotton, algodón)","id":"dari qutn Arab (coton, cotton, algodón)","hi":"अरबी qutn से (coton, cotton, algodón)","de":"aus Arabisch qutn (coton, cotton, algodón)","fr":"de l'arabe qutn (coton, cotton, algodón)","it":"dall'arabo qutn (coton, cotton, algodón)","es":"del árabe qutn (coton, cotton, algodón)","pt":"do árabe qutn (coton, cotton, algodón)","ru":"от арабского qutn (coton, cotton, algodón)","uk":"від арабського qutn (coton, cotton, algodón)","ar":"من العربية قطن (coton, cotton, algodón)","he":"מהערבית qutn (coton, cotton, algodón)","sw":"kutoka Kiarabu qutn (coton, cotton, algodón)"},
@@ -1384,5 +1391,12 @@ WORDS.cotton = {
     fj: ["vauvau", "βauβau"],  // D. Hazlewood, A Fijian and English and an English and Fijian Dictionary (2nd ed. 1872/1890), archive.org fijianenglishand00hazl "Vauvau, gossypium herbaceum, or cotton tree, which has been introduced into Fiji, and flourishes well. / Cotton, raw, vauvau" https://archive.org/details/fijianenglishand00hazl; IPA: Standard Fijian orthography: v = /β/, as in the row's vinaka /βinaka/.
     sm: ["vavae", "vavae"],  // G. Pratt, A Grammar and Dictionary of the Samoan Language (1893), archive.org agrammaranddict00pratgoog "Cotton, n. la'au alala, vavae." https://archive.org/details/agrammaranddict00pratgoog; IPA: Regular Samoan orthography, the row's style (vai /vai).
     p_dra: ["*part-", "part"],  // Starostin, Tower of Babel / StarLing, Dravidian etymology database (dravet) "Proto-Dravidian: *part- Meaning: cotton. Proto-South Dravidian: *parut-i; Proto-Telugu: *pratt-i; Proto-Gondi-Kui: *part-"; IPA: reconstruction notation as printed
+    ln: ["likutu", "likutu"],  // French Wiktionary (Wiktionnaire) via Kaikki frwiktionary Lingala extract, entry likutu "likutu (nom) \li˩.ˈku˩.tu˩\ :: Coton. (contrast likútu \li˩.ˈku˥.tu˩\ :: Oreille)" https://kaikki.org/frwiktionary/Lingala/; IPA: Wiktionnaire gives all low tones; the row marks only high tones with an acute, so it is unmarked
+    gwc: ["مالُوچ", "mɑːluːtɕ"],  // SIL Webonary, Gawri (Kalami) dictionary, entry مالُوچ "مالُوچ H(L) nfem روئ cotton" https://cloud-api.webonary.org/v1/search/entry/gawri?text=cotton; IPA: row orthography: ا=ɑː, ُو=uː, چ=tɕ (four چور tɕoːr)
+    cab: ["maú", "mau"],  // Diccionario de las lenguas de Honduras (Español–Garífuna), on SIL Webonary 'garifuna' "maú ... Garifuna ... [Algodón] Fibra para tejer telas. Planta vivaz de la familia de las malváceas" https://cloud-api.webonary.org/v1/search/entry/garifuna?text=algodón; IPA: row orthography; the row drops the acute in IPA (leaf ubanaú /ubanau/)
+    jbo: ["mapni", "ˈmapni"],  // jbovlaste (Lojban official dictionary), gismu mapni "mapni: x1 is a quantity of/contains/is made of cotton [type of fabric/material]." https://jbovlaste.lojban.org/dict/mapni; IPA: Regular Lojban orthography, the same as the row's samples (stress on the penult, every letter one phoneme).
+    bxd: ["tə̆31 u55", "tə̆˧˩ u˥˥"],  // STEDT database, Bola (Luxi), from Huang Bufan & Dai Qingxia 1992 Zang-Mianyu-zu yuyan cihui (TBL item 0418) "Bola (Luxi) | tə̆³¹u⁵⁵ | cotton | TBL 0418.32 | Huang and Dai 92" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=cotton&languagenames.language=Bola; IPA: IPA and tone numbers from the source. TBL is also the source of the row's samples (water ɣəi⁵⁵ is TBL 0047). The row puts a space between syllables (a31 nuŋ55).
+    p_toc: ["*kenek", "kenek"],  // English Wiktionary Reconstruction:Proto-Tocharian/kenek, citing Adams 2013, Dictionary of Tocharian B, pp. 206-207 "Proto-Tocharian Noun *kenek: cotton fabric. Descendants: Tocharian A kanak, Tocharian B kenek. Probably borrowed from an Iranian language." https://en.wiktionary.org/wiki/Reconstruction:Proto-Tocharian/kenek; IPA: Reconstruction notation as printed, read like the row's other PT forms (*kātsān /kaːtsaːn/)
+    okz: ["ក្របាស", "krəˈɓaːh"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer (Pacific Linguistics, ANU open access), s.v. krapās "krapās /krəˈɓaːh/. [Ang. krapās; mod. ក្របាស krapās /krɑˈɓaːh/ ... 'n. cotton'; Skt karpāsa ...]. 1. n. The cotton plant, Gossypium arboreum ..."; IPA: Jenner's phonemic transcription. The surface writes Jenner's transliteration krapās in Khmer script, as the row does (vravok → វ្រវោក).
   },
 };

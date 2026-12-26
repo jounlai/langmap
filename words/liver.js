@@ -787,6 +787,29 @@ WORDS.liver = {
     uby: "plain",
     pafa: "plain",
     pmh: "plain",
+    th_isan: "tap",
+    pnb: "jigar",
+    zgh: "plain",
+    mey: "kabid",
+    ngl: "plain",
+    nus: "plain",
+    sas: "qacay",
+    tem: "plain",
+    zne: "plain",
+    ctu: "plain",
+    nch: "plain",
+    gun: "plain",
+    kgp: "plain",
+    wrh: "plain",
+    hop: "plain",
+    ie: "plain",
+    piu: "plain",
+    tiw: "plain",
+    myp: "plain",
+    ja_edo: "gan",
+    egy_dem: "plain",
+    yug: "plain",
+    hit: "plain",
   },
   routes: {
     yekwr: {"color":"#2563eb","emoji":"🫀","en":"Proto-Indo-European *yékʷr̥ (iecur, ἧπαρ, aknas)","ja":"印欧祖語 *yékʷr̥ (iecur, ἧπαρ, aknas)","ko":"인도유럽 조어 *yékʷr̥ (iecur, ἧπαρ, aknas)","zh":"原始印欧语 *yékʷr̥ (iecur, ἧπαρ, aknas)","yue":"原始印歐語 *yékʷr̥ (iecur, ἧπαρ, aknas)","vi":"tiếng Ấn-Âu nguyên thủy *yékʷr̥ (iecur, ἧπαρ, aknas)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *yékʷr̥ (iecur, ἧπαρ, aknas)","id":"Proto-Indo-Eropa *yékʷr̥ (iecur, ἧπαρ, aknas)","hi":"आदि-भारोपीय *yékʷr̥ (iecur, ἧπαρ, aknas)","de":"urindogermanisch *yékʷr̥ (iecur, ἧπαρ, aknas)","fr":"le proto-indo-européen *yékʷr̥ (iecur, ἧπαρ, aknas)","it":"il protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","es":"el protoindoeuropeo *yékʷr̥ (iecur, ἧπαρ, aknas)","pt":"o proto-indo-europeu *yékʷr̥ (iecur, ἧπαρ, aknas)","ru":"праиндоевропейское *yékʷr̥ (iecur, ἧπαρ, aknas)","uk":"праіндоєвропейське *yékʷr̥ (iecur, ἧπαρ, aknas)","ar":"الهندو-أوروبية الأم *yékʷr̥ (iecur، ἧπαρ، aknas)","he":"הפרוטו-הודו-אירופית *yékʷr̥ (iecur, ἧπαρ, aknas)","sw":"Kihindi-Kiulaya asilia *yékʷr̥ (iecur, ἧπαρ, aknas)"},
@@ -1548,5 +1571,28 @@ WORDS.liver = {
     uby: ["gʲəcʷaḅa", "ɡʲətɕʰʷabˤa"],  // English Wiktionary, Ubykh гьыцәаб'а (kaikki.org Ubykh extract) "гьыцәаб'а (gʲəcʷaḅa) noun: liver [ɡʲətɕʰʷabˤa]" https://kaikki.org/dictionary/Ubykh/; IPA: Wiktionary IPA, Latin romanization as the surface.
     pafa: ["*tiraw/ʔ-", "tiraw/ʔ"],  // StarLing Afroasiatic etymology database (afaset, Orel/Stolbova-Militarev) "Proto-Afro-Asiatic: *tiraw/ʔ- Meaning: liver ... Western Chadic: *wa-tyarVʔ- 'liver' ... Saho-Afar: *tiraw- 'liver' Low East Cushitic: *tiraw- 'liver' ... South Cushitic: *ʔi-tiraw- 'liver' Omotic: *ti/ur- 'liver'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&first=1&text_meaning=liver&method_meaning=substring; IPA: Reconstruction notation as printed
     pmh: ["जग", "dʒaɡa"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 344 (DSAL) "जग jaga न यकृत् पेट की दक्षिण-ग्रन्थि (पणह १, १)" https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=%E0%A4%9C%E0%A4%97&searchhws=yes; IPA: Regular Devanagari reading as in the row (ज = dʒ, e.g. मज्जार /madʒːaːra)
+    th_isan: ["ตับ", "tap̚˨˦"],  // Typhoon Isan Phonetic Dictionary 2025 "ตับ t a p̚ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA
+    pnb: ["جگر", "dʒɪɡəɾ"],  // Rosetta Project, Western Punjabi (pnb) Swadesh list + en.wiktionary ਜਿਗਰ (Punjabi) "Rosetta pnb: liver: jigar; Wiktionary ਜਿਗਰ: Noun — liver" https://archive.org/details/rosettaproject_pnb_swadesh-1; IPA: Romanization jigar read like the row's other cells (کتاب kɪtaːb, short i = ɪ; r = ɾ as in پنیر pəniːɾ). Shahmukhi spelling جگر
+    zgh: ["ⵜⴰⵙⴰ", "tasa"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 11802 "11802. [tasa] n. ... — foie | affection" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription [tasa]; same form as the tzm row (Wiktionary ⵜⴰⵙⴰ /tasa/)
+    mey: ["كبدة", "kabda"],  // Basic English-Hassaniya Dictionary, page 47 (leaf n50), page image checked "Liver : Kabda (f) kabid (m) كبدة - كبد" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Kabda (first form given)
+    ngl: ["hapa", "hapa"],  // SIL Webonary Lomwe–English dictionary (lomwe) "hapa | n | liver | 2.1.8 Internal organs" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=liver; IPA: Row rule: letters = phonemes (mahi /mahi)
+    nus: ["cuany", "cuaɲ"],  // Rosetta Project, Nuer Swadesh List "liver: čʷɛn; liver: cuany" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Nuer orthography c = c (row mäc /məc), ny = ɲ
+    sas: ["ate", "ate"],  // Rosetta Project, Sasak Swadesh List (archive.org rosettaproject_sas_swadesh-1) "liver: ate" https://archive.org/details/rosettaproject_sas_swadesh-1; IPA: Rosetta transcription; regular Sasak orthography
+    tem: ["m-im", "mim"],  // Rosetta Project, Temne Swadesh List "liver: m˗im" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription; prefix hyphen as in row
+    zne: ["ende", "ende"],  // Rosetta Project, Zande Swadesh List (archive.org rosettaproject_zne_swadesh-1) "liver: ende" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta transcription
+    ctu: ["olmal", "olmal"],  // Aulie & Aulie, Diccionario ch'ol de Tumbalá (ILV), MDF file chol_to_sp.txt "\lx *olmal \cg s \tl hígado \oi Añ ik'amäjel iyolmal. \to Está malo del hígado." https://raw.githubusercontent.com/ianvcaldas/chol-dictionary/master/source_updated/chol_to_sp.txt; IPA: Regular reading of the row orthography. The asterisk marks a noun that is normally possessed (iyolmal 'his liver'), so the bare stem is given.
+    nch: ["eltlapachtli", "eltɬaˈpatʃtɬi"],  // Spanish Wiktionary, Náhuatl de la Huasteca central (via kaikki.org eswiktionary) "eltlapachtli (sustantivo): Hígado. /el.t͡ɬaˈpat͡ʃ.t͡ɬi/" https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20central/index.html; IPA: The source's IPA, without the tie bars and syllable dots, as the row writes them (ˈtɬakʷa).
+    gun: ["pyʼa", "pɨˈʔa"],  // Dooley, Léxico Guarani, Dialeto Mbyá (SIL 2016) "py'a nome (flexão xe- + Ø) ... (EM FUNÇÃO REFERENCIAL) 1. Fígado: vaka py'akue fígado de vaca. 2. Coração ... A forma não-relacional: mby'a." https://www.ige.unicamp.br/projetoriosilveira/wp-content/uploads/sites/49/2026/09/LexicoGuarani_Guarani_Portugues_08_2016.pdf; IPA: y = ɨ and ' = ʔ (the row writes ʼ, as in yʼu /ɨʔu/); stress final by default
+    kgp: ["tỹmẽ", "tə̃mɛ̃"],  // Wiesemann et al., Dicionário Kaingang–Português (SIL), archive.org kaingangdicionario, PDF p. 90; Portuguese index p. 124 'fígado sub.dep. tỹmẽ' "tỹmẽ sub.dep. fígado. Ũ vỹ ti tỹmẽ ko mẽ nĩgtĩ. Alguns gostam de comer o fígado." https://archive.org/download/kaingangdicionario/kaingang%20dicionario.pdf; IPA: dictionary appendix 'O alfabeto': ỹ is pronounced like the a of 'antes' (ə̃); ẽ is more open than the e of 'mãe' (ɛ̃); m next to a nasal vowel = m
+    wrh: ["guurraluung", "ˈɡuːraluːŋ"],  // English Wiktionary 'guurraluung' (Wiradjuri), quoting Hale 1846, Günther 1892, Mathews 1904 "guurraluung # liver — Günther 1892: 'Guralong—the liver.'; Mathews 1904: 'Liver .... guralu'; synonym ganang" https://en.wiktionary.org/wiki/guurraluung; IPA: Row orthography: rr = r (mirri /ˈmiri/), uu = uː, ng = ŋ, initial stress
+    hop: ["nuuma", "nɨːma"],  // English Wiktionary 'nuuma' (Hopi) "nuuma # liver (internal organ)" https://en.wiktionary.org/wiki/nuuma; IPA: Row's Hopi rule: u = ɨ, doubled vowel = long (tuuva /tɨːva/)
+    ie: ["hépate", "ˈhepate"],  // Kemp & Pope, English-Interlingue Dictionary (1958), ne-alinome digital edition "LIVER#n.#(anat.) hépate#" https://raw.githubusercontent.com/ne-alinome/english-interlingue-dictionary/HEAD/src/english-interlingue_dictionary.txt; IPA: Interlingue spelling: the acute accent marks the stress, h = h; row style (sangue /ˈsaŋɡue/)
+    piu: ["yalu", "jalu"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "yalu 1 n. liver; She is eating kangaroo liver. (variant alu n. liver)" https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Row orthography rule: y=j, as in the row's yankuru /jankuɻu/
+    tiw: ["pajukura", "padʒukuɾa"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "pajukura noun. liver. (variant pwajukura noun. liver.)" https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: Row orthography rule: j=dʒ (majipani /madʒipani/), r=ɾ (kiruti /kiɾuti/)
+    myp: ["xibíoí", "ʔibíoí"],  // French Wiktionary (via Kaikki frwiktionary extract), Pirahã entry xibíoí (word supplied by Daniel L. Everett) "xibíoí (pirahã), nom commun: Foie. Étymologie: Mot donné par Daniel L. Everett." https://fr.wiktionary.org/wiki/xibíoí; IPA: Row orthography rule: x=ʔ, as in baíxi /baíʔi/ and xohoái /ʔohoái/. Tones kept as acute accents, as the row does
+    ja_edo: ["肝", "kimo"],  // 精選版 日本国語大辞典 (via kotobank), entry きも【肝・胆】 "きも【肝・胆】〘名詞〙① 内臓の主要部分。(イ) 肝臓。[初出の実例]「心腎肝脯〈略〉肝音干、訓岐毛」(新訳華厳経音義私記（794）)「世に並び无からむ女の肝を取て」(今昔物語集)" https://kotobank.jp/word/%E8%82%9D; IPA: Reading きも, in the row's broad transcription (kɯma, kɯmo style)
+    egy_dem: ["mws", "mause"],  // Coptic Dictionary Online (KELLIA/TLA), entry C2191 ⲙⲁⲟⲩⲥⲉ, etymology field (TLA Demotic lemma d2405) "C2191 ⲙⲁⲟⲩⲥⲉ (Ak) N 'an internal organ, liver(?)'; etym: egy_lemma mjz.t, demo_lemma 'mws' d2405, english 'liver', german 'Leber'" https://coptic-dictionary.org/entry.cgi?tla=C2191; IPA: Vowels from the Akhmimic Coptic reflex ⲙⲁⲟⲩⲥⲉ, the row's method
+    yug: ["сеӈ", "seŋ"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *seŋ, citing ССЕ 272, Werner 2, 189-190 "Proto-Yenisseian: *seŋ ; Meaning: liver ; Ket: śēŋ, pl. śɛŋǝn5 ; Yug: seŋ, pl. sɛŋɨn5" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=liver&method_meaning=substring; IPA: database transcription; Cyrillic by the row's rules (еӈ /eŋ/)
+    hit: ["𒇷𒂊𒅆", "leːsi"],  // English Wiktionary (Armenian լեղի etymology) citing Kloekhorst 2008 EDHIL p. 525 and Martirosyan 2015 "Hittite 𒍜𒃻𒈪 (UZU NIG2.GIG /lišši/), 𒇷𒂊𒅆 (le-e-ši, leš(š)i, 'liver'), which itself has an obscure etymology (R:hit:Kloekhorst:2008 page 525)" https://en.wiktionary.org/wiki/լեղի; IPA: transliteration le-e-ši read by the row's convention (plene e = eː, š = s)
   }
 };

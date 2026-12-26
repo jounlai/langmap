@@ -1010,6 +1010,10 @@ WORDS.left = {
     yug: "plain",
     pmh: "vama",
     p_kor: "bad",
+    ar_sy: "compass",
+    lbj: "plain",
+    fax: "loan",
+    wym: "link",
   },
   routes: {
     bad: {"color":"#dc2626","emoji":"↩️","en":"'crooked, bent, wrong, tired'","ja":"「曲がった、間違った、疲れた」","ko":"‘굽은, 틀린, 지친’","zh":"“弯曲、错误、疲惫”","yue":"「屈曲、錯、攰」","vi":"“cong, sai, mệt”","th":"“งอ ผิด เหนื่อย”","id":"“bengkok, salah, lelah”","hi":"‘टेढ़ा, ग़लत, थका’","de":"„krumm, falsch, müde“","fr":"« tordu, faux, fatigué »","it":"“storto, sbagliato, stanco”","es":"«torcido, equivocado, cansado»","pt":"«torto, errado, cansado»","ru":"«кривой, неправильный, усталый»","uk":"«кривий, хибний, втомлений»","ar":"«أعوج، خاطئ، متعب»","he":"״עקום, שגוי, עייף״","sw":"“iliyopinda, kosa, iliyochoka”"},
@@ -1975,5 +1979,9 @@ WORDS.left = {
     yug: ["сулʲгей", "suʎɡej"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *tul (comment on the Yugh form) "Proto-Yenisseian: *tul Meaning: left Ket: tuĺ "left" ... Comments: ССЕ 289. Werner 2, 295 <*thuĺ / *suĺ> (the variant *suĺ is quite erroneous - based on the Yug form suĺgej, obviously borrowed from Turkic - cf. Tuv. solo" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/yenisey/yenet&text_meaning=left&method_meaning=substring; IPA: Yugh form suĺgej as the database cites it; ĺ = palatal ʎ, written лʲ as in the row's хумылʲей /xumɨʎej/. This is a Turkic loan (compare Tuvan sologaj) and is the Yugh word for left.
     pmh: ["वाम", "ʋaːma"],  // H. D. T. Sheth, Pāia-sadda-mahaṇṇavo, p. 757 (DSAL) "वाम vāma वि वाम १ सव्य, बाँया (ठा ४, २ — पत्र २१६; कुमा; सुर ४, ५; गउड) २ प्रतिकूल ..." https://dsal.uchicago.edu/cgi-bin/app/sheth_query.py?qs=वाम&searchhws=yes; IPA: Sense 1 'left' is cited from Gaüḍavaho (Mahārāṣṭrī). Read by the row's rules: v = ʋ, ā = aː.
     p_kor: ["*oi-", "oi"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 386, KED 1221 "Proto-Korean: *ōi- Meaning: 1 bad, wrong 2 left Russian meaning: 1 плохой, неверный 2 левый Modern Korean: ōi- 1, 2 Middle Korean: ōi- 1" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/koret&text_meaning=left&method_meaning=substring; IPA: The row's koret conversion: the length mark is dropped (*sāi → *sai), and the hyphen is kept in the surface for a verbal stem (*mot-).
+    ar_sy: ["شمال", "ʃmaːl"],  // Lennane et al., Syrian Colloquial Arabic: A Functional Course (Damascus), directions lesson; also Crow 1901 'left, n. shimel' ""ésh-shmaal . the left ...الشمال" ; "The second commonly used word for 'left' ésh-shmaal الشمال actually means 'north'"" https://archive.org/details/syrian-colloquial-arabic-a-functional-course-rechard-lennane-etc.-z-lib.org; IPA: Lennane's transcription shmaal: doubled aa = long aː.
+    lbj: ["ཡོ་མ", "joma"],  // Ladakhi Bible (ebible.org lbj), Matthew 20:23 "MAT 20:23 'ངའེ༌ ཡས༌པ༌ དང༌ ཡོ༌མའེ༌ཀ༌ དུག༌ཅུག༌ཅེས༌སི༌' (to sit at my right and my left)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based, regular; ཡ = j
+    fax: ["esquerdu", "esˈkeɾdu"],  // Valeš, Diccionariu de A Fala (2022) "esquerdu, da adj., f. [LMV] izquierdo, da. comp: isquerdu, da."; IPA: Row orthography rule (row estrela /esˈtɾela/, arbol /ˈaɾbol/: r→ɾ, qu→k)
+    wym: ["łynk", "wɪŋk"],  // pl.wiktionary entry 'łynk' (język wilamowski), listed in the translation table of 'lewy' "łynk (język wilamowski) … ortografie: łyŋḱ … przymiotnik (1.1) lewy" https://pl.wiktionary.org/wiki/łynk; IPA: Spelling rules the row already follows: ł = w (föguł /ˈføɡuw/, błüt /bwyt/) and y = ɪ (ryk /rɪk/). nk before a velar = ŋk, as the source's alternate spelling łyŋḱ confirms.
   },
 };

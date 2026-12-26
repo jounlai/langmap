@@ -510,6 +510,13 @@ WORDS.airplane = {
     kwk: "flyer",
     pqm: "plain",
     ko_jeju: "machine",
+    th_isan: "ship",
+    mak: "ship",
+    tcs: "flat",
+    ygr: "plain",
+    djr: "flat",
+    atj: "flyer",
+    sma: "flyer",
   },
   family2: {
     km: "ship",
@@ -978,6 +985,13 @@ WORDS.airplane = {
         kwk: "own",
         pqm: "plain",
         ko_jeju: "loan",
+        th_isan: "own",
+        mak: "plain",
+        tcs: "loan",
+        ygr: "plain",
+        djr: "loan",
+        atj: "own",
+        sma: "own",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1433,6 +1447,13 @@ WORDS.airplane = {
         kwk: "plain",
         pqm: "plain",
         ko_jeju: "hikoki",
+        th_isan: "plain",
+        mak: "kapal",
+        tcs: "aeroplan",
+        ygr: "plain",
+        djr: "aeroplan",
+        atj: "plain",
+        sma: "plain",
       },
       routes: {
         avion: {"color":"#dc2626","emoji":"🐦","en":"French avion, from Latin avis 'bird' (avión, avião, авион)","ja":"フランス語 avion、ラテン語 avis「鳥」から（avión、avião、авион）","ko":"프랑스어 avion, 라틴어 avis '새'에서 (avión, avião, авион)","zh":"法语 avion，源自拉丁语 avis“鸟”（avión、avião、авион）","yue":"法文 avion，源自拉丁文 avis「雀鳥」（avión、avião、авион）","vi":"tiếng Pháp avion, từ tiếng Latin avis 'chim' (avión, avião, авион)","th":"ฝรั่งเศส avion จากละติน avis 'นก' (avión, avião, авион)","id":"Prancis avion, dari Latin avis 'burung' (avión, avião, авион)","hi":"फ़्रांसीसी avion, लैटिन avis 'पक्षी' से (avión, avião, авион)","de":"französisch avion, von lateinisch avis „Vogel“ (avión, avião, авион)","fr":"le français avion, du latin avis « oiseau » (avión, avião, авион)","it":"il francese avion, dal latino avis «uccello» (avión, avião, авион)","es":"el francés avion, del latín avis «ave» (avión, avião, авион)","pt":"o francês avion, do latim avis «ave» (avión, avião, авион)","ru":"французское avion, от латинского avis «птица» (avión, avião, авион)","uk":"французьке avion, від латинського avis «птах» (avión, avião, авион)","ar":"الفرنسية avion، من اللاتينية avis «طائر» (avión، avião، авион)","he":"הצרפתית avion, מהלטינית avis „ציפור” (avión, avião, авион)","sw":"Kifaransa avion, kutoka Kilatini avis 'ndege wa angani' (avión, avião, авион)"},
@@ -1897,5 +1918,12 @@ WORDS.airplane = {
     kwk: ["p̓a̱tła", "pʼətɬa"],  // FirstVoices Kwak̓wala dictionary "p̓a̱tła :: airplane, to fly; duḵwa̱la'masi x̱a p̓a̱tła? :: do you see the airplane?" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=airplane; IPA: row orthography: p̓=pʼ, a̱=ə, tł=tɬ
     pqm: ["pemituwiyewik", "pemituwijewik"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary (pmportal.org) "pemituwiyewik plane, airplane airplane" https://pmportal.org/dictionary/search/advanced?definition=airplane; IPA: Regular P-M orthography following row convention y → j (petakiyik /petakijik).
     ko_jeju: ["비헹기", "piheŋɡi"],  // English Wiktionary entry 비헹기 (Jeju); also translation table of 'airplane' (Jeju: 비헹기, 비엥기) "Jeju — Alternative forms: 비얭기, 비옝기, 비영게, 비행기, 비엥기 ... Noun: airplane, aeroplane. Cognate to Korean 비행기" https://en.wiktionary.org/wiki/%EB%B9%84%ED%97%B9%EA%B8%B0; IPA: Hangul reading by regular Korean phonology as the row uses it (intervocalic voicing: 크다 /kʰɯda); ㅔ = e.
+    th_isan: ["เฮือบิน", "hɯa˧˥˨ bin˨˩"],  // esan108.com (Khamphun Bunthawi) เฮือบิน + Typhoon/row low-class live-syllable rule (เฮือน hɯan˧˥˨, เฮา haw˧˥˨) and บิน b i n ˨˩ "เฮือบิน [เฮือ-บิน] แปลว่า เรือบิน ; Typhoon: เรือ l ɯ a̯ ˧˩ h ɯ a̯ ˧˩ ; บิน b i n ˨˩" https://esan108.com/dict/view/เฮือบิน; IPA: Typhoon IPA for the two parts: the h-variant of เรือ (hɯa˧˩) and บิน (bin˨˩) [verifier: The word is confirmed: esan108 (Khamphun Bunthawi) has เฮือบิน [เฮือ-บิน] = เรือบิน. The tone of the first syllable is wrong. Typhoon's ˧˩ for เรือ is an outlie]
+    mak: ["kappalaʼ anriʼbaʼ", "ˌkapːalaʔ anˈriʔbaʔ"],  // English Wiktionary Makasar entry via kaikki.org (Cense-based dictionary) "kappalaʼ anriʼbaʼ — noun: airplane; aircraft; flying machine; kappalaʼ /ˈkappalaʔ/ large ship" https://kaikki.org/dictionary/Makasar/index.html; IPA: kappalaʼ from the Wiktionary IPA. anriʼbaʼ read by the row's regular orthography (ʼ=/ʔ/, penultimate stress). Geminates written ː and compound secondary stress as in the row (ammaʼ /ˈamːaʔ/, jangang-jangang /ˌdʒaŋanˈdʒaŋaŋ/).
+    tcs: ["eroplein", "eroplein"],  // Shnukal 1988, Broken (PL C-107) "English index: aeroplane. the eroplein; plane. the eroplein, plein1 — plein1 n. [Eng. plane] plane. Syn. eroplein."; IPA: Phonemic orthography, row IPA = spelling (row rein /rein/)
+    ygr: ["balusi", "balusi"],  // Renck 1977, Yagaria Dictionary (PL C-37) "*balusi n 2 plane, aeroplane. cf. *baluse"; IPA: Phonemic orthography, row IPA = spelling
+    djr: ["biḻayn", "biɭajn"],  // Yolŋu Matha Dictionary (CDU), entry ID 691 "biḻayn Meaning: (aero)plane … Etymology: Eng plane" https://yolngudictionary.cdu.edu.au/word_details.php?id=691; IPA: row rule: ḻ→ɭ, y→j
+    atj: ["ka miremakak", "ka miɾemakak"],  // Dictionnaire atikamekw en ligne (Conseil de la Nation Atikamekw / Atlas linguistique), keyword 'avion' "ka miremakak | avion (m.) (littéralement: 'ce qui vole')" https://dictionnaire.langueatikamekw.ca/; IPA: regular Atikamekw orthography as used in row (r=ɾ, c=ʃ, tc=tʃ)
+    sma: ["girtie", "ˈkirtiɛ"],  // Giellatekno dict-sma-nob, n_smamul.xml "girtie (N) → nob 'fly', swe 'flyg'" https://github.com/giellalt/dict-sma-nob; IPA: row mapping (g→k, ie→iɛ, as gierkie /ˈkiɛrkiɛ/)
   }
 };

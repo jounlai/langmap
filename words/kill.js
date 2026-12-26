@@ -768,6 +768,22 @@ WORDS.kill = {
     itz: "plain",
     p_ryu: "plain",
     pafa: "plain",
+    ar_lb: "qatal",
+    kg: "plain",
+    quc: "plain",
+    ngl: "plain",
+    ngu: "plain",
+    bzj: "kill",
+    lbj: "plain",
+    fax: "matar_es",
+    tcs: "kill",
+    ygr: "plain",
+    moh: "plain",
+    myp: "plain",
+    sjd: "plain",
+    kmh: "plain",
+    rtm: "plain",
+    uby: "plain",
   },
   family2: {
     enm: "kill",
@@ -1515,5 +1531,21 @@ WORDS.kill = {
     itz: ["kinsaj", "kinsah"],  // Living Dictionaries — Itza' (Firestore entry XRhGIGVofjvt6ew5M1nZ) "Kinsaj [kin.'sax] vt — kill / matar" https://livingdictionaries.app/itza/entry/XRhGIGVofjvt6ew5M1nZ; IPA: dictionary phonetic transcription; x→h per row (j=h)
     p_ryu: ["*korosi", "korosi"],  // Wiktionary Reconstruction:Proto-Ryukyuan/korosi (read through the kaikki.org dump) "*korosi verb: to kill. From Proto-Japonic *kərəsu. Descendants: Kunigami 殺すん kurusun, Okinawan 殺すん kurusun, Okinoerabu 殺しゅん kurushun, Yoron ..." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/korosi; IPA: reconstruction notation; same -i verb form as the row's die=*sini
     pafa: ["*ɣal-", "ɣal"],  // StarLing Afroasiatic etymology database (afaset, Militarev/Stolbova) "Proto-Afro-Asiatic: *ɣal- Meaning: kill Semitic: *ɣVwVl- 'make smb. perish quickly' Central Chadic: *ɣwal- 'kill'" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/semham/afaset&text_meaning=kill&method_meaning=substring; IPA: Reconstruction notation with the hyphen dropped. This is the only one of the database's eight 'kill' roots glossed simply 'kill'; the others are 'break, destroy, kill' and similar.
+    ar_lb: ["يقتل", "jiʔtul"],  // F. E. Crow, Arabic Manual (Syrian dialect, Beirut pronunciation), Cornell copy "kill, v. a. bi"tul, "atalt, u"tul (u"til) p.p. ma"tul; he was killed, "itil." https://archive.org/details/cu31924026888903; IPA: Crow's " = ʔ (qaf). bi"tul → 3sg jiʔtul without b-, the row's convention.
+    kg: ["kuvonda", "kuvonda"],  // W. H. Bentley, Dictionary and Grammar of the Kongo Language (1887), both sides "Kill, v., vonda. / Vonda, v., to kill, slay, slaughter" https://archive.org/details/dictionarygramma00bent; IPA: Row rule: ku- infinitive. Letters read as written.
+    quc: ["kamisaj", "kamisax"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "kämisaj (v) to kill; kämisanel (n) killer; murderer; assassin" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Christenson's ä is the lax a, written a in the row's ALMG spelling (as with the row's kamik 'die' from the same entry family). j=/x/ as in the row (jaʼ /xaʔ/). This is the transitive -aj form, like the row's ukʼaaj 'drink'.
+    ngl: ["onyoka / wiipha", "oɲoka / wiːpʰa"],  // SIL Webonary Lomwe dictionary "onyoka v kill, synonym wiipha 3; wiipha 3 v kill, synonym ohita, onyoka" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=kill; IPA: Row rules: o-/w- infinitive like olya and owurya; ph=pʰ (row ephome /epʰome/); doubled vowel is long. ny=ɲ follows the regular Makhuwa-Lomwe spelling convention. Both words are given as plain 'kill', which is why there are two.
+    ngu: ["temictia", "temiktia"],  // Guerrero Nahuatl NT (ebible.org nguNT), John 10:10 and Matthew 26:52 "JOH 10:10 'On tlachtequetl huajlau san para tlachtequi, temictia niman tlaxoxotonia' (the thief comes only to steal, kill and destroy); MAT 26:52 'yejhuan temictiaj ican espada'" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: c before consonant = k. Te- is the indefinite-object prefix, like tla- in the row's tlakua 'eat'.
+    bzj: ["kil", "kil"],  // Belize Kriol NT (ebible.org bzj), Matthew 10:28 "MAT 10:28 'Noh frayd fi dehn wan weh oanli ku kil unu badi, bot weh kyaahn kil unu soal'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Phonemic orthography, as in kis /kis/
+    lbj: ["སད", "sat"],  // Ladakhi Bible, Tibetan script (ebible.org lbj), Matthew 10:28 "MAT 10:28 'ལུས༌ ཅིག༌པོ༌ སད༌ ཉན༌ཁན༌གུན༌ལ༌ མ༌ཇིགས༌' (do not fear those who can kill only the body)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Row's spelling-based style; final ད = t, as in སྐད /skat/
+    fax: ["matal", "maˈtal"],  // Miroslav Valeš, Diccionariu de A Fala: lagarteiru, mañegu, valverdeñu (CIDLeS, web 2nd ed. 2022) "matal v. [LMV] matar. / matar v. matal [LMV]" https://www.cidles.eu; IPA: Row orthography rule (cf. row cumel /kuˈmel/, bebel /beˈbel/: infinitive -al, final stress)
+    tcs: ["kile", "kile"],  // Shnukal 1988, Broken (PL C-107) "kile (var. kili) v.t. [Eng. kill] to kill."; IPA: Phonemic orthography; row uses transitive -e form (row love labe /labe/)
+    ygr: ["begi", "beɡi"],  // Renck 1977, Yagaria Dictionary (PL C-37) "begi- v Vo to beat, to hit (with stick, stone, club), to kill, to butcher. pa begidie he hit them, killed them."; IPA: Phonemic orthography; g→ɡ as in row (gala /ɡala/). Note: primary gloss also 'beat'; index 'kill: begi-, gi-, to-'
+    moh: ["kerí:ios", "keríːjos"],  // English Wiktionary (kaikki.org Mohawk extract), entry kerí꞉ios "kerí꞉ios (future enkerí꞉ioʼ, perfect wakerí꞉io) — (Eastern) I kill; Akwesasne variant kérios" https://en.wiktionary.org/wiki/ker%C3%AD%EA%9E%89ios; IPA: row rule: ꞉ written :, i before vowel→j (row ioiánere /jojánere/); 1sg habitual like row eat í:keks
+    myp: ["xoabái", "ʔoabái"],  // fr.wiktionary 'xoabái' (Pirahã), word from Daniel L. Everett "xoabái (verbe) : Tuer. / Mourir. — En 1983, Everett donne l'infinitif sous la forme xoab." https://fr.wiktionary.org/wiki/xoabái; IPA: orthography rule used by the row: x = ʔ, accents kept (row eat xohoái /ʔohoái/)
+    sjd: ["коаннҍтэ", "koaɲːte"],  // en.wiktionary 'коаннҍтэ' (Kildin Sami) "коаннҍтэ • (kånn’te) to kill. From Proto-Sami *kontētēk." https://en.wiktionary.org/wiki/коаннҍтэ; IPA: orthography rule used by the row: оа = oa, ннҍ = ɲː, э = e (лоаннҍт /loaɲːt/, root вуэнҍтэсь /vueɲteɕ/)
+    kmh: ["pk-", "pək"],  // Pawley & Bulmer 2011, A Dictionary of Kalam, English–Kalam finderlist + grammar notes "kill by striking – (K) pk-, pk ay-, (G) pak-; pk ñŋ- (kill eat) 'kill game for eating'" https://openresearch-repository.anu.edu.au/handle/1885/209981; IPA: the row's epenthesis rule: pk- read as in the row's wash 'ñg pkñ-' /ɲəɡ pəkəɲ/
+    rtm: ["alʻạki", "alʔɔki"],  // Howard et al., English–Rotuman wordlist based on Churchward 1940; ABVD Rotuman as a second source "kill, to al'aki al‘ạki ; kill, to jav'aki jav‘ạki (ABVD: to kill al'ạki)" https://rotuma.net/os/English-Rotuman_wordlist.pdf; IPA: orthography rule used by the row: ạ = ɔ, ʻ = ʔ
+    uby: ["kʼʷə", "kʼʷə"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *ḳʷǝ- "Proto-West-Caucasian: *ḳʷǝ- ... Meaning: kill Adyghe: wǝč̣́ǝ-n Kabardian: wǝč̣ǝ-n Ubykh: ḳʷǝ-" http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=kill&method_meaning=substring; IPA: NCED notation: ḳʷ = kʼʷ, ǝ = ə. Given as the bare stem, like the row's verbs (eat=f, see=bja).
   }
 };

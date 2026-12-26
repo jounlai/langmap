@@ -687,6 +687,19 @@ WORDS.walk = {
     ohu: "plain",
     hit: "plain",
     gez: "plain",
+    syl: "plain",
+    ff: "plain",
+    din: "plain",
+    tzm: "plain",
+    tcy: "nata",
+    cab: "plain",
+    ho: "plain",
+    abs: "plain",
+    tsz: "plain",
+    tcs: "walkan",
+    dsb: "xoditi",
+    chy: "plain",
+    egy_dem: "plain",
   },
   family2: {
     es: "andare",
@@ -1347,5 +1360,18 @@ WORDS.walk = {
     ohu: ["jár", "jaːr"],  // Új magyar etimológiai szótár (UESz), entry jár (uesz-J.pdf) "jár A: 12. sz. vége/ iarov [sz.] (HB.) ... J: 1. 12. sz. vége/ 'vhová megy, járul, jut | vor etw, vor jmdn treten, gelangen; schreiten, gehen' (HB.)" https://uesz.nytud.hu/files/uesz-J.pdf; IPA: Hungarian orthography: j = j, á = aː. Bare verb form, as the row's hal /hɒl/ 'die'. First attested in the Halotti beszéd.
     hit: ["𒄿𒅀𒀜𒋫𒊑", "ijatːari"],  // Kloekhorst 2008, Etymological Dictionary of the Hittite Inherited Lexicon, s.v. iie/a-tta(ri) "iie/a-tta(ri) (Ig) 'to go, to come, to walk, to proceed, to stride, to march' (Sum. DU): ... 3sg.pres.midd. ia-at-ta (KBo 36.106 obv. 2 (OS)), i-ia-at-ta, i-ia-ad-da, i-ia-at-ta-ri (MH/MS, often)"; IPA: Spelled i-ia-at-ta-ri, the common 3sg present middle; the row cites verbs in the 3sg present, middle ones included (stand 𒅈𒋫𒊑 artari). The double -t- is written as length ː, as in the row (eːtsːatsːi). Signs: I 𒄿, IA 𒅀, AD(=at) 𒀜, TA 𒋫, RI 𒊑. Hittite go is pai-; iya- is the walking verb.
     gez: ["ተሐውረ", "taħawra"],  // Leslau 1987, Comparative Dictionary of Geʿez, s.v. ḥwr (also English–Geʿez index 'walk, v. (ta)ḥawra') "ḥwr, ḥora (yəḥor, yəḥur) 'go, go forth, proceed ...'; taḥawra, (K*) taḥora 'go, walk' ... English–Geʿez index: walk, v. (ta)ḥawra, salaka" https://archive.org/details/leslau-comparative-dictionary-of-geez; IPA: Fidel ተ-ሐ-ው-ረ read as ta-ħa-w-ra with ḥ = ħ, under the row's regular transliteration (በልዐ balʕa, መጽአ masˤʔa).
+    syl: ["আটা", "aʈa"],  // en.wiktionary Sylheti ꠀꠐꠣ (verb), via kaikki.org Sylheti extract "ꠀꠐꠣ aṭa, verb — walk; IPA /aʈa/; example ꠙꠣꠘꠤꠞ ꠃꠙꠞꠦꠖꠤ ꠀꠐꠣ 'walking upon the water'; cognate with Bengali হাঁটা" https://en.wiktionary.org/wiki/ꠀꠐꠣ; IPA: Wiktionary IPA; Syloti Nagri ꠀꠐꠣ rewritten letter for letter in the row's Bengali script (as the row's হুনা, ফুল cells)
+    ff: ["yahde", "jahde"],  // Pular-English Dictionary (Peace Corps Guinea, archive.org) + en.wiktionary yahugol (Fula, Pular; alt. form yahde) "Pular-English Dictionary: "yahugol va/s. go, walk, travel." | Wiktionary yahugol: to go, walk, move, travel (Pular); alternative forms yaagol, yahde" https://archive.org/details/pular-english-dictionary; IPA: Regular Fula orthography (y = j); -de infinitive as the row uses (ñaamde, yarude, sumde from sumugol)
+    din: ["cath", "tʃat̪"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "walk — cath SW SC See: ceth. v. 1) walk, go about, roam ... Cathe. Walk! (2S). Ecath he walks." https://archive.org/details/englishdinkadictionary; IPA: Orthography c = /tʃ/, th = /t̪/ as in the row (cam /tʃam, piath /piat̪)
+    tzm: ["ⴷⴷⵓ", "dːu"],  // en.Wiktionary ⴷⴷⵓ (Central Atlas Tamazight), via kaikki.org "ⴷⴷⵓ verb — to walk; IPA /ddu/ [d̪ːu]" https://en.wiktionary.org/wiki/%E2%B4%B7%E2%B4%B7%E2%B5%93; IPA: Wiktionary /ddu/ [d̪ːu]; geminate written with ː as the row does (ⵢⵎⵎⴰ /jemːa)
+    tcy: ["ನಡಪುನಿ", "naɖapuni"],  // Rosetta Project, Tulu Swadesh List (archive.org rosettaproject_tcy_swadesh-1) "walk: naḍapuni" https://archive.org/details/rosettaproject_tcy_swadesh-1; IPA: Source transliteration (ḍ = ɖ), one-to-one into Kannada script
+    cab: ["éibuga", "eibuɡa"],  // Reyes, Garüdia: Garifuna Trilingual Dictionary (2012) "éibuga (éi-bu-ga), v. | walk, v. | caminar, v." https://archive.org/details/garudia; IPA: Row rules: g = ɡ. The accent is left unmarked in IPA, as in the row's éiga /eiɡa/ and ágúra /aɡuɾa/.
+    ho: ["raka", "raka"],  // A Dictionary of Police Motu (1961) "walk, to: raka, loaloa / raka: to walk, to step" https://archive.org/details/police-motu; IPA: Phonemic orthography, read as in the row (ranu /ranu).
+    abs: ["bajalang", "badʒalaŋ"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "bajalang berjalan: jang -- sampe malang jangan berjalan sampai larut malam" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Row rules: j = dʒ, ng = ŋ.
+    tsz: ["xanharani", "ʃaŋaɾani"],  // M. Lathrop, Vocabulario del idioma purépecha (ILV, 2nd electronic ed. 2007) "xanharani [saŋarani] caminar, andar; (Esp.–Purépecha) caminar xanharani" https://archive.org/details/purepechadiccionario; IPA: Row rules: x = ʃ (xurhata /ʃuɽata/), r = ɾ, -ni infinitive like the row's other verbs. nh = ŋ, as in Lathrop's phonemic bracket (OCR shows ',' for ŋ, as in kurhanguni [kulaŋguni]).
+    tcs: ["wagbaut", "waɡbaut"],  // Shnukal 1988, Broken (PL C-107), dictionary "wagbaut2 v.i. [Eng. walk about] ... gad slo wagbaut to walk slowly; Em ... wagbaut go. He was walking" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography (g = /ɡ/, ai/au diphthongs as in row's kaikai)
+    dsb: ["chójźiś", "ˈxɛjʑiɕ"],  // English Wiktionary, Lower Sorbian 'chójźiś' (cites Starosta, Dolnoserbsko-nimski słownik); Russian Wiktionary (via kaikki ruwiktionary) gives hyś 'идти' only as a broader 'go' verb "chójźiś — to go, walk; IPA /ˈxɛj.ʑiɕ/" https://en.wiktionary.org/wiki/ch%C3%B3j%C5%BAi%C5%9B; IPA: IPA printed in the source; syllable dot removed to match the row (wiźeś /ˈvʲiʑɛɕ/)
+    chy: ["amehné", "amehné"],  // Cheyenne Dictionary (Fisher, Leman, Pine, Sanchez; Chief Dull Knife College), online lexicon letter A, entry e571 "-amehné vai. 1 • walk by, walk along. ... É-amēhne. He is walking by/along. ... Ná-amēhne. I'm walking. Ho'ēva ná-amēhne. I'm walking on foot." https://www.cheyennelanguage.org/dictionary/lexicon.php?letter=01#e571; IPA: The row's verbs are bare stems written the same in surface and IPA, with pitch accents kept (mésehe /mésehe/, vóosané /vóːsané/). The stem is given without its hyphen. The English index lists -amehné first under 'walk'.
+    egy_dem: ["mšꜥ", "mooʃe"],  // Coptic Dictionary Online, entry C2219 ⲙⲟⲟϣⲉ, etymology field (TLA Demotic lemma d2701) "ⲙⲟⲟϣⲉ (S), ⲙⲟϣⲓ (B) V 'walk, go (on land or water)'; etym: egy_lemma mšꜥ, demo_lemma 'mšꜥ' d2701, english 'to march'" https://coptic-dictionary.org/entry.cgi?tla=C2219; IPA: Sound of the Coptic reflex ⲙⲟⲟϣⲉ, written mooʃe exactly as in the cop row's walk cell
   }
 };

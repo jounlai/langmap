@@ -918,6 +918,23 @@ WORDS.woman = {
     kwk: "plain",
     win: "plain",
     juc: "plain",
+    arq: "imraa",
+    ar_sd: "imraa",
+    mai: "plain",
+    mey: "imraa",
+    ngu: "plain",
+    gym: "plain",
+    gun: "plain",
+    kgp: "plain",
+    wba: "plain",
+    wrh: "plain",
+    kos: "plain",
+    tru: "antat",
+    bbl: "plain",
+    dng: "plain",
+    swb: "plain",
+    txg: "plain",
+    ohu: "plain",
   },
   family2: {
     sd: "awrat",
@@ -1814,5 +1831,22 @@ WORDS.woman = {
     kwk: ["t̕sa̱daḵ", "tsʼədaq"],  // FirstVoices Kwak̓wala dictionary "t̕sa̱daḵ :: woman (audio: 121woman.mp3)" https://api.firstvoices.com/api/1.0/sites/kwakwala/search?q=woman; IPA: U'mista orthography as in row: t̕s=tsʼ, a̱=ə, ḵ=q (cf. t̕sa̱lt̕sa̱lka /tsʼəltsʼəlka)
     win: ["hinų́k", "hinũk"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary, Hocąk–English section "hinų́k n. lady, girl, female, woman. person — Hinųkra waširenąą. 'The women danced.'" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: same form/IPA as row's daughter cell hinų́k /hinũk
     juc: ["hehe", "xəxə"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen 178_womann); also StarLing tunget *eKe / *keKe (Jurchen xexe-e, no. 299) "Jurchen-178_womann-1,,Jurchen,178_womann,xəxə,xəxə,x ə x ə,,Kane1989;Oskolskaya2021 | StarLing: Proto-Tungus-Manchu *eKe / *keKe Meaning: 1 woman, wife 2 elder sister ... Literary Manchu: xexe 1 Jurchen: xexe-e (299) 1" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. The surface writes x as h and ə as e, as the row does (bitehe /bitəxə).
+    arq: ["مرا", "mra"],  // Rosetta Project arq Swadesh List "woman: mrˁa" https://archive.org/download/rosettaproject_arq_swadesh-1/arq.txt; IPA: Phonemic transcription from the source [verifier: Confirmed: 'woman: mrˁa'. The arq row leaves out pharyngealisation on r (wife مرا mra, راجل raːʒəl, حمر ħmər), so the IPA is changed to mra to match the row.]
+    ar_sd: ["مرة", "mara"],  // English-Arabic Vocabulary for the use of officials in the Anglo-Egyptian Sudan (1905) "Woman, A — Hurma. Mara. Zola. Entaia" https://archive.org/details/englisharabicvoc00ameriala; IPA: Source transliteration 'Mara'. The spelling is the usual مرة, written like the ar_iq and ar_lev rows (mara)
+    mai: ["जनी", "dʒəniː"],  // Yadav, Maithili-Nepali-English Dictionary "जनी [jani] ना. आइमाई n. woman" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading
+    mey: ["مراء", "maraː"],  // Peace Corps Mauritanian Arabic (Hassaniya) Grammar Handbook, Lesson One (ERIC ED290326), p.11 "a woman /mara:/ مراء ; 'the old woman /il-mara: il-kahla/'" https://archive.org/details/ERIC_ED290326; IPA: handbook phonemic transcription /mara:/ (colon = length); Arabic spelling read from the page image
+    ngu: ["sihuatl", "ˈsiwatɬ"],  // Guerrero Nahuatl NT (ebible.org nguNT), John 4:7, 4:9 "JOH 4:7 'Quemaj ohuajlaj se sihuatl yejhuan chanej ne Samaria' (a woman of Samaria came); JOH 4:9 'on sihuatl samaritana'" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: hu=w, tl=tɬ; penultimate stress, as in tlacatl /ˈtɬakatɬ/
+    gym: ["meri", "meɾi"],  // Kukwe kuin ngöbökwe (Ngäbere NT, ebible.org gymNT), John 4:7, 4:9 "JOH 4:7 'Ye btäräbe meri Samariabo jataba nüke ... ñö den jae' (a Samaritan woman came to draw water); JOH 4:9 'meri ye namani töbike kri'" https://ebible.org/Scriptures/gymNT_vpl.zip; IPA: Row orthography: r=ɾ (oro /oɾo/)
+    gun: ["kunha", "kuˈɲa"],  // Dooley, Léxico Guarani, Dialeto Mbyá (SIL 2016), p. kunha; also en.wiktionary woman translations (Mbya Guarani: kunha) "kunha nome não-relacional (flexão de plural -gue)/adjetivo. Mulher, feminino. ... peteĩ kunha ou uma mulher veio" https://www.ige.unicamp.br/projetoriosilveira/wp-content/uploads/sites/49/2026/09/LexicoGuarani_Guarani_Portugues_08_2016.pdf; IPA: Mbyá spelling: nh = ɲ. Stress is final by default (Dooley marks only the exceptions), as the row writes tata /taˈta/
+    kgp: ["ũn tỹtá", "ũn tə̃tə"],  // Wiesemann et al., Dicionário Kaingang–Português (SIL), PDF p. 91; index 'mulher sub. ũn tỹtá'; en.wiktionary ũn tỹtá 'woman (human female)' "ũn tỹtá sub. mulher. Ũn tỹtá fag vỹ, kãmũ nĩ, ẽpry jagma. Algumas mulheres estão vindo pelo caminho." https://archive.org/download/kaingangdicionario/kaingang%20dicionario.pdf; IPA: appendix: ũ = u of 'um'; ỹ = ə̃; á = the final a of 'faca' (ə), as in the row (sá /ʃə/)
+    wba: ["tida", "tida"],  // Rosetta Project, Warao Swadesh List (archive.org rosettaproject_wba_swadesh-1); en.wiktionary tida (Warao) 'woman' "woman: tida" https://archive.org/download/rosettaproject_wba_swadesh-1/wba.txt; IPA: Warao spelling read letter for letter, as the row does (dani /dani/, hekunu /hekunu/)
+    wrh: ["yinaa", "ˈjinaː"],  // English Wiktionary 'yinaa' (Wiradjuri); alternative forms inár, inar "yinaa # woman. Alternative forms: inár, inar. Cognate with Kaurna yinarr" https://en.wiktionary.org/wiki/yinaa; IPA: Row orthography: y = j, aa = aː, initial stress (yaama /ˈjaːma/)
+    kos: ["acn", "ɛn"],  // English Wiktionary 'acn' (Kosraean), citing Lee, Kusaiean-English Dictionary 1976, acn₁ p. 21 "acn # girl, woman (female person); syn. muhtwacn (formal). 'Acn fuhsr luo ah som pahtuhr.' — The two young women went fishing." https://en.wiktionary.org/wiki/acn; IPA: Wiktionary gives /ɛːn/. I wrote ɛn to match the row's own cell for the same word (daughter acn /ɛn/)
+    tru: ["ܐܬܬܐ", "aθto"],  // English Wiktionary 'ܐܬܬܐ' (Turoyo), vocalised ܐܰܬ݂ܬܳܐ "ܐܰܬ݂ܬܳܐ f, pl. ܐܰܬ݂ܬܳܬ݂ܶܐ, ܢܺܝܫܶܐ — # wife, woman; inherited from Aramaic ʾittəṯā" https://en.wiktionary.org/wiki/%DC%90%DC%AC%DC%AC%DC%90; IPA: Same word and IPA as the row's wife cell (ܐܬܬܐ /aθto/); vocalisation: ܰ = a, ܬ݂ = θ, ܳ = o
+    bbl: ["ფსტუ", "pstʼu"],  // English Wiktionary 'ფსტუ' (Bats), citing Klaproth 1823, Schiefner 1856, Kadagidze, Bertlani, Kakashvili 2022 "ფსტუ /ˈpstʼu/ — Etymology 1: # wife, woman (from Proto-Nakh *stu)" https://en.wiktionary.org/wiki/%E1%83%A4%E1%83%A1%E1%83%A2%E1%83%A3; IPA: Wiktionary IPA /ˈpstʼu/. I dropped the stress mark as the row does for one-syllable words; this is the same form as the row's wife cell (pstʼu)
+    dng: ["фунү", "fu˦ny˥˩"],  // English Wiktionary 'фунү' (Dungan, 'woman', cognate of 婦女), and the zh-pron Dungan field of en.wiktionary 婦女: dg=фу3нү2 "фунү # woman — Cognate of Mandarin Chinese 婦女; 婦女 zh-pron |dg=фу3нү2" https://en.wiktionary.org/wiki/%D1%84%D1%83%D0%BD%D2%AF; IPA: Row's Dungan tone letters: tone 3 = ˦ (да /ta˦/), tone 2 = ˥˩ (хуә /xuə˥˩/); ү = y
+    swb: ["mutru-mama", "muʈumama"],  // fr.wiktionary 'mutru-mama' (Shimaoré) "mutru-mama (nom commun) : Femme." https://fr.wiktionary.org/wiki/mutru-mama; IPA: orthography rule used by the row: tr = ʈ (row person mutru /muʈu/, mother mama /mama/)
+    txg: ["𗶈", "de˧"],  // English Wiktionary, Tangut 𗶈 (kaikki.org Tangut extract), reading from the derived compound "𗶈 character: woman. Derived: 𗮀𗶈 *bju¹ dẹ¹" https://kaikki.org/dictionary/Tangut/; IPA: Gong reading *dẹ¹: tone 1 written ˧, tense dot dropped as the row does (𗀞 *tọ¹ → to˧). An existing row comment already says the word for woman is 𗶈 *dẹ¹.
+    ohu: ["asszony", "ɒsːoɲ"],  // Új magyar etimológiai szótár (ÚESz), entry asszony "asszony A: 1150 Ahchyn [hn.]; 12. sz. vége/ achſcın (HB.) ... J: 1. 1150 ? 'királyasszony; úrnő | Königin; Herrin' ... 2. 13. sz. eleje/ 'nő | Frau' (KTSz.)" https://uesz.nytud.hu/files/uesz-A.pdf; IPA: Hungarian a = ɒ, ssz = sː, ny = ɲ. Standard spelling with phonemic IPA, as in the row's nagy nɒɟ. The 'woman' sense is dated to the early 13th century (Königsberg Fragment)
   }
 };

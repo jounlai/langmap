@@ -787,6 +787,17 @@ WORDS.belly = {
     ohu: "plain",
     txg: "plain",
     pmh: "plain",
+    ig: "plain",
+    rom: "plain",
+    new: "plain",
+    pnt: "plain",
+    mqy: "plain",
+    bzj: "bhelgh",
+    lbj: "plain",
+    hns: "petta",
+    chk: "plain",
+    cay: "plain",
+    en_em: "bhelgh",
   },
   family2: {
     sr: "plain",
@@ -1564,5 +1575,16 @@ WORDS.belly = {
     ohu: ["has", "hɒʃ"],  // Új magyar etimológiai szótár (UESz), entry has (uesz-H.pdf) "has A: 1372 u./ haſſa (JókK. 125–126) ... J: 1. 1372 u./ 'az emberi és állati törzs mellső oldalának, deréktól lefelé eső része ... | Bauch'" https://uesz.nytud.hu/files/uesz-H.pdf; IPA: Hungarian orthography as the row reads it: a = ɒ, s = ʃ (szarv /sɒrv/, hal /hɒl/).
     txg: ["𘀟", "ʔo˧"],  // English Wiktionary 𘀟 (Tangut) "Gong Hwang-cherng: *ˑo¹; Li Fanwen 2008: *ꞏo¹ — belly, abdomen, stomach" https://en.wiktionary.org/wiki/𘀟; IPA: The glottal onset ˑ/ꞏ is written ʔ as in the row (𗉟 ʔja˧). Tone 1 is ˧.
     pmh: ["जढर", "dʒaɖʱara"],  // English Wiktionary, Prakrit entries 𑀚𑀠𑀭 / जढर jaḍhara (kaikki.org Prakrit dump) "𑀚𑀠𑀭 (jaḍhara) noun: belly, stomach; जढर: devanagari script form of 𑀚𑀠𑀭 ('belly')" https://en.wiktionary.org/wiki/𑀚𑀠𑀭; IPA: Romanization jaḍhara from the source, converted with the row's conventions: ज = /dʒ/ as in जिब्भा /dʒibːʱaː/; retroflex ढ = /ɖʱ/.
+    ig: ["afọ", "áfɔ́"],  // Kay Williamson, Igbo Dictionary (Onitsha Igbo), 2nd ed., ed. Roger Blench 2013 "afọ n. stomach; bowels; belly; abdomen (regarded as the seat of the affections)" https://archive.org/details/igbodictionary; IPA: In the Green & Igwe system unmarked syllables are high, so afọ is high-high. ọ = ɔ, as in the row's ọkụ /ɔ́kʊ́/.
+    rom: ["per", "per"],  // English Wiktionary, Romani 'per' (read through kaikki) "per (noun, feminine) — abdomen, belly; synonym poriá" https://en.wiktionary.org/wiki/per#Romani; IPA: Romani standard spelling is phonemic. The row reads its spelling straight into IPA (pani /paˈni, por /por).
+    new: ["प्वाः", "pwaː"],  // Kölver & Shresthacharya 1994, A Dictionary of Contemporary Newari; Rosetta Project Newar Swadesh List "Kölver: "pvah1, n. (pvatha-,-gah) 1. stomach 2. belly; pvathay daye, to conceive"; Rosetta: "belly: pwa:"" https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya; IPA: Visarga after ā gives a plain long aː, as in the row's लाः in बःलाः /bəːlaː
+    pnt: ["κοιλία", "ciˈlia"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 14832 ""κοιλία (η) [Ουσιαστικό] Γραφή στην Ποντιακή: κοιλία Προφορά: κοιλία — κοιλιά"" https://linguapontica.gr/word/?id=14832; IPA: Pronunciation field; κ before front vowel = c, as in the row's καίγω /ˈceɣo; stress as written
+    mqy: ["tuka", "tuka"],  // Rosetta Project, Manggarai Swadesh List ""belly: tuka"" https://archive.org/details/rosettaproject_mqy_swadesh-1; IPA: Rosetta phonemic form, same letters
+    bzj: ["beli", "beli"],  // Belize Kriol NT (ebible.org bzj), Matthew 12:40 "MAT 12:40 'Joana mi deh eena wahn big fish beli fi chree dayz ahn chree naits'" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Phonemic orthography, as in honi /honi/
+    lbj: ["གྲོད་པ", "ɡrotpa"],  // Ladakhi Bible (ebible.org lbj), Matthew 15:17 "MAT 15:17 'ཁའ༌ནེ༌ ཟའ༌ཁན༌ནི༌ ཟན༌བོ༌ གྲོད༌པའེ༌ ནང༌ང༌ ལེབས༌ཏེ༌' (the food that enters the mouth goes into the belly)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Spelling-based: གྲ = ɡr (གྲང་མོ /ɡraŋmo/), final ད = t
+    hns: ["pet", "peːʈ"],  // Parmeswar ke naawa poestak (Sarnami NT, ebible.org hnsNT), Matthew 15:17 "MAT 15:17 'khaaik moeh me se pet me dja hai' (food goes from the mouth into the belly)" https://ebible.org/Scriptures/hnsNT_vpl.zip; IPA: Row rule: e=eː, t in Hindustani cognates retroflex ʈ (beti /beːʈiː/); Hindi पेट
+    chk: ["nuk", "nuk"],  // English Wiktionary, Chuukese entry 'nuk' (via kaikki.org wiktextract dump) "nuk (noun): stomach" https://en.wiktionary.org/wiki/nuk; IPA: Regular row orthography (futuk→futuk); the batch definition counts one word for belly and stomach
+    cay: ["okséʼdaʼ", "okséʔdaʔ"],  // Dyck, Froman, Keye & Keye 2024, A grammar and dictionary of Gayogo̱hó:nǫˀ (Cayuga), Language Science Press, Appendix A Noun dictionary "kseˀda — okséˀdaˀ 'belly'" https://langsci-press.org/catalog/book/398; IPA: Mapped with the row's rules: ˀ/ʼ → ʔ. The surface uses the row's ʼ (U+02BC) in place of the source's ˀ.
+    en_em: ["belly", "ˈbɛli"],  // Shakespeare, Coriolanus I.i (MIT Shakespeare text) "'There was a time when all the body's members / Rebell'd against the belly, thus accused it'" http://shakespeare.mit.edu/coriolanus/full.html; IPA: The row's own spelling rules: short e = ɛ (neck /nɛk/), final -y/-ie = i (monkey /ˈmʊŋki/).
   }
 };

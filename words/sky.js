@@ -797,6 +797,14 @@ WORDS.sky = {
     nus: "plain",
     nxq: "plain",
     ett: "plain",
+    syl: "akasa",
+    bho: "hacma",
+    afb: "samay",
+    frp: "caelum",
+    kxc: "plain",
+    swb: "plain",
+    dak: "plain",
+    oko: "hanol",
   },
   family2: {
     rw: "plain",
@@ -1570,5 +1578,13 @@ WORDS.sky = {
     nus: ["nhial", "n̪ial"],  // Rosetta Project, Nuer Swadesh List "sky: nhial" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: row orthography rule: nh = dental /n̪/ (nhim /n̪im)
     nxq: ["mee", "mɯ˧"],  // Naxi–Chinese–English dictionary, SIL Webonary (webonary.org/naxi) "mee 1 mɯ³³ COM 名 n 1 天，天空 sky 2 天堂 heaven 3 老天爷 God or Heaven" https://cloud-api.webonary.org/v1/search/entry/naxi?text=sky; IPA: Dictionary IPA, 33→˧
     ett: ["faladum", "ˈfaladum"],  // Wiktionary Etruscan 𐌚𐌀𐌋𐌀𐌃𐌖𐌌 faladum, citing Festus, De verborum significatione 78.23 "faladum /fa.la.dum/ — sky. '...a fala(n)do, quod apud Etruscos caelum significat' (Festus)"; IPA: Entry IPA /fa.la.dum/; the row writes Etruscan in Latin transliteration with initial stress (neri ˈneri)
+    syl: ["আকাশ", "axaʃ"],  // English Wiktionary (via Kaikki.org Sylheti extract), entry ꠀꠇꠣꠡ "ꠀꠇꠣꠡ (noun) 'axaś' :: sky" https://kaikki.org/dictionary/Sylheti/; IPA: Romanization axaś; the row writes ক as x (কান xan) and শ as ʃ (একশ ekʃɔ)
+    bho: ["असमान", "əsmaːn"],  // Wiktionary Appendix:Bhojpuri Swadesh list "162 sky — असमान (asᵊmān)" https://en.wiktionary.org/wiki/Appendix:Bhojpuri_Swadesh_list; IPA: Transliteration asᵊmān shows schwa deletion; regular Devanagari reading in the row's style (अ=ə, आ=aː)
+    afb: ["سما", "sama"],  // Feghali, Gulf Arabic (Kuwait, Bahrain, Qatar, UAE, Oman), phonology section on final hamza loss "samaaʔ/sama sky ... //samaaʔ ---> sama// sky" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's dialect transcription sama (Kaikki Gulf Arabic gives /sɪmə/ for Kuwait; Feghali's group form is used here)
+    frp: ["siel", "sjɛl"],  // French Wiktionary, francoprovençal entry 'siel' (via kaikki.org frwiktionary Francoprovençal extract) "siel \sjɛl\ nom commun masculin — Ciel. Forme du valdôtain des communes d’Introd, Charvensod, Montjovet, Valgrisenche, Valtournenche." https://fr.wiktionary.org/wiki/siel; IPA: Pronunciation stated in the entry; the row already takes local-dialect forms with fr.wiktionary IPA (hair pél, nail ongla, snake charpèn)
+    kxc: ["moonta", "moːnta"],  // Ongaye Oda Orkaydo 2013, A Grammar of Konso (LOT) "moonta (F) moontaɗaa ‘sky’; the words moonta ‘sky’ and piita ‘earth, ground’ also serve as locatives" https://hdl.handle.net/1887/20681; IPA: Double vowel = long, as the row does (piita /piːta/)
+    swb: ["wingu", "wiŋɡu"],  // fr.wiktionary 'wingu' (Shimaoré) "wingu (nom commun) : Ciel. / Nuage." https://fr.wiktionary.org/wiki/wingu; IPA: orthography rule used by the row: ng = ŋɡ (row neck tsingo /tsiŋɡo/)
+    dak: ["maȟpíya", "maχpíja"],  // fr.wiktionary 'maȟpíya' (Dakota) "maȟpíya : 1. Nuage. 2. Ciel, cieux. — \ma.ˈxpi.ja\" https://fr.wiktionary.org/wiki/maȟpíya; IPA: dictionary IPA \ma.ˈxpi.ja\, written in the row's style (ȟ = χ as in the row's cloud maȟpiya /maχpija/, accent on the vowel)
+    oko: ["天乙", "*hanʌɾ"],  // en.wiktionary 하늘 etymology "'From Middle Korean 하ᄂᆞᆶ〮 (hànólh), from Old Korean 天乙 (*HANOr(h))'" https://en.wiktionary.org/wiki/하늘; IPA: Wiktionary's Old Korean transcription *HANOr, put into the row's notation: O (=ᆞ) → ʌ, and final r → ɾ as in 勿 *muɾ and 弗 *puɾ.
   }
 };

@@ -757,6 +757,20 @@ WORDS.come = {
     ar_ye: "jaa",
     p_ryu: "ku",
     pmay: "tyaal",
+    ar_sd: "jaa",
+    kri: "gwem",
+    dyu: "plain",
+    pmy: "datang",
+    kru: "wahr",
+    tcy: "wahr",
+    gsw_als: "gwem",
+    gwc: "plain",
+    dtp_kzj: "plain",
+    nv: "plain",
+    tcs: "gwem",
+    gay: "plain",
+    yuy: "ire",
+    p_toc: "gwem",
   },
   family2: {
     ar: "ata",
@@ -1491,5 +1505,19 @@ WORDS.come = {
     ar_ye: ["جاء", "dʒaːʔ"],  // Qafisheh 1984, Yemeni Arabic I/II, glossary "jaa' (yjii') to come." https://archive.org/details/qafisheh-h.-a.-yemeni-arabic-1-1984; IPA: Qafisheh transcription jaa': j = /dʒ/ (the row writes ج as dʒ), aa = /aː/, ' = /ʔ/. Perfect 3sg, matching the row's eat/drink.
     p_ryu: ["*ki", "ki"],  // English Wiktionary, Reconstruction:Proto-Ryukyuan/ki (verb) (kaikki.org extract) "*ki verb: to come. From Proto-Japonic *ku (“to come”)." https://en.wiktionary.org/wiki/Reconstruction:Proto-Ryukyuan/ki; IPA: Reconstruction as printed. Written without a hyphen, as the row's verb cells are (eat *kam-), but the source prints no hyphen here.
     pmay: ["*tyaal", "tʲaːl"],  // Kaufman 2003, A Preliminary Mayan Etymological Dictionary (FAMSI), section COME, p. 1296 "COME — pM *tyaal < **tya..: WASw taal 'venir'; LAK tar 'venir'; MOP taal 'venir'; pCh *t@l vi 'to come' [K&N 501]; CHL tal; TZO tal; TZE tal 'venir'; QEQw chal-k 'venir'" http://www.famsi.org/reports/01051/pmed.pdf; IPA: ty is written tʲ and a doubled vowel as long, as the row does (*tyaʔnh /tʲaʔŋ; *tyoq /tʲoq).
+    ar_sd: ["يجي", "jaɟiː"],  // Dickins, Sudanese Arabic dictionary (xlsx) "come (to/for)\reach\arrive (at) | jaa | yajiy | [vtm]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Imperfect yajiy; iy = iː; j = ɟ as in the row's جمل /ɟamal/, راجل /raːɟil/
+    kri: ["kam", "kam"],  // Peace Corps Krio Language Manual (archive.org micro_IA41155169_0257) + GATITOS en_kri.tsv "Manual: 'kam - come'; 'kam - (1) to come'; GATITOS 'come kam'" https://archive.org/details/micro_IA41155169_0257; IPA: Krio phonemic spelling
+    dyu: ["na", "na"],  // SIL Webonary Dioula (Burkina Faso) dictionary "na 2 [à] :: venir, revenir, arriver, approcher | come, arrive, approach — 'Il / elle est venu(e). He / she came.'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=venir; IPA: Dyula orthography, tones omitted as row
+    pmy: ["datang", "ˈdataŋ"],  // Kluge, A grammar of Papuan Malay (2017) "monovalent dynamic datang ‘come’; datang ‘come’ pendatang ‘newcomer’" https://langsci-press.org/catalog/book/78; IPA: Regular orthography, ng=/ŋ/. Penultimate stress.
+    kru: ["बरना", "barnaː"],  // Burrow & Emeneau, DEDR (DSAL) entry varu; Rosetta Project Kurukh Swadesh list "Kur. barnā id. [to come], arrive, draw near ... ; Rosetta: come: barnā" https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=475; IPA: Transliteration ā=/aː/. Devanagari spelling follows the row's -ना verbs (ओन्ना onːaː, मोख़ना moːxnaː).
+    tcy: ["ಬರ್ಪಿನಿ", "baɾpini"],  // Burrow & Emeneau, DEDR (DSAL) entry varu; Rosetta Project Tulu Swadesh list "Tu. barpini to come, arrive, bring, happen; Rosetta: come: barpini" https://archive.org/download/rosettaproject_tcy_swadesh-1/tcy.txt; IPA: Same -pini infinitive as the row's ತಿನ್ಪಿನಿ /tinpini/ and ಪರ್ಪಿನಿ /paɾpini/. r=/ɾ/.
+    gsw_als: ["kumme", "kʰumə"],  // Martin & Lienhart, ElsWB, entry kummen, kommen (Wörterbuchnetz lemid K00459) "kumme n, komme n [û Olti. Liebsd.; khû Steinbr. Banzenh.; khùmə Ensish. Su. Dü. U. W.] ... Präs. Sg. 1. kumm [khùm Banzenh. fast allg.]" https://woerterbuchnetz.de/?sigle=ElsWB&lemid=K00459; IPA: Dictionary transcription khùmə; aspiration written kʰ as in the row (Kàffee /kʰɒfeː/); infinitive like the row's verbs (ësse /æsə/)
+    gwc: ["یاٞگ", "jaːɡ"],  // SIL Webonary, Gawri (Kalami) dictionary, entry یاٞگ "یاٞگ LH vi آنا come" https://cloud-api.webonary.org/v1/search/entry/gawri?text=come; IPA: row orthography: initial ی=j, اٞ=aː (fruit ماٞواٞ maːwaː), گ=ɡ
+    dtp_kzj: ["mikot", "mikot"],  // SIL Webonary, Kadazan (Coastal Kadazan) dictionary, entry ikot "ikot (to) come, arrive datang, sampai, tiba ... mikot (to) come, arrive datang, tiba" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=come; IPA: row writes IPA = orthography for plain letters (die matay /mataj/, sleep modop /modop/)
+    nv: ["nishááh", "nìʃɑ́ːh"],  // Wiktionary (via Kaikki), Navajo nishááh / yíghááh "nishááh: first-person singular imperfective of yíghááh; yíghááh: he/she/it arrives" https://en.wiktionary.org/wiki/nishááh; IPA: Navajo orthography in the row's style: unmarked vowel = low tone (grave), sh=ʃ, áá=ɑ́ː (cf. eat yishą́ /jìʃɑ̃́/); row uses 1sg forms
+    tcs: ["kam", "kam"],  // Shnukal 1988, Broken (PL C-107), grammar and dictionary "Kam 'to come' and go 'to go' are important verbs of movement in Broken; Kam ya pas! Come here right away!" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    gay: ["geh", "ɡeh"],  // Eades 2005, A Grammar of Gayo (Pacific Linguistics PL-567), Appendix F core vocabulary no. 72: 'come geh /geh/' "Examples include kunul 'sit', beluh 'go', geh 'come', and munome 'lie down'." https://openresearch-repository.anu.edu.au/items/645c770c-b9d9-448b-9edb-6e1c88079160; IPA: Gayo orthography: e = /ə/, é = /e/ (row weih /wəih, ine /inə) [verifier: The word is confirmed: Eades 2005 has geh 'come' throughout. But the grammar's core vocabulary list (Appendix F, item 72) gives 'come geh /geh/' with plain e, n]
+    yuy: ["ere", "ere"],  // Nugteren 2011, Mongolic phonology and the Qinghai-Gansu languages (LOT 289), lexicon entry *ire- 'to come' "*ire- 'to come'. ... EYu ere- B11, J95b, eri- B12, ire- B11." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: Phonemic transcription in the source. The row cites verbs as bare stems with no hyphen (stand = bai, from EYu bai-).
+    p_toc: ["*kʷäm-", "kʷəm"],  // English Wiktionary, Tocharian B käm- (via kaikki.org Tocharian B dump) "käm- — to come. From Proto-Tocharian *kʷäm-, from Proto-Indo-European *gʷem-, also the ultimate source of English come, Latin veniō. Compare Tocharian A kum-." https://en.wiktionary.org/wiki/k%C3%A4m-; IPA: Reconstruction letters read as IPA, following the row: ä is written ə and the root hyphen dropped (*näut- /nəut, *tsäk- /tsək).
   }
 };

@@ -1202,6 +1202,7 @@ WORDS.person = {
     dak: "plain",
     tcs: "mann",
     yug: "plain",
+    lkt: "plain",
   },
   family2: {
     sr: "plain",
@@ -2401,5 +2402,6 @@ WORDS.person = {
     dak: ["wičhášta", "witʃʰáʃta"],  // S. R. Riggs, A Dakota-English Dictionary (Contributions to North American Ethnology VII, 1890), s.v. wi-ća'-śta (archive.org djvu text); the modern spelling wičhášta is from the Comparative Siouan Dictionary (csd.clld.org/parameters/591) "wi-ća'-śta, n. man, a man; mankind ... wi-ća'-śta-a-kan-tu, n. one of human kind, a mortal" https://archive.org/details/adakotaenglishd00rigggoog; IPA: Modern Dakota orthography is phonemic: čh = /tʃʰ/, š = /ʃ/, the acute marks stress/pitch, as in the row's phéta /pʰéta/
     tcs: ["man", "man"],  // Glosbe English–Torres Strait Creole dictionary (contributor OliverDeBriz); compare the phrase 'man blo gei' (gay person) "man is the translation of "person" into Torres Strait Creole ... Phrases similar to "person": gay person geiman · man blo gei" https://glosbe.com/en/tcs/person; IPA: Phonemic Creole spelling as in the row's wata /wata/, ama /ama/
     yug: ["кэʼт", "kɛʔt"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *keʔt "Proto-Yenisseian: *keʔt Meaning: man, person Ket: kɛʔt Yug: kɛʔt" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=person&method_meaning=substring; IPA: Database transcription. Cyrillic by the row's rules ɛ → э and ʔ → ʼ (дэʼ /dɛʔ/).
+    lkt: ["wičháša", "witʃʰáʃa"],  // French Wiktionary (kaikki.org frwiktionary Lakota dump), entry wičháša "wičháša (nom): '(formel) Être humain.' \wi.ˈt͡ʃʰa.ʃa\ ; also 'wičháša akáŋtu: Être humain'" https://kaikki.org/frwiktionary/Lakota/index.html; IPA: fr.wiktionary IPA; same form and IPA as the row's existing man cell wičháša /witʃʰáʃa/ (the sister row dak uses wičhášta for person)
   }
 };

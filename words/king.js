@@ -963,6 +963,9 @@ WORDS.king = {
     ksh: "kin",
     pmay: "plain",
     pban: "plain",
+    bxd: "plain",
+    jya: "plain",
+    adx: "rgyalpo",
   },
   routes: {
     reg: {"color":"#7c3aed","emoji":"🏛️","en":"the old root of rēx and rājā (roi, rey, राजा, raja)","ja":"rēx・rājā の古い語根（roi, rey, राजा, raja）","ko":"rēx·rājā의 옛 어근 (roi, rey, राजा, raja)","zh":"rēx 与 rājā 的古老词根（roi、rey、राजा、raja）","yue":"rēx 同 rājā 嘅古老詞根（roi、rey、राजा、raja）","vi":"gốc cổ của rēx và rājā (roi, rey, राजा, raja)","th":"รากเก่าของ rēx และ rājā (roi, rey, राजा, raja)","id":"akar kuno rēx dan rājā (roi, rey, राजा, raja)","hi":"rēx और राजा का पुराना मूल (roi, rey, राजा, raja)","de":"die alte Wurzel von rēx und rājā (roi, rey, राजा, raja)","fr":"la vieille racine de rēx et rājā (roi, rey, राजा, raja)","it":"l’antica radice di rēx e rājā (roi, rey, राजा, raja)","es":"la vieja raíz de rēx y rājā (roi, rey, राजा, raja)","pt":"a velha raiz de rēx e rājā (roi, rey, राजा, raja)","ru":"древний корень rēx и rājā (roi, rey, राजा, raja)","uk":"давній корінь rēx і rājā (roi, rey, राजा, raja)","ar":"الجذر القديم لـ rēx وrājā (roi, rey, राजा, raja)","he":"השורש העתיק של rēx ו־rājā (roi, rey, राजा, raja)","sw":"mzizi wa kale wa rēx na rājā (roi, rey, राजा, raja)"},
@@ -1878,5 +1881,8 @@ WORDS.king = {
     ksh: ["Künning", "ˈkyniŋ"],  // English Wiktionary, Central Franconian 'Künning' (via kaikki.org), tagged Kölsch/Ripuarian "Künning noun (Kölsch, Ripuarian, masculine) — king, King (ruler of a kingdom) /ˈkyniŋ/" https://en.wiktionary.org/wiki/Künning; IPA: Wiktionary IPA
     pmay: ["*ʔaajaaw", "ʔaːxaːw"],  // Kaufman, Preliminary Mayan Etymological Dictionary (FAMSI 2003), p. 84 "pM *7aajaaw — YUK #ahau s rey; EpM <LORD-wa> /7ajaaw/ king, lord; pCh *7ajaw s // king, lord [K&N 7]; KCH ajaw s rey, sen*or; KAQ ajaw s rey"; IPA: Kaufman notation: 7=ʔ, doubled vowel = long, j = velar fricative /x/ (the row writes x as ʃ in the same way, *xaq → ʃaq)
     pban: ["*-jámɪ́", "-jámɪ́"],  // Bantu Lexical Reconstructions 3 (BLR3, Royal Museum for Central Africa), MAIN 3183 "MAIN | 3183 | jámɪ́ | HH | N 1/2 | chief; master; king | D F H J K M"; IPA: BLR3 reconstruction with tones, written as a stem with hyphen as in the row (*-jákà year). Also in Wiktionary Proto-Bantu *mʊ̀jámí 'chief, master, king'
+    bxd: ["maŋ31 tau31", "maŋ˧˩ tau˧˩"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 Tibeto-Burman Lexicon (TBL), rn 355315 "Bola (Luxi) | maŋ³¹tau³¹ | king | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=king&lg=Bola; IPA: source phonemic transcription with Chao tone numbers (the row's own source: its ash mi31 map31 = TBL Bola mi³¹map³¹)
+    jya: ["rɟjɐl po", "rɟjɐlpo"],  // STEDT database, rGyalrong (Maerkang), Huang & Dai 1992 TBL, rn 355294 "rGyalrong (Maerkang) | rɟjɐl po | king | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=king&lg=rGyalrong; IPA: source transcription, IPA run together as in the row (nɐm kʰɐ → nɐmkʰɐ)
+    adx: ["རྒྱལ་པོ་", "dʑawo"],  // STEDT database, Tibetan (Xiahe), Huang & Dai 1992 TBL rn 355287; Written Tibetan rgjal po rn 355284 "Tibetan (Xiahe) | dʑa wo | king; Tibetan (Written) | rgjal po | king | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=king&lg=Tibetan; IPA: source Xiahe transcription; surface is the Written Tibetan form given in the same source
   },
 };

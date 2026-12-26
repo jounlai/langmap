@@ -853,6 +853,9 @@ WORDS.paper = {
     lld: "papyrus",
     pmng: "caxasun",
     p_kor: "tyohoy",
+    mey: "plain",
+    din: "plain",
+    yur: "plain",
   },
   family2: {
     sd: "kaghaz",
@@ -1690,5 +1693,8 @@ WORDS.paper = {
     lld: ["papier", "paˈpjer"],  // Vocabolar dl ladin leterar, Wikisource, entry papier "papier ... grd. papier ... Ⓘ carta Ⓓ Papier" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/P; IPA: -ier as in the row's inier /iˈnjer/
     pmng: ["*čaɣalsu", "tʃaɣalsu"],  // Starostin, Tower of Babel / StarLing, Mongolic etymology database (monget) "Proto-Mongolian: *čaɣal-su Meaning: paper. Written Mongolian: čaɣasu(n), čaɣalsun; Middle Mongolian: ča'alsun (HY 20, SH); Khalkha: cās; Kalmuck: cāsṇ"; IPA: reconstruction notation, with č read as tʃ (the source writes a morpheme hyphen: *čaɣal-su)
     p_kor: ["*cyohʌi", "tʃjohʌi"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 432, KED 1486 "Proto-Korean: *čjòhắi ; Meaning: paper ; Modern Korean: čoŋi ; Middle Korean: čjòhắi" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=paper; IPA: Starostin notation; tone accents dropped, č → tʃ and ă → ʌ as in the row (*koc → kotʃ, *mʌzʌm) [verifier: Confirmed: koret has *čjòhắi 'paper' (Modern Korean čoŋi). The row keeps no tone or length marks in koret-derived surfaces. It writes č as c, ă as ʌ and j as y ]
+    mey: ["تاقط", "taːqitˤ"],  // Basic English-Hassaniya Dictionary, page 58 (leaf n61), page image checked "Paper : Taaqit (f) تاقط (t underlined = emphatic ط)" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration Taaqiṯ (aa long; underlined t is ط in this dictionary, cf. Tibbi طبي), q kept as the source writes it
+    din: ["awarek", "awarek"],  // Brisco 2006, English to Dinka Glossary (SIL/Duerksen draft) "paper — akuthap NWr n. 1) book. 2) paper. SWr: awarek. ... NEb: awarek. waragak, waraga paper (HFI)" https://archive.org/details/englishdinkadictionary; IPA: Plain orthography as in the row (all letters stand for their IPA values)
+    yur: ["ʼahtemar", "ʔahtemaɹ"],  // Yurok Language Project (UC Berkeley), online Yurok dictionary (lexicon.php) "'ahtemar write, draw, make basket designs, marking on baskets, paper, writing, drawing, book, newspaper" https://linguistics.berkeley.edu/~yurok/lexicon.php; IPA: The row's orthography rules: ʼ→ʔ and r→ɹ (river raayoy /ɹaːjɔj/, fog moʼohpeer /mɔʔɔpiɹ/)
   },
 };

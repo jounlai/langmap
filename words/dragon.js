@@ -672,6 +672,12 @@ WORDS.dragon = {
     lij: "draco",
     win: "plain",
     psem: "tannin",
+    tyz: "plain",
+    rue: "draco",
+    wa: "draco",
+    vot: "plain",
+    kaw: "naga",
+    myz: "tannin",
   },
   routes: {
     long: {"color":"#dc2626","emoji":"🐲","en":"from Chinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ja":"漢語の 龍 から（龙 lóng、竜 りゅう、용、rồng）","ko":"한어 龍에서 (龙 lóng, 竜 ryū, 용, rồng)","zh":"源自汉语\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","yue":"源自漢語\"龍\"（龙 lóng、竜 ryū、용 yong、rồng）","vi":"từ chữ Hán 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","th":"จากคำจีน 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","id":"dari Tionghoa 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","hi":"चीनी 龍 से (龙 lóng, 竜 ryū, 용 yong, rồng)","de":"aus chinesisch 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","fr":"du chinois 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","it":"dal cinese 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","es":"del chino 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","pt":"do chinês 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ru":"от китайского 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","uk":"від китайського 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","ar":"من الصينية 龍 (龙 lóng، 竜 ryū، 용 yong، rồng)","he":"מהסינית 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)","sw":"kutoka Kichina 龍 (龙 lóng, 竜 ryū, 용 yong, rồng)"},
@@ -1285,5 +1291,11 @@ WORDS.dragon = {
     lij: ["drago", "ˈdraːɡu"],  // Casaccia, Dizionario genovese-italiano (1876) "Drago s. m. Drago, Draco, Dragone: Animal[e] ... (OCR 'I^rag-o s. m. Drago, Draco, Dragone')" https://archive.org/details/dizionariogenove00casauoft; IPA: Genoese final o = /u/. Stressed vowel in an open penult is long, like the row's naso /ˈnaːzu/.
     win: ["waakcéxi", "waːkˈtʃexi"],  // Helmbrecht & Lehmann 2006, Hocąk Learner's Dictionary (ASSidUE 21) "dragon n. waakcéxi. spiritual" https://www.christianlehmann.eu/publ/ASSidUE21.pdf; IPA: Regular Hocąk orthography: aa = aː, c = tʃ; inner accent as ˈ per row convention. This is the Hocąk water-spirit, glossed 'dragon' by the dictionary
     psem: ["*tVnnVn-", "tVnnVn"],  // StarLing Semitic etymology database (Militarev/Kogan, /data/semham/semet) "Proto-Semitic: *tVnnVn- | Meaning: '(mythical) snake, dragon' | Ugaritic: tnn 'dragón' [DLU 471], /tunnanu/ | Hebrew: tannīn 'sea-monster, sea-dragon; serpent; crocodile'"; IPA: reconstruction notation as printed; V = unspecified vowel (precedent: p_dra *ellV)
+    tyz: ["luồng", "luəŋ˧˨"],  // Lương Bèn et al., Từ điển Tày–Việt (2011) "Luồng1 con rồng. ~ bên: rồng bay. * Lai ~ nỉnh nặm: lắm rồng thì tị nhau làm mưa." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Orthography: uô=uə (row hua huə), huyền = ˧˨ (row pò pɔ˧˨)
+    rue: ["дракон", "ˈdrakon"],  // Kercha (2012) Russian–Rusyn dictionary, archive.org RussianRusyn2012 (vol. 1) "дракон =дракон; шаркань т; смок; ... =крылатый шаркань" https://archive.org/details/RussianRusyn2012; IPA: Letter-for-letter reading, penultimate stress (row convention)
+    wa: ["dragon", "dʁaˈɡɔ̃"],  // Wikisionaire walon (wa.wiktionary.org), entry 'dragon' "prononçaedje: dʀa.'gɔ̃ — biesse di floriconte, come ene grosse cwate-peces ki raetche do feu" https://wa.wiktionary.org/wiki/dragon; IPA: Source IPA; ʀ written ʁ as in the row (broûler bʁuːˈle)
+    vot: ["tulimato", "ˈtulimato"],  // Vadja keele sõnaraamat (EKI), entry tulimato "tulimato M Ra 1. Ra jaaniuss | vn светляк 2. lohe | vn змей, дракон; M tulimato tuli kuk̆kõõ munassa 'lohe tuli kuke munast' 3. M kratt" https://arhiiv.eki.ee/dict/vadja/index.cgi?Q=lohe&F=M&C06=et; IPA: The row's orthography rule (tuli /ˈtuli/) with word-initial stress; a after back vowels is ɑ [verifier: The entry is confirmed: 'tulimato ... 2. lohe | vn змей, дракон' (sense 2 = dragon). The row writes plain a as a, not ɑ; the row's own mato is /ˈmato/. So the I]
+    kaw: ["ꦤꦴꦒ", "naɡa"],  // English Wiktionary, Old Javanese nāga (Zoetmulder 1982 Old Javanese-English Dictionary), via kaikki.org Old Javanese dump "nāga — Borrowed from Sanskrit नाग (nāga, 'naga'). # naga, serpent-demon. Pronunciation /na.ɡa/"; IPA: IPA /na.ɡa/ is printed in the entry. The script uses tarung for ā, as the row writes Sanskrit loans (ꦨꦴꦰ /basa). This matches modern jv naga, which the dragon map already has from Old Javanese nāga.
+    myz: ["ࡕࡀࡍࡉࡍࡀ", "tanina"],  // Comprehensive Aramaic Lexicon (CAL), entry tnyn, tnynˀ, sense '(1) dragon, a monstrous demonic figure' (JBAmb, Man); Pishra D-ainia 879 'tanina ḏšuba rišauata ... : he is the seven-headed dragon whom nobody can kill' "AM 151:14 riša ḏtaniana šarap dilia bṣilmia : the exaltation of the head of Dragon is in Gemini; JohnBook 42:8 ruban ruban taninia" https://cal.huc.edu/oneentry.php?lemma=tnyn%20N&cits=all; IPA: Mandaic transcription taniana as printed in the CAL citation. CAL's general gloss is 'sea serpent'; the Mandaic citation is translated 'Dragon' [verifier: The word is confirmed, but the drafted form taniana comes from sense (2), 'constellation Draco' (AM 151:14, astronomical). CAL's Mandaic citation for the litera]
   },
 };

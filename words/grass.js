@@ -782,6 +782,19 @@ WORDS.grass = {
     izh: "plain",
     okz: "plain",
     h_tagalog: "plain",
+    th_isan: "nya",
+    bem: "plain",
+    lg: "plain",
+    nus: "plain",
+    zne: "plain",
+    tcs: "grasaz",
+    ygr: "plain",
+    dak: "plain",
+    txg: "plain",
+    xct_litpr: "tsu",
+    ohu: "plain",
+    xng: "plain",
+    pmh: "ghasa",
   },
   family2: {
     pt: "plain",
@@ -1534,5 +1547,18 @@ WORDS.grass = {
     izh: ["roho", "ˈroho"],  // English Wiktionary, Ingrian entry roho (kaikki.org Ingrian extract) "roho — noun: grass (small wild green plant); green. IPA /ˈroho/, [ˈro̞ho̞ˑ]" https://en.wiktionary.org/wiki/roho; IPA: Wiktionary pronunciation section /ˈroho/, the same phonemic style the row uses (vesi /ˈʋesi/)
     okz: ["ស្មៅ", "smɤw"],  // Jenner, A Dictionary of Pre-Angkorian Khmer (2009), s.v. smau ~ smo "smau ~ smo /smɤw/. [Ang. smau; mod. ស្មៅ smau /smaw/ 'n. grass, generic term for grasses and grass-like plants'; ifx /-m-/ + *sau /sɤw/]. 1. n. Generic term for grasses. ... smau: K.109N:22 (A.D. 655)" https://openresearch-repository.anu.edu.au/bitstream/1885/146749/1/597%20Jenner.pdf; IPA: Phonemic form stated by Jenner
     h_tagalog: ["ᜇᜋᜓ", "daˈmo"],  // Noceda & Sanlúcar, Vocabulario de la lengua tagala (Manila 1754), s.v. Damo "Damo. pc. Yerva. Mag, criarse. (archive.org OCR reads 'pe.')" https://archive.org/download/vocabulariodelal00noce/vocabulariodelal00noce_djvu.txt; IPA: Noceda pc. = final stress, the same rule the row uses (row die Patay pc. /paˈtaj); Baybayin spelling as in the row
+    th_isan: ["หญ้า", "ɲaː˨"],  // esan108.com (Pinthong; Khamphun Bunthawi [หย่า]) + row/Typhoon high-class mai-tho rule (หน้า naː˨, ห้า haː˨, ข้อย kʰɔːj˨) "หญ้า แปลว่า พืชที่เกิดตามพื้นดินจำพวกหนึ่ง มีหลายชนิด. หญ้า ภาษาอังกฤษ : grass, weed. ; Typhoon: หญ้า ɲ aː ˨˩" https://esan108.com/dict/view/หญ้า; IPA: Typhoon Isan dictionary IPA [verifier: The word is confirmed: esan108 (Pinthong) has หญ้า = grass, weed. The tone is wrong. Typhoon's ˨˩ for หญ้า disagrees with Typhoon itself and with the row: a hig]
+    bem: ["ifyani", "ifjani"],  // Peace Corps/Zambia PST 1995 Special Lessons: Bemba (ERIC ED402738) "Ndeya ndenukule fyani fya kupangile cisote: I'll go and pull up some grass to make a hat; 'sebeni ifyani pa ncende'" https://archive.org/details/ERIC_ED402738; IPA: Bemba orthography; row writes y as j (ukulya /ukulja)
+    lg: ["omuddo", "omudːo"],  // English-Luganda Dictionary (archive.org English-lugandaDictionary) "grass omuddo" https://archive.org/details/English-lugandaDictionary; IPA: row writes a double consonant as long (ettaka /etːaka)
+    nus: ["juaac", "ɟuaːc"],  // Rosetta Project, Nuer Swadesh List "grass: juaac; grass: ǯwaːč" https://archive.org/details/rosettaproject_nus_swadesh-1; IPA: Both transcriptions in the source; double vowel = long, as in the row (koot /koːt/)
+    zne: ["mvua", "mvua"],  // Rosetta Project, Zande Swadesh List "grass: mvua" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Source transcription; the row writes surface = IPA (bakere /bakere/)
+    tcs: ["gras", "ɡras"],  // Shnukal (1988) Broken, PL C-107, dictionary (PDF p.150) "gras n. [Eng. grass] grass, blade of grass; seaweed, seagrass." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography, g→ɡ as row does (graun /ɡraun/)
+    ygr: ["afepa", "afepa"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.33) "afepa n 2 (short) grass, lawn. ... pagaea afepaloʼ ... 'they are sitting on the grass'" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: orthography = phonemes; row IPA = orthography
+    dak: ["pheží", "pʰeʒí"],  // French Wiktionary (kaikki.org frwiktionary Dakota dump), entry pheží; Riggs, A Dakota-English Dictionary (1890) "fr.wikt Dakota pheží: 'Herbe, foin.' \pʰe.ˈʒi\ ; Riggs: 'pe-źi', n. grass, herbs, hay'" https://kaikki.org/frwiktionary/Dakota/index.html; IPA: fr.wiktionary IPA \pʰe.ˈʒi\; the row's ph spelling matches phéta /pʰéta
+    txg: ["𗉝", "ɕji˧˥"],  // English Wiktionary, Tangut 𗉝 (kaikki.org Tangut extract), Gong Hwang-cherng readings given in the derived terms "𗉝 character: grass. Derived: 𗈋𗉝 *tsur¹ śjị²; 𗉝𗆷 *śjị² lạ²; 𗋽𗉝 *zjɨ̱r² śjị² ..." https://kaikki.org/dictionary/Tangut/; IPA: Gong reading *śjị²: ś written ɕ (as the row writes 𘟪 ɕjow˧), tone 2 written ˧˥ (water 𗋽 zjɨr˧˥), tense-vowel dot dropped as the row does (𗇪 *djị² → dji˧˥)
+    xct_litpr: ["རྩྭ", "tsa"],  // English Wiktionary, Tibetan རྩྭ (kaikki.org Tibetan extract) "རྩྭ noun: grass; straw; herb. IPA /*rt͡sʷa/, Lhasa /t͡sa˥˥/" https://kaikki.org/dictionary/Tibetan/; IPA: Lhasa reading /tsa˥˥/ with tone dropped, as the row writes its cells
+    ohu: ["fű", "fyː"],  // Új magyar etimológiai szótár (ÚESz), entry fű¹ "fű¹ A: (†1075) 1217/ ? fius [sz.] [hn.] (MonStrig. 1: 55) ... J: 1. (†1075) 1217/ 'alacsony, lágy szárú, egyszikű növény | Gras, Kraut' (MonStrig. 1: 55), 1234/ 'ua.' (VárReg. 127.)" https://uesz.nytud.hu/files/uesz-F.pdf; IPA: Hungarian ű = yː (the row writes long ü as yː, as in tȳz tyːz). Standard spelling with phonemic IPA
+    xng: ["ᠡᠪᠡᠰᠦᠨ", "ebesyn"],  // StarLing Mongolic etymological database (monget, Starostin–Dybo–Mudrak EDAL), Proto-Mongolian *ebe-sü "Proto-Mongolian: *ebe-sü Meaning: grass ... Written Mongolian: ebesü(n) (L 287) Middle Mongolian: ebesun (HY 9, SH), äwǟsun (IM), ibäsun (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/monget&first=1&text_meaning=grass; IPA: Script spelled as Written Mongolian ebesün. IPA follows the row's habit of giving the front-rounded vowel that the Chinese and Arabic transcriptions do not mark (die ᠦᠬᠦ yky for MMo uku-)
+    pmh: ["घास", "ɡʱaːsa"],  // English Wiktionary (via Kaikki wiktextract), Prakrit entry 𑀖𑀸𑀲 ghāsa, Maharastri declension (pra-mah-decl-noun); Devanagari form घास "𑀖𑀸𑀲 (ghāsa) m. — grass. Inherited from Sanskrit घास (ghāsa). Cognate with Pali ghāsa." https://en.wiktionary.org/wiki/%F0%91%80%96%F0%91%80%B8%F0%91%80%B2; IPA: The row's own transliteration convention (उदग /udaɡa, धूआ /dʱuːaː: aspirates written ʱ, ā written aː)
   }
 };

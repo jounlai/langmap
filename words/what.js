@@ -775,6 +775,21 @@ WORDS.what = {
     ar_sa: "ayshay",
     p_kor: "plain",
     pmh: "kwid",
+    zgh: "plain",
+    mey: "ayshay",
+    ve: "plain",
+    seh: "plain",
+    ssw: "plain",
+    pnt: "plain",
+    ngu: "plain",
+    lbj: "plain",
+    gym: "plain",
+    hui: "plain",
+    kdt: "plain",
+    dlg: "ne",
+    khw: "plain",
+    p_aav: "plain",
+    egy: "plain",
   },
   family2: {
     zh_km: "plain",
@@ -1520,5 +1535,20 @@ WORDS.what = {
     ar_sa: ["وش", "wɪʃ"],  // English Wiktionary entry وش, Najdi Arabic section "Najdi Arabic: clipping of ويش, from أَيْشٍ ... head tr=wɪʃ/wʊʃ # what — وش اسمك؟ 'What's your name?'" https://en.wiktionary.org/wiki/%D9%88%D8%B4; IPA: Transliteration given in the entry (wɪʃ/wʊʃ); first variant used.
     p_kor: ["*mɨ", "mɨ"],  // Starostin, Tower of Babel, Korean database (koret), citing Nam 225, KED 663 "Proto-Korean: *mɨ̀ ; Meaning: what ; Modern Korean: muǝt ; Middle Korean: mɨ̀-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=what; IPA: Starostin notation; tone accent dropped [verifier: Confirmed: koret has *mɨ̀ 'what' (MK mɨ̀-, Modern Korean muǝt). The tone grave is removed from the surface, as the row does for every koret form (*tɨ̀ŋ → *tɨŋ).]
     pmh: ["किं", "kin"],  // Wiktionary/Kaikki Prakrit 𑀓𑀺𑀁 (kiṃ) "𑀓𑀺𑀁 (kiṃ) pron: who?, what?" https://en.wiktionary.org/wiki/𑀓𑀺𑀁; IPA: final anusvara written n as in the row (तुमं tuman)
+    zgh: ["ⵎⵉ", "mi"],  // IRCAM, Dictionnaire général de la langue amazighe (2017), entry 7932 "7932. [mi] interrog. — quoi ?" https://archive.org/details/dictionnaire-general-de-la-langue-amazighe-ircam; IPA: IRCAM Latin transcription [mi]
+    mey: ["شنه", "ʃinhu"],  // Basic English-Hassaniya Dictionary, pages 92–93 (leaves n93–n94), page images checked "What : Shi – shin-hu ; What? : shin-hu? / shi tguul? ; What is it? : hadha shinhu? هاذ شنه ؟" https://archive.org/details/eng-hass-dict-a-z; IPA: Source transliteration shin-hu
+    ve: ["mini", "mini"],  // Netshisaulu, Mbedzi, Lee et al. (2021) Tshivenda: Morphosyntactic Microvariation (ICULD-0020), ICU Working Papers in Linguistics 13: 47-59 (Thohoyandou speaker) "mu-tukana u khou vhala mini — What does the boy read? / o reng-el-a vha-na mini — What did he buy for the children?" https://icu.repo.nii.ac.jp/record/5030/files/ICULD-0020Tshivenda.pdf; IPA: Regular Venda orthography (m, i, n): every letter has one value, as in the row's mulilo /mulilo/
+    seh: ["ninji", "nindʒi"],  // Torrend, J. (1900) Grammatica do Chisena; also Anderson, W.G. (1897) An Introductory Grammar of the Sena Language, Interrogatives "Torrend: 'O que é? Ninji?'; Anderson: 'ninji, what? why? how?' and '-nji, an enclitic form of ninji'" https://archive.org/details/grammaticadochis00torruoft; IPA: Sena/Nyanja orthography: nj = /ndʒ/. Otherwise regular, like the row's kudya /kudja/
+    ssw: ["yini", "jini"],  // Understanding and Speaking siSwati (Peace Corps course, ERIC ED045976), Cycle notes on tone "a noun in a copula construction (an answer to Yini lena? What is it?) ... T: Yini "ipenseli?" — What is "ipenseli"?" https://archive.org/details/ERIC_ED045976; IPA: siSwati orthography: y = /j/. The row also writes its other question word, bani /ɓani/, without tone marks
+    pnt: ["ντο", "do"],  // linguapontica.gr, entry ντό, source: Γλωσσικά Πόντου – Νίκου Σιδηροπούλου (also Ιδίωμα Χαψίκιοϊ – Κυκκίδης) "ντό [Αντωνυμία, Σύνδεσμος] Προφορά: ντό — τι, πως ... 1) Ερωτηματική αντωνυμία" https://linguapontica.gr/word/?id=18791; IPA: The dictionary gives the pronunciation as «ντό». Word-initial ντ is read /d/, as in standard Greek orthography. One syllable, so no stress mark, like the row's εν /en/ and μέλ /mel/.
+    ngu: ["tlinon", "tɬinon"],  // Guerrero Nahuatl NT (ebible.org nguNT), John 1:38 "JOH 1:38 '¿Tlinon nenquitejtemohuaj?' (What do you seek?); also MAT 6:8 'quimatzticaj tlinon nemejhuamej mechpolohua'" https://ebible.org/Scriptures/nguNT_vpl.zip; IPA: Row orthography: tl=tɬ
+    lbj: ["ཅི", "tɕi"],  // Ladakhi Bible (ebible.org lbj), John 1:38 "JOH 1:38 'ཁྱོ༌ཞའ༌ ཅི༌ གོས༌སད༌?' (What do you want?)" https://ebible.org/Scriptures/lbj_vpl.zip; IPA: Row: ཅ = tɕ (ཅ /tɕa/)
+    gym: ["dre", "dɾe"],  // Ngäbere NT (ebible.org gymNT), Matthew 6:31; John 1:38 "'¿Nikwe mrö ño kwetadi amne nikwe dre ñadi tomnane?' (What shall we eat, what shall we drink?); JOH 1:38 '¿Mun ye tö nibi dreye?' (What do you seek?)" https://ebible.org/Scriptures/gymNT_vpl.zip; IPA: Row orthography: r=ɾ (drüne /dɾɨne/)
+    hui: ["agi", "aɡi"],  // Huli Bible (ebible.org hui), John 1:38 "JOH 1:38 'Libu agi mo eberabibe, lene' (What are you looking for? he said)" https://ebible.org/Scriptures/hui_vpl.zip; IPA: Row style is plain orthography (ega /eɡa/)
+    kdt: ["mmlɑ̤ː", "mmlɑː"],  // SEAlang Mon-Khmer Languages Database, Kui, Pra1978 C:1303 "mmlɑ̤ː — what; what? | Kui Pra1978:C:1303" http://sealang.net/monkhmer/dictionary/; IPA: source phonemic transcription; breathy mark dropped in IPA per row convention
+    dlg: ["туок", "tuok"],  // English Wiktionary, entry 'туок' (Dolgan) "Dolgan туок (tr=tuok) — Pronoun: # (interrogative pronoun) what" https://en.wiktionary.org/wiki/туок; IPA: Wiktionary transliteration tuok; Dolgan Cyrillic is phonemic and the row reads уо as /uo/ (fire уот /uot/)
+    khw: ["کیاغ", "kjaɣ"],  // English Wiktionary, entry 'کیاغ' (Khowar), citing Bashir's Khowar dictionary "Khowar کیاغ (tr=kyaġ) — Pronoun: # (interrogative) what. Related to کا. Ref: R:khw:Bashir" https://en.wiktionary.org/wiki/کیاغ; IPA: Wiktionary transliteration kyaġ (y = /j/, ġ = /ɣ/; the row writes غ as /ɣ/, e.g. water اُوغ /uɣ/)
+    p_aav: ["*məh", "məh"],  // Peiros, Austroasiatic etymology database (StarLing aaet), citing Shorto S-296; also Sidwell & Rau 2015 via ABVD Proto-Austroasiatic (lang 1561) "Proto-Austro-Asiatic: *mǝh ; Meaning: what ; Proto-Katuic: EK *mǝh ; Khmer: maoh < OK mah ; Proto-Khmu: *mǝh ; References: S-296 | ABVD 1561 188_what *məh" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/aas/aaet&first=1&text_meaning=what&method_meaning=substring; IPA: reconstruction notation as printed (two sources agree)
+    egy: ["𓇋𓍱𓈙𓋴𓏏𓀁", "iʃeset"],  // English Wiktionary Egyptian jšst (kaikki dump), head i-V6:S-s-t-A2 "jšst pron — interrogative stressed ('independent') pronoun: what? From jḫ ('what') + st; pronunciation /iʃɛsɛt/" https://en.wiktionary.org/wiki/jšst; IPA: Egyptological pronunciation from the entry, e for ɛ as in the row (pesedʒ, neb)
   }
 };

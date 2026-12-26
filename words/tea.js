@@ -842,6 +842,7 @@ WORDS.tea = {
     tly: "cha",
     tab: "cha",
     lld: "te",
+    pmy: "te",
   },
   // Route marker shown on each tea label (this concept only): which trade
   // route the word travelled. Localized; falls back to en.
@@ -1704,5 +1705,6 @@ WORDS.tea = {
     tly: ["çay", "tʃaj"],  // ru.wiktionary (kaikki ruwiktionary) Талышский чај "чај (noun) :: чай"; IPA: Soviet Cyrillic Talysh чај transliterated to the row's Latin script (ç=tʃ, y=j as in çoki /tʃoki)
     tab: ["чай", "tʃaj"],  // Russian Wiktionary 'чай' translation table "|tab={{с|tab|чай}} (same word as Russian)" https://ru.wiktionary.org/wiki/чай; IPA: regular Cyrillic orthography (ч=/tʃ/, й=/j/)
     lld: ["té", "te"],  // Vocabolar dl ladin leterar, Wikisource, entry té "té Ⓔ it. tè / dt. Tee ... grd. té ... Ⓘ tè Ⓓ Tee" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/T; IPA: é=/e/ as in the row's dé /de/
+    pmy: ["te", "tɛ"],  // Kluge, A grammar of Papuan Malay (2017) "te ‘tea’" https://langsci-press.org/catalog/book/78; IPA: Regular orthography, monosyllable. [verifier: The word is confirmed: the word list has 'te ˈtɛ n tea', and the syllable table gives phonemic ˈ/tɛ/ ‘tea’. The source vowel is /ɛ/, so the IPA becomes tɛ, with]
   },
 };

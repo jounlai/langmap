@@ -355,6 +355,9 @@ WORDS.jellyfish = {
     hai: "plain",
     rsk: "medusa",
     tkl: "plain",
+    pt_ao: "medusa",
+    tet: "plain",
+    dtp_kzj: "plain",
   },
   family2: {
     pt: "medusa",
@@ -666,5 +669,8 @@ WORDS.jellyfish = {
     hai: ["g̱áayuu tsʼahwáldaangaa", "ɢɑ́ːjuː tsʼahwáldaːŋaː"],  // Jordan Lachler, Dictionary of Alaskan Haida (Sealaska Heritage Institute 2010), ANLA HAA004L2010, p.108 "g̱áayuu ts'ahwáldaangaa n-cpd. jellyfish DEF: g̱áayuu ts'ahwáldaangaa(gaa)y." https://uafanlc.alaska.edu/Online/HAA004L2010/Haida_dictionary.pdf; IPA: Row's Alaskan Haida orthography: g̱=ɢ, áa=ɑ́ː, uu=uː, ng=ŋ, aa=aː (cf. row tsʼáanuu tsʼɑ́ːnuː, g̱ándl ɢándl)
     rsk: ["медуза", "mɛˈduza"],  // English Wiktionary, jellyfish, translation table (Pannonian Rusyn) "* Pannonian Rusyn: {{t|rsk|медуза|f}}" https://en.wiktionary.org/wiki/jellyfish; IPA: Regular Pannonian Rusyn Cyrillic with fixed penultimate stress, as in row вода /ˈvɔda; е=ɛ
     tkl: ["pakipaki", "pakipaki"],  // POLLEX-Online, Tokelauan (Simona, Sma), CP.PAKI-PAKI "CP.PAKI-PAKI | Pakipaki | A stinging jellyfish | (Sma)" https://pollex.eva.mpg.de/language/tokelau/; IPA: regular orthography; surface = IPA
+    pt_ao: ["medusa", "mɨˈduzɐ"],  // en.wiktionary medusa (Portuguese), via kaikki.org; pt row 'alforreca / medusa' "medusa noun — medusa (non-polyp form of a cnidarian); IPA /mɨˈdu.zɐ/ (Portugal)" https://en.wiktionary.org/wiki/medusa; IPA: Wiktionary Portugal IPA; I chose medusa because alforreca is Portugal-specific
+    tet: ["anin-teen", "aninteːn"],  // Portuguese Wiktionary Tétum entry anin-teen; also Polish Wiktionary tetum entry anin-teen (both via kaikki.org) "pt: anin-teen (noun) — medusa, água-viva; pl: anin-teen (rzeczownik) — meduza" https://kaikki.org/ptwiktionary/T%C3%A9tum/index.html; IPA: Tetum orthography as in the row: ee = /eː/ (bee /beː/); hyphenated compounds written run together in IPA (bee-lihun /beːlihun/)
+    dtp_kzj: ["bohung / tampai", "bohuŋ / tampai"],  // SIL Webonary, Kadazan dictionary (kadazan), entries bohung and tampai "bohung — jellyfish, obor-obor; tampai — jellyfish, obor-obor" https://cloud-api.webonary.org/v1/search/entry/kadazan?text=jellyfish; IPA: row orthography rule: ng=ŋ (row: tuhang /tuhaŋ, bouvang /bouvaŋ); other letters as written
   },
 };

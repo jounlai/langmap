@@ -1231,6 +1231,7 @@ WORDS.black = {
     omc: "plain",
     xlu: "plain",
     p_kor: "kamta",
+    yug: "plain",
   },
   family2: {
     rmt: "kala",
@@ -2538,5 +2539,6 @@ WORDS.black = {
     omc: ["chafka", "tʃafka"],  // Middendorf (1892), as given in Urban (2021) Lexis 50(2), Cuadro 1. Carrera's column is empty for this word "black | negro | Montjoy <Chafca> | De la Carrera (1644) — | Middendorf (1892) <chafka> | Lehmann (1931) <fāk>, <tšā́fkă>, <chafca> | Brüning (2004) <cháfko>, <ts̆áfko>" https://www.redalyc.org/journal/126/12678200002/html/; IPA: ch = /tʃ/, as in the row (woman mecherræc /metʃeræk, we mæich /mæitʃ). Lehmann's tšā́fkă confirms the reading
     xlu: ["dakkui-", "ˈdakːui"],  // IE-CoR (lexibank/iecor), Luvian, meaning 'black' "'black | dakkui- | native da-ak-ku-ú-i-iš (CL)'" https://raw.githubusercontent.com/lexibank/iecor/master/cldf/forms.csv; IPA: Row convention: double consonant as length, initial stress (row tummant- → ˈtumːant)
     p_kor: ["*kəm-", "kəm"],  // StarLing Korean etymology database (koret, EDAL), citing Liu 48, HMCH 278, KED 101 "Proto-Korean: *kǝ̄m- Meaning: black Russian meaning: черный Modern Korean: kǝ̄m-, k:ǝ̄m-, kām-, k:ām- Middle Korean: kǝ̄m-, kǝ̀m-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=black&method_meaning=substring; IPA: Length dropped; ǝ written ə as in the row (*sjǝ̄m → *syəm/sjəm)
+    yug: ["тум", "tum"],  // Starostin, Yeniseian etymology database (StarLing yenet), entry Proto-Yenisseian *tum-, citing ССЕ 289, Werner 2, 296 "Proto-Yenisseian: *tum- ; Meaning: black ; Ket: tūm ; Yug: tum ; Kottish: thum" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/yenisey/yenet&first=1&text_meaning=black&method_meaning=substring; IPA: database transcription; Cyrillic by row's rules
   },
 };

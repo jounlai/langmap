@@ -1092,6 +1092,8 @@ WORDS.tomorrow = {
     kaw: "morning",
     ptai: "phruk",
     p_dra: "nal",
+    ruq: "morning",
+    rmf: "plain",
   },
   routes: {
     morning: {"color":"#ea580c","emoji":"🌄","en":"the morning · dawn","ja":"朝・夜明け","ko":"아침 · 새벽","zh":"早晨 · 黎明","yue":"朝早 · 天光","vi":"buổi sáng · bình minh","th":"ยามเช้า · รุ่งอรุณ","id":"pagi · fajar","hi":"सुबह · भोर","de":"der Morgen · die Frühe","fr":"le matin · l'aube","it":"il mattino · l'alba","es":"la mañana · el alba","pt":"a manhã · a alvorada","ru":"утро · рассвет","uk":"ранок · світанок","ar":"الصباح · الفجر","he":"הבוקר · השחר","sw":"asubuhi · alfajiri"},
@@ -2138,5 +2140,7 @@ WORDS.tomorrow = {
     kaw: ["ꦆꦚ꧀ꦗꦶꦁ", "iɲdʒiŋ"],  // Zoetmulder, Old Javanese–English Dictionary (1982), via SEAlang OJED, entry iñjiṅ 695:2 "iñjiṅ, eñjiṅ, eñjaṅ 695:2 morning; the next morning, tomorrow" http://sealang.net/ojed/search.pl?service=entry&form=short&facet=head&query=i%C3%B1ji%E1%B9%85; IPA: ñ = ɲ, j = dʒ (row ɡadʒa / modʒar), final ṅ = ŋ written with cecak like the row's aŋiduŋ ꦄꦔꦶꦢꦸꦁ
     ptai: ["*ɟm̩.ruk", "ɟm̩ruk"],  // Pittayaporn 2009, Table 5-27 (Etyma with PT *uk); glossary index 'tomorrow' "Table 5-27 Etyma with PT *uk — Gloss ‘bone’ ‘loom’ ‘tomorrow’ / PT *C̥.dukD *trukD *ɟm̩.rukD / SI du:kDL1 hu:kDL1 pʰru:ŋDL2" https://ecommons.cornell.edu/server/api/core/bitstreams/891c300b-5f3f-40ad-ab14-147911ca58c1/content; IPA: Reconstruction as printed; tone letter dropped; specified presyllable kept and joined in IPA following the row's convention (*p.taːj /ptaːj)
     p_dra: ["*nāḷ-", "naːɭ"],  // Starostin, Tower of Babel Dravidian etymology database (/data/drav/dravet), based on DEDR "Proto-Dravidian: *nāḷ- Meaning: day; tomorrow. Proto-South Dravidian: *nāḷ-; Proto-Telugu: *nāḷ-; Proto-Gondi-Kui: *nāḷ-; Proto-North Dravidian: *nēl-ā" https://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Cdrav%5Cdravet&first=1&text_meaning=tomorrow&method_meaning=substring; IPA: Reconstruction notation. ā is written aː and ḷ is written ɭ, matching the row's *nāl /naːl and *uṇ /uɳ
+    ruq: ["moini", "ˈmojni"],  // Th. Capidan, Meglenoromânii III: Dicționar meglenoromân (1935), p. 194 (scan at ebib.inst-puscariu.ro) "Mói̯ni adv. Mâine. [Şi: mǫni adv.; mói̯nista adv. = a doua zi ...] — Din lat. mane, (arom. mine)." https://ebib.inst-puscariu.ro/bibliotecadigitala/bibliotecamuzeistilor/pdf/475950-BJC-Meglenoromanii-vol-3-Capidan-sa.pdf; IPA: Capidan's notation: the acute marks stress and i̯ marks a non-syllabic i, so /ˈmojni/. This parallels the row's existing cǫini /ˈkɔjni/. I checked the headword on the page image: o with an acute and no ogonek.
+    rmf: ["sartti", "ˈsartːi"],  // Giellatekno lang-rmf adverbs.lexc + Opetushallitus 'Džaha – lähdetään' chapter 3 "lexc: sartti adv "huomenna" ; OPH ch.3: Kuuntelutehtävän oikea vastaus on c) huomenna (sartti). Me aaȟȟaa aro skoola divisesko tiija / aka diives / sartti." https://www.oph.fi/fi/oppimateriaali/romanikieli/dzaha-lahdetaan/kirjan-luvut/3-luku; IPA: Regular row orthography: tt = geminate, initial stress
   },
 };

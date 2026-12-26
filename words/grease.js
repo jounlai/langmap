@@ -670,6 +670,21 @@ WORDS.grease = {
     ude: "plain",
     khq: "plain",
     kaw: "plain",
+    afb: "sahm",
+    ko_bus: "plain",
+    ko_jl: "plain",
+    bo: "plain",
+    ngl: "plain",
+    mfe: "crassus",
+    xsr: "plain",
+    bsk: "plain",
+    rm: "crassus",
+    hsb: "taukas",
+    hts: "plain",
+    uby: "plain",
+    okz: "plain",
+    vi_mid: "meh",
+    uga: "plain",
   },
   family2: {
     lt: "taukas",
@@ -1314,5 +1329,20 @@ WORDS.grease = {
     ude: ["имо", "imo"],  // Robbeets et al. 2021 (lexibank robbeetstriangulation), Udihe "Udihe | fat (n.) | imo" https://github.com/lexibank/robbeetstriangulation; IPA: Source phonemic form, plain Cyrillic letters
     khq: ["maani", "maːni"],  // lexibank hantganbangime (Heath 2005), Koyra Chiini "Songhai_Kiini | 84_fatorganicsubstance | má:ní" https://github.com/lexibank/hantganbangime; IPA: Source IPA; long vowel written doubled as in the row (nuune /nuːne/), tones dropped
     kaw: ["ꦮꦸꦢꦸꦏ꧀", "wuduk"],  // en.wiktionary Old Javanese wuduk (kaikki extract) "wuduk (noun): fat, grease" https://en.wiktionary.org/wiki/wuduk; IPA: Regular romanization, written in Javanese script with a final virama as the row does. d is taken as dental ꦢ
+    afb: ["شحم", "ʃaħm"],  // Feghali, Gulf Arabic (archive.org), lexicon "šaḥm شحم n. (pl. šuḥuum) fat; grease; lard [OCR: Jahm]" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Lexicon transcription šaḥm (the OCR has the Arabic script شحم): š = ʃ, ḥ = ħ
+    ko_bus: ["기럼", "kiɾʌm"],  // 우리말샘 (opendict.korean.go.kr), entry 기럼「003」 "기럼 「003」 「명사」 「방언」 ‘기름’의 방언(경상, 평안, 중국 요령성, 중국 흑룡강성)." https://opendict.korean.go.kr/search/searchResult?query=기럼; IPA: Regular hangul reading. The standard ko grease cell is 기름 = kiɾɯm, and the row writes ㅓ as ʌ. 경상 covers Busan.
+    ko_jl: ["지름", "tɕiɾɯm"],  // 우리말샘 (opendict.korean.go.kr), entry 지름「004」 "지름 「004」 「명사」 「방언」 ‘기름’의 방언(강원, 경북, 전북, 제주)." https://opendict.korean.go.kr/search/searchResult?query=지름; IPA: Regular hangul reading, the same as the existing ko_jeju grease cell 지름 = tɕiɾɯm. 전북 is in Jeolla.
+    bo: ["སྣུམ", "num˥"],  // English Wiktionary སྣུམ (Tibetan), refs THL 113479 and Goldstein 2001 p.636 "Wiktionary: སྣུམ 'oil, grease', Lhasa /num˥˥/; Bell: 'Grease … tshi'lu. Do. liquid … num-tsi.'" https://en.wiktionary.org/wiki/སྣུམ; IPA: Lhasa IPA /num˥˥/ from Wiktionary, shortened to the row's single high-tone letter (སྐྲ = ʈʂa˥, གནམ = nam˥). [verifier: Reopened: Tibetan noun glossed 'oil, grease'. The rendered page gives Lhasa /num˥˥/, and the cell shortens this to a single ˥ as the row does (pymu˥, ɕa˥). I di]
+    ngl: ["makhurwa", "makʰuɾwa"],  // SIL Webonary Lomwe–English dictionary (lomwe) "makhurwa | 1 | n | oil ; makhurwa | 2 | n | cooking fat" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=fat; IPA: Row rule: kh = kʰ, r = ɾ
+    mfe: ["lagres", "laɡʁes"],  // Rosetta Project, Mauritian Creole Swadesh List (archive.org rosettaproject_mfe_swadesh-1) "fat (n.): lagres" https://archive.org/details/rosettaproject_mfe_swadesh-1; IPA: Phonemic Mauritian orthography; row r = ʁ (bwar /bwaʁ), e = e (lezo /lezo)
+    xsr: ["སྣུམ་རྩི", "numtsi"],  // Tournadre et al., Sherpa-English and English-Sherpa Dictionary (2009), English-Sherpa p.173 "grease སྣུམ་རྩི། nûmtsi, (for hair oil) མགོའ་ཡབ། gooyap" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Source transcription. Tone mark dropped, as the row does. Tibetan read from the page image.
+    bsk: ["bes", "bes"],  // Burushaski Barken – Burushaski Dictionary (2023) "bes: [bes] x.SG .N. fat "busee beso sucum bi." The cat is eating fats. (sem. domains: 2.1 Body.)" https://archive.org/details/burushaski-barken-burushaski-dictionary; IPA: Bracketed phonetic form [bes] in the source.
+    rm: ["grass", "ɡras"],  // English Wiktionary, entry 'grass' (Romansh section) and translation table for 'fat' "Romansh: grass — From Latin crassus. Compare French graisse. Noun, m. # fat / translations of fat (noun): Romansh: grass" https://en.wiktionary.org/wiki/grass#Romansh; IPA: Regular Rumantsch Grischun spelling: g = ɡ, a = a, final ss = s. No stress mark needed for a one-syllable word, the same as the row's aua /awa, fieu /fjew.
+    hsb: ["tuk", "tuk"],  // English Wiktionary, translation table of 'fat' (noun, substance) "Upper Sorbian: tuk m, tučno n" https://en.wiktionary.org/wiki/fat#Translations; IPA: Regular Upper Sorbian spelling: t u k = /tuk/, a one-syllable word. It is cognate with Czech tuk 'fat' (Wiktionary Czech entry). The only lead is a translation table, so a verifier should confirm it in a Sorbian dictionary. soblexx.de was behind a robot check and could not be opened.
+    hts: ["hizza", "ɦitsʼa"],  // English Wiktionary, entry 'hizza' (Hadza) "Pronunciation: IPA /ɦitsʼa/ — Noun: # fat (fem = a lot of fat, fem. pl = prepared fat). cf. Iraqw-Gorowa yatsʼa 'belly fat'" https://en.wiktionary.org/wiki/hizza; IPA: IPA /ɦitsʼa/ given in the Wiktionary entry; matches the row (zz = tsʼ, initial h = ɦ as in hazzape /ɦatsʼape/)
+    uby: ["tχʷə", "tχʷə"],  // Starostin, Abkhaz-Adyghe etymology database (NCED), record PWC *rǝχʷǝ "Meaning: 1 butter (melted) 2 fat ... Ubykh: tχʷǝ 2 Comments: ... Ub. tχʷǝ is hardly a loan from AK because of semantic difference." http://starling.rinet.ru/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ccauc%5Cabadet&first=1&text_meaning=fat&method_meaning=substring; IPA: NCED transcription: χʷ = labialised uvular fricative, ǝ = ə.
+    okz: ["បរេង", "preːŋ"],  // Jenner 2009, A Dictionary of Pre-Angkorian Khmer, s.v. pareṅ "pareṅ /preːŋ/. [Ang. paryyaṅ ~ pareṅ; mod. ប្រេង preṅ /preːŋ/ 'n. oil' ...]. 1. n. Oil; grease, fat; lubricant. K.451N:7 (A.D. 680)"; IPA: Jenner's phonemic transcription. The surface writes the transliteration pareṅ in Khmer script.
+    vi_mid: ["mỡ", "məː˧ˀ˥"],  // Alexandre de Rhodes, Dictionarium Annamiticum Lusitanum et Latinum (1651), with the 1991 Vietnamese translation (archive.org 'tu-dien-viet-bo-la') "mỡ: ... butyrum aut pinguedo quaecunque (translation: 'MỠ : Vật mỡ béo, mỡ.')"; IPA: Regular spelling rule the row already uses: ơ = əː, and the ngã tone written ˧ˀ˥ as in the row's sữa ʂɨə˧ˀ˥ and mũi muj˧ˀ˥.
+    uga: ["𐎌𐎎𐎐", "ʃamnu"],  // English Wiktionary, Ugaritic 𐎌𐎎𐎐 (kaikki.org dump) "𐎌𐎎𐎐 • (šmn /šamnu/) noun: fat, oil. From Proto-Semitic *šamn-."; IPA: Vocalised transcription šamnu as given by the entry, with š written ʃ as in the row (ʔiʃʃatu). Wiktionary is the only source opened for this cell.
   }
 };

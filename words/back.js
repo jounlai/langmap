@@ -733,6 +733,25 @@ WORDS.back = {
     slr: "arka",
     p_dra: "plain",
     pmh: "prsth",
+    syl: "prsth",
+    bho: "prsth",
+    awa: "prsth",
+    mwr: "prsth",
+    ps: "plain",
+    wo: "plain",
+    umb: "plain",
+    din: "plain",
+    quc: "plain",
+    pnt: "plain",
+    dv: "plain",
+    to: "tuqa",
+    bxd: "plain",
+    chr: "plain",
+    ik: "plain",
+    pot: "plain",
+    bm: "plain",
+    el_kath: "plain",
+    xct_litpr: "plain",
   },
   family2: {
     it_dan: "skina",
@@ -1439,5 +1458,24 @@ WORDS.back = {
     slr: ["arxa", "ɑrχɑ"],  // English Wiktionary Salar entry arxa (kaikki.org Salar dump) "arxa noun /ɑrχɑ/: back" https://en.wiktionary.org/wiki/arxa; IPA: Wiktionary IPA; same ɑ convention as the row (ama /ɑmɑ/)
     p_dra: ["*verin-", "verin"],  // Starostin, Tower of Babel Dravidian etymology (dravet) "Proto-Dravidian: *verin- Meaning: back; Proto-South Dravidian *vern-; Proto-Telugu *ven(n)-; Proto-Kolami-Gadba *ven; Proto-Gondi-Kui *ven-" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/drav/dravet&text_meaning=back&method_meaning=substring; IPA: reconstruction notation as printed
     pmh: ["पिट्ठ", "piʈːʰa"],  // Wiktionary Prakrit 𑀧𑀺𑀝𑁆𑀞 piṭṭha (kaikki.org Prakrit dump) "𑀧𑀺𑀝𑁆𑀞 (piṭṭha, पिट्ठ; alt. 𑀧𑀼𑀝𑁆𑀞, 𑀧𑀝𑁆𑀞) noun n. — back. From Sanskrit पृष्ठ pṛṣṭhá"; IPA: Regular Devanagari reading, aspirated geminate as in हत्थ hatːʰa
+    syl: ["পিঠ", "fiʈ"],  // English Wiktionary (via Kaikki.org Sylheti extract), entry ꠙꠤꠑ "ꠙꠤꠑ (noun) /ɸiʈ/ 'fiṭó' :: back" https://kaikki.org/dictionary/Sylheti/; IPA: Wiktionary IPA /ɸiʈ/; the row writes ɸ as f (পাতা fata, ফুল ful); Bengali-script spelling পিঠ as the row uses Bengali script
+    bho: ["पीठ", "piːʈʰ"],  // Wiktionary Appendix:Bhojpuri Swadesh list (also Eastern Indo-Aryan Swadesh lists) "88 back — पीठ (pīṭh)" https://en.wiktionary.org/wiki/Appendix:Bhojpuri_Swadesh_list; IPA: Regular Devanagari reading, as in the row: ई=iː, ठ=ʈʰ (ठंडा ʈʰəɳɖaː)
+    awa: ["पीठ", "piːʈʰ"],  // Wiktionary Appendix:Central Indo-Aryan Swadesh lists (Awadhi column), also Eastern Indo-Aryan lists "88 back — Awadhi पीठ (pīṭh)" https://en.wiktionary.org/wiki/Appendix:Central_Indo-Aryan_Swadesh_lists; IPA: Regular Devanagari reading as in the row: ई=iː, ठ=ʈʰ
+    mwr: ["पीठ", "piːʈʰ"],  // Wiktionary Appendix:Marwari Swadesh list "88 back — pīṭh" https://en.wiktionary.org/wiki/Appendix:Marwari_Swadesh_list; IPA: Transliteration pīṭh → Devanagari पीठ; ī=iː, ṭh=ʈʰ (the row's style)
+    ps: ["شا", "ʃɑ"],  // Wiktionary Appendix:Pashto Swadesh list "88 back — شا (ʃā) /ʃɑ/" https://en.wiktionary.org/wiki/Appendix:Pashto_Swadesh_list; IPA: Source IPA /ʃɑ/; the row writes ā as ɑ (asˈmɑn)
+    wo: ["ganaaw", "ɡanaːw"],  // French Wiktionary (Wiktionnaire) via Kaikki frwiktionary Wolof extract, entry ganaaw "ganaaw (nom) :: Le dos." https://kaikki.org/frwiktionary/Wolof/; IPA: Phonemic Wolof spelling: doubled vowel = long (row: baax baːx, yaay jaːj)
+    umb: ["onyima", "oɲima"],  // Sanders & Fay, Vocabulary of the Umbundu Language (1885), Google Books scan (archive.org vocabularyumbun00faygoog) "Back, onyima. Back (between shoulders), okatalakumbi." https://archive.org/details/vocabularyumbun00faygoog; IPA: row writes ny as ɲ (enyulu /eɲulu)
+    din: ["ciëën", "tʃieːn"],  // English-Dinka Dictionary (draft 2006), p.22 (archive.org englishdinkadictionary) "back — ciëën n. back." https://archive.org/details/englishdinkadictionary; IPA: read from the page image; row writes c as tʃ, a doubled vowel as long, and leaves out the diaeresis in IPA (këpiiny /kepiːɲ)
+    quc: ["ij", "ix"],  // Allen J. Christenson, K'iche'-English Dictionary (FAMSI) "ij<aj> (n) back; skin; covering; measles; shell; cover (book); spine (book)" http://www.famsi.org/mayawriting/dictionary/christenson/quidic_complete.pdf; IPA: Orthography rule the row already uses: j = /x/ (jaʼ /xaʔ/, jolom /xolom/). English Wiktionary has the same word in the old spelling: ih 'back (anatomy)'.
+    pnt: ["πλάτη", "ˈplati"],  // linguapontica.gr Ηλεκτρονικό Λεξικό της Ποντιακής, entry πλάτη (η), source: Λεξικό της Ποντιακής Διαλέκτου Στάθη Αθανασιάδη (Γεροστάθη) "πλάτη (η) [Ουσιαστικό] Γραφή στην Ποντιακή: πλάτη Προφορά: πλάτη ... Παράδειγμα: Εβάλανε σην πλάτη του του μύλου το λιθάριν. Συνώνυμα: ναπλάτ, ράχα" https://linguapontica.gr/word/?id=5705; IPA: The dictionary gives the pronunciation as «πλάτη». The IPA follows the regular Greek-script reading the row already uses (e.g. ραχίν /raˈʃin/, νερόν /neˈron/).
+    dv: ["ބުރަކަށި", "buɾakaʂi"],  // F. Abdulla & M. O'Shea, English–Dhivehi / Dhivehi–English Dictionary (2005), archive.org text "back, n, burakashi ... burakashi, n, back"; IPA: The source gives the romanisation burakashi. The Thaana spelling and IPA follow the row's regular rules: ށ = /ʂ/ (ކަށި /kaʂi/ 'bone') and ރ = /ɾ/.
+    to: ["tuʻa", "tuʔa"],  // POLLEX-Online, entry EO *tuqa.1a 'Back (body part)', Tongan reflex from Churchward 1959 Tongan Dictionary (Cwd); Martin (Mar) as second witness "Description: Back (body part) ... Tongan | Tuʔa | Back | (Cwd); Tongan | Tooa | The back, the loins; behind; external | (Mar)" https://pollex.eva.mpg.de/entry/tuqa.1a/; IPA: Pollex phonemic transcription Tuʔa; the row writes ʻ as ʔ (taʻu /taʔu/)
+    bxd: ["kauŋ55 tɔ̱̃35", "kauŋ˥˥ tɔ̱̃˧˥"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL item 0091; also Dai 1989 Bola "Bola (Luxi) | kauŋ⁵⁵tɔ̱̃³⁵ | back | TBL 0091.32; Bola | kauŋ⁵⁵ tɔ̱̃³⁵ | back (body) | DQ-Bola 115" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&lexicon.gloss=back&languagenames.language=Bola; IPA: IPA and tones from the source. The underbar (tense voice) and nasalization are kept as the source gives them.
+    chr: ["ᎦᏐᎯ", "ɡasohi"],  // Cherokee-English Dictionary online (cherokeedictionary.net; CED/Feeling, CWL, Cherokee Nation medical list) "ᎦᏐᎯ gasohi — back (noq; cwl; ncmed 'anatomy'); CED ᎦᏐᎯᎢ ga2so.2hi4?i 'his back'" https://www.cherokeedictionary.net/jsonsearch/en/back; IPA: Romanization as the row writes it (tones dropped; single tone digits = short vowels)
+    ik: ["tunu", "tunu"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL 2012), archive.org djvu text "tunu n. 1) loin; rear of human body. 2) back area of anything. / English index: back area n. tunu" https://archive.org/details/inupiatuneskimodictionary; IPA: Regular Inupiaq orthography; every letter matches its IPA symbol
+    pot: ["pekwen", "pəkwən"],  // Potawatomi Language Dictionary (Citizen Potawatomi Nation) "back | Noun | pekwen; back hurts his/hers | VAI | déwpekwene; back fat (human) | Noun | pekwen gishgamwen" https://www.potawatomidictionary.com/; IPA: Regular row orthography: e = ə
+    bm: ["kɔ", "kɔ"],  // French Wiktionary, Bambara entry kɔ (kaikki.org frwiktionary extract) "kɔ — nom — dos." https://fr.wiktionary.org/wiki/k%C9%94; IPA: Regular Bambara orthography, tones dropped as the row does (furu /furu/)
+    el_kath: ["νῶτον", "ˈnoton"],  // en.wiktionary νῶτον (Ancient Greek; the learned form used in the row's Katharevousa register) "'νῶτον (nôton) n ... back (the rear part of the body)'; IPA '(10th CE Medieval) /ˈno.ton/'" https://en.wiktionary.org/wiki/νῶτον; IPA: Wiktionary's later-Greek IPA /ˈno.ton/ matches the row's modern-pronunciation style (e.g. ἵππος /ˈipos).
+    xct_litpr: ["སྒལ་པ", "kɛːpa"],  // en.wiktionary སྒལ་པ (Tibetan) "'སྒལ་པ (sgal pa) back (rear of the body)'; '(Lhasa) IPA: /kɛː˩˨.paˑ/'" https://en.wiktionary.org/wiki/སྒལ་པ; IPA: Lhasa IPA from Wiktionary with the tone letters removed, as the row does (སྐར་མ /kaːma).
   }
 };

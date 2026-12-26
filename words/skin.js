@@ -746,6 +746,20 @@ WORDS.skin = {
     xqa: "teri",
     pban: "plain",
     p_kor: "plain",
+    th_isan: "nang",
+    lg: "plain",
+    ngl: "plain",
+    shu: "gild",
+    tem: "plain",
+    zne: "plain",
+    cbk: "plain",
+    enq: "plain",
+    gwc: "plain",
+    kfa: "plain",
+    ykg: "plain",
+    rmf: "plain",
+    chr: "plain",
+    uby: "plain",
   },
   family2: {
     rue: "koza",
@@ -1463,5 +1477,19 @@ WORDS.skin = {
     xqa: ["teri", "teri"],  // Starostin, Tower of Babel Turkic etymology (turcet), citing Mahmud al-Kashgari (MK) "Proto-Turkic: *dẹri Meaning: skin; Old Turkic: teri (OUygh.); Karakhanid: teri (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/turcet&text_meaning=skin&method_meaning=substring; IPA: the row's Latin transliteration reads as IPA letter for letter (qan /qan)
     pban: ["*-kóbá", "-kóbá"],  // Bantu Lexical Reconstructions 3 (BLR3), main reconstruction 1861 "MAIN | 1861 | *-kóbá | HH | N 3/4, 5/6, 7/8 | skin; strap; girdle | zones A B C D E F G J K L M R" https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr; IPA: BLR notation with tones (k&ob&a = kóbá, HH)
     p_kor: ["*kac", "katʃ"],  // StarLing Korean etymology database (koret, EDAL), citing KED 25, 63, 64, 896 "Proto-Korean: *kàč Meaning: skin Russian meaning: кожа Modern Korean: kaǯuk, sal-gat (sal-gačh-), (arch.) kat (kačh-) Middle Korean: kàčòk, kàčh (kàs)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=skin&method_meaning=substring; IPA: Pitch dropped and č written c / tʃ, as in the row's flower *koc /kotʃ (koret *kòč).
+    th_isan: ["หนัง", "naŋ˨˦"],  // Typhoon Isan Phonetic Dictionary 2025 "หนัง n a ŋ ˨˦" https://huggingface.co/datasets/typhoon-ai/isan-phonetic-dictionary; IPA: Typhoon Isan dictionary IPA. Meaning 'skin, hide' is the ordinary sense shared with Thai/Lao; esan108 only adds a separate homonym sense (jackfruit variety), so the reviewer should judge whether a separate meaning source is needed
+    lg: ["olususu", "olususu"],  // English-Luganda Dictionary, version 2.0 (archive.org item English-lugandaDictionary) "skin olususu, omubiri" https://archive.org/details/English-lugandaDictionary; IPA: Standard Luganda orthography (1947), where doubled letters mark length and single letters are short (Tucker's introduction to the 1952 Luganda-English dictionary); the row uses the same rule (amazzi /amaːzːi/)
+    ngl: ["nrapala", "nɾapala"],  // SIL Webonary Lomwe–English dictionary (lomwe) "nrapala | 1 | n | skin | synonym | nnyapara" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=skin; IPA: Row rule: r = ɾ (moro /moɾo)
+    shu: ["جلدة", "dʒilde"],  // Rosetta Project, Chadian Arabic Swadesh List (archive.org rosettaproject_shu_swadesh-1) "skin: ʤilde" https://archive.org/details/rosettaproject_shu_swadesh-1; IPA: Rosetta phonemic transcription
+    tem: ["a-reka", "areka"],  // Rosetta Project, Temne Swadesh List "skin: adɛ́r; skin: ɑ˗rékɑ" https://archive.org/details/rosettaproject_tem_swadesh-1; IPA: Rosetta transcription
+    zne: ["kpoto", "k͡poto"],  // Rosetta Project, Zande Swadesh List "skin: kpoto; skin: kpoto" https://archive.org/details/rosettaproject_zne_swadesh-1; IPA: Rosetta transcription; kp = k͡p
+    cbk: ["pellejo", "peˈʎeho"],  // English Wiktionary (via kaikki.org extract), Chavacano entry pellejo "pellejo (noun): skin (of humans, animals, and fruits)"; IPA: The entry itself has no IPA. The IPA comes from the Chavacano spelling rules that Wiktionary's own transcriptions show: ll = /ʎ/ (apellido /ʔapeˈʎido/, alla /aˈʎa/), j = /h/ (trabajo /tɾaˈbaho/, hijo /ˈiho/), stress on the penultimate syllable. The leading glottal stop is left out, as in the row's agua /ˈaɡwa/.
+    enq: ["yanungi", "januŋɡi"],  // SIL Webonary, Enga–English dictionary (enga), entry yanungi "yanungi yanǔngi var. yanu 1 n skin" https://cloud-api.webonary.org/v1/search/entry/enga?text=skin; IPA: row orthography rule: y=j, ng=ŋɡ (row: endangi /endaŋɡi, yaka /jaka); tone marks are not written in this row
+    gwc: ["لِیچ / چم", "liːtɕ / tɕɑm"],  // SIL Webonary, Gawri dictionary (gawri), entries لِیچ 2 and چم 1 "لِیچ 2 n جلد skin; چم 1 H nmasc چمڑا skin" https://cloud-api.webonary.org/v1/search/entry/gawri?text=skin; IPA: row rule: ِی = iː, چ = tɕ (row: چور /tɕoːr), an unmarked vowel = ɑ (row: رت /rɑt, کن /kɑn)
+    kfa: ["ತೋಲ್", "toːlɨ"],  // ಕೈಪುಡಿ ಪುಸ್ತಕ (ಕೊಡವ – ಕನ್ನಡ – ಇಂಗ್ಲಿಶ್), 2011, archive.org dli.language.0404 "ತೋಲ್ ಚರ್ಮ Skin (Kodava ತೋಲ್, Kannada ಚರ್ಮ); also listed as ತೋಲ್ (N) in the body-part section" https://archive.org/details/dli.language.0404; IPA: row rule: a final virama = ɨ (row: ನೀರ್ /niːrɨ, ತಿತ್ತ್ /tittɨ); ೋ = oː
+    ykg: ["сава", "sawa"],  // English Wiktionary, Northern (Tundra) Yukaghir 'сава' (from Proto-Yukaghir *sawa) "сава (sawa) noun — 1. skin 2. leather" https://en.wiktionary.org/wiki/%D1%81%D0%B0%D0%B2%D0%B0; IPA: The source's transliteration sawa matches the row's rule в→w (water лавйэ /lawje/)
+    rmf: ["mortši", "ˈmortʃi"],  // Giellatekno/GiellaLT Kalo Finnish Romani lexicon (lang-rmf, nouns.lexc) "mortši:mortš ANGRUSTI "nahka" ; (Finnish nahka = skin, hide)" https://github.com/giellalt/lang-rmf/blob/main/src/fst/morphology/stems/nouns.lexc; IPA: Regular row orthography: tš = tʃ (as tšeer /tʃeːr/), initial stress
+    chr: ["ᎤᏁᎦᎸ", "unekaʔlə̃"],  // Cherokee-English Dictionary online (cherokeedictionary.net; Cherokee Nation medical terms + CED/Feeling 1975) "ncmed | ᎤᏁᎦᎸ | unegalv | skin | anatomy; CED ᎤᏁᎦᎸᎢ u1ne3ga.2?lv4?i 'his skin'" https://www.cherokeedictionary.net/jsonsearch/en/skin; IPA: CED tone transcription gives the glottal stop (?) before lv; v = ə̃ as in the row; tones dropped as the row does
+    uby: ["ćʷa", "tɕʰʷa"],  // English Wiktionary, entry цәа (Ubykh), citing Vogt 1963 p. 100 "цәа noun: skin, leather. [tɕʰʷa], romanization cʷa" https://en.wiktionary.org/wiki/цәа; IPA: Wiktionary transcription [tɕʰʷa]. The same value appears in the row's tɕʰʷaʒʷa. [verifier: Word, meaning ('skin, leather') and IPA [tɕʰʷa] confirmed. The romanization on Wiktionary is ćʷa, not cʷa. The row also writes tɕʰ as ć (poop ćxə, spit ćʷaŝx), ]
   }
 };

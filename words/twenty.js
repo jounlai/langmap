@@ -1062,6 +1062,11 @@ WORDS.twenty = {
     pkar: "base",
     p_sit: "plain",
     pmh: "fused",
+    pmy: "tens",
+    gcf: "base",
+    her: "tens",
+    fax: "fused",
+    wls: "tens",
   },
   family2: {
     ho: "fused",
@@ -2066,5 +2071,10 @@ WORDS.twenty = {
     pkar: ["*oć-", "ots"],  // Starostin, Tower of Babel, Kartvelian database (kartet); ЭСКЯ 151, EWK 271 "Proto-Kartvelian: *oć- ; English meaning: twenty ; Georgian: oc- ; Megrel: eč- ; Laz: eč-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/kart/kartet&first=1&text_meaning=twenty; IPA: reconstruction; ć → ts as in the row (burn *ć̣w- → tsʼw)
     p_sit: ["*m-kul", "m-kul"],  // Wiktionary Reconstruction:Proto-Sino-Tibetan/m-kul, citing Matisoff STEDT, Mortensen 2012, Benedict 1972 "Proto-Tibeto-Burman: *m-kul (Matisoff, STEDT; Mortensen, 2012) ... Numeral: twenty" https://en.wiktionary.org/wiki/Reconstruction:Proto-Sino-Tibetan/m-kul; IPA: STEDT notation like the row (*g-nis → ɡ-nis); note the source labels it PTB with the PST form marked '?'
     pmh: ["वीस", "ʋiːsa"],  // Wiktionary/Kaikki Prakrit 𑀯𑀻𑀲 (vīsa) "𑀯𑀻𑀲 (vīsa, वीस) num: twenty" https://en.wiktionary.org/wiki/𑀯𑀻𑀲; IPA: transliteration; v → ʋ as in the row (वाय ʋaːja)
+    pmy: ["dua pulu", "ˈdua ˈpulu"],  // Kluge 2017, A grammar of Papuan Malay, numeral table §5 + lexicon appendix "20 dua pulu 'two tens'; lexicon: dua ˈdu.a num.c two; pulu ˈpu.lu num.c tens" https://langsci-press.org/catalog/book/78; IPA: Source IPA for each part (lexicon appendix)
+    gcf: ["ven", "vɛ̃"],  // French Wiktionary 'ven' (créole guadeloupéen) "'''ven''' {{pron|vɛ̃|gcf}} — Vingt." https://fr.wiktionary.org/wiki/ven; IPA: Source pronunciation
+    her: ["omirongo vivari", "omiroŋɡo vivari"],  // Kolbe 1883, An English-Herero Dictionary (archive.org 11646920bsb) "Twenty, a. Omirongo vivari." https://archive.org/details/11646920bsb; IPA: Row rule: ng = ŋɡ (ongu /oŋɡu/); other letters as written.
+    fax: ["vinti", "ˈbinti"],  // Valeš, Diccionariu de A Fala (2022) "vinti adj., m. y f. [LMV] veinte."; IPA: Row orthography rule: v→/b/ (row ventu /ˈbentu/, novu /ˈnobu/)
+    wls: ["ʻuafulu", "ʔuafulu"],  // Rensch 1984, Dictionnaire wallisien-français (PL C-86) "ʻuafulu — adj. num. Vingt. ; ma conj. Et (pour les nombres) uafulu ma tolu (vingt et trois) vingt-trois"; IPA: Row orthography rule: ʻ→ʔ
   },
 };

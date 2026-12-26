@@ -717,6 +717,34 @@ WORDS.give = {
     fax: "deh",
     p_toc: "plain",
     juc: "bu",
+    afb: "ata2",
+    mai: "deh",
+    es_cr: "deh",
+    es_hn: "deh",
+    es_ni: "deh",
+    es_sv: "deh",
+    es_bo: "deh",
+    es_py: "deh",
+    pt_mz: "deh",
+    fr_sn: "deh",
+    nl_be: "geb",
+    kri: "geb",
+    dyu: "plain",
+    mos: "plain",
+    new: "plain",
+    tdd: "haw",
+    pnt: "deh",
+    mqy: "plain",
+    dar: "plain",
+    bzj: "geb",
+    kl: "plain",
+    tcs: "geb",
+    ygr: "plain",
+    yuy: "og",
+    peh: "og",
+    pqm: "plain",
+    wym: "geb",
+    qwc: "plain",
   },
   family2: {
     rw: "plain",
@@ -1411,5 +1439,33 @@ WORDS.give = {
     fax: ["dal", "dal"],  // Valeš, Diccionariu de A Fala (2022) "dar v.* dal [LMV]" https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version02_web_Nov2022.pdf; IPA: Infinitive in -l like the row's eat cumel /kuˈmel/; monosyllable
     p_toc: ["*āi-", "aːi"],  // English Wiktionary, Tocharian B ai- (ref. Adams, Dictionary of Tocharian B, pp. 106–107) "Cognate with Tocharian A e-, from Proto-Tocharian *āi-, from Proto-Indo-European *h₂ey- ('to give'). # to give"; IPA: ā = aː per row convention
     juc: ["bu", "bu"],  // Kane 1989, The Sino-Jurchen Vocabulary of the Bureau of Interpreters, via lexibank oskolskayatungusic (Jurchen 53_givev) "Jurchen-53_givev-1,,Jurchen,53_givev,bu,bu,b u,,Kane1989;Oskolskaya2021" https://raw.githubusercontent.com/lexibank/oskolskayatungusic/main/cldf/forms.csv; IPA: IPA from the lexibank segments. A bare stem, like the row's other verbs (jefu, umi, dedu).
+    afb: ["عطى", "ʕatˤa"],  // Feghali, Gulf Arabic: The Dialects of Kuwait, Bahrain, Qatar, UAE and Oman (Dunwoody 2008), lexicon; also Rosetta afb Swadesh List "ʕaṭa عطى imperf. yaʕṭii v.t. to give (OCR: 'Tata ... imperf. yaStii vr. to give'); Rosetta: 'give: -ʕatˁi'" https://archive.org/details/gulf-arabic-the-dialects-of-kuwait-bahrain-qatar-oman-with-lexicon-and-grammar; IPA: Feghali's transcription of the perfect 3ms. The row gives verbs in the perfect (كل kɑl, شرب ʃɑrɑb)
+    mai: ["देब", "deːb"],  // Yadav, Maithili-Nepali-English Dictionary "देब [deb] सः क्रिः दिनु vt. to give" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Regular Devanagari reading. The row's verbs are -ब forms (देखब deːkʰəb, खाएब kʰaːeb)
+    es_cr: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA /ˈdaɾ/; general Spanish verb, same cell as es_ar/es_gt/es_mx (monosyllable, no stress mark as row siblings)
+    es_hn: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA; general Spanish verb as es_gt/es_mx
+    es_ni: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA; general Spanish verb as es_gt/es_mx
+    es_sv: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA; general Spanish verb as es_gt/es_mx
+    es_bo: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA; general Spanish verb as es_pe/es_ar
+    es_py: ["dar", "daɾ"],  // en.Wiktionary dar (Spanish) via kaikki.org "dar verb … to give, to give out; to hand over; IPA /ˈdaɾ/" https://en.wiktionary.org/wiki/dar; IPA: Wiktionary IPA; general Spanish verb as es_ar/es_uy
+    pt_mz: ["dar", "daɾ"],  // en.Wiktionary dar (Portuguese) via kaikki.org "dar … verb … to give" https://en.wiktionary.org/wiki/dar; IPA: Same cell as pt parent ["dar","daɾ"]; pt_mz follows European-type IPA (row comer kuˈmeɾ, beber bɨˈbeɾ)
+    fr_sn: ["donner", "dɔne"],  // en.Wiktionary donner (French) via kaikki.org "donner verb … to give" https://en.wiktionary.org/wiki/donner; IPA: Standard French IPA /dɔne/, same cell as fr/fr_af/fr_ci
+    nl_be: ["geven", "ˈɣeːvən"],  // en.Wiktionary geven (Dutch) via kaikki.org "geven verb … to give; IPA /ˈɣeːvə(n)/" https://en.wiktionary.org/wiki/geven; IPA: Wiktionary IPA /ˈɣeːvə(n)/, written with -n as the row's komen ˈkoːmən, eten ˈeːtən
+    kri: ["gi", "ɡi"],  // Peace Corps Krio Language Manual, revised ed. (archive.org micro_IA41155169_0257) + GATITOS en_kri.tsv "Manual glossary: 'gi - to give'; 'Yu noh want foh gi - You don't want to give?'; GATITOS 'give gi'" https://archive.org/details/micro_IA41155169_0257; IPA: Krio phonemic spelling as row (drink driŋk)
+    dyu: ["di", "di"],  // SIL Webonary Dioula (Burkina Faso) dictionary + GATITOS en_dyu.tsv "di 1 [í] :: donner | give — 'He gave water to the cow'; GATITOS 'give di'" https://cloud-api.webonary.org/v1/search/entry/dioula-bf?text=donner; IPA: Dyula orthography, tones omitted as row (dun, min)
+    mos: ["kõ", "kõ"],  // SIL Webonary Mooré dictionary "kõ 1 [ò] :: donner, délivrer, fournir | give, to issue, to deliver — 'Je te donne de l'argent. I give you some money.'" https://cloud-api.webonary.org/v1/search/entry/moore?text=k%C3%B5; IPA: Mooré orthography, bare verb as row (dɩ, yũ, wa); tone omitted
+    new: ["बिये", "bije"],  // Rosetta Project, Newar Swadesh List; Kölver & Shresthacharya 1994, A Dictionary of Contemporary Newari "Rosetta: "give: byy"; Kölver: "tya biye, v.t. to give a loan"" https://archive.org/details/a-dictionary-of-contemporary-newari-by-ulrike-kolver-and-ishwarananda-shresthacharya; IPA: Kölver's biye with the row's -ye citation form (नये /nəje); regular Devanagari reading
+    tdd: ["ᥞᥭᥲ", "haj˧˩"],  // Luo Yongxian 1999, A Dictionary of Dehong (Pacific Linguistics C-145) ""/hai4/, 1. To give, to offer. ... ?au6 kaa3 hai4 man2. Take this and give (it) to him/her. 2. To allow, to permit"" https://openresearch-repository.anu.edu.au/items/01b96a46-0cf3-45ba-aa34-1023ad69c6a3; IPA: Luo tone 4 (low fall 31) = mark ᥲ, which the row writes ˧˩ (ᥑᥤᥲ xi˧˩); ᥭ = aj as in ᥜᥭᥰ faj˥
+    pnt: ["δίγω", "ˈðiɣo"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 1428; pontosnews.gr Pontic glossary ""δίγω [Ρήμα] Γραφή στην Ποντιακή: δίγω Προφορά: δίγω — δίνω"; pontosnews: "δίγω, ρ.: δίνω"" https://linguapontica.gr/word/?id=1428; IPA: Pronunciation field; δ = ð, γ = ɣ as in the row (νυχτερίδα /nixteˈriða, τρώγω /ˈtroɣo)
+    mqy: ["téi", "tei"],  // Rosetta Project, Manggarai Swadesh List ""give: tei"" https://archive.org/details/rosettaproject_mqy_swadesh-1; IPA: Rosetta form; full e spelled é (row mésé /mese)
+    dar: ["лугес", "luɡes"],  // Rosetta Project, Dargwa Swadesh List (archive.org rosettaproject_dar_swadesh-1) ""give: luges"" https://archive.org/details/rosettaproject_dar_swadesh-1; IPA: Infinitive in -ес like the row's укес /ukes (the list also has eat: ukes); Latin turned into Dargwa Cyrillic one letter at a time
+    bzj: ["gi", "ɡi"],  // Belize Kriol NT (ebible.org bzj), John 4:7 "JOH 4:7 'Pleez gi mi sohn waata fi jrink noh?' (Please give me some water to drink)" https://ebible.org/Scriptures/bzj_vpl.zip; IPA: Phonemic orthography; short i as in fish /fiʃ/
+    kl: ["tunniuppaa", "tunːiupːaː"],  // Giellatekno dict-kal-eng (Greenlandic–English dictionary, src/kaleng.xml) "tunniuppaa — gives it to someone (-mut); hands it over to someone (-mut)." https://github.com/giellalt/dict-kal-eng; IPA: Row orthography rule as in row kill toquppaa /toqupːaː/ (double consonant → ː, aa → aː)
+    tcs: ["gibi", "ɡibi"],  // Anna Shnukal 1988, Broken: An Introduction to the Creole Language of Torres Strait (Pacific Linguistics C-107), dictionary section "gibi v.t. (*gibe) [Eng. give] to give, lend. ... Gibi mai pensel! Give me my pencil!" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: Shnukal's phonemic orthography; row writes IPA = spelling with g→ɡ (row graun /ɡraun/)
+    ygr: ["mi", "mi"],  // G.L. Renck 1977, Yagaria Dictionary, with English Index (Pacific Linguistics C-37) "mi- v Vo to give. cf. ami- ; English index: give — ami-, mi-" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: Renck's phonemic orthography; row gives verb stems without hyphen (row eat de /de/)
+    yuy: ["og", "oɡ"],  // Nugteren 2011, Mongolic phonology and the Qinghai-Gansu languages (LOT 289), lexicon entry *ög- 'to give' "*ög- 'to give'. ... EYu og- B15, J96a." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: Phonemic transcription in the source, with B and J agreeing. Bare stem as the row cites verbs; g → ɡ as in the row (gedesən → ɡedesən).
+    peh: ["okə-", "okə"],  // Nugteren 2011, Mongolic phonology and the Qinghai-Gansu languages (LOT 289), lexicon entry *ög- 'to give' "*ög- 'to give'. ... BaoD okə- BL84a. BaoÑ ɵχ-, ɵk- CN16." https://www.lotpublications.nl/Documents/289_fulltext.pdf; IPA: Dahejia Bonan (BaoD, Buhe & Liu) transcription. The row is BaoD (wife uerə = BaoD uerə BL86a; come rə- = BaoD rə- BL83b) and writes verbs with a hyphen in the surface and none in the IPA.
+    pqm: ["milan", "milan"],  // Peskotomuhkati-Wolastoqey Language Portal (pmportal.org) dictionary "milan — verb ta+obj 40 — Definition: s/he gives it to h/ — Verb Stem: -mil- — Keywords: give" https://pmportal.org/dictionary/m/milan; IPA: Regular orthography, read letter for letter as in the row's mitsu /mitsu/ and opu /opu/; 3sg form like the row's other verbs
+    wym: ["gaon", "ɡaɔn"],  // Polish Wiktionary (język wilamowski), via kaikki.org plwiktionary extract "gaon (wilamowski) czasownik: 'dawać, dać; rozdawać, rozdać (karty)'" https://pl.wiktionary.org/wiki/gaon; IPA: Regular Wymysiöeryś spelling as the row reads it: ao = /aɔ/ as in aosa /ˈaɔsa/, faojer /ˈfaɔjɐ/; monosyllable without a stress mark, like śtejn /ʃtɛjn/
+    qwc: ["quy", "quj"],  // González Holguín, Vocabulario de la lengua general de todo el Peru llamada lengua qquichua (1608), Spanish–Quechua part, s.v. Dar (local OCR of the 1608 edition) "Dar. Ccuni."; IPA: The 1608 headword is the 1sg form ccuni 'I give', so the stem is qu- (written ccu-). The row gives verbs as the infinitive in -y, in normalised spelling with q and u (mikhuy /mikʰuj, upyay /upjaj, quri, qusa). That gives quy /quj/.
   }
 };

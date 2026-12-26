@@ -465,6 +465,16 @@ WORDS.bicycle = {
     bug: "plain",
     zdj: "plain",
     pqm: "plain",
+    bho: "two",
+    mai: "wheel",
+    ko_bus: "self",
+    ar_lb: "two",
+    ar_sy: "two",
+    cab: "two",
+    gwc: "plain",
+    dak: "plain",
+    kmh: "plain",
+    mnc: "plain",
   },
   family2: {
     de: "wheel",
@@ -884,6 +894,16 @@ WORDS.bicycle = {
         bug: "plain",
         zdj: "plain",
         pqm: "plain",
+        bho: "loan",
+        mai: "loan",
+        ko_bus: "loan",
+        ar_lb: "loan",
+        ar_sy: "loan",
+        cab: "loan",
+        gwc: "loan",
+        dak: "plain",
+        kmh: "plain",
+        mnc: "plain",
       },
       routes: {
         loan: {"color":"#2563eb","emoji":"📦","en":"borrowed whole from another language","ja":"ほかの言語から語をそのまま借りた","ko":"다른 언어에서 낱말을 그대로 빌림","zh":"整个词从别的语言借来","yue":"成個詞由第二種語言借返嚟","vi":"mượn nguyên từ từ ngôn ngữ khác","th":"ยืมทั้งคำจากภาษาอื่น","id":"dipinjam utuh dari bahasa lain","hi":"दूसरी भाषा से ज्यों का त्यों लिया गया","de":"ganz aus einer anderen Sprache entlehnt","fr":"emprunté tel quel à une autre langue","it":"preso tale e quale da un’altra lingua","es":"tomado entero de otra lengua","pt":"tomado inteiro de outra língua","ru":"заимствовано целиком из другого языка","uk":"запозичено цілком з іншої мови","ar":"كلمة مقترضة كما هي من لغة أخرى","he":"מילה שאולה כמות שהיא משפה אחרת","sw":"limekopwa zima kutoka lugha nyingine"},
@@ -1291,6 +1311,16 @@ WORDS.bicycle = {
         bug: "plain",
         zdj: "plain",
         pqm: "plain",
+        bho: "bicycle",
+        mai: "cycle",
+        ko_bus: "jitensha",
+        ar_lb: "bicycle",
+        ar_sy: "bicycle",
+        cab: "bicyclette",
+        gwc: "cycle",
+        dak: "plain",
+        kmh: "plain",
+        mnc: "plain",
       },
       routes: {
         bicycle: {"color":"#dc2626","emoji":"🚲","en":"English and French bicycle 'two wheels' (bicycle, beic, baiskeli)","ja":"英・仏 bicycle「二つの車輪」（bicycle、beic、baiskeli）","ko":"영어·프랑스어 bicycle '두 바퀴' (bicycle, beic, baiskeli)","zh":"英语和法语 bicycle“两个轮子”（bicycle、beic、baiskeli）","yue":"英文同法文 bicycle「兩個轆」（bicycle、beic、baiskeli）","vi":"tiếng Anh và tiếng Pháp bicycle 'hai bánh xe' (bicycle, beic, baiskeli)","th":"อังกฤษและฝรั่งเศส bicycle 'สองล้อ' (bicycle, beic, baiskeli)","id":"Inggris dan Prancis bicycle 'dua roda' (bicycle, beic, baiskeli)","hi":"अंग्रेज़ी-फ़्रांसीसी bicycle 'दो पहिए' (bicycle, beic, baiskeli)","de":"englisch und französisch bicycle „zwei Räder“ (bicycle, beic, baiskeli)","fr":"anglais et français bicycle « deux roues » (bicycle, beic, baiskeli)","it":"inglese e francese bicycle «due ruote» (bicycle, beic, baiskeli)","es":"inglés y francés bicycle «dos ruedas» (bicycle, beic, baiskeli)","pt":"inglês e francês bicycle «duas rodas» (bicycle, beic, baiskeli)","ru":"английское и французское bicycle «два колеса» (bicycle, beic, baiskeli)","uk":"англійське та французьке bicycle «два колеса» (bicycle, beic, baiskeli)","ar":"الإنجليزية والفرنسية bicycle «عجلتان» (bicycle، beic، baiskeli)","he":"אנגלית וצרפתית bicycle „שני גלגלים” (bicycle, beic, baiskeli)","sw":"Kiingereza na Kifaransa bicycle 'magurudumu mawili' (bicycle, beic, baiskeli)"},
@@ -1707,5 +1737,15 @@ WORDS.bicycle = {
     bug: ["sapéda", "sapeda"],  // GATITOS en_bug.tsv "bicycle sapéda" https://huggingface.co/datasets/FrancophonIA/gatitos/blob/main/data/en_bug.tsv; IPA: é = e (row mantéga manteɡa)
     zdj: ["bisikileti", "bisikileti"],  // French Wiktionary 'bicyclette' translation table (Comorian) "{{trad|zdj|bisikileti}}" https://fr.wiktionary.org/wiki/bicyclette; IPA: Regular Comorian orthography; all letters have their plain values.
     pqm: ["yalikopomut", "jalikopomut"],  // Peskotomuhkati-Wolastoqey Language Portal dictionary "yalikopomut, yalipokomut … I bought a bicycle. … bicycle" https://pmportal.org/search?query=bicycle; IPA: Row orthography; y = j
+    bho: ["बाइसिकिल", "baːisikil"],  // Arjun Tiwari, Bhojpuri-Hindi Shabdkosh, p. 332 "बाइसिकिल स्त्री० [अं०] साइकिल, द्विचक्रिका।" https://archive.org/details/bhojpuri-hindi-shabdkosh; IPA: Regular Devanagari reading, in the row's style (खाइल kʰaːil)
+    mai: ["साइकिल", "saːikil"],  // Yadav, Maithili-Nepali-English Dictionary; Kalyani Kosh (Maithili-English, 1999) "साइकिल [sa'ikil] ना. साइकिल n. bicycle; Kalyani Kosh 'saikil (E) ... bicycle'" https://archive.org/details/maithili-nepali-english-dictionary; IPA: Romanization in the source plus regular Devanagari reading
+    ko_bus: ["자전구", "tɕadʑʌnɡu"],  // 우리말샘 (opendict.korean.go.kr), entry 자전구「001」 "자전구 「001」 「명사」 「방언」 ‘자전거’의 방언(경남)." https://opendict.korean.go.kr/search/searchResult?query=자전구; IPA: Regular hangul reading in the row style: 지진 = tɕidʑin (ㅈ voiced between vowels), ㅓ = ʌ.
+    ar_lb: ["بسكليت", "bɪsɪˈkleːt"],  // German Wiktionary, Levantinisches Arabisch 'بسكليت' (refs Ref-apc-OTD p.93, Ref-apc-GT p.22) "بسكليت (Levantinisches Arabisch) — Umschrift bisiklēt, busuklēt; IPA {{apc-nord}} bɪsɪˈkleːt; Bedeutung: Fahrrad; Herkunft: von fr. bicyclette" https://de.wiktionary.org/wiki/بسكليت; IPA: IPA as given in de.wiktionary, labelled North Levantine (apc-nord, the Lebanon/Syria dialect group). A Beirut blog also notes that Lebanese say the French loan 'bicyclette' rather than darrāja. [verifier: de.wiktionary confirms: Fahrrad, IPA {{apc-nord}} bɪsɪˈkleːt, from French bicyclette. North Levantine includes Lebanon. The draft's second source is wrong: Engl]
+    ar_sy: ["بسكليت", "bɪsɪˈkleːt"],  // German Wiktionary, Levantinisches Arabisch 'بسكليت' (refs Ref-apc-OTD p.93, Ref-apc-GT p.22) "بسكليت — IPA {{apc-nord}} bɪsɪˈkleːt, bʊsʊˈkleːt; Bedeutung: Fahrrad" https://de.wiktionary.org/wiki/بسكليت; IPA: IPA as given in de.wiktionary for North Levantine (Syria/Lebanon). The source does not name Damascus specifically. [verifier: Same as ar_lb: the German Wiktionary North Levantine IPA covers Syria. The false English Wiktionary 'North Levantine' citation was removed. The ar_sy row uses ɪ]
+    cab: ["baiki", "baiki"],  // SIL Webonary, Garifuna (garifuna) — Diccionario de las lenguas de Honduras Español–Chortí–Garífuna… (Grf: Justa Aurelia Suazo, 2013), entry baiki "baiki … CVV-CV … Del fr. bicyclette … Vehículo de dos ruedas … Sustantivo … Bicicleta" https://cloud-api.webonary.org/v1/search/entry/garifuna?text=bicicleta; IPA: Garifuna orthography is phonemic and has no accent here; the row writes unaccented words as IPA letter for letter (osu /osu, ati /ati)
+    gwc: ["سیکٞل", "seːkal"],  // SIL Webonary, Gawri dictionary (gawri), entry سیکٞل "سیکٞل nmasc سائکل bicycle" https://cloud-api.webonary.org/v1/search/entry/gawri?text=bicycle; IPA: row rule: ی = eː, ٞ = a
+    dak: ["naíčʾigmiyaŋ", "naítʃʼiɡmijã"],  // fr.wiktionary 'naíčʼigmiyaŋ' (Dakota) "naíčʼigmiyaŋ (nom commun) : Bicyclette, vélo. — \na.ˈi.t͡ʃʼi.ɡmi.jã\" https://fr.wiktionary.org/wiki/naíčʼigmiyaŋ; IPA: dictionary IPA, written in the row's style (accent on the vowel, aŋ = ã)
+    kmh: ["witwit", "witwit"],  // Pawley & Bulmer 2011, A Dictionary of Kalam with Ethnographic Notes (Pacific Linguistics 630), English–Kalam finderlist "bicycle – witwit" https://openresearch-repository.anu.edu.au/handle/1885/209981; IPA: Kalam spelling with no consonant cluster that needs an epenthetic vowel; letters map straight to IPA
+    mnc: ["ᡶᡝᡥᡠᠵᡝᠨ", "fəxudʒən"],  // zh.wiktionary 'ᡶᡝᡥᡠᠵᡝᠨ' (滿語) "ᡶᡝᡥᡠᠵᡝᠨ 名詞 自行車 [fə.χu.t͡ʃən]" https://zh.wiktionary.org/wiki/ᡶᡝᡥᡠᠵᡝᠨ; IPA: dictionary IPA, written in the row's style (ᡥ = x as in ᠵᡠᡥᡝ /dʒuxə/, ᠵ = dʒ as in ᡠᠵᡠ /udʒu/)
   }
 };

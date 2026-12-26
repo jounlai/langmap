@@ -696,6 +696,11 @@ WORDS.potato = {
     kmb: "papa",
     ik: "other",
     mns: "other",
+    xsr: "other",
+    tcs: "papa",
+    ygr: "other",
+    bxd: "other",
+    piu: "other",
   },
   family2: {
     zh_tj: "other",
@@ -1381,5 +1386,10 @@ WORDS.potato = {
     kmb: ["mbatata", "mbatata"],  // Dicionário Complementar Português–Kimbundu–Kikongo (1961) "Batata, cará, s. f. e m. KIMB.: Mbatata, mbonzo, kikuá, mbuende ..." https://archive.org/details/portugues-kimbundu-kikongo; IPA: regular Kimbundu orthography as in the row
     ik: ["utqiq", "utqiq"],  // Seiler, Iñupiatun Eskimo Dictionary (SIL, 2012) "utqiq n. potato. Syn: asiaġruaq; asriaġruaq. See: masru." https://static1.squarespace.com/static/58929ed817bffc5e4d930b78/t/61958cc63307101642669087/1637190868466/In%CC%83upiatun+Eskimo+Dictionary%E2%80%94NANA.pdf; IPA: regular orthography read as written
     mns: ["карто̄пка", "ˈkartoːpka"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian dictionary, src/N_mnshun.xml) "<l pos="N">карто̄пка</l> … rus: картофель / картошка; hun: krumpli, burgonya"; IPA: Row's Mansi Cyrillic rules (о̄ = oː as in на̄й /naːj); initial stress as in row's loan суббота /ˈsubbota/
+    xsr: ["རི་ཀི", "riki"],  // Tournadre, Lhakpa Norbu Sherpa, Gyurme Chodrak & Oisel, Sherpa-English and English-Sherpa Dictionary (2009), p.137 "རི་ཀི། riki [n.] potato Etym.: རིའི་ཀེ་ཝ། "mountain yam" (also རི། ri [n.] potato)" https://archive.org/details/sherpa-dictionary-first-edition-2009; IPA: Read from the dictionary's romanization (r = English r, i, k unaspirated), as described in its pronunciation guide. The low-tone underline is dropped, as the row drops tone (ཟ za, ཐུང tʰuŋ). Tibetan spelling read off the page image.
+    tcs: ["puteita", "puteita"],  // Shnukal (1988) Broken, PL C-107, Appendix plants (PDF p.268); also example 'mabus puteita mashed potato' "puteita potato (plants appendix); kumala = sweet potato, a separate entry" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography; ei is a listed diphthong; row IPA = orthography (ertseik /ertseik/)
+    ygr: ["gatope / patete", "ɡatope / patete"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.124 and p.209); English index 'potato (Solanum tuberosum) *gatope, *patete' "*gatope n 2 potato (Solanum tuberosum). cf. *patete ... *patete n 2 potato (Solanum tuberosum). cf. *gatope" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: practical orthography, g→ɡ as row does
+    bxd: ["jaŋ31 ji35", "jaŋ˧˩ ji˧˥"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL, rn 366836 "Bola (Luxi) | jaŋ³¹ji³⁵ | potato | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=potato&lg=Bola; IPA: source transcription with tone numbers (loan of Chinese 洋芋)
+    piu: ["putita", "putita"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "putita n. potato; bush potato; taproot of inland pigweed. The woman, after boiling the potatoes, was putting them on the plates." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Spelling and IPA are the same here (all letters have their plain values)
   },
 };

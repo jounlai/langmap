@@ -808,6 +808,16 @@ WORDS.smoke = {
     es_pa: "dhuhmos",
     rap: "qasu",
     abe: "plain",
+    lg: "plain",
+    pmy: "asep",
+    kru: "plain",
+    tcy: "pokay",
+    gor: "plain",
+    quy: "plain",
+    mwl: "dhuhmos",
+    wym: "raukiz",
+    uby: "plain",
+    p_kor: "plain",
   },
   routes: {
     dhuhmos: {"color":"#2563eb","emoji":"💨","en":"Proto-Indo-European *dʰuh₂mós (fumo, дым, धूमः, دود)","ja":"インド・ヨーロッパ祖語 *dʰuh₂mós (fumo, дым, धूमः, دود)","ko":"인도유럽 조어 *dʰuh₂mós (fumo, дым, धूमः, دود)","zh":"原始印欧语 *dʰuh₂mós (fumo, дым, धूमः, دود)","yue":"原始印歐語 *dʰuh₂mós (fumo, дым, धूमः, دود)","vi":"tiếng Ấn-Âu nguyên thủy *dʰuh₂mós (fumo, дым, धूमः, دود)","th":"ภาษาอินโด-ยูโรเปียนดั้งเดิม *dʰuh₂mós (fumo, дым, धूमः, دود)","id":"Proto-Indo-Eropa *dʰuh₂mós (fumo, дым, धूमः, دود)","hi":"आदि-भारोपीय *dʰuh₂mós (fumo, дым, धूमः, دود)","de":"urindogermanisch *dʰuh₂mós (fumo, дым, धूमः, دود)","fr":"le proto-indo-européen *dʰuh₂mós (fumo, дым, धूमः, دود)","it":"il protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","es":"el protoindoeuropeo *dʰuh₂mós (fumo, дым, धूमः, دود)","pt":"o proto-indo-europeu *dʰuh₂mós (fumo, дым, धूमः, دود)","ru":"праиндоевропейское *dʰuh₂mós (fumo, дым, धूमः, دود)","uk":"праіндоєвропейське *dʰuh₂mós (fumo, дым, धूमः, دود)","ar":"الهندية الأوروبية الأم *dʰuh₂mós (fumo، дым، धूमः، دود)","he":"הפרוטו-הודו-אירופית *dʰuh₂mós (fumo, дым, धूमः, دود)","sw":"Kihindi-Ulaya asilia *dʰuh₂mós (fumo, дым, धूमः, دود)"},
@@ -1583,5 +1593,15 @@ WORDS.smoke = {
     es_pa: ["humo", "ˈumo"],  // English Wiktionary 'humo' (Spanish) "humo — smoke; steam; fume" https://en.wiktionary.org/wiki/humo; IPA: Regular Spanish spelling (silent h), row style
     rap: ["ʻau", "ʔau"],  // English Wiktionary, Rapa Nui entry ꞌau "ꞌau — smoke (with rap-pr pronunciation template)" https://en.wiktionary.org/wiki/ꞌau; IPA: Regular Rapa Nui spelling; glottal letter written ʻ as in the row (matuʻa /matuʔa/)
     abe: ["pekeda", "pekeda"],  // Jos. Laurent, New Familiar Abenakis and English Dialogues (Quebec 1884), vocabulary 'fire' section "Skweda. Fire, flame. / Chekelas. Spark. / Pekeda. Smoke. / Wiboda. Soot." https://archive.org/details/cihm_08895; IPA: Laurent spelling as the row uses it (skweda /skʷeda/); plain letters equal IPA
+    lg: ["omukka", "omukːa"],  // English-Luganda Dictionary v2.0 (archive.org); also Luganda Basic Course (1968, ERIC ED024933) "smoke omukka, ... gas omukka / Basic Course: 'eggaali y'omukka' (steam train, lit. train of smoke/steam)" https://archive.org/details/English-lugandaDictionary; IPA: Standard Luganda orthography: double consonant = geminate (kk → kː), as in the row's amazzi /amaːzːi/
+    pmy: ["asap", "ˈasap"],  // Kluge, A grammar of Papuan Malay (2017) "stop~nasal p~m [ˈa.sɐp˺] asap ‘smoke’" https://langsci-press.org/catalog/book/78; IPA: Source phonetic, written phonemically.
+    kru: ["मोज्ख़ा", "moːdʒxaː"],  // Burrow & Emeneau, DEDR (DSAL) "Kur. mōjxā, mōsgā smoke" https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=464; IPA: Transliteration. x is written ख़ /x/ as in the row's मोख़ना /moːxnaː/. The first of the two listed forms is used.
+    tcy: ["ಪುಗೆ", "puɡe"],  // Burrow & Emeneau, DEDR (DSAL); Rosetta Project Tulu Swadesh list "Tu. pugè, pogè smoke, vapour, fume; Rosetta: smoke: pugeˋ" https://dsal.uchicago.edu/cgi-bin/app/burrow_query.py?page=375; IPA: In DEDR's Tulu transcription, è is the open e /ɛ/. Both sources mark that vowel. [verifier: The word is confirmed: DEDR has 'Tu. pugè, pogè smoke, vapour, fume', and the Rosetta list has 'pugeˋ'. The row writes every final ಎ as plain /e/ (ತರೆ /taɾe/, ಇ]
+    gor: ["poloʼo", "poˈloʔo"],  // Rosetta Project, Gorontalo Swadesh List (archive.org) "smoke: poloʔo (paired with the non-Gorontalo ⁿbasu-xaⁿb)" https://archive.org/download/rosettaproject_gor_swadesh-1/gor.txt; IPA: Transcription given, ʔ written ʼ, penultimate stress.
+    quy: ["qusñi", "qusɲi"],  // Parker et al., English-Quechua Dictionary: Cuzco, Ayacucho, Cochabamba (Cornell 1964, ERIC ED012031), archive.org micro_IA41153663_0442 "SMOKE. humo. S. Cuz: q'usñi. Aya: qusñi ~ qusni. Coch: q'osñi (OCR 'qusfii')" https://archive.org/details/micro_IA41153663_0442; IPA: Phonemic transcription of the Ayacucho dialect stated by the source; ñ = ɲ
+    mwl: ["fumo", "ˈfumu"],  // Portuguese Wiktionary, Mirandese section of 'fumo'; also English Wiktionary 'smoke' translations ('Mirandese: fumo m') "={{-mwl-}}= Substantivo ... {{paroxítona|fu|mo|língua=mwl}}, {{gramática|m}} # fumo (Portuguese 'fumo' = smoke)" https://pt.wiktionary.org/wiki/fumo; IPA: Paroxytone stress is stated in the source. Final unstressed -o becomes /u/, as in the row's fuogo /ˈfwoɣu/ and auga /ˈawɣɐ/.
+    wym: ["raojch", "raɔjx"],  // pl.wiktionary entry 'raojch' (język wilamowski), citing Gara 2003; the same form is given in the de/fr/ru Wiktionary translation tables for Rauch/fumée/дым "raojch (język wilamowski) … ortografie: rauh … rzeczownik, rodzaj męski (1.1) dym <ref>Gara2003</ref>; etymologia: staro-wysoko-niemiecki rouh; por. niemiecki Rauch" https://pl.wiktionary.org/wiki/raojch; IPA: No IPA in the source, so I used spelling rules the row already follows: aoj = aɔj (aojg /aɔjk/, fłotermaojs /ˈfwɔtɛrmaɔjs/) and ch = x (büch /byx/). One syllable, so no stress mark.
+    uby: ["ʁʷa", "ʁʷa"],  // English Wiktionary, Ubykh entry ӷәа "ӷәа ... Pronunciation: IPA [ʁʷa] ... Noun: smoke (romanization ğʷa)" https://en.wiktionary.org/wiki/ӷәа; IPA: Wiktionary pronunciation section gives [ʁʷa]. The row's yellow is also ʁʷa: same form, and the entry lists both senses. [verifier: Confirmed. The Wiktionary entry ӷәа gives IPA [ʁʷa] and has a Noun sense 'smoke' (the Adjective sense is 'yellow'). The row already writes this same form as sur]
+    p_kor: ["*nʌy", "nʌj"],  // Starostin, StarLing Korean etymology database (koret, EDAL), Nam 102, KED 315 "Proto-Korean: *nắi ; Meaning: smoke ; Modern Korean: nä ; Middle Korean: nắi ; Comments: Nam 102, KED 315." https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=/data/alt/koret&first=1&text_meaning=smoke&method_meaning=substring; IPA: respelled by the row's rule as for *čắi → *cʌy (ash cell)
   }
 };

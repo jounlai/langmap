@@ -565,6 +565,27 @@ WORDS.round = {
     rsk: "plain",
     p_kor: "plain",
     pkar: "plain",
+    pcm: "rotundus",
+    ar_sd: "plain",
+    tyz: "plain",
+    efi: "plain",
+    pag: "plain",
+    tet: "plain",
+    nhe: "plain",
+    bdq: "plain",
+    lbj: "plain",
+    kwk: "plain",
+    djr: "plain",
+    atj: "plain",
+    mus: "plain",
+    dsh: "plain",
+    txg: "plain",
+    xng: "plain",
+    cmg: "plain",
+    otk: "plain",
+    kaw: "plain",
+    xto: "plain",
+    ota: "plain",
   },
   routes: {
     rotundus: {"color":"#2563eb","emoji":"⭕","en":"Latin rotundus (round, redondo, rund)","ja":"ラテン語 rotundus (round, redondo, rund)","ko":"라틴어 rotundus (round, redondo, rund)","zh":"拉丁语 rotundus (round, redondo, rund)","yue":"拉丁語 rotundus (round, redondo, rund)","vi":"tiếng Latinh rotundus (round, redondo, rund)","th":"ภาษาละติน rotundus (round, redondo, rund)","id":"bahasa Latin rotundus (round, redondo, rund)","hi":"लातिन rotundus (round, redondo, rund)","de":"lateinisch rotundus (round, redondo, rund)","fr":"le latin rotundus (round, redondo, rund)","it":"il latino rotundus (round, redondo, rund)","es":"el latín rotundus (round, redondo, rund)","pt":"o latim rotundus (round, redondo, rund)","ru":"латинское rotundus (round, redondo, rund)","uk":"латинське rotundus (round, redondo, rund)","ar":"اللاتينية rotundus (round، redondo، rund)","he":"הלטינית rotundus (round, redondo, rund)","sw":"Kilatini rotundus (round, redondo, rund)"},
@@ -1089,5 +1110,26 @@ WORDS.round = {
     rsk: ["округли", "ɔˈkruɦli"],  // Wiktionary Appendix:Pannonian Rusyn Swadesh list "190 round — округли (okruhli)" https://en.wiktionary.org/wiki/Appendix:Pannonian_Rusyn_Swadesh_list; IPA: Regular Pannonian Rusyn reading with fixed penultimate stress, as in the row's other cells and Wiktionary rsk IPA (колєсо [kɔˈʎɛsɔ])
     p_kor: ["*tonkor-", "tonkor"],  // StarLing Korean etymology database (koret, EDAL), citing Nam 161, KED 487, 511 "Proto-Korean: *tonkor- Meaning: round Russian meaning: круглый Modern Korean: tuŋgɨl-, toŋgɨl- Middle Korean: toŋkori-" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Calt%5Ckoret&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction read as written; root hyphen dropped
     pkar: ["*ḳwer-", "kʼwer"],  // StarLing Kartvelian etymology database (kartet), citing Klimov ЭСКЯ 110, EWK 198 "Proto-Kartvelian: *ḳwer- Russian meaning: круглый; лепешка English meaning: round; scone Georgian: ḳwer-, ḳweḳwer-a Megrel: ḳwar-; ḳwarḳwal-ia 'round'" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%5Cdata%5Ckart%5Ckartet&first=1&text_meaning=round&method_meaning=substring; IPA: Reconstruction notation; ḳ → kʼ as in the row (*ḳb- → kʼb)
+    pcm: ["round", "raʊnd"],  // The Holy Bible Nigerian Pidgin English (eBible pcm), Exodus 16:14 "EXO 16:14 Wen di dew don komot, small-small round tins wey white like ice-blok still dey groun" https://ebible.org/find/details.php?id=pcm; IPA: English-spelled word read in Naijá; ou = aʊ as the row's groun /ɡraʊn/, mountin /maʊntin/; final d kept as in hand /hand/
+    ar_sd: ["مدوّر", "mudawːar"],  // Dickins, Sudanese Arabic dictionary (xlsx) "round\circular\spherical? | mudawwar | –iyn | [a]" https://www.phil.muni.cz/linguistica/dickins/dickins-sudanese-arabic-dictionary.xlsx; IPA: Dickins romanization; a double consonant is written with ː as in the row's kwajːis
+    tyz: ["mồn", "mon˧˨"],  // Lương Bèn et al., Từ điển Tày–Việt (2011) "Mồn tròn. Nả ~: mặt tròn. Hai ~: trăng tròn." https://forum.freemdict.com/uploads/short-url/yg5MfK4mCYqoyD9nvTZz9OM4biC.pdf; IPA: Orthography: ô before nasal = o (row nồm nom˧˨), huyền = ˧˨
+    efi: ["ekara", "ekara"],  // Rev. F. X. Una, Efik Language, Vocabulary 16 "ekara — round" https://archive.org/details/efiklanguage00unafrich; IPA: Phonemic spelling; no tone, as the row
+    pag: ["malimpek", "malimpək"],  // Rosetta Project, Pangasinan Swadesh List "round: malimpek" https://archive.org/download/rosettaproject_pag_swadesh-1/pag.txt; IPA: No accent in the source, so no stress mark; e = ə as in the row (beneg bənəɡ, kapes kapəs)
+    tet: ["kabuar", "kabuar"],  // Portuguese Wiktionary (via kaikki.org ptwiktionary extract), Tétum entry kabuar "kabuar (adj) — redondo" https://kaikki.org/ptwiktionary/T%C3%A9tum/index.html; IPA: Regular Tetum orthography as in the row (baur /baur/, naruk /naruk/)
+    nhe: ["yawaltik", "jaˈwaltik"],  // Spanish Wiktionary, Náhuatl de la Huasteca oriental entry yawaltik "yawaltik /jaˈwal.tik/ — Redondo." https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20oriental/index.html; IPA: Source IPA /jaˈwal.tik/
+    bdq: ["apôm", "ʔapoːm"],  // Banker et al. 1979 Bahnar Dictionary via SEAlang MKCD (Ban1979:C:1632-2, -3) "Ban1979:C:1632-1 | həpoom | hơpôm | round, roundish | Bahnar [Golar] (Pleiku/Kontum apôm); Rosetta: "round: hǝpo:m"" http://sealang.net/monkhmer/dictionary/; IPA: Phonemic həpoom in source; long vowel written ː as the row does (hmok /hmɔːk/) [verifier: SEAlang gives hơpôm/həpoom only for the Golar dialect (C:1632-1). For Pleiku, which is where this row is located, and for Kontum it gives apôm /ʔapoom/, glossed]
+    lbj: ["རིལ་རིལ", "rilril"],  // S. Koshal, Ladakhi Grammar (1979), example under 'Universal Truth' "jik-rten ril-ril yin-nok. N. Dir. Qul. Adj. V. to be Pr. 'world round' — World is round." https://archive.org/details/dli.pahar.3543; IPA: Koshal's transcription ril-ril; spelling རིལ (Tibetan ril 'round'), read letter by letter as the row does
+    kwk: ["ka̱lxsa̱m", "kəlxsəm"],  // FirstVoices Kwak̓wala dictionary, entry 66e5b412-d751-4b79-8612-f2b5f7936466 "ka̱lxsa̱m — round" https://api.firstvoices.com/api/1.0/sites/kwakwala/dictionary/66e5b412-d751-4b79-8612-f2b5f7936466; IPA: row rule: a̱→ə (same root as row wheel ka̱lxsidzeʼ /kəlxsidzeʔ/)
+    djr: ["ŋaṯŋaṯ", "ŋaʈŋaʈ"],  // Yolŋu Matha Dictionary (CDU), entry ID 6292 "ŋaṯŋaṯ Meaning: rounded; Part of speech: Adj" https://yolngudictionary.cdu.edu.au/word_details.php?id=6292; IPA: row rule: ṯ→ʈ (row ḏoṯurrk /ɖoʈurk/)
+    atj: ["wawieaw", "wawieaw"],  // Dictionnaire atikamekw en ligne, keyword 'rond' "wawieaw | être rond, circulaire, former un cercle (inanimé)" https://dictionnaire.langueatikamekw.ca/; IPA: row orthography (inanimate stative like row good=mirwacin, white=wapaw)
+    mus: ["poloksē", "polóksiː"],  // Martin & Mauldin, Webonary Muscogee "poloksē [polóks-i:] adjective: round (like a circle), circular; round (like a ball), spherical" https://www.webonary.org/muscogee/; IPA: dictionary pronunciation field
+    dsh: ["amorsoon", "amorsoːn"],  // Daasanach dictionary, Webonary (SIL) "amorsóon — round" https://www.webonary.org/daasanach/; IPA: row orthography (double vowel = long, as row waar /waːr/; no tone accents in row)
+    txg: ["𗂜", "tsʰe˧˥"],  // English Wiktionary, entry 𗂜 (Tangut), Pronunciation section (Gong Hwang-cherng; Li Fanwen 2008) "(Gong Hwang-cherng): *tshe² (Li Fanwen 2008): *tshe² ... round" https://en.wiktionary.org/wiki/𗂜; IPA: Gong's tshe². The row writes aspiration as ʰ (𗘂 kʰjwɨ˧) and tone 2 as ˧˥ (𗋽 zjɨr˧˥).
+    xng: ["ᠲᠥᠭᠥᠷᠢᠭ", "tøɡøriɡ"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget), entry Proto-Mongolian *tögörig "*tögörig Meaning: round. Russian meaning: круглый. Written Mongolian: tögörig (L 832) ... Middle Mongolian: togarik (HY 53), togorigai (SH), tugärig (MA)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=round&method_meaning=substring; IPA: The Hua-Yi yiyu has togarik, and Chinese transcription does not mark ö, so this is read as tögörig. The row writes ö as ø and g as ɡ (ᠬᠥᠬᠡ køke, ᠪᠢᠴᠢᠭ bitʃiɡ). The surface is the Written Mongolian spelling, as elsewhere in the row.
+    cmg: ["ᠲᠥᠭᠥᠷᠢᠭ", "tøɡøriɡ"],  // StarLing Mongolic etymology database (EDAL, /data/alt/monget), entry *tögörig, citing Lessing's dictionary p. 832 "Meaning: round ... Written Mongolian: tögörig, (L 832) tögürig, tögerig, tügürig" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fmonget&first=1&text_meaning=round&method_meaning=substring; IPA: Transliteration of the Written Mongolian tögörig. The row writes ö as ø and g as ɡ (ᠬᠥᠬᠡ køke, ᠪᠢᠰᠢᠯᠠᠭ biʃilaɣ).
+    otk: ["𐱅𐰏𐰼𐰢𐰃", "teɡirmi"],  // StarLing Turkic etymology database (/data/alt/turcet), entry Proto-Turkic *deg- / *dög- / *dog- "Proto-Turkic: *deg- / *dög- / *dog- Meaning: round. Russian meaning: круглый. Old Turkic: tegirmi (OUygh.) Karakhanid: tegirme (MK)" https://starlingdb.org/cgi-bin/response.cgi?root=config&morpho=0&basename=%2Fdata%2Falt%2Fturcet&first=1&text_meaning=round&method_meaning=substring; IPA: The Old Uyghur form tegirmi, written in front-vowel runes (t² g² r² m i). The row writes g as ɡ.
+    kaw: ["ꦧꦸꦤ꧀ꦠꦼꦂ", "buntər"],  // English Wiktionary, entry buntĕr (Old Javanese), via the kaikki.org dump; also listed in the 'round' translation table "buntĕr adj: round. From Proto-Malayo-Polynesian *bunteR." https://en.wiktionary.org/wiki/buntĕr; IPA: Regular Old Javanese transliteration as the row uses it: ĕ is ə (ꦮꦼꦠꦼꦁ wətəŋ), and final r is written with layar.
+    xto: ["𑀅𑀓𑁆𑀭𑀺𑀢𑀭𑁆", "akritər"],  // CEToM (Comprehensive Edition of Tocharian Manuscripts) glossary; also en.wiktionary Tocharian A akritär "akritär : TA; “round, full” nom.sg.m (also akritri nom.sg.f, akritre nom.pl.m)" https://cetom.univie.ac.at/?F_A_akritär; IPA: Transliteration akritär read with the row's convention (ä = /ə/, as in 𑀯𑀭𑁆 /wər/), written in Brahmi
+    ota: ["یومرو", "jumˈru"],  // en.wiktionary Ottoman Turkish یومرو (yumru) "یومرو (yumru) adj: round, globular, orbicular, spherical, shaped like a ball. Inherited from Proto-Turkic *yumru (“round”)" https://en.wiktionary.org/wiki/یومرو; IPA: Romanisation yumru read by Turkish phonology, with the final stress the row uses (cf. آنه /aˈne/)
   }
 };

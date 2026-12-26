@@ -844,6 +844,14 @@ WORDS.monkey = {
     lld: "simia",
     gay: "plain",
     juc: "plain",
+    ibb: "plain",
+    ngl: "plain",
+    nhw: "plain",
+    nhe: "plain",
+    kfa: "plain",
+    tcs: "monkey",
+    mns: "buzina",
+    tiw: "monkey",
   },
   family2: {
     ln: "nkima",
@@ -1646,5 +1654,13 @@ WORDS.monkey = {
     lld: ["scimia", "ˈʃimia"],  // Vocabolar dl ladin leterar, Wikisource, entry scimia "scimia ... grd. scimia ... Ⓘ scimmia Ⓓ Affe" https://wikisource.org/wiki/Vocabolar_dl_ladin_leterar/Vocabolar/Sa-se; IPA: sc before i=/ʃ/ (pësc /pəʃ/), -ia as in the row's India /ˈindia/ and domenia /doˈmenia/
     gay: ["muni", "muni"],  // Kamus Bahasa Indonesia–Bahasa Gayo (1996), example sentences under buntut and rupa "monyet == panjang. muni muki nam; ... seperti monyet ... lagu muni" https://commons.wikimedia.org/wiki/File:Kamus_Bahasa_Indonesia-Bahasa_Gayo_I.pdf; IPA: plain vowels and consonants, read as the row reads them
     juc: ["bonong", "bonoŋ"],  // StarLing Tungus-Manchu etymology database (tunget, EDAL), entry *bońa, Jurchen after Kiyose no. 151 "Proto-Tungus-Manchu: *bońa Meaning: a big monkey Russian meaning: большая обезьяна Spoken Manchu: moni 'monkey' (2212) ... Literary Manchu: bońo, mońo Jurchen: bo-noŋ (151)" https://starlingdb.org/cgi-bin/response.cgi?root=config&basename=/data/alt/tunget&text_meaning=monkey&method_meaning=substring; IPA: Kiyose's transcription bo-noŋ, hyphen dropped. The surface writes ŋ as ng, as the row does (giranggi /ɡiraŋɡi/).
+    ibb: ["ebọk", "ebɔk"],  // Kaufman, E. M. (1972) Ibibio Dictionary (ERIC ED067960) "ébɔ̀k n monkey (gen term) (OCR: 'éb3k n monkey (gen term)'; English index 'monkey (gen term) n ébdk')" https://archive.org/details/ERIC_ED067960; IPA: Kaufman's phonemic transcription; ɔ written ọ as in the row (ubọk /ubɔk/); tones dropped as elsewhere in the row
+    ngl: ["chupili / khole", "tʃʰupili / kʰole"],  // SIL Webonary Lomwe dictionary "chupili n monkey, synonym khole, mareko, nachama; khole n monkey, synonym chupili, mareko, nachama" https://cloud-api.webonary.org/v1/search/entry/lomwe?text=monkey; IPA: Row rules: ch=tʃʰ (row echaya /etʃʰaja/), kh=kʰ. The dictionary gives four equal synonyms; the first two listed are used here.
+    nhw: ["osomatli", "osoˈmatɬi"],  // Spanish Wiktionary (via kaikki.org eswiktionary extract), Náhuatl de la Huasteca occidental entry osomatli "osomatli (noun) /o.soˈma.t͡ɬi/ — Mono." https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20occidental/index.html; IPA: Source IPA /o.soˈma.t͡ɬi/, put into row style (tɬ without tie bar, no syllable dots)
+    nhe: ["osomahtli", "osoˈmahtɬi"],  // Spanish Wiktionary, Náhuatl de la Huasteca oriental entry osomahtli "osomahtli (noun) /o.soˈmah.t͡ɬi/ — Mono." https://kaikki.org/eswiktionary/N%C3%A1huatl%20de%20la%20Huasteca%20oriental/index.html; IPA: Source IPA, row style (tɬ)
+    kfa: ["ಕೋಡ", "koːɖa"],  // ಕೈಪುಡಿ ಪುಸ್ತಕ (ಕೊಡವ – ಕನ್ನಡ – ಇಂಗ್ಲಿಶ್), 2011, archive.org dli.language.0404 "ಕೋಡ ಕಪಿ Monkey (Kodava ಕೋಡ, Kannada ಕಪಿ); also ಕೋಡ ಚೀರುವೊ – ಕೋತಿ ಕಿರುಚುತ್ತದೆ (Monkey chatters)" https://archive.org/details/dli.language.0404; IPA: Kannada script is phonemic: ೋ = oː, ಡ = ɖ; the row writes IPA straight from the script (ನೀರ್ /niːrɨ)
+    tcs: ["manki", "manki"],  // Shnukal 1988, Broken (PL C-107), dictionary "manki n. [Eng. monkey] monkey, copycat." https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: phonemic orthography
+    mns: ["обезьяна", "obezʲjana"],  // GiellaLT dict-mns-mul (Mansi–Russian–Hungarian), src/N_mnshun.xml "<l pos="N">обезьяна</l> — rus обезьяна, hun majom" https://github.com/giellalt/dict-mns-mul/blob/main/src/N_mnshun.xml; IPA: Russian loan written as the row writes its other loans (таракан /tarakan/): letter-for-letter, ь = ʲ, я = ja
+    tiw: ["manki", "manki"],  // Jennifer Lee, Tiwi–English Interactive Dictionary (AuSIL) "manki noun. monkey." https://ausil.org.au/Dictionary/Tiwi/lexicon/main.htm; IPA: Spelling and IPA are the same here
   },
 };

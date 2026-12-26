@@ -741,7 +741,7 @@ WORDS.die = {
     yua: "plain",
     cnh: "sij",
     lep: "plain",
-    kjh: "plain",
+    kjh: "ol",
     iu: "plain",
     an: "plain",
     fax: "plain",
@@ -1508,7 +1508,7 @@ WORDS.die = {
     yua: ["kíimil", "kiːmil"],  // es.wiktionary Maya yucateco kíimil "kíimil (verb) /kíː.mil/ :: Morir."; IPA: es.wiktionary IPA, tone dropped per row style
     cnh: ["thi", "tʰi"],  // STEDT (VanBik 2009 PKC; Luce 1985), Lai (Hakha) "thîi-I, thiʔ-II | dead, die | Lai (Hakha) | VanBik 09 PKC; tʻi⁵ | die | Luce 85"; IPA: STEDT phonetic forms; row's bare verb stem (eat ei) and th=tʰ (thla tʰla)
     lep: ["ᰕᰦᰭ", "mak"],  // fr.wiktionary ᰕᰦᰭ (lepcha) mák {{pron|mɑʔk̚}}, citing Plaisier 2007 "ᰕᰦᰭ mák {{pron|mɑʔk̚|lep}} — Mourir." https://fr.wiktionary.org/wiki/ᰕᰦᰭ; IPA: Pronunciation stated in the entry [verifier: fr.wiktionary ᰕᰦᰭ mák 'Mourir' (Plaisier 2007) is confirmed. But the row writes final stops plainly: the same source has ᰆᰫᰭ {{pron|cuk}}, and the row has ᰠᰩᰳ /]
-    kjh: ["ӧлерге", "ølerˈɡe"],  // fr.wiktionary ӧлерге (khakas); also in fr.wiktionary 'mourir' translation table "ӧлерге — Mourir." https://fr.wiktionary.org/wiki/ӧлерге; IPA: Regular Khakas orthography (ӧ=ø), with the same -ерге infinitive and final stress the row uses (килерге /kilerˈɡe/, чирге /tʃirˈɡe/)
+    kjh: ["ӧлерге", "ølerˈɡe"],  // fr.wiktionary ӧлерге (khakas); also in fr.wiktionary 'mourir' translation table "ӧлерге — Mourir." https://fr.wiktionary.org/wiki/ӧлерге; IPA: Regular Khakas orthography (ӧ=ø), with the same -ерге infinitive and final stress the row uses (килерге /kilerˈɡe/, чирге /tʃirˈɡe/). Route: en.wiktionary Reconstruction:Proto-Turkic/öl- lists Khakas ӧлерге among the descendants of *öl- 'to die'
     iu: ["ᑐᖁ-", "tuqu"],  // fr.wiktionary ᑐᖁ- (inuktitut) and 'mourir' translation table "{{trad-|iu|ᑐᖁ-|R=[[tuqu-]]}}; ᑐᖁ- — Écriture en syllabaire inuktitut de tuqu-." https://fr.wiktionary.org/wiki/ᑐᖁ-; IPA: Romanisation tuqu- given; the row writes verb stems with a hyphen (ᓂᕆ- /niʁi)
     an: ["fenezer", "feneˈθeɾ"],  // Aragonario (Gobierno de Aragón general dictionary), castellano→aragonés 'morir' "morir — verbo intransitivo (v. intr.) fenezer" https://aragonario.aragon.es/search/?q=morir&l=es-ar; IPA: Regular Aragonese orthography (z=θ, final r=ɾ), with infinitive stress as in the row's minchar /minˈtʃaɾ/, beber /beˈβeɾ/
     fax: ["morrel", "moˈrel"],  // DICCIONARIU A FALA (2021) "morrel v. [LMV] morir." https://afala.fp.tul.cz/images/download/DICCIONARIU_A_FALA_version_papel_2021.pdf; IPA: Regular orthography (rr=r as in the row's ferru /ˈferu/), infinitive stress as in bebel /beˈbel/

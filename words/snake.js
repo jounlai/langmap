@@ -261,7 +261,7 @@ WORDS.snake = {
     lo: "ngu",
     loz: "nyoka",
     lt: "other",
-    ltg: "plain",
+    ltg: "other",
     luy: "plain",
     lv: "other",
     mad: "sular",
@@ -1361,7 +1361,7 @@ WORDS.snake = {
     lo: ["ງູ", "ŋuː˧˥"],
     loz: ["noha", "noha"],
     lt: ["gyvatė", "ɡʲiːˈvaːtʲeː"],  // Related to gyvata "life"; the meaning developed from "living creature".
-    ltg: ["tuorps", "tuɔrps"],
+    ltg: ["čyuška", "ˈtʃɨu̯ʃka"],  // IE-CoR (Heggarty et al. 2023), Latgalian, meaning 'snake', form 190-151-1 "čyuška | phonetic ˈtʃɨuʃka | phonemic tʃiuʃka" https://iecor.clld.org/values/190-151-1; IPA: source phonetic form, diphthong written ɨu̯ as the row does (dyumi /ˈdɨu̯mʲi/). Replaces tuorps, which IE-CoR files under 'worm' (190-204-1). Route as lv čūska.
     luy: ["endemu", "endemu"],
     lv: ["čūska", "ˈtʃuːska"],  // Traditionally linked to čukstēt "to whisper, to hiss", as an imitation of hissing.
     mad: ["olar", "ɔlar"],

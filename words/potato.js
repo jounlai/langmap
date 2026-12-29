@@ -700,7 +700,7 @@ WORDS.potato = {
     tcs: "papa",
     ygr: "other",
     bxd: "other",
-    piu: "other",
+    piu: "papa",
   },
   family2: {
     zh_tj: "other",
@@ -1390,6 +1390,6 @@ WORDS.potato = {
     tcs: ["puteita", "puteita"],  // Shnukal (1988) Broken, PL C-107, Appendix plants (PDF p.268); also example 'mabus puteita mashed potato' "puteita potato (plants appendix); kumala = sweet potato, a separate entry" https://openresearch-repository.anu.edu.au/items/da5314c4-58bd-4214-b6f9-ea027e3c0b68; IPA: regular orthography; ei is a listed diphthong; row IPA = orthography (ertseik /ertseik/)
     ygr: ["gatope / patete", "ɡatope / patete"],  // Renck (1977) Yagaria Dictionary, PL C-37 (PDF p.124 and p.209); English index 'potato (Solanum tuberosum) *gatope, *patete' "*gatope n 2 potato (Solanum tuberosum). cf. *patete ... *patete n 2 potato (Solanum tuberosum). cf. *gatope" https://openresearch-repository.anu.edu.au/items/6eb45c69-0075-46d8-9c8b-420290e7aadf; IPA: practical orthography, g→ɡ as row does
     bxd: ["jaŋ31 ji35", "jaŋ˧˩ ji˧˥"],  // STEDT database, Bola (Luxi), Huang & Dai 1992 TBL, rn 366836 "Bola (Luxi) | jaŋ³¹ji³⁵ | potato | Huang and Dai 92 TBL" https://stedt.berkeley.edu/~stedt-cgi/rootcanal.pl/search/ajax?tbl=lexicon&s=potato&lg=Bola; IPA: source transcription with tone numbers (loan of Chinese 洋芋)
-    piu: ["putita", "putita"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "putita n. potato; bush potato; taproot of inland pigweed. The woman, after boiling the potatoes, was putting them on the plates." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Spelling and IPA are the same here (all letters have their plain values)
+    piu: ["putita", "putita"],  // Hansen & Hansen, Pintupi-Luritja Dictionary (AuSIL online edition) "putita n. potato; bush potato; taproot of inland pigweed. The woman, after boiling the potatoes, was putting them on the plates." https://ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/index.htm; IPA: Spelling and IPA are the same here (all letters have their plain values) Route: AuSIL Pintupi-Luritja Dictionary entry putita "From English, 'potato'" (ausil.org.au/Dictionary/Pintupi-Luritja/lexicon/09.htm) — route papa.
   },
 };

@@ -475,7 +475,7 @@ WORDS.newspaper = {
     tlh: "newssheet",
     dje: "plain",
     lus: "plain",
-    wbp: "plain",
+    wbp: "leaf",
     car: "other",
     sjd: "coin",
   },
@@ -917,7 +917,7 @@ WORDS.newspaper = {
         tlh: "own",
         dje: "plain",
         lus: "plain",
-        wbp: "plain",
+        wbp: "loan",
         car: "loan",
         sjd: "loan",
       },
@@ -1789,7 +1789,7 @@ WORDS.newspaper = {
     tlh: ["De' chu' ghItlh", "ɖɛʔ tʃuʔ ɣɪtɬ"],  // boQwI' Klingon dictionary data (De7vID/klingon-assistant-data, mem-03-D.xml), source TNK "De' chu' ghItlh | n:deriv | newspaper | [1] {TNK:src}" https://github.com/De7vID/klingon-assistant-data; IPA: Klingon orthography as used in row (D=ɖ, '=ʔ, ch=tʃ, gh=ɣ, I=ɪ, tlh=tɬ; cf. De'wI' /ɖɛʔwɪʔ, chu' /tʃuʔ)
     dje: ["labari tira", "labari tira"],  // Djerma Basic Course (FSI/Peace Corps), archive.org micro_IA41153361_0401 "labari 'news'; labari tira 'newspaper'; 'Ay ga hin ga labari tira wone dey no'gu kulu?' (Can I buy this newspaper anywhere?)" https://archive.org/details/micro_IA41153361_0401; IPA: regular Zarma orthography; row has book=tira /tira
     lus: ["chanchinbu", "tʃantʃinbu"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "daily … (n) nitin chhuak chanchinbu; correspondent … newspaper _, chanchinbu palai; headline, chanchinbu-a thu hmasaber-a ziah" https://archive.org/details/dli.language.0175; IPA: Mizo orthography ch = tʃ as in the row's chukchu /tʃuktʃu/ (same dictionary)
-    wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "pipa nm. paper, book, newspaper.; church." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Spelling and IPA are the same here
+    wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "pipa nm. paper, book, newspaper.; church." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Spelling and IPA are the same here Route: David Nash, TESL and Warlpiri Children (1983), table WARLPIRI / ENGLISH SOURCE "pipa — paper" (www0.anu.edu.au/linguistics/nash/papers/tesl.html) — a sheet of paper, route leaf; method loan.
     car: ["kaleta", "kaleta"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'the newspaper' (23-6): kaleta [k a l e t a], clearly borrowed; comment 'High extension of meanings'; reference Boyer 1654" https://wold.clld.org/; IPA: WOLD segments, spelled as WOLD gives it (same approach as the row's WOLD-sourced wolyi). Note: a loan meaning paper/letter, extended to newspaper Route: WOLD borrowings.csv (Kalina-18-56-1) gives the donor as Spanish carta 'the letter' (immediate, certain) — no route for that image, so other; method loan.
     sjd: ["газет", "ɡazʲet"],  // WOLD, Kildin Saami vocabulary (Rießler) "'the newspaper' (23-6): gaz’ét, original script газет, segments [g a zʲ é e t], clearly borrowed" https://wold.clld.org/; IPA: WOLD segments; native Cyrillic spelling given in WOLD
   }

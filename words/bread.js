@@ -199,7 +199,7 @@ WORDS.bread = {
     ht: "panis",
     bah: "braud",
     pap: "panis",
-    rmy: "plain",
+    rmy: "other",
     pcm: "braud",
     tpi: "braud",
     pis: "braud",

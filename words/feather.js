@@ -250,7 +250,7 @@ WORDS.feather = {
     ja: "pane",
     ja_kyo: "pane",
     ja_oki: "pane",
-    jam: "plain",
+    jam: "peth",
     jbo: "plain",
     jio: "plain",
     jra: "plain",

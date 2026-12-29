@@ -476,7 +476,7 @@ WORDS.newspaper = {
     dje: "plain",
     lus: "plain",
     wbp: "plain",
-    car: "plain",
+    car: "other",
     sjd: "coin",
   },
   family2: {
@@ -918,7 +918,7 @@ WORDS.newspaper = {
         dje: "plain",
         lus: "plain",
         wbp: "plain",
-        car: "plain",
+        car: "loan",
         sjd: "loan",
       },
       family2: {
@@ -1790,7 +1790,7 @@ WORDS.newspaper = {
     dje: ["labari tira", "labari tira"],  // Djerma Basic Course (FSI/Peace Corps), archive.org micro_IA41153361_0401 "labari 'news'; labari tira 'newspaper'; 'Ay ga hin ga labari tira wone dey no'gu kulu?' (Can I buy this newspaper anywhere?)" https://archive.org/details/micro_IA41153361_0401; IPA: regular Zarma orthography; row has book=tira /tira
     lus: ["chanchinbu", "tʃantʃinbu"],  // Lalropara Pachuau, English-Mizo Dictionary (CIIL 1997), archive.org dli.language.0175 "daily … (n) nitin chhuak chanchinbu; correspondent … newspaper _, chanchinbu palai; headline, chanchinbu-a thu hmasaber-a ziah" https://archive.org/details/dli.language.0175; IPA: Mizo orthography ch = tʃ as in the row's chukchu /tʃuktʃu/ (same dictionary)
     wbp: ["pipa", "pipa"],  // Warlpiri Dictionary (Laughren et al.), AuSIL online edition "pipa nm. paper, book, newspaper.; church." https://ausil.org.au/Dictionary/Warlpiri/index.htm; IPA: Spelling and IPA are the same here
-    car: ["kaleta", "kaleta"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'the newspaper' (23-6): kaleta [k a l e t a], clearly borrowed; comment 'High extension of meanings'; reference Boyer 1654" https://wold.clld.org/; IPA: WOLD segments, spelled as WOLD gives it (same approach as the row's WOLD-sourced wolyi). Note: a loan meaning paper/letter, extended to newspaper
+    car: ["kaleta", "kaleta"],  // WOLD, Kali'na vocabulary (Renault-Lescure) "'the newspaper' (23-6): kaleta [k a l e t a], clearly borrowed; comment 'High extension of meanings'; reference Boyer 1654" https://wold.clld.org/; IPA: WOLD segments, spelled as WOLD gives it (same approach as the row's WOLD-sourced wolyi). Note: a loan meaning paper/letter, extended to newspaper Route: WOLD borrowings.csv (Kalina-18-56-1) gives the donor as Spanish carta 'the letter' (immediate, certain) — no route for that image, so other; method loan.
     sjd: ["газет", "ɡazʲet"],  // WOLD, Kildin Saami vocabulary (Rießler) "'the newspaper' (23-6): gaz’ét, original script газет, segments [g a zʲ é e t], clearly borrowed" https://wold.clld.org/; IPA: WOLD segments; native Cyrillic spelling given in WOLD
   }
 };

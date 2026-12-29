@@ -838,7 +838,7 @@ WORDS.road = {
     fr_sn: "rupta",
     pt_mz: "strata",
     nl_be: "wegaz",
-    pnt: "plain",
+    pnt: "strata",
     zdj: "plain",
     pdc: "wegaz",
     abs: "zalan",
@@ -1681,7 +1681,7 @@ WORDS.road = {
     fr_sn: ["route", "ʁut"],  // fr.Wiktionary route "route {{pron|ʁut|fr}} — Voie praticable par les voitures en dehors des agglomérations." https://fr.wiktionary.org/wiki/route; IPA: fr.Wiktionary /ʁut/; same as the fr/fr_be rows
     pt_mz: ["estrada", "iʃˈtɾadɐ"],  // pt.Wiktionary estrada "estrada — via terrestre por onde passam veículos ou pessoas; qualquer caminho que serve para circulação" https://pt.wiktionary.org/wiki/estrada; IPA: European-norm IPA as in the pt row (iʃˈtɾadɐ)
     nl_be: ["weg", "wɛx"],  // nl.Wiktionary weg "weg — IPA (standaard) wɛx; (Vlaanderen) /β̞ɛx/; smalle strook grond voor het verkeer" https://nl.wiktionary.org/wiki/weg; IPA: nl.Wiktionary standard wɛx; the row writes w for /ʋ/ (water /ˈwaːtər)
-    pnt: ["στράτα", "ˈstrata"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 10875 (also Kirykopoulos) "στράτα (η) [Ουσιαστικό] Γραφή στην Ποντιακή: στράτα Προφορά: στράτα — δρόμος, στράτα ... Παίρω την στράταν ... (μπαίνω στο δρόμο); Προέλευση: λατινική strata" https://linguapontica.gr/word/?id=10875; IPA: Greek orthography read regularly, stress on the accented syllable as in the row (νερόν /neˈron)
+    pnt: ["στράτα", "ˈstrata"],  // Athanasiadis, Λεξικό της Ποντιακής Διαλέκτου, via linguapontica.gr id 10875 (also Kirykopoulos) "στράτα (η) [Ουσιαστικό] Γραφή στην Ποντιακή: στράτα Προφορά: στράτα — δρόμος, στράτα ... Παίρω την στράταν ... (μπαίνω στο δρόμο); Προέλευση: λατινική strata" https://linguapontica.gr/word/?id=10875; IPA: Greek orthography read regularly, stress on the accented syllable as in the row (νερόν /neˈron) Route: linguapontica.gr id 10875 (Kirykopoulos) "Προέλευση: λατινική, από τη λατινική λέξη strata" — route strata.
     zdj: ["ndzia", "ndzia"],  // French Wiktionary, Shingazidja entry ndzia (kaikki.org frwiktionary Shingazidja extract) "ndzia \nd͡ziʲa\ (nom) — Chemin. | Voie, moyen." https://fr.wiktionary.org/wiki/ndzia; IPA: Source IPA nd͡ziʲa, written plainly the way the row does (surface = IPA, e.g. madji /madʒi/)
     pdc: ["Weg", "veːk"],  // M. B. Lambert, Dictionary of the Non-English Words of the Pennsylvania-German Dialect (1924); D. Miller, Pennsylvania German Dictionary (2013) "Lambert: "wek, m, way, road, direction"; Miller: "vayk (m). 1. way 2. road" and "road (m). vayk"" https://archive.org/details/dictionaryofnone00lamb; IPA: Miller spells it vayk, and his guide gives ay = long e as in 'hay'. w = v as in the row (Wasser /vasər/). Final g is devoiced to k, as both sources spell it. Surface in the row's Buffington spelling (Weg; Wiktionary Weg 'way, road, direction').
     abs: ["jalang", "dʒalaŋ"],  // D. Takaria & C. Pieter, Kamus Bahasa Melayu Ambon–Indonesia (1998) "jalang jalan: samua -- dalang kota su mulai biking bai semua jalan di kota mulai diperbaiki" https://archive.org/details/kamus-bahasa-melayu-ambon-indonesia-153h; IPA: Row rules: j = dʒ (ujang /udʒaŋ/, anjing /andʒiŋ/), final ng = ŋ.

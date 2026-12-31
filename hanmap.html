@@ -32,12 +32,12 @@
     <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HanMap — Han Character Pronunciation Atlas (141 chars × 109 languages)</title>
-    <meta name="description" content="Interactive Sinosphere atlas of 141 Han characters (一二三, 日月山, 龍虎犬, 人手足, 上下中, 行来去, 大白黑, 我你家…) pronounced across 109 languages and variants — Mandarin, Cantonese, Min Nan/Hokkien (Tâi-lô), Hakka, Wu/Shanghainese, Japanese on-yomi (呉音/漢音/唐音) and kun-yomi, Sino-Korean (한자음), Sino-Vietnamese (Hán-Việt), plus Old Chinese and Middle Chinese reconstructions — with IPA, Pinyin, Jyutping, Hangul.">
+    <title>HanMap — Han Character Pronunciation Atlas (191 chars × 120 languages)</title>
+    <meta name="description" content="Interactive Sinosphere atlas of 191 Han characters (一二三, 日月山, 龍虎犬, 人手足, 上下中, 行来去, 大白黑, 我你家…) pronounced across 120 languages and variants — Mandarin, Cantonese, Min Nan/Hokkien (Tâi-lô), Hakka, Wu/Shanghainese, Japanese on-yomi (呉音/漢音/唐音) and kun-yomi, Sino-Korean (한자음), Sino-Vietnamese (Hán-Việt), plus Old Chinese and Middle Chinese reconstructions — with IPA, Pinyin, Jyutping, Hangul.">
     <meta name="keywords" content="Han characters, kanji, hanja, hán tự, Han character pronunciation, IPA, Sinosphere, Sino-Japanese, Sino-Korean, Sino-Vietnamese, on-yomi, kun-yomi, 呉音, 漢音, 唐音, Jyutping, Pinyin, POJ, Middle Chinese, Old Chinese, historical phonology">
     <meta name="author" content="Jounlai Cho, Heuron Inc.">
-    <meta property="og:title" content="HanMap — Han Character Pronunciation Atlas (141 chars × 109 languages)">
-    <meta property="og:description" content="141 Han characters × 109 languages and variants — Mandarin, Cantonese, Min, Hakka, Wu, Japanese on/kun, Korean, Vietnamese, plus Old Chinese and Middle Chinese reconstructions.">
+    <meta property="og:title" content="HanMap — Han Character Pronunciation Atlas (191 chars × 120 languages)">
+    <meta property="og:description" content="191 Han characters × 120 languages and variants — Mandarin, Cantonese, Min, Hakka, Wu, Japanese on/kun, Korean, Vietnamese, plus Old Chinese and Middle Chinese reconstructions.">
     <meta property="og:type" content="website">
     <!-- No og:url, as on the Word Map (owner 2026-09-21, 6f53eb79): this page's
          content is chosen by ?w=<character>, and Facebook replaces a shared link
@@ -46,7 +46,7 @@
     <meta property="og:image" content="https://langmaps.com/ogp-hanmap.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="HanMap showing regional readings of the character for mountain across 109 languages and variants">
+    <meta property="og:image:alt" content="HanMap showing regional readings of the character for mountain across 120 languages and variants">
     <meta property="og:site_name" content="LangMap">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ja_JP">
@@ -54,7 +54,7 @@
     <meta property="og:locale:alternate" content="zh_CN">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="HanMap — Han Character Pronunciation Atlas">
-    <meta name="twitter:description" content="141 Han characters × 109 languages and variants across the Sinosphere — IPA, Pinyin, Jyutping, Tâi-lô, Hangul, Hán-Việt, on/kun yomi.">
+    <meta name="twitter:description" content="191 Han characters × 120 languages and variants across the Sinosphere — IPA, Pinyin, Jyutping, Tâi-lô, Hangul, Hán-Việt, on/kun yomi.">
     <meta name="twitter:image" content="https://langmaps.com/ogp-hanmap.png">
     <meta name="twitter:creator" content="@jounlai">
     <link rel="canonical" href="https://langmaps.com/hanmap.html">
@@ -74,7 +74,7 @@
         "@type": "WebPage",
         "name": "HanMap: Han Character Pronunciation Atlas",
         "url": "https://langmaps.com/hanmap.html",
-        "description": "141 Han characters in 109 Sinosphere language and variant pronunciations — IPA, Pinyin, Jyutping, Sino-Korean, Sino-Vietnamese, Old and Middle Chinese reconstructions.",
+        "description": "191 Han characters in 120 Sinosphere language and variant pronunciations — IPA, Pinyin, Jyutping, Sino-Korean, Sino-Vietnamese, Old and Middle Chinese reconstructions.",
         "isPartOf": {"@id": "https://langmaps.com/#website"},
         "inLanguage": ["ja", "ko", "zh", "yue", "vi", "th", "id", "hi", "en", "de", "fr", "it", "es", "pt", "ru", "uk", "ar", "he", "sw"]
     }
@@ -432,6 +432,35 @@
             src: url('fonts/NomNaTong-hanmap4.woff2?v=cc008e3ed0') format('woff2');
             unicode-range: U+5A84, U+70E3, U+20CD2, U+28ACA, U+28DC8, U+2A0FF;
         }
+        /* 2027-01-01: Chữ Nôm forms of the 50 characters added that day
+           (𩙍 gió, 𩄲 mây, 𩆷 sấm, 𤤰 vua, 𥊚 mơ …), cut from NomNaTong v5.20. */
+        @font-face {
+            font-family: 'Nom Serif Hanmap Subset';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('fonts/NomNaTong-hanmap5.woff2?v=b41955dd9c') format('woff2');
+            unicode-range: U+36EA, U+3E6F, U+3E94, U+4532, U+48F7, U+21CEA, U+24930, U+24BBF, U+2529A, U+25E8A, U+2685F, U+27346, U+2748C, U+27901, U+27DF8, U+28887, U+29132, U+2915B, U+291B7, U+2964D, U+2A006, U+2A1A7, U+2A265;
+        }
+        /* 2027-01-01: Sawndip (za_sd) forms of the 50 new characters in CJK
+           Ext B–H that no device font has (𮦯 byaj, 𱁛 doengz, 𰷔 gai …),
+           cut from Jigmo (CC0) — Jigmo2 holds Ext B–F, Jigmo3 Ext G–H. */
+        @font-face {
+            font-family: 'Nom Serif Hanmap Subset';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('fonts/Jigmo2-hanmap2.woff2?v=4c32091889') format('woff2');
+            unicode-range: U+24878, U+24FCC, U+27269, U+29CA0, U+2D215, U+2D39E, U+2E1DF, U+2E387, U+2E43D, U+2E69C, U+2E9AF;
+        }
+        @font-face {
+            font-family: 'Nom Serif Hanmap Subset';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('fonts/Jigmo3-hanmap.woff2?v=6579973752') format('woff2');
+            unicode-range: U+30DD4, U+30F16, U+3105B, U+311B0;
+        }
         @font-face {
             font-family: 'Nom Serif Hanmap Subset';
             font-style: normal;
@@ -477,9 +506,9 @@
     <style>
         /* Readings' Latin/IPA in one first font, so p̚ / ŋ̍ clusters resolve there (r22). */
         /* HANMAP-IPA:START — generated by tools/build_ipa_fonts.py; do not edit by hand.
-   350 characters. */
-@font-face { font-family: 'Han Map IPA'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/hanmap-ipa-400.woff2?v=0f1039e5a3') format('woff2'); unicode-range: U+21-23, U+25-3F, U+41-5D, U+5F-7E, U+A7, U+AB, U+B0-B3, U+B7, U+B9, U+BB, U+C0-C4, U+C8-C9, U+CD, U+D4, U+D6-D7, U+DC, U+DF-E4, U+E6-EF, U+F1-F6, U+F8-FD, U+101, U+103, U+107, U+10D, U+110-111, U+113, U+115, U+117, U+11B, U+129, U+12B, U+12D, U+144, U+148, U+14B, U+14D, U+14F, U+153, U+15B, U+161, U+169, U+16B, U+16D, U+17A, U+17E, U+19B, U+1A1, U+1AF-1B0, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1DA, U+1DC-1DD, U+1DF, U+1F0, U+1F9, U+235, U+250-25C, U+25F, U+261-266, U+268, U+26A-26D, U+26F-270, U+272-275, U+278-279, U+27B, U+27E-27F, U+281-283, U+285, U+288-28C, U+28F-292, U+294, U+29D, U+2AE-2B0, U+2B2, U+2B7, U+2BB-2BC, U+2C0, U+2D0, U+2E0, U+2E4-2E9, U+300-304, U+306, U+30C-30D, U+31A, U+31E, U+320, U+323-325, U+329, U+32C, U+32F, U+331, U+33F, U+348, U+361, U+1D00, U+1D07, U+1D49-1D4A, U+1D50-1D51, U+1D58, U+1D5D, U+1DAE-1DB0, U+1DBD, U+1E0D, U+1E17, U+1E47, U+1E63, U+1E6D, U+1E73, U+1E8F, U+1EA1, U+1EA3-1EA5, U+1EA7-1EA9, U+1EAB, U+1EAD, U+1EAF, U+1EB1, U+1EB3, U+1EB7, U+1EB9, U+1EBB, U+1EBD, U+1EBF, U+1EC1, U+1EC3, U+1EC5, U+1EC7, U+1EC9, U+1ECB, U+1ECD, U+1ECF, U+1ED1, U+1ED3, U+1ED5, U+1ED7, U+1ED9, U+1EDB, U+1EDD-1EDF, U+1EE1, U+1EE3, U+1EE5, U+1EE7, U+1EE9, U+1EEB, U+1EED, U+1EEF, U+1EF1, U+1EF3, U+1EF7, U+1EF9, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2074-2075, U+207D-207F, U+2081-2082, U+A78F; }
-@font-face { font-family: 'Han Map IPA'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/hanmap-ipa-700.woff2?v=4f9aaa4bbd') format('woff2'); unicode-range: U+21-23, U+25-3F, U+41-5D, U+5F-7E, U+A7, U+AB, U+B0-B3, U+B7, U+B9, U+BB, U+C0-C4, U+C8-C9, U+CD, U+D4, U+D6-D7, U+DC, U+DF-E4, U+E6-EF, U+F1-F6, U+F8-FD, U+101, U+103, U+107, U+10D, U+110-111, U+113, U+115, U+117, U+11B, U+129, U+12B, U+12D, U+144, U+148, U+14B, U+14D, U+14F, U+153, U+15B, U+161, U+169, U+16B, U+16D, U+17A, U+17E, U+19B, U+1A1, U+1AF-1B0, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1DA, U+1DC-1DD, U+1DF, U+1F0, U+1F9, U+235, U+250-25C, U+25F, U+261-266, U+268, U+26A-26D, U+26F-270, U+272-275, U+278-279, U+27B, U+27E-27F, U+281-283, U+285, U+288-28C, U+28F-292, U+294, U+29D, U+2AE-2B0, U+2B2, U+2B7, U+2BB-2BC, U+2C0, U+2D0, U+2E0, U+2E4-2E9, U+300-304, U+306, U+30C-30D, U+31A, U+31E, U+320, U+323-325, U+329, U+32C, U+32F, U+331, U+33F, U+348, U+361, U+1D00, U+1D07, U+1D49-1D4A, U+1D50-1D51, U+1D58, U+1D5D, U+1DAE-1DB0, U+1DBD, U+1E0D, U+1E17, U+1E47, U+1E63, U+1E6D, U+1E73, U+1E8F, U+1EA1, U+1EA3-1EA5, U+1EA7-1EA9, U+1EAB, U+1EAD, U+1EAF, U+1EB1, U+1EB3, U+1EB7, U+1EB9, U+1EBB, U+1EBD, U+1EBF, U+1EC1, U+1EC3, U+1EC5, U+1EC7, U+1EC9, U+1ECB, U+1ECD, U+1ECF, U+1ED1, U+1ED3, U+1ED5, U+1ED7, U+1ED9, U+1EDB, U+1EDD-1EDF, U+1EE1, U+1EE3, U+1EE5, U+1EE7, U+1EE9, U+1EEB, U+1EED, U+1EEF, U+1EF1, U+1EF3, U+1EF7, U+1EF9, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2074-2075, U+207D-207F, U+2081-2082, U+A78F; }
+   351 characters. */
+@font-face { font-family: 'Han Map IPA'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/hanmap-ipa-400.woff2?v=1def777e53') format('woff2'); unicode-range: U+21-23, U+25-3F, U+41-5D, U+5F-7E, U+A7, U+AB, U+B0-B3, U+B7, U+B9, U+BB, U+C0-C4, U+C8-C9, U+CD, U+D4, U+D6-D7, U+DC, U+DF-E4, U+E6-EF, U+F1-F6, U+F8-FD, U+101, U+103, U+107, U+10D, U+110-111, U+113, U+115, U+117, U+11B, U+129, U+12B, U+12D, U+144, U+148, U+14B, U+14D, U+14F, U+153, U+15B, U+161, U+169, U+16B, U+16D, U+17A, U+17E, U+19B, U+1A1, U+1AF-1B0, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1DA, U+1DC-1DD, U+1DF, U+1F0, U+1F9, U+235, U+250-25C, U+25F, U+261-266, U+268, U+26A-26D, U+26F-270, U+272-275, U+278-279, U+27B, U+27E-27F, U+281-283, U+285, U+288-28C, U+28F-292, U+294, U+29D, U+2AE-2B0, U+2B2, U+2B7, U+2BB-2BC, U+2C0, U+2D0, U+2E0, U+2E4-2E9, U+300-304, U+306, U+30A, U+30C-30D, U+31A, U+31E, U+320, U+323-325, U+329, U+32C, U+32F, U+331, U+33F, U+348, U+361, U+1D00, U+1D07, U+1D49-1D4A, U+1D50-1D51, U+1D58, U+1D5D, U+1DAE-1DB0, U+1DBD, U+1E0D, U+1E17, U+1E47, U+1E63, U+1E6D, U+1E73, U+1E8F, U+1EA1, U+1EA3-1EA5, U+1EA7-1EA9, U+1EAB, U+1EAD, U+1EAF, U+1EB1, U+1EB3, U+1EB7, U+1EB9, U+1EBB, U+1EBD, U+1EBF, U+1EC1, U+1EC3, U+1EC5, U+1EC7, U+1EC9, U+1ECB, U+1ECD, U+1ECF, U+1ED1, U+1ED3, U+1ED5, U+1ED7, U+1ED9, U+1EDB, U+1EDD-1EDF, U+1EE1, U+1EE3, U+1EE5, U+1EE7, U+1EE9, U+1EEB, U+1EED, U+1EEF, U+1EF1, U+1EF3, U+1EF7, U+1EF9, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2074-2075, U+207D-207F, U+2081-2082, U+A78F; }
+@font-face { font-family: 'Han Map IPA'; font-style: normal; font-weight: 700; font-display: swap; src: url('fonts/hanmap-ipa-700.woff2?v=1484b9572d') format('woff2'); unicode-range: U+21-23, U+25-3F, U+41-5D, U+5F-7E, U+A7, U+AB, U+B0-B3, U+B7, U+B9, U+BB, U+C0-C4, U+C8-C9, U+CD, U+D4, U+D6-D7, U+DC, U+DF-E4, U+E6-EF, U+F1-F6, U+F8-FD, U+101, U+103, U+107, U+10D, U+110-111, U+113, U+115, U+117, U+11B, U+129, U+12B, U+12D, U+144, U+148, U+14B, U+14D, U+14F, U+153, U+15B, U+161, U+169, U+16B, U+16D, U+17A, U+17E, U+19B, U+1A1, U+1AF-1B0, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1DA, U+1DC-1DD, U+1DF, U+1F0, U+1F9, U+235, U+250-25C, U+25F, U+261-266, U+268, U+26A-26D, U+26F-270, U+272-275, U+278-279, U+27B, U+27E-27F, U+281-283, U+285, U+288-28C, U+28F-292, U+294, U+29D, U+2AE-2B0, U+2B2, U+2B7, U+2BB-2BC, U+2C0, U+2D0, U+2E0, U+2E4-2E9, U+300-304, U+306, U+30A, U+30C-30D, U+31A, U+31E, U+320, U+323-325, U+329, U+32C, U+32F, U+331, U+33F, U+348, U+361, U+1D00, U+1D07, U+1D49-1D4A, U+1D50-1D51, U+1D58, U+1D5D, U+1DAE-1DB0, U+1DBD, U+1E0D, U+1E17, U+1E47, U+1E63, U+1E6D, U+1E73, U+1E8F, U+1EA1, U+1EA3-1EA5, U+1EA7-1EA9, U+1EAB, U+1EAD, U+1EAF, U+1EB1, U+1EB3, U+1EB7, U+1EB9, U+1EBB, U+1EBD, U+1EBF, U+1EC1, U+1EC3, U+1EC5, U+1EC7, U+1EC9, U+1ECB, U+1ECD, U+1ECF, U+1ED1, U+1ED3, U+1ED5, U+1ED7, U+1ED9, U+1EDB, U+1EDD-1EDF, U+1EE1, U+1EE3, U+1EE5, U+1EE7, U+1EE9, U+1EEB, U+1EED, U+1EEF, U+1EF1, U+1EF3, U+1EF7, U+1EF9, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2074-2075, U+207D-207F, U+2081-2082, U+A78F; }
 /* HANMAP-IPA:END */
 
         /* Lock body to the viewport — the map / globe / panels all
@@ -542,6 +571,15 @@
         }
         #sense-tabs.visible { display: flex !important; }
         #char-random-btn:hover { background: #fff !important; }
+        #char-search {
+            display: block; width: 100%; box-sizing: border-box;
+            margin: 0 0 12px; padding: 8px 12px;
+            font-size: 15px; border: 1px solid #d0d5dd; border-radius: 8px;
+            background: #fff; color: #1a1a2e;
+        }
+        #char-search:focus { outline: 2px solid #4a6cf7; outline-offset: 0; border-color: #4a6cf7; }
+        #char-search-empty { margin: 4px 0 10px; color: #666; font-size: 13px; }
+        .char-category[hidden], .char-btn[hidden] { display: none !important; }
         .char-category { margin-bottom: 14px; }
         .char-category h3 {
             font-size: 12px; color: #666;
@@ -3228,6 +3266,12 @@
         <button class="char-modal-close" id="char-modal-close" type="button" aria-label="Close"
                 style="position:absolute;top:10px;inset-inline-end:14px;background:none;border:none;font-size:24px;color:#888;cursor:pointer;line-height:1;padding:4px 8px">&times;</button>
         <h2 id="char-modal-title" style="padding-inline-end:32px;font-size:18px;margin:0 0 14px;color:#1a1a2e;font-weight:700;font-family:'Noto Serif JP','Noto Serif SC','Noto Serif TC','Noto Serif KR',system-ui,sans-serif">漢字を選択</h2>
+        <!-- 2027-01-01: with 191 characters the grid needs a filter. Matches the
+             character (and its simplified / shinjitai form), its meaning in any
+             UI language, pinyin, and any row's reading (kaze, 바람, gió, fung1). -->
+        <input type="search" id="char-search" autocomplete="off" spellcheck="false" dir="auto"
+               placeholder="🔍 Character, meaning or reading…">
+        <p id="char-search-empty" hidden></p>
         <div id="char-modal-body"></div>
     </div>
 
@@ -3740,7 +3784,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=262"></script>
+    <script src="hanmap_data.js?v=264"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -5659,6 +5703,8 @@
             modernLangTooltip: { en:'modern lang', ja:'現代言語', ko:'현대어', zh:'现代语言', yue:'現代語言', vi:'ngôn ngữ hiện đại', th:'ภาษาสมัยใหม่', id:'bahasa modern', hi:'आधुनिक भाषा', de:'moderne Sprache', fr:'langue moderne', it:'lingua moderna', es:'idioma moderno', pt:'idioma moderno', ru:'современный язык', uk:'сучасна мова', ar:'لغة حديثة', he:'שפה מודרנית', sw:'lugha ya kisasa' },
             historicalLangTooltip: { en:'historical lang', ja:'歴史言語', ko:'역사 언어', zh:'历史语言', yue:'歷史語言', vi:'ngôn ngữ lịch sử', th:'ภาษาประวัติศาสตร์', id:'bahasa historis', hi:'ऐतिहासिक भाषा', de:'historische Sprache', fr:'langue historique', it:'lingua storica', es:'idioma histórico', pt:'idioma histórico', ru:'исторический язык', uk:'історична мова', ar:'لغة تاريخية', he:'שפה היסטורית', sw:'lugha ya kihistoria' },
             ariaRandomLang:    { en:'Random language', ja:'ランダムな言語', ko:'무작위 언어', zh:'随机语言', yue:'隨機語言', vi:'Ngôn ngữ ngẫu nhiên', th:'ภาษาแบบสุ่ม', id:'Bahasa acak', hi:'यादृच्छिक भाषा', de:'Zufällige Sprache', fr:'Langue aléatoire', it:'Lingua casuale', es:'Idioma aleatorio', pt:'Idioma aleatório', ru:'Случайный язык', uk:'Випадкова мова', ar:'لغة عشوائية', he:'שפה אקראית', sw:'Lugha ya nasibu' },
+            charSearchPlaceholder: { en:'🔍 Character, meaning or reading…', ja:'🔍 漢字・意味・読みで検索…', ko:'🔍 한자·뜻·읽기로 검색…', zh:'🔍 按汉字、意思或读音搜索…', yue:'🔍 按漢字、意思或讀音搜尋…', vi:'🔍 Tìm theo chữ, nghĩa hoặc cách đọc…', th:'🔍 ค้นหาด้วยตัวอักษร ความหมาย หรือเสียงอ่าน…', id:'🔍 Cari karakter, arti, atau bacaan…', hi:'🔍 अक्षर, अर्थ या उच्चारण से खोजें…', de:'🔍 Zeichen, Bedeutung oder Lesung…', fr:'🔍 Caractère, sens ou lecture…', it:'🔍 Carattere, significato o lettura…', es:'🔍 Carácter, significado o lectura…', pt:'🔍 Caractere, significado ou leitura…', ru:'🔍 Иероглиф, значение или чтение…', uk:'🔍 Ієрогліф, значення чи читання…', ar:'🔍 ابحث بالحرف أو المعنى أو النطق…', he:'🔍 חיפוש לפי תו, משמעות או הגייה…', sw:'🔍 Tafuta kwa herufi, maana au matamshi…' },
+            charSearchEmpty:   { en:'No character matches.', ja:'該当する漢字がありません。', ko:'해당하는 한자가 없습니다.', zh:'没有匹配的汉字。', yue:'冇符合嘅漢字。', vi:'Không có chữ nào khớp.', th:'ไม่พบตัวอักษรที่ตรงกัน', id:'Tidak ada karakter yang cocok.', hi:'कोई अक्षर नहीं मिला।', de:'Kein Zeichen gefunden.', fr:'Aucun caractère ne correspond.', it:'Nessun carattere corrisponde.', es:'Ningún carácter coincide.', pt:'Nenhum caractere corresponde.', ru:'Нет подходящих иероглифов.', uk:'Немає відповідних ієрогліфів.', ar:'لا يوجد حرف مطابق.', he:'אין תו מתאים.', sw:'Hakuna herufi inayolingana.' },
             // HanMap-specific control labels (aria / title) — full 19-lang coverage.
             ariaSelectChar:    { en:'Select character', ja:'漢字を選択', ko:'한자 선택', zh:'选择汉字', yue:'選擇漢字', vi:'Chọn chữ Hán', th:'เลือกตัวอักษร', id:'Pilih karakter', hi:'अक्षर चुनें', de:'Zeichen wählen', fr:'Choisir un caractère', it:'Seleziona carattere', es:'Seleccionar carácter', pt:'Selecionar caractere', ru:'Выбрать иероглиф', uk:'Вибрати ієрогліф', ar:'اختر حرفًا', he:'בחר תו', sw:'Chagua herufi' },
             ariaRandomChar:    { en:'Random character', ja:'ランダムな漢字', ko:'무작위 한자', zh:'随机汉字', yue:'隨機漢字', vi:'Chữ Hán ngẫu nhiên', th:'ตัวอักษรแบบสุ่ม', id:'Karakter acak', hi:'यादृच्छिक अक्षर', de:'Zufälliges Zeichen', fr:'Caractère aléatoire', it:'Carattere casuale', es:'Carácter aleatorio', pt:'Caractere aleatório', ru:'Случайный иероглиф', uk:'Випадковий ієрогліф', ar:'حرف عشوائي', he:'תו אקראי', sw:'Herufi ya nasibu' },
@@ -5924,7 +5970,7 @@
         // form, or a digit tells a CJK reader nothing. A different character
         // (走 = 跑, 豬 = 豚) is a real gloss and stays (r24; r23 hid every
         // single-character gloss).
-        const _HM_VARIANTS = {'鐵':'鐵铁鉄','葉':'葉叶','龍':'龍龙竜','馬':'馬马','雞':'雞鸡鶏','豬':'豬猪','貓':'貓猫','鳥':'鳥鸟','魚':'魚鱼','頭':'頭头','兒':'兒儿児','門':'門门','飯':'飯饭','錢':'錢钱銭','來':'來来','飛':'飛飞','見':'見见','聞':'聞闻','飲':'飲饮','紅':'紅红','黃':'黃黄','綠':'綠绿緑','長':'長长','遠':'遠远','熱':'熱热','東':'東东','無':'無无','個':'個个箇','気':'気氣','黑':'黑黒','萬':'萬万','後':'後后','時':'時时','兔':'兔兎'};
+        const _HM_VARIANTS = {'鐵':'鐵铁鉄','葉':'葉叶','龍':'龍龙竜','馬':'馬马','雞':'雞鸡鶏','豬':'豬猪','貓':'貓猫','鳥':'鳥鸟','魚':'魚鱼','頭':'頭头','兒':'兒儿児','門':'門门','飯':'飯饭','錢':'錢钱銭','來':'來来','飛':'飛飞','見':'見见','聞':'聞闻','飲':'飲饮','紅':'紅红','黃':'黃黄','綠':'綠绿緑','長':'長长','遠':'遠远','熱':'熱热','東':'東东','無':'無无','個':'個个箇','気':'気氣','黑':'黑黒','萬':'萬万','後':'後后','時':'時时','兔':'兔兎','風':'風风','雲':'雲云','霧':'霧雾','龜':'龜龟亀','蟲':'蟲虫','鴨':'鴨鸭','鹽':'鹽盐塩','腸':'腸肠','車':'車车','橋':'橋桥','書':'書书','國':'國国','讀':'讀读読','學':'學学','夢':'夢梦','買':'買买','賣':'賣卖売','鬼':'鬼'};
         window.__hmGlossIsEcho = function (ch, g) {
             g = String(g || ''); ch = String(ch || '');
             if (!g) return false;
@@ -6430,9 +6476,95 @@
                     body.appendChild(wrap);
                 }
             }
+            // --- Character search (2027-01-01) ---------------------------------
+            // One flat token list per character: the character and its
+            // simplified / shinjitai forms, every UI-language meaning, pinyin,
+            // and every row's reading (surface + native + variants). Readings
+            // are folded (no diacritics, tone digits, tone letters or
+            // punctuation; katakana → hiragana) so "feng", "kaze", "바람",
+            // "gio" all land on the right tile.
+            const _csInput = document.getElementById('char-search');
+            const _csEmpty = document.getElementById('char-search-empty');
+            // Strip Latin/IPA diacritics but keep kana voicing marks (ゾ must
+            // not fold to ソ), then recompose so Hangul stays syllables.
+            const _csFold = (s) => String(s || '').normalize('NFD')
+                .replace(/(?![\u3099\u309a])\p{M}/gu, '').normalize('NFC').toLowerCase()
+                .replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+                .replace(/[0-9\u00b2\u00b3\u00b9\u2070-\u2079\u02e5-\u02e9\u02c8\u02cc\u02d0\u02d1'’ʼʻ`\-–—_.,;:!?·*()\[\]{}\/|~^"<>]/g, '')
+                .replace(/\s+/g, ' ').trim();
+            let _csIndex = null;
+            function _csBuild() {
+                _csIndex = {};
+                const G = (typeof HAN_GLOSS_I18N !== 'undefined') ? HAN_GLOSS_I18N : (window.HAN_GLOSS_I18N || {});
+                const VAR = (typeof HAN_VARIANTS !== 'undefined') ? HAN_VARIANTS : {};
+                for (const id of HAN_LIST) {
+                    const d = HAN_DATA[id] || {}, base = displayCharOf(id);
+                    const chars = new Set([base]);
+                    const vset = _HM_VARIANTS[base] || '';
+                    for (const c of vset) chars.add(c);
+                    for (const [s, t] of Object.entries(HAN_SIMP_TRAD)) if (t === base) chars.add(s);
+                    const words = [];
+                    const g = G[id] || G[base] || {};
+                    for (const v of Object.values(g)) words.push(v);
+                    if (d.en) { words.push(d.en.gloss, d.en.pinyin_simple); }
+                    for (const f of ['surface', 'native']) for (const v of Object.values(d[f] || {})) words.push(v);
+                    for (const rows of Object.values(VAR[id] || {})) for (const v of rows) words.push(v.surface, v.native);
+                    const toks = new Set();
+                    for (const w of words) {
+                        const f = _csFold(w); if (!f) continue;
+                        toks.add(f.replace(/ /g, ''));
+                        for (const part of f.split(/[ ,、，/／;；]+/)) if (part) toks.add(part);
+                    }
+                    _csIndex[id] = { chars, toks: [...toks] };
+                }
+            }
+            // 2 = the character itself or a whole reading/meaning, 1 = a prefix.
+            function _csMatch(id, qRaw, q) {
+                const e = _csIndex[id]; if (!e) return 0;
+                for (const c of qRaw) if (e.chars.has(c)) return 2;
+                if (!q) return 0;
+                let best = 0;
+                for (const t of e.toks) { if (t === q) return 2; if (t.startsWith(q)) best = 1; }
+                return best;
+            }
+            function applyCharSearch() {
+                if (!_csInput) return;
+                const qRaw = _csInput.value.trim();
+                const q = _csFold(qRaw).replace(/ /g, '');
+                let shown = 0;
+                if (qRaw && !_csIndex) _csBuild();
+                // Whole-word hits win: "gió" shows 風, not every gio… prefix.
+                const btns = [...body.querySelectorAll('.char-btn')];
+                const score = new Map(btns.map((b) => [b, qRaw ? _csMatch(b.dataset.char, qRaw, q) : 2]));
+                const need = [...score.values()].some((v) => v === 2) ? 2 : 1;
+                for (const cat of body.querySelectorAll('.char-category')) {
+                    let n = 0;
+                    for (const b of cat.querySelectorAll('.char-btn')) {
+                        const hit = score.get(b) >= need;
+                        b.hidden = !hit; if (hit) n++;
+                    }
+                    cat.hidden = n === 0; shown += n;
+                }
+                if (_csEmpty) { _csEmpty.hidden = !(qRaw && shown === 0); _csEmpty.textContent = i18n('charSearchEmpty'); }
+            }
+            if (_csInput) {
+                _csInput.addEventListener('input', applyCharSearch);
+                _csInput.addEventListener('keydown', (e) => {
+                    if (e.key === 'Enter') {
+                        const first = body.querySelector('.char-btn:not([hidden])');
+                        if (first) { e.preventDefault(); first.click(); }
+                    }
+                });
+            }
             let _cmReturn = null;
             function openModal() {
                 buildModal();
+                if (_csInput) {
+                    _csInput.value = '';
+                    _csInput.placeholder = i18n('charSearchPlaceholder');
+                    _csInput.setAttribute('aria-label', i18n('charSearchPlaceholder').replace(/^\S*\u{1F50D}\s*/u, '').replace(/[\u2026.]+$/u, ''));
+                    applyCharSearch();
+                }
                 modal.classList.add('visible');
                 backdrop.classList.add('visible');
                 modal.setAttribute('aria-hidden', 'false');
@@ -7415,6 +7547,9 @@
             '万':'萬','后':'後','时':'時',
             // tier 5
             '绿':'綠','鸡':'雞','猪':'豬','钱':'錢',
+            // 2027-01-01: the 50 characters added that day
+            '风':'風','云':'雲','雾':'霧','龟':'龜','虫':'蟲','鸭':'鴨','盐':'鹽','肠':'腸',
+            '桥':'橋','书':'書','读':'讀','梦':'夢','买':'買','卖':'賣',
         };
         function hanmapIsSimpTradVariant(a, b) {
             if (!a || !b) return false;

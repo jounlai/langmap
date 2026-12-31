@@ -12851,7 +12851,7 @@ const HAN_DATA = {
       "ko_kp": "좌",
       "ja_kun": "ひだり",
       "ko_hun": "왼",
-      "vi_nom": "𢁑",
+      "vi_nom": "賴",
       "dng": "зуәъ"
     }
   },
@@ -21267,7 +21267,7 @@ const HAN_DATA = {
       "txg": "𗍳",
       "juc": "—",
       "za_sd": "佲",
-      "vi_nom": "迈",
+      "vi_nom": "眉",
       "vi_s": "nễ",
       "vi_c": "nễ",
       "vi": "nễ",
@@ -25325,7 +25325,7 @@ const HAN_DATA = {
       "txg": "𗈾",
       "mnc": "ᡶ᠋ᡠᠯᡝᠩᡤᡳ",
       "za_sd": "𭴧",
-      "vi_nom": "𱪵",
+      "vi_nom": "烣",
       "vi_s": "hôi",
       "vi_c": "hôi",
       "vi": "hôi",
@@ -25573,7 +25573,7 @@ const HAN_DATA = {
       "txg": "𗀝",
       "mnc": "ᠴᠣᡴᠣ",
       "za_sd": "䲸",
-      "vi_nom": "鷄",
+      "vi_nom": "𪃿",
       "vi_s": "kê",
       "vi_c": "kê",
       "vi": "kê",
@@ -27290,7 +27290,7 @@ const HAN_DATA = {
       "juc": "—",
       "txg": "𘟪",
       "th": "เหล็ก",
-      "vi_nom": "列",
+      "vi_nom": "𨫊",
       "vi_s": "thiết",
       "vi_c": "thiết",
       "vi": "thiết",
@@ -28010,7 +28010,7 @@ const HAN_DATA = {
       "txg": "𗕑",
       "vi": "vạn",
       "vi_c": "vạn",
-      "vi_nom": "门",
+      "vi_nom": "𨷈",
       "vi_s": "vạn",
       "th": "หมื่น"
     }
@@ -28935,7 +28935,7 @@ const HAN_DATA = {
       "txg": "𗌄",
       "vi": "cốt",
       "vi_c": "cốt",
-      "vi_nom": "昌",
+      "vi_nom": "𩩫",
       "vi_s": "cốt",
       "za_sd": "𮪳"
     }
@@ -29177,7 +29177,7 @@ const HAN_DATA = {
       "txg": "𗢯",
       "vi": "thiệt",
       "vi_c": "thiệt",
-      "vi_nom": "礼",
+      "vi_nom": "𦧜",
       "vi_s": "thiệt",
       "za_sd": "𫇖"
     }
@@ -30104,7 +30104,7 @@ const HAN_DATA = {
       "txg": "𗴺",
       "vi": "mẫu",
       "vi_c": "mẫu",
-      "vi_nom": "美",
+      "vi_nom": "媄",
       "vi_s": "mẫu",
       "za_sd": "𭑫"
     }
@@ -32169,7 +32169,7 @@ const HAN_DATA = {
       "txg": "𘒣",
       "vi": "ngôn",
       "vi_c": "ngôn",
-      "vi_nom": "𡗶",
+      "vi_nom": "𠳒",
       "vi_s": "ngôn",
       "za_sd": "吽"
     }

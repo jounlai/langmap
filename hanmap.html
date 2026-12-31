@@ -420,6 +420,18 @@
             src: url('fonts/NomNaTong-hanmap3.woff2?v=8c36a68fc1') format('woff2');
             unicode-range: U+23832, U+25BCC, U+26E75;
         }
+        /* 2026-12-31: Nôm pass — ten vi_nom cells moved from bare phonetic
+           loans (昌 xương, 𡗶 lời, 礼 lưỡi …) to the dedicated forms Wiktionary
+           lists and the Word Map uses. 𨷈 muôn, 𠳒 lời, 𨫊 sắt, 𪃿 gà, plus
+           媄 mẹ and 烣 tro (rare BMP, not in iOS fonts), cut from NomNaTong v5.20. */
+        @font-face {
+            font-family: 'Nom Serif Hanmap Subset';
+            font-style: normal;
+            font-weight: 400;
+            font-display: swap;
+            src: url('fonts/NomNaTong-hanmap4.woff2?v=cc008e3ed0') format('woff2');
+            unicode-range: U+5A84, U+70E3, U+20CD2, U+28ACA, U+28DC8, U+2A0FF;
+        }
         @font-face {
             font-family: 'Nom Serif Hanmap Subset';
             font-style: normal;
@@ -3728,7 +3740,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=261"></script>
+    <script src="hanmap_data.js?v=262"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -4147,7 +4159,7 @@
                 austroasiatic:  { name: 'Austroasiatic',      parent: null },
                 _modern: 'Modern', _historical: 'Historical',
                 _title: 'Filter languages', _sub: 'Filter by family x era. Tap chips to toggle.',
-                _all: 'Select all', _none: 'Clear all', _reset: 'Reset', _ancient: 'Ancient', _kun: 'Kun-yomi',
+                _all: 'Select all', _none: 'Clear all', _reset: 'Reset', _ancient: 'Ancient', _kun: 'Native readings',
                 _btn: 'Filter',
                 _count: '{m} / {n} languages',
             },

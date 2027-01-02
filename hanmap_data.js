@@ -45848,7 +45848,7 @@ const HAN_LANG_META = {
     },
     "description": {
       "en": "Xiang Sinitic — Changsha standard (New Xiang). Transitional between Mandarin and southern Sinitic. Old Xiang preserved Middle Chinese voiced initials; New Xiang (Changsha) has largely devoiced them and has 6 tones. Old -ng has merged into -n except after a rounded vowel (光 kuan, 冷 lən, but 東 tʊŋ). The -p/-t/-k codas are lost, but the old checked syllables keep a tone of their own, 入 24 (十, 八, 一, 國 all ²⁴).",
-      "ja": "湘語の長沙標準（新湘語）。官話と南方諸語の中間的位置にある。老湘語は中古濁音を保存していたが、新湘語（長沙）ではほぼ清音化。声調は6つ。古い-ngは円唇母音の後（東 tʊŋ）を除き-nに合流（光 kuan、冷 lən）。-p/-t/-k韻尾は消失したが、入声は独立した声調 24 として残る（十・八・一・國 いずれも²⁴）。",
+      "ja": "湘語の長沙標準（新湘語）。官話と南方諸語の中間的位置にある。老湘語は中古濁音を保存していたが、新湘語（長沙）ではほぼ清音化。声調は6つ。古い-ngは円唇母音の後（東 tʊŋ）を除き-nに合流（光 kuan、冷 lən）。-p/-t/-k韻尾は消失したが、入声は独立した声調 24 として残る（十・八・一・國いずれも²⁴）。",
       "ko": "상어(湘語) 창사 표준(신상어). 관화와 남방 한어 사이의 중간적 위치. 노상어는 중고 유성음을 보존했으나 신상어(창사)는 대부분 무성화되었으며 성조는 6개. 옛 -ng는 원순모음 뒤(東 tʊŋ)를 제외하고 -n에 합류(光 kuan, 冷 lən). -p/-t/-k 운미는 사라졌으나 입성은 독립된 성조 24로 남아 있음(十·八·一·國 모두 ²⁴).",
       "zh": "湘语以长沙为标准（新湘语），位于官话与南方汉语之间。老湘语保留中古浊声母，新湘语（长沙）大致清化，有六个声调。古-ng韵尾除圆唇元音后（东 tʊŋ）外已并入-n（光 kuan、冷 lən）。-p/-t/-k韵尾消失，但入声仍自成一调，调值24（十、八、一、国均为²⁴）。",
       "yue": "湘語以長沙為標準（新湘語），喺官話同南方漢語之間擔當橋樑角色。老湘語保留咗中古漢語嘅濁聲母，但新湘語（長沙）大致上已經清化，有六個聲調。古 -ng 韻尾除咗喺圓唇元音後面（東 tʊŋ）之外，已經併入 -n（光 kuan、冷 lən）。-p/-t/-k 韻尾已消失，但入聲仍然自成一調，調值 24（十、八、一、國都係 ²⁴）。",
@@ -47892,11 +47892,11 @@ const HAN_LANG_META = {
       "sw": "Hakka ya Taiwan (Hailu)"
     },
     "description": {
-      "ja": "台湾海陸客家語は新竹を中心とする方言で、広東省の海豐・陸豐（海陸）地区に由来する。四縣腔より一つ多い7声体系を持ち、四縣腔が ts・tsʰ・s やゼロ声母を用いる位置で舌葉音（後部歯茎音）zh・ch・sh・y [tʃ tʃʰ ʃ ʒ] を用いるのが大きな特徴（竹 zhuk tʃuk、一 yit ʒit；四縣腔は 竹 zug、一 id）。",
+      "ja": "台湾海陸客家語は新竹を中心とする方言で、広東省の海豐・陸豐（海陸）地区に由来する。四縣腔より一つ多い7声体系を持ち、四縣腔が ts・tsʰ・s やゼロ声母を用いる位置で舌葉音（後部歯茎音）zh・ch・sh・y [tʃ tʃʰ ʃ ʒ] を用いるのが大きな特徴（竹 zhuk tʃuk、一 yit ʒit；四縣腔は竹 zug、一 id）。",
       "ko": "대만 해륙(海陸) 객가어는 신주(新竹)를 중심으로 하는 방언으로, 광둥성 하이펑(海豐)·루펑(陸豐) 지역에서 기원한다. 사현강보다 하나 많은 7성 체계를 가지며, 사현강이 ts·tsʰ·s나 영성모를 쓰는 자리에 후치경음(설엽음) zh·ch·sh·y [tʃ tʃʰ ʃ ʒ]를 쓰는 점이 두드러진다(竹 zhuk tʃuk, 一 yit ʒit; 사현강은 竹 zug, 一 id).",
-      "zh": "台湾海陆腔客家话以新竹为中心，源自广东海丰、陆丰（海陆）地区。其声调比四县腔多一个，共 7 个声调；最显著的特征是在四县腔读 ts、tsʰ、s 或零声母的位置上采用舌叶音 zh、ch、sh、y [tʃ tʃʰ ʃ ʒ]（竹 zhuk tʃuk、一 yit ʒit；四县腔 竹 zug、一 id）。",
+      "zh": "台湾海陆腔客家话以新竹为中心，源自广东海丰、陆丰（海陆）地区。其声调比四县腔多一个，共 7 个声调；最显著的特征是在四县腔读 ts、tsʰ、s 或零声母的位置上采用舌叶音 zh、ch、sh、y [tʃ tʃʰ ʃ ʒ]（竹 zhuk tʃuk、一 yit ʒit；四县腔竹 zug、一 id）。",
       "en": "Taiwanese Hailu Hakka — Hsinchu-centered variety from Haifeng-Lufeng (海陸) area of Guangdong. Has 7 tones (one more than Sixian) and a palato-alveolar series zh/ch/sh/y [tʃ tʃʰ ʃ ʒ] (竹 zhuk tʃuk, 一 yit ʒit) where Sixian has ts/tsʰ/s or no initial (竹 zug, 一 id).",
-      "yue": "台灣海陸客家話以新竹為中心，源自廣東海豐、陸豐（海陸）地區。有七個聲調，比四縣腔多一個，四縣腔讀 ts、tsʰ、s 或者零聲母嘅位置，海陸腔用舌葉音 zh、ch、sh、y [tʃ tʃʰ ʃ ʒ]（竹 zhuk tʃuk、一 yit ʒit；四縣腔 竹 zug、一 id），係辨別兩者嘅主要語音特徵。",
+      "yue": "台灣海陸客家話以新竹為中心，源自廣東海豐、陸豐（海陸）地區。有七個聲調，比四縣腔多一個，四縣腔讀 ts、tsʰ、s 或者零聲母嘅位置，海陸腔用舌葉音 zh、ch、sh、y [tʃ tʃʰ ʃ ʒ]（竹 zhuk tʃuk、一 yit ʒit；四縣腔竹 zug、一 id），係辨別兩者嘅主要語音特徵。",
       "vi": "Tiếng Khách Gia Hải Lục Đài Loan là phương ngữ lấy Tân Trúc làm trung tâm, có nguồn gốc từ vùng Hải Phong–Lục Phong (海陸) của Quảng Đông. Có 7 thanh điệu (nhiều hơn Tứ Huyện một thanh) và loạt phụ âm đầu sau lợi zh/ch/sh/y [tʃ tʃʰ ʃ ʒ] (竹 zhuk tʃuk, 一 yit ʒit) ở chỗ Tứ Huyện dùng ts/tsʰ/s hoặc không có phụ âm đầu (竹 zug, 一 id).",
       "th": "ภาษาแคะไต้หวันสำเนียงไห่ลู่มีศูนย์กลางที่ซินจู๋ สืบเชื้อสายมาจากพื้นที่ไห่เฟิง-ลู่เฟิง (海陸) ของมณฑลกวางตุ้ง มีระบบวรรณยุกต์ 7 เสียง (มากกว่าสี่เซียนหนึ่งเสียง) และมีชุดพยัญชนะต้นหลังปุ่มเหงือก zh/ch/sh/y [tʃ tʃʰ ʃ ʒ] (竹 zhuk tʃuk, 一 yit ʒit) ในตำแหน่งที่สำเนียงสี่เซียนใช้ ts/tsʰ/s หรือไม่มีพยัญชนะต้น (竹 zug, 一 id)",
       "id": "Hakka Hailu Taiwan adalah varietas yang berpusat di Hsinchu, berasal dari kawasan Haifeng-Lufeng (海陸) Guangdong. Memiliki 7 nada (satu lebih dari Sixian) dan deret konsonan awal pascaalveolar zh/ch/sh/y [tʃ tʃʰ ʃ ʒ] (竹 zhuk tʃuk, 一 yit ʒit) di tempat Sixian memakai ts/tsʰ/s atau tanpa konsonan awal (竹 zug, 一 id).",
@@ -48815,7 +48815,7 @@ const HAN_LANG_META = {
     "reading_type": {"en": "Sino-Japanese on-yomi", "ja": "日本語漢字音（音読み）", "ko": "일본어 한자음 (음독)", "zh": "日语汉字音（音读）", "yue": "日語漢字音（音讀）", "vi": "Âm Hán-Nhật (on-yomi)", "fr": "Lectures sino-japonaises (on-yomi)", "de": "Sino-japanische Lesungen (On-yomi)", "es": "Lecturas sino-japonesas (on-yomi)", "pt": "Leituras sino-japonesas (on-yomi)", "it": "Letture sino-giapponesi (on-yomi)", "ru": "Сино-японские чтения (он-ёми)", "uk": "Сино-японські читання (он-йомі)", "ar": "القراءات السينو-يابانية (أون-يومي)", "he": "קריאות סין-יפניות (און-יומי)", "sw": "Usomaji wa Kichina-Kijapani (on-yomi)", "th": "การอ่านจีน-ญี่ปุ่น (อง-โยมิ)", "id": "Bacaan Sino-Jepang (on-yomi)", "hi": "चीन-जापानी पाठ (ओन-योमी)"},
     "description": {
       "en": "The row shows the Sino-Japanese on-yomi layers as separate labelled readings. 呉音 (Go-on) is the older layer, borrowed before the Tang and kept especially in Buddhist vocabulary (南 nan, 兄 kyō). 漢音 (Kan-on) was borrowed in the 7th–9th c. CE directly from the Tang court standard of Chang'an by Japanese envoys and student-monks. It became the prestige scholarly reading and dominates Sino-Japanese vocabulary today (経 kei, 男 dan, 行 kō). Signature feature: devoicing of Go-on voiced initials (g→k, b→h, d→t). Example: 鼻 bi → hi. Kan-on also denasalises the Go-on nasal initials m/n (男 nan → dan). A few characters also have a later 唐音 (Tō-on) reading (兄 hin).",
-      "ja": "この行は日本漢字音の層を、ラベル付きの別々の読みとして示す。呉音は唐代以前に伝わった古い層で、特に仏教語に残る（南ナン・兄キョウ）。漢音は7～9世紀に遣唐使や留学僧が長安の唐朝標準音から直接学んだ層。学問語として最も権威を持ち、現代漢語の大半を占める（経ケイ・男ダン・行コウ）。特徴は呉音の濁音が清音化すること（g→k, b→h, d→t）。例：鼻 ビ→ヒ。また漢音では呉音の鼻音 m/n が非鼻音化する（男 ナン→ダン）。一部の字にはさらに後の唐音もある（兄ヒン）。",
+      "ja": "この行は日本漢字音の層を、ラベル付きの別々の読みとして示す。呉音は唐代以前に伝わった古い層で、特に仏教語に残る（南ナン・兄キョウ）。漢音は7～9世紀に遣唐使や留学僧が長安の唐朝標準音から直接学んだ層。学問語として最も権威を持ち、現代漢語の大半を占める（経ケイ・男ダン・行コウ）。特徴は呉音の濁音が清音化すること（g→k, b→h, d→t）。例：鼻（ビ→ヒ）。また漢音では呉音の鼻音 m/n が非鼻音化する（男：ナン→ダン）。一部の字にはさらに後の唐音もある（兄ヒン）。",
       "ko": "이 행은 일본 한자음의 여러 층을 라벨을 붙인 별개의 읽기로 보여 준다. 오음(呉音)은 당나라 이전에 전해진 오래된 층으로 특히 불교 용어에 남아 있다(南 nan, 兄 kyō). 한음(漢音)은 7~9세기 견당사·유학승이 장안 당나라 표준음에서 직접 도입한 층. 학문어로 가장 권위 있고 현대 한자어의 대부분을 차지(経 kei, 男 dan, 行 kō). 특징은 오음의 유성음이 무성화되는 점(g→k, b→h, d→t). 예: 鼻 bi → hi. 또한 한음에서는 오음의 비음 m/n이 비음성을 잃는다(男 nan → dan). 일부 글자에는 더 늦은 당음(唐音) 읽기도 있다(兄 hin).",
       "zh": "本行把日语汉字音的各个层次作为带标签的不同读音分列。吴音是较早的层次，于唐代以前传入，尤多保留于佛教词汇（南nan、兄kyō）。汉音是7–9世纪遣唐使、留学僧从长安唐朝标准音直接学得的音层。作为学术语最具权威，现代汉语词绝大多数采此（経kei、男dan、行kō）。特征是吴音的浊声母清化（g→k, b→h, d→t）。如鼻 bi→hi。汉音还使吴音的鼻音声母 m/n 去鼻化（男 nan→dan）。少数字另有更晚的唐音读法（兄hin）。",
       "yue": "呢行將日語漢字音嘅各個層次當作有標籤嘅唔同讀音分開列出。呉音係較早嘅層次，喺唐代之前傳入，尤其多保留喺佛教詞彙（南 nan、兄 kyō）。漢音（Kan-on）係7至9世紀由日本遣唐使同留學僧直接從唐朝長安標準音學習而來嘅音層。佢成為學術讀音嘅最高權威，亦係今日日語漢字詞嘅主要讀音（経 kei、男 dan、行 kō）。最顯著嘅特徵係呉音濁音聲母嘅清音化（g→k, b→h, d→t）。例如鼻 bi → hi。漢音亦將呉音嘅鼻音聲母 m/n 去鼻化（男 nan → dan）。少數字仲有更後期嘅唐音讀法（兄 hin）。",
@@ -51852,7 +51852,7 @@ const HAN_VARIANTS = {
     ]
   },
   "毛": {
-    "zh_xa": [{"native":"","surface":"mao²⁴","ipa":"mau˨˦","label":"又讀"},{"native":"","surface":"mu²⁴","ipa":"mu˨˦","label":"又讀"}],
+    "zh_xa": [{"native":"","surface":"mao²⁴","ipa":"mau˨˦","label":""},{"native":"","surface":"mu²⁴","ipa":"mu˨˦","label":"又讀"}],
     "hak_she": [{"native": "", "surface": "mɑu⁴⁴", "ipa": "mɑu˦˦", "label": "白讀"}, {"native": "", "surface": "mɑu²¹", "ipa": "mɑu˨˩", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "muɔu⁵³", "ipa": "muɔu˥˧", "label": "白讀"}, {"native": "", "surface": "mau³¹", "ipa": "mau˧˩", "label": "文讀"}],
     "wxa": [{"native": "", "surface": "mo⁵³", "ipa": "mo˥˧", "label": "白讀"}, {"native": "", "surface": "mɔu³³", "ipa": "mɔu˧˧", "label": "文讀"}],

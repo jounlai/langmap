@@ -12727,7 +12727,7 @@ const HAN_DATA = {
       "pko": "*oyn",
       "pja": "*pintari",
       "ptung": "*dʒügün",
-      "ptai": "*saːj.C",
+      "ptai": "*zaːj.C",
       "pmgl": "*jegün",
       "ja_kun": "hidari",
       "ko_hun": "oen",
@@ -12841,7 +12841,7 @@ const HAN_DATA = {
       "pko": "*ojn",
       "pja": "*pintari",
       "ptung": "*dʒyɡyn",
-      "ptai": "*saːj˥˩",
+      "ptai": "*zaːj˥˩",
       "pmgl": "*dʒeɡyn",
       "ja_kun": "çidaɾi",
       "ko_hun": "wen",
@@ -25202,7 +25202,7 @@ const HAN_DATA = {
       "gan_fz": "foi³¹",
       "gan_ja": "fei³³⁴",
       "gan_yc": "fi³⁵",
-      "gan": "fuai⁴²",
+      "gan": "fɨi⁴²",
       "wuu_qt": "xuæi⁴⁴⁵",
       "wuu_wz": "fai³³",
       "wuu_sz": "hue1",
@@ -25311,7 +25311,7 @@ const HAN_DATA = {
       "gan_fz": "foi˧˩",
       "gan_ja": "fei˧˧˦",
       "gan_yc": "fi˧˥",
-      "gan": "fuai˦˨",
+      "gan": "fɨi˦˨",
       "wuu_qt": "xuæi˦˦˥",
       "wuu_wz": "fai˧˧",
       "wuu_sz": "huᴇ˦˦",
@@ -28051,6 +28051,7 @@ const HAN_DATA = {
   },
   "鼠": {
     "surface": {
+      "pst": "*ruak",
       "zh_han": "*shá",
       "hak_she": "ɕy³⁵",
       "wuu_xc": "ʃʯ²¹³",
@@ -28156,6 +28157,7 @@ const HAN_DATA = {
       "za_sd": "nou"
     },
     "ipa": {
+      "pst": "*ruak",
       "zh_han": "*shá",
       "hak_she": "ɕy˧˥",
       "wuu_xc": "ʃʯ˨˩˧",
@@ -32085,7 +32087,7 @@ const HAN_DATA = {
       "mnc": "gisun",
       "pja": "*kətə",
       "pmgl": "*üge",
-      "pst": "*ŋaq",
+      "pst": "*ŋăH / *ŋăk",
       "ptung": "*gūn-",
       "txg": "dạ2",
       "vi": "Ngôn",
@@ -32189,7 +32191,7 @@ const HAN_DATA = {
       "mnc": "ɡisun",
       "pja": "*kətə",
       "pmgl": "*yɡe",
-      "pst": "*ŋaq",
+      "pst": "*ŋăH / *ŋăk",
       "ptung": "*ɡuːn-",
       "txg": "dạ˨",
       "vi": "ŋon˧˧",
@@ -47382,13 +47384,13 @@ const HAN_LANG_META = {
       "zh": "海南话",
       "en": "Hainanese",
       "yue": "海南話（瓊語）",
-      "vi": "Tiếng Hải Nam (Hải Lam)",
+      "vi": "Tiếng Hải Nam",
       "th": "ภาษาไหหลำ",
       "id": "Bahasa Hainan",
       "hi": "हैनानी (हाइनानीज़)",
-      "de": "Hainesesisch",
+      "de": "Hainanesisch",
       "fr": "Hainannais",
-      "it": "Hainanesе",
+      "it": "Hainanese",
       "es": "Hainanés",
       "pt": "Hainanês",
       "ru": "Хайнаньский диалект",
@@ -47407,7 +47409,7 @@ const HAN_LANG_META = {
       "th": "ภาษาไหหลำเป็นภาษาหมิ่นที่มีประวัติศาสตร์เป็นของตัวเองบนเกาะไหหลำ มักจัดรวมอยู่ในกลุ่มหมิ่นใต้แต่มีลักษณะเฉพาะตัว จุดเด่นที่โดดเด่นที่สุดคือพยัญชนะต้นแบบระเบิดใต้ฝ่าปาก /ɓ/ และ /ɗ/ ซึ่งหาได้ยากมากในภาษาถิ่นจีน อันเป็นผลมาจากอิทธิพลของภาษาตระกูลไท-กะได",
       "id": "Bahasa Hainan adalah varietas Min dengan sejarahnya sendiri di Pulau Hainan, umumnya dikelompokkan bersama Min Nan namun memiliki ciri khas tersendiri. Fitur paling mencolok adalah konsonan implosif /ɓ/ dan /ɗ/ di awal suku kata — sangat langka di antara ragam Sinitis — yang merupakan hasil pengaruh substrat bahasa Tai-Kadai.",
       "hi": "हैनानी (हाइनान द्वीप की मिन भाषा) प्रायः मिन नान समूह में वर्गीकृत की जाती है किंतु स्वतंत्र इतिहास रखती है। इसकी सबसे विशिष्ट विशेषता है आरंभिक व्यंजनों में इम्प्लोसिव /ɓ/ और /ɗ/ की उपस्थिति — सिनिटिक भाषाओं में अत्यंत दुर्लभ — जो ताई-काडाई भाषा-समूह के सब्सट्रेट प्रभाव का परिणाम है।",
-      "de": "Hainesesisch ist eine Min-Varietät mit eigener Geschichte auf der Insel Hainan, die gewöhnlich dem Min-Nan-Zweig zugeordnet wird, aber deutlich eigenständige Züge trägt. Herausragendes Merkmal sind implosive Anlautkonsonanten /ɓ/ und /ɗ/ — unter den Sinitic-Dialekten äußerst selten — als Ergebnis des Tai-Kadai-Substrats.",
+      "de": "Hainanesisch ist eine Min-Varietät mit eigener Geschichte auf der Insel Hainan, die gewöhnlich dem Min-Nan-Zweig zugeordnet wird, aber deutlich eigenständige Züge trägt. Herausragendes Merkmal sind implosive Anlautkonsonanten /ɓ/ und /ɗ/ — unter den Sinitic-Dialekten äußerst selten — als Ergebnis des Tai-Kadai-Substrats.",
       "fr": "Le hainannais est une variété min à l'histoire propre sur l'île de Hainan, généralement rattachée au Min Nan mais présentant des traits très distinctifs. Son trait le plus remarquable est la présence d'initiales implosives /ɓ/ et /ɗ/ — extrêmement rares dans les dialectes siniques — résultat d'une influence de substrat taï-kadaï.",
       "it": "L'hainanesе è una varietà min con una storia propria sull'isola di Hainan, generalmente accorpata al Min Nan ma con caratteristiche molto distinte. Il tratto più notevole è la presenza di consonanti iniziali implosive /ɓ/ e /ɗ/ — rarissime nei dialetti sinitici — risultato dell'influenza del sostrato tai-kadai.",
       "es": "El hainanés es una variedad min con historia propia en la isla de Hainán, habitualmente agrupada con el min nan pero con rasgos muy distintivos. Su característica más notable es la presencia de consonantes iniciales implosivas /ɓ/ y /ɗ/ — extremadamente raras entre los dialectos siníticos — resultado de la influencia del sustrato tai-kadai.",
@@ -51503,6 +51505,8 @@ const HAN_VARIANTS = {
     ]
   },
   "鼠": {
+    "hsn_sf": [{"native":"","surface":"ɕiʊ³⁵","ipa":"ɕiʊ˧˥","label":"白讀"},{"native":"","surface":"ɕy³¹","ipa":"ɕy˧˩","label":"文讀"}],
+    "wuu_nb": [{"native":"","surface":"tsy3","ipa":"tsɿ˧˥","label":"白讀"},{"native":"","surface":"tshyu3","ipa":"tsʰʮ˧˥","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "tɔi²²", "ipa": "tɔi˨˨", "label": "白讀"}, {"native": "", "surface": "su⁵³", "ipa": "su˥˧", "label": "文讀"}],
     "hsn_hy": [
       {
@@ -63245,6 +63249,9 @@ const HAN_VARIANTS = {
     ]
   },
   "日": {
+    "wuu_wz": [{"native":"","surface":"nyai²¹³","ipa":"ȵai˨˩˧","label":"生日"},{"native":"","surface":"nyi²¹³","ipa":"ȵi˨˩˧","label":"日頭"}],
+    "wuu_jh": [{"native":"","surface":"nyiq²¹²","ipa":"ȵiəʔ˨˩˨","label":"白讀"},{"native":"","surface":"zhiq²¹²","ipa":"ʑiəʔ˨˩˨","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"yieg8","ipa":"ziek̚˨","label":"白讀"},{"native":"","surface":"yig4","ipa":"zik̚˥","label":"文讀"}],
     "hak_she": [{"native": "", "surface": "ȵit⁴", "ipa": "ȵit̚˦", "label": "白讀"}, {"native": "", "surface": "ȵit²", "ipa": "ȵit̚˨", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "ŋɔt⁴", "ipa": "ŋɔt̚˦", "label": "白讀"}, {"native": "", "surface": "jit⁴", "ipa": "jit̚˦", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "i³³", "ipa": "i˧˧", "label": "白讀"}, {"native": "", "surface": "iɛ²¹", "ipa": "iɛ˨˩", "label": "文讀"}],
@@ -63304,34 +63311,8 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "wuu": [
-      {
-        "native": "",
-        "surface": "gniq8",
-        "ipa": "ȵiɪʔ˩˨",
-        "label": "白讀 (sun/day)"
-      },
-      {
-        "native": "",
-        "surface": "zeq8",
-        "ipa": "zəʔ˩˨",
-        "label": "文讀"
-      }
-    ],
-    "wuu_sz": [
-      {
-        "native": "",
-        "surface": "gniq8",
-        "ipa": "ȵiəʔ˨˧",
-        "label": "白讀 (sun/day)"
-      },
-      {
-        "native": "",
-        "surface": "zeq8",
-        "ipa": "zəʔ˨˧",
-        "label": "文讀"
-      }
-    ],
+    "wuu": [{"native":"","surface":"gniq8","ipa":"ȵiɪʔ˩˨","label":"白讀"},{"native":"","surface":"zeq8","ipa":"zəʔ˩˨","label":"文讀"}],
+    "wuu_sz": [{"native":"","surface":"gniq8","ipa":"ȵiəʔ˨˧","label":"白讀"},{"native":"","surface":"zeq8","ipa":"zəʔ˨˧","label":"文讀"}],
     "wuu_nb": [
       {
         "native": "",
@@ -68027,6 +68008,7 @@ const HAN_VARIANTS = {
     ]
   },
   "左": {
+    "wuu_jh": [{"native":"","surface":"tsuo⁵⁵","ipa":"tsuɤ˥˥","label":"白讀"},{"native":"","surface":"tso⁵⁵","ipa":"tso˥˥","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "tsɔ²²", "ipa": "tsɔ˨˨", "label": "白讀"}, {"native": "", "surface": "tsɔ⁵³", "ipa": "tsɔ˥˧", "label": "文讀"}],
     "cjy_lv": [
       {
@@ -72531,6 +72513,7 @@ const HAN_VARIANTS = {
     ]
   },
   "燕": {
+    "yue_dz": [{"native":"","surface":"ʔɔn²²","ipa":"ʔɔn˨˨","label":"白讀"},{"native":"","surface":"jian²²","ipa":"jian˨˨","label":"文讀"}],
     "ja": [
       {
         "native": "エン",
@@ -73267,6 +73250,7 @@ const HAN_VARIANTS = {
     ]
   },
   "腸": {
+    "nan_te": [{"native":"","surface":"deng5","ipa":"tɯŋ˥˥","label":"白讀"},{"native":"","surface":"ciang5","ipa":"tsʰiaŋ˥˥","label":"文讀"}],
     "ja": [
       {
         "native": "チョウ",

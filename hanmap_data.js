@@ -948,7 +948,7 @@ const HAN_DATA = {
       "pmgl": "*dörbe(n)",
       "phm": "*plei",
       "ja_kun": "yo",
-      "ko_hun": "ne",
+      "ko_hun": "neok",
       "vi_nom": "bốn",
       "vi_ohan": "tư",
       "dng": "sy³",
@@ -1097,7 +1097,7 @@ const HAN_DATA = {
       "ja_ojp": "シ",
       "ko_kp": "사",
       "ja_kun": "よ",
-      "ko_hun": "네",
+      "ko_hun": "넉",
       "vi_nom": "𦊚",
       "dng": "сыь"
     }
@@ -5278,6 +5278,7 @@ const HAN_DATA = {
   },
   "葉": {
     "surface": {
+      "cnp_gl": "i¹³",
       "zh_han": "*zhap",
       "hak_she": "iep²",
       "wuu_xc": "i⁴²",
@@ -5319,7 +5320,7 @@ const HAN_DATA = {
       "hak_hl": "ya̍p",
       "hak_tw": "iab6",
       "nan": "ia̍p",
-      "nan_hai": "iap8",
+      "nan_hai": "ɗiap7",
       "nan_pn": "ia̍p",
       "nan_th": "hieʔ⁵",
       "ja_kun": "ha",
@@ -5378,6 +5379,7 @@ const HAN_DATA = {
       "ptung": "*xabdansa"
     },
     "ipa": {
+      "cnp_gl": "i˩˧",
       "zh_han": "*zhap",
       "hak_she": "iep̚˨",
       "wuu_xc": "i˦˨",
@@ -5400,7 +5402,7 @@ const HAN_DATA = {
       "zh_jn": "iə˨˩",
       "gan_yc": "ieʔ˦",
       "gan_ja": "iɛ˨˩˦",
-      "gan_fz": "iɛp˦",
+      "gan_fz": "iɛp̚˦",
       "gan_yt": "iɛʔ˥",
       "cjy_cz": "iɛʔ˥˧",
       "cjy_lv": "iəʔ˨˧",
@@ -5409,7 +5411,7 @@ const HAN_DATA = {
       "czh_wy": "iɛ˥˩",
       "cjy": "iəʔ˨",
       "czh": "ie˨˨",
-      "gan": "iɛt˥",
+      "gan": "iɛt̚˥",
       "hsn": "ie˨˦",
       "bfs": "se˦",
       "cdo": "ieʔ˥",
@@ -5419,7 +5421,7 @@ const HAN_DATA = {
       "hak_hl": "ʒap̚˨",
       "hak_tw": "iap̚˥",
       "nan": "iap̚˦",
-      "nan_hai": "iap̚˧",
+      "nan_hai": "ɗiap̚˥",
       "nan_pn": "iap̚˦",
       "nan_th": "hieʔ˥",
       "ja_kun": "ha",
@@ -5427,7 +5429,7 @@ const HAN_DATA = {
       "ko": "jʌp̚",
       "ko_hun": "ip̚",
       "ko_kp": "jʌp̚",
-      "ko_mid": "jʌp̚˥",
+      "ko_mid": "jəp̚˥",
       "mnc": "abdaxa",
       "juc": "apuxa",
       "pst": "*lăp",
@@ -22296,7 +22298,7 @@ const HAN_DATA = {
       "yue_mo": "bei6",
       "yue_hk": "bei6",
       "yue": "bei6",
-      "cnp_gl": "pʰei¹³",
+      "cnp_gl": "pʰiəŋ¹³",
       "cnp": "pi²²",
       "czh_jx": "pʰɿ²²",
       "czh_wy": "pʰi⁵¹",
@@ -22315,7 +22317,7 @@ const HAN_DATA = {
       "wuu_nb": "biq8",
       "wuu_jx": "biq8",
       "wuu_jh": "biq²¹²",
-      "wuu_hz": "biq8",
+      "wuu_hz": "",
       "wuu": "biq8",
       "zh_phagspa": "pi",
       "zh_yuan": "pi2",
@@ -22404,7 +22406,7 @@ const HAN_DATA = {
       "yue_mo": "pei˨",
       "yue_hk": "pei˨",
       "yue": "pei˨",
-      "cnp_gl": "pʰei˩˧",
+      "cnp_gl": "pʰiəŋ˩˧",
       "cnp": "pi˨˨",
       "czh_jx": "pʰɿ˨˨",
       "czh_wy": "pʰi˥˩",
@@ -22423,7 +22425,7 @@ const HAN_DATA = {
       "wuu_nb": "biɪʔ˩˨",
       "wuu_jx": "bieʔ˩˨",
       "wuu_jh": "biəʔ˨˩˨",
-      "wuu_hz": "bieʔ˨",
+      "wuu_hz": "",
       "wuu": "biɪʔ˩˨",
       "zh_phagspa": "bi",
       "zh_yuan": "pi˧˥",
@@ -25357,6 +25359,7 @@ const HAN_DATA = {
   },
   "雞": {
     "surface": {
+      "juc": "tiho",
       "zh_han": "*kiē",
       "hak_she": "kiai⁴⁴",
       "wuu_xc": "tɕiɿ³³",
@@ -25469,6 +25472,7 @@ const HAN_DATA = {
       "zh": "jī"
     },
     "ipa": {
+      "juc": "tixo",
       "zh_han": "*kiē",
       "hak_she": "kiai˦˦",
       "wuu_xc": "tɕiɿ˧˧",
@@ -25585,6 +25589,7 @@ const HAN_DATA = {
       "pinyin_simple": "jī"
     },
     "native": {
+      "juc": "—",
       "th": "ไก่",
       "txg": "𗀝",
       "mnc": "ᠴᠣᡴᠣ",
@@ -40613,6 +40618,7 @@ const HAN_DATA = {
   },
   "兄": {
     "surface": {
+      "juc": "ahunwen",
       "och": "*m̥raŋ",
       "zh_tang": "xiuæŋ¹²³",
       "zh_han": "*m̥reŋ",
@@ -40720,6 +40726,7 @@ const HAN_DATA = {
       "ptai": "*biː.B"
     },
     "ipa": {
+      "juc": "axunwen",
       "och": "*m̥raŋ",
       "zh_tang": "xiuæŋ˩˨˧",
       "zh_han": "*m̥reŋ",
@@ -40831,6 +40838,7 @@ const HAN_DATA = {
       "pinyin_simple": "xiōng"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡜꡧꡞꡃ",
       "ja_kun": "あに",
       "ko": "형",
@@ -42905,6 +42913,7 @@ const HAN_DATA = {
   },
   "城": {
     "surface": {
+      "juc": "heceni",
       "och": "*[d]eŋ",
       "zh_tang": "dʑeŋ¹²³",
       "zh_han": "*ʒ́(h)eŋ",
@@ -43007,6 +43016,7 @@ const HAN_DATA = {
       "pmgl": "*kotan"
     },
     "ipa": {
+      "juc": "xetʃeni",
       "och": "*[d]eŋ",
       "zh_tang": "dʑeŋ˩˨˧",
       "zh_han": "*ʒ́(h)eŋ",
@@ -43113,6 +43123,7 @@ const HAN_DATA = {
       "pinyin_simple": "chéng"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡚꡞꡃ",
       "ja_kun": "しろ",
       "ja_ojp": "ジャウ",
@@ -43357,6 +43368,7 @@ const HAN_DATA = {
   },
   "哭": {
     "surface": {
+      "juc": "sanggo-",
       "och": "*[kʰ]ˤok",
       "zh_tang": "kʰuɪk",
       "zh_han": "*khōk",
@@ -43461,6 +43473,7 @@ const HAN_DATA = {
       "phm": "*ʔɲæmX"
     },
     "ipa": {
+      "juc": "saŋɡo-",
       "och": "*[kʰ]ˤok",
       "zh_tang": "kʰuɪk̚",
       "zh_han": "*khōk",
@@ -43569,6 +43582,7 @@ const HAN_DATA = {
       "pinyin_simple": "kū"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡁꡟ",
       "ja_kun": "なく",
       "ja_ojp": "コク",
@@ -48798,25 +48812,25 @@ const HAN_LANG_META = {
     "region": "Japan",
     "reading_type": {"en": "Sino-Japanese on-yomi", "ja": "日本語漢字音（音読み）", "ko": "일본어 한자음 (음독)", "zh": "日语汉字音（音读）", "yue": "日語漢字音（音讀）", "vi": "Âm Hán-Nhật (on-yomi)", "fr": "Lectures sino-japonaises (on-yomi)", "de": "Sino-japanische Lesungen (On-yomi)", "es": "Lecturas sino-japonesas (on-yomi)", "pt": "Leituras sino-japonesas (on-yomi)", "it": "Letture sino-giapponesi (on-yomi)", "ru": "Сино-японские чтения (он-ёми)", "uk": "Сино-японські читання (он-йомі)", "ar": "القراءات السينو-يابانية (أون-يومي)", "he": "קריאות סין-יפניות (און-יומי)", "sw": "Usomaji wa Kichina-Kijapani (on-yomi)", "th": "การอ่านจีน-ญี่ปุ่น (อง-โยมิ)", "id": "Bacaan Sino-Jepang (on-yomi)", "hi": "चीन-जापानी पाठ (ओन-योमी)"},
     "description": {
-      "en": "漢音 (Kan-on) was borrowed in the 7th–9th c. CE directly from the Tang court standard of Chang'an by Japanese envoys and student-monks. It became the prestige scholarly reading and dominates Sino-Japanese vocabulary today (経 kei, 男 dan, 行 kō). Signature feature: devoicing of Go-on voiced initials (g→k, b→h, d→t).",
-      "ja": "漢音は7～9世紀に遣唐使や留学僧が長安の唐朝標準音から直接学んだ層。学問語として最も権威を持ち、現代漢語の大半を占める（経ケイ・男ダン・行コウ）。特徴は呉音の濁音が清音化すること（g→k, b→h, d→t）。",
-      "ko": "한음(漢音)은 7~9세기 견당사·유학승이 장안 당나라 표준음에서 직접 도입한 층. 학문어로 가장 권위 있고 현대 한자어의 대부분을 차지(経 kei, 男 dan, 行 kō). 특징은 오음의 유성음이 무성화되는 점(g→k, b→h, d→t).",
-      "zh": "汉音是7–9世纪遣唐使、留学僧从长安唐朝标准音直接学得的音层。作为学术语最具权威，现代汉语词绝大多数采此（経kei、男dan、行kō）。特征是吴音的浊声母清化（g→k, b→h, d→t）。",
-      "yue": "漢音（Kan-on）係7至9世紀由日本遣唐使同留學僧直接從唐朝長安標準音學習而來嘅音層。佢成為學術讀音嘅最高權威，亦係今日日語漢字詞嘅主要讀音（経 kei、男 dan、行 kō）。最顯著嘅特徵係呉音濁音聲母嘅清音化（g→k, b→h, d→t）。",
-      "vi": "Hán âm (Kan-on) được du nhập vào thế kỷ 7–9 trực tiếp từ âm chuẩn triều đình nhà Đường ở Trường An bởi các sứ thần và du tăng người Nhật. Nó trở thành lối đọc học thuật uy tín nhất và chiếm ưu thế trong vốn từ Hán-Nhật hiện đại (経 kei, 男 dan, 行 kō). Đặc trưng tiêu biểu: các phụ âm đầu hữu thanh của Ngô âm bị vô thanh hóa (g→k, b→h, d→t).",
-      "th": "คังอง (Kan-on) ถูกรับมาในช่วงคริสต์ศตวรรษที่ 7–9 โดยตรงจากมาตรฐานราชสำนักราชวงศ์ถังที่ฉางอาน ผ่านทูตและพระสงฆ์ที่ไปศึกษาในจีน กลายเป็นการอ่านที่มีศักดิ์ศรีทางวิชาการสูงสุด และครอบงำคำศัพท์จีน-ญี่ปุ่นในปัจจุบัน (経 kei, 男 dan, 行 kō) ลักษณะเด่น: พยัญชนะต้นเสียงก้องของโกะองกลายเป็นเสียงไม่ก้อง (g→k, b→h, d→t)",
-      "id": "Kan-on (漢音) dipinjam pada abad ke-7–9 M langsung dari standar istana Dinasti Tang di Chang'an oleh para utusan dan biksu pelajar Jepang. Lapisan ini menjadi bacaan ilmiah yang paling bergengsi dan mendominasi kosakata Sino-Jepang hingga saat ini (経 kei, 男 dan, 行 kō). Ciri khasnya: konsonan awal bersuara dari Goon mengalami pelemahan suara (g→k, b→h, d→t).",
-      "hi": "कान-ऑन (漢音) को 7वीं–9वीं शताब्दी ई. में जापानी दूतों और भिक्षु-विद्यार्थियों ने चांगआन में तांग राजदरबार के मानक उच्चारण से सीधे उधार लिया। यह विद्वत्तापूर्ण पठन का सर्वोच्च प्रतिष्ठित स्तर बना और आधुनिक जापानी चीनी शब्दावली में प्रमुख है (経 kei, 男 dan, 行 kō)। विशिष्ट पहचान: गो-ऑन के सघोष आदि व्यंजन अघोष हो गए (g→k, b→h, d→t)।",
-      "de": "Kan-on (漢音) wurde im 7.–9. Jahrhundert von japanischen Gesandten und Mönchsschülern direkt aus dem Hofstandard der Tang-Hauptstadt Chang'an übernommen. Es wurde zur angesehensten Gelehrtenlektüre und dominiert bis heute den sinojapanischen Wortschatz (経 kei, 男 dan, 行 kō). Charakteristisches Merkmal: Entstimmung der stimmhaften Anlaute des Goon (g→k, b→h, d→t).",
-      "fr": "Le kan-on (漢音) fut emprunté aux 7e–9e siècles directement au standard de la cour Tang à Chang'an par les ambassadeurs et moines-étudiants japonais. Il devint la lecture savante par excellence et domine le vocabulaire sino-japonais moderne (経 kei, 男 dan, 行 kō). Trait distinctif : désonorisation des initiales sonores du go-on (g→k, b→h, d→t).",
-      "it": "Il kan-on (漢音) fu introdotto nel 7°–9° secolo direttamente dallo standard della corte Tang a Chang'an dagli ambasciatori e monaci-studenti giapponesi. Divenne la lettura dotta per eccellenza e domina il vocabolario sino-giapponese moderno (経 kei, 男 dan, 行 kō). Tratto caratteristico: assordimento delle iniziali sonore del go-on (g→k, b→h, d→t).",
-      "es": "El kan-on (漢音) fue tomado en los siglos VII–IX directamente del estándar de la corte Tang en Chang'an por los embajadores y monjes estudiantes japoneses. Se convirtió en la lectura erudita de mayor prestigio y domina el vocabulario sinojapanés moderno (経 kei, 男 dan, 行 kō). Rasgo característico: ensordecimiento de las consonantes sonoras iniciales del go-on (g→k, b→h, d→t).",
-      "pt": "O kan-on (漢音) foi emprestado nos séculos VII–IX diretamente do padrão da corte Tang em Chang'an pelos embaixadores e monges estudantes japoneses. Tornou-se a leitura erudita de maior prestígio e domina o vocabulário sino-japonês moderno (経 kei, 男 dan, 行 kō). Traço distintivo: ensurdecimento das consoantes sonoras iniciais do go-on (g→k, b→h, d→t).",
-      "ru": "Кан-он (漢音) был заимствован в VII–IX веках непосредственно из придворного стандарта династии Тан в Чанъани японскими посланниками и монахами-учёными. Он стал наиболее авторитетным учёным чтением и по сей день преобладает в японо-китайской лексике (経 kei, 男 dan, 行 kō). Характерная черта: оглушение звонких начальных согласных го-она (g→k, b→h, d→t).",
-      "uk": "Кан-он (漢音) був запозичений у VII–IX ст. безпосередньо з придворного стандарту династії Тан у Чанʼані японськими послами і ченцями-студентами. Він став найпрестижнішим вченим читанням і досі переважає в японо-китайській лексиці (経 kei, 男 dan, 行 kō). Характерна риса: оглухнення дзвінких початкових приголосних ґо-ону (g→k, b→h, d→t).",
-      "ar": "اقتُبس كان-أون (漢音) خلال القرنين السابع والتاسع الميلاديين مباشرةً من المعيار الرسمي لبلاط سلالة تانغ في تشانغآن، على يد السفراء والرهبان الطلاب اليابانيين. غدا القراءةَ العلمية الأكثر مكانةً، وهو يهيمن على المفردات اليابانية الصينية الأصل حتى اليوم (経 kei, 男 dan, 行 kō). سمته المميزة: تحوُّل الأصوات المجهورة الأولية في غو-أون إلى مهموسة (g→k, b→h, d→t).",
-      "he": "קאן-און (漢音) הושאל במאות ה-7–9 לספירה ישירות מתקן החצר של שושלת טאנג בצ'אנגאן על ידי שגרירים ונזירים-סטודנטים יפניים. הוא הפך לקריאה המלומדת היוקרתית ביותר, ועד היום הוא שולט באוצר המילים הסינו-יפני (経 kei, 男 dan, 行 kō). תכונה ייחודית: הפיכת העיצורים הקוליים הראשוניים של גו-און ללא-קוליים (g→k, b→h, d→t).",
-      "sw": "Kan-on (漢音) iliazimwa katika karne ya 7–9 BK moja kwa moja kutoka kiwango cha mahakama ya Tang huko Chang'an na mabalozi na watawa-wanafunzi wa Kijapani. Ikawa usomaji wa kisomi wenye heshima zaidi na inatawala msamiati wa Sino-Kijapani hadi leo (経 kei, 男 dan, 行 kō). Kipengele maalum: konsonanti za mwanzo zenye sauti kutoka Goon zinakuwa zisizo na sauti (g→k, b→h, d→t)."
+      "en": "The row shows the Sino-Japanese on-yomi layers as separate labelled readings. 呉音 (Go-on) is the older layer, borrowed before the Tang and kept especially in Buddhist vocabulary (南 nan, 兄 kyō). 漢音 (Kan-on) was borrowed in the 7th–9th c. CE directly from the Tang court standard of Chang'an by Japanese envoys and student-monks. It became the prestige scholarly reading and dominates Sino-Japanese vocabulary today (経 kei, 男 dan, 行 kō). Signature feature: devoicing of Go-on voiced initials (g→k, b→h, d→t). Example: 鼻 bi → hi. Kan-on also denasalises the Go-on nasal initials m/n (男 nan → dan). A few characters also have a later 唐音 (Tō-on) reading (兄 hin).",
+      "ja": "この行は日本漢字音の層を、ラベル付きの別々の読みとして示す。呉音は唐代以前に伝わった古い層で、特に仏教語に残る（南ナン・兄キョウ）。漢音は7～9世紀に遣唐使や留学僧が長安の唐朝標準音から直接学んだ層。学問語として最も権威を持ち、現代漢語の大半を占める（経ケイ・男ダン・行コウ）。特徴は呉音の濁音が清音化すること（g→k, b→h, d→t）。例：鼻 ビ→ヒ。また漢音では呉音の鼻音 m/n が非鼻音化する（男 ナン→ダン）。一部の字にはさらに後の唐音もある（兄ヒン）。",
+      "ko": "이 행은 일본 한자음의 여러 층을 라벨을 붙인 별개의 읽기로 보여 준다. 오음(呉音)은 당나라 이전에 전해진 오래된 층으로 특히 불교 용어에 남아 있다(南 nan, 兄 kyō). 한음(漢音)은 7~9세기 견당사·유학승이 장안 당나라 표준음에서 직접 도입한 층. 학문어로 가장 권위 있고 현대 한자어의 대부분을 차지(経 kei, 男 dan, 行 kō). 특징은 오음의 유성음이 무성화되는 점(g→k, b→h, d→t). 예: 鼻 bi → hi. 또한 한음에서는 오음의 비음 m/n이 비음성을 잃는다(男 nan → dan). 일부 글자에는 더 늦은 당음(唐音) 읽기도 있다(兄 hin).",
+      "zh": "本行把日语汉字音的各个层次作为带标签的不同读音分列。吴音是较早的层次，于唐代以前传入，尤多保留于佛教词汇（南nan、兄kyō）。汉音是7–9世纪遣唐使、留学僧从长安唐朝标准音直接学得的音层。作为学术语最具权威，现代汉语词绝大多数采此（経kei、男dan、行kō）。特征是吴音的浊声母清化（g→k, b→h, d→t）。如鼻 bi→hi。汉音还使吴音的鼻音声母 m/n 去鼻化（男 nan→dan）。少数字另有更晚的唐音读法（兄hin）。",
+      "yue": "呢行將日語漢字音嘅各個層次當作有標籤嘅唔同讀音分開列出。呉音係較早嘅層次，喺唐代之前傳入，尤其多保留喺佛教詞彙（南 nan、兄 kyō）。漢音（Kan-on）係7至9世紀由日本遣唐使同留學僧直接從唐朝長安標準音學習而來嘅音層。佢成為學術讀音嘅最高權威，亦係今日日語漢字詞嘅主要讀音（経 kei、男 dan、行 kō）。最顯著嘅特徵係呉音濁音聲母嘅清音化（g→k, b→h, d→t）。例如鼻 bi → hi。漢音亦將呉音嘅鼻音聲母 m/n 去鼻化（男 nan → dan）。少數字仲有更後期嘅唐音讀法（兄 hin）。",
+      "vi": "Hàng này trình bày các lớp âm Hán-Nhật (on-yomi) thành những cách đọc riêng có nhãn. Ngô âm (Go-on) là lớp cổ hơn, du nhập trước thời Đường và được giữ lại đặc biệt trong từ vựng Phật giáo (南 nan, 兄 kyō). Hán âm (Kan-on) được du nhập vào thế kỷ 7–9 trực tiếp từ âm chuẩn triều đình nhà Đường ở Trường An bởi các sứ thần và du tăng người Nhật. Nó trở thành lối đọc học thuật uy tín nhất và chiếm ưu thế trong vốn từ Hán-Nhật hiện đại (経 kei, 男 dan, 行 kō). Đặc trưng tiêu biểu: các phụ âm đầu hữu thanh của Ngô âm bị vô thanh hóa (g→k, b→h, d→t). Ví dụ: 鼻 bi → hi. Hán âm còn phi mũi hóa các phụ âm đầu mũi m/n của Ngô âm (男 nan → dan). Một số chữ còn có cách đọc Đường âm (Tō-on) muộn hơn (兄 hin).",
+      "th": "แถวนี้แสดงชั้นเสียงอ่านอนโยมิแบบจีน-ญี่ปุ่นแยกเป็นการอ่านที่มีป้ายกำกับ โกะอง (Go-on) เป็นชั้นที่เก่ากว่า รับมาก่อนสมัยราชวงศ์ถัง และยังคงอยู่โดยเฉพาะในคำศัพท์ทางพุทธศาสนา (南 nan, 兄 kyō) คังอง (Kan-on) ถูกรับมาในช่วงคริสต์ศตวรรษที่ 7–9 โดยตรงจากมาตรฐานราชสำนักราชวงศ์ถังที่ฉางอาน ผ่านทูตและพระสงฆ์ที่ไปศึกษาในจีน กลายเป็นการอ่านที่มีศักดิ์ศรีทางวิชาการสูงสุด และครอบงำคำศัพท์จีน-ญี่ปุ่นในปัจจุบัน (経 kei, 男 dan, 行 kō) ลักษณะเด่น: พยัญชนะต้นเสียงก้องของโกะองกลายเป็นเสียงไม่ก้อง (g→k, b→h, d→t) เช่น 鼻 bi → hi นอกจากนี้คังองยังทำให้พยัญชนะต้นนาสิก m/n ของโกะองสูญเสียความเป็นนาสิก (男 nan → dan) อักษรบางตัวยังมีการอ่านแบบโทอง (唐音, Tō-on) ที่รับมาภายหลัง (兄 hin)",
+      "id": "Baris ini menampilkan lapisan-lapisan on-yomi Sino-Jepang sebagai bacaan terpisah yang berlabel. Goon (呉音) adalah lapisan yang lebih tua, dipinjam sebelum Dinasti Tang dan terutama bertahan dalam kosakata Buddhis (南 nan, 兄 kyō). Kan-on (漢音) dipinjam pada abad ke-7–9 M langsung dari standar istana Dinasti Tang di Chang'an oleh para utusan dan biksu pelajar Jepang. Lapisan ini menjadi bacaan ilmiah yang paling bergengsi dan mendominasi kosakata Sino-Jepang hingga saat ini (経 kei, 男 dan, 行 kō). Ciri khasnya: konsonan awal bersuara dari Goon mengalami pelemahan suara (g→k, b→h, d→t). Contoh: 鼻 bi → hi. Kan-on juga menghilangkan kenasalan konsonan awal m/n dari Goon (男 nan → dan). Beberapa aksara juga memiliki bacaan Tō-on (唐音) yang lebih belakangan (兄 hin).",
+      "hi": "यह पंक्ति चीनी-जापानी ओन-योमी के स्तरों को अलग-अलग लेबल वाले पठनों के रूप में दिखाती है। गो-ऑन (呉音) पुराना स्तर है, जो तांग काल से पहले आया और विशेषकर बौद्ध शब्दावली में बचा है (南 nan, 兄 kyō)। कान-ऑन (漢音) को 7वीं–9वीं शताब्दी ई. में जापानी दूतों और भिक्षु-विद्यार्थियों ने चांगआन में तांग राजदरबार के मानक उच्चारण से सीधे उधार लिया। यह विद्वत्तापूर्ण पठन का सर्वोच्च प्रतिष्ठित स्तर बना और आधुनिक जापानी चीनी शब्दावली में प्रमुख है (経 kei, 男 dan, 行 kō)। विशिष्ट पहचान: गो-ऑन के सघोष आदि व्यंजन अघोष हो गए (g→k, b→h, d→t)। उदाहरण: 鼻 bi → hi। कान-ऑन गो-ऑन के नासिक्य आदि व्यंजनों m/n को अनासिक्य भी बना देता है (男 nan → dan)। कुछ अक्षरों का बाद का तो-ऑन (唐音) पठन भी है (兄 hin)।",
+      "de": "Die Zeile zeigt die sinojapanischen On-yomi-Schichten als getrennte, beschriftete Lesungen. Goon (呉音) ist die ältere Schicht, vor der Tang-Zeit übernommen und besonders im buddhistischen Wortschatz erhalten (南 nan, 兄 kyō). Kan-on (漢音) wurde im 7.–9. Jahrhundert von japanischen Gesandten und Mönchsschülern direkt aus dem Hofstandard der Tang-Hauptstadt Chang'an übernommen. Es wurde zur angesehensten Gelehrtenlektüre und dominiert bis heute den sinojapanischen Wortschatz (経 kei, 男 dan, 行 kō). Charakteristisches Merkmal: Entstimmung der stimmhaften Anlaute des Goon (g→k, b→h, d→t). Beispiel: 鼻 bi → hi. Kan-on entnasaliert außerdem die nasalen Anlaute m/n des Goon (男 nan → dan). Einige Zeichen haben zusätzlich eine spätere Tō-on-Lesung (唐音) (兄 hin).",
+      "fr": "La ligne présente les couches de lectures on-yomi sino-japonaises comme des lectures distinctes étiquetées. Le go-on (呉音) est la couche la plus ancienne, empruntée avant les Tang et conservée surtout dans le vocabulaire bouddhique (南 nan, 兄 kyō). Le kan-on (漢音) fut emprunté aux 7e–9e siècles directement au standard de la cour Tang à Chang'an par les ambassadeurs et moines-étudiants japonais. Il devint la lecture savante par excellence et domine le vocabulaire sino-japonais moderne (経 kei, 男 dan, 行 kō). Trait distinctif : désonorisation des initiales sonores du go-on (g→k, b→h, d→t). Exemple : 鼻 bi → hi. Le kan-on dénasalise aussi les initiales nasales m/n du go-on (男 nan → dan). Quelques caractères ont en outre une lecture tō-on (唐音) plus tardive (兄 hin).",
+      "it": "La riga mostra gli strati delle letture on-yomi sino-giapponesi come letture distinte etichettate. Il go-on (呉音) è lo strato più antico, introdotto prima dei Tang e conservato soprattutto nel lessico buddhista (南 nan, 兄 kyō). Il kan-on (漢音) fu introdotto nel 7°–9° secolo direttamente dallo standard della corte Tang a Chang'an dagli ambasciatori e monaci-studenti giapponesi. Divenne la lettura dotta per eccellenza e domina il vocabolario sino-giapponese moderno (経 kei, 男 dan, 行 kō). Tratto caratteristico: assordimento delle iniziali sonore del go-on (g→k, b→h, d→t). Esempio: 鼻 bi → hi. Il kan-on inoltre denasalizza le iniziali nasali m/n del go-on (男 nan → dan). Alcuni caratteri hanno anche una lettura tō-on (唐音) più tarda (兄 hin).",
+      "es": "La fila muestra las capas de lecturas on-yomi sinojaponesas como lecturas separadas y etiquetadas. El go-on (呉音) es la capa más antigua, tomada antes de los Tang y conservada sobre todo en el vocabulario budista (南 nan, 兄 kyō). El kan-on (漢音) fue tomado en los siglos VII–IX directamente del estándar de la corte Tang en Chang'an por los embajadores y monjes estudiantes japoneses. Se convirtió en la lectura erudita de mayor prestigio y domina el vocabulario sinojapanés moderno (経 kei, 男 dan, 行 kō). Rasgo característico: ensordecimiento de las consonantes sonoras iniciales del go-on (g→k, b→h, d→t). Ejemplo: 鼻 bi → hi. El kan-on además desnasaliza las iniciales nasales m/n del go-on (男 nan → dan). Algunos caracteres tienen también una lectura tō-on (唐音) posterior (兄 hin).",
+      "pt": "A linha mostra as camadas de leituras on-yomi sino-japonesas como leituras separadas e rotuladas. O go-on (呉音) é a camada mais antiga, emprestada antes dos Tang e conservada sobretudo no vocabulário budista (南 nan, 兄 kyō). O kan-on (漢音) foi emprestado nos séculos VII–IX diretamente do padrão da corte Tang em Chang'an pelos embaixadores e monges estudantes japoneses. Tornou-se a leitura erudita de maior prestígio e domina o vocabulário sino-japonês moderno (経 kei, 男 dan, 行 kō). Traço distintivo: ensurdecimento das consoantes sonoras iniciais do go-on (g→k, b→h, d→t). Exemplo: 鼻 bi → hi. O kan-on também desnasaliza as iniciais nasais m/n do go-on (男 nan → dan). Alguns caracteres têm ainda uma leitura tō-on (唐音) posterior (兄 hin).",
+      "ru": "В строке слои сино-японских онных чтений показаны как отдельные чтения с пометами. Го-он (呉音) — более древний слой, заимствованный до эпохи Тан и сохранившийся прежде всего в буддийской лексике (南 nan, 兄 kyō). Кан-он (漢音) был заимствован в VII–IX веках непосредственно из придворного стандарта династии Тан в Чанъани японскими посланниками и монахами-учёными. Он стал наиболее авторитетным учёным чтением и по сей день преобладает в японо-китайской лексике (経 kei, 男 dan, 行 kō). Характерная черта: оглушение звонких начальных согласных го-она (g→k, b→h, d→t). Пример: 鼻 bi → hi. Кроме того, кан-он деназализует носовые начальные m/n го-она (男 nan → dan). У некоторых знаков есть также более позднее чтение то-он (唐音) (兄 hin).",
+      "uk": "У рядку шари сино-японських онних читань показано як окремі читання з позначками. Ґо-он (呉音) — давніший шар, запозичений до доби Тан і збережений передусім у буддійській лексиці (南 nan, 兄 kyō). Кан-он (漢音) був запозичений у VII–IX ст. безпосередньо з придворного стандарту династії Тан у Чанʼані японськими послами і ченцями-студентами. Він став найпрестижнішим вченим читанням і досі переважає в японо-китайській лексиці (経 kei, 男 dan, 行 kō). Характерна риса: оглухнення дзвінких початкових приголосних ґо-ону (g→k, b→h, d→t). Приклад: 鼻 bi → hi. Крім того, кан-он деназалізує носові початкові m/n ґо-ону (男 nan → dan). Деякі знаки мають також пізніше читання то-он (唐音) (兄 hin).",
+      "ar": "يعرض هذا الصف طبقات القراءات اليابانية الصينية (أون-يومي) قراءاتٍ منفصلةً موسومة. غو-أون (呉音) هو الطبقة الأقدم، اقتُبس قبل عهد تانغ وبقي خصوصًا في المفردات البوذية (南 nan, 兄 kyō). اقتُبس كان-أون (漢音) خلال القرنين السابع والتاسع الميلاديين مباشرةً من المعيار الرسمي لبلاط سلالة تانغ في تشانغآن، على يد السفراء والرهبان الطلاب اليابانيين. غدا القراءةَ العلمية الأكثر مكانةً، وهو يهيمن على المفردات اليابانية الصينية الأصل حتى اليوم (経 kei, 男 dan, 行 kō). سمته المميزة: تحوُّل الأصوات المجهورة الأولية في غو-أون إلى مهموسة (g→k, b→h, d→t). مثال: 鼻 bi → hi. كما يُزيل كان-أون الأنفية عن الصوامت الأنفية الأولية m/n في غو-أون (男 nan → dan). ولبعض الحروف أيضًا قراءة تو-أون (唐音) لاحقة (兄 hin).",
+      "he": "השורה מציגה את שכבות קריאות האון-יומי הסינו-יפניות כקריאות נפרדות עם תוויות. גו-און (呉音) היא השכבה הקדומה יותר, שהושאלה לפני שושלת טאנג ונשתמרה בעיקר באוצר המילים הבודהיסטי (南 nan, 兄 kyō). קאן-און (漢音) הושאל במאות ה-7–9 לספירה ישירות מתקן החצר של שושלת טאנג בצ'אנגאן על ידי שגרירים ונזירים-סטודנטים יפניים. הוא הפך לקריאה המלומדת היוקרתית ביותר, ועד היום הוא שולט באוצר המילים הסינו-יפני (経 kei, 男 dan, 行 kō). תכונה ייחודית: הפיכת העיצורים הקוליים הראשוניים של גו-און ללא-קוליים (g→k, b→h, d→t). דוגמה: 鼻 bi → hi. קאן-און גם מבטל את האפיות של העיצורים האפיים הראשוניים m/n של גו-און (男 nan → dan). לכמה סימנים יש גם קריאת טו-און (唐音) מאוחרת יותר (兄 hin).",
+      "sw": "Safu hii inaonyesha matabaka ya usomaji wa on-yomi wa Sino-Kijapani kama usomaji tofauti wenye lebo. Goon (呉音) ni tabaka la zamani zaidi, lililoazimwa kabla ya enzi ya Tang na linabaki hasa katika msamiati wa Kibudha (南 nan, 兄 kyō). Kan-on (漢音) iliazimwa katika karne ya 7–9 BK moja kwa moja kutoka kiwango cha mahakama ya Tang huko Chang'an na mabalozi na watawa-wanafunzi wa Kijapani. Ikawa usomaji wa kisomi wenye heshima zaidi na inatawala msamiati wa Sino-Kijapani hadi leo (経 kei, 男 dan, 行 kō). Kipengele maalum: konsonanti za mwanzo zenye sauti kutoka Goon zinakuwa zisizo na sauti (g→k, b→h, d→t). Mfano: 鼻 bi → hi. Kan-on pia huondoa unazali wa konsonanti za mwanzo za pua m/n za Goon (男 nan → dan). Baadhi ya herufi pia zina usomaji wa baadaye wa Tō-on (唐音) (兄 hin)."
     },
     "romanization": {
       "name": "Hepburn romanization (修正ヘボン式)",
@@ -56850,20 +56864,6 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "wuu_hz": [
-      {
-        "native": "",
-        "surface": "baq8",
-        "ipa": "baʔ˨",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "biq8",
-        "ipa": "bieʔ˨",
-        "label": "文讀"
-      }
-    ],
     "wuu": [
       {
         "native": "",
@@ -57052,6 +57052,7 @@ const HAN_VARIANTS = {
     ]
   },
   "多": {
+    "cdo_fa": [{"native":"","surface":"sɛ²³","ipa":"sɛ˨˧","label":"訓讀（濟）"},{"native":"","surface":"tɔ³³²","ipa":"tɔ˧˧˨","label":"文讀"}],
     "ja": [
       {
         "native": "タ",
@@ -64553,6 +64554,7 @@ const HAN_VARIANTS = {
     ]
   },
   "葉": {
+    "cdo_fa": [{"native":"","surface":"nik²","ipa":"nik̚˨","label":"訓讀（箬）"},{"native":"","surface":"jik²","ipa":"jik̚˨","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "jip⁴", "ipa": "jip̚˦", "label": "白讀"}, {"native": "", "surface": "jiap²", "ipa": "jiap̚˨", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "i²¹", "ipa": "i˨˩", "label": "白讀"}, {"native": "", "surface": "iɛ²¹", "ipa": "iɛ˨˩", "label": "文讀"}],
     "cdo": [
@@ -64583,20 +64585,7 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "nan_hai": [
-      {
-        "native": "",
-        "surface": "hio6",
-        "ipa": "hio˧˧",
-        "label": "訓讀（箬）"
-      },
-      {
-        "native": "",
-        "surface": "iap8",
-        "ipa": "iap̚˧",
-        "label": "文讀"
-      }
-    ],
+    "nan_hai": [{"native":"","surface":"hio6","ipa":"hio˧˧","label":"訓讀（箬）"},{"native":"","surface":"ɗiap7","ipa":"ɗiap̚˥","label":"文讀"}],
     "nan_qz": [
       {
         "native": "",
@@ -68399,6 +68388,7 @@ const HAN_VARIANTS = {
     ]
   },
   "南": {
+    "wuu_jh": [{"native":"","surface":"no³¹³","ipa":"nɤ˧˩˧","label":"白讀"},{"native":"","surface":"nan³¹³","ipa":"nã˧˩˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "nam⁵³", "ipa": "nam˥˧", "label": "白讀"}, {"native": "", "surface": "nan³¹", "ipa": "nan˧˩", "label": "文讀"}],
     "ja": [
       {
@@ -69829,6 +69819,11 @@ const HAN_VARIANTS = {
     ]
   },
   "四": {
+    "wuu_jh": [{"native":"","surface":"si⁵⁵","ipa":"si˥˥","label":"白讀"},{"native":"","surface":"sy⁵⁵","ipa":"sɿ˥˥","label":"文讀"}],
+    "cdo": [{"native":"","surface":"sé","ipa":"sɛi˨˩˧","label":"白讀"},{"native":"","surface":"sé̤ṳ","ipa":"søy˨˩˧","label":"文讀"}],
+    "nan_xm": [{"native":"","surface":"sì","ipa":"si˨˩","label":"白讀"},{"native":"","surface":"sù","ipa":"su˨˩","label":"文讀"}],
+    "nan_qz": [{"native":"","surface":"sì","ipa":"si˦˩","label":"白讀"},{"native":"","surface":"sìr","ipa":"sɯ˦˩","label":"文讀"}],
+    "nan_zz": [{"native":"","surface":"sì","ipa":"si˨˩","label":"白讀"},{"native":"","surface":"sù","ipa":"su˨˩","label":"文讀"}],
     "nan_lei": [
       {
         "native": "",

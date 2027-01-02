@@ -2164,7 +2164,7 @@ const HAN_DATA = {
       "wuu": "cieu5",
       "wuu_nb": "cieu3",
       "wuu_sz": "cieu3",
-      "wuu_wz": "jiau³⁵",
+      "wuu_wz": "jau³⁵",
       "wuu_hz": "cieu3",
       "wuu_jx": "cieu3",
       "wuu_jh": "jieu⁵³⁵",
@@ -2293,7 +2293,7 @@ const HAN_DATA = {
       "wuu": "tɕiɤ˧˥",
       "wuu_nb": "tɕiʏ˧˥",
       "wuu_sz": "tɕiʏ˥˩",
-      "wuu_wz": "tɕiau˧˥",
+      "wuu_wz": "tɕau˧˥",
       "wuu_hz": "tɕʏ˥˧",
       "wuu_jx": "tɕiəu˦˦",
       "wuu_jh": "tɕiu˥˧˥",
@@ -8145,7 +8145,7 @@ const HAN_DATA = {
       "zh_km": "i˧˩",
       "zh_jn": "y˦˨",
       "zh_kf": "y˥˧",
-      "zh_hf": "y˥˥",
+      "zh_hf": "jy˥˥",
       "zh_jh": "ʔyᶽ˧˥",
       "zh_nj": "y˨˦",
       "zh_tj": "y˦˥",
@@ -9509,7 +9509,7 @@ const HAN_DATA = {
       "hak_tw": "jiug5",
       "hak_hl": "chiuk",
       "och": "*[ts]ok",
-      "zh_tang": "tsiuɪk",
+      "zh_tang": "tsiuok",
       "ko": "jok",
       "vi": "Túc",
       "vi_c": "Túc",
@@ -9644,7 +9644,7 @@ const HAN_DATA = {
       "gan": "tɕiuʔ˥",
       "cnp": "tʃœk̚˧",
       "och": "*[ts]ok",
-      "zh_tang": "tsiuɪk̚",
+      "zh_tang": "tsiuok̚",
       "ko": "tɕok̚",
       "vi": "tuk͡p˧˥",
       "vi_c": "tuk͡p˧˦",
@@ -32716,12 +32716,12 @@ const HAN_DATA = {
       "wuu_wz": "qiou³³",
       "cjy": "qhieu¹¹",
       "hsn": "ciou³³",
-      "hsn_ld": "cio⁴⁴",
+      "hsn_ld": "ciou⁴⁴",
       "zh": "qiū",
       "zh_tw": "qiū",
       "zh_yuan": "tshieu1",
       "zh_phagspa": "tsʻiw",
-      "zh_tang": "tsʰiu¹²³",
+      "zh_tang": "tsʰiuɪ¹²³",
       "och": "*tsʰiw",
       "dng": "chyu¹",
       "nan_hai": "siu1",
@@ -32819,12 +32819,12 @@ const HAN_DATA = {
       "wuu_wz": "tɕʰɤu˧˧",
       "cjy": "tɕʰiəu˩˩",
       "hsn": "tsʰiəu˧˧",
-      "hsn_ld": "tsʰio˦˦",
+      "hsn_ld": "tsʰi̯ʊ˦˦",
       "zh": "tɕʰjou˥˥",
       "zh_tw": "tɕʰjou˥˥",
       "zh_yuan": "tsʰiəu˥",
       "zh_phagspa": "tsʰiw",
-      "zh_tang": "tsʰiu˩˨˧",
+      "zh_tang": "tsʰiuɪ˩˨˧",
       "och": "*tsʰiw",
       "dng": "tɕʰiou˨˦",
       "nan_hai": "siu˨˧",
@@ -49772,7 +49772,7 @@ const HAN_LANG_META = {
     "region": "north China, Yellow River basin (~5200–3900 BCE)",
     "reading_type": {
       "en": "Proto-Sino-Tibetan reconstruction",
-      "ja": "漢蔵祖語（再構建）",
+      "ja": "漢蔵祖語（再構）",
       "ko": "중국티베트조어 (재구)",
       "zh": "原始汉藏语（重构）",
       "yue": "原始漢藏語（重構）",
@@ -49834,7 +49834,7 @@ const HAN_LANG_META = {
     "region": "eastern Himalayan / upper Salween-Mekong (~3000-2000 BCE)",
     "reading_type": {
       "en": "Proto-Tibeto-Burman reconstruction",
-      "ja": "蔵緬祖語（再構建）",
+      "ja": "蔵緬祖語（再構）",
       "ko": "원시 티베트-버마어 (재구)",
       "zh": "原始藏缅语（重构）",
       "yue": "原始藏緬語（重構）",
@@ -49897,7 +49897,7 @@ const HAN_LANG_META = {
     "region": "Korean Peninsula (~500 BCE - 1c CE)",
     "reading_type": {
       "en": "Proto-Koreanic reconstruction",
-      "ja": "朝鮮祖語（再構建）",
+      "ja": "朝鮮祖語（再構）",
       "ko": "원시 한국어 (재구)",
       "zh": "原始韩语（重构）",
       "yue": "原始韓語（重構）",
@@ -49960,7 +49960,7 @@ const HAN_LANG_META = {
     "region": "Japanese Archipelago (~1000 BCE - 300 CE)",
     "reading_type": {
       "en": "Proto-Japonic reconstruction",
-      "ja": "日本祖語（再構建）",
+      "ja": "日本祖語（再構）",
       "ko": "원시 일본어 (재구)",
       "zh": "原始日语（重构）",
       "yue": "原始日語（重構）",
@@ -50023,7 +50023,7 @@ const HAN_LANG_META = {
     "region": "Amur basin / Manchuria (~500 BCE – 500 CE)",
     "reading_type": {
       "en": "Proto-Tungusic reconstruction",
-      "ja": "ツングース祖語（再構建）",
+      "ja": "ツングース祖語（再構）",
       "ko": "원시 퉁구스어 (재구)",
       "zh": "原始通古斯语（重构）",
       "yue": "原始通古斯語（重構）",
@@ -50044,7 +50044,7 @@ const HAN_LANG_META = {
     },
     "description": {
       "en": "Proto-Tungusic is the reconstructed common ancestor of the Tungusic language family, which includes Manchu, Jurchen, Sibe, Evenki, Even, Nanai, Udege, Oroch, Orok, and Ulch. Probably spoken sometime between 500 BCE and 500 CE (Janhunen 2012) in the Amur basin and surrounding Manchurian and southeastern Siberian regions, it later diversified into the Northern (Evenkic) and Southern (Manchu-Nanai) branches. Reconstructions are based on systematic comparison of attested daughter languages, with major scholarly contributions from Tsintsius (1975-77), Doerfer (2006), and Janhunen (2003). Phonologically, Proto-Tungusic featured vowel harmony, a contrast between plain and long vowels, and a relatively rich consonant inventory including the velar nasal *ŋ. Lexical reconstructions for numerals (*əmun, *dʒuər, *ilan), body parts (*ŋāla 'hand', *jāsa 'eye'), and natural elements (*mū 'water', *tōga 'fire') are well established, while fauna terms vary by branch.",
-      "ja": "ツングース祖語は、満州語、女真語、シベ語、エヴェンキ語、エヴェン語、ナナイ語、ウデゲ語、オロチ語、オロク語、ウルチ語を含むツングース諸語の共通祖先として再構建された言語である。紀元前500年から紀元500年頃にアムール川流域および周辺の満州・南東シベリア地域で話されたと推定され、後に北部（エヴェンキ系）と南部（満州・ナナイ系）の二大分派に分かれた。再構は娘言語の体系的比較に基づき、主にツィンツィウス（1975-77）、デルファー（2006）、ヤンフネン（2003）らの学術的成果による。音韻論的には母音調和、長短母音の対立、軟口蓋鼻音*ŋを含む豊富な子音体系を特徴とする。数詞（*əmun, *dʒuər, *ilan）、身体部位（*ŋāla「手」、*jāsa「目」）、自然要素（*mū「水」、*tōga「火」）の再構は確立されているが、動物名は分派により異なる場合がある。",
+      "ja": "ツングース祖語は、満州語、女真語、シベ語、エヴェンキ語、エヴェン語、ナナイ語、ウデゲ語、オロチ語、オロク語、ウルチ語を含むツングース諸語の共通祖先として再構された言語である。紀元前500年から紀元500年頃にアムール川流域および周辺の満州・南東シベリア地域で話されたと推定され、後に北部（エヴェンキ系）と南部（満州・ナナイ系）の二大分派に分かれた。再構は娘言語の体系的比較に基づき、主にツィンツィウス（1975-77）、デルファー（2006）、ヤンフネン（2003）らの学術的成果による。音韻論的には母音調和、長短母音の対立、軟口蓋鼻音*ŋを含む豊富な子音体系を特徴とする。数詞（*əmun, *dʒuər, *ilan）、身体部位（*ŋāla「手」、*jāsa「目」）、自然要素（*mū「水」、*tōga「火」）の再構は確立されているが、動物名は分派により異なる場合がある。",
       "ko": "원시 퉁구스어(Proto-Tungusic)는 만주어·여진어·시버어·에벤키어·에벤어·나나이어·우데게어·오로치어·오로크어·울치어를 포함하는 퉁구스 어족의 재구된 공통 조어. 기원전 500년~기원후 500년경 아무르 강 유역과 만주 및 남동 시베리아 일대에서 사용되었다고 추정되며, 후에 북부(에벤키계)와 남부(만주-나나이계)로 분기했다. Tsintsius(1975-77), Doerfer(2006), Janhunen(2003) 등의 연구에 기반한 재구로, 모음 조화·장단모음 대립·연구개 비음 *ŋ을 포함한 풍부한 자음 체계가 특징이다.",
       "zh": "原始通古斯语（Proto-Tungusic）是满语、女真语、锡伯语、鄂温克语、埃文语、那乃语、乌德盖语、奥罗奇语、奥罗克语、乌尔奇语等通古斯诸语的重构共同祖语。约公元前500年至公元500年间，在阿穆尔河流域及周边的满洲和东南西伯利亚地区使用，后分化为北部（鄂温克系）和南部（满-那乃系）两支。重构基于 Tsintsius (1975-77)、Doerfer (2006)、Janhunen (2003) 等学术成果，特征包括元音和谐、长短元音对立及含软腭鼻音 *ŋ 的丰富辅音系统。",
       "yue": "原始通古斯語係滿語、女真語、錫伯語、鄂溫克語、埃文語、那乃語、烏德蓋語、奧羅奇語、奧羅克語、烏爾奇語等通古斯諸語嘅重構共同祖語。約公元前 500 年至公元 500 年間喺阿穆爾河流域同周邊滿洲、東南西伯利亞使用，之後分化為北部（鄂溫克系）同南部（滿—那乃系）。重構參考 Tsintsius (1975-77)、Doerfer (2006)、Janhunen (2003) 等學術成果，特徵包括元音和諧、長短元音對立、含軟齶鼻音 *ŋ 嘅豐富輔音系統。",
@@ -50086,7 +50086,7 @@ const HAN_LANG_META = {
     "region": "mainland Southeast Asia (~3000-2000 BCE)",
     "reading_type": {
       "en": "Proto-Austroasiatic / Proto-Mon-Khmer reconstruction",
-      "ja": "オーストロアジア祖語（再構建）",
+      "ja": "オーストロアジア祖語（再構）",
       "ko": "원시 오스트로아시아어 / 원시 몬-크메르어 (재구)",
       "zh": "原始南亚语 / 原始孟-高棉语（重构）",
       "yue": "原始南亞語 / 原始孟–高棉語（重構）",
@@ -50148,7 +50148,7 @@ const HAN_LANG_META = {
     "region": "Guangxi–Vietnam border area (proposed homeland)",
     "reading_type": {
       "en": "Proto-Tai reconstruction",
-      "ja": "タイ祖語（再構建）",
+      "ja": "タイ祖語（再構）",
       "ko": "원시 타이어 (재구)",
       "zh": "原始台语（重构）",
       "yue": "原始台語（重構）",
@@ -50210,7 +50210,7 @@ const HAN_LANG_META = {
     "region": "Mongolian plateau (until the 13th c.)",
     "reading_type": {
       "en": "Proto-Mongolic reconstruction",
-      "ja": "モンゴル祖語（再構建）",
+      "ja": "モンゴル祖語（再構）",
       "ko": "원시 몽골어 (재구)",
       "zh": "原始蒙古语（重构）",
       "yue": "原始蒙古語（重構）",
@@ -50272,7 +50272,7 @@ const HAN_LANG_META = {
     "region": "middle Yangtze region (~500 BCE, i.e. ~2,500 years BP)",
     "reading_type": {
       "en": "Proto-Hmong-Mien reconstruction",
-      "ja": "苗瑶祖語（再構建）",
+      "ja": "苗瑶祖語（再構）",
       "ko": "원시 묘-요어 (재구)",
       "zh": "原始苗瑶语（重构）",
       "yue": "原始苗瑤語（重構）",
@@ -53206,6 +53206,7 @@ const HAN_VARIANTS = {
     ]
   },
   "秋": {
+    "yue_bb": [{"native":"","surface":"tʰau⁵⁵","ipa":"tʰau˥˥","label":""},{"native":"","surface":"tsʰau⁵⁵","ipa":"tsʰau˥˥","label":"又讀"}],
     "yue_dz": [{"native": "", "surface": "sɔu⁴⁴", "ipa": "sɔu˦˦", "label": "白讀"}, {"native": "", "surface": "siɔu²²", "ipa": "siɔu˨˨", "label": "文讀"}],
     "ja": [
       {
@@ -59610,6 +59611,7 @@ const HAN_VARIANTS = {
     ]
   },
   "無": {
+    "cnp_jh": [{"native":"","surface":"u²¹²","ipa":"u˨˩˨","label":"無憂無慮"},{"native":"","surface":"u²¹","ipa":"u˨˩","label":"無聊"}],
     "hak_she": [{"native": "", "surface": "mɑu²²", "ipa": "mɑu˨˨", "label": "白讀"}, {"native": "", "surface": "u²²", "ipa": "u˨˨", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "mɔu⁵³", "ipa": "mɔu˥˧", "label": "白讀"}, {"native": "", "surface": "vu³¹", "ipa": "vu˧˩", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "mɔ²²", "ipa": "mɔ˨˨", "label": "白讀"}, {"native": "", "surface": "wou²²", "ipa": "wou˨˨", "label": "文讀"}],
@@ -63587,6 +63589,9 @@ const HAN_VARIANTS = {
     ]
   },
   "山": {
+    "wuu_jh": [{"native":"","surface":"sa³³⁴","ipa":"sɑ˧˧˦","label":"白讀"},{"native":"","surface":"san³³⁴","ipa":"sã˧˧˦","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"sua1","ipa":"sua˧˥","label":"白讀"},{"native":"","surface":"sang1","ipa":"saŋ˧˥","label":"文讀"}],
+    "cpx": [{"native":"","surface":"suaⁿ","ipa":"ɬua˥˧˧","label":"白讀"},{"native":"","surface":"sang","ipa":"ɬaŋ˥˧˧","label":"文讀"}],
     "nan_pn": [{"native": "", "surface": "suann", "ipa": "suã˦˦", "label": "白讀"}, {"native": "", "surface": "san", "ipa": "san˦˦", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "tan⁴⁴", "ipa": "tan˦˦", "label": "白讀"}, {"native": "", "surface": "san²²", "ipa": "san˨˨", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "ʃɛ⁴⁵", "ipa": "ʃɛ˦˥", "label": "白讀"}, {"native": "", "surface": "sãŋ³³", "ipa": "sãŋ˧˧", "label": "文讀"}],
@@ -65359,6 +65364,9 @@ const HAN_VARIANTS = {
     ]
   },
   "魚": {
+    "wuu": [{"native":"","surface":"ng6","ipa":"ŋ̍˨˧","label":"白讀"},{"native":"","surface":"yu6","ipa":"ɦy˨˧","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"hu5","ipa":"hu˨˨","label":"白讀"},{"native":"","surface":"yi5","ipa":"zi˨˨","label":"文讀"}],
+    "cpx": [{"native":"","surface":"hṳ́","ipa":"hy˩˧","label":"白讀"},{"native":"","surface":"gṳ́","ipa":"ky˩˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "ŋɔi⁵³", "ipa": "ŋɔi˥˧", "label": "白讀"}, {"native": "", "surface": "ji³¹", "ipa": "ji˧˩", "label": "文讀"}],
     "wuu_jx": [
       {
@@ -66396,14 +66404,10 @@ const HAN_VARIANTS = {
     ]
   },
   "足": {
-    "ja": [
-      {
-        "native": "ソク",
-        "surface": "soku",
-        "ipa": "sokɯ",
-        "label": ""
-      }
-    ]
+    "zh_cd": [{"native":"","surface":"zu²¹","ipa":"tsu˨˩","label":""},{"native":"","surface":"juo²¹","ipa":"tɕyo˨˩","label":"又讀"}],
+    "zh_sc": [{"native":"","surface":"zu²¹","ipa":"tsu˨˩","label":""},{"native":"","surface":"juo²¹","ipa":"tɕyo˨˩","label":"又讀"}],
+    "zh_jiao": [{"native":"","surface":"ju⁵⁵","ipa":"tsy˥˥","label":"白讀"},{"native":"","surface":"zu⁵⁵","ipa":"tsu˥˥","label":"文讀"}],
+    "ja": [{"native":"ショク","surface":"shoku","ipa":"ɕokɯ","label":"漢音 / Kan-on"},{"native":"ソク","surface":"soku","ipa":"sokɯ","label":"呉音 / Go-on"}]
   },
   "目": {
     "cdo_fa": [{"native": "", "surface": "mœk²", "ipa": "mœk̚˨", "label": "白讀"}, {"native": "", "surface": "mouk²", "ipa": "mouk̚˨", "label": "文讀"}],
@@ -69419,6 +69423,10 @@ const HAN_VARIANTS = {
     ]
   },
   "走": {
+    "msj": [{"native":"","surface":"tsɿ⁵¹","ipa":"tsɿ˥˩","label":"白讀"},{"native":"","surface":"tseu⁵¹","ipa":"tseu˥˩","label":"文讀"}],
+    "cpx": [{"native":"","surface":"câu","ipa":"tsau˦˥˧","label":"白讀"},{"native":"","surface":"câ̤u","ipa":"tsieu˦˥˧","label":"文讀"}],
+    "cdo": [{"native":"","surface":"cāu","ipa":"tsau˧˧","label":"白讀"},{"native":"","surface":"cēu","ipa":"tsɛu˧˧","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"zao2","ipa":"tsau˧˩","label":"白讀"},{"native":"","surface":"zeu2","ipa":"tsɛu˧˩","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "tsɐu²²", "ipa": "tsɐu˨˨", "label": "白讀"}, {"native": "", "surface": "tsɔu⁵³", "ipa": "tsɔu˥˧", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "tsou⁴²", "ipa": "tsou˦˨", "label": "白讀"}, {"native": "", "surface": "tseu⁴²", "ipa": "tseu˦˨", "label": "文讀"}],
     "nan": [

@@ -51175,7 +51175,7 @@ const HAN_LANGS = ["gan_yc","gan_ja","gan_fz","gan_yt","cjy_cz","cjy_lv","cjy_xz
 
 const HAN_VARIANTS = {
   "百": {
-    "cjy": [{"native":"","surface":"pieh²","ipa":"piəʔ˨","label":"又讀"},{"native":"","surface":"pai⁵³","ipa":"pai˥˧","label":"又讀"}],
+    "cjy": [{"native":"","surface":"pieh²","ipa":"piəʔ˨","label":""},{"native":"","surface":"pai⁵³","ipa":"pai˥˧","label":"又讀"}],
     "wuu_sz": [{"native":"","surface":"paq7","ipa":"pɑʔ˦˧","label":"白讀"},{"native":"","surface":"peq7","ipa":"pəʔ˦˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "ɓeʔ²", "ipa": "ɓeʔ˨", "label": "白讀"}, {"native": "", "surface": "ɓoʔ⁴", "ipa": "ɓoʔ˦", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "pak⁵", "ipa": "pak̚˥", "label": "白讀"}, {"native": "", "surface": "pœk⁵", "ipa": "pœk̚˥", "label": "文讀"}],

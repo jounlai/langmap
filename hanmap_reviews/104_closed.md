@@ -195,5 +195,5 @@ I review metadata and glosses for the Han Map. I check every example quoted in a
 
 **File status: CLOSED**
 
-## Edits not applied
+## Edits not applied (the IPA was then set to nʌk̚ by hand, matching the applied surface neok / 넉)
 - {"op": "set_cell", "finding": 0, "char": "四", "code": "ko_hun", "field": "ipa", "expect": "nɛ", "value": "nʌk̚"} — expect mismatch: current=ne

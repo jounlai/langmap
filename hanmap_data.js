@@ -1068,7 +1068,7 @@ const HAN_DATA = {
       "pmgl": "*dœrben",
       "phm": "*plei",
       "ja_kun": "jo",
-      "ko_hun": "ne",
+      "ko_hun": "nʌk̚",
       "vi_nom": "ɓon˧˥",
       "vi_ohan": "tɨ˧˧",
       "dng": "sɹ̩˦˦",

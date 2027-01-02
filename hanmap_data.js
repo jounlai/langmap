@@ -53641,6 +53641,8 @@ const HAN_VARIANTS = {
     ]
   },
   "時": {
+    // Thời: taboo on Nguyễn Phúc Thì (Tự Đức) — Huỳnh Tịnh Của, Đại Nam quấc âm tự vị (1895), via Nguyễn Cung Thông; Ngô Đức Thọ 1997 (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Thì", "ipa": "tʰi˨˩", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Thời", "ipa": "tʰəːj˨˩", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ti⁵³", "ipa": "ti˥˧", "label": "白讀"}, {"native": "", "surface": "si³¹", "ipa": "si˧˩", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "ʃi²¹²", "ipa": "ʃi˨˩˨", "label": "白讀"}, {"native": "", "surface": "sɿ²¹", "ipa": "sɿ˨˩", "label": "文讀"}],
     "ja": [
@@ -57881,6 +57883,8 @@ const HAN_VARIANTS = {
     ]
   },
   "紅": {
+    // Hường: taboo on Hồng Nhậm (Tự Đức) — Đào Duy Tùng 2012, p. 108 (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Hồng", "ipa": "həwŋ͡m˨˩", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Hường", "ipa": "hɨəŋ˨˩", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "huŋ⁵³", "ipa": "huŋ˥˧", "label": "白讀"}, {"native": "", "surface": "hoŋ³¹", "ipa": "hoŋ˧˩", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "œŋ²²", "ipa": "œŋ˨˨", "label": "白讀"}, {"native": "", "surface": "houŋ²²", "ipa": "houŋ˨˨", "label": "文讀"}],
     "nan_ph": [{"native": "", "surface": "âng", "ipa": "aŋ˨˦", "label": "白讀"}, {"native": "", "surface": "hông", "ipa": "hɔŋ˨˦", "label": "文讀"}],
@@ -59172,6 +59176,8 @@ const HAN_VARIANTS = {
     ]
   },
   "生": {
+    // Sanh: Southern (phương ngữ hóa) reading — Đào Duy Tùng, TC Khoa học ĐHSP TPHCM 41 (2012), p. 108; Bùi Thị Duyên Hà 2012 (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Sinh", "ipa": "ʂɨn˧˧", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Sanh", "ipa": "ʂan˧˧", "label": "南部音 (âm Nam Bộ)", "label_short": "南"}],
     "hak_she": [{"native": "", "surface": "saŋ⁴⁴", "ipa": "saŋ˦˦", "label": "白讀"}, {"native": "", "surface": "seŋ⁴⁴", "ipa": "seŋ˦˦", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "tiaŋ⁴⁴", "ipa": "tiaŋ˦˦", "label": "白讀"}, {"native": "", "surface": "sɔŋ²²", "ipa": "sɔŋ˨˨", "label": "文讀"}],
     "wxa": [{"native": "", "surface": "soŋ⁵⁵", "ipa": "soŋ˥˥", "label": "白讀"}, {"native": "", "surface": "sẽ⁵⁵", "ipa": "sẽ˥˥", "label": "文讀"}],
@@ -63407,6 +63413,8 @@ const HAN_VARIANTS = {
     ]
   },
   "月": {
+    // Ngoạt: taboo reading — Ngô Đức Thọ, Nghiên cứu chữ húy Việt Nam qua các triều đại (1997), p. 49, quoted by Kondo Mika (Osaka Univ.) (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Nguyệt", "ipa": "ŋwiək˨˩", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Ngoạt", "ipa": "ŋwaːk˨˩", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ŋut⁴", "ipa": "ŋut̚˦", "label": "白讀"}, {"native": "", "surface": "juɔt⁴", "ipa": "juɔt̚˦", "label": "文讀"}],
     "gan_fz": [
       {
@@ -64677,6 +64685,8 @@ const HAN_VARIANTS = {
     ]
   },
   "花": {
+    // Huê: taboo on consort Hồ Thị Hoa — Đào Duy Tùng 2012, p. 109 (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Hoa", "ipa": "waː˧˧", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Huê", "ipa": "we˧˧", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ha⁴⁴", "ipa": "ha˦˦", "label": "白讀"}, {"native": "", "surface": "huɔ²²", "ipa": "huɔ˨˨", "label": "文讀"}],
     "wuu": [
       {
@@ -65967,6 +65977,8 @@ const HAN_VARIANTS = {
     ]
   },
   "人": {
+    // Nhơn: taboo on Nhân quận công Nguyễn Phúc Lan — Đào Duy Tùng 2012, p. 108 (owner 2027-01-02)
+    "vi_s": [{"native": "", "surface": "Nhân", "ipa": "ɲəŋ˧˧", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Nhơn", "ipa": "ɲəːŋ˧˧", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ŋɔn⁵³", "ipa": "ŋɔn˥˧", "label": "白讀"}, {"native": "", "surface": "jɔn³¹", "ipa": "jɔn˧˩", "label": "文讀"}],
     "czh": [
       {
@@ -76928,6 +76940,27 @@ const HAN_LOAN_MARKS = {
     "舌": "Old Chinese 舌 *m.lat (WOLD: probably borrowed)",
     "坐": "Chinese 坐 zuò (WOLD: clearly borrowed)",
     "中:1": "nrab < Old Chinese 中 *truŋ (WOLD: clearly borrowed)"
+  },
+  // Vietnamese native-word row: Old Sino-Vietnamese words (古漢越語, borrowed
+  // before the Tang-era Hán Việt layer). Every entry names a written source;
+  // owner 2027-01-02. Words that older works call "Hán Việt Việt hóa" are put
+  // here too, following Alves & Vũ Đức Nghiệu (Ngôn ngữ 2025/1).
+  "vi_nom": {
+    "夏": { "kind": "osv", "src": "hè, Old Sino-Vietnamese of 夏 hạ — Phạm Văn Lam (Vietnam Linguistics Society), VOV2 2026; Trần Quang Đức, Chuyện trà (NXB Thế giới), quoted in Znews" },
+    "車": { "kind": "osv", "src": "xe ← 車 xa — WOLD Vietnamese 10-75 (Alves 2009: probably borrowed, Han layer); Trần Quang Đức, Chuyện trà (NXB Thế giới), quoted in Znews; Trần Trọng Dương (Viện NC Hán Nôm), Nôm type A2" },
+    "黃": { "kind": "osv", "src": "vàng ← 黃 hoàng — WOLD Vietnamese 15-69 (Alves 2009: probably borrowed, Han layer); Alves & Vũ Đức Nghiệu, Ngôn ngữ 2025(1) (the \"Hán Việt Việt hóa\" words are Old Sino-Vietnamese); Wang Li 1948 vs Âu Dương Giác Á as reported in Nguyễn Đình Hiền, \"Bàn về tầng lớp của âm Hán Việt\", TC Khoa học ĐHQGHN: Nghiên cứu Nước ngoài 32(3), 2016, pp. 94–104" },
+    "紫": { "kind": "osv", "src": "tía ← 紫 tử: 'HV thượng cổ' in Nguyễn Đình Hiền, \"Bàn về tầng lớp của âm Hán Việt\", TC Khoa học ĐHQGHN: Nghiên cứu Nước ngoài 32(3), 2016, pp. 94–104, p. 102 (after Haudricourt)" },
+    "橋": { "kind": "osv", "src": "cầu ← 橋 kiều: cổ Hán Việt table in Bùi Thị Duyên Hà, \"Biến thể Hán Việt trong tiếng Việt\", ĐHKHXH&NV TP.HCM 2012; Wang Li 1948 p. 75 called it nativized; Alves & Vũ Đức Nghiệu, Ngôn ngữ 2025(1) (the \"Hán Việt Việt hóa\" words are Old Sino-Vietnamese)" },
+    "兔": { "kind": "osv", "src": "thỏ ← 兔 thố — WOLD Vietnamese 3-614 (Alves 2009: probably borrowed, Han layer); variant pair thố–thỏ in Bùi Thị Duyên Hà, \"Biến thể Hán Việt trong tiếng Việt\", ĐHKHXH&NV TP.HCM 2012" },
+    "心": { "kind": "osv", "src": "tim ← 心 tâm — WOLD Vietnamese 4-44 (Alves 2009: probably borrowed, Han layer)" },
+    "茶": { "kind": "osv", "src": "chè ← 茶 trà — Mai Ngọc Chừ, Vũ Đức Nghiệu, Hoàng Trọng Phiến, Cơ sở ngôn ngữ học và tiếng Việt (NXB Giáo dục 1997), pp. 213–219; Wang Li 1948 p. 63; WOLD Vietnamese 23-9 (Alves 2009: clearly borrowed, Han layer)" },
+    "讀": { "kind": "osv", "src": "đọc ← 讀 độc — 'Hán Việt thượng cổ' in Nguyễn Đình Hiền, TC Nghiên cứu Nước ngoài (ĐHQGHN) 34(1), 2018, p. 98; WOLD Vietnamese 18-52 (Alves 2009: probably borrowed, Han layer)" },
+    "哭": { "kind": "osv", "src": "khóc ← 哭 khốc — 'Hán Việt thượng cổ' in Nguyễn Đình Hiền, TC Nghiên cứu Nước ngoài (ĐHQGHN) 34(1), 2018, p. 98; WOLD Vietnamese 16-37 (Alves 2009: probably borrowed, Han layer)" },
+    "青": { "kind": "osv", "src": "xanh ← 青 thanh — WOLD Vietnamese 15-67 (Alves 2009: clearly borrowed); pre-Hán Việt layer in Hàm Man Tuyết 2016; Alves & Vũ Đức Nghiệu, Ngôn ngữ 2025(1) (the \"Hán Việt Việt hóa\" words are Old Sino-Vietnamese)" },
+    "冷": { "kind": "osv", "src": "lạnh ← 冷 lãnh: 'HV thượng cổ' in Nguyễn Đình Hiền, \"Bàn về tầng lớp của âm Hán Việt\", TC Khoa học ĐHQGHN: Nghiên cứu Nước ngoài 32(3), 2016, pp. 94–104, p. 102; WOLD Vietnamese 15-86 (Alves 2009: probably borrowed, Han layer)" },
+    "貓": { "kind": "osv", "src": "mèo ← 貓: 'âm Hán Việt cổ' in Nguyễn Đình Việt, Ngôn ngữ 2025(3), pp. 33–34; WOLD 3-62 (Alves 2009: perhaps borrowed; also onomatopoeic)" },
+    "虹": { "kind": "osv", "src": "vồng (in cầu vồng) ← 虹 hồng: nativized reading in Nguyễn Đình Hiền, \"Bàn về tầng lớp của âm Hán Việt\", TC Khoa học ĐHQGHN: Nghiên cứu Nước ngoài 32(3), 2016, pp. 94–104, pp. 100–101; Alves & Vũ Đức Nghiệu, Ngôn ngữ 2025(1) (the \"Hán Việt Việt hóa\" words are Old Sino-Vietnamese)" },
+    "龍": { "kind": "osv", "src": "rồng ← 龍 long, a Han-era loan — Nguyễn Tài Cẩn, 'Bàn thêm về chuyện tên rồng' (NXB ĐHQGHN 2001), pp. 30–36, cited by Trần Trọng Dương & Ngô Thị Hồng Giang 2024; Nguyễn Đình Hiền, \"Bàn về tầng lớp của âm Hán Việt\", TC Khoa học ĐHQGHN: Nghiên cứu Nước ngoài 32(3), 2016, pp. 94–104" }
   }
 };
 if (typeof module !== 'undefined') {

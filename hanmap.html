@@ -3784,7 +3784,7 @@
     </script>
     <script src="wordmap_data.js?v=377"></script>
     <script src="lang_attention.js?v=5"></script>
-    <script src="hanmap_data.js?v=264"></script>
+    <script src="hanmap_data.js?v=265"></script>
     <script>
         // Hanmap stubs: replace the per-word loader. wordmap.html loads
         // ~20 individual JS files under words/<id>.js (one per concept) and
@@ -7671,11 +7671,29 @@
         // 漢 tag for a native-word row's cell whose word is a loan of this very
         // character from Chinese (HAN_LOAN_MARKS, hanmap_data.js; owner 2026-12-25).
         const HAN_LOAN_LBL = { en:'loan from Chinese', ja:'漢語借用', ko:'한어 차용', zh:'汉语借词', yue:'漢語借詞', vi:'từ mượn tiếng Hán', th:'คำยืมภาษาจีน', id:'pinjaman dari bahasa Tionghoa', hi:'चीनी से उधार शब्द', de:'Lehnwort aus dem Chinesischen', fr:'emprunt au chinois', it:'prestito dal cinese', es:'préstamo del chino', pt:'empréstimo do chinês', ru:'заимствование из китайского', uk:'запозичення з китайської', ar:'كلمة مقترضة من الصينية', he:'מילה שאולה מסינית', sw:'neno lililokopwa kutoka Kichina' };
-        function hanLoanMark(code, ch) {
-            return !!(typeof HAN_LOAN_MARKS !== 'undefined' && HAN_LOAN_MARKS[code] && HAN_LOAN_MARKS[code][ch]);
+        // Vietnamese native-word row (vi_nom): the word is an older or nativized
+        // loan of this character — Old Sino-Vietnamese (古漢越語, before the
+        // Tang-era Hán Việt layer) or nativized Sino-Vietnamese (越化漢越語).
+        // Entries are {kind:'osv'|'nat', src}; owner 2027-01-02.
+        const HAN_OSV_LBL = {
+            osv: { en:'Old Sino-Vietnamese', ja:'古漢越語', ko:'고한월어', zh:'古汉越语', yue:'古漢越語', vi:'Hán Việt cổ', th:'คำฮั่นเวียดโบราณ', id:'Sino-Vietnam Kuno', hi:'प्राचीन चीनी-वियतनामी', de:'Altsinovietnamesisch', fr:'sino-vietnamien ancien', it:'sino-vietnamita antico', es:'sino-vietnamita antiguo', pt:'sino-vietnamita antigo', ru:'древнекитайско-вьетнамское', uk:'давньокитайсько-в’єтнамське', ar:'صينية-فيتنامية قديمة', he:'סינו-וייטנאמית עתיקה', sw:'Kisino-Kivietinamu cha kale' },
+            nat: { en:'nativized Sino-Vietnamese', ja:'越化漢越語', ko:'월화 한월어', zh:'越化汉越语', yue:'越化漢越語', vi:'Hán Việt Việt hóa', th:'คำฮั่นเวียดที่กลายเป็นคำเวียดนาม', id:'Sino-Vietnam yang di-Vietnamkan', hi:'वियतनामीकृत चीनी-वियतनामी', de:'vietnamisiertes Sinovietnamesisch', fr:'sino-vietnamien vietnamisé', it:'sino-vietnamita vietnamizzato', es:'sino-vietnamita vietnamizado', pt:'sino-vietnamita vietnamizado', ru:'вьетнамизированное китайско-вьетнамское', uk:'в’єтнамізоване китайсько-в’єтнамське', ar:'صينية-فيتنامية مُفتنمة', he:'סינו-וייטנאמית שעברה וייטנאמיזציה', sw:'Kisino-Kivietinamu kilichogeuzwa Kivietinamu' }
+        };
+        const HAN_OSV_TAG = { osv: '古漢越', nat: '越化' };
+        function hanLoanEntry(code, ch) {
+            return (typeof HAN_LOAN_MARKS !== 'undefined' && HAN_LOAN_MARKS[code] && HAN_LOAN_MARKS[code][ch]) || null;
         }
-        function hanLoanLabel() {
+        function hanLoanMark(code, ch) { return !!hanLoanEntry(code, ch); }
+        function hanLoanTag(code, ch) {
+            const e = hanLoanEntry(code, ch);
+            if (!e) return '';
+            return (typeof e === 'object' && HAN_OSV_TAG[e.kind]) || '漢';
+        }
+        function hanLoanLabel(code, ch) {
             const b = (typeof uiLang === 'string' ? uiLang : 'en').split('_')[0];
+            const e = code ? hanLoanEntry(code, ch) : null;
+            const t = e && typeof e === 'object' && HAN_OSV_LBL[e.kind];
+            if (t) return t[b] || t.en;
             return HAN_LOAN_LBL[b] || HAN_LOAN_LBL.en;
         }
         function hanmapLooksLikeIpa(s) {
@@ -7960,7 +7978,7 @@
                     }
                 } else {
                     const full = hanmapNormalizeFull(code, word, ipa, currentWord);
-                    rows.push({ native: full[0], romanized: full[1], ipa: full[2], label: hanLoanMark(code, currentWord) ? '漢' : '' });
+                    rows.push({ native: full[0], romanized: full[1], ipa: full[2], label: hanLoanTag(code, currentWord) });
                 }
             } else {
                 rows.push({ native: '', romanized: word, ipa, label: '' });
@@ -11420,7 +11438,7 @@
                     if (!surf && !ipa) continue;
                     const [native, romanized, ipaText] = hanmapNormalizeFull(code, surf, ipa, ch);
                     if (!native && !romanized && !ipaText) continue;
-                    rows.push({ native, romanized, ipa: ipaText, label: hanLoanMark(code, ch) ? hanLoanLabel() : '' });
+                    rows.push({ native, romanized, ipa: ipaText, label: hanLoanMark(code, ch) ? hanLoanLabel(code, ch) : '' });
                 }
                 if (rows.length) charBlocks.push({ ch, rows });
             }
@@ -14785,7 +14803,10 @@
             ['kun', '訓', { en:'a native word written with this character', ja:'訓読み（固有語をこの漢字で書く）', ko:'훈독(고유어 뜻으로 읽기)', zh:'训读（用此字写本族固有词）', yue:'訓讀（用呢個字寫本土詞）', vi:'từ thuần bản ngữ viết bằng chữ này', th:'คำดั้งเดิมที่เขียนด้วยอักษรนี้', id:'kata asli yang ditulis dengan aksara ini', hi:'इस अक्षर से लिखा मूल शब्द', de:'heimisches Wort, mit diesem Zeichen geschrieben', fr:'mot autochtone écrit avec ce caractère', it:'parola nativa scritta con questo carattere', es:'palabra nativa escrita con este carácter', pt:'palavra nativa escrita com este caractere', ru:'исконное слово, записанное этим знаком', uk:'питоме слово, записане цим знаком', ar:'كلمة أصلية تُكتب بهذا الحرف', he:'מילה מקורית שנכתבת בתו הזה', sw:'neno asilia linaloandikwa kwa herufi hii' }],
             ['kanon', '漢音', { en:'Japanese on-reading, Tang-era layer', ja:'漢音（唐代に伝わった音読み）', ko:'일본 한음(당나라 시대 층)', zh:'日语汉音（唐代层）', yue:'日語漢音（唐代層）', vi:'âm Hán tiếng Nhật, lớp đời Đường', th:'เสียงอ่านจีนในญี่ปุ่น ชั้นสมัยถัง', id:'bacaan on Jepang, lapisan era Tang', hi:'जापानी ओन-पठन, तांग काल की परत', de:'japanische On-Lesung, Tang-Schicht', fr:'lecture on japonaise, couche Tang', it:'lettura on giapponese, strato Tang', es:'lectura on japonesa, capa Tang', pt:'leitura on japonesa, camada Tang', ru:'японское он-чтение, танский слой', uk:'японське он-читання, танський шар', ar:'قراءة أون اليابانية، طبقة عصر تانغ', he:'קריאת און יפנית, שכבת תקופת טאנג', sw:'usomaji wa on wa Kijapani, tabaka la enzi ya Tang' }],
             ['goon', '呉音', { en:'Japanese on-reading, older layer', ja:'呉音（漢音より古い音読み）', ko:'일본 오음(더 오래된 층)', zh:'日语吴音（较早层）', yue:'日語吳音（較早層）', vi:'âm Hán tiếng Nhật, lớp cổ hơn', th:'เสียงอ่านจีนในญี่ปุ่น ชั้นที่เก่ากว่า', id:'bacaan on Jepang, lapisan lebih tua', hi:'जापानी ओन-पठन, पुरानी परत', de:'japanische On-Lesung, ältere Schicht', fr:'lecture on japonaise, couche plus ancienne', it:'lettura on giapponese, strato più antico', es:'lectura on japonesa, capa más antigua', pt:'leitura on japonesa, camada mais antiga', ru:'японское он-чтение, более древний слой', uk:'японське он-читання, давніший шар', ar:'قراءة أون اليابانية، طبقة أقدم', he:'קריאת און יפנית, שכבה קדומה יותר', sw:'usomaji wa on wa Kijapani, tabaka la zamani zaidi' }],
-            ['loan', '漢', { en:'in a native-word row: the word is a loan of this character from Chinese', ja:'訓読の行で、この字の漢語から借りた語', ko:'훈독 줄에서: 이 한자의 한어에서 빌린 말', zh:'训读行中：借自此字汉语的词', yue:'訓讀行入面：借自呢個字漢語嘅詞', vi:'trong hàng từ bản ngữ: từ mượn từ chữ Hán này', th:'ในแถวคำพื้นเมือง: คำที่ยืมมาจากอักษรจีนตัวนี้', id:'di baris kata asli: kata pinjaman dari aksara Tionghoa ini', hi:'मूल शब्द वाली पंक्ति में: इस अक्षर के चीनी शब्द से उधार लिया शब्द', de:'in einer Zeile mit Erbwörtern: aus dem Chinesischen dieses Zeichens entlehnt', fr:'dans une ligne de mots natifs : mot emprunté au chinois de ce caractère', it:'in una riga di parole native: prestito dal cinese di questo carattere', es:'en una fila de palabras nativas: préstamo del chino de este carácter', pt:'numa linha de palavras nativas: empréstimo do chinês deste caractere', ru:'в строке исконных слов: слово заимствовано из китайского с этим знаком', uk:'у рядку питомих слів: слово запозичене з китайської з цим знаком', ar:'في صف الكلمات الأصلية: كلمة مقترضة من الصينية لهذا الحرف', he:'בשורת מילים מקוריות: מילה שאולה מהסינית של התו הזה', sw:'katika safu ya maneno asilia: neno lililokopwa kutoka Kichina cha herufi hii' }]
+            ['loan', '漢', { en:'in a native-word row: the word is a loan of this character from Chinese', ja:'訓読の行で、この字の漢語から借りた語', ko:'훈독 줄에서: 이 한자의 한어에서 빌린 말', zh:'训读行中：借自此字汉语的词', yue:'訓讀行入面：借自呢個字漢語嘅詞', vi:'trong hàng từ bản ngữ: từ mượn từ chữ Hán này', th:'ในแถวคำพื้นเมือง: คำที่ยืมมาจากอักษรจีนตัวนี้', id:'di baris kata asli: kata pinjaman dari aksara Tionghoa ini', hi:'मूल शब्द वाली पंक्ति में: इस अक्षर के चीनी शब्द से उधार लिया शब्द', de:'in einer Zeile mit Erbwörtern: aus dem Chinesischen dieses Zeichens entlehnt', fr:'dans une ligne de mots natifs : mot emprunté au chinois de ce caractère', it:'in una riga di parole native: prestito dal cinese di questo carattere', es:'en una fila de palabras nativas: préstamo del chino de este carácter', pt:'numa linha de palavras nativas: empréstimo do chinês deste caractere', ru:'в строке исконных слов: слово заимствовано из китайского с этим знаком', uk:'у рядку питомих слів: слово запозичене з китайської з цим знаком', ar:'في صف الكلمات الأصلية: كلمة مقترضة من الصينية لهذا الحرف', he:'בשורת מילים מקוריות: מילה שאולה מהסינית של התו הזה', sw:'katika safu ya maneno asilia: neno lililokopwa kutoka Kichina cha herufi hii' }],
+            ['osv', '古漢越', { en:'in the Vietnamese native-word row: an Old Sino-Vietnamese word, borrowed from Chinese before the Hán Việt readings', ja:'ベトナム語の訓読の行で、漢越音より前に中国語から借りた古漢越語', ko:'베트남어 훈독 줄에서: 한월음보다 먼저 중국어에서 빌린 고한월어', zh:'越南语训读行中：早于汉越音借自汉语的古汉越语', yue:'越南話訓讀行入面：早過漢越音借自漢語嘅古漢越語', vi:'trong hàng từ thuần Việt: từ Hán Việt cổ, mượn trước cách đọc Hán Việt', th:'ในแถวคำเวียดนามแท้: คำฮั่นเวียดโบราณ ยืมจากภาษาจีนก่อนเสียงอ่านฮั่นเวียด', id:'di baris kata asli Vietnam: kata Sino-Vietnam Kuno, dipinjam sebelum bacaan Hán Việt', hi:'वियतनामी मूल शब्द पंक्ति में: हान-वियत पाठ से पहले चीनी से लिया गया प्राचीन शब्द', de:'in der vietnamesischen Erbwortzeile: altsinovietnamesisches Wort, vor den Hán-Việt-Lesungen entlehnt', fr:'dans la ligne des mots natifs vietnamiens : mot sino-vietnamien ancien, emprunté avant les lectures Hán Việt', it:'nella riga delle parole native vietnamite: parola sino-vietnamita antica, presa prima delle letture Hán Việt', es:'en la fila de palabras nativas vietnamitas: palabra sino-vietnamita antigua, tomada antes de las lecturas Hán Việt', pt:'na linha de palavras nativas vietnamitas: palavra sino-vietnamita antiga, tomada antes das leituras Hán Việt', ru:'в строке исконных вьетнамских слов: древнее китайско-вьетнамское слово, заимствованное до чтений ханвьет', uk:'у рядку питомих в’єтнамських слів: давнє китайсько-в’єтнамське слово, запозичене до читань ханв’єт', ar:'في صف الكلمات الفيتنامية الأصلية: كلمة صينية-فيتنامية قديمة اقتُرضت قبل قراءات هان فييت', he:'בשורת המילים הווייטנאמיות המקוריות: מילה סינו-וייטנאמית עתיקה שנשאלה לפני קריאות האן-וייט', sw:'katika safu ya maneno asilia ya Kivietinamu: neno la kale lililokopwa kutoka Kichina kabla ya usomaji wa Hán Việt' }],
+            ['huy', '諱', { en:'Southern Vietnamese reading changed to avoid a ruler\u2019s name (kiêng húy)', ja:'南部ベトナム語で、君主などの名を避けて変えた読み（避諱音）', ko:'남부 베트남어에서 군주 등의 이름을 피해 바꾼 독음(피휘음)', zh:'越南南部为避讳君主等名字而改的读音（避讳音）', yue:'越南南部為咗避諱君主等名而改嘅讀音（避諱音）', vi:'âm đọc trại ở Nam Bộ do kiêng húy', th:'เสียงอ่านภาคใต้ของเวียดนามที่เปลี่ยนเพื่อเลี่ยงพระนาม', id:'bacaan Vietnam Selatan yang diubah untuk menghindari nama penguasa', hi:'दक्षिणी वियतनामी पाठ जो शासक के नाम से बचने के लिए बदला गया', de:'südvietnamesische Lesung, geändert, um den Namen eines Herrschers zu meiden', fr:'lecture du Sud Vietnam modifiée pour éviter le nom d\u2019un souverain', it:'lettura del Vietnam meridionale cambiata per evitare il nome di un sovrano', es:'lectura del sur de Vietnam cambiada para evitar el nombre de un gobernante', pt:'leitura do sul do Vietnã alterada para evitar o nome de um governante', ru:'южновьетнамское чтение, изменённое из-за табу на имя правителя', uk:'південнов\u2019єтнамське читання, змінене через табу на ім\u2019я правителя', ar:'قراءة فيتنامية جنوبية غُيّرت تجنبًا لاسم حاكم', he:'קריאה בווייטנאמית הדרומית ששונתה כדי להימנע משם של שליט', sw:'usomaji wa Kivietinamu cha Kusini uliobadilishwa kuepuka jina la mtawala' }],
+            ['nam', '南', { en:'Southern Vietnamese variant of the Hán Việt reading', ja:'漢越音の南部ベトナム語での変種', ko:'한월음의 남부 베트남어 변이형', zh:'汉越音的越南南部变体', yue:'漢越音嘅越南南部變體', vi:'biến thể Nam Bộ của âm Hán Việt', th:'รูปแปรภาคใต้ของเสียงอ่านฮั่นเวียด', id:'varian Vietnam Selatan dari bacaan Hán Việt', hi:'हान-वियत पाठ का दक्षिणी वियतनामी रूप', de:'südvietnamesische Variante der Hán-Việt-Lesung', fr:'variante du Sud Vietnam de la lecture Hán Việt', it:'variante meridionale della lettura Hán Việt', es:'variante del sur de Vietnam de la lectura Hán Việt', pt:'variante do sul do Vietnã da leitura Hán Việt', ru:'южновьетнамский вариант чтения ханвьет', uk:'південнов\u2019єтнамський варіант читання ханв\u2019єт', ar:'صيغة فيتنامية جنوبية لقراءة هان فييت', he:'גרסה דרום-וייטנאמית של קריאת האן-וייט', sw:'toleo la Kivietinamu cha Kusini la usomaji wa Hán Việt' }],
         ];
         function start() {
             var wrap = document.getElementById('dialect-legend');

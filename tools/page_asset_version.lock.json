@@ -8,8 +8,8 @@
     "hash": "91eb9dc844ff162d"
   },
   "hanmap_data.js": {
-    "version": 264,
-    "hash": "625cca61b5cb00a4"
+    "version": 265,
+    "hash": "542d9c1e92348c59"
   },
   "hanmap_trivia_rt/base.js": {
     "version": 80,
@@ -20,8 +20,8 @@
     "hash": "632d4084b2f48aca"
   },
   "hub_data.js": {
-    "version": 49,
-    "hash": "d4c267884c7abe4f"
+    "version": 50,
+    "hash": "3c0415d5b7fd977b"
   },
   "ipa_synth/engine.js": {
     "version": 56,
@@ -112,12 +112,12 @@
     "hash": "18b2d7de36e550c3"
   },
   "polyglot/game.css": {
-    "version": 29,
-    "hash": "6d60677b1d1470d8"
+    "version": 31,
+    "hash": "7d491ef20e18bf33"
   },
   "polyglot/game.js": {
-    "version": 30,
-    "hash": "53d057f7bcdbff64"
+    "version": 32,
+    "hash": "9d8caa88ddc3a06a"
   },
   "polyglot/music.js": {
     "version": 1,

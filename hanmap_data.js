@@ -386,7 +386,7 @@ const HAN_DATA = {
       "zh_cd": "er²¹³",
       "zh_cq": "er²¹⁴",
       "zh_xa": "er⁴⁴",
-      "zh_km": "er²¹²",
+      "zh_km": "a²¹²",
       "zh_wh": "e³⁵",
       "zh_jn": "er²¹",
       "zh_kf": "er³¹²",
@@ -489,7 +489,7 @@ const HAN_DATA = {
       "zh_cd": "ɚ˨˩˧",
       "zh_cq": "ɚ˨˩˦",
       "zh_xa": "ɚ˦˦",
-      "zh_km": "ɚ˨˩˨",
+      "zh_km": "ᴀ˨˩˨",
       "zh_jn": "ɚ˨˩",
       "zh_kf": "ɚ˧˩˨",
       "zh_hf": "ʔa˥˧",
@@ -3984,7 +3984,7 @@ const HAN_DATA = {
       "yue_mo": "muk6",
       "nan_sg": "bo̍k",
       "sjo": "moo",
-      "ko_mid": "·mok",
+      "ko_mid": "·mwok",
       "ja_ojp": "moku",
       "ko_kp": "mok",
       "pst": "*sĭŋ",
@@ -4833,7 +4833,7 @@ const HAN_DATA = {
       "cjy_xz": "kəŋ³¹³",
       "hsn_hy": "ken⁴⁴⁵",
       "czh_wy": "kuɐin⁴⁴",
-      "cjy": "geng¹¹",
+      "cjy": "keng¹¹",
       "czh": "kʌ̃³¹",
       "gan": "kiɛn⁴²",
       "hsn": "gen³³",
@@ -8485,7 +8485,7 @@ const HAN_DATA = {
   "羊": {
     "surface": {
       "zh_han": "*źaŋ",
-      "nan_pn": "iâunn",
+      "nan_pn": "iônn",
       "hak_she": "iɔŋ²²",
       "wuu_xc": "iæ̃⁴⁵",
       "yue_dz": "juɔŋ⁵³",
@@ -9748,7 +9748,7 @@ const HAN_DATA = {
       "wuu_jx": "moq7",
       "wuu_jh": "moq²¹²",
       "hak_cn": "muk",
-      "hak_tw": "mug6",
+      "hak_tw": "mug5",
       "hak_hl": "muk",
       "och": "*C.m(r)[u]k",
       "zh_tang": "miuɪk",
@@ -9790,7 +9790,7 @@ const HAN_DATA = {
       "yue_hk": "muk6",
       "yue_mo": "muk6",
       "sjo": "yasa",
-      "ko_mid": "·mok",
+      "ko_mid": "·mwok",
       "ja_ojp": "moku",
       "ko_kp": "mok",
       "pko": "*nun",
@@ -9874,7 +9874,7 @@ const HAN_DATA = {
       "wuu_jx": "moʔ˥",
       "wuu_jh": "moʔ˨˩˨",
       "hak_cn": "muk̚˩",
-      "hak_tw": "muk̚˥",
+      "hak_tw": "muk̚˨",
       "hak_hl": "muk̚˥",
       "cjy": "məʔ˨",
       "czh": "mɔ˨˨",
@@ -10628,7 +10628,7 @@ const HAN_DATA = {
       "vi_c": "ɗəw˦˨",
       "vi_s": "ɗəw˨˩",
       "bfs": "tɯ˨˩",
-      "juc": "udʑu",
+      "juc": "udʒu",
       "mnc": "udʒu",
       "txg": "ɣu˩",
       "za": "tʰou˧˧˨",
@@ -10888,7 +10888,7 @@ const HAN_DATA = {
       "txg": "nji̱j˩",
       "za": "ɬɐm˥˧",
       "za_sd": "θim˨˦",
-      "juc": "medʑilan",
+      "juc": "medʒilan",
       "zkt": "—",
       "zh_yuan": "sim˥",
       "zh_phagspa": "sim",
@@ -11859,7 +11859,7 @@ const HAN_DATA = {
       "txg": "kʰju˩",
       "za": "juɑ˨˩",
       "za_sd": "la˥",
-      "juc": "fədʑilə",
+      "juc": "fədʒilə",
       "zkt": "—",
       "zh_yuan": "xia˥˩",
       "zh_phagspa": "ɣja",
@@ -13070,7 +13070,7 @@ const HAN_DATA = {
       "mnc": "itʃi",
       "txg": "tɕier˩",
       "za": "jou˨˩",
-      "juc": "dʑewen",
+      "juc": "dʒewen",
       "zkt": "—",
       "zh_yuan": "iəu˥˩",
       "zh_phagspa": "ŋiw",
@@ -13308,7 +13308,7 @@ const HAN_DATA = {
       "mnc": "dərɡi",
       "txg": "ʔja˩",
       "za": "toŋ˥˧",
-      "juc": "dʑulesi",
+      "juc": "dʒulesi",
       "zkt": "—",
       "zh_yuan": "tuŋ˥",
       "zh_phagspa": "tuŋ",
@@ -15737,7 +15737,7 @@ const HAN_DATA = {
       "vi_c": "tʰɨk˧˩",
       "vi_s": "tʰɨk˨˩",
       "bfs": "jɯ˦",
-      "juc": "dʑe-",
+      "juc": "dʒe-",
       "mnc": "dʒəmbi",
       "txg": "dzji˩",
       "za": "lik̚˦˥",
@@ -20893,7 +20893,7 @@ const HAN_DATA = {
       "yue_ts": "lhei2",
       "yue_nn": "sli2",
       "yue_dg": "sai2",
-      "yue_mo": "si2",
+      "yue_mo": "sei2",
       "yue_hk": "sei2",
       "yue": "sei2",
       "cnp_gl": "sæ³³",
@@ -21004,7 +21004,7 @@ const HAN_DATA = {
       "yue_ts": "ɬei˥˥",
       "yue_nn": "ɬi˧˥",
       "yue_dg": "ʃɐi˧˥",
-      "yue_mo": "siː˧˥",
+      "yue_mo": "sei˧˥",
       "yue_hk": "sei˧˥",
       "yue": "sei˧˥",
       "cnp_gl": "sæ˧˧",
@@ -24889,7 +24889,7 @@ const HAN_DATA = {
       "yue_bb": "luk³",
       "hmn": "ntsuab",
       "nan_ph": "lia̍k",
-      "ko_mid": "·lok",
+      "ko_mid": "·lwok",
       "txg": "dźjow1",
       "za": "lʊk³⁴",
       "yue_gz": "luk6",
@@ -35008,6 +35008,7 @@ const HAN_DATA = {
   },
   "虹": {
     "surface": {
+      "wuu_xc": "tɕiæ̃⁴⁵",
       "och": "*m-kˤoŋ",
       "zh_tang": "ɦuɪŋ¹²³",
       "zh_han": "*ɡōŋ",
@@ -35062,7 +35063,7 @@ const HAN_DATA = {
       "yue_bb": "huŋ²¹³",
       "yue_dz": "huŋ⁵³",
       "cnp": "hœŋ²¹",
-      "cnp_jh": "xuə̃ŋ²¹",
+      "cnp_jh": "kau²¹",
       "cnp_sg": "kɛŋ³⁵",
       "za": "hoŋ³³²",
       "bfs": "ko5",
@@ -35108,6 +35109,7 @@ const HAN_DATA = {
       "paa": "*briəŋ"
     },
     "ipa": {
+      "wuu_xc": "tɕiæ̃˦˥",
       "och": "*m-kˤoŋ",
       "zh_tang": "ɦuɪŋ˩˨˧",
       "zh_han": "*ɡōŋ",
@@ -35162,7 +35164,7 @@ const HAN_DATA = {
       "yue_bb": "huŋ˨˩˧",
       "yue_dz": "huŋ˥˧",
       "cnp": "hœŋ˨˩",
-      "cnp_jh": "xuə̃ŋ˨˩",
+      "cnp_jh": "kau˨˩",
       "cnp_sg": "kɛŋ˧˥",
       "za": "hoŋ˧˧˨",
       "bfs": "ko˦˨",
@@ -43357,7 +43359,7 @@ const HAN_DATA = {
       "ko": "gok",
       "ko_kp": "kok",
       "ko_hun": "ul",
-      "ko_mid": "·khok",
+      "ko_mid": "·khwok",
       "gan": "kʰuʔ⁵",
       "gan_yc": "kʰuʔ⁴",
       "gan_fz": "kʰuʔ³²",
@@ -43586,7 +43588,7 @@ const HAN_DATA = {
       "ko": "dok",
       "ko_kp": "tok",
       "ko_hun": "ilgeul",
-      "ko_mid": "·ttok",
+      "ko_mid": "·ttwok",
       "gan": "tʰuʔ²¹",
       "gan_yc": "tʰuʔ⁴",
       "gan_ja": "tʰu²¹⁴",
@@ -47690,7 +47692,7 @@ const HAN_LANG_META = {
       "he": "וּוּ של האנגג'ואו היא לשון העיר האנגג'ואו, המסווגת בדרך כלל כווּ צפונית אך נושאת שכבה מנדרינית עבה. שכבה זו מקורה בשנים שאחרי תקרית ג'ינגקאנג ב-1127, כאשר חצר סונג נמלטה דרומה, קבעה את בירתה בהאנגג'ואו והביאה עמה גל של מהגרים מהצפון. לשון האנגג'ואו שומרת על העיצורים הקוליים הפותחים של ווּ (b, d, z, ɦ), אך כינויי הגוף שלה (我, 你, 他) וחלק מאוצר המילים מנדריניים, בעוד שינויי הטונים ברצף ורוב הדקדוק נשארים של ווּ.",
       "sw": "Kiwu cha Hangzhou ni usemi wa mji wa Hangzhou, kwa kawaida huwekwa katika Kiwu cha Kaskazini lakini kina tabaka zito la Kimandarini. Tabaka hilo linatokana na miaka baada ya tukio la Jingkang mwaka 1127, mahakama ya Song ilipokimbilia kusini, ikaifanya Hangzhou kuwa mji mkuu na kuleta wimbi la wahamiaji kutoka kaskazini. Kihangzhou kinahifadhi konsonanti za mwanzo zenye sauti za Kiwu (b, d, z, ɦ), lakini viwakilishi vyake (我, 你, 他) na sehemu ya msamiati ni vya mtindo wa Kimandarini, huku mabadiliko ya toni na sehemu kubwa ya sarufi zikibaki za Kiwu."
     },
-    "sources":[{"type": "reference", "title": "《杭州话音档》#汉语多功能字库#, via 漢字音典 MCPDict table 杭州 (osfans/MCPDict)"}, {"type": "reference", "title": "Tone values: MCPDict's table for 杭州 (1=33 2=213 3=53 5=445 6=13 7=5 8=2)"}],
+    "sources":[{"type": "reference", "title": "《杭州话音档》#汉语多功能字库#, via 漢字音典 MCPDict table 杭州 (osfans/MCPDict)"}, {"type": "reference", "title": "Tone values: MCPDict's table for 杭州 (1=33 2=213 3=53 5=445 6=13 7=5 8=2)"}, {"type": "reference", "title": "Wiktionary zh-pron (Hangzhou Wu), for characters the 杭州 table lacks (母)"}],
     "romanization":{"name": "Wugniu", "authority": "漢字音典 MCPDict — 杭州", "year": 2026},
     "speakers": "約190万人 (杭州市街地)",
     "speakersSource": "Wikipedia (英語版「Hangzhou dialect」, 2026-10-15閲覧: 1.92 million, Li 2012)"
@@ -47752,7 +47754,7 @@ const HAN_LANG_META = {
     "description": {
       "ja": "金華呉語は浙江省内陸の中南部呉語方言。上海語より保守的で入声がより強く保たれ、北部呉語とも温州呉語とも異なる独自の位置を占める。",
       "ko": "진화 우어는 저장성 내륙의 중남부 우어 방언이다. 상하이어보다 보수적이며 입성 운미가 더 뚜렷이 유지되어, 북부 우어와 원저우 우어 어디에도 속하지 않는 독자적 위치를 차지한다.",
-      "zh": "金华吴语为浙江省内陆的中南部吴语方言。其音韵较上海话保守，入声韵尾保留更完整，介于北部吴语与温州吴语之间，自成一格。",
+      "zh": "金华吴语为浙江省内陆的中南部吴语方言。其音韵较上海话保守，入声韵尾保留更完整，与北部吴语和温州吴语都明显不同，自成一格。",
       "en": "Jinhua Wu — southern-central Wu variety in Zhejiang interior. More conservative than Shanghai with stronger checked tones, distinct from both northern Wu and Wenzhou.",
       "yue": "金華吳語係浙江內陸中南部嘅吳語，比上海話更保守，入聲韻尾保留得更完整，同北部吳語（上海、蘇州）同南部嘅溫州話都有明顯分別。係吳語內部一個重要嘅過渡方言。",
       "vi": "Tiếng Ngô Kim Hoa là phương ngữ Ngô ở vùng nội địa trung-nam Chiết Giang. Bảo thủ hơn tiếng Thượng Hải ở chỗ giữ nguyên âm cuối nhập thanh chắc hơn, và khác biệt rõ với cả tiếng Ngô phía bắc lẫn tiếng Ôn Châu.",
@@ -47767,7 +47769,7 @@ const HAN_LANG_META = {
       "ru": "Цзиньхуа у — разновидность у из центрально-южных внутренних районов провинции Чжэцзян. Более архаичен, чем шанхайский у, с более устойчивыми кодами входного тона (入聲), и заметно отличается как от северного у, так и от вэньчжоуского.",
       "uk": "Цзіньхуа у — різновид у з центрально-південних внутрішніх районів провінції Чжецзян. Більш архаїчний, ніж шанхайський у, з міцнішими кодами вхідного тону (入聲), і помітно відрізняється як від північного у, так і від веньчжоуського.",
       "ar": "لهجة وو جينهوا هي إحدى لهجات مجموعة وو في المنطقة الداخلية الوسطى-الجنوبية من مقاطعة ژيجيانغ. أكثر محافظةً من لهجة شنغهاي بنبرات صوتية مقطعية (入聲) أقوى، وتتميز بوضوح عن وو الشمالية ولهجة ونجو.",
-      "he": "וו ג'ינהואה היא ניב וו מאזור מרכז-דרום פנים-מחוז ג'ז'יאנג. שמרנית יותר ממניין שנגחאי, עם עצירות כניסה (入聲) חזקות יותר, ונבדלת בבירור הן מוו הצפונית הן מוונג'ואו.",
+      "he": "וו ג'ינהואה היא ניב וו מאזור מרכז-דרום פנים-מחוז ג'ז'יאנג. שמרנית יותר מניב שנגחאי, עם עצירות כניסה (入聲) חזקות יותר, ונבדלת בבירור הן מוו הצפונית הן מוונג'ואו.",
       "sw": "Wu ya Jinhua ni lahja ya Wu kutoka sehemu ya kati-kusini ya ndani ya Zhejiang. Ni ya kale zaidi kuliko Kishanghai, ikiwa na sauti za kuingia (入聲) zenye nguvu zaidi, na inatofautiana wazi na Wu ya kaskazini na ya Wenzhou."
     },
     "sources": [
@@ -47824,9 +47826,9 @@ const HAN_LANG_META = {
       "pt": "O hakka Sixian taiwanês é a variedade de prestígio centrada em Miaoli, descendente do subgrupo Sixian (四縣) do nordeste de Guangdong. Sistema de 6 tons, preservação integral das codas de tom de entrada -p/-t/-k e o traço característico hakka da passagem de iniciais sonoras a aspiradas.",
       "ru": "Тайваньский хакка сисянь — престижная разновидность с центром в Мяоли, происходящая из подгруппы Сисянь (四縣) северо-восточного Гуандуна. Шеститоновая система, полное сохранение кода входного тона -p/-t/-k и характерный для хакка переход звонких инициалей в придыхательные.",
       "uk": "Тайванський хакка сісянь — престижний різновид з центром у М'яолі, що походить від підгрупи Сісянь (四縣) із північно-східного Гуандуну. Шеститонова система, повне збереження кода вхідного тону -p/-t/-k і характерний для хакка перехід дзвінких ініціалей у придихові.",
-      "ar": "هكّا سيشيان التايواني هو الصنف الراسخ الذي يتمحور حول مياولي، ومنحدر من فرعية سيشيان (四縣) في شمال شرق غوانغدونغ. ينتهج نظام نغمات مؤلفاً من ست نبرات، مع الحفاظ التام على نهايات نبرة الدخول -p/-t/-k، وهو يتميز بالسمة الهكّاوية القاضية بتحويل الأصوات الأولية المجهورة إلى مهموسة مهموزة.",
+      "ar": "هكّا سيشيان التايواني هو الصنف الراسخ الذي يتمحور حول مياولي، ومنحدر من فرعية سيشيان (四縣) في شمال شرق غوانغدونغ. ينتهج نظام نغمات مؤلفاً من ست نبرات، مع الحفاظ التام على نهايات نبرة الدخول -p/-t/-k، وهو يتميز بالسمة الهكّاوية القاضية بتحويل الأصوات الأولية المجهورة إلى مهموسة مع نَفَس.",
       "he": "האקה סישיאן הטיוואני הוא ניב יוקרתי שמרכזו במיאולי, שמוצאו בתת-קבוצת סישיאן (四縣) שבצפון-מזרח גואנגדונג. מערכת שש טונים, שמירה מלאה על סיומות טון הכניסה -p/-t/-k, ותכונת ההאקה המאפיינת — מעבר עיצורים מנוגנים לשאופים.",
-      "sw": "Hakka ya Sixian ya Taiwan ni lahja ya hadhi inayomkia Miaoli, iliyosalia kutoka kwa kikundi kidogo cha Sixian (四縣) cha kaskazini-mashariki mwa Guangdong. Ina mfumo wa toni 6, inahifadhi kabisa mwisho wa toni ya kuingia -p/-t/-k, na kipengele cha kawaida cha Hakka cha mabadiliko ya konsonanti zenye sauti kuwa zenye pumzi."
+      "sw": "Hakka ya Sixian ya Taiwan ni lahja ya hadhi yenye kitovu chake Miaoli, iliyotokana na kikundi kidogo cha Sixian (四縣) cha kaskazini-mashariki mwa Guangdong. Ina mfumo wa toni 6, inahifadhi kabisa mwisho wa toni ya kuingia -p/-t/-k, na kipengele cha kawaida cha Hakka cha mabadiliko ya konsonanti zenye sauti kuwa zenye pumzi."
     },
     "sources": [
       "臺灣客家語常用詞辭典 (MOE)",
@@ -52122,48 +52124,9 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "nan_xm": [
-      {
-        "native": "",
-        "surface": "bóo",
-        "ipa": "bɔ˥˧",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "bú",
-        "ipa": "bu˥˧",
-        "label": "文讀"
-      }
-    ],
-    "nan_qz": [
-      {
-        "native": "",
-        "surface": "bóo",
-        "ipa": "bɔ˥˥˦",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "bú",
-        "ipa": "bu˥˥˦",
-        "label": "文讀"
-      }
-    ],
-    "nan_zz": [
-      {
-        "native": "",
-        "surface": "bó",
-        "ipa": "bo˥˧",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "bú",
-        "ipa": "bu˥˧",
-        "label": "文讀"
-      }
-    ],
+    "nan_xm": [{"native":"","surface":"bú","ipa":"bu˥˧","label":"白讀"},{"native":"","surface":"bóo","ipa":"bɔ˥˧","label":"文讀"}],
+    "nan_qz": [{"native":"","surface":"bú","ipa":"bu˥˥˦","label":"白讀"},{"native":"","surface":"bóo","ipa":"bɔ˥˥˦","label":"白讀（又）"},{"native":"","surface":"bió","ipa":"bio˥˥˦","label":"文讀"}],
+    "nan_zz": [{"native":"","surface":"bú","ipa":"bu˥˧","label":"白讀"},{"native":"","surface":"bó","ipa":"bo˥˧","label":"文讀"}],
     "ja": [
       {
         "native": "ボウ",
@@ -62345,6 +62308,7 @@ const HAN_VARIANTS = {
     ]
   },
   "二": {
+    "wuu_jh": [{"native":"","surface":"ng¹⁴","ipa":"ŋ̍˩˦","label":"白讀"},{"native":"","surface":"er¹⁴","ipa":"əl˩˦","label":"文讀"}],
     "cnp_jh": [{"native": "", "surface": "a²¹", "ipa": "a˨˩", "label": "白讀"}, {"native": "", "surface": "ɛ¹³", "ipa": "ɛ˩˧", "label": "文讀"}],
     "wuu_jx": [
       {
@@ -68117,6 +68081,7 @@ const HAN_VARIANTS = {
     ]
   },
   "東": {
+    "cpx": [{"native":"","surface":"dang","ipa":"taŋ˥˧˧","label":"白讀"},{"native":"","surface":"do̤ng","ipa":"tɒŋ˥˧˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "ɗuŋ⁴⁴", "ipa": "ɗuŋ˦˦", "label": "白讀"}, {"native": "", "surface": "ɗoŋ²²", "ipa": "ɗoŋ˨˨", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "tœŋ³³²", "ipa": "tœŋ˧˧˨", "label": "白讀"}, {"native": "", "surface": "touŋ³³²", "ipa": "touŋ˧˧˨", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "duə̃ŋ⁴⁵", "ipa": "duə̃ŋ˦˥", "label": "白讀"}, {"native": "", "surface": "tuə̃ŋ³³", "ipa": "tuə̃ŋ˧˧", "label": "文讀"}],
@@ -70743,6 +70708,18 @@ const HAN_VARIANTS = {
     ]
   },
   "虹": {
+    "cjy_dt": [{"native":"","surface":"tɕiɒ²⁴","ipa":"tɕiɒ˨˦","label":"白讀"},{"native":"","surface":"xuəɣ³¹³","ipa":"xuəɣ˧˩˧","label":"文讀"}],
+    "cjy_cz": [{"native":"","surface":"tɕiaŋ⁵⁴","ipa":"tɕiaŋ˥˦","label":"白讀"},{"native":"","surface":"xuŋ²⁴","ipa":"xuŋ˨˦","label":"文讀"}],
+    "yue_ts": [{"native":"","surface":"kuung3","ipa":"kɵŋ˨˨","label":"白讀"},{"native":"","surface":"huung3","ipa":"hɵŋ˨˨","label":"文讀"}],
+    "yue": [{"native":"","surface":"gong3","ipa":"kɔːŋ˧","label":"白讀"},{"native":"","surface":"hung4","ipa":"hʊŋ˨˩","label":"文讀"}],
+    "yue_bb": [{"native":"","surface":"kaŋ⁵¹","ipa":"kaŋ˥˩","label":"白讀"},{"native":"","surface":"huŋ²¹³","ipa":"huŋ˨˩˧","label":"文讀"}],
+    "cnp_jh": [{"native":"","surface":"kau²¹","ipa":"kau˨˩","label":"白讀"},{"native":"","surface":"xuə̃ŋ²¹","ipa":"xuə̃ŋ˨˩","label":"文讀"}],
+    "zh_kf": [{"native":"","surface":"jiang³¹²","ipa":"tɕiaŋ˧˩˨","label":"白讀"},{"native":"","surface":"hong⁵³","ipa":"xuəŋ˥˧","label":"文讀"}],
+    "zh_jn": [{"native":"","surface":"jiang²¹","ipa":"tɕiaŋ˨˩","label":"白讀"},{"native":"","surface":"hong⁴²","ipa":"xuŋ˦˨","label":"文讀"}],
+    "zh_db": [{"native":"","surface":"gang⁵³","ipa":"kaŋ˥˧","label":"白讀"},{"native":"","surface":"hong²⁴","ipa":"xuŋ˨˦","label":"文讀"}],
+    "zh_jiao": [{"native":"","surface":"jiang⁴²","ipa":"tsiaŋ˦˨","label":"白讀"},{"native":"","surface":"hong⁴²","ipa":"xəŋ˦˨","label":"文讀"}],
+    "zh_hf": [{"native":"","surface":"jiang⁵³","ipa":"tɕiɑ̃˥˧","label":"白讀"},{"native":"","surface":"hong⁵⁵","ipa":"xəŋ˥˥","label":"文讀"}],
+    "zh_lz": [{"native":"","surface":"kɑ̃²⁴","ipa":"kɑ̃˨˦","label":"白讀"},{"native":"","surface":"xuə̃⁵³","ipa":"xuə̃˥˧","label":"文讀"}],
     "ja": [
       {
         "native": "コウ",
@@ -70939,20 +70916,7 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "yue_dz": [
-      {
-        "native": "",
-        "surface": "huŋ⁵³",
-        "ipa": "huŋ˥˧",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "hoŋ³¹",
-        "ipa": "hoŋ˧˩",
-        "label": "文讀"
-      }
-    ],
+    "yue_dz": [{"native":"","surface":"huŋ⁵³","ipa":"huŋ˥˧","label":"白讀"},{"native":"","surface":"kuɔŋ²²","ipa":"kuɔŋ˨˨","label":"白讀（又）"},{"native":"","surface":"hoŋ³¹","ipa":"hoŋ˧˩","label":"文讀"}],
     "cnp": [
       {
         "native": "",

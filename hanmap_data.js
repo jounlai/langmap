@@ -7197,7 +7197,7 @@ const HAN_DATA = {
       "vi": "ho˧˩˧",
       "vi_c": "ho˧˩˨",
       "vi_s": "ho˨˩˦",
-      "juc": "taʃa",
+      "juc": "tasxa",
       "mnc": "tasxa",
       "txg": "le˨",
       "za": "hɔ˦˥",
@@ -34080,6 +34080,7 @@ const HAN_DATA = {
   },
   "星": {
     "surface": {
+      "juc": "ošiha",
       "och": "*s-tsʰˤeŋ",
       "zh_tang": "seŋ¹²³",
       "zh_han": "*shiēŋ",
@@ -34191,6 +34192,7 @@ const HAN_DATA = {
       "paa": "*smʔaɲ"
     },
     "ipa": {
+      "juc": "oʃïxa",
       "och": "*s-tsʰˤeŋ",
       "zh_tang": "seŋ˩˨˧",
       "zh_han": "*shiēŋ",
@@ -34306,6 +34308,7 @@ const HAN_DATA = {
       "pinyin_simple": "xīng"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡛꡞꡃ",
       "ja_kun": "ほし",
       "ja_ojp": "シャウ",
@@ -35961,6 +35964,8 @@ const HAN_DATA = {
   },
   "江": {
     "surface": {
+      "hmn": "dej",
+      "za_sd": "dah",
       "och": "*kˤroŋ",
       "zh_tang": "kæwŋ¹²³",
       "zh_han": "*krōŋ",
@@ -36062,6 +36067,8 @@ const HAN_DATA = {
       "pmgl": "*mören"
     },
     "ipa": {
+      "hmn": "de˥˨",
+      "za_sd": "ta˧",
       "och": "*kˤroŋ",
       "zh_tang": "kæwŋ˩˨˧",
       "zh_han": "*krōŋ",
@@ -36167,6 +36174,7 @@ const HAN_DATA = {
       "pinyin_simple": "jiāng"
     },
     "native": {
+      "za_sd": "汏",
       "zh_phagspa": "ꡂꡦꡃ",
       "ja_kun": "え",
       "ja_ojp": "コウ",
@@ -40427,6 +40435,9 @@ const HAN_DATA = {
   },
   "角": {
     "surface": {
+      "cjy_xz": "tɕiɛʔ⁴³",
+      "yue_ts": "gok1",
+      "zh_jn": "jue²¹³",
       "och": "*C.[k]ˤrok",
       "zh_tang": "kæwk",
       "zh_han": "*krōk",
@@ -40533,6 +40544,9 @@ const HAN_DATA = {
       "phm": "*klɛɔŋ"
     },
     "ipa": {
+      "cjy_xz": "tɕiɛʔ˦˧",
+      "yue_ts": "kɔk̚˧˧",
+      "zh_jn": "tɕyə˨˩˧",
       "och": "*C.[k]ˤrok",
       "zh_tang": "kæwk̚",
       "zh_han": "*krōk",
@@ -47989,7 +48003,7 @@ const HAN_LANG_META = {
       "uk": "Хуейська (徽語) — Шесянь (південь пров. Аньхой)",
       "ar": "الصينية الهوية — شيشيان (جنوب آنهوي)",
       "he": "סינית הוּאי — שֶׁשְׁיֶן (אנהוי הדרומית)",
-      "sw": "Kichina Hui — Shexian/Tunxi (kusini mwa Anhui)"
+      "sw": "Kichina Hui — Shexian (kusini mwa Anhui)"
     },
     "description": {"en": "Hui Chinese of Shexian (歙縣) in Huangshan, southern Anhui, in the Jixi–She (績歙) group of Hui. The readings come from 《歙县话音档》, which has six tones: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 and 入 21. Middle Chinese voiced stops are aspirated (地 tʰi, 大 tʰa, 白 pʰɛ), and many entering-tone syllables keep a glottal stop in tone 21 (一 iʔ, 七 tsʰiʔ), while 十 ɕi, 日 ni and 白 pʰɛ have lost it and read 22.", "ja": "安徽省南部・黄山市の歙県（歙縣）の徽語で、徽語の績歙片（績歙）に属する。読みは《歙县话音档》に拠り、声調は陰平 31・陽平 44・上声 35・陰去 324・陽去 22・入声 21 の六つ。中古の有声閉鎖音は有気音になり（地 tʰi、大 tʰa、白 pʰɛ）、入声音節の多くは声門閉鎖を保って 21 で読まれる（一 iʔ、七 tsʰiʔ）が、十 ɕi・日 ni・白 pʰɛ はそれを失って 22 で読まれる。", "ko": "안후이성 남부 황산시 서현(歙縣)의 휘어로, 휘어 지서(績歙) 방언군에 속한다. 독음은 《歙县话音档》에 따르며, 성조는 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22, 入 21의 여섯 개다. 중고한어 유성 폐쇄음은 유기음이 되었고(地 tʰi, 大 tʰa, 白 pʰɛ), 입성 음절 다수는 성문 폐쇄음을 유지한 채 21로 읽히지만(一 iʔ, 七 tsʰiʔ), 十 ɕi, 日 ni, 白 pʰɛ는 이를 잃고 22로 읽힌다.", "zh": "歙县徽语，通行于安徽南部黄山市歙县，属徽语绩歙片。读音取自《歙县话音档》，共六个声调：阴平 31、阳平 44、上声 35、阴去 324、阳去 22、入声 21。中古全浊塞音读送气音（地 tʰi、大 tʰa、白 pʰɛ）；许多入声字保留喉塞尾，读 21（一 iʔ、七 tsʰiʔ），而十 ɕi、日 ni、白 pʰɛ 已失去喉塞尾，读 22。", "yue": "歙縣徽語，通行於安徽南部黃山市歙縣，屬徽語績歙片。讀音出自《歙县话音档》，共有六個聲調：陰平 31、陽平 44、上聲 35、陰去 324、陽去 22、入聲 21。中古全濁塞音讀送氣（地 tʰi、大 tʰa、白 pʰɛ）；好多入聲字保留喉塞尾，讀 21（一 iʔ、七 tsʰiʔ），而十 ɕi、日 ni、白 pʰɛ 就冇咗喉塞尾，讀 22。", "vi": "Tiếng Huy ở huyện Hấp (歙縣), thành phố Hoàng Sơn, nam An Huy, thuộc nhóm Tích–Hấp (績歙) của tiếng Huy. Âm đọc lấy từ 《歙县话音档》, gồm sáu thanh: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 và 入 21. Các âm tắc hữu thanh của tiếng Hán trung cổ trở thành bật hơi (地 tʰi, 大 tʰa, 白 pʰɛ), và nhiều âm tiết nhập thanh giữ âm tắc thanh hầu ở thanh 21 (一 iʔ, 七 tsʰiʔ), trong khi 十 ɕi, 日 ni và 白 pʰɛ đã mất nó và đọc thanh 22.", "th": "ภาษาฮุยของอำเภอเชอ (歙縣) เมืองหวงซาน ทางใต้ของมณฑลอานฮุย อยู่ในกลุ่มจี้เชอ (績歙) ของภาษาฮุย การอ่านมาจาก《歙县话音档》ซึ่งมีหกวรรณยุกต์ ได้แก่ 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 และ 入 21 พยัญชนะกักก้องของภาษาจีนยุคกลางกลายเป็นเสียงพ่นลม (地 tʰi, 大 tʰa, 白 pʰɛ) และพยางค์เสียงเข้าจำนวนมากยังคงเสียงกักเส้นเสียงไว้ในวรรณยุกต์ 21 (一 iʔ, 七 tsʰiʔ) ขณะที่ 十 ɕi, 日 ni และ 白 pʰɛ สูญเสียไปแล้วและอ่านเป็น 22", "id": "Bahasa Hui di Shexian (歙縣), Huangshan, Anhui selatan, dalam kelompok Jixi–She (績歙) dari bahasa Hui. Bacaan diambil dari 《歙县话音档》, dengan enam nada: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 dan 入 21. Hambat bersuara Tionghoa Pertengahan menjadi beraspirasi (地 tʰi, 大 tʰa, 白 pʰɛ), dan banyak suku kata nada masuk mempertahankan hentian glotal pada nada 21 (一 iʔ, 七 tsʰiʔ), sedangkan 十 ɕi, 日 ni dan 白 pʰɛ telah kehilangannya dan dibaca 22.", "hi": "दक्षिणी अनहुई के हुआंगशान में शेशियान (歙縣) की हुई चीनी, जो हुई के जीशी–शे (績歙) समूह में आती है। उच्चारण 《歙县话音档》 से लिए गए हैं, जिसमें छह टोन हैं: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 और 入 21। मध्य चीनी के घोष स्पर्श व्यंजन महाप्राण हो गए हैं (地 tʰi, 大 tʰa, 白 pʰɛ), और कई प्रवेश-टोन अक्षर टोन 21 में कंठद्वारीय स्पर्श बनाए रखते हैं (一 iʔ, 七 tsʰiʔ), जबकि 十 ɕi, 日 ni और 白 pʰɛ उसे खो चुके हैं और 22 पर पढ़े जाते हैं।", "de": "Hui-Chinesisch aus Shexian (歙縣) bei Huangshan im südlichen Anhui, Jixi–She-Gruppe (績歙) des Hui. Die Lesungen stammen aus 《歙县话音档》, das sechs Töne hat: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 und 入 21. Mittelchinesische stimmhafte Verschlusslaute sind aspiriert (地 tʰi, 大 tʰa, 白 pʰɛ), und viele Silben des Eingangstons behalten im Ton 21 einen Glottalverschluss (一 iʔ, 七 tsʰiʔ), während 十 ɕi, 日 ni und 白 pʰɛ ihn verloren haben und im Ton 22 stehen.", "fr": "Chinois hui de Shexian (歙縣), dans la région de Huangshan au sud de l'Anhui, du groupe Jixi–She (績歙) du hui. Les lectures proviennent du 《歙县话音档》, qui compte six tons : 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 et 入 21. Les occlusives sonores du chinois médiéval sont devenues aspirées (地 tʰi, 大 tʰa, 白 pʰɛ), et beaucoup de syllabes du ton rentrant gardent un coup de glotte au ton 21 (一 iʔ, 七 tsʰiʔ), tandis que 十 ɕi, 日 ni et 白 pʰɛ l'ont perdu et se lisent au ton 22.", "it": "Cinese hui di Shexian (歙縣), nella zona di Huangshan nell'Anhui meridionale, del gruppo Jixi–She (績歙) dello hui. Le letture provengono da 《歙县话音档》, che ha sei toni: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 e 入 21. Le occlusive sonore del cinese medio sono diventate aspirate (地 tʰi, 大 tʰa, 白 pʰɛ), e molte sillabe del tono entrante conservano un colpo di glottide nel tono 21 (一 iʔ, 七 tsʰiʔ), mentre 十 ɕi, 日 ni e 白 pʰɛ lo hanno perso e si leggono nel tono 22.", "es": "Chino hui de Shexian (歙縣), en Huangshan, al sur de Anhui, del grupo Jixi–She (績歙) del hui. Las lecturas proceden de 《歙县话音档》, que tiene seis tonos: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 y 入 21. Las oclusivas sonoras del chino medio se han vuelto aspiradas (地 tʰi, 大 tʰa, 白 pʰɛ), y muchas sílabas del tono entrante conservan una oclusión glotal en el tono 21 (一 iʔ, 七 tsʰiʔ), mientras que 十 ɕi, 日 ni y 白 pʰɛ la han perdido y se leen en el tono 22.", "pt": "Chinês hui de Shexian (歙縣), em Huangshan, no sul de Anhui, do grupo Jixi–She (績歙) do hui. As leituras vêm de 《歙县话音档》, que tem seis tons: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 e 入 21. As oclusivas sonoras do chinês médio tornaram-se aspiradas (地 tʰi, 大 tʰa, 白 pʰɛ), e muitas sílabas do tom entrante mantêm uma oclusiva glotal no tom 21 (一 iʔ, 七 tsʰiʔ), enquanto 十 ɕi, 日 ni e 白 pʰɛ a perderam e leem-se no tom 22.", "ru": "Хуэйский говор уезда Шэсянь (歙縣) в районе Хуаншаня на юге Аньхоя, группа Цзиси–Шэ (績歙) языка хуэй. Чтения взяты из 《歙县话音档》, где шесть тонов: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 и 入 21. Среднекитайские звонкие смычные стали придыхательными (地 tʰi, 大 tʰa, 白 pʰɛ), а многие слоги входящего тона сохраняют гортанную смычку в тоне 21 (一 iʔ, 七 tsʰiʔ), тогда как 十 ɕi, 日 ni и 白 pʰɛ её утратили и читаются в тоне 22.", "uk": "Хуейська говірка повіту Шесянь (歙縣) у районі Хуаншаня на півдні Аньхою, група Цзісі–Ше (績歙) мови хуей. Читання взято з 《歙县话音档》, де шість тонів: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 і 入 21. Середньокитайські дзвінкі проривні стали придиховими (地 tʰi, 大 tʰa, 白 pʰɛ), а багато складів вхідного тону зберігають гортанне змикання в тоні 21 (一 iʔ, 七 tsʰiʔ), тоді як 十 ɕi, 日 ni і 白 pʰɛ його втратили й читаються в тоні 22.", "ar": "الصينية الهوية في شيشيان (歙縣) بمنطقة هوانغشان في جنوب آنهوي، ضمن مجموعة جيشي–شه (績歙) من الهوية. القراءات مأخوذة من 《歙县话音档》، وفيه ست نغمات: 陰平 31، 陽平 44، 上 35، 陰去 324، 陽去 22 و入 21. صارت الانفجاريات المجهورة في الصينية الوسطى منفوثة (地 tʰi، 大 tʰa، 白 pʰɛ)، وتحتفظ مقاطع كثيرة من النغمة الداخلة بوقفة حنجرية في النغمة 21 (一 iʔ، 七 tsʰiʔ)، بينما فقدتها 十 ɕi و日 ni و白 pʰɛ وتُقرأ بالنغمة 22.", "he": "סינית הואי של שֶׁשְׁיֶן (歙縣) באזור הואנגשאן שבדרום אנהוי, בקבוצת ג'ישי–שה (績歙) של הואי. הקריאות לקוחות מתוך 《歙县话音档》, ובו שישה טונים: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 ו־入 21. הסותמים הקוליים של הסינית התיכונה הפכו לנשופים (地 tʰi, 大 tʰa, 白 pʰɛ), והברות רבות של הטון הנכנס שומרות על סגר סדקי בטון 21 (一 iʔ, 七 tsʰiʔ), ואילו 十 ɕi, 日 ni ו־白 pʰɛ איבדו אותו ונקראות בטון 22.", "sw": "Kichina Hui cha Shexian (歙縣), Huangshan, kusini mwa Anhui, katika kundi la Jixi–She (績歙) la Kihui. Matamshi yametoka 《歙县话音档》, chenye toni sita: 陰平 31, 陽平 44, 上 35, 陰去 324, 陽去 22 na 入 21. Vipasuo ghuna vya Kichina cha Kati vimekuwa na mpumuo (地 tʰi, 大 tʰa, 白 pʰɛ), na silabi nyingi za toni ya kuingia zinabaki na kizuio cha glota katika toni 21 (一 iʔ, 七 tsʰiʔ), ilhali 十 ɕi, 日 ni na 白 pʰɛ zimekipoteza na husomwa kwa toni 22."},
     "sources":[{"type": "reference", "title": "MCPDict 歙縣 — 《歙县话音档》, via 漢字音典 MCPDict table 歙縣 (osfans/MCPDict)"}, {"type": "reference", "title": "Tone values: MCPDict's table for 歙縣 (1=31 2=44 3=35 5=324 6=22 7=21)"}],
@@ -52636,20 +52650,7 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "cjy": [
-      {
-        "native": "",
-        "surface": "jie¹¹",
-        "ipa": "tɕie˩˩",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "qhie¹¹",
-        "ipa": "tɕʰiɛ˩˩",
-        "label": "文讀"
-      }
-    ],
+    "cjy": [{"native":"","surface":"jie¹¹","ipa":"tɕiɛ˩˩","label":"白讀"},{"native":"","surface":"qhie¹¹","ipa":"tɕʰiɛ˩˩","label":"文讀"}],
     "nan_hai": [
       {
         "native": "",
@@ -69897,6 +69898,9 @@ const HAN_VARIANTS = {
     ]
   },
   "虎": {
+    "cjy_dt": [{"native":"","surface":"xu⁵⁴","ipa":"xu˥˦","label":"虎皮"},{"native":"","surface":"xuəʔ³²","ipa":"xuəʔ˧˨","label":"老虎"}],
+    "zh_cd": [{"native":"","surface":"fu⁵³","ipa":"fu˥˧","label":""},{"native":"","surface":"hu⁵³","ipa":"xu˥˧","label":"又讀"}],
+    "zh_sc": [{"native":"","surface":"fu⁵³","ipa":"fu˥˧","label":""},{"native":"","surface":"hu⁵³","ipa":"xu˥˧","label":"又讀"}],
     "yue_dz": [{"native": "", "surface": "ho²²", "ipa": "ho˨˨", "label": "白讀"}, {"native": "", "surface": "hu⁵³", "ipa": "hu˥˧", "label": "文讀"}],
     "msj": [
       {
@@ -69953,6 +69957,9 @@ const HAN_VARIANTS = {
     ]
   },
   "星": {
+    "cjy_xz": [{"native":"","surface":"ɕiəŋ³¹³","ipa":"ɕiəŋ˧˩˧","label":"又讀"},{"native":"","surface":"ɕi³¹³","ipa":"ɕi˧˩˧","label":"又讀"}],
+    "nan_pn": [{"native":"","surface":"tshenn","ipa":"tsʰɛ̃˦˦","label":"白讀"},{"native":"","surface":"sing","ipa":"seŋ˦˦","label":"文讀"}],
+    "yue_ts": [{"native":"","surface":"lhiang4","ipa":"ɬiaŋ˨˩","label":"白讀"},{"native":"","surface":"lhen1","ipa":"ɬen˧˧","label":"文讀"}],
     "ja": [
       {
         "native": "セイ",
@@ -71322,6 +71329,7 @@ const HAN_VARIANTS = {
     ]
   },
   "江": {
+    "wuu_sz": [{"native":"","surface":"kaon1","ipa":"kɑ̃˦˦","label":"白讀"},{"native":"","surface":"ciaon1","ipa":"tɕiɑ̃˦˦","label":"文讀"}],
     "ja": [
       {
         "native": "コウ",
@@ -72088,6 +72096,7 @@ const HAN_VARIANTS = {
     ]
   },
   "蝶": {
+    "nan_zz": [{"native":"","surface":"ia̍h","ipa":"iaʔ˩˨˩","label":"白讀"},{"native":"","surface":"tia̍p","ipa":"tiap̚˩˨˩","label":"文讀"}],
     "ja": [
       {
         "native": "チョウ",
@@ -73615,6 +73624,10 @@ const HAN_VARIANTS = {
     ]
   },
   "角": {
+    "cjy_xz": [{"native":"","surface":"tɕiɛʔ⁴³","ipa":"tɕiɛʔ˦˧","label":"又讀"},{"native":"","surface":"tɕiɔ³¹³","ipa":"tɕiɔ˧˩˧","label":"又讀"}],
+    "zh_hf": [{"native":"","surface":"gaq⁴","ipa":"kɐʔ˦","label":""},{"native":"","surface":"jueq⁴","ipa":"tɕyɐʔ˦","label":"又讀"}],
+    "zh_jn": [{"native":"","surface":"jue²¹³","ipa":"tɕyə˨˩˧","label":""},{"native":"","surface":"jiao²¹³","ipa":"tɕiɔ˨˩˧","label":"又讀"}],
+    "zh_nj": [{"native":"","surface":"goq⁵","ipa":"kɔʔ˥","label":"白讀"},{"native":"","surface":"jioq⁵","ipa":"tɕiɔʔ˥","label":"文讀"}],
     "ja": [
       {
         "native": "カク",

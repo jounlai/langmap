@@ -8245,6 +8245,7 @@ const HAN_DATA = {
   },
   "牛": {
     "surface": {
+      "phm": "*ŋiuŋ",
       "zh_han": "*ŋwǝ",
       "nan_pn": "gû",
       "hak_she": "ŋɑu²²",
@@ -8299,7 +8300,7 @@ const HAN_DATA = {
       "hak_tw": "ngiu2",
       "hak_hl": "ngiu",
       "och": "*[ŋ]ʷə",
-      "zh_tang": "ŋɨu¹²³",
+      "zh_tang": "ŋiuɪ¹²³",
       "ko": "u",
       "vi": "Ngưu",
       "vi_c": "Ngưu",
@@ -8355,6 +8356,7 @@ const HAN_DATA = {
       "ptung": "*xuker"
     },
     "ipa": {
+      "phm": "*ŋiuŋ",
       "zh_han": "*ŋwǝ",
       "nan_pn": "ɡu˨˧",
       "hak_she": "ŋɑu˨˨",
@@ -8430,7 +8432,7 @@ const HAN_DATA = {
       "gan": "ȵiu˦˥",
       "cnp": "ȵɐu˨˩",
       "och": "*[ŋ]ʷə",
-      "zh_tang": "ŋɨu˩˨˧",
+      "zh_tang": "ŋiuɪ˩˨˧",
       "ko": "u",
       "vi": "ŋɨw˧˧",
       "vi_c": "ŋɨw˥˥",
@@ -12910,7 +12912,7 @@ const HAN_DATA = {
       "cjy_dt": "iəu²⁴",
       "msj": "iu²³¹",
       "wuu_qt": "ieu²²",
-      "hak_hy": "ziu⁴²",
+      "hak_hy": "",
       "nan": "iū",
       "zh": "yòu",
       "zh_tw": "yòu",
@@ -13024,7 +13026,7 @@ const HAN_DATA = {
       "cjy_dt": "iəu˨˦",
       "msj": "iu˨˧˩",
       wuu_qt: "ieu˨˨",
-      "hak_hy": "ziu˦˨",
+      "hak_hy": "",
       "zh": "jou˥˩",
       "zh_tw": "jou˥˩",
       "zh_db": "iou˥˧",
@@ -35731,6 +35733,7 @@ const HAN_DATA = {
   },
   "川": {
     "surface": {
+      "ptai": "*daː.B",
       "och": "*t.l̥u[n]",
       "zh_tang": "tɕʰiuɛn¹²³",
       "zh_han": "*śwǝn",
@@ -35832,6 +35835,7 @@ const HAN_DATA = {
       "paa": "*ruŋ"
     },
     "ipa": {
+      "ptai": "*daː˨",
       "och": "*t.l̥u[n]",
       "zh_tang": "tɕʰiuɛn˩˨˧",
       "zh_han": "*śwǝn",
@@ -35925,7 +35929,7 @@ const HAN_DATA = {
       "hak_hl": "tʃʰon˥˧",
       "hak_cn": "tsʰon˦˦",
       "mnc": "bira",
-      "sjo": "pira",
+      "sjo": "bira",
       "juc": "bira",
       "hmn": "de˥˨",
       "za_sd": "ta˧",
@@ -58238,6 +58242,7 @@ const HAN_VARIANTS = {
     ]
   },
   "知": {
+    "hak_cn": [{"native":"","surface":"tî","ipa":"ti˦˦","label":"白讀"},{"native":"","surface":"chṳ̂","ipa":"tsɿ˦˦","label":"文讀"}],
     "hak_she": [{"native": "", "surface": "te⁴⁴", "ipa": "te˦˦", "label": "白讀"}, {"native": "", "surface": "tsɿ⁴⁴", "ipa": "tsɿ˦˦", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "tsi⁴⁴", "ipa": "tsi˦˦", "label": "白讀"}, {"native": "", "surface": "tsi²²", "ipa": "tsi˨˨", "label": "文讀"}],
     "ja": [
@@ -63385,6 +63390,9 @@ const HAN_VARIANTS = {
     ]
   },
   "月": {
+    "wuu_jh": [{"native":"","surface":"nyuo¹⁴","ipa":"ȵyɤ˩˦","label":"白讀"},{"native":"","surface":"nyuoq²¹²","ipa":"ȵyəʔ˨˩˨","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"bhue6","ipa":"buɛ˧˧","label":"白讀"},{"native":"","surface":"yieg4","ipa":"ziek̚˥","label":"文讀"}],
+    "cpx": [{"native":"","surface":"go̍ih","ipa":"kuei˩˧","label":"白讀"},{"native":"","surface":"ge̤̍h","ipa":"kœʔ˦","label":"文讀"}],
     // Ngoạt: taboo reading — Ngô Đức Thọ, Nghiên cứu chữ húy Việt Nam qua các triều đại (1997), p. 49, quoted by Kondo Mika (Osaka Univ.) (owner 2027-01-02)
     "vi_s": [{"native": "", "surface": "Nguyệt", "ipa": "ŋwiək˨˩", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Ngoạt", "ipa": "ŋwaːk˨˩", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ŋut⁴", "ipa": "ŋut̚˦", "label": "白讀"}, {"native": "", "surface": "juɔt⁴", "ipa": "juɔt̚˦", "label": "文讀"}],
@@ -65551,6 +65559,7 @@ const HAN_VARIANTS = {
     ]
   },
   "牛": {
+    "cpx": [{"native":"","surface":"gú","ipa":"ku˩˧","label":"白讀"},{"native":"","surface":"giú","ipa":"kiu˩˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "ŋɔu⁵³", "ipa": "ŋɔu˥˧", "label": "白讀"}, {"native": "", "surface": "ŋiɔu³¹", "ipa": "ŋiɔu˧˩", "label": "文讀"}],
     "cdo_fa": [{"native": "", "surface": "ŋou²²", "ipa": "ŋou˨˨", "label": "白讀"}, {"native": "", "surface": "ŋeu²²", "ipa": "ŋeu˨˨", "label": "文讀"}],
     "wuu_nb": [
@@ -71297,20 +71306,6 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "nan_lei": [
-      {
-        "native": "",
-        "surface": "cui1",
-        "ipa": "tsʰui˧˥",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "qieng1",
-        "ipa": "tsʰieŋ˧˥",
-        "label": "文讀"
-      }
-    ],
     "yue_dz": [
       {
         "native": "",
@@ -72608,6 +72603,7 @@ const HAN_VARIANTS = {
     ]
   },
   "鴨": {
+    "hsn": [{"native":"","surface":"nga²⁴","ipa":"ŋa˨˦","label":"白讀"},{"native":"","surface":"ia²⁴","ipa":"ia˨˦","label":"文讀"}],
     "ja": [
       {
         "native": "オウ",
@@ -73393,6 +73389,20 @@ const HAN_VARIANTS = {
     ]
   },
   "尾": {
+    "cjy_xz": [{"native":"","surface":"i³¹³","ipa":"i˧˩˧","label":"白讀"},{"native":"","surface":"vei³¹³","ipa":"vei˧˩˧","label":"文讀"}],
+    "cjy_dt": [{"native":"","surface":"i⁵⁴","ipa":"i˥˦","label":"白讀"},{"native":"","surface":"vɛe⁵⁴","ipa":"vɛe˥˦","label":"文讀"}],
+    "cjy": [{"native":"","surface":"i⁵³","ipa":"i˥˧","label":"白讀"},{"native":"","surface":"vei⁵³","ipa":"vei˥˧","label":"文讀"}],
+    "cjy_cz": [{"native":"","surface":"i⁵³⁴","ipa":"i˥˧˦","label":"白讀"},{"native":"","surface":"uei⁵³⁴","ipa":"uei˥˧˦","label":"文讀"}],
+    "wuu_sz": [{"native":"","surface":"gni6","ipa":"ɲi˨˧˩","label":"白讀"},{"native":"","surface":"vi6","ipa":"vi˨˧˩","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"bhue2","ipa":"buɛ˧˩","label":"白讀"},{"native":"","surface":"mi2","ipa":"mi˧˩","label":"文讀"}],
+    "zh_lz": [{"native":"","surface":"vei³³","ipa":"vei˧˧","label":""},{"native":"","surface":"i³³","ipa":"i˧˧","label":"又讀"}],
+    "zh_kf": [{"native":"","surface":"wei⁴⁴","ipa":"uei˦˦","label":""},{"native":"","surface":"yi⁴⁴","ipa":"i˦˦","label":"又讀"}],
+    "zh_jn": [{"native":"","surface":"wei⁵⁵","ipa":"vei˥˥","label":""},{"native":"","surface":"yi⁵⁵","ipa":"i˥˥","label":"又讀"}],
+    "zh": [{"native":"","surface":"wěi","ipa":"ueɪ˨˩˦","label":"文讀"},{"native":"","surface":"yǐ","ipa":"i˨˩˦","label":"白讀・口語"}],
+    "zh_nj": [{"native":"","surface":"wei²¹²","ipa":"uəi˨˩˨","label":""},{"native":"","surface":"yi²¹²","ipa":"i˨˩˨","label":"又讀"}],
+    "zh_km": [{"native":"","surface":"wei⁵³","ipa":"uəe˥˧","label":""},{"native":"","surface":"yi⁵³","ipa":"i˥˧","label":"又讀"}],
+    "zh_xa": [{"native":"","surface":"yi⁵³","ipa":"i˥˧","label":""},{"native":"","surface":"wei⁵³","ipa":"uei˥˧","label":"又讀"}],
+    "zh_db": [{"native":"","surface":"yi²¹³","ipa":"i˨˩˧","label":"白讀"},{"native":"","surface":"wei²¹³","ipa":"uei˨˩˧","label":"文讀"}],
     "ja": [
       {
         "native": "ビ",
@@ -76413,6 +76423,7 @@ const HAN_VARIANTS = {
     ]
   },
   "甜": {
+    "nan_lei": [{"native":"","surface":"diam5","ipa":"tiam˨˨","label":"白讀"},{"native":"","surface":"tieng5","ipa":"tʰieŋ˨˨","label":"文讀"}],
     "ja": [
       {
         "native": "テン",
@@ -76870,7 +76881,8 @@ const HAN_LOAN_MARKS = {
     "中:1": "nrab < Old Chinese 中 *truŋ (WOLD: clearly borrowed)",
     "王": "Late Middle Chinese 王, or Mandarin 王 wáng (Wiktionary: borrowed)",
     "金": "Old Chinese 金 (Ratliff 2010, via Wiktionary)",
-    "黃": "Old Chinese 黃 (Ratliff 2010, via Wiktionary)"
+    "黃": "Old Chinese 黃 (Ratliff 2010, via Wiktionary)",
+    "鴨": "Late Middle Chinese 鴨 (Ratliff 2010, via Wiktionary)"
   },
   // Vietnamese native-word row: Old Sino-Vietnamese words (古漢越語, borrowed
   // before the Tang-era Hán Việt layer). Every entry names a written source;

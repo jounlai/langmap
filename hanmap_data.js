@@ -27899,7 +27899,7 @@ const HAN_DATA = {
       "cpx": "māng",
       "ja_kun": "yorozu",
       "ja_ojp": "mon",
-      "juc": "tumən",
+      "juc": "tumen",
       "ko": "man",
       "ko_hun": "ilman",
       "ko_kp": "man",
@@ -28006,7 +28006,7 @@ const HAN_DATA = {
       "cpx": "maŋ˩˩",
       "ja_kun": "joɾozɯ",
       "ja_ojp": "mon",
-      "juc": "tumən",
+      "juc": "tumen",
       "ko": "man",
       "ko_hun": "ilman",
       "ko_kp": "man",
@@ -39057,6 +39057,7 @@ const HAN_DATA = {
   },
   "酒": {
     "surface": {
+      "juc": "nure",
       "och": "*tsuʔ",
       "zh_tang": "tsiuɪ²¹⁴",
       "zh_han": "*cjǝ́w",
@@ -39162,6 +39163,7 @@ const HAN_DATA = {
       "ptai": "*hlaw.C"
     },
     "ipa": {
+      "juc": "nure",
       "och": "*tsuʔ",
       "zh_tang": "tsiuɪ˨˩˦",
       "zh_han": "*cjǝ́w",
@@ -39271,6 +39273,7 @@ const HAN_DATA = {
       "pinyin_simple": "jiǔ"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡒꡞꡓ",
       "ja_kun": "さけ",
       "ja_ojp": "シュ",
@@ -47015,36 +47018,36 @@ const HAN_LANG_META = {
       "id": "Bahasa Taishanese (Toishan)",
       "hi": "तैशानी (Taishanese)",
       "de": "Taishan-Yue (Taishanese)",
-      "fr": "Taichangais (Taishanese)",
+      "fr": "Taishanais (Taishanese)",
       "it": "Taisanese (Taishanese)",
       "es": "Taishanese (Toisán)",
-      "pt": "Taishanese (Toisão)",
+      "pt": "Taishanês (Toisan)",
       "ru": "Тайшаньский (Taishanese)",
       "uk": "Тайшанська (Taishanese)",
       "ar": "لهجة تايشان (Taishanese)",
       "he": "טאישאנית (Taishanese)",
-      "sw": "Kitatishani (Taishanese)"
+      "sw": "Kitaishan (Taishanese)"
     },
     "description": {
-      "ja": "台山語は珠江デルタ西部の四邑粤語の代表方言で、歴史的に在米華人社会の主要言語であった。最大の特徴は香港広東語の /s/ に対応する無声側面摩擦音 /ɬ/ と、低降型の声調を持つ5声体系。",
-      "ko": "타이산어는 주강 삼각주 서부 쓰이(四邑) 광둥어 계열로, 역사적으로 미국·캐나다 화교 사회의 주력 언어였다. 광둥어의 /s/에 해당하는 무성 측 마찰음 /ɬ/, 그리고 저강 하강조를 표지로 갖는 5성 체계가 특징이다.",
-      "zh": "台山话是珠江三角洲西部四邑粤语的代表方言，历史上是北美华人社区的主要语言。最显著特征是与香港粤语 /s/ 对应的清边擦音 /ɬ/，以及带低降标记调的五调系统。",
-      "en": "Taishanese — Siyi Yue variety of Taishan in the Pearl Delta, historically the dominant Chinese-American diaspora speech. Signature feature: voiceless lateral /ɬ/ where Cantonese has /s/, and a 5-tone system with low-falling marker tones.",
-      "yue": "台山話係四邑粵語嘅代表，係珠三角台山縣嘅方言，歷史上係北美華人移民社區最多人講嘅漢語。最顯著嘅特徵係有清側擦音 /ɬ/，喺廣州話發 /s/ 嘅位置佢哋會發 /ɬ/，另外聲調系統係五個聲調，其中有低降調作為特徵標記調。",
-      "vi": "Tiếng Đài Sơn là phương ngữ Tứ Ấp thuộc huyện Tài Sơn vùng đồng bằng châu thổ Châu Giang, từng là tiếng Hán chiếm ưu thế trong cộng đồng người Hoa di cư tại Bắc Mỹ. Đặc điểm nổi bật: phụ âm đầu /ɬ/ (thanh xát bên vô thanh) ở những vị trí mà tiếng Quảng Đông có /s/, và hệ thống 5 thanh điệu với thanh điệu đánh dấu thấp-giảm.",
-      "th": "ภาษาไทซานเป็นภาษาถิ่นยูเอสี่อี๋ของเขตไทซาน ในสามเหลี่ยมปากแม่น้ำจูเจียง เดิมเคยเป็นภาษาจีนที่ชาวจีนโพ้นทะเลในอเมริกาเหนือใช้มากที่สุด ลักษณะเด่นคือพยัญชนะต้น /ɬ/ (เสียงเสียดทานข้างไม่ก้อง) ตรงกับ /s/ ในภาษากวางตุ้ง และระบบ 5 วรรณยุกต์ที่มีวรรณยุกต์ลงต่ำเป็นเครื่องหมายเฉพาะ",
-      "id": "Taishanese adalah dialek Yue Siyi dari Kabupaten Taishan di Delta Sungai Mutiara, yang secara historis merupakan bahasa Tionghoa yang paling banyak digunakan di komunitas diaspora Tionghoa-Amerika. Ciri khasnya: konsonan awal /ɬ/ (frikatif lateral tak bersuara) di posisi yang dalam bahasa Kanton diucapkan /s/, serta sistem 5 nada dengan nada jatuh rendah sebagai penanda.",
-      "hi": "ताइशानी भाषा पर्ल डेल्टा के ताइशान काउंटी की सी-यी यू बोली है, जो ऐतिहासिक रूप से उत्तरी अमेरिका के चीनी प्रवासी समुदाय में सर्वाधिक बोली जाने वाली चीनी भाषा रही है। इसकी पहचान: /ɬ/ (अघोष पार्श्विक संघर्षी) जहाँ कैंटोनीज में /s/ होता है, और निम्न-अवरोही चिह्नक स्वरों के साथ 5-स्वर प्रणाली।",
-      "de": "Taishanese ist der Siyi-Yue-Dialekt aus dem Kreis Taishan im Perlfluss-Delta und war historisch die dominante chinesische Sprache in der chinesisch-amerikanischen Diaspora. Charakteristisches Merkmal: der stimmlose laterale Frikativ /ɬ/ an Positionen, wo Kantonesisch /s/ verwendet, sowie ein 5-Ton-System mit tieffallenden Markierungstönen.",
-      "fr": "Le taichangais est le dialecte yue Siyi du district de Taishan dans le delta de la Rivière des Perles, historiquement la langue chinoise dominante dans la diaspora sino-américaine. Trait caractéristique : la fricative latérale sourde /ɬ/ là où le cantonais a /s/, et un système à 5 tons avec un ton marqueur bas-descendant.",
-      "it": "Il taisanese è il dialetto yue Siyi del distretto di Taishan nel delta del Fiume delle Perle, storicamente la lingua cinese prevalente nella diaspora cino-americana. Tratto distintivo: la fricativa laterale sorda /ɬ/ nelle posizioni in cui il cantonese ha /s/, e un sistema a 5 toni con toni marcatori bassi-discendenti.",
-      "es": "El taishanese es el dialecto yue Siyi del distrito de Taishan en el delta del Río de las Perlas, históricamente la lengua china predominante en la diáspora chino-americana. Rasgo característico: la fricativa lateral sorda /ɬ/ en las posiciones donde el cantonés tiene /s/, y un sistema de 5 tonos con tonos marcadores descendentes bajos.",
-      "pt": "O taishanese é o dialeto yue Siyi do distrito de Taishan no delta do Rio das Pérolas, historicamente a língua chinesa dominante na diáspora sino-americana. Traço característico: a fricativa lateral surda /ɬ/ nas posições em que o cantonês tem /s/, e um sistema de 5 tons com tons marcadores descendentes baixos.",
-      "ru": "Тайшаньский — диалект Сыи группы юэ из уезда Тайшань в дельте реки Чжуцзян; исторически был господствующим китайским языком диаспоры китайских иммигрантов в Северной Америке. Отличительная черта: глухой латеральный фрикатив /ɬ/ там, где в кантонском /s/, и система из 5 тонов с низко-нисходящими маркировочными тонами.",
-      "uk": "Тайшанська — діалект Сиї групи юе з повіту Тайшань у дельті річки Чжуцзян; історично була основною китайською мовою в діаспорі китайсько-американської спільноти. Характерна риса: глухий латеральний фрикатив /ɬ/ там, де в кантонській /s/, та система з 5 тонів із низхідними маркерними тонами.",
-      "ar": "التايشانية هي لهجة سييي من مجموعة اليوه في منطقة تايشان بدلتا نهر اللؤلؤ، وقد كانت تاريخياً اللغة الصينية المهيمنة في مجتمع المغتربين الصينيين الأمريكيين. السمة المميزة: صوت احتكاكي جانبي مهموس /ɬ/ في المواضع التي يُنطق فيها /s/ في الكانتونية، ونظام خماسي النبرات مع نبرات علامية متدنية هابطة.",
-      "he": "הטאישאנית היא ניב סיי-יי של קבוצת יוה ממחוז טאישאן שבדלתת נהר הפנינים, והיתה היסטורית הסינית השלטת בקהילת הגולים הסינים-אמריקאים. תכונה ייחודית: חיכוך לטרלי חסר-קול /ɬ/ במקומות שבהם לקנטונית /s/, ומערכת חמישה טונים עם טוני-סימון יורדים-נמוכים.",
-      "sw": "Kitatishani ni lahja ya Siyi-Yue kutoka Wilaya ya Taishan katika Delta ya Mto Pearl, ambayo kihistoria ilikuwa lugha kuu ya Kichina miongoni mwa wahamiaji wa Wachina-Amerika. Kipengele cha pekee: konsonanti ya mpasuo wa kando isiyosikika /ɬ/ mahali ambapo Kikaantoni kina /s/, na mfumo wa toni 5 wenye toni za alama zenye kushuka chini."
+      "ja": "台山語は珠江デルタ西部の四邑粤語の代表方言で、歴史的に在米華人社会の主要言語であった。最大の特徴は香港広東語の /s/ に対応する無声側面摩擦音 /ɬ/ と、5声体系。",
+      "ko": "타이산어는 주강 삼각주 서부 쓰이(四邑) 광둥어 계열로, 역사적으로 미국·캐나다 화교 사회의 주력 언어였다. 광둥어의 /s/에 해당하는 무성 측 마찰음 /ɬ/, 그리고 5성 체계가 특징이다.",
+      "zh": "台山话是珠江三角洲西部四邑粤语的代表方言，历史上是北美华人社区的主要语言。最显著特征是与香港粤语 /s/ 对应的清边擦音 /ɬ/，以及五调系统。",
+      "en": "Taishanese — Siyi Yue variety of Taishan in the Pearl Delta, historically the dominant Chinese-American diaspora speech. Signature feature: voiceless lateral /ɬ/ where Cantonese has /s/, and a 5-tone system.",
+      "yue": "台山話係四邑粵語嘅代表，係珠三角台山縣嘅方言，歷史上係北美華人移民社區最多人講嘅漢語。最顯著嘅特徵係有清側擦音 /ɬ/，喺廣州話發 /s/ 嘅位置佢哋會發 /ɬ/，另外聲調系統係五個聲調。",
+      "vi": "Tiếng Đài Sơn là phương ngữ Tứ Ấp thuộc huyện Tài Sơn vùng đồng bằng châu thổ Châu Giang, từng là tiếng Hán chiếm ưu thế trong cộng đồng người Hoa di cư tại Bắc Mỹ. Đặc điểm nổi bật: phụ âm đầu /ɬ/ (thanh xát bên vô thanh) ở những vị trí mà tiếng Quảng Đông có /s/, và hệ thống 5 thanh điệu.",
+      "th": "ภาษาไทซานเป็นภาษาถิ่นยูเอสี่อี๋ของเขตไทซาน ในสามเหลี่ยมปากแม่น้ำจูเจียง เดิมเคยเป็นภาษาจีนที่ชาวจีนโพ้นทะเลในอเมริกาเหนือใช้มากที่สุด ลักษณะเด่นคือพยัญชนะต้น /ɬ/ (เสียงเสียดทานข้างไม่ก้อง) ตรงกับ /s/ ในภาษากวางตุ้ง และระบบ 5 วรรณยุกต์",
+      "id": "Taishanese adalah dialek Yue Siyi dari Kabupaten Taishan di Delta Sungai Mutiara, yang secara historis merupakan bahasa Tionghoa yang paling banyak digunakan di komunitas diaspora Tionghoa-Amerika. Ciri khasnya: konsonan awal /ɬ/ (frikatif lateral tak bersuara) di posisi yang dalam bahasa Kanton diucapkan /s/, serta sistem 5 nada.",
+      "hi": "ताइशानी भाषा पर्ल डेल्टा के ताइशान काउंटी की सी-यी यू बोली है, जो ऐतिहासिक रूप से उत्तरी अमेरिका के चीनी प्रवासी समुदाय में सर्वाधिक बोली जाने वाली चीनी भाषा रही है। इसकी पहचान: /ɬ/ (अघोष पार्श्विक संघर्षी) जहाँ कैंटोनीज में /s/ होता है, और 5-स्वर प्रणाली।",
+      "de": "Taishanese ist der Siyi-Yue-Dialekt aus dem Kreis Taishan im Perlfluss-Delta und war historisch die dominante chinesische Sprache in der chinesisch-amerikanischen Diaspora. Charakteristisches Merkmal: der stimmlose laterale Frikativ /ɬ/ an Positionen, wo Kantonesisch /s/ verwendet, sowie ein 5-Ton-System.",
+      "fr": "Le taishanais est le dialecte yue Siyi du district de Taishan dans le delta de la Rivière des Perles, historiquement la langue chinoise dominante dans la diaspora sino-américaine. Trait caractéristique : la fricative latérale sourde /ɬ/ là où le cantonais a /s/, et un système à 5 tons.",
+      "it": "Il taisanese è il dialetto yue Siyi del distretto di Taishan nel delta del Fiume delle Perle, storicamente la lingua cinese prevalente nella diaspora cino-americana. Tratto distintivo: la fricativa laterale sorda /ɬ/ nelle posizioni in cui il cantonese ha /s/, e un sistema a 5 toni.",
+      "es": "El taishanese es el dialecto yue Siyi del distrito de Taishan en el delta del Río de las Perlas, históricamente la lengua china predominante en la diáspora chino-americana. Rasgo característico: la fricativa lateral sorda /ɬ/ en las posiciones donde el cantonés tiene /s/, y un sistema de 5 tonos.",
+      "pt": "O taishanês é o dialeto yue Siyi do distrito de Taishan no delta do Rio das Pérolas, historicamente a língua chinesa dominante na diáspora sino-americana. Traço característico: a fricativa lateral surda /ɬ/ nas posições em que o cantonês tem /s/, e um sistema de 5 tons.",
+      "ru": "Тайшаньский — диалект Сыи группы юэ из уезда Тайшань в дельте реки Чжуцзян; исторически был господствующим китайским языком диаспоры китайских иммигрантов в Северной Америке. Отличительная черта: глухой латеральный фрикатив /ɬ/ там, где в кантонском /s/, и система из 5 тонов.",
+      "uk": "Тайшанська — діалект Сиї групи юе з повіту Тайшань у дельті річки Чжуцзян; історично була основною китайською мовою в діаспорі китайсько-американської спільноти. Характерна риса: глухий латеральний фрикатив /ɬ/ там, де в кантонській /s/, та система з 5 тонів.",
+      "ar": "التايشانية هي لهجة سييي من مجموعة اليوه في منطقة تايشان بدلتا نهر اللؤلؤ، وقد كانت تاريخياً اللغة الصينية المهيمنة في مجتمع المغتربين الصينيين الأمريكيين. السمة المميزة: صوت احتكاكي جانبي مهموس /ɬ/ في المواضع التي يُنطق فيها /s/ في الكانتونية، ونظام خماسي النبرات.",
+      "he": "הטאישאנית היא ניב סיי-יי של קבוצת יוה ממחוז טאישאן שבדלתת נהר הפנינים, והיתה היסטורית הסינית השלטת בקהילת הגולים הסינים-אמריקאים. תכונה ייחודית: חיכוך לטרלי חסר-קול /ɬ/ במקומות שבהם לקנטונית /s/, ומערכת חמישה טונים.",
+      "sw": "Kitaishan ni lahja ya Siyi-Yue kutoka Wilaya ya Taishan katika Delta ya Mto Pearl, ambayo kihistoria ilikuwa lugha kuu ya Kichina miongoni mwa wahamiaji wa Wachina-Amerika. Kipengele cha pekee: konsonanti ya mpasuo wa kando isiyosikika /ɬ/ mahali ambapo Kikaantoni kina /s/, na mfumo wa toni 5."
     },
     "sources": [
       "Wiktionary (Taishanese)",
@@ -53513,6 +53516,8 @@ const HAN_VARIANTS = {
     ]
   },
   "今": {
+    "wuu_hz": [{"native":"","surface":"cin1","ipa":"tɕiŋ˧˧","label":"一般"},{"native":"","surface":"ken1","ipa":"kəŋ˧˧","label":"今朝"}],
+    "wxa": [{"native":"","surface":"ti⁵⁵","ipa":"ti˥˥","label":"今朝"},{"native":"","surface":"tɕi⁵⁵","ipa":"tɕi˥˥","label":"今年"}],
     "nan_pn": [{"native": "", "surface": "kin", "ipa": "kin˦˦", "label": "白讀"}, {"native": "", "surface": "kim", "ipa": "kim˦˦", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "kɔm⁴⁴", "ipa": "kɔm˦˦", "label": "白讀"}, {"native": "", "surface": "kim²²", "ipa": "kim˨˨", "label": "文讀"}],
     "czh": [
@@ -54856,6 +54861,7 @@ const HAN_VARIANTS = {
     ]
   },
   "綠": {
+    "zh_jn": [{"native":"","surface":"lu²¹","ipa":"lu˨˩","label":""},{"native":"","surface":"lü²¹","ipa":"ly˨˩","label":"又讀"}],
     "yue_dz": [{"native": "", "surface": "luʔ⁴", "ipa": "luʔ˦", "label": "白讀"}, {"native": "", "surface": "luʔ²", "ipa": "luʔ˨", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "lɛ²¹", "ipa": "lɛ˨˩", "label": "白讀"}, {"native": "", "surface": "lu²¹", "ipa": "lu˨˩", "label": "文讀"}],
     "ja": [
@@ -63870,6 +63876,10 @@ const HAN_VARIANTS = {
     ]
   },
   "火": {
+    "ja": [{"native":"カ","surface":"ka","ipa":"ka","label":"漢呉音 / Kan-on, Go-on"},{"native":"コ","surface":"ko","ipa":"ko","label":"唐音 / Tō-on"}],
+    "cpx": [{"native":"","surface":"hôi","ipa":"huei˦˥˧","label":"白讀"},{"native":"","surface":"hô̤","ipa":"hɒ˦˥˧","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"hue2","ipa":"huɛ˧˩","label":"白讀"},{"native":"","surface":"ho2","ipa":"hɔ˧˩","label":"文讀"}],
+    "cdo": [{"native":"","surface":"huōi","ipa":"hui˧˧","label":"白讀"},{"native":"","surface":"huō","ipa":"huo˧˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "huɔ²²", "ipa": "huɔ˨˨", "label": "白讀"}, {"native": "", "surface": "huɔ⁵³", "ipa": "huɔ˥˧", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "xu³³", "ipa": "xu˧˧", "label": "白讀"}, {"native": "", "surface": "xɔ³³", "ipa": "xɔ˧˧", "label": "文讀"}],
     "msj": [
@@ -67195,6 +67205,10 @@ const HAN_VARIANTS = {
     ]
   },
   "肉": {
+    "nan_te": [{"native":"","surface":"bhah4","ipa":"baʔ˨","label":"訓讀（本字未詳）"},{"native":"","surface":"nêg8","ipa":"nek̚˦","label":"文讀"}],
+    "nan_lei": [{"native":"","surface":"hib8","ipa":"hip̚˨","label":"白讀"},{"native":"","surface":"yiog4","ipa":"ziɔk̚˥","label":"文讀"}],
+    "zh_km": [{"native":"","surface":"ru³¹","ipa":"ʐu˧˩","label":"白讀"},{"native":"","surface":"rou²¹²","ipa":"ʐəu˨˩˨","label":"文讀"}],
+    "zh_sc": [{"native":"","surface":"ru²¹","ipa":"zu˨˩","label":"白讀"},{"native":"","surface":"rou²¹³","ipa":"zəu˨˩˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "joʔ⁴", "ipa": "joʔ˦", "label": "白讀"}, {"native": "", "surface": "juʔ²", "ipa": "juʔ˨", "label": "文讀"}],
     "nan_ph": [{"native": "", "surface": "bah", "ipa": "baʔ˥", "label": "訓讀（本字未詳）"}, {"native": "", "surface": "lio̍k", "ipa": "liɔk̚˨˦", "label": "文讀"}],
     "cpx": [
@@ -67381,6 +67395,16 @@ const HAN_VARIANTS = {
     ]
   },
   "上": {
+    "hsn": [{"native":"","surface":"shan²¹","ipa":"ʂan˨˩","label":"白讀"},{"native":"","surface":"shan⁴⁵","ipa":"ʂan˦˥","label":"文讀"}],
+    "wuu_wz": [{"native":"","surface":"hhi²²","ipa":"ɦi˨˨","label":"上下"},{"native":"","surface":"hhi³⁵","ipa":"ɦi˧˥","label":"動詞"}],
+    "wuu_jx": [{"native":"","surface":"zaon6","ipa":"zɑ̃˩˩˦","label":"上面"},{"native":"","surface":"zaon4","ipa":"zɑ̃˨˩˨","label":"上去・上年"}],
+    "czh_jx": [{"native":"","surface":"ɕiõ²²","ipa":"ɕiõ˨˨","label":"上頭"},{"native":"","surface":"ɕiõ²¹³","ipa":"ɕiõ˨˩˧","label":"上山"}],
+    "wuu_jh": [{"native":"","surface":"xiang⁵³⁵","ipa":"ɕiɑŋ˥˧˥","label":"白讀（動詞）"},{"native":"","surface":"zhiang¹⁴","ipa":"ʑiɑŋ˩˦","label":"文讀（動詞）・樓上"}],
+    "cnp_sg": [{"native":"","surface":"soŋ³³","ipa":"soŋ˧˧","label":"上面"},{"native":"","surface":"soŋ⁵⁵","ipa":"soŋ˥˥","label":"上山"}],
+    "yue_bb": [{"native":"","surface":"ʃæŋ²¹","ipa":"ʃæŋ˨˩","label":"上面"},{"native":"","surface":"ʃæŋ³³","ipa":"ʃæŋ˧˧","label":"上山"}],
+    "yue_zs": [{"native":"","surface":"soeng6","ipa":"sœŋ˧˧","label":"上面"},{"native":"","surface":"soeng5","ipa":"sœŋ˨˩˧","label":"上山"}],
+    "cnp": [{"native":"","surface":"ʃɐŋ²²","ipa":"ʃɐŋ˨˨","label":"上面"},{"native":"","surface":"ʃɐŋ²⁴","ipa":"ʃɐŋ˨˦","label":"上山"}],
+    "yue_nn": [{"native":"","surface":"soeng6","ipa":"ʃœŋ˨˨","label":"上面"},{"native":"","surface":"soeng5","ipa":"ʃœŋ˨˦","label":"上山"}],
     "yue_dz": [{"native": "", "surface": "tuɔŋ³¹", "ipa": "tuɔŋ˧˩", "label": "白讀"}, {"native": "", "surface": "saŋ⁴⁴", "ipa": "saŋ˦˦", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "xɔ³³", "ipa": "xɔ˧˧", "label": "白讀"}, {"native": "", "surface": "ʃãŋ¹³", "ipa": "ʃãŋ˩˧", "label": "文讀"}],
     "nan_ph": [{"native": "", "surface": "tsiǔnn", "ipa": "tsiũ˧˧", "label": "白讀"}, {"native": "", "surface": "siōng", "ipa": "siɔŋ˦˩", "label": "文讀"}],
@@ -67482,34 +67506,8 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "yue": [
-      {
-        "native": "",
-        "surface": "soeng6",
-        "ipa": "sœːŋ˨",
-        "label": "上面・在上（locative: on/above）"
-      },
-      {
-        "native": "",
-        "surface": "soeng5",
-        "ipa": "sœːŋ˩˧",
-        "label": "上去・上來（directional verb: go up）"
-      }
-    ],
-    "yue_ts": [
-      {
-        "native": "",
-        "surface": "siang5",
-        "ipa": "siaŋ˧˨",
-        "label": "上面（locative）"
-      },
-      {
-        "native": "",
-        "surface": "siang1",
-        "ipa": "siaŋ˧˧",
-        "label": "上去（directional verb）"
-      }
-    ],
+    "yue": [{"native":"","surface":"soeng6","ipa":"sœːŋ˨","label":"上面・在上"},{"native":"","surface":"soeng5","ipa":"sœːŋ˩˧","label":"上去・上來"}],
+    "yue_ts": [{"native":"","surface":"siang5","ipa":"siaŋ˧˨","label":"上面"},{"native":"","surface":"siang1","ipa":"siaŋ˧˧","label":"上去"}],
     "ja": [
       {
         "native": "ショウ",
@@ -68995,6 +68993,8 @@ const HAN_VARIANTS = {
     ]
   },
   "見": {
+    "wuu_jh": [{"native":"","surface":"jie⁵⁵","ipa":"tɕie˥˥","label":"白讀"},{"native":"","surface":"jian⁵⁵","ipa":"tɕiã˥˥","label":"文讀"}],
+    "cpx": [{"native":"","surface":"gi̍ng","ipa":"kiŋ˦˨","label":"白讀"},{"native":"","surface":"ge̍ng","ipa":"kɛŋ˦˨","label":"文讀"}],
     "nan_pn": [{"native": "", "surface": "kìnn", "ipa": "kĩ˨˩", "label": "白讀"}, {"native": "", "surface": "kiàn", "ipa": "kian˨˩", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "kin²²", "ipa": "kin˨˨", "label": "白讀"}, {"native": "", "surface": "kian⁴⁴", "ipa": "kian˦˦", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "kei²¹", "ipa": "kei˨˩", "label": "白讀"}, {"native": "", "surface": "tʃãŋ¹³", "ipa": "tʃãŋ˩˧", "label": "文讀"}],
@@ -69097,14 +69097,7 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "ja": [
-      {
-        "native": "ケン",
-        "surface": "ken",
-        "ipa": "keɴ",
-        "label": ""
-      }
-    ],
+    "ja": [{"native":"ケン","surface":"ken","ipa":"keɴ","label":"漢呉音 / Kan-on, Go-on"},{"native":"ゲン","surface":"gen","ipa":"geɴ","label":"呉音 / Go-on"}],
     "nan_my": [
       {
         "native": "",
@@ -71939,6 +71932,7 @@ const HAN_VARIANTS = {
     ]
   },
   "龜": {
+    "zh_sc": [{"native":"","surface":"gui⁵⁵","ipa":"kuei˥˥","label":""},{"native":"","surface":"kui⁵⁵","ipa":"kʰuei˥˥","label":"又讀"}],
     "ja": [
       {
         "native": "キ",

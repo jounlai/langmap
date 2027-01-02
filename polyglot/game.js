@@ -256,6 +256,24 @@
         duckFor(buf.duration);
         return p.T;
     }
+    // Question word read out 3 times with a long pause between (owner 2027-01-02).
+    // Any screen change, answer or manual replay cancels the rest of the run.
+    let sayTok = 0;
+    const SAY_TIMES = 3, SAY_GAP = 1800, SAY_LEAD = 650;
+    function stopSay() { sayTok++; if (speechSrc) { try { speechSrc.stop(); } catch (_) {} speechSrc = null; } }
+    async function sayTimes(ipa, code, btnSel) {
+        const tok = ++sayTok, wait = ms => new Promise(r => setTimeout(r, ms));
+        const btn = () => document.querySelector(btnSel);
+        await wait(SAY_LEAD);
+        for (let k = 0; k < SAY_TIMES && tok === sayTok; k++) {
+            if (k) { await wait(SAY_GAP); if (tok !== sayTok) return; }
+            const b = btn(); if (b) b.classList.add('playing');
+            const ms = await say(ipa, code);
+            if (tok !== sayTok) return;
+            await wait(ms || 0);
+            const b2 = btn(); if (b2) b2.classList.remove('playing');
+        }
+    }
     function tone(f, t, dur, type, vol, f2) {
         const ac = AC; if (!ac || !S.sfx) return;
         const o = ac.createOscillator(), g = ac.createGain();
@@ -466,7 +484,7 @@
     if (document.fonts) document.fonts.addEventListener('loadingdone', () => fitAll());   // Noto web fonts arrive after first paint
     addEventListener('resize', fitAll);
     function clearHint() { const h = $('#hintOver'); if (h) h.remove(); }
-    function view(html) { clearHint(); scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); fitAll(); }
+    function view(html) { clearHint(); stopSay(); scr.innerHTML = html; scr.scrollTop = 0; window.scrollTo(0, 0); fitAll(); keyHints(); }
     function hideHud() { $('#hud').hidden = true; $('#combo').textContent = ''; }
 
     function titleScreen() {
@@ -612,8 +630,9 @@
             <button class="item" id="itL" ${S.items.loupe && opts.length > 2 ? '' : 'disabled'}><span class="nm">🔍 ${esc(T('loupe'))} <b>×${S.items.loupe || 0}</b></span><small data-fit="8">${esc(T('loupeTip'))}</small></button>
             <button class="item" id="itM" ${S.items.map ? '' : 'disabled'}><span class="nm">🗺 ${esc(T('mapItem'))} <b>×${S.items.map || 0}</b></span><small data-fit="8">${esc(T('mapTip'))}</small></button>
           </div>`);
-        $('#sp').onclick = () => { const b = $('#sp'); b.classList.add('playing'); say(cell[1], t.code).then(ms => setTimeout(() => { const b2 = $('#sp'); if (b2) b2.classList.remove('playing'); }, ms)); };
+        $('#sp').onclick = () => { stopSay(); const b = $('#sp'); b.classList.add('playing'); say(cell[1], t.code).then(ms => setTimeout(() => { const b2 = $('#sp'); if (b2) b2.classList.remove('playing'); }, ms)); };
         scr.querySelectorAll('.choice').forEach(b => b.onclick = () => answer(+b.dataset.i));
+        sayTimes(cell[1], t.code, '#sp');
         $('#itL').onclick = () => {
             if (!S.items.loupe || q.done) return;
             const wrong = [...scr.querySelectorAll('.choice')].filter(b => opts[+b.dataset.i] !== t && !b.classList.contains('gone'));
@@ -642,7 +661,7 @@
     function answer(i) {
         const q = R.qs[R.qi];
         if (q.done) return;
-        q.done = true;
+        q.done = true; stopSay();
         const t = BY[q.code], chosen = q.opts[i], ok = chosen === t;
         const btns = [...scr.querySelectorAll('.choice')];
         btns.forEach(b => { b.disabled = true; const l = q.opts[+b.dataset.i]; if (l === t) b.classList.add('right'); else if (+b.dataset.i === i) b.classList.add('wrong'); });
@@ -1010,6 +1029,63 @@
         m.querySelector('#m5').onclick = close;
         m.onclick = e => { if (e.target === m) close(); };
     };
+
+    // ---- keyboard play on PC (owner 2027-01-02). Digits pick the numbered
+    // buttons of the screen (choices, other-choice cards, example speakers,
+    // puzzle words, home regions), Q W E R the puzzle languages, Space plays
+    // the word, Enter presses the main button, Esc backs out / opens the menu,
+    // arrows move the focus. Key hints (data-k) show only with a fine pointer.
+    const PZ_KEYS = ['KeyQ', 'KeyW', 'KeyE', 'KeyR'];
+    function keyHints() {
+        const num = scr.querySelectorAll('.choice, .oc, .intro .speak, [data-w], [data-r]');
+        num.forEach((b, i) => { if (i < 9) b.dataset.k = i + 1; });
+        scr.querySelectorAll('[data-l]').forEach((b, i) => { if (i < 4) b.dataset.k = PZ_KEYS[i].slice(3); });
+        const sp = scr.querySelector('#sp, #sp2'); if (sp) sp.dataset.k = '␣';
+    }
+    const usable = b => b && !b.disabled && b.offsetParent !== null && !b.classList.contains('gone') && !b.classList.contains('done');
+    function topModal() { const ms = document.querySelectorAll('.modal'); return ms.length ? ms[ms.length - 1] : null; }
+    function moveFocus(root, dir) {
+        const list = [...root.querySelectorAll('button, a[href]')].filter(usable);
+        if (!list.length) return;
+        const cur = document.activeElement;
+        if (!list.includes(cur)) { (list.find(b => b.classList.contains('primary')) || list[0]).focus(); return; }
+        const r0 = cur.getBoundingClientRect(), cx = r0.left + r0.width / 2, cy = r0.top + r0.height / 2;
+        const [dx, dy] = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[dir];
+        let best = null, bs = Infinity;
+        for (const b of list) {
+            if (b === cur) continue;
+            const r = b.getBoundingClientRect(), x = r.left + r.width / 2 - cx, y = r.top + r.height / 2 - cy;
+            const along = x * dx + y * dy, across = Math.abs(x * dy) + Math.abs(y * dx);
+            if (along <= 2) continue;
+            const sc = along + across * 2;
+            if (sc < bs) { bs = sc; best = b; }
+        }
+        if (best) best.focus();
+    }
+    addEventListener('keydown', e => {
+        if (e.ctrlKey || e.metaKey || e.altKey || e.isComposing) return;
+        const tg = e.target;
+        if (tg && (/^(INPUT|TEXTAREA|SELECT)$/.test(tg.tagName) || tg.isContentEditable)) return;
+        const k = e.key, m = topModal();
+        const press = b => { if (!usable(b)) return false; e.preventDefault(); b.click(); return true; };
+        if (k.startsWith('Arrow')) { e.preventDefault(); moveFocus(m || document.body, k); return; }
+        if (k === 'Escape') {
+            e.preventDefault();
+            if (m) { const c = m.querySelector('#cl, #m5'); if (c) c.click(); else m.remove(); return; }
+            press(scr.querySelector('#back, #bk')) || press($('#menuBtn'));
+            return;
+        }
+        if (m || e.repeat) return;                       // modals: Tab / arrows / Enter work natively
+        const act = document.activeElement;
+        const onBtn = act && act !== document.body && /^(BUTTON|A)$/.test(act.tagName);
+        if ((k === 'Enter' || k === ' ') && onBtn) return;   // the focused button handles it
+        const dm = /^(?:Digit|Numpad)([1-9])$/.exec(e.code);
+        if (dm) { const b = scr.querySelector(`[data-k="${dm[1]}"]`); if (b) press(b); return; }
+        const pz = PZ_KEYS.indexOf(e.code);
+        if (pz >= 0) { const b = scr.querySelectorAll('[data-l]')[pz]; if (b) press(b); return; }
+        if (k === ' ') { press(scr.querySelector('#sp, #sp2')) || e.preventDefault(); return; }
+        if (k === 'Enter') { press(scr.querySelector('.dock .primary') || scr.querySelector('.primary')); return; }
+    });
 
     // Test hook (node / console): the stage → languages plan for a home region.
     window.__pq = { queueFor, sim, band, nChoices, LANGS, BY, T, UI, run: () => R, screens: { titleScreen, setupScreen, startStage, puzzleScreen, clearScreen, gameOver, mapScreen, dexScreen, dexCard, settings } };

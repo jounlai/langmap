@@ -637,3 +637,13 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 }
 .q .word, .reveal .bigword .w, .intro .example .w, .ans-h .native, .tile .tw, .oc .ow, .dex .w, .dw .w, .intro .lang .native, .reveal .native, .modal .native {
     padding-block: .35em; margin-block: -.35em; }
+
+/* keyboard play on PC (2027-01-02): focus ring + key hints, only with a mouse-class pointer */
+button:focus-visible, a:focus-visible { outline: 3px solid #ffcf3f; outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) {
+    .choice[data-k], .tile[data-k], .intro .speak[data-k], .region[data-k], #sp[data-k], #sp2[data-k] { position: relative; }
+    [data-k]::after { content: attr(data-k); position: absolute; top: 2px; inset-inline-start: 3px; min-width: 13px; padding: 0 2px;
+        font: 700 10px/13px var(--font); text-align: center; color: #fff; background: #0009; border-radius: 2px; pointer-events: none; -webkit-text-stroke: 0; }
+    .oc[data-k]::after { top: auto; bottom: 1px; inset-inline-start: auto; inset-inline-end: 1px; }
+    #sp[data-k]::after, #sp2[data-k]::after { top: auto; bottom: -6px; inset-inline-start: auto; inset-inline-end: -6px; }
+}

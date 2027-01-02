@@ -157,3 +157,6 @@ A Sinitic dialectologist and UI-localization reviewer. I check whether each row'
 
 **File status: CLOSED**
 
+
+## Orchestrator note
+- 心 za_sd native 𦙦 reverted to 心: the glyph is not in the served Sawndip subset (BabelStone Han lacks it; the hanmap.html font comment records this exact choice), so the row would show tofu. Held until a font subset carries U+26666.

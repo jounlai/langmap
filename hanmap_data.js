@@ -10924,7 +10924,7 @@ const HAN_DATA = {
       "pinyin_simple": "xīn"
     },
     "native": {
-      "za_sd": "𦙦",
+      "za_sd": "心",
       "vi": "tâm",
       "vi_c": "tâm",
       "vi_s": "tâm",
@@ -55733,7 +55733,7 @@ const HAN_VARIANTS = {
     ]
   },
   "年": {
-    "cnp_gl": [{"native":"","surface":"nin³⁵","ipa":"nin˧˥","label":"三年・五年（counting years）"},{"native":"","surface":"nin¹³","ipa":"nin˩˧","label":"過年（New Year）"}],
+    "cnp_gl": [{"native":"","surface":"nin³⁵","ipa":"nin˧˥","label":"三年・五年"},{"native":"","surface":"nin¹³","ipa":"nin˩˧","label":"過年"}],
     "yue_dz": [{"native": "", "surface": "nɛn⁵³", "ipa": "nɛn˥˧", "label": "白讀"}, {"native": "", "surface": "nian³¹", "ipa": "nian˧˩", "label": "文讀"}],
     "ja": [
       {
@@ -68393,7 +68393,7 @@ const HAN_VARIANTS = {
     "wuu_jx": [{"native":"","surface":"ghan2","ipa":"ɦã˧˩","label":"白讀"},{"native":"","surface":"yin2","ipa":"ɦiŋ˧˩","label":"文讀"}],
     "wuu_nb": [{"native":"","surface":"ghan2","ipa":"ɦã˨˦","label":"白讀"},{"native":"","surface":"yin2","ipa":"ɦiŋ˨˦","label":"文讀"}],
     "wuu": [{"native":"","surface":"ghan6","ipa":"ɦã˨˧","label":"白讀"},{"native":"","surface":"yin6","ipa":"ɦin˨˧","label":"文讀"}],
-    "czh_jx": [{"native":"","surface":"xẽi⁴⁴","ipa":"xẽi˦˦","label":"走（go / walk）"},{"native":"","surface":"ɕiɑ̃⁴⁴","ipa":"ɕiɑ̃˦˦","label":"行不行・品行（OK? / conduct）"}],
+    "czh_jx": [{"native":"","surface":"xẽi⁴⁴","ipa":"xẽi˦˦","label":"走"},{"native":"","surface":"ɕiɑ̃⁴⁴","ipa":"ɕiɑ̃˦˦","label":"行不行・品行"}],
     "yue_zs": [{"native":"","surface":"haang4","ipa":"haŋ˥˩","label":"行路"},{"native":"","surface":"hang4","ipa":"hɐŋ˥˩","label":"步行"}],
     "yue_nn": [{"native":"","surface":"haang4","ipa":"haŋ˨˩","label":"行路・行街"},{"native":"","surface":"hang4","ipa":"hɐŋ˨˩","label":"步行・行爲"}],
     "cnp_jh": [{"native": "", "surface": "xiɛ²¹²", "ipa": "xiɛ˨˩˨", "label": "白讀"}, {"native": "", "surface": "ʃə̃ŋ²¹", "ipa": "ʃə̃ŋ˨˩", "label": "文讀"}],

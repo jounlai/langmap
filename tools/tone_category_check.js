@@ -114,6 +114,9 @@ function toneSig(ipa) {
 //         2026-06 tone-category audit). Listed here so the checker reports only
 //         UNexplained outliers — a regression guard. `lang|char`.
 const EXCEPTIONS = new Set([
+  'cnp_gl|年',   // 臨桂兩江 nin1 (35) '三~,五~' counting years; nin2 (13) is 過年 (MCPDict; review 106)
+  'wuu_wz|行:2', // 溫州龍灣 ɦɛ6 (22) '内行行列' (MCPDict 溫州龍灣; review 108)
+  'yue_ts|石',   // 台山 siak4 /siak̚²¹/ (Wiktionary c-t; MCPDict 台山 siak9/10, a different 陽入 subclass from 十; review 109)
   'cnp_jh|三',   // 嘉禾普滿 numeral sãŋ3 (33, 文讀 '一二~'); 陰平 sɔ1 is the 三棱草 word only (MCPDict 嘉禾普滿; review 103)
   // tier 5 (2026-10-02), each checked against its source table:
   // HNT review 2026-10-15: colloquial readings that left the entering tone, and a

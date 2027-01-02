@@ -175,3 +175,7 @@ No issues found.
 
 ## Edits not applied
 - {"op": "set_cell", "finding": 0, "char": "人", "code": "juc", "field": "ipa", "value": "njarma", "expect": "njalma"} — expect mismatch: current=niarma
+
+## Orchestrator follow-up
+- 人 juc IPA: `njalma` → `njarma`. The worker's edit was correct, but the automatic apply step failed because the script looked up the wrong key. I applied it by hand; it now reads the surface niarma directly.
+- 星/角 cjy_xz: both variants had the label 又讀 (DUP_LABEL). The main reading, which matches the surface, now has the label "".

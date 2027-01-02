@@ -9162,7 +9162,7 @@ const HAN_DATA = {
       "vi_c": "ɲəŋ˥˥",
       "vi_s": "ɲəŋ˧˧",
       "bfs": "ȵi˨˩",
-      juc: "njalma",
+      juc: "njarma",
       "mnc": "njalma",
       "txg": "dzjwo˨",
       "za": "ȵuən˧˧˨",
@@ -69940,7 +69940,7 @@ const HAN_VARIANTS = {
     ]
   },
   "星": {
-    "cjy_xz": [{"native":"","surface":"ɕiəŋ³¹³","ipa":"ɕiəŋ˧˩˧","label":"又讀"},{"native":"","surface":"ɕi³¹³","ipa":"ɕi˧˩˧","label":"又讀"}],
+    "cjy_xz": [{"native":"","surface":"ɕiəŋ³¹³","ipa":"ɕiəŋ˧˩˧","label":""},{"native":"","surface":"ɕi³¹³","ipa":"ɕi˧˩˧","label":"又讀"}],
     "nan_pn": [{"native":"","surface":"tshenn","ipa":"tsʰɛ̃˦˦","label":"白讀"},{"native":"","surface":"sing","ipa":"seŋ˦˦","label":"文讀"}],
     "yue_ts": [{"native":"","surface":"lhiang4","ipa":"ɬiaŋ˨˩","label":"白讀"},{"native":"","surface":"lhen1","ipa":"ɬen˧˧","label":"文讀"}],
     "ja": [
@@ -73608,7 +73608,7 @@ const HAN_VARIANTS = {
     ]
   },
   "角": {
-    "cjy_xz": [{"native":"","surface":"tɕiɛʔ⁴³","ipa":"tɕiɛʔ˦˧","label":"又讀"},{"native":"","surface":"tɕiɔ³¹³","ipa":"tɕiɔ˧˩˧","label":"又讀"}],
+    "cjy_xz": [{"native":"","surface":"tɕiɛʔ⁴³","ipa":"tɕiɛʔ˦˧","label":""},{"native":"","surface":"tɕiɔ³¹³","ipa":"tɕiɔ˧˩˧","label":"又讀"}],
     "zh_hf": [{"native":"","surface":"gaq⁴","ipa":"kɐʔ˦","label":""},{"native":"","surface":"jueq⁴","ipa":"tɕyɐʔ˦","label":"又讀"}],
     "zh_jn": [{"native":"","surface":"jue²¹³","ipa":"tɕyə˨˩˧","label":""},{"native":"","surface":"jiao²¹³","ipa":"tɕiɔ˨˩˧","label":"又讀"}],
     "zh_nj": [{"native":"","surface":"goq⁵","ipa":"kɔʔ˥","label":"白讀"},{"native":"","surface":"jioq⁵","ipa":"tɕiɔʔ˥","label":"文讀"}],

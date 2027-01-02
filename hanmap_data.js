@@ -3989,7 +3989,7 @@ const HAN_DATA = {
       "ko_mid": "·mwok",
       "ja_ojp": "moku",
       "ko_kp": "mok",
-      "pst": "*sĭŋ",
+      "pst": "*mōk",
       "pko": "*namk",
       "pja": "*kəy",
       "ptung": "*mō",
@@ -4101,7 +4101,7 @@ const HAN_DATA = {
       "ko_mid": "mok̚˥",
       "ja_ojp": "moku",
       "ko_kp": "mok̚",
-      "pst": "*sĭŋ",
+      "pst": "*mōk",
       "pko": "*namk",
       "pja": "*kəi",
       "ptung": "*moː",
@@ -52838,20 +52838,6 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "msj": [
-      {
-        "native": "",
-        "surface": "fy⁵¹",
-        "ipa": "fy˥˩",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "xeu²³¹",
-        "ipa": "xeu˨˧˩",
-        "label": "文讀"
-      }
-    ],
     "nan": [
       {
         "native": "",
@@ -63985,6 +63971,7 @@ const HAN_VARIANTS = {
     ]
   },
   "木": {
+    "cpx": [{"native":"","surface":"ba̍h","ipa":"paʔ˦","label":"白讀"},{"native":"","surface":"bo̤̍h","ipa":"pɒʔ˦","label":"文讀"}],
     "nan_pn": [{"native": "", "surface": "bo̍k", "ipa": "bɔk̚˦", "label": "白讀"}, {"native": "", "surface": "ba̍t", "ipa": "bat̚˦", "label": "文讀"}],
     "wxa": [{"native": "", "surface": "pu⁵³", "ipa": "pu˥˧", "label": "白讀"}, {"native": "", "surface": "mu²¹²", "ipa": "mu˨˩˨", "label": "文讀"}],
     "nan_ph": [{"native": "", "surface": "ba̍k", "ipa": "bak̚˨˦", "label": "白讀"}, {"native": "", "surface": "bo̍k", "ipa": "bɔk̚˨˦", "label": "文讀"}],
@@ -65969,6 +65956,10 @@ const HAN_VARIANTS = {
     ]
   },
   "人": {
+    "czh_jx": [{"native":"","surface":"ȵiɑ̃⁴⁴","ipa":"ȵiɑ̃˦˦","label":"白讀"},{"native":"","surface":"iɑ̃⁴⁴","ipa":"iɑ̃˦˦","label":"文讀"}],
+    "wuu_sz": [{"native":"","surface":"gnin2","ipa":"ɲin˨˨˧","label":"白讀"},{"native":"","surface":"zen2","ipa":"zən˨˨˧","label":"文讀"}],
+    "wuu_jh": [{"native":"","surface":"nying³¹³","ipa":"ȵiŋ˧˩˧","label":"白讀"},{"native":"","surface":"zhing³¹³","ipa":"ʑiŋ˧˩˧","label":"文讀"}],
+    "cdo_fa": [{"native":"","surface":"nœŋ²²","ipa":"nœŋ˨˨","label":"訓讀（儂）"},{"native":"","surface":"jeiŋ²²","ipa":"jeiŋ˨˨","label":"文讀"}],
     // Nhơn: taboo on Nhân quận công Nguyễn Phúc Lan — Đào Duy Tùng 2012, p. 108 (owner 2027-01-02)
     "vi_s": [{"native": "", "surface": "Nhân", "ipa": "ɲəŋ˧˧", "label": "正音 (âm chuẩn)", "label_short": "正"}, {"native": "", "surface": "Nhơn", "ipa": "ɲəːŋ˧˧", "label": "避諱音 (âm kiêng húy, Nam Bộ)", "label_short": "諱"}],
     "yue_dz": [{"native": "", "surface": "ŋɔn⁵³", "ipa": "ŋɔn˥˧", "label": "白讀"}, {"native": "", "surface": "jɔn³¹", "ipa": "jɔn˧˩", "label": "文讀"}],
@@ -75568,6 +75559,9 @@ const HAN_VARIANTS = {
     ]
   },
   "學": {
+    "cjy_dt": [{"native":"","surface":"ɕiɐo³¹³","ipa":"ɕiɐo˧˩˧","label":"白讀"},{"native":"","surface":"ɕyaʔ³²","ipa":"ɕyaʔ˧˨","label":"文讀"}],
+    "czh_jx": [{"native":"","surface":"xoʔ³²","ipa":"xoʔ˧˨","label":"白讀"},{"native":"","surface":"ɕyoʔ³²","ipa":"ɕyoʔ˧˨","label":"文讀"}],
+    "zh_db": [{"native":"","surface":"xiao²⁴","ipa":"ɕiau˨˦","label":"白讀"},{"native":"","surface":"xue²⁴","ipa":"ɕyɛ˨˦","label":"文讀"}],
     "ja": [
       {
         "native": "カク",
@@ -76687,6 +76681,7 @@ const HAN_VARIANTS = {
     ]
   },
   "苦": {
+    "cnp_sg": [{"native":"","surface":"fu³⁵","ipa":"fu˧˥","label":"苦瓜"},{"native":"","surface":"kʰu³⁵","ipa":"kʰu˧˥","label":"苦味"}],
     "ja": [
       {
         "native": "コ",

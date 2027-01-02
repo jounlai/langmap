@@ -14399,7 +14399,7 @@ const HAN_DATA = {
       "wuu": "ghaon6",
       "wuu_nb": "ghaon2",
       "wuu_sz": "ghaon2",
-      "wuu_wz": "hho³¹",
+      "wuu_wz": "hhe²²",
       "wuu_hz": "ghan2",
       "wuu_jx": "ghaon2",
       "wuu_jh": "ang³¹³",
@@ -14499,7 +14499,7 @@ const HAN_DATA = {
       "wuu": "ɦɑ̃˨˧",
       "wuu_nb": "ɦɔ̃˨˦",
       "wuu_sz": "ɦɑ̃˨˨˧",
-      "wuu_wz": "ɦo˧˩",
+      "wuu_wz": "ɦɛ˨˨",
       "wuu_hz": "ɦæ̃˨˩˧",
       "wuu_jx": "ɦɑ̃˧˩",
       "wuu_jh": "ɑŋ˧˩˧",
@@ -14514,10 +14514,10 @@ const HAN_DATA = {
       "ko_kp": "haŋ",
       "ko_mid": "ɣaŋ˩",
       "ja_ojp": "ŋau",
-      "vi": "haŋ˨˩",
+      "vi": "haːŋ˨˩",
       "vi_c": "haːŋ˦˨",
       "vi_s": "haːŋ˨˩",
-      "vi_nom": "haŋ˨˩",
+      "vi_nom": "haːŋ˨˩",
       "juc": "—",
       "mnc": "faidan",
       "txg": "bio˩",
@@ -23967,7 +23967,7 @@ const HAN_DATA = {
       "yue_mo": "nin4",
       "yue_hk": "nin4",
       "yue": "nin4",
-      "cnp_gl": "nin¹³",
+      "cnp_gl": "nin³⁵",
       "cnp": "nin²¹",
       "czh_jx": "ȵiẽi⁴⁴",
       "czh_wy": "ȵĩ¹¹",
@@ -24081,7 +24081,7 @@ const HAN_DATA = {
       "yue_mo": "niːn˨˩",
       "yue_hk": "niːn˨˩",
       "yue": "niːn˨˩",
-      "cnp_gl": "nin˩˧",
+      "cnp_gl": "nin˧˥",
       "cnp": "nin˨˩",
       "czh_jx": "ȵiẽi˦˦",
       "czh_wy": "ȵĩ˩˩",
@@ -35476,6 +35476,7 @@ const HAN_DATA = {
   },
   "霧": {
     "surface": {
+      "juc": "tamagi",
       "och": "*kə.m(r)[o]k-s",
       "zh_tang": "miu⁵¹",
       "zh_han": "*mhwah",
@@ -35580,6 +35581,7 @@ const HAN_DATA = {
       "ptai": "*hmoːk.D"
     },
     "ipa": {
+      "juc": "tamaɡi",
       "och": "*kə.m(r)[o]k-s",
       "zh_tang": "miu˥˩",
       "zh_han": "*mhwah",
@@ -35688,6 +35690,7 @@ const HAN_DATA = {
       "pinyin_simple": "wù"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡓꡟ",
       "ja_kun": "きり",
       "ja_ojp": "ム",
@@ -41148,7 +41151,7 @@ const HAN_DATA = {
       "yue_dz": "vaŋ⁵³",
       "cnp": "hoŋ²¹",
       "cnp_gl": "wəŋ¹³",
-      "cnp_jh": "uãŋ²¹²",
+      "cnp_jh": "uãŋ²¹",
       "cnp_sg": "vaŋ⁵³",
       "za": "wuŋ³³²",
       "bfs": "ŋv̩2",
@@ -41252,7 +41255,7 @@ const HAN_DATA = {
       "yue_dz": "vaŋ˥˧",
       "cnp": "hoŋ˨˩",
       "cnp_gl": "wəŋ˩˧",
-      "cnp_jh": "uãŋ˨˩˨",
+      "cnp_jh": "uãŋ˨˩",
       "cnp_sg": "vaŋ˥˧",
       "za": "wuŋ˧˧˨",
       "bfs": "ŋv̩˨˩",
@@ -54290,6 +54293,7 @@ const HAN_VARIANTS = {
     ]
   },
   "豬": {
+    "wuu_jx": [{"native":"","surface":"tsyu1","ipa":"tsʮ˥˩","label":"又讀"},{"native":"","surface":"tsy1","ipa":"tsɿ˥˩","label":"又讀（豬玀）"}],
     "yue_dz": [{"native": "", "surface": "tsi⁴⁴", "ipa": "tsi˦˦", "label": "白讀"}, {"native": "", "surface": "tsu²²", "ipa": "tsu˨˨", "label": "文讀"}],
     "ja": [
       {
@@ -55734,6 +55738,7 @@ const HAN_VARIANTS = {
     ]
   },
   "年": {
+    "cnp_gl": [{"native":"","surface":"nin³⁵","ipa":"nin˧˥","label":"三年・五年（counting years）"},{"native":"","surface":"nin¹³","ipa":"nin˩˧","label":"過年（New Year）"}],
     "yue_dz": [{"native": "", "surface": "nɛn⁵³", "ipa": "nɛn˥˧", "label": "白讀"}, {"native": "", "surface": "nian³¹", "ipa": "nian˧˩", "label": "文讀"}],
     "ja": [
       {
@@ -60399,20 +60404,7 @@ const HAN_VARIANTS = {
         "label": "文讀"
       }
     ],
-    "wuu_jh": [
-      {
-        "native": "",
-        "surface": "a⁵³⁵",
-        "ipa": "ɑ˥˧˥",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "ngo⁵³⁵",
-        "ipa": "ŋo˥˧˥",
-        "label": "文讀"
-      }
-    ],
+    "wuu_jh": [{"native":"","surface":"a⁵³⁵","ipa":"ɑ˥˧˥","label":"白讀"},{"native":"","surface":"ngo⁵³⁵","ipa":"ŋo˥˧˥","label":"文讀"},{"native":"","surface":"o⁵³⁵","ipa":"o˥˧˥","label":"又讀"}],
     "wuu": [
       {
         "native": "",
@@ -68734,6 +68726,7 @@ const HAN_VARIANTS = {
     ]
   },
   "行:2": {
+    "nan_lei": [{"native":"","surface":"o5","ipa":"ɔ˨˨","label":"白讀"},{"native":"","surface":"hang5","ipa":"haŋ˨˨","label":"文讀"}],
     "cnp_jh": [{"native": "", "surface": "xou²¹²", "ipa": "xou˨˩˨", "label": "白讀"}, {"native": "", "surface": "xãŋ²¹", "ipa": "xãŋ˨˩", "label": "文讀"}],
     "nan_hai": [
       {
@@ -76857,7 +76850,7 @@ const HAN_SENSE_LABELS = {
     ru: "Ряд (行列)",
     uk: "Ряд (行列)",
     ar: "صف (行列)",
-    he: "טור (行列)",
+    he: "שורה (行列)",
     sw: "Safu (行列)",
   },
   "中:1": {
@@ -76930,7 +76923,8 @@ const HAN_LOAN_MARKS = {
     "雞": "Middle Chinese 雞 kej (WOLD: probably borrowed)",
     "舌": "Old Chinese 舌 *m.lat (WOLD: probably borrowed)",
     "坐": "Chinese 坐 zuò (WOLD: clearly borrowed)",
-    "中:1": "nrab < Old Chinese 中 *truŋ (WOLD: clearly borrowed)"
+    "中:1": "nrab < Old Chinese 中 *truŋ (WOLD: clearly borrowed)",
+    "王": "Late Middle Chinese 王, or Mandarin 王 wáng (Wiktionary: borrowed)"
   },
   // Vietnamese native-word row: Old Sino-Vietnamese words (古漢越語, borrowed
   // before the Tang-era Hán Việt layer). Every entry names a written source;

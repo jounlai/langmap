@@ -4521,7 +4521,7 @@ const HAN_DATA = {
       "cdo": "sɛiŋ˥˥",
       "cnp": "ʃɐm˥˧",
       "cpx": "ɬiɛŋ˥˧˧",
-      "hak_cn": "sɛm˦˦",
+      "hak_cn": "sem˦˦",
       "hak_hl": "sem˥˧",
       "hak_tw": "sem˨˦",
       "nan": "sim˦˦",
@@ -10562,6 +10562,7 @@ const HAN_DATA = {
       "pja": "*kasira"
     },
     "ipa": {
+      "nan": "tʰau˨˦",
       "zh_han": "*dhwā",
       "nan_pn": "tʰau˨˧",
       "hak_she": "tʰeu˨˨",
@@ -15810,7 +15811,7 @@ const HAN_DATA = {
   "飲": {
     "surface": {
       "zh_han": "*ʔǝ́m",
-      "hak_she": "im³⁵",
+      "hak_she": "",
       "wuu_xc": "in²¹³",
       "yue_dz": "ʔɔm²²",
       "wxa": "ɑŋ³⁵",
@@ -15908,7 +15909,7 @@ const HAN_DATA = {
       "pja": "*nəm-",
       "ptung": "*umī-",
       "paa": "*ʔɔːk",
-      "ptai": "*ɗɯːm.A",
+      "ptai": "*ɗɯːm.B",
       "pmgl": "*uxu-",
       "ja_kun": "nomu",
       "ko_hun": "masil",
@@ -15919,7 +15920,7 @@ const HAN_DATA = {
     },
     "ipa": {
       "zh_han": "*ʔǝ́m",
-      "hak_she": "im˧˥",
+      "hak_she": "",
       "wuu_xc": "in˨˩˧",
       "yue_dz": "ʔɔm˨˨",
       "wxa": "ɑŋ˧˥",
@@ -15961,7 +15962,7 @@ const HAN_DATA = {
       "zh_km": "ĩ˥˧",
       "zh_jn": "iẽ˥˥",
       "zh_kf": "iən˦˦",
-      "zh_hf": "iən˨˦",
+      "zh_hf": "jiən˨˦",
       "zh_jh": "ʔiɲ˦˨",
       "zh_nj": "iŋ˨˩˨",
       "zh_tj": "in˩˧",
@@ -16017,7 +16018,7 @@ const HAN_DATA = {
       "pja": "*nəm-",
       "ptung": "*umiː-",
       "paa": "*ʔɔːk",
-      "ptai": "*ɗɯːm˧",
+      "ptai": "*ɗɯːm˨",
       "pmgl": "*uxu-",
       "ja_kun": "nomɯ",
       "ko_hun": "maɕil",
@@ -22016,6 +22017,7 @@ const HAN_DATA = {
   },
   "熱": {
     "surface": {
+      "pst": "*cha",
       "zh_han": "*ńat",
       "hak_she": "ȵiet²",
       "wuu_xc": "ȵi⁴²",
@@ -22124,6 +22126,7 @@ const HAN_DATA = {
       "zh": "rè"
     },
     "ipa": {
+      "pst": "*cha",
       "zh_han": "*ńat",
       "hak_she": "ȵiet̚˨",
       "wuu_xc": "ȵi˦˨",
@@ -24267,7 +24270,7 @@ const HAN_DATA = {
       "zh_xa": "nü⁵³",
       "zh_wh": "nü⁴²",
       "zh_tj": "nü¹³",
-      "zh_nj": "li²¹²",
+      "zh_nj": "lü²¹²",
       "zh_lz": "ȵy³³",
       "zh_km": "ni⁵³",
       "zh_kf": "nü⁴⁴",
@@ -24377,7 +24380,7 @@ const HAN_DATA = {
       "zh_xa": "ny˥˧",
       "zh_wh": "ny˦˨",
       "zh_tj": "ny˩˧",
-      "zh_nj": "li˨˩˨",
+      "zh_nj": "ly˨˩˨",
       "zh_lz": "ȵy˧˧",
       "zh_km": "ni˥˧",
       "zh_kf": "ȵy˦˦",
@@ -34583,6 +34586,7 @@ const HAN_DATA = {
   },
   "雲": {
     "surface": {
+      "juc": "tugi",
       "och": "*[ɢ]ʷə[n]",
       "zh_tang": "ɦiun¹²³",
       "zh_han": "*whǝn",
@@ -34693,6 +34697,7 @@ const HAN_DATA = {
       "paa": "*rmɨl"
     },
     "ipa": {
+      "juc": "tuɡi",
       "och": "*[ɢ]ʷə[n]",
       "zh_tang": "ɦiun˩˨˧",
       "zh_han": "*whǝn",
@@ -34807,6 +34812,7 @@ const HAN_DATA = {
       "pinyin_simple": "yún"
     },
     "native": {
+      "juc": "—",
       "zh_phagspa": "ꡝꡧꡞꡋ",
       "ja_kun": "くも",
       "ja_ojp": "ウン",
@@ -50793,25 +50799,25 @@ const HAN_LANG_META = {
       "sw": "Mandarin ya Gui-Liu (Liuzhou)"
     },
     "description": {
-      "en": "Gui-Liu Mandarin — the Southwestern Mandarin variety of Guangxi (Liuzhou, Guilin, Hechi) and southern Guizhou, used as a regional lingua franca and as the matrix language for ethnically Zhuang and Yao speakers. Liuzhou prestige variety has 4 tones (T1 44, T2 31, T3 53, T4 24); retroflex initials zh-/ch-/sh- merge with z-/c-/s- (a hallmark of southwestern Mandarin), n- and l- stay distinct (泥 ≠ 犁), the sharp/rounded (尖團) distinction is kept, with velar k-/kʰ-/h- before i and y (酒 tsiɐu, 久 kiɐu), and final -ŋ frequently merges with -n. Strong Zhuang substrate vocabulary; most Middle Chinese entering-tone (入聲) words now read 陽平, and only a few keep a short high entering tone.",
-      "ja": "桂柳官話は西南官話の一支で、広西壮族自治区中北部（柳州・桂林・河池）と貴州省南部に分布する。地域共通語として機能し、壮族・瑶族の話者にとっての媒介言語ともなる。柳州威信音は4声体系（T1 44、T2 31、T3 53、T4 24）を持ち、捲舌音 zh-/ch-/sh- が z-/c-/s- に合流（西南官話の標識）、n- と l- は区別され（泥 ≠ 犁）、尖団の区別も保たれて i・y の前でも軟口蓋音 k-/kʰ-/h- が残り（酒 tsiɐu、久 kiɐu）、語末 -ŋ がしばしば -n に合流する。壮語からの基層語彙が豊富で、中古入声字の大半は陽平に入り、ごく一部が短く高い入声調を保つ。",
-      "ko": "구이류 관화는 서남관화의 한 분파로 광시좡족자치구 중북부(류저우·구이린·허츠)와 구이저우 남부에 분포한다. 지역 공통어 역할을 하며 좡족·야오족 화자에게는 매개 언어이기도 하다. 류저우 위신음은 4성 체계(1성 44, 2성 31, 3성 53, 4성 24)이며 권설음 zh-/ch-/sh-가 z-/c-/s-와 합류(서남관화 표식), n-과 l-은 구별되고(泥 ≠ 犁), 첨단(尖團) 구별도 유지되어 i·y 앞에서도 연구개음 k-/kʰ-/h-가 남으며(酒 tsiɐu, 久 kiɐu), 어말 -ŋ이 자주 -n으로 합류한다. 좡어로부터의 기층 어휘가 풍부하며, 중고 입성자는 대부분 양평으로 들어갔고 일부만 짧고 높은 입성조를 유지한다.",
-      "zh": "桂柳官话 — 西南官话的一支，分布于广西壮族自治区中北部（柳州、桂林、河池）和贵州南部，作为区域通用语，也是壮族、瑶族讲话者的媒介语。柳州威信音具4声调系统（阴平 44、阳平 31、上 53、去 24），卷舌声母 zh-/ch-/sh- 与 z-/c-/s- 合并（西南官话标志性特征），n- 与 l- 不混（泥≠犁），仍分尖团，细音前保留舌根音 k-/kʰ-/h-（酒 tsiɐu、久 kiɐu），韵尾 -ŋ 常并入 -n。底层壮语词汇丰富，中古入声字大多归阳平，仅少数字保留短促的高调入声。",
-      "yue": "桂柳官話係西南官話嘅一支，分布喺廣西壯族自治區中北部（柳州、桂林、河池）以及貴州南部，係區域通用語，亦係壯族、瑤族話者嘅媒介語。柳州威信音具4聲調系統（陰平 44、陽平 31、上 53、去 24）；捲舌聲母 zh-/ch-/sh- 同 z-/c-/s- 合併（西南官話標誌特徵）；n- 同 l- 唔混（泥≠犁）；仲分尖團，細音前保留舌根音 k-/kʰ-/h-（酒 tsiɐu、久 kiɐu）；韻尾 -ŋ 常併入 -n。底層壯語詞彙豐富，中古入聲字大多歸陽平，得少數字保留短促嘅高調入聲。",
-      "vi": "Quan thoại Quế-Liễu là một nhánh của Quan thoại Tây Nam, phân bố ở miền trung-bắc Quảng Tây (Liễu Châu, Quế Lâm, Hà Trì) và nam Quý Châu, là ngôn ngữ chung khu vực và là ngôn ngữ trung gian cho người Choang và Dao. Âm Liễu Châu có 4 thanh điệu (T1 44, T2 31, T3 53, T4 24); các phụ âm cuốn lưỡi zh-/ch-/sh- nhập vào z-/c-/s- (đặc trưng Quan thoại Tây Nam); n- và l- vẫn phân biệt (泥 ≠ 犁); vẫn giữ phân biệt tiêm/đoàn (尖團), với âm ngạc mềm k-/kʰ-/h- trước i và y (酒 tsiɐu, 久 kiɐu); âm cuối -ŋ thường nhập vào -n. Vốn từ vựng nền tảng từ tiếng Choang phong phú; phần lớn chữ nhập thanh trung cổ chuyển sang dương bình, chỉ một số ít còn giữ thanh nhập ngắn và cao.",
-      "th": "ภาษาแมนดารินกุ้ย-หลิว — สาขาหนึ่งของแมนดารินตะวันตกเฉียงใต้ กระจายอยู่ในกว่างซี (หลิ่วโจว เกุ้ยหลิน เหอฉือ) และกุ้ยโจวตอนใต้ ใช้เป็นภาษากลางของภูมิภาคและภาษาสื่อกลางของผู้พูดจ้วงและเย้า สำเนียงหลิ่วโจวมี 4 วรรณยุกต์ (ที่ 1 44, ที่ 2 31, ที่ 3 53, ที่ 4 24); พยัญชนะม้วนลิ้น zh-/ch-/sh- รวมกับ z-/c-/s- (เอกลักษณ์ของแมนดารินตะวันตกเฉียงใต้); n- และ l- ยังแยกกัน (泥 ≠ 犁); ยังคงแยกเสียงเจียน/ถวน (尖團) โดยคงเสียงเพดานอ่อน k-/kʰ-/h- ไว้หน้า i และ y (酒 tsiɐu, 久 kiɐu); เสียงสะกด -ŋ มักรวมกับ -n คำศัพท์พื้นจากภาษาจ้วงเข้มข้น; คำเสียงเข้าของจีนยุคกลางส่วนใหญ่ย้ายไปเป็นหยางผิง มีเพียงไม่กี่คำที่ยังคงเสียงเข้าสั้นและสูง",
-      "id": "Mandarin Gui-Liu — cabang Mandarin Barat Daya, tersebar di Guangxi (Liuzhou, Guilin, Hechi) dan Guizhou selatan, berfungsi sebagai lingua franca regional dan bahasa perantara bagi penutur Zhuang dan Yao. Varietas prestige Liuzhou memiliki 4 nada (T1 44, T2 31, T3 53, T4 24); konsonan retrofleks zh-/ch-/sh- bergabung dengan z-/c-/s- (ciri khas Mandarin Barat Daya); n- dan l- tetap dibedakan (泥 ≠ 犁); pembedaan jian/tuan (尖團) masih dipertahankan, dengan velar k-/kʰ-/h- di depan i dan y (酒 tsiɐu, 久 kiɐu); konsonan akhir -ŋ sering bergabung dengan -n. Kosakata substrat Zhuang melimpah; sebagian besar kata bernada masuk Tionghoa Pertengahan kini bernada yangping, dan hanya segelintir yang mempertahankan nada masuk yang pendek dan tinggi.",
-      "hi": "गुई-लियू मंदारिन — दक्षिण-पश्चिमी मंदारिन की एक शाखा, गुआंगशी (लिउझोऊ, गुइलिन, हेची) और दक्षिणी गुइझोऊ में फैली है, क्षेत्रीय भाषा के रूप में और झुआंग व याओ बोलने वालों के लिए मध्यस्थ भाषा के रूप में कार्य करती है। लिउझोऊ की प्रतिष्ठित बोली में 4 स्वर हैं (1: 44, 2: 31, 3: 53, 4: 24); मूर्धन्य व्यंजन zh-/ch-/sh- z-/c-/s- के साथ विलय हो जाते हैं (दक्षिण-पश्चिमी मंदारिन की पहचान); n- और l- अलग रहते हैं (泥 ≠ 犁); जियान/तुआन (尖團) भेद भी बना हुआ है, और i तथा y से पहले कंठ्य k-/kʰ-/h- बचे हैं (酒 tsiɐu, 久 kiɐu); अंतिम -ŋ अक्सर -n के साथ विलय होता है। झुआंग आधार शब्दावली समृद्ध है; मध्यकालीन प्रवेश-स्वर वाले अधिकतर शब्द अब यांगपिंग में हैं, और केवल कुछ ही छोटा, ऊँचा प्रवेश-स्वर बनाए रखते हैं।",
-      "de": "Gui-Liu-Mandarin — ein Zweig des Südwestmandarin, verbreitet in Guangxi (Liuzhou, Guilin, Hechi) und im Süden Guizhous, dient als regionale Verkehrssprache und als Vermittlungssprache für Zhuang- und Yao-Sprecher. Die Liuzhou-Prestigevarietät besitzt vier Töne (T1 44, T2 31, T3 53, T4 24); die retroflexen Anlaute zh-/ch-/sh- fallen mit z-/c-/s- zusammen (kennzeichnend für Südwestmandarin); n- und l- bleiben getrennt (泥 ≠ 犁); die Jian/Tuan-Unterscheidung (尖團) ist erhalten, mit velarem k-/kʰ-/h- vor i und y (酒 tsiɐu, 久 kiɐu); der Auslaut -ŋ verschmilzt häufig mit -n. Reicher Zhuang-Substratwortschatz; die meisten Wörter des mittelchinesischen Eintrittstons stehen heute im Yangping, nur wenige behalten einen kurzen, hohen Eintrittston.",
-      "fr": "Le mandarin Gui-Liu — une branche du mandarin du Sud-Ouest, parlée au Guangxi (Liuzhou, Guilin, Hechi) et dans le sud du Guizhou, qui sert de lingua franca régionale et de langue véhiculaire pour les locuteurs zhuang et yao. La variété de prestige de Liuzhou possède quatre tons (T1 44, T2 31, T3 53, T4 24); les initiales rétroflexes zh-/ch-/sh- fusionnent avec z-/c-/s- (trait distinctif du mandarin du Sud-Ouest); n- et l- restent distincts (泥 ≠ 犁) ; la distinction jian/tuan (尖團) est conservée, avec des vélaires k-/kʰ-/h- devant i et y (酒 tsiɐu, 久 kiɐu) ; la coda -ŋ se confond souvent avec -n. Vocabulaire de substrat zhuang abondant ; la plupart des mots du ton entrant du chinois médiéval sont passés au yangping, et quelques-uns seulement gardent un ton entrant bref et haut.",
-      "it": "Il mandarino Gui-Liu — un ramo del mandarino sudoccidentale, parlato nel Guangxi (Liuzhou, Guilin, Hechi) e nel sud del Guizhou, funge da lingua franca regionale e da lingua veicolare per i parlanti zhuang e yao. La varietà di prestigio di Liuzhou ha quattro toni (T1 44, T2 31, T3 53, T4 24); le iniziali retroflesse zh-/ch-/sh- si fondono con z-/c-/s- (tratto distintivo del mandarino sudoccidentale); n- e l- restano distinte (泥 ≠ 犁); si conserva la distinzione jian/tuan (尖團), con velari k-/kʰ-/h- davanti a i e y (酒 tsiɐu, 久 kiɐu); la coda -ŋ si fonde spesso con -n. Ricco vocabolario di substrato zhuang; la maggior parte delle parole del tono d'entrata del cinese medio è passata allo yangping, e solo poche conservano un tono d'entrata breve e alto.",
-      "es": "El mandarín Gui-Liu — una rama del mandarín suroccidental, hablado en Guangxi (Liuzhou, Guilin, Hechi) y en el sur de Guizhou, sirve como lengua franca regional y como lengua vehicular para los hablantes zhuang y yao. La variedad de prestigio de Liuzhou tiene cuatro tonos (T1 44, T2 31, T3 53, T4 24); las iniciales retroflejas zh-/ch-/sh- se fusionan con z-/c-/s- (rasgo distintivo del mandarín suroccidental); n- y l- se mantienen distintas (泥 ≠ 犁); se conserva la distinción jian/tuan (尖團), con velares k-/kʰ-/h- ante i e y (酒 tsiɐu, 久 kiɐu); la coda -ŋ se fusiona con frecuencia con -n. Rico vocabulario de sustrato zhuang; la mayoría de las palabras del tono de entrada del chino medio han pasado al yangping, y solo unas pocas conservan un tono de entrada breve y alto.",
-      "pt": "O mandarim Gui-Liu — um ramo do mandarim sudoeste, falado em Guangxi (Liuzhou, Guilin, Hechi) e no sul de Guizhou, serve como língua franca regional e como língua veicular para os falantes zhuang e yao. A variedade de prestígio de Liuzhou tem quatro tons (T1 44, T2 31, T3 53, T4 24); as iniciais retroflexas zh-/ch-/sh- fundem-se com z-/c-/s- (traço distintivo do mandarim sudoeste); n- e l- mantêm-se distintos (泥 ≠ 犁); conserva-se a distinção jian/tuan (尖團), com velares k-/kʰ-/h- antes de i e y (酒 tsiɐu, 久 kiɐu); a coda -ŋ funde-se frequentemente com -n. Rico vocabulário de substrato zhuang; a maioria das palavras do tom de entrada do chinês médio passou para o yangping, e só algumas mantêm um tom de entrada breve e alto.",
-      "ru": "Гуй-лючжоуский мандарин — ветвь юго-западного мандаринского, распространённая в Гуанси (Лючжоу, Гуйлинь, Хэчи) и на юге Гуйчжоу, служит региональным лингва-франка и связующим языком для носителей чжуанского и яоского. Лючжоуская престижная разновидность имеет четыре тона (Т1 44, Т2 31, Т3 53, Т4 24); ретрофлексные инициали zh-/ch-/sh- сливаются с z-/c-/s- (отличительная черта юго-западного мандаринского); n- и l- различаются (泥 ≠ 犁); сохраняется различение цзянь/туань (尖團), с велярными k-/kʰ-/h- перед i и y (酒 tsiɐu, 久 kiɐu); конечный -ŋ часто сливается с -n. Богатый чжуанский субстратный словарь; большинство слов среднекитайского входного тона перешло в янпин, и лишь немногие сохраняют краткий высокий входной тон.",
-      "uk": "Гуй-лючжоуський мандарин — гілка південно-західного мандаринського, поширена у Гуансі (Лючжоу, Гуйлінь, Хечі) та на півдні Гуйчжоу, слугує регіональною лінгва-франка та сполучною мовою для носіїв чжуанської та яоської. Лючжоуська престижна різновидність має чотири тони (Т1 44, Т2 31, Т3 53, Т4 24); ретрофлексні ініціалі zh-/ch-/sh- зливаються з z-/c-/s- (характерна риса південно-західного мандаринського); n- і l- розрізняються (泥 ≠ 犁); зберігається розрізнення цзянь/туань (尖團), з велярними k-/kʰ-/h- перед i та y (酒 tsiɐu, 久 kiɐu); кінцевий -ŋ часто зливається з -n. Багатий чжуанський субстратний словник; більшість слів середньокитайського вхідного тону перейшла в янпін, і лише небагато зберігають короткий високий вхідний тон.",
-      "ar": "ماندرين غوي-ليو — فرع من ماندرين الجنوب الغربي، يتحدث به في غوانغشي (ليوتشو، غويلين، هيتشي) وجنوب غويتشو، ويعمل لغة مشتركة إقليمية ولغة وسيطة لمتحدثي اللغة الجوانغ واللغة الياو. تمتلك لهجة ليوتشو الراسخة أربع نبرات (T1 44، T2 31، T3 53، T4 24)؛ وتندمج الأصوات الالتفافية zh-/ch-/sh- مع z-/c-/s- (سمة مميزة لماندرين الجنوب الغربي)؛ ويبقى n- وl- متمايزين (泥 ≠ 犁)؛ ولا يزال التمييز بين جيان وتوان (尖團) قائماً، مع بقاء الطبقيات k-/kʰ-/h- قبل i وy (酒 tsiɐu، 久 kiɐu)؛ كما تندمج النهاية -ŋ في كثير من الأحيان مع -n. ثروة من المفردات الجوانغية في الطبقة التحتية؛ وانتقلت معظم كلمات نبرة الدخول في الصينية الوسيطة إلى يانغ-بينغ، ولم يحتفظ إلا القليل منها بنبرة دخول قصيرة عالية.",
-      "he": "מנדרינית גוּי-ליוּ — ענף של מנדרינית דרום-מערב, מדוברת בגואנגשי (ליוּג'וֹאוּ, גוּילין, חֶצִי) ובדרום גואיג'ואו, משמשת כשפת בין-עירונית אזורית וכשפה מתווכת לדוברי ז'ואנג ויאו. ניב היוקרה של ליוּג'וֹאוּ כולל ארבעה טונים (T1 44, T2 31, T3 53, T4 24); העיצורים הרטרופלקסיים zh-/ch-/sh- מתמזגים עם z-/c-/s- (סימן ההיכר של מנדרינית דרום-מערב); n- ו-l- נשמרים נפרדים (泥 ≠ 犁); ההבחנה ג'יאן/טואן (尖團) נשמרת, עם עיצורים וילוניים k-/kʰ-/h- לפני i ו-y (酒 tsiɐu, 久 kiɐu); הסיומת -ŋ מתמזגת לעיתים קרובות עם -n. אוצר מילים עשיר של מצע ז'ואנג; רוב המילים בטון הכניסה של הסינית התיכונה עברו ליאנג-פינג, ורק מעטות שומרות על טון כניסה קצר וגבוה.",
-      "sw": "Mandarin ya Gui-Liu — tawi la Mandarin ya Kusini-Magharibi, inazungumzwa katika Guangxi (Liuzhou, Guilin, Hechi) na kusini mwa Guizhou, hutumika kama lingua franca ya kanda na lugha ya mawasiliano kwa wasemaji wa Zhuang na Yao. Lahaja ya hadhi ya Liuzhou ina toni nne (T1 44, T2 31, T3 53, T4 24); konsonanti za retroflex zh-/ch-/sh- huungana na z-/c-/s- (alama ya Mandarin ya Kusini-Magharibi); n- na l- hubaki tofauti (泥 ≠ 犁); utofautisho wa jian/tuan (尖團) bado upo, na konsonanti za kaakaa laini k-/kʰ-/h- hubaki kabla ya i na y (酒 tsiɐu, 久 kiɐu); mwisho -ŋ mara nyingi huungana na -n. Msamiati tajiri wa kiwango cha chini kutoka Zhuang; maneno mengi ya toni ya kuingia ya Kichina cha Kati sasa yako katika yangping, na machache tu yanabaki na toni fupi na ya juu ya kuingia."
+      "en": "Gui-Liu Mandarin — the Southwestern Mandarin variety of Guangxi (Liuzhou, Guilin, Hechi) and southern Guizhou, used as a regional lingua franca and as the matrix language for ethnically Zhuang and Yao speakers. Liuzhou prestige variety has 4 tones (T1 44, T2 31, T3 53, T4 24); retroflex initials zh-/ch-/sh- merge with z-/c-/s- (a hallmark of southwestern Mandarin), n- and l- stay distinct (泥 ≠ 犁), the sharp/rounded (尖團) distinction is kept, with velar k-/kʰ-/h- before i and y (酒 tsiəu, 九 kiəu), and final -ŋ frequently merges with -n. Strong Zhuang substrate vocabulary; most Middle Chinese entering-tone (入聲) words now read 陽平, and only a few keep a short high entering tone.",
+      "ja": "桂柳官話は西南官話の一支で、広西壮族自治区中北部（柳州・桂林・河池）と貴州省南部に分布する。地域共通語として機能し、壮族・瑶族の話者にとっての媒介言語ともなる。柳州威信音は4声体系（T1 44、T2 31、T3 53、T4 24）を持ち、捲舌音 zh-/ch-/sh- が z-/c-/s- に合流（西南官話の標識）、n- と l- は区別され（泥 ≠ 犁）、尖団の区別も保たれて i・y の前でも軟口蓋音 k-/kʰ-/h- が残り（酒 tsiəu、九 kiəu）、語末 -ŋ がしばしば -n に合流する。壮語からの基層語彙が豊富で、中古入声字の大半は陽平に入り、ごく一部が短く高い入声調を保つ。",
+      "ko": "구이류 관화는 서남관화의 한 분파로 광시좡족자치구 중북부(류저우·구이린·허츠)와 구이저우 남부에 분포한다. 지역 공통어 역할을 하며 좡족·야오족 화자에게는 매개 언어이기도 하다. 류저우 위신음은 4성 체계(1성 44, 2성 31, 3성 53, 4성 24)이며 권설음 zh-/ch-/sh-가 z-/c-/s-와 합류(서남관화 표식), n-과 l-은 구별되고(泥 ≠ 犁), 첨단(尖團) 구별도 유지되어 i·y 앞에서도 연구개음 k-/kʰ-/h-가 남으며(酒 tsiəu, 九 kiəu), 어말 -ŋ이 자주 -n으로 합류한다. 좡어로부터의 기층 어휘가 풍부하며, 중고 입성자는 대부분 양평으로 들어갔고 일부만 짧고 높은 입성조를 유지한다.",
+      "zh": "桂柳官话 — 西南官话的一支，分布于广西壮族自治区中北部（柳州、桂林、河池）和贵州南部，作为区域通用语，也是壮族、瑶族讲话者的媒介语。柳州威信音具4声调系统（阴平 44、阳平 31、上 53、去 24），卷舌声母 zh-/ch-/sh- 与 z-/c-/s- 合并（西南官话标志性特征），n- 与 l- 不混（泥≠犁），仍分尖团，细音前保留舌根音 k-/kʰ-/h-（酒 tsiəu、九 kiəu），韵尾 -ŋ 常并入 -n。底层壮语词汇丰富，中古入声字大多归阳平，仅少数字保留短促的高调入声。",
+      "yue": "桂柳官話係西南官話嘅一支，分布喺廣西壯族自治區中北部（柳州、桂林、河池）以及貴州南部，係區域通用語，亦係壯族、瑤族話者嘅媒介語。柳州威信音具4聲調系統（陰平 44、陽平 31、上 53、去 24）；捲舌聲母 zh-/ch-/sh- 同 z-/c-/s- 合併（西南官話標誌特徵）；n- 同 l- 唔混（泥≠犁）；仲分尖團，細音前保留舌根音 k-/kʰ-/h-（酒 tsiəu、九 kiəu）；韻尾 -ŋ 常併入 -n。底層壯語詞彙豐富，中古入聲字大多歸陽平，得少數字保留短促嘅高調入聲。",
+      "vi": "Quan thoại Quế-Liễu là một nhánh của Quan thoại Tây Nam, phân bố ở miền trung-bắc Quảng Tây (Liễu Châu, Quế Lâm, Hà Trì) và nam Quý Châu, là ngôn ngữ chung khu vực và là ngôn ngữ trung gian cho người Choang và Dao. Âm Liễu Châu có 4 thanh điệu (T1 44, T2 31, T3 53, T4 24); các phụ âm cuốn lưỡi zh-/ch-/sh- nhập vào z-/c-/s- (đặc trưng Quan thoại Tây Nam); n- và l- vẫn phân biệt (泥 ≠ 犁); vẫn giữ phân biệt tiêm/đoàn (尖團), với âm ngạc mềm k-/kʰ-/h- trước i và y (酒 tsiəu, 九 kiəu); âm cuối -ŋ thường nhập vào -n. Vốn từ vựng nền tảng từ tiếng Choang phong phú; phần lớn chữ nhập thanh trung cổ chuyển sang dương bình, chỉ một số ít còn giữ thanh nhập ngắn và cao.",
+      "th": "ภาษาแมนดารินกุ้ย-หลิว — สาขาหนึ่งของแมนดารินตะวันตกเฉียงใต้ กระจายอยู่ในกว่างซี (หลิ่วโจว เกุ้ยหลิน เหอฉือ) และกุ้ยโจวตอนใต้ ใช้เป็นภาษากลางของภูมิภาคและภาษาสื่อกลางของผู้พูดจ้วงและเย้า สำเนียงหลิ่วโจวมี 4 วรรณยุกต์ (ที่ 1 44, ที่ 2 31, ที่ 3 53, ที่ 4 24); พยัญชนะม้วนลิ้น zh-/ch-/sh- รวมกับ z-/c-/s- (เอกลักษณ์ของแมนดารินตะวันตกเฉียงใต้); n- และ l- ยังแยกกัน (泥 ≠ 犁); ยังคงแยกเสียงเจียน/ถวน (尖團) โดยคงเสียงเพดานอ่อน k-/kʰ-/h- ไว้หน้า i และ y (酒 tsiəu, 九 kiəu); เสียงสะกด -ŋ มักรวมกับ -n คำศัพท์พื้นจากภาษาจ้วงเข้มข้น; คำเสียงเข้าของจีนยุคกลางส่วนใหญ่ย้ายไปเป็นหยางผิง มีเพียงไม่กี่คำที่ยังคงเสียงเข้าสั้นและสูง",
+      "id": "Mandarin Gui-Liu — cabang Mandarin Barat Daya, tersebar di Guangxi (Liuzhou, Guilin, Hechi) dan Guizhou selatan, berfungsi sebagai lingua franca regional dan bahasa perantara bagi penutur Zhuang dan Yao. Varietas prestige Liuzhou memiliki 4 nada (T1 44, T2 31, T3 53, T4 24); konsonan retrofleks zh-/ch-/sh- bergabung dengan z-/c-/s- (ciri khas Mandarin Barat Daya); n- dan l- tetap dibedakan (泥 ≠ 犁); pembedaan jian/tuan (尖團) masih dipertahankan, dengan velar k-/kʰ-/h- di depan i dan y (酒 tsiəu, 九 kiəu); konsonan akhir -ŋ sering bergabung dengan -n. Kosakata substrat Zhuang melimpah; sebagian besar kata bernada masuk Tionghoa Pertengahan kini bernada yangping, dan hanya segelintir yang mempertahankan nada masuk yang pendek dan tinggi.",
+      "hi": "गुई-लियू मंदारिन — दक्षिण-पश्चिमी मंदारिन की एक शाखा, गुआंगशी (लिउझोऊ, गुइलिन, हेची) और दक्षिणी गुइझोऊ में फैली है, क्षेत्रीय भाषा के रूप में और झुआंग व याओ बोलने वालों के लिए मध्यस्थ भाषा के रूप में कार्य करती है। लिउझोऊ की प्रतिष्ठित बोली में 4 स्वर हैं (1: 44, 2: 31, 3: 53, 4: 24); मूर्धन्य व्यंजन zh-/ch-/sh- z-/c-/s- के साथ विलय हो जाते हैं (दक्षिण-पश्चिमी मंदारिन की पहचान); n- और l- अलग रहते हैं (泥 ≠ 犁); जियान/तुआन (尖團) भेद भी बना हुआ है, और i तथा y से पहले कंठ्य k-/kʰ-/h- बचे हैं (酒 tsiəu, 九 kiəu); अंतिम -ŋ अक्सर -n के साथ विलय होता है। झुआंग आधार शब्दावली समृद्ध है; मध्यकालीन प्रवेश-स्वर वाले अधिकतर शब्द अब यांगपिंग में हैं, और केवल कुछ ही छोटा, ऊँचा प्रवेश-स्वर बनाए रखते हैं।",
+      "de": "Gui-Liu-Mandarin — ein Zweig des Südwestmandarin, verbreitet in Guangxi (Liuzhou, Guilin, Hechi) und im Süden Guizhous, dient als regionale Verkehrssprache und als Vermittlungssprache für Zhuang- und Yao-Sprecher. Die Liuzhou-Prestigevarietät besitzt vier Töne (T1 44, T2 31, T3 53, T4 24); die retroflexen Anlaute zh-/ch-/sh- fallen mit z-/c-/s- zusammen (kennzeichnend für Südwestmandarin); n- und l- bleiben getrennt (泥 ≠ 犁); die Jian/Tuan-Unterscheidung (尖團) ist erhalten, mit velarem k-/kʰ-/h- vor i und y (酒 tsiəu, 九 kiəu); der Auslaut -ŋ verschmilzt häufig mit -n. Reicher Zhuang-Substratwortschatz; die meisten Wörter des mittelchinesischen Eintrittstons stehen heute im Yangping, nur wenige behalten einen kurzen, hohen Eintrittston.",
+      "fr": "Le mandarin Gui-Liu — une branche du mandarin du Sud-Ouest, parlée au Guangxi (Liuzhou, Guilin, Hechi) et dans le sud du Guizhou, qui sert de lingua franca régionale et de langue véhiculaire pour les locuteurs zhuang et yao. La variété de prestige de Liuzhou possède quatre tons (T1 44, T2 31, T3 53, T4 24); les initiales rétroflexes zh-/ch-/sh- fusionnent avec z-/c-/s- (trait distinctif du mandarin du Sud-Ouest); n- et l- restent distincts (泥 ≠ 犁) ; la distinction jian/tuan (尖團) est conservée, avec des vélaires k-/kʰ-/h- devant i et y (酒 tsiəu, 九 kiəu) ; la coda -ŋ se confond souvent avec -n. Vocabulaire de substrat zhuang abondant ; la plupart des mots du ton entrant du chinois médiéval sont passés au yangping, et quelques-uns seulement gardent un ton entrant bref et haut.",
+      "it": "Il mandarino Gui-Liu — un ramo del mandarino sudoccidentale, parlato nel Guangxi (Liuzhou, Guilin, Hechi) e nel sud del Guizhou, funge da lingua franca regionale e da lingua veicolare per i parlanti zhuang e yao. La varietà di prestigio di Liuzhou ha quattro toni (T1 44, T2 31, T3 53, T4 24); le iniziali retroflesse zh-/ch-/sh- si fondono con z-/c-/s- (tratto distintivo del mandarino sudoccidentale); n- e l- restano distinte (泥 ≠ 犁); si conserva la distinzione jian/tuan (尖團), con velari k-/kʰ-/h- davanti a i e y (酒 tsiəu, 九 kiəu); la coda -ŋ si fonde spesso con -n. Ricco vocabolario di substrato zhuang; la maggior parte delle parole del tono d'entrata del cinese medio è passata allo yangping, e solo poche conservano un tono d'entrata breve e alto.",
+      "es": "El mandarín Gui-Liu — una rama del mandarín suroccidental, hablado en Guangxi (Liuzhou, Guilin, Hechi) y en el sur de Guizhou, sirve como lengua franca regional y como lengua vehicular para los hablantes zhuang y yao. La variedad de prestigio de Liuzhou tiene cuatro tonos (T1 44, T2 31, T3 53, T4 24); las iniciales retroflejas zh-/ch-/sh- se fusionan con z-/c-/s- (rasgo distintivo del mandarín suroccidental); n- y l- se mantienen distintas (泥 ≠ 犁); se conserva la distinción jian/tuan (尖團), con velares k-/kʰ-/h- ante i e y (酒 tsiəu, 九 kiəu); la coda -ŋ se fusiona con frecuencia con -n. Rico vocabulario de sustrato zhuang; la mayoría de las palabras del tono de entrada del chino medio han pasado al yangping, y solo unas pocas conservan un tono de entrada breve y alto.",
+      "pt": "O mandarim Gui-Liu — um ramo do mandarim sudoeste, falado em Guangxi (Liuzhou, Guilin, Hechi) e no sul de Guizhou, serve como língua franca regional e como língua veicular para os falantes zhuang e yao. A variedade de prestígio de Liuzhou tem quatro tons (T1 44, T2 31, T3 53, T4 24); as iniciais retroflexas zh-/ch-/sh- fundem-se com z-/c-/s- (traço distintivo do mandarim sudoeste); n- e l- mantêm-se distintos (泥 ≠ 犁); conserva-se a distinção jian/tuan (尖團), com velares k-/kʰ-/h- antes de i e y (酒 tsiəu, 九 kiəu); a coda -ŋ funde-se frequentemente com -n. Rico vocabulário de substrato zhuang; a maioria das palavras do tom de entrada do chinês médio passou para o yangping, e só algumas mantêm um tom de entrada breve e alto.",
+      "ru": "Гуй-лючжоуский мандарин — ветвь юго-западного мандаринского, распространённая в Гуанси (Лючжоу, Гуйлинь, Хэчи) и на юге Гуйчжоу, служит региональным лингва-франка и связующим языком для носителей чжуанского и яоского. Лючжоуская престижная разновидность имеет четыре тона (Т1 44, Т2 31, Т3 53, Т4 24); ретрофлексные инициали zh-/ch-/sh- сливаются с z-/c-/s- (отличительная черта юго-западного мандаринского); n- и l- различаются (泥 ≠ 犁); сохраняется различение цзянь/туань (尖團), с велярными k-/kʰ-/h- перед i и y (酒 tsiəu, 九 kiəu); конечный -ŋ часто сливается с -n. Богатый чжуанский субстратный словарь; большинство слов среднекитайского входного тона перешло в янпин, и лишь немногие сохраняют краткий высокий входной тон.",
+      "uk": "Гуй-лючжоуський мандарин — гілка південно-західного мандаринського, поширена у Гуансі (Лючжоу, Гуйлінь, Хечі) та на півдні Гуйчжоу, слугує регіональною лінгва-франка та сполучною мовою для носіїв чжуанської та яоської. Лючжоуська престижна різновидність має чотири тони (Т1 44, Т2 31, Т3 53, Т4 24); ретрофлексні ініціалі zh-/ch-/sh- зливаються з z-/c-/s- (характерна риса південно-західного мандаринського); n- і l- розрізняються (泥 ≠ 犁); зберігається розрізнення цзянь/туань (尖團), з велярними k-/kʰ-/h- перед i та y (酒 tsiəu, 九 kiəu); кінцевий -ŋ часто зливається з -n. Багатий чжуанський субстратний словник; більшість слів середньокитайського вхідного тону перейшла в янпін, і лише небагато зберігають короткий високий вхідний тон.",
+      "ar": "ماندرين غوي-ليو — فرع من ماندرين الجنوب الغربي، يتحدث به في غوانغشي (ليوتشو، غويلين، هيتشي) وجنوب غويتشو، ويعمل لغة مشتركة إقليمية ولغة وسيطة لمتحدثي اللغة الجوانغ واللغة الياو. تمتلك لهجة ليوتشو الراسخة أربع نبرات (T1 44، T2 31، T3 53، T4 24)؛ وتندمج الأصوات الالتفافية zh-/ch-/sh- مع z-/c-/s- (سمة مميزة لماندرين الجنوب الغربي)؛ ويبقى n- وl- متمايزين (泥 ≠ 犁)؛ ولا يزال التمييز بين جيان وتوان (尖團) قائماً، مع بقاء الطبقيات k-/kʰ-/h- قبل i وy (酒 tsiəu، 九 kiəu)؛ كما تندمج النهاية -ŋ في كثير من الأحيان مع -n. ثروة من المفردات الجوانغية في الطبقة التحتية؛ وانتقلت معظم كلمات نبرة الدخول في الصينية الوسيطة إلى يانغ-بينغ، ولم يحتفظ إلا القليل منها بنبرة دخول قصيرة عالية.",
+      "he": "מנדרינית גוּי-ליוּ — ענף של מנדרינית דרום-מערב, מדוברת בגואנגשי (ליוּג'וֹאוּ, גוּילין, חֶצִי) ובדרום גואיג'ואו, משמשת כשפת בין-עירונית אזורית וכשפה מתווכת לדוברי ז'ואנג ויאו. ניב היוקרה של ליוּג'וֹאוּ כולל ארבעה טונים (T1 44, T2 31, T3 53, T4 24); העיצורים הרטרופלקסיים zh-/ch-/sh- מתמזגים עם z-/c-/s- (סימן ההיכר של מנדרינית דרום-מערב); n- ו-l- נשמרים נפרדים (泥 ≠ 犁); ההבחנה ג'יאן/טואן (尖團) נשמרת, עם עיצורים וילוניים k-/kʰ-/h- לפני i ו-y (酒 tsiəu, 九 kiəu); הסיומת -ŋ מתמזגת לעיתים קרובות עם -n. אוצר מילים עשיר של מצע ז'ואנג; רוב המילים בטון הכניסה של הסינית התיכונה עברו ליאנג-פינג, ורק מעטות שומרות על טון כניסה קצר וגבוה.",
+      "sw": "Mandarin ya Gui-Liu — tawi la Mandarin ya Kusini-Magharibi, inazungumzwa katika Guangxi (Liuzhou, Guilin, Hechi) na kusini mwa Guizhou, hutumika kama lingua franca ya kanda na lugha ya mawasiliano kwa wasemaji wa Zhuang na Yao. Lahaja ya hadhi ya Liuzhou ina toni nne (T1 44, T2 31, T3 53, T4 24); konsonanti za retroflex zh-/ch-/sh- huungana na z-/c-/s- (alama ya Mandarin ya Kusini-Magharibi); n- na l- hubaki tofauti (泥 ≠ 犁); utofautisho wa jian/tuan (尖團) bado upo, na konsonanti za kaakaa laini k-/kʰ-/h- hubaki kabla ya i na y (酒 tsiəu, 九 kiəu); mwisho -ŋ mara nyingi huungana na -n. Msamiati tajiri wa kiwango cha chini kutoka Zhuang; maneno mengi ya toni ya kuingia ya Kichina cha Kati sasa yako katika yangping, na machache tu yanabaki na toni fupi na ya juu ya kuingia."
     },
     "sources": [
       "蓝庆元《柳州方言研究》",
@@ -54693,6 +54699,8 @@ const HAN_VARIANTS = {
     ]
   },
   "蛇": {
+    "nan_ph": [{"native":"","surface":"tsuâ","ipa":"tsua˨˦","label":"白讀"},{"native":"","surface":"siâ","ipa":"sia˨˦","label":"文讀"}],
+    "zh_jn": [{"native":"","surface":"she⁴²","ipa":"ʂə˦˨","label":""},{"native":"","surface":"sha⁴²","ipa":"ʂa˦˨","label":"又讀"}],
     "yue_dz": [{"native": "", "surface": "tiɔ⁵³", "ipa": "tiɔ˥˧", "label": "白讀"}, {"native": "", "surface": "sɔ³¹", "ipa": "sɔ˧˩", "label": "文讀"}],
     "ja": [
       {
@@ -57594,20 +57602,6 @@ const HAN_VARIANTS = {
         "native": "",
         "surface": "ia¹³",
         "ipa": "ia˩˧",
-        "label": "文讀"
-      }
-    ],
-    "gan_fz": [
-      {
-        "native": "",
-        "surface": "ȵiɛt⁴",
-        "ipa": "ȵiɛt̚˦",
-        "label": "白讀"
-      },
-      {
-        "native": "",
-        "surface": "let³²",
-        "ipa": "let̚˧˨",
         "label": "文讀"
       }
     ],
@@ -66891,6 +66885,7 @@ const HAN_VARIANTS = {
     ]
   },
   "頭": {
+    "cpx": [{"native":"","surface":"táu","ipa":"tʰau˩˧","label":"白讀"},{"native":"","surface":"tá̤u","ipa":"tʰieu˩˧","label":"文讀"}],
     "yue_dz": [{"native": "", "surface": "hɐu⁵³", "ipa": "hɐu˥˧", "label": "白讀"}, {"native": "", "surface": "hɔu³¹", "ipa": "hɔu˧˩", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "tiɛ²¹²", "ipa": "tiɛ˨˩˨", "label": "白讀"}, {"native": "", "surface": "tʰou²¹", "ipa": "tʰou˨˩", "label": "文讀"}],
     "msj": [
@@ -69732,6 +69727,9 @@ const HAN_VARIANTS = {
     ],
   },
   "中:2": {
+    "nan": [{"native":"","surface":"tìng","ipa":"tiɪŋ˩˩","label":"白讀"},{"native":"","surface":"tiòng","ipa":"tiɔŋ˩˩","label":"文讀"}],
+    "nan_te": [{"native":"","surface":"dêng3","ipa":"teŋ˨˩˧","label":"白讀"},{"native":"","surface":"dong3","ipa":"toŋ˨˩˧","label":"文讀"}],
+    "cnp_jh": [{"native":"","surface":"tʃyə̃ŋ²¹","ipa":"tʃyə̃ŋ˨˩","label":"中獎"},{"native":"","surface":"tʃyə̃ŋ¹³","ipa":"tʃyə̃ŋ˩˧","label":"中毒"}],
     "yue_dz": [{"native": "", "surface": "tsuŋ²²", "ipa": "tsuŋ˨˨", "label": "白讀"}, {"native": "", "surface": "tsoŋ⁵³", "ipa": "tsoŋ˥˧", "label": "文讀"}],
     "ja": [
       {

@@ -4144,6 +4144,7 @@ const HAN_DATA = {
   },
   "林": {
     "surface": {
+      "ptai": "*paː.B",
       "zh_han": "*rǝm",
       "nan_pn": "lîm",
       "hak_she": "lim²²",
@@ -4247,6 +4248,7 @@ const HAN_DATA = {
       "txg": "bo1"
     },
     "ipa": {
+      "ptai": "*paː˨",
       "zh_han": "*rǝm",
       "nan_pn": "lim˨˧",
       "hak_she": "lim˨˨",
@@ -6854,7 +6856,7 @@ const HAN_DATA = {
       "vi_ohan": "rồng",
       "ko_kp": "ryong",
       "pko": "*mir",
-      "ptai": "*ŋɯək.D",
+      "ptai": "",
       "pmgl": "—",
       "ja_kun": "tatsu",
       "ko_hun": "mireu",
@@ -6965,7 +6967,7 @@ const HAN_DATA = {
       "vi_ohan": "zəwŋ͡m˨˩",
       "ko_kp": "ɾjoŋ",
       "pko": "*miɾ",
-      "ptai": "*ŋɯək̚",
+      "ptai": "",
       "pmgl": "—",
       "ja_kun": "tatsɯ",
       "ko_hun": "miɾɯ",
@@ -11969,7 +11971,7 @@ const HAN_DATA = {
       "wuu": "tson1",
       "wuu_nb": "tson1",
       "wuu_sz": "tson1",
-      "wuu_wz": "jiong³³",
+      "wuu_wz": "jong³³",
       "wuu_hz": "tson1",
       "wuu_jx": "tson1",
       "wuu_jh": "jiong³³⁴",
@@ -11977,7 +11979,7 @@ const HAN_DATA = {
       "hak_tw": "zung1",
       "hak_hl": "zhûng",
       "och": "*truŋ",
-      "zh_tang": "ʈuoŋ¹²³",
+      "zh_tang": "ʈiuɪŋ¹²³",
       "ko": "jung",
       "vi": "Trung",
       "vi_c": "Trung",
@@ -12101,7 +12103,7 @@ const HAN_DATA = {
       "wuu": "tsoŋ˥˧",
       "wuu_nb": "tsoŋ˥˧",
       "wuu_sz": "tsoŋ˦˦",
-      "wuu_wz": "tɕyoŋ˧˧",
+      "wuu_wz": "tɕoŋ˧˧",
       "wuu_hz": "tsoŋ˧˧",
       "wuu_jx": "tsoŋ˥˩",
       "wuu_jh": "tɕioŋ˧˧˦",
@@ -12114,7 +12116,7 @@ const HAN_DATA = {
       "gan": "tsuŋ˦˨",
       "cnp": "tʃœŋ˥˧",
       "och": "*truŋ",
-      "zh_tang": "ʈuoŋ˩˨˧",
+      "zh_tang": "ʈiuɪŋ˩˨˧",
       "ko": "tɕuŋ",
       "vi": "tɕuŋ͡m˧˧",
       "vi_c": "ʈuŋ͡m˥˥",
@@ -12221,7 +12223,7 @@ const HAN_DATA = {
       "zh_yuan": "tʂuŋ4",
       "zh_phagspa": "ǰuŋ",
       "och": "*truŋ-s",
-      "zh_tang": "ʈuoŋ⁵¹",
+      "zh_tang": "ʈiuɪŋ⁵¹",
       "yue": "zung3",
       "yue_hk": "zung3",
       "yue_mo": "zung3",
@@ -12324,7 +12326,7 @@ const HAN_DATA = {
       "zh_yuan": "tʂuŋ˥˩",
       "zh_phagspa": "tʂyŋ",
       "och": "*truŋ-s",
-      "zh_tang": "ʈuoŋ˥˩",
+      "zh_tang": "ʈiuɪŋ˥˩",
       "yue": "tsʊŋ˧",
       "yue_hk": "tsʊŋ˧",
       "yue_mo": "tsʊŋ˧",
@@ -34438,7 +34440,7 @@ const HAN_DATA = {
       "ptung": "*xedün",
       "pmgl": "*salkïn",
       "ptai": "*C̬.lɯm.A",
-      "paa": "*kjɔʔ",
+      "paa": "*kjaːl",
       "phm": "*N-cæwH"
     },
     "ipa": {
@@ -34553,7 +34555,7 @@ const HAN_DATA = {
       "ptung": "*xedyn",
       "pmgl": "*salkɨn",
       "ptai": "*lɯm˧",
-      "paa": "*kjɔʔ",
+      "paa": "*kjaːl",
       "phm": "*N-cæwH"
     },
     "en": {
@@ -38399,6 +38401,7 @@ const HAN_DATA = {
   },
   "蟹": {
     "surface": {
+      "hak_hl": "hái",
       "och": "*m-kˤreʔ",
       "zh_tang": "ɦɛ²¹⁴",
       "zh_han": "*ɡrḗ",
@@ -38495,6 +38498,7 @@ const HAN_DATA = {
       "paa": "*ktaːm"
     },
     "ipa": {
+      "hak_hl": "hai˨˦",
       "och": "*m-kˤreʔ",
       "zh_tang": "ɦɛ˨˩˦",
       "zh_han": "*ɡrḗ",
@@ -49216,7 +49220,7 @@ const HAN_LANG_META = {
       "sw": "Kihokkien cha Singapore (Tâi-lô)"
     },
     "description": {
-      "en": "Singaporean Hokkien (新加坡福建話) is the Min Nan variety spoken by older Singaporean Chinese, historically serving as an inter-Chinese lingua franca. Based on a mix of Quanzhou (泉州) and Zhangzhou (漳州) speech, leaning towards Quanzhou, it differs from Taiwanese and Amoy Hokkien in a few notable features: the vowel shift /iŋ/ → /eŋ/ under Zhangzhou/Teochew influence, the pronoun 我 realized as /wa/ rather than /gua/, and a lack of strong differentiation between literary and vernacular readings. Heavy contact with Malay, English, Cantonese, Teochew and Mandarin has yielded loanwords (suka 'like' < Malay; pasar 'market'; salah 'wrong'; mata-mata 'police') and code-mixing in modern speech. The dataset writes it in Tâi-lô, like the Taiwanese Hokkien baseline (`nan`); tone values follow the standard 8-tone Hokkien system (citation tones, not sandhi).",
+      "en": "Singaporean Hokkien (新加坡福建話) is the Min Nan variety spoken by older Singaporean Chinese, historically serving as an inter-Chinese lingua franca. Based on a mix of Quanzhou (泉州) and Zhangzhou (漳州) speech, leaning towards Quanzhou, it differs from Taiwanese and Amoy Hokkien in a few notable features: the vowel shift /iŋ/ → /eŋ/ under Zhangzhou/Teochew influence, the pronoun 我 realized as /wa/ rather than /gua/, and, when saying numbers and years, no distinction between literary and vernacular readings (1980 is it káu pueh khòng nî, where Taiwan and Amoy usually say it kiú pat khòng nî). Heavy contact with Malay, English, Cantonese, Teochew and Mandarin has yielded loanwords (suka 'like' < Malay; pasar 'market'; salah 'wrong'; mata-mata 'police') and code-mixing in modern speech. The dataset writes it in Tâi-lô, like the Taiwanese Hokkien baseline (`nan`); tone values follow the standard 8-tone Hokkien system (citation tones, not sandhi).",
       "ja": "新加坡福建話（シンガポール福建話）は高齢層の華人が話す閩南語の一種で、かつては華人共通語として機能した。泉州方言と漳州方言の混合を基盤とし（泉州寄り）、台湾語や厦門語とは次の点で異なる: /iŋ/ → /eŋ/ の母音推移、一人称代名詞「我」が /gua/ ではなく /wa/、文白異読の対立が弱い。マレー語・英語・広東語・潮州語・華語との接触により多数の借用語が見られる（suka「好む」<マレー語、pasar「市場」、salah「誤り」、mata-mata「警察」など）。本データセットは台湾語版（`nan`）と同じく台羅（Tâi-lô）で表記し、声調値は標準 8 声システムの本調を示す（連読変調は反映しない）。",
       "ko": "신가파복건화(新加坡福建話)는 고령 화인이 사용하는 민난어 변종으로, 과거에는 화인 공통어로 기능했다. 취안저우(泉州)와 장저우(漳州) 방언이 섞인 말을 기반으로 하되 취안저우 쪽에 가까우며 대만어·하문어와는 다음 특징에서 다르다: /iŋ/→/eŋ/ 모음 추이, 1인칭 「我」가 /gua/ 대신 /wa/, 문백이독 대립이 약하다. 말레이어·영어·광둥어·차오저우어·표준중국어와의 접촉으로 차용이 풍부하다(suka 좋아함<말레이어, pasar 시장, salah 잘못, mata-mata 경찰 등). 본 데이터는 대만어판(nan)과 마찬가지로 타이로(Tâi-lô) 표기를 사용하며 성조는 표준 8성 본조(연독 변조 미반영).",
       "zh": "新加坡福建话是年长华人所讲的闽南语变种，过去曾作为华人共通语。以泉州、漳州口音的混合为基础，偏向泉州，与台湾闽南语和厦门话有以下区别：/iŋ/→/eŋ/ 元音推移、第一人称「我」读为/wa/而非/gua/、文白异读对立较弱。与马来语、英语、广东话、潮州话、华语的接触带来大量借词（suka「喜欢」<马来语，pasar「市场」，salah「错误」，mata-mata「警察」等）。本数据与台湾闽南语版（nan）一样采用台罗（Tâi-lô）拼写，声调采用标准8声本调（不反映连读变调）。",
@@ -61948,6 +61952,7 @@ const HAN_VARIANTS = {
     ]
   },
   "龍": {
+    "wuu_wz": [{"native":"","surface":"lie³¹","ipa":"liɛ˧˩","label":"白讀"},{"native":"","surface":"long³¹","ipa":"loŋ˧˩","label":"文讀"}],
     "hak_she": [{"native": "", "surface": "liuŋ²²", "ipa": "liuŋ˨˨", "label": "白讀"}, {"native": "", "surface": "ləŋ²²", "ipa": "ləŋ˨˨", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "luŋ⁵³", "ipa": "luŋ˥˧", "label": "白讀"}, {"native": "", "surface": "loŋ³¹", "ipa": "loŋ˧˩", "label": "文讀"}],
     "nan_hai": [
@@ -61978,20 +61983,7 @@ const HAN_VARIANTS = {
         "label": "白讀"
       }
     ],
-    "ja": [
-      {
-        "native": "リョウ",
-        "surface": "ryō",
-        "ipa": "ɾjoː",
-        "label": "漢音 / Kan-on"
-      },
-      {
-        "native": "リュウ",
-        "surface": "ryū",
-        "ipa": "ɾjɯː",
-        "label": "呉音 / Go-on"
-      }
-    ],
+    "ja": [{"native":"リョウ","surface":"ryō","ipa":"ɾjoː","label":"漢音 / Kan-on"},{"native":"リュウ","surface":"ryū","ipa":"ɾjɯː","label":"呉音 / Go-on"},{"native":"ロウ","surface":"rō","ipa":"ɾoː","label":"慣用音 / Kan'yō-on"}],
     "nan_my": [
       {
         "native": "",
@@ -69166,6 +69158,7 @@ const HAN_VARIANTS = {
     ]
   },
   "食": {
+    "yue_dz": [{"native":"","surface":"xiəʔ²","ipa":"xiəʔ˨","label":"白讀"},{"native":"","surface":"teʔ⁴","ipa":"teʔ˦","label":"白讀（又）"}],
     "wxa": [{"native": "", "surface": "ʑiou³³", "ipa": "ʑiou˧˧", "label": "白讀"}, {"native": "", "surface": "sɿ²¹²", "ipa": "sɿ˨˩˨", "label": "文讀"}],
     "cnp_jh": [{"native": "", "surface": "iɛ²¹", "ipa": "iɛ˨˩", "label": "白讀"}, {"native": "", "surface": "ʃɛ²¹", "ipa": "ʃɛ˨˩", "label": "文讀"}],
     "nan_hai": [
@@ -69690,6 +69683,15 @@ const HAN_VARIANTS = {
     ]
   },
   "中:1": {
+    "hak_cn": [{"native":"","surface":"tung","ipa":"tuŋ˥˧","label":"白讀"},{"native":"","surface":"chûng","ipa":"tsuŋ˦˦","label":"文讀"}],
+    "hak_hl": [{"native":"","surface":"tûng","ipa":"tuŋ˥˧","label":"白讀"},{"native":"","surface":"zhûng","ipa":"tʃuŋ˥˧","label":"文讀"}],
+    "hak_tw": [{"native":"","surface":"dung1","ipa":"tuŋ˨˦","label":"白讀"},{"native":"","surface":"zung1","ipa":"tsuŋ˨˦","label":"文讀"}],
+    "czh_wy": [{"native":"","surface":"tsɔm⁴⁴","ipa":"tsɔm˦˦","label":"中國"},{"native":"","surface":"tɕiɔm⁴⁴","ipa":"tɕiɔm˦˦","label":"中間"}],
+    "cpx": [{"native":"","surface":"do̤ng","ipa":"tɒŋ˥˧˧","label":"白讀"},{"native":"","surface":"de̤ng","ipa":"tœŋ˥˧˧","label":"文讀"}],
+    "mnp": [{"native":"","surface":"dô̤ng","ipa":"tɔŋ˧˧","label":"白讀"},{"native":"","surface":"dé̤ng","ipa":"tœyŋ˥˦","label":"文讀"}],
+    "cdo": [{"native":"","surface":"dŏng","ipa":"touŋ˥˥","label":"白讀"},{"native":"","surface":"dṳ̆ng","ipa":"tyŋ˥˥","label":"文讀"}],
+    "nan_te": [{"native":"","surface":"dang1","ipa":"taŋ˧˧","label":"白讀"},{"native":"","surface":"dong1","ipa":"toŋ˧˧","label":"文讀"}],
+    "cnp_jh": [{"native":"","surface":"tʃyə̃ŋ⁴⁵","ipa":"tʃyə̃ŋ˦˥","label":"白讀"},{"native":"","surface":"tʃyə̃ŋ³³","ipa":"tʃyə̃ŋ˧˧","label":"文讀"}],
     "hak_she": [{"native": "", "surface": "tɔŋ⁴⁴", "ipa": "tɔŋ˦˦", "label": "白讀"}, {"native": "", "surface": "tɕiuŋ⁴⁴", "ipa": "tɕiuŋ˦˦", "label": "文讀"}],
     "yue_dz": [{"native": "", "surface": "tsuŋ⁴⁴", "ipa": "tsuŋ˦˦", "label": "白讀"}, {"native": "", "surface": "tsoŋ²²", "ipa": "tsoŋ˨˨", "label": "文讀"}],
     "wuu_qt": [
@@ -69728,14 +69730,6 @@ const HAN_VARIANTS = {
         "label": ""
       }
     ],
-    "vi": [
-      {
-        "native": "",
-        "surface": "trung",
-        "ipa": "tɕuŋ͡m˧˧",
-        "label": "trung tâm (center/middle)"
-      }
-    ]
   },
   "中:2": {
     "yue_dz": [{"native": "", "surface": "tsuŋ²²", "ipa": "tsuŋ˨˨", "label": "白讀"}, {"native": "", "surface": "tsoŋ⁵³", "ipa": "tsoŋ˥˧", "label": "文讀"}],
@@ -72732,6 +72726,7 @@ const HAN_VARIANTS = {
     ]
   },
   "蟹": {
+    "zh_cq": [{"native":"","surface":"hai⁴²","ipa":"xai˦˨","label":"白讀"},{"native":"","surface":"xiai²¹⁴","ipa":"ɕiai˨˩˦","label":"文讀"}],
     "ja": [
       {
         "native": "カイ",
